@@ -1,0 +1,2 @@
+# Kodu Game Lab Reborn
+This is rewrite of original Kodu Game Lab from XNA to MonoGame. It includes code and other assets from [original repository](https://github.com/scoy/KoduGameLab) which is licensed under MIT license.
