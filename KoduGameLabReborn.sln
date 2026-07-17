@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kodu", "Kodu\Kodu.csproj", "{EB7454EF-19FC-466C-B868-BCDAC2FBEA4C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KoduShared", "KoduShared\KoduShared.csproj", "{FD457D08-D4D2-4639-96E1-73991DCAF0B9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{EB7454EF-19FC-466C-B868-BCDAC2FBEA4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EB7454EF-19FC-466C-B868-BCDAC2FBEA4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EB7454EF-19FC-466C-B868-BCDAC2FBEA4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD457D08-D4D2-4639-96E1-73991DCAF0B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD457D08-D4D2-4639-96E1-73991DCAF0B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD457D08-D4D2-4639-96E1-73991DCAF0B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD457D08-D4D2-4639-96E1-73991DCAF0B9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
