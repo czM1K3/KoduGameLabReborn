@@ -10,7 +10,8 @@ The shared memory between sessions. **Read this first every session; update it b
 
 ## Current status
 
-**Phase:** 1 (analysis and plan) is done. D1 is settled (DesktopGL first). **Waiting for the user to review and approve the plan before Phase 2.**
+**Phase:** 2 (skeleton that compiles) is done: `dotnet build KoduGameLabReborn.slnx` gives **0 errors** (10 warnings). Plan approved by the user, D1 = DesktopGL.
+**Next: Phase 3 (content pipeline).** The exe starts and writes `Log.txt` but cannot get past localization init until `Content\Xml\Localizable\Locales.xml` exists (see §6), so nothing runs end to end before Phase 3.
 
 ---
 
@@ -140,17 +141,17 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - [x] Shader feasibility test (DesktopVK vs DesktopGL)
 - [x] Write PORTING_NOTES.md, CLAUDE.md, .gitignore
 - [x] D1 settled: DesktopGL
-- [ ] User approves the plan
+- [x] User approves the plan
 
 ### Phase 2 — Skeleton that compiles with stubs
-- [ ] csproj setup: `<DefineConstants>WINDOWS;CLIENT</DefineConstants>`, `AllowUnsafeBlocks`, `Nullable disable`, `ImplicitUsings disable`, `LangVersion latest`, `EnableDefaultCompileItems=false` + an explicit file list taken from `boku.csproj` (only the 654 compiled files)
-- [ ] BokuShared → SDK-style lib
-- [ ] Copy the Boku sources (keep the folder structure and the MIT headers); add LICENSE
-- [ ] `KoduGame : Game` host replaces MainForm/XNAControl/GraphicsDeviceControl
-- [ ] `Platform/` interfaces + Windows implementations, stubs elsewhere
-- [ ] XNA-only stubs: `Compat/XnaStubs.cs` (Storage, GamerServices.Guide, Net enum)
-- [ ] Fix errors by category; reach 0 errors
-- [ ] File logger (`Log.txt` in the user folder): startup, content loads, shader errors, unhandled exceptions
+- [x] csproj setup: `WINDOWS;CLIENT`, `AllowUnsafeBlocks`, `Nullable disable`, `ImplicitUsings disable`, `LangVersion latest`. *Deviation:* default compile globbing instead of `EnableDefaultCompileItems=false` + a list, because only the 654 compiled files were copied (same result)
+- [x] BokuShared → SDK-style lib (builds with 2 original warnings)
+- [x] Copy the Boku sources (folder structure and MIT headers kept); LICENSE was already there
+- [x] `KoduGame : Game` host replaces MainForm/XNAControl/GraphicsDeviceControl/GraphicsDeviceService (`Platform/Common/KoduGame.cs`)
+- [x] `Platform/` interfaces (`IHostWindow`, `IPlatformDialogs`, `IPlatformClipboard`, `PlatformServices`) + Windows implementations (`Platform/Windows`)
+- [x] XNA-only stubs: `Compat/XnaStubs.cs` (Storage namespace, Net enum). GamerServices needed no stub (the only use is in dead code)
+- [x] Fix errors by category; **0 errors**
+- [x] File logger: `PortLog` → `Documents\SavedGames\Boku\Player1\Log.txt` (startup checkpoints, unhandled exceptions). Content-load and shader-error logging come with Phase 3
 
 ### Phase 3 — Content pipeline
 - [ ] `Boku.ContentPipeline` extension: Censor, UIModel, AnimatedModel processors and writers
@@ -184,7 +185,43 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 ## 5. Stubs / TODOs log
 (Every `// PORT:` deviation goes here: file — what — why.)
 
-- _none yet_
+**Project / build**
+- `Boku/Boku.csproj` — DesktopGL (D1); `System.Configuration.ConfigurationManager`, `System.Drawing.Common`, `System.Management`, `System.IO.Packaging` packages; `GenerateAssemblyInfo=false` (original AssemblyInfo kept); NoWarn list for the old code's warnings.
+- `Boku/Content/Content.mgcb` — platform switched to DesktopGL; still the empty template (Phase 3).
+- `Boku/Properties/Resources.resx` + `.Designer.cs` — **removed**. Only two unused WinForms bitmaps that pointed at content files.
+- `app.config` — **not copied**. Its `ClientSettingsSection` type can't resolve on .NET 9; `Settings.Designer.cs` already has `MediaPath = "Content\\"` as a default.
+
+**Host / window (R5)**
+- Removed: `MainForm*`, `XNAControl`, `GraphicsDeviceControl`, `GraphicsDeviceService`, `ServiceContainer`, `ErrorForm*`, `Main.cs`.
+- `Platform/Common/KoduGame.cs` — new Game host. Always HiDef (`BokuGame.hidef = true`). `BokuGame.DoFrame()` is called from `Draw`, like `XNAControl.Draw` did. Alt+Enter toggles full screen (borderless). `TopMost` is a no-op flag. Content root is `""` because asset names keep the `Content\...` prefix.
+- `BokuGame.cs`, `BokuGame.Designer.cs`, `Common/ContentLoader.cs`, `Common/TouchInput.cs`, `Common/MouseInput.cs`, `Scenes/InGame/InGameRunSim.cs`, `TitleScreen/TitleScreen.cs` — `XNAControl.*`/`MainForm.*`/`Cursor.*`/`Application.Exit` calls now go to `KoduGame.Instance`; `GraphicsAdapter.IsDefaultAdapter` → `== DefaultAdapter`.
+- `Program.cs` — `PlatformServices.Init()` and `PortLog` first; `KoduGame.Run()` instead of `Application.Run`; `Application.StartupPath` → `AppContext.BaseDirectory`; crash dialog → log + message box.
+
+**Platform shims**
+- `Platform/Common/DialogShims.cs` — `MessageBox`/`Clipboard`/`DialogResult` with the WinForms call shape, used by the ~25 original call sites (only their namespace changed, in 14 files). Forward to `PlatformServices`.
+- `Platform/Windows/WindowsPlatform.cs` — Win32 `MessageBoxW`, clipboard, `GetSystemMetrics(SM_SWAPBUTTON)`. **File dialogs are stubs returning null.**
+- `Platform/Windows/Cab/*` — the `Cab` project copied as-is (namespace `Cab`, P/Invoke `cabinet.dll`) for legacy `.Kodu` import.
+- `Common/WinKeyboard.cs` — rewritten as a bridge to `Window.TextInput` (R6). Dead-key/IME handling now comes from SDL.
+- `Compat/TouchHookStubs.cs` — empty `TouchHook` namespace types, so `UnityTouchEmulation` compiles. No events ever fire, so touch is reported unavailable.
+- `Compat/XnaStubs.cs` — empty `Storage` namespace and the `NetworkSessionEndReason` enum. `Compat/GlobalUsings.cs` — `global using KeyboardInput = Boku.Common.KeyboardInput;` (MonoGame 3.8.6 has its own `Input.KeyboardInput`).
+
+**Other code edits**
+- `Common/LevelPackage.cs` — DotNetZip → `ZipArchive` for importing `.Kodu2` (R7). Export still uses `ZipPackage` (`System.IO.Packaging`), so exported files are the same format as before.
+- `Programming/Print.cs` — **printing disabled** (logs + message box). The original showed a `PrintDialog`; silent printing would be a behavior change.
+- `Scenes/LoadLevelMenu.cs` (export), `Scenes/MainMenu.cs` (import) — WinForms file dialogs → `IPlatformDialogs`.
+- `Common/MouseInput.cs` — `Form.ActiveForm`/`SystemInformation.MouseButtonsSwapped` → `KoduGame.IsFocused`/`PlatformServices`.
+- `Common/UnityTouchEmulation.cs` — native window handles and frame margins removed.
+- `Base/PartInfo.cs` — `GetValueSingleArray(3)` (not in MonoGame) → `GetValueVector3()`.
+- `Ui2d/UIGridMaterialElement.cs`, `Ui2d/UIGridWaterElement.cs` — `new Color(…, (int)byteAlpha)` (ctor ambiguity in MonoGame).
+- Not touched but **Windows-only inside the shared assembly** (they compile everywhere, work only on Windows): `Common/Storage4.cs` (Registry MachineGuid, WMI), `Common/SysFont*.cs` (GDI+). Phase 5.
 
 ## 6. Open issues
-- The user is reviewing the plan (not approved yet).
+- **Startup hangs without content.** `LocalizationResourceManager.Locales` waits 5 s, then `GetLocalesFromFile()` finds no `Content\Xml\Localizable\Locales.xml`, and its own `foreach (… in Locales)` re-enters the getter. That is an artifact of the missing content, not a port bug. Re-check after Phase 3.
+- **File open/save dialogs** (level export from the Load Level menu, import from the main menu) return null until the Windows comdlg32 implementation is written (Phase 5).
+- **Printing** disabled (see §5).
+- **Touch** disabled (stubs). Replace with `TouchPanel` in Phase 5.
+- **Mouse wheel:** the old `WinKeyboard` WndProc fed `MouseInput.ExternalScrollValue`; nothing feeds it now. Check `MouseInput` against `Mouse.GetState().ScrollWheelValue` in Phase 6.
+- **Content path layout:** the game loads `Content\Textures\Loading` etc. with a `""` root, so the mgcb output must land in `Content/…` next to the exe. Decide the `outputDir` in Phase 3.
+- **CA2022 warnings (14):** the original code calls `Stream.Read(buf, 0, n)` and assumes a full read (`XmlDataHelper`, `StorageGraphics`, `LocalLevelBrowser`, …). Fine for local files in practice, but fix when touching those paths.
+- `DeviceReset`/`DeviceResetHandler`: not hooked to `GraphicsDevice.DeviceReset` yet (R10, Phase 6).
+- `Settings.Default` is `ApplicationSettingsBase` from the ConfigurationManager package; not exercised at runtime yet.
