@@ -10,7 +10,7 @@ The shared memory between sessions. **Read this first every session; update it b
 
 ## Current status
 
-**Phase:** 1 (analysis and plan) is done. **Waiting for the user to approve the plan and pick a graphics backend (see D1).**
+**Phase:** 1 (analysis and plan) is done. D1 is settled (DesktopGL first). **Waiting for the user to review and approve the plan before Phase 2.**
 
 ---
 
@@ -123,7 +123,7 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 
 | # | Decision | Status |
 |---|---|---|
-| D1 | Graphics backend: DesktopGL (original shaders mostly compile) vs DesktopVK (full shader rewrite) vs both | **OPEN — asked the user** |
+| D1 | Graphics backend: **DesktopGL first** (switch the csproj to `MonoGame.Framework.DesktopGL` 3.8.6.1 and the mgcb platform to `DesktopGL`). Vulkan may come later as its own shader-rewrite phase | **Decided by the user, 2026-11-27** |
 | D2 | Audio: keep XACT using prebuilt banks; SoundEffect fallback only if needed | Proposed |
 | D3 | System text: interface + GDI+ on Windows now; Skia/FontStash later | Proposed |
 | D4 | Content: build from source with mgcb + ported processors; XNA `.xnb` from the reference build only as a fallback for broken models | Proposed |
@@ -139,7 +139,8 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - [x] Survey the solution, dependencies, content, shaders, audio and platform APIs
 - [x] Shader feasibility test (DesktopVK vs DesktopGL)
 - [x] Write PORTING_NOTES.md, CLAUDE.md, .gitignore
-- [ ] User approves the plan and settles D1
+- [x] D1 settled: DesktopGL
+- [ ] User approves the plan
 
 ### Phase 2 — Skeleton that compiles with stubs
 - [ ] csproj setup: `<DefineConstants>WINDOWS;CLIENT</DefineConstants>`, `AllowUnsafeBlocks`, `Nullable disable`, `ImplicitUsings disable`, `LangVersion latest`, `EnableDefaultCompileItems=false` + an explicit file list taken from `boku.csproj` (only the 654 compiled files)
@@ -186,4 +187,4 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - _none yet_
 
 ## 6. Open issues
-- D1 waits on the user.
+- The user is reviewing the plan (not approved yet).
