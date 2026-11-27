@@ -2,4 +2,23 @@ bin/
 obj/
 /packages/
 riderModule.iml
-/_ReSharper.Caches/
+/_ReSharper.Caches/<Solution>
+
+# IDE
+.vs/
+*.user
+*.suo
+.idea/**/workspace.xml
+.idea/**/indexLayout.xml
+.idea/**/vcs.xml
+.idea/**/contentModel.xml
+.idea/**/usage.statistics.xml
+
+# MonoGame content build
+Content/bin/
+Content/obj/
+*.mgcontent
+*.mgstats
+
+# Logs
+*.log
