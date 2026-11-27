@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- PORT: MonoGame pipeline extension. Replaces BokuContentProcessors, AnimContentProc and TileProcessor
+       (XNA 4.0 pipeline projects). Referenced by Boku/Content/Content.mgcb. -->
+  <PropertyGroup>
+    <!-- dotnet-mgcb 3.8.6.1 runs on net8.0; an extension built for a newer runtime will not load. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Boku.ContentPipeline</RootNamespace>
+    <!-- Fixed output location, referenced by the .mgcb files. -->
+    <OutputPath>bin\pipeline\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AssemblyName>Boku.ContentPipeline</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NoWarn>$(NoWarn);CS0618;CS0168;CS0219;CS0649;CS0169;CS0414;CS0108;CS0114;CS0162;CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.Content.Pipeline" Version="3.8.6.1" />
+    <!-- Types only (Matrix, Vector3, ...); mgcb supplies its own copy at build time. -->
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Runtime/pipeline shared type, kept in the game project. -->
+    <Compile Include="..\Boku\TileProcessor\UIMeshData.cs" Link="Tile\UIMeshData.cs" />
+  </ItemGroup>
+</Project>
