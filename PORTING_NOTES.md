@@ -10,8 +10,9 @@ The shared memory between sessions. **Read this first every session; update it b
 
 ## Current status
 
-**Phase:** 2 (skeleton that compiles) is done: `dotnet build KoduGameLabReborn.slnx` gives **0 errors** (10 warnings). Plan approved by the user, D1 = DesktopGL.
-**Next: Phase 3 (content pipeline).** The exe starts and writes `Log.txt` but cannot get past localization init until `Content\Xml\Localizable\Locales.xml` exists (see §6), so nothing runs end to end before Phase 3.
+**Phase:** 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
+**Next: Phase 4 (audio).** The banks are already copied to `Content\Audio\`; `Audio.cs` still has to be tried against the MonoGame XACT runtime.
+**Where the exe stops now:** localization and window/device creation work; `BokuGame.LoadContent` then asserts in `EffectCache.LoadParameters` ("Parameter 'WorldMatrix' not found in shader", `Billboard.fx`). Cause and plan are in §6 (first open issue). This belongs to Phase 6 (R10), but it is the first thing to fix once Phase 4/5 are out of the way, because nothing renders before it.
 
 ---
 
@@ -90,6 +91,11 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - **DesktopVK:** 0 of 43 compile. The Vulkan profile needs `vs_6_0`/`ps_6_0` (DXC). After changing the profile, DXC rejects `sampler2D`/`samplerCUBE`/`tex2D`. **Every shader needs rewriting** to SM4+ syntax (`Texture2D` + `SamplerState`, `.Sample()`, `SV_Position`/`SV_Target`, sampler state moved to C#/the effect).
 - **DesktopGL:** the original files compile **unchanged** except for 4: `Standard.fx` and `Road.fx` (Reach + HiDef: `skin.fx` hits the vs_2_0 temp-register limit, so raise those techniques to vs_3_0), `NoiseParticle2D.fx` (HiDef, invalid DCL register), and 2 MojoShader "TEXLD using undeclared sampler" cases.
 - Proposal: see decision **D1**. Either way: add a `Shaders/Compat.fxh` macro header, keep the original math, mark each edit with `// PORT:`, and log shader compile errors to file.
+- **Phase 3 outcome (DesktopGL):** all 34 Reach + 9 HiDef effects build and load. The Phase 1 estimate ("4 files") was too low; the real edits are below (all marked `// PORT:`, same edits in both shader sets unless stated):
+  1. `skin.fx`'s `Skin8` (wind + rest pose) exceeds the vs_2_0 temp-register limit: the `*Wind*` VS techniques in `Standard.fx`, `Aura.fx`, `Distort.fx`, `Standard_SM2.fx`, `Surface_SM2.fx` go to `vs_3_0`/`ps_3_0` (`Road.fx` includes `Standard.fx` and needed nothing else).
+  2. Terrain colour/edit shaders (`Terrain_FA_Color`, `Terrain_FA_Edit`, `Terrain_FD_Color`, `Terrain_FD_Edit`) use **shader arrays** (`VertexShader = (ColorVS[VSIndex])`), which the MonoGame effect compiler cannot parse. `#ifndef XBOX` became `#ifdef PORT_SHADER_ARRAYS` (never defined), which selects the fixed SM3 path the Xbox build used (D9). `VSIndex`/`PSIndex` stay declared, so `Terrain.cs` setting them is harmless **if** the compiler keeps them (see R10 below).
+  3. `ContentHiDef/Shaders/NoiseParticle2D.fx` uses vertex texture fetch (`tex2Dlod` in vs_3_0); MojoShader fails with "invalid DCL register type". The noise lookup is stubbed (`PORT_NO_VERTEX_TEXTURE_FETCH`, zero displacement). **Visual degradation** of the noise particle effect; revisit in Phase 6 (a vertex-texture-free replacement, or DesktopVK later).
+  The MojoShader "TEXLD using undeclared sampler" cases from Phase 1 did not show up.
 
 **R2 — XACT audio.** 374 cues, 9 categories, 8 variables, 3 RPCs, 6 banks (Startup, In Memory ×2, Streaming ~107 MB). MonoGame 3.8.6.1 still has the XACT **runtime** (`AudioEngine`/`SoundBank`/`WaveBank`/`Cue`/`Apply3D`), but mgcb can't build `.xap`. Prebuilt PCM banks (Format Tag 0) are in `Boku/Content/Audio/Win/`. The repo also has `KoduMG.xap`, which drops the "Attenuation" RPC and zeroes some fades, so someone already found MonoGame XACT limits.
 *Proposal:* **keep XACT.** Copy the prebuilt `.xgs/.xsb/.xwb` as raw files and keep `Audio.cs`/`AudioCue.cs` almost unchanged. Fallback if MonoGame's XACT parser chokes on these banks: an `IAudioBackend` that maps cue names to `SoundEffect` instances made from the 602 source `.wav` files (cue→wave table taken from `Kodu.xap`), with categories as volume groups and distance attenuation done in code. Test early in Phase 4.
@@ -100,6 +106,8 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 **R4 — Custom model processors and FBX.** 77 animated + 25 UI models go through custom `ModelProcessor` subclasses written against the XNA 4.0 pipeline and the Autodesk FBX importer from 2010. MonoGame imports FBX through Assimp: bone names, node hierarchy, scale/axis and animation key layout can come out differently.
 *Proposal:* port the processors to a `Boku.ContentPipeline` net9 extension that references `MonoGame.Framework.Content.Pipeline`. Diff the vertex/bone counts against the reference `.xnb` in `KoduOriginalCompiled` with a small dump tool. **Fallback:** load the XNA-built `.xnb` models from `KoduOriginalCompiled`. MonoGame reads XNB v5 (with LZX), and the custom readers are in Boku. This only works for models whose materials don't embed compiled D3D9 effects; Kodu replaces effects at runtime, to be confirmed.
 
+*Phase 3 outcome (R4):* **101 of the 103 FBX files are FBX 6.0/6.1** (59 binary 6100, 12 binary 6000, 34 ASCII). MonoGame's importer is Assimp, which only reads FBX 2011+ (7.1+), so they fail with "FBX-DOM unsupported, old format version". A 102nd (`boku_programming_ui-02.fbx`) hits an Assimp pivot-node bug in MonoGame's `FbxImporter` ("Unknown $AssimpFbx$ node"). All 102 use the **fallback**: the XNA-built `.xnb` from `KoduOriginalCompiled` (`Boku/Content/FallbackModels.props`, list in `tools/fbx-xnb-fallback.txt`, plus the split-out `Models\RockIgneous\*_0.xnb` textures). MonoGame loads them fine, including the custom readers: all 77 animated models come back with the `Dictionary` Tag (Animations/SkinInfo) and the 25 UI models with `UIMeshData`. The ported `UIModelProcessor` builds `SoccerBall` identically to the reference (bones, parts, vertices, layout, tag; `tools/ContentCheck --compare`). **`AnimatedModelProcessor` compiles but has never run** (no skinned FBX 7.x to feed it). Getting rid of the fallback means writing an FBX 6.x importer; only worth it if models must be rebuilt or added.
+
 **R5 — WinForms host.** Covered in §1.4. Also: `MessageBox.Show` (about 15 places) → a `IPlatformDialogs.ShowMessage` (Windows: P/Invoke `MessageBoxW`; elsewhere: SDL message box or log). `ErrorForm` crash dialog → log file + message box. Drag-and-drop (commented out) → nothing.
 
 **R6 — Keyboard/text input.** `WinKeyboard` (WndProc + `ToUnicode`/`GetKeyboardState`) → MonoGame `Window.TextInput` + `KeyDown`. `KeyboardInput.FindWindow` → removed. IME/CJK composition will be weaker (logged as a known issue). `PerfTimer` QPC → `Stopwatch`.
@@ -108,9 +116,13 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 
 **R8 — SpriteFonts need installed fonts.** Calibri and Segoe UI come with Windows; `RequiredFonts/` (Berlin Sans, Creative Block BB, LilyUPC, Segoe UI Light) must be installed on the build machine, or the `.spritefont` files must point to the TTF files by path. *Proposal:* copy the TTFs into `Content/Fonts/` and reference them by file name; check the font licenses before committing (Microsoft fonts can't be redistributed → for Linux, use the XNA-built SpriteFont `.xnb` or a replacement font later).
 
+*Phase 3 outcome (R8):* all 14 built SpriteFonts use Arial, Calibri, Consolas, Segoe UI (stock Windows, found in `C:\Windows\Fonts`) except `LineNumbers` (Berlin Sans FB Demi). MonoGame wants `<FontName>.ttf` next to the spritefont, so the generator writes a copy of `LineNumbers.spritefont` with `FontName=BRLNSDB` and `Boku.csproj` stages `RequiredFonts\BRLNSDB.TTF` beside it at build time (`StageRequiredFonts`; the TTF is git-ignored for licence reasons). Fonts are baked into the `.xnb`, so a machine without them can still run the game. Linux/macOS builds still need the Windows fonts or replacements.
+
 **R9 — Storage/paths/identity.** `Storage4` already uses plain files (`Documents\SavedGames\Boku\Player1`), so keep that path on Windows for **compatibility with existing user worlds**. Use `XDG_DATA_HOME`/`~/Library/Application Support` later. XNA `Storage.cs` (StorageContainer/Guide) is only the Xbox path → stub. `SiteID` uses the WMI MAC address + Registry MachineGuid → `IMachineIdentity` (Windows impl; elsewhere a random GUID saved in the user folder). Backslash paths and case sensitivity → normalize in `Storage4` (Linux phase).
 
 **R10 — Graphics API differences (XNA 4 → MonoGame).** About 660 `SetData`/`GetData`/RenderTarget/DeviceReset call sites. Known trouble spots: `RenderTargetUsage.PreserveContents`, `GetData` on render targets, `DeviceLost/DeviceReset` events (seldom fire in MonoGame), effect parameter semantics/annotations, half-pixel offsets (D3D9 vs GL), `SurfaceFormat` support, Reach/HiDef detection → always HiDef, so `ContentHiDef` shaders get used. Background-thread texture creation (`LocalLevelBrowser` thumbnails) must go to the main thread on GL/Vulkan.
+
+*Found in Phase 3 (the exe's first real run):* **MonoGame's effect compiler drops uniforms that no shader uses**, while Boku's `EffectCache` (and ~every `*.cs` that drives a shader) looks up every parameter it has in its enum and sets it. First hit: `Billboard.fx` declares `float4x4 WorldMatrix;` without using it, `effect.Parameters["WorldMatrix"]` is `null`, the `Debug.Assert` in `EffectCache.LoadParameters` fires (and `Parameter(...).SetValue` would be a `NullReferenceException`). Expect many more. Candidate fix (Phase 6): in `EffectCache.LoadParameters`, substitute a detached dummy `EffectParameter` (internal constructor, via reflection) for missing names, so `SetValue` calls stay harmless and no call site changes. Alternative: force the parameters to stay (reference them in the shader), which means editing many `.fx` files. Count the missing parameters per effect first (a variant of `tools/ContentCheck` that loads every effect and diffs against the `EffectParams` enums).
 
 **R11 — Networking/community/instrumentation.** The community server, instrumentation and update check are dead services. *Proposal:* keep the code compiling and turn off network calls with a `// PORT:` flag (`SiteOptions`); no behavior on the local machine depends on them.
 
@@ -127,7 +139,9 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 | D1 | Graphics backend: **DesktopGL first** (switch the csproj to `MonoGame.Framework.DesktopGL` 3.8.6.1 and the mgcb platform to `DesktopGL`). Vulkan may come later as its own shader-rewrite phase | **Decided by the user, 2026-11-27** |
 | D2 | Audio: keep XACT using prebuilt banks; SoundEffect fallback only if needed | Proposed |
 | D3 | System text: interface + GDI+ on Windows now; Skia/FontStash later | Proposed |
-| D4 | Content: build from source with mgcb + ported processors; XNA `.xnb` from the reference build only as a fallback for broken models | Proposed |
+| D4 | Content: build from source with mgcb + ported processors; XNA `.xnb` from the reference build only as a fallback for broken models | **Applied in Phase 3 for 102 of 103 models** (FBX 6.x can't be imported, see R4). Everything else is built from source |
+| D8 | Content sources are **not copied into the repo** (about 1.3 GB). `Content.mgcb` / `ContentHiDef.mgcb` and the `*.props` files are generated by `tools/Generate-Mgcb.ps1` and point at `..\..\KoduOriginal\main\...` by relative path. Exceptions kept in the repo because they get `// PORT:` edits: the shaders (`Boku/Content/Shaders`, `Boku/ContentHiDef/Shaders`) and the generated `Fonts/LineNumbers.spritefont` | Decided in Phase 3 (revert if you'd rather commit the assets, e.g. with Git LFS) |
+| D9 | Terrain shaders always take the fixed SM3 path (no VS/PS permutation arrays) | Decided in Phase 3, see R1 |
 | D5 | Zip: System.IO.Compression instead of DotNetZip | Proposed |
 | D6 | User data folder stays `Documents\SavedGames\Boku\Player1` on Windows (compatible with existing worlds) | Proposed |
 | D7 | Project layout: `Boku/` (game), `BokuShared/` (lib), `Boku.ContentPipeline/` (mgcb extension), platform code in `Boku/Platform/{Common,Windows}` | Proposed |
@@ -153,13 +167,14 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - [x] Fix errors by category; **0 errors**
 - [x] File logger: `PortLog` → `Documents\SavedGames\Boku\Player1\Log.txt` (startup checkpoints, unhandled exceptions). Content-load and shader-error logging come with Phase 3
 
-### Phase 3 — Content pipeline
-- [ ] `Boku.ContentPipeline` extension: Censor, UIModel, AnimatedModel processors and writers
-- [ ] Generate `Content.mgcb` from `BokuContent.contentproj` with a script (keep asset names and paths)
-- [ ] Shaders per D1; HiDef set in `ContentHiDef/`
-- [ ] Fonts (R8), textures, XML passthrough, WAV
-- [ ] Copy raw files (Xml, Map, Audio banks, Options) to output
-- [ ] Model checker: compare against the reference `.xnb`
+### Phase 3 — Content pipeline (done)
+- [x] `Boku.ContentPipeline` extension (net8.0, see §5): Censor, UIModel, AnimatedModel processors and writers. Importers for .X/ASF/AMC/BVH were not ported (the content only uses `FbxImporter`)
+- [x] `tools/Generate-Mgcb.ps1` generates `Content.mgcb` (1119 assets) and `ContentHiDef.mgcb` (9) from the original contentprojs, asset names and paths unchanged
+- [x] Shaders per D1/D9, HiDef set in `ContentHiDef/` (R1 outcome)
+- [x] Fonts (R8), textures (DXT/mipmaps as the original), models (R4: 1 built, 102 from the reference `.xnb`)
+- [x] Raw files copied by `Content/RawContent.props` (415 xml, 153 Map, 93 dds, 2 txt) + the 7 prebuilt XACT banks to `Content\Audio\`; `Options\*.opt` copied
+- [x] Not needed: **XmlImporter/WavImporter items**. In the original contentproj they are `<None>` items; XNA builds nothing for those (the reference build has no `.xnb` for them), so the 463 xml are only copied (`CopyToOutputDirectory`) and the wavs are only XACT sources
+- [x] Model checker + smoke test: `tools/ContentCheck` (`ContentCheck <output dir> [filter]`, or `ContentCheck <output dir> --compare <reference dir> Content/Models/X`)
 
 ### Phase 4 — Audio
 - [ ] Load the prebuilt XACT banks with the MonoGame runtime; log missing cues
@@ -187,7 +202,7 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 
 **Project / build**
 - `Boku/Boku.csproj` — DesktopGL (D1); `System.Configuration.ConfigurationManager`, `System.Drawing.Common`, `System.Management`, `System.IO.Packaging` packages; `GenerateAssemblyInfo=false` (original AssemblyInfo kept); NoWarn list for the old code's warnings.
-- `Boku/Content/Content.mgcb` — platform switched to DesktopGL; still the empty template (Phase 3).
+- `Boku/Content/Content.mgcb` — generated (Phase 3), see "Content pipeline" below.
 - `Boku/Properties/Resources.resx` + `.Designer.cs` — **removed**. Only two unused WinForms bitmaps that pointed at content files.
 - `app.config` — **not copied**. Its `ClientSettingsSection` type can't resolve on .NET 9; `Settings.Designer.cs` already has `MediaPath = "Content\\"` as a default.
 
@@ -215,8 +230,22 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - `Ui2d/UIGridMaterialElement.cs`, `Ui2d/UIGridWaterElement.cs` — `new Color(…, (int)byteAlpha)` (ctor ambiguity in MonoGame).
 - Not touched but **Windows-only inside the shared assembly** (they compile everywhere, work only on Windows): `Common/Storage4.cs` (Registry MachineGuid, WMI), `Common/SysFont*.cs` (GDI+). Phase 5.
 
+**Content pipeline (Phase 3)**
+- `Boku.ContentPipeline/` — new project, **net8.0** (the `dotnet-mgcb` 3.8.6.1 tool runs on .NET 8; only the 8 and 10 runtimes are installed here, and an extension built for net9 fails to load with "Could not load System.Runtime 9.0.0.0"). Output goes to the fixed path `bin/pipeline/` (referenced by the `.mgcb` files); `Boku.csproj` references it with `ReferenceOutputAssembly=false` so it builds first. Sources are the originals from `BokuContentProcessors`, `AnimContentProc`, `TileProcessor` (MIT headers kept), with: processors/writers made `public`, `using ...Storage` removed (`// PORT:`), `UIMeshData.cs` linked from `Boku/TileProcessor`. Namespaces unchanged, so the runtime reader strings (`Boku.Animatics.AnimationReader, Boku` etc.) still resolve.
+- `tools/Generate-Mgcb.ps1` — generator (see D8). `Boku/Content/{Content.mgcb,RawContent.props,FallbackModels.props}`, `Boku/ContentHiDef/ContentHiDef.mgcb`, `Boku/Content/Fonts/LineNumbers.spritefont` are its output; do not edit by hand. Global mgcb properties: `/profile:HiDef`, `/platform:DesktopGL`. `Audio\Kodu.xap` is skipped (R2).
+- `Boku/Boku.csproj` — `KoduSourceContent`, `KoduReferenceContent`, `KoduRequiredFonts` properties, imports the two `.props`, target `StageRequiredFonts`. The two `.mgcb` files are picked up by the MonoGame builder task automatically; output lands in `Content\` and `ContentHiDef\` next to the exe, as the game expects (`BokuGame.Load` swaps `Content` for `ContentHiDef` for effects).
+- `Boku/Content/Shaders/*`, `Boku/ContentHiDef/Shaders/*` — copies of the original shaders with the `// PORT:` edits listed under R1.
+- `tools/ContentCheck/` — smoke test / model checker (hidden window, real GL device). Part of the solution.
+- Environment quirk: in this Git Bash, `sed`/heredocs can drop backslashes (`'\\'` arrives as `'\'`). Use the Edit tool for any file that contains them. `dotnet mgcb` must run from `Boku/` (tool manifest in `Boku/.config`), with `MSYS2_ARG_CONV_EXCL='*'` in Git Bash.
+
 ## 6. Open issues
-- **Startup hangs without content.** `LocalizationResourceManager.Locales` waits 5 s, then `GetLocalesFromFile()` finds no `Content\Xml\Localizable\Locales.xml`, and its own `foreach (… in Locales)` re-enters the getter. That is an artifact of the missing content, not a port bug. Re-check after Phase 3.
+- **Unused shader parameters are dropped (blocks rendering).** See R10, "Found in Phase 3". First thing to fix for a running game.
+- **`NoiseParticle2D` has no noise displacement** (vertex texture fetch stubbed, R1 item 3).
+- **`AnimatedModelProcessor` is untested** and the FBX 6.x fallback (R4) means no model is rebuilt from source except `SoccerBall`. A model added later in FBX 7.x would exercise it; expect first-run fixes (Assimp bone naming, animation layout).
+- **Texture compression:** the 266 `DxtCompressed` textures were built with MonoGame's DXT encoder; DXT/mipmap/POT rules checked (`BokuGame.Load` conditions), but visual differences against the XNA output are not checked.
+- **Case-sensitivity:** content names mix cases (`sound bank.xsb` vs `Sound Bank.xsb`, `.WAV`, `.Dds`/`.dds`). Fine on Windows, a Linux-phase item.
+- **Language is empty in the log** (`Language: `) after localization init; check once the UI renders (Phase 6).
+- ~~Startup hangs without content~~ — fixed by Phase 3 (`Locales.xml` is now copied). Localization init still spends 5 s in `UpdateResources default` at every start (seen in `Log.txt`); not investigated, probably the original's wait for the community-server update that never answers (R11).
 - **File open/save dialogs** (level export from the Load Level menu, import from the main menu) return null until the Windows comdlg32 implementation is written (Phase 5).
 - **Printing** disabled (see §5).
 - **Touch** disabled (stubs). Replace with `TouchPanel` in Phase 5.

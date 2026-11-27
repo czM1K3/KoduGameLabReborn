@@ -11,18 +11,23 @@ Port of Kodu Game Lab (XNA 4.0) to MonoGame 3.8.6.1 / .NET 9.
 ## Build
 ```
 dotnet build KoduGameLabReborn.slnx            # whole solution
-dotnet build Boku/Boku.csproj                  # game only (also builds content via MonoGame.Content.Builder.Task)
+dotnet build Boku/Boku.csproj                  # game only; also builds the pipeline extension and all content (~50 s clean)
 dotnet tool restore                            # inside Boku/ if mgcb is missing
-dotnet mgcb /@:Content/Content.mgcb            # inside Boku/, content only
+dotnet mgcb /@:Content/Content.mgcb            # inside Boku/, content only (add /platform:DesktopGL /outputDir:... to run by hand)
+powershell -File tools/Generate-Mgcb.ps1       # regenerate the .mgcb/.props files after changing mapping rules
+dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.0   # load every built asset
 ```
 Git Bash mangles `/@:` arguments: run mgcb from PowerShell, or set `MSYS2_ARG_CONV_EXCL='*'`.
+Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on files that contain them.
+`dotnet-mgcb` runs on .NET 8, so `Boku.ContentPipeline` targets net8.0 (the game is net9.0 with `RollForward=Major`).
 
 ## Layout
 - `Boku/` — the game (copied from `KoduOriginal/main/Boku`, same folder structure)
 - `Boku/Platform/{Common,Windows}` — all OS-specific code behind interfaces
-- `Boku/Content/` — `Content.mgcb` + assets
+- `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources stay in `KoduOriginal` (not copied, PORTING_NOTES D8)
 - `BokuShared/` — shared lib (from the original)
 - `Boku.ContentPipeline/` — mgcb extension (ported custom processors)
+- `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test and model checker)
 
 ## Conventions
 - Keep the gameplay logic as it is. Only change what the port needs.
@@ -31,3 +36,4 @@ Git Bash mangles `/@:` arguments: run mgcb from PowerShell, or set `MSYS2_ARG_CO
 - Fix build errors in batches by category.
 - Commit small logical steps (`Port: <what>`). Never commit bin/obj.
 - Don't add new Windows-only dependencies outside `Platform/Windows`.
+- Generated files (`*.mgcb`, `*.props` in `Boku/Content*`) change only through `tools/Generate-Mgcb.ps1`.
