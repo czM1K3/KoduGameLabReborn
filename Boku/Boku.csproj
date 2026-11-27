@@ -1,33 +1,40 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <PropertyGroup>
-        <OutputType>WinExe</OutputType>
-        <TargetFramework>net9.0</TargetFramework>
-        <RollForward>Major</RollForward>
-        <PublishReadyToRun>false</PublishReadyToRun>
-        <TieredCompilation>false</TieredCompilation>
-        <MonoGamePlatform>DesktopVK</MonoGamePlatform>
-    </PropertyGroup>
-    <PropertyGroup>
-        <ApplicationManifest>app.manifest</ApplicationManifest>
-        <ApplicationIcon>Icon.ico</ApplicationIcon>
-    </PropertyGroup>
-    <ItemGroup>
-        <None Remove="Icon.ico"/>
-        <None Remove="Icon.bmp"/>
-    </ItemGroup>
-    <ItemGroup>
-        <EmbeddedResource Include="Icon.ico">
-            <LogicalName>Icon.ico</LogicalName>
-        </EmbeddedResource>
-        <EmbeddedResource Include="Icon.bmp">
-            <LogicalName>Icon.bmp</LogicalName>
-        </EmbeddedResource>
-    </ItemGroup>
-    <ItemGroup>
-        <PackageReference Include="MonoGame.Framework.Native" Version="3.8.6.1"/>
-        <PackageReference Include="MonoGame.Runtime.Windows.Vulkan" Version="3.8.6.1"/>
-        <PackageReference Include="MonoGame.Runtime.Mac.Vulkan" Version="3.8.6.1"/>
-        <PackageReference Include="MonoGame.Runtime.Linux.Vulkan" Version="3.8.6.1"/>
-        <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.6.1"/>
-    </ItemGroup>
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>Boku</RootNamespace>
+    <AssemblyName>Boku</AssemblyName>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+    <!-- PORT: D1 - DesktopGL first -->
+    <MonoGamePlatform>DesktopGL</MonoGamePlatform>
+    <DefineConstants>$(DefineConstants);WINDOWS;CLIENT</DefineConstants>
+    <!-- PORT: keep the original AssemblyInfo.cs -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Icon.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);CS0618;CS0168;CS0219;CS0649;CS0169;CS0414;CS0108;CS0114;CS0162;CS0067;CS1717;SYSLIB0011;SYSLIB0012;CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Icon.ico" />
+    <None Remove="Icon.bmp" />
+    <EmbeddedResource Include="Icon.ico"><LogicalName>Icon.ico</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Icon.bmp"><LogicalName>Icon.bmp</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.6.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.0" />
+    <PackageReference Include="System.Drawing.Common" Version="9.0.0" />
+    <PackageReference Include="System.IO.Packaging" Version="9.0.0" />
+    <PackageReference Include="System.Management" Version="9.0.0" />
+    <ProjectReference Include="..\BokuShared\BokuShared.csproj" />
+  </ItemGroup>
 </Project>
+
+
