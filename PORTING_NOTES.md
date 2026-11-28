@@ -13,7 +13,7 @@ The shared memory between sessions. **Read this first every session; update it b
 **Phase:** 5 (platform code) is done, see the Phase 5 list in §4. Phase 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
 **Phase 6 (running game) in progress.** The game now runs end to end with the mouse: sign-in dialog → main menu (3D Kodu) → New World → editor (blank world and the sample worlds) → Play mode and back. Terrain, sky, water, roads, skinned and wind-animated models, particles (smoke), blob shadows, the 2D UI and GDI+ text render correctly as far as can be judged from screenshots (no reference screenshots of the original here). The rendering fixes are in R10 "Phase 6 outcome": four MonoGame GL effect bugs worked around at build time by `KoduEffectProcessor`/`MgfxPatcher`, plus one vertex format bug at load time (`ModelFixups`).
 Keyboard/text input, mouse wheel, the programming UI, save/load and `.Kodu2` export/import now work too (Phase 6 checklist in §4).
-**Next in Phase 6:** audio heard by a person; write and run a small program (e.g. WHEN keyboard arrows DO move) in Play mode; the wider visual pass (all built-in worlds, actors, special effects); old `.Kodu` import from inside the game. Test with `tools/Drive-Game.ps1`.
+**Next in Phase 6:** the graphical glitches the user has seen (to be described); write and run a small program (e.g. WHEN keyboard arrows DO move) in Play mode; the wider visual pass (all built-in worlds, actors, special effects); old `.Kodu` import from inside the game. Test with `tools/Drive-Game.ps1`.
 Phase 5 result: file dialogs, machine identity, touch and the x64 CAB import are done and tested where this machine allows; the GDI+ text rasterizer interface was deliberately deferred to Phase 7 (D3, R3). Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`), see R2.
 
 ---
@@ -203,7 +203,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 ### Phase 4 — Audio
 - [x] Load the prebuilt XACT banks with the MonoGame runtime; log missing cues (`tools/AudioCheck`: 366/366 cues)
 - [x] Fallback SoundEffect backend: **not needed** (R2 outcome)
-- [ ] Still to check in the running game (Phase 6): audible output, 3D attenuation (RPC curves), music/ambience loops, `Cue.IsPlaying` handling in `Foley.cs`/`AudioCue.cs`, load time and memory of the in-memory streaming bank
+- [x] Heard in the running game (Phase 6, 2026-11-28): the user reports the audio sounds good. Not individually verified: 3D attenuation curves, `Cue.IsPlaying` edge cases, load time and memory of the in-memory streaming bank
 
 ### Phase 5 — Platform code (done)
 - [x] Text rendering (R3): **deferred**, GDI+ kept without an interface (R3 outcome). Keyboard/text input (R6): `WinKeyboard` bridge from Phase 2; the unused `FindWindow` P/Invoke and the `PerfTimer` QueryPerformanceCounter P/Invokes are gone (Stopwatch). Clipboard: Win32 (Phase 2)
@@ -216,7 +216,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - [x] Rendering fixes (R10 Phase 6 outcome): effect parameters, defaults, matrix sizes, GLSL registers, attribute locations, blend weights
 - [x] Input: text entry (sign-in, save dialog description), Tab/Enter/Backspace/arrows/Esc/Home, mouse wheel zoom (fixed), right-click context menu. Gamepad and IME/dead keys not tried (no hardware / not testable here)
 - [x] Programming UI: Program from the context menu, WHEN/DO pie menus, adding a tile, Esc back to the editor. Running a written program not tried yet
-- [ ] Audio heard in the game (R2, Phase 4 leftovers) — needs a person listening
+- [x] Audio heard in the game: confirmed by the user ("sounds good"), 2026-11-28
 - [x] Save/load: Save my world (thumbnails from the render target are correct, not flipped), Load World browser, load into editor, Export `.Kodu2` through the comdlg32 save dialog (dialog opens in front of the game window), Import from desktop through the open dialog. Same package layout as the original (`Level/ Stuff/ Thumbnail/ Terrain/` + `[Content_Types].xml`); no original-built `.Kodu2` here to compare byte for byte. Old `.Kodu` (CAB) import from inside the game not tried
 - [ ] Wider visual pass: all built-in worlds, every actor type, water/glass/ghost/distort effects, post effects (bloom, DOF), the HiDef-only `NoiseParticle2D` (R1 item 3)
 
@@ -290,7 +290,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - **Case-sensitivity:** content names mix cases (`sound bank.xsb` vs `Sound Bank.xsb`, `.WAV`, `.Dds`/`.dds`). Fine on Windows, a Linux-phase item.
 - ~~Language is empty in the log~~ — only on the very first run (no options file yet); later runs log `Language: en` and the UI text is English.
 - ~~Startup hangs without content~~ — fixed by Phase 3 (`Locales.xml` is now copied). Localization init still spends 5 s in `UpdateResources default` at every start (seen in `Log.txt`); not investigated, probably the original's wait for the community-server update that never answers (R11).
-- **Audio in the game is unverified** (Phase 6): the banks load in the game (`Log.txt`: "Audio: banks loaded, sound bank OK"), but nobody has listened yet; the automated runs can't hear. Pitch glide lost on two UI cues (R2). The streaming bank costs about 107 MB RAM. Bank file names now use the on-disk casing (`In Memory Wave Bank.xwb`, `Sound Bank.xsb`), which helps the Linux phase.
+- **Audio** works in the game (confirmed by the user, Phase 6). Pitch glide lost on two UI cues (R2). The streaming bank costs about 107 MB RAM. Bank file names now use the on-disk casing (`In Memory Wave Bank.xwb`, `Sound Bank.xsb`), which helps the Linux phase.
 - **File open/save dialogs** (level export, import) work since Phase 5 but were not tried from inside the running game. The export dialog's default folder is the original's nonexistent `c:/My Documents/Kodu`, which comdlg32 ignores. The owner window is `GetActiveWindow()`; with a borderless full screen window the dialog may open behind it (check in Phase 6).
 - **Printing** disabled (see §5).
 - **Touch** reads `TouchPanel` since Phase 5 but was never tried with a touch screen. SDL also turns touches into mouse events, so a touch may act as a touch and a click at once (check in Phase 6). The `TitleScreenMode` notice for fewer than 5 touch points depends on `TouchPanel.GetCapabilities().MaximumTouchCount`.
