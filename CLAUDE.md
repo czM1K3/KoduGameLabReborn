@@ -27,7 +27,7 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 - `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources stay in `KoduOriginal` (not copied, PORTING_NOTES D8)
 - `BokuShared/` — shared lib (from the original)
 - `Boku.ContentPipeline/` — mgcb extension (ported custom processors)
-- `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test and model checker), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame)
+- `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test and model checker), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame), `CabCheck/` (extracts a CAB with the ported Cab wrapper)
 
 ## Conventions
 - Keep the gameplay logic as it is. Only change what the port needs.

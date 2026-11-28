@@ -10,9 +10,9 @@ The shared memory between sessions. **Read this first every session; update it b
 
 ## Current status
 
-**Phase:** 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
-**Next: Phase 5 (platform code).** Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`). Two fixes were needed (patched `.xsb`, streaming bank loaded into memory), see R2. Not heard in the game yet, because the exe still stops before `LoadContent` finishes (next paragraph).
-**Where the exe stops now:** localization and window/device creation work; `BokuGame.LoadContent` then asserts in `EffectCache.LoadParameters` ("Parameter 'WorldMatrix' not found in shader", `Billboard.fx`). Cause and plan are in §6 (first open issue). This belongs to Phase 6 (R10), but it is the first thing to fix once Phase 4/5 are out of the way, because nothing renders before it.
+**Phase:** 5 (platform code) is done, see the Phase 5 list in §4. Phase 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
+**Next: Phase 6 (running game), starting with the unused-shader-parameter fix (§6, first issue).** Phase 5 result: file dialogs, machine identity, touch and the x64 CAB import are done and tested where this machine allows; the GDI+ text rasterizer interface was deliberately deferred to Phase 7 (D3, R3). Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`). Two fixes were needed (patched `.xsb`, streaming bank loaded into memory), see R2. Not heard in the game yet, because the exe still stops before `LoadContent` finishes (next paragraph).
+**Where the exe stops now:** localization and window/device creation work; `BokuGame.LoadContent` then asserts in `EffectCache.LoadParameters` ("Parameter 'WorldMatrix' not found in shader", `Billboard.fx`). Cause and plan are in §6 (first open issue). This belongs to Phase 6 (R10) and is the first thing to fix now that Phases 4 and 5 are out of the way, because nothing renders before it.
 
 ---
 
@@ -107,7 +107,9 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 *Original proposal:* **keep XACT.** Copy the prebuilt `.xgs/.xsb/.xwb` as raw files and keep `Audio.cs`/`AudioCue.cs` almost unchanged. Fallback if MonoGame's XACT parser chokes on these banks: an `IAudioBackend` that maps cue names to `SoundEffect` instances made from the 602 source `.wav` files (cue→wave table taken from `Kodu.xap`), with categories as volume groups and distance attenuation done in code. Test early in Phase 4.
 
 **R3 — System font text (SysFont/TextBlob).** `Common/SysFont*.cs` renders UI text with GDI+ (`System.Drawing.Graphics.DrawString` into a `Bitmap`, then copied into a `Texture2D`). This covers localization, including CJK. `System.Drawing.Common` is Windows-only on .NET 6+.
-*Proposal:* an `ISystemFontRasterizer` interface. **Windows:** a GDI+ implementation in `Platform/Windows` (`System.Drawing.Common`), which keeps the look identical. **Linux/macOS later:** SkiaSharp or FontStashSharp. SpriteFont-based text is unaffected.
+*Phase 5 outcome (R3):* **no interface yet, GDI+ stays as it is** (`System.Drawing.Common` 9.0 supports Windows only, which is the only target for now). `SysFont`, `SystemFont`, `TextBlob` and `Ui2d/Shared.cs` use `System.Drawing` types in their public surface (`FontStyle`, `Font`, `RectangleF`, `Graphics`), so an interface with one implementation would only add a layer. It becomes worth doing together with the second backend in Phase 7 (own `FontStyle`/metrics types, Skia or FontStashSharp). Not yet seen running (blocked by the §6 shader issue).
+
+*Original proposal:* an `ISystemFontRasterizer` interface. **Windows:** a GDI+ implementation in `Platform/Windows` (`System.Drawing.Common`), which keeps the look identical. **Linux/macOS later:** SkiaSharp or FontStashSharp. SpriteFont-based text is unaffected.
 
 **R4 — Custom model processors and FBX.** 77 animated + 25 UI models go through custom `ModelProcessor` subclasses written against the XNA 4.0 pipeline and the Autodesk FBX importer from 2010. MonoGame imports FBX through Assimp: bone names, node hierarchy, scale/axis and animation key layout can come out differently.
 *Proposal:* port the processors to a `Boku.ContentPipeline` net9 extension that references `MonoGame.Framework.Content.Pipeline`. Diff the vertex/bone counts against the reference `.xnb` in `KoduOriginalCompiled` with a small dump tool. **Fallback:** load the XNA-built `.xnb` models from `KoduOriginalCompiled`. MonoGame reads XNB v5 (with LZX), and the custom readers are in Boku. This only works for models whose materials don't embed compiled D3D9 effects; Kodu replaces effects at runtime, to be confirmed.
@@ -120,11 +122,15 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 
 **R7 — Level packages.** `.Kodu2` = zip via DotNetZip (`Ionic.Zip.Reduced`) → `System.IO.Compression.ZipArchive` (UTF-8 entry names, Deflate); packages must round-trip with the original. Legacy `.Kodu` = CAB via `cabinet.dll` → `Platform/Windows/CabPackage` (FDI decompress only is enough for import; export of the old format can be dropped). Non-Windows: refuse old `.Kodu` with a message.
 
+*Phase 5 outcome (R7):* the ported `Cab` wrapper was written for x86 and **did not work on x64**: `FDINOTIFICATION.hf` and every FDI file handle (`FdiOpen/Read/Write/Close/Seek`, the `FdiNotify` return value) are `INT_PTR` in `fdi.h` but were `int`. Fixed in `Cabinet.cs`/`Decompressor.cs` (the handle is still an index into the stream list, converted at the callback boundary). Verified with `tools/CabCheck` against a cabinet made by `makecab` (`Level\` and `Stuff\` folders, extracted files byte-identical, 64-bit process). The FCI side (`Compressor`, old-format export) was **not** touched and is still x86-only; it is only used inside `#if WRITE_CAB_FILES`, which is not defined, so export of the old `.Kodu` format stays off. `.Kodu2` import/export already goes through `ZipArchive`/`ZipPackage` (Phase 2).
+
 **R8 — SpriteFonts need installed fonts.** Calibri and Segoe UI come with Windows; `RequiredFonts/` (Berlin Sans, Creative Block BB, LilyUPC, Segoe UI Light) must be installed on the build machine, or the `.spritefont` files must point to the TTF files by path. *Proposal:* copy the TTFs into `Content/Fonts/` and reference them by file name; check the font licenses before committing (Microsoft fonts can't be redistributed → for Linux, use the XNA-built SpriteFont `.xnb` or a replacement font later).
 
 *Phase 3 outcome (R8):* all 14 built SpriteFonts use Arial, Calibri, Consolas, Segoe UI (stock Windows, found in `C:\Windows\Fonts`) except `LineNumbers` (Berlin Sans FB Demi). MonoGame wants `<FontName>.ttf` next to the spritefont, so the generator writes a copy of `LineNumbers.spritefont` with `FontName=BRLNSDB` and `Boku.csproj` stages `RequiredFonts\BRLNSDB.TTF` beside it at build time (`StageRequiredFonts`; the TTF is git-ignored for licence reasons). Fonts are baked into the `.xnb`, so a machine without them can still run the game. Linux/macOS builds still need the Windows fonts or replacements.
 
 **R9 — Storage/paths/identity.** `Storage4` already uses plain files (`Documents\SavedGames\Boku\Player1`), so keep that path on Windows for **compatibility with existing user worlds**. Use `XDG_DATA_HOME`/`~/Library/Application Support` later. XNA `Storage.cs` (StorageContainer/Guide) is only the Xbox path → stub. `SiteID` uses the WMI MAC address + Registry MachineGuid → `IMachineIdentity` (Windows impl; elsewhere a random GUID saved in the user folder). Backslash paths and case sensitivity → normalize in `Storage4` (Linux phase).
+
+*Phase 5 outcome (R9):* `IMachineIdentity` (`Platform/Common/IMachineIdentity.cs`): the Windows implementation reads the Registry `MachineGuid`, then falls back to the WMI MAC address (`Platform/Windows/WindowsMachineIdentity.cs`); other platforms get `FileMachineIdentity` (random GUID in `<UserLocation>\MachineId.txt`). **Bug found on the way:** `Storage4.Init` hashed the id with `string.GetHashCode()`, which is randomized per process on .NET Core and later. The id is part of file names (`OptionsData<id>.Xml`, `AutoSave<id>\`), so every start would have created new options and AutoSave stacks. `Storage4.LegacyStringHash` now reimplements the .NET Framework 4 x86 hash, which should also keep the ids of existing installs (not verified against a real install, there are no reference values here). The old WMI fallback is simplified: it hashes the MAC string once instead of twice.
 
 **R10 — Graphics API differences (XNA 4 → MonoGame).** About 660 `SetData`/`GetData`/RenderTarget/DeviceReset call sites. Known trouble spots: `RenderTargetUsage.PreserveContents`, `GetData` on render targets, `DeviceLost/DeviceReset` events (seldom fire in MonoGame), effect parameter semantics/annotations, half-pixel offsets (D3D9 vs GL), `SurfaceFormat` support, Reach/HiDef detection → always HiDef, so `ContentHiDef` shaders get used. Background-thread texture creation (`LocalLevelBrowser` thumbnails) must go to the main thread on GL/Vulkan.
 
@@ -144,7 +150,7 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 |---|---|---|
 | D1 | Graphics backend: **DesktopGL first** (switch the csproj to `MonoGame.Framework.DesktopGL` 3.8.6.1 and the mgcb platform to `DesktopGL`). Vulkan may come later as its own shader-rewrite phase | **Decided by the user, 2026-11-27** |
 | D2 | Audio: keep XACT using prebuilt banks; SoundEffect fallback only if needed | Proposed |
-| D3 | System text: interface + GDI+ on Windows now; Skia/FontStash later | Proposed |
+| D3 | System text: GDI+ (`System.Drawing.Common`) as is on Windows; the rasterizer interface and Skia/FontStash come together in Phase 7, when a second backend makes the interface worth it | Revised in Phase 5 |
 | D4 | Content: build from source with mgcb + ported processors; XNA `.xnb` from the reference build only as a fallback for broken models | **Applied in Phase 3 for 102 of 103 models** (FBX 6.x can't be imported, see R4). Everything else is built from source |
 | D8 | Content sources are **not copied into the repo** (about 1.3 GB). `Content.mgcb` / `ContentHiDef.mgcb` and the `*.props` files are generated by `tools/Generate-Mgcb.ps1` and point at `..\..\KoduOriginal\main\...` by relative path. Exceptions kept in the repo because they get `// PORT:` edits: the shaders (`Boku/Content/Shaders`, `Boku/ContentHiDef/Shaders`) and the generated `Fonts/LineNumbers.spritefont` | Decided in Phase 3 (revert if you'd rather commit the assets, e.g. with Git LFS) |
 | D9 | Terrain shaders always take the fixed SM3 path (no VS/PS permutation arrays) | Decided in Phase 3, see R1 |
@@ -187,11 +193,11 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 - [x] Fallback SoundEffect backend: **not needed** (R2 outcome)
 - [ ] Still to check in the running game (Phase 6): audible output, 3D attenuation (RPC curves), music/ambience loops, `Cue.IsPlaying` handling in `Foley.cs`/`AudioCue.cs`, load time and memory of the in-memory streaming bank
 
-### Phase 5 — Platform code
-- [ ] Text rendering (R3), keyboard/text input (R6), clipboard (Windows: Win32; later SDL)
-- [ ] Message boxes, crash report, machine identity, user paths (R9)
-- [ ] Level packages: ZipArchive + Windows CAB import (R7)
-- [ ] Touch → TouchPanel
+### Phase 5 — Platform code (done)
+- [x] Text rendering (R3): **deferred**, GDI+ kept without an interface (R3 outcome). Keyboard/text input (R6): `WinKeyboard` bridge from Phase 2; the unused `FindWindow` P/Invoke and the `PerfTimer` QueryPerformanceCounter P/Invokes are gone (Stopwatch). Clipboard: Win32 (Phase 2)
+- [x] Message boxes and crash report (Phase 2), machine identity (`IMachineIdentity`, R9 outcome), user paths (unchanged `Documents\SavedGames\Boku\Player1`)
+- [x] Level packages: `ZipArchive` import (Phase 2), Windows CAB import fixed for x64 and tested (R7 outcome), file open/save dialogs through comdlg32 (`Platform/Windows/WindowsFileDialogs.cs`; the open and save dialogs were shown and closed by a test program)
+- [x] Touch → `TouchPanel` (`WM_TouchHook.Poll()` called from `Input.Update`). **Not tried with touch hardware**
 
 ### Phase 6 — Running game
 - [ ] Main menu → load level → edit → play
@@ -224,7 +230,11 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 - `Platform/Windows/WindowsPlatform.cs` — Win32 `MessageBoxW`, clipboard, `GetSystemMetrics(SM_SWAPBUTTON)`. **File dialogs are stubs returning null.**
 - `Platform/Windows/Cab/*` — the `Cab` project copied as-is (namespace `Cab`, P/Invoke `cabinet.dll`) for legacy `.Kodu` import.
 - `Common/WinKeyboard.cs` — rewritten as a bridge to `Window.TextInput` (R6). Dead-key/IME handling now comes from SDL.
-- `Compat/TouchHookStubs.cs` — empty `TouchHook` namespace types, so `UnityTouchEmulation` compiles. No events ever fire, so touch is reported unavailable.
+- `Compat/TouchHookStubs.cs` — `TouchHook` namespace types kept for `UnityTouchEmulation`; `WM_TouchHook` now polls `TouchPanel.GetState()` (Pressed/Moved/Released → TouchDown/Move/Up, a missing Down is synthesized) and reports `TouchPanel.GetCapabilities()` as availability. `Common/UnityTouchEmulation.cs`: `Input.Update` calls `Poll()`, `ScreenToClient` returns the position as is (TouchPanel already gives client coordinates; the original subtracted the window position plus tuned frame margins 28/50) and the `+18,+18` hack that compensated for those margins is commented out.
+- `Platform/Common/IMachineIdentity.cs`, `Platform/Windows/WindowsMachineIdentity.cs`, `Common/Storage4.cs` (`Init`, new `LegacyStringHash`, `GetHashedMACAddress` removed) — see R9 outcome.
+- `Platform/Windows/WindowsFileDialogs.cs` — comdlg32 pickers behind `IPlatformDialogs` (WinForms filter string converted, multi-select parsed, owner is `GetActiveWindow()`, failures logged with `CommDlgExtendedError`).
+- `Platform/Windows/Cab/Cabinet.cs`, `Decompressor.cs` — FDI handles are `IntPtr` (R7 outcome). `tools/CabCheck/` (`CabCheck <file.cab> <folder>`, in the solution) links the Cab sources and extracts a cabinet.
+- `Common/PerfTimer.cs` (Stopwatch instead of Kernel32), `Common/KeyboardInput.cs` (unused `FindWindow` removed).
 - `Compat/XnaStubs.cs` — empty `Storage` namespace and the `NetworkSessionEndReason` enum. `Compat/GlobalUsings.cs` — `global using KeyboardInput = Boku.Common.KeyboardInput;` (MonoGame 3.8.6 has its own `Input.KeyboardInput`).
 
 **Audio (Phase 4)**
@@ -259,9 +269,11 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 - **Language is empty in the log** (`Language: `) after localization init; check once the UI renders (Phase 6).
 - ~~Startup hangs without content~~ — fixed by Phase 3 (`Locales.xml` is now copied). Localization init still spends 5 s in `UpdateResources default` at every start (seen in `Log.txt`); not investigated, probably the original's wait for the community-server update that never answers (R11).
 - **Audio in the game is unverified** (Phase 6): nothing could be heard yet because the exe stops before `LoadContent` ends. Pitch glide lost on two UI cues (R2). The streaming bank costs about 107 MB RAM. Bank file names now use the on-disk casing (`In Memory Wave Bank.xwb`, `Sound Bank.xsb`), which helps the Linux phase.
-- **File open/save dialogs** (level export from the Load Level menu, import from the main menu) return null until the Windows comdlg32 implementation is written (Phase 5).
+- **File open/save dialogs** (level export, import) work since Phase 5 but were not tried from inside the running game. The export dialog's default folder is the original's nonexistent `c:/My Documents/Kodu`, which comdlg32 ignores. The owner window is `GetActiveWindow()`; with a borderless full screen window the dialog may open behind it (check in Phase 6).
 - **Printing** disabled (see §5).
-- **Touch** disabled (stubs). Replace with `TouchPanel` in Phase 5.
+- **Touch** reads `TouchPanel` since Phase 5 but was never tried with a touch screen. SDL also turns touches into mouse events, so a touch may act as a touch and a click at once (check in Phase 6). The `TitleScreenMode` notice for fewer than 5 touch points depends on `TouchPanel.GetCapabilities().MaximumTouchCount`.
+- **FCI / old `.Kodu` export** is x86-only and unused (`WRITE_CAB_FILES` is not defined).
+- **System text** (`SysFont`, GDI+) has not run yet in the port and is Windows-only (R3 outcome).
 - **Mouse wheel:** the old `WinKeyboard` WndProc fed `MouseInput.ExternalScrollValue`; nothing feeds it now. Check `MouseInput` against `Mouse.GetState().ScrollWheelValue` in Phase 6.
 - **Content path layout:** the game loads `Content\Textures\Loading` etc. with a `""` root, so the mgcb output must land in `Content/…` next to the exe. Decide the `outputDir` in Phase 3.
 - **CA2022 warnings (14):** the original code calls `Stream.Read(buf, 0, n)` and assumes a full read (`XmlDataHelper`, `StorageGraphics`, `LocalLevelBrowser`, …). Fine for local files in practice, but fix when touching those paths.
