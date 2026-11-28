@@ -17,6 +17,7 @@ namespace Boku.Platform.Windows
         {
             PlatformServices.Dialogs = new WindowsDialogs();
             PlatformServices.Clipboard = new WindowsClipboard();
+            PlatformServices.MachineIdentity = new WindowsMachineIdentity();
         }
     }
 
@@ -37,9 +38,16 @@ namespace Boku.Platform.Windows
             MessageBox(IntPtr.Zero, text, caption, type);
         }
 
-        // PORT: TODO Phase 5 - comdlg32 GetOpenFileName / GetSaveFileName.
-        public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory) { return null; }
-        public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName) { return null; }
+        // PORT (Phase 5): comdlg32 pickers, see WindowsFileDialogs.
+        public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory)
+        {
+            return WindowsFileDialogs.Open(title, filter, initialDirectory);
+        }
+
+        public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName)
+        {
+            return WindowsFileDialogs.Save(title, filter, initialDirectory, defaultFileName);
+        }
     }
 
     class WindowsClipboard : IPlatformClipboard
