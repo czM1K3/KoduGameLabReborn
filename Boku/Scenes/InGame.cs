@@ -2235,6 +2235,22 @@ namespace Boku
 
             // See if we have a depth buffer before trying to clear it.
             RenderTargetBinding[] bindings = device.GetRenderTargets();
+
+            // PORT: with several render targets bound, MonoGame 3.8.6 GL limits glDrawBuffers to the
+            // outputs of the last shader drawn into that framebuffer, and Clear does not reset it, so
+            // only the first target was cleared (the distortion offsets accumulated into a trail
+            // behind moving objects with post effects on). Clear each target on its own, then rebind.
+            if (bindings != null && bindings.Length > 1)
+            {
+                foreach (RenderTargetBinding binding in bindings)
+                {
+                    device.SetRenderTarget(binding.RenderTarget as RenderTarget2D);
+                    Clear(color);
+                }
+                device.SetRenderTargets(bindings);
+                return;
+            }
+
             if (bindings != null && bindings.Length > 0)
             {
                 RenderTarget2D rt = bindings[0].RenderTarget as RenderTarget2D;
