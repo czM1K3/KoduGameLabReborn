@@ -31,6 +31,21 @@ static class Program
         engine.Update();
 
         if (startup != null) Try(startup, "Boku Enter", true);
+        if (args.Length > 2 && args[1] == "rpcvolume" && sb != null)
+        {
+            // AudioCheck <dir> rpcvolume <cue>: the volume factor MonoGame's RPC curves give at Volume = 0, 0.5, 1
+            // (Cue.UpdateRpcCurves, private). A cue whose "Volume" curve is ignored reports 1 for every value.
+            var c = sb.GetCue(args[2]);
+            c.Play();
+            var m = typeof(Cue).GetMethod("UpdateRpcCurves", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+            foreach (float v in new[] { 0f, 0.5f, 1f })
+            {
+                c.SetVariable("Volume", v);
+                Console.WriteLine($"{args[2]}: Volume={v} -> RPC volume factor {m.Invoke(c, null)}");
+            }
+            c.Stop(AudioStopOptions.Immediate);
+            return 0;
+        }
         if (args.Length > 1 && args[1] == "probe" && sb != null)
         {
             engine.GetCategory("Music").Stop(AudioStopOptions.Immediate); engine.GetCategory("Music").Pause(); engine.GetCategory("Music").Resume(); engine.GetCategory("Music").SetVolume(0.7f);
