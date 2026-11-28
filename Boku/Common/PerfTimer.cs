@@ -20,11 +20,18 @@ namespace Boku.Common
     /// </summary>
     public class PerfTimer
     {
-        [DllImport("Kernel32.dll")]
-        private static extern bool QueryPerformanceCounter(out long lpPerformanceCount);
+        // PORT: the Kernel32 QueryPerformanceCounter P/Invokes became Stopwatch (same counter on Windows, portable).
+        private static bool QueryPerformanceCounter(out long lpPerformanceCount)
+        {
+            lpPerformanceCount = Stopwatch.GetTimestamp();
+            return true;
+        }
 
-        [DllImport("Kernel32.dll")]
-        private static extern bool QueryPerformanceFrequency(out long lpFrequency);
+        private static bool QueryPerformanceFrequency(out long lpFrequency)
+        {
+            lpFrequency = Stopwatch.Frequency;
+            return true;
+        }
 
 #if DO_PERF_TIMING
         private bool valid = true;

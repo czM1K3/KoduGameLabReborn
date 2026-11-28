@@ -32,8 +32,7 @@ namespace Boku.Common
         public const Int32 WM_USER = 1024;
         public const Int32 WM_CSKEYBOARD = WM_USER + 192;
 
-        [System.Runtime.InteropServices.DllImport("user32.dll", EntryPoint = "FindWindow")]
-        private static extern Int32 FindWindow(string _ClassName, string _WindowName);
+        // PORT: the FindWindow P/Invoke (onscreen keyboard helper) was unused and is removed.
 
         //[System.Runtime.InteropServices.DllImport("User32.DLL")]
         //public static extern bool PostMessage(Int32 hWnd, Int32 Msg, Int32 wParam, Int32 lParam);
