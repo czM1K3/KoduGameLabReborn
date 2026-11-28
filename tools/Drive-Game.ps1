@@ -11,7 +11,9 @@
 #   key:<keys>       SendKeys syntax, for typing text (key:Hello)
 #   press:<Key>      hold a key 100 ms (Keys enum name, "Control+Z" for chords); use for
 #                    Enter/Esc/Tab/F-keys, which the game polls once per frame
+#   rawkey:<keys>    SendKeys to whatever window has focus (file dialogs), without activating the game
 #   shot:<name>      save the window as <OutDir>/<name>.png
+#   screen:<name>    save the whole primary screen
 #   kill             stop the game
 # Example (sign in, New World, blank world, screenshot):
 #   "start;wait:22;click:648,495;wait:6;click:400,306;wait:6;click:390,328;wait:15;shot:editor;kill"
@@ -92,6 +94,18 @@ foreach ($step in $Steps.Split(';')) {
             }
         }
         'wheel'  { Get-GameRect | Out-Null; [KoduDriveWin32]::mouse_event(0x0800, 0, 0, [int]$arg * 120, 0) }
+        'rawkey' { [System.Windows.Forms.SendKeys]::SendWait($arg) }   # to the focused window (e.g. a file dialog)
+        'screen' {
+            # Whole primary screen, for windows outside the game (file dialogs, message boxes).
+            $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+            $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            $g = [System.Drawing.Graphics]::FromImage($bmp)
+            $g.CopyFromScreen($b.Left, $b.Top, 0, 0, $bmp.Size)
+            $file = Join-Path $OutDir "$arg.png"
+            $bmp.Save($file)
+            $g.Dispose(); $bmp.Dispose()
+            "screen $file"
+        }
         'key'    { Get-GameRect | Out-Null; [System.Windows.Forms.SendKeys]::SendWait($arg) }
         'shot'   {
             $r = Get-GameRect

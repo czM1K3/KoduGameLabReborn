@@ -12,7 +12,8 @@ The shared memory between sessions. **Read this first every session; update it b
 
 **Phase:** 5 (platform code) is done, see the Phase 5 list in §4. Phase 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
 **Phase 6 (running game) in progress.** The game now runs end to end with the mouse: sign-in dialog → main menu (3D Kodu) → New World → editor (blank world and the sample worlds) → Play mode and back. Terrain, sky, water, roads, skinned and wind-animated models, particles (smoke), blob shadows, the 2D UI and GDI+ text render correctly as far as can be judged from screenshots (no reference screenshots of the original here). The rendering fixes are in R10 "Phase 6 outcome": four MonoGame GL effect bugs worked around at build time by `KoduEffectProcessor`/`MgfxPatcher`, plus one vertex format bug at load time (`ModelFixups`).
-**Next in Phase 6:** keyboard input and text entry (WinKeyboard bridge), programming UI (tile editor), audio actually heard in the game (Phase 4 left this open), save/load round trip of levels and `.Kodu2` packages, the file dialogs from inside the game, mouse wheel (§6). Test with `tools/Drive-Game.ps1` (clicks, keys, window screenshots).
+Keyboard/text input, mouse wheel, the programming UI, save/load and `.Kodu2` export/import now work too (Phase 6 checklist in §4).
+**Next in Phase 6:** audio heard by a person; write and run a small program (e.g. WHEN keyboard arrows DO move) in Play mode; the wider visual pass (all built-in worlds, actors, special effects); old `.Kodu` import from inside the game. Test with `tools/Drive-Game.ps1`.
 Phase 5 result: file dialogs, machine identity, touch and the x64 CAB import are done and tested where this machine allows; the GDI+ text rasterizer interface was deliberately deferred to Phase 7 (D3, R3). Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`), see R2.
 
 ---
@@ -213,9 +214,10 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 ### Phase 6 — Running game
 - [x] Main menu → new world / sample world → edit → play → edit (mouse only, `tools/Drive-Game.ps1`)
 - [x] Rendering fixes (R10 Phase 6 outcome): effect parameters, defaults, matrix sizes, GLSL registers, attribute locations, blend weights
-- [ ] Input: keyboard and text entry, mouse wheel, gamepad; programming UI (tile editor)
-- [ ] Audio heard in the game (R2, Phase 4 leftovers)
-- [ ] Save/load: round-trip original levels and `.Kodu2` packages; import/export dialogs from inside the game
+- [x] Input: text entry (sign-in, save dialog description), Tab/Enter/Backspace/arrows/Esc/Home, mouse wheel zoom (fixed), right-click context menu. Gamepad and IME/dead keys not tried (no hardware / not testable here)
+- [x] Programming UI: Program from the context menu, WHEN/DO pie menus, adding a tile, Esc back to the editor. Running a written program not tried yet
+- [ ] Audio heard in the game (R2, Phase 4 leftovers) — needs a person listening
+- [x] Save/load: Save my world (thumbnails from the render target are correct, not flipped), Load World browser, load into editor, Export `.Kodu2` through the comdlg32 save dialog (dialog opens in front of the game window), Import from desktop through the open dialog. Same package layout as the original (`Level/ Stuff/ Thumbnail/ Terrain/` + `[Content_Types].xml`); no original-built `.Kodu2` here to compare byte for byte. Old `.Kodu` (CAB) import from inside the game not tried
 - [ ] Wider visual pass: all built-in worlds, every actor type, water/glass/ghost/distort effects, post effects (bloom, DOF), the HiDef-only `NoiseParticle2D` (R1 item 3)
 
 ### Phase 7 — Cleanup
@@ -294,7 +296,9 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - **Touch** reads `TouchPanel` since Phase 5 but was never tried with a touch screen. SDL also turns touches into mouse events, so a touch may act as a touch and a click at once (check in Phase 6). The `TitleScreenMode` notice for fewer than 5 touch points depends on `TouchPanel.GetCapabilities().MaximumTouchCount`.
 - **FCI / old `.Kodu` export** is x86-only and unused (`WRITE_CAB_FILES` is not defined).
 - **System text** (`SysFont`, GDI+) has not run yet in the port and is Windows-only (R3 outcome).
-- **Mouse wheel:** the old `WinKeyboard` WndProc fed `MouseInput.ExternalScrollValue`; nothing feeds it now. Check `MouseInput` against `Mouse.GetState().ScrollWheelValue` in Phase 6.
+- ~~Mouse wheel~~ — fixed: `MouseInput.Update` adds the MonoGame wheel delta to `accumulatedScrollValue` (what the old WndProc did with WM_MOUSEWHEEL).
+- **Text input control characters:** MonoGame raises `TextInput` for Backspace/Tab/Enter/Esc as well; `WinKeyboard` now forwards only non-control characters, because those keys are handled by `KeyboardInput`'s polled `OnKey` (the sign-in dialog toggled its focus twice on Tab otherwise). If a text field ever needs `'\t'`/`'\r'` as characters, handle them through `OnKey`.
+- **Testing note:** synthesized key presses must be held across a frame and carry a scan code (SDL identifies keys by scan code), see `press:` in `tools/Drive-Game.ps1`. Sign-in with a name other than Guest needs a valid PIN (not 1234-like: "Too simple"), and "Keep me signed in" decides whether it survives a restart; both are original behaviour.
 - **Content path layout:** the game loads `Content\Textures\Loading` etc. with a `""` root, so the mgcb output must land in `Content/…` next to the exe. Decide the `outputDir` in Phase 3.
 - **CA2022 warnings (14):** the original code calls `Stream.Read(buf, 0, n)` and assumes a full read (`XmlDataHelper`, `StorageGraphics`, `LocalLevelBrowser`, …). Fine for local files in practice, but fix when touching those paths.
 - `DeviceReset`/`DeviceResetHandler`: not hooked to `GraphicsDevice.DeviceReset` yet (R10, Phase 6).
