@@ -4,4 +4,5 @@
   <Project Path="BokuShared/BokuShared.csproj" />
   <Project Path="tools/ContentCheck/ContentCheck.csproj" />
   <Project Path="tools/AudioCheck/AudioCheck.csproj" />
+  <Project Path="tools/CabCheck/CabCheck.csproj" />
 </Solution>

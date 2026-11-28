@@ -202,11 +202,11 @@ namespace Cab
             Marshal.FreeHGlobal(memory);
         }
 
-        int FdiNotify(
+        IntPtr FdiNotify(
             Cabinet.FDINOTIFICATIONTYPE fdint,
             ref Cabinet.FDINOTIFICATION pfdin)
         {
-            int result = 0;
+            IntPtr result = IntPtr.Zero;
 
             switch (fdint)
             {
@@ -229,7 +229,7 @@ namespace Cab
 
                         // Optionally
                         if (!QueryExpandFile(ref path, ref file))
-                            return 0;
+                            return IntPtr.Zero;
 
                         // Ensure filename is still just a filename without path info.
                         file = Path.GetFileName(file);
@@ -247,7 +247,7 @@ namespace Cab
 
                         string fullPathAndFilename = path + file;
 
-                        int hf = FdiOpen(
+                        IntPtr hf = FdiOpen(
                             Marshal.StringToHGlobalAnsi(fullPathAndFilename),
                             Rtl.OFLAG._O_BINARY | Rtl.OFLAG._O_CREAT | Rtl.OFLAG._O_WRONLY,
                             Rtl.PMODE._S_IREAD | Rtl.PMODE._S_IWRITE);
@@ -258,7 +258,7 @@ namespace Cab
                 case Cabinet.FDINOTIFICATIONTYPE.fdintCLOSE_FILE_INFO:
                     {
                         FdiClose(pfdin.hf);
-                        return 1;
+                        return (IntPtr)1;
                     }
 
                 case Cabinet.FDINOTIFICATIONTYPE.fdintNEXT_CABINET:
@@ -279,7 +279,7 @@ namespace Cab
             return result;
         }
 
-        int FdiOpen(
+        IntPtr FdiOpen(
             IntPtr pszFile,
             Rtl.OFLAG oflag,
             Rtl.PMODE pmode)
@@ -311,15 +311,15 @@ namespace Cab
 
             filenames[hf] = filename;
 
-            return hf;
+            return (IntPtr)hf;
         }
 
         uint FdiRead(
-            int hf,
+            IntPtr hfPtr,
             IntPtr pv,
             uint cb)
         {
-            Stream stream = streams[hf];
+            Stream stream = streams[(int)hfPtr];
 
             ResizeScratchBuffer((int)cb);
 
@@ -331,11 +331,11 @@ namespace Cab
         }
 
         uint FdiWrite(
-            int hf,
+            IntPtr hfPtr,
             IntPtr pv,
             uint cb)
         {
-            Stream stream = streams[hf];
+            Stream stream = streams[(int)hfPtr];
 
             ResizeScratchBuffer((int)cb);
 
@@ -347,24 +347,24 @@ namespace Cab
         }
 
         int FdiClose(
-            int hf)
+            IntPtr hfPtr)
         {
-            Stream stream = streams[hf];
+            Stream stream = streams[(int)hfPtr];
 
             stream.Close();
 
-            streams[hf] = null;
-            filenames[hf] = null;
+            streams[(int)hfPtr] = null;
+            filenames[(int)hfPtr] = null;
 
             return 0;
         }
 
         int FdiSeek(
-            int hf,
+            IntPtr hfPtr,
             int dist,
             int seektype)
         {
-            Stream stream = streams[hf];
+            Stream stream = streams[(int)hfPtr];
 
             SeekOrigin seekOrigin = Util.SeekOriginFromDos(seektype);
 

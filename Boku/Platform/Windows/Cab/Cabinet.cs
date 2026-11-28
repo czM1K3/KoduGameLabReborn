@@ -148,7 +148,7 @@ namespace Cab
             public IntPtr psz2;
             public IntPtr psz3;
             public IntPtr pv;
-            public int hf;
+            public IntPtr hf;   // PORT: INT_PTR (was int, wrong on x64)
             public ushort date;
             public ushort time;
             public ushort attribs;
@@ -255,35 +255,35 @@ namespace Cab
             IntPtr memory);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
-        public delegate int FdiNotifyFn(
+        public delegate IntPtr FdiNotifyFn(
             FDINOTIFICATIONTYPE fdint,
             ref FDINOTIFICATION pfdin);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
-        public delegate int FdiOpenFn(
+        public delegate IntPtr FdiOpenFn(
             IntPtr pszFile,
             Rtl.OFLAG oflag,
             Rtl.PMODE pmode);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
         public delegate uint FdiReadFn(
-            int hf,
+            IntPtr hf,
             IntPtr pv,
             uint cb);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
         public delegate uint FdiWriteFn(
-            int hf,
+            IntPtr hf,
             IntPtr pv,
             uint cb);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
         public delegate int FdiCloseFn(
-            int hf);
+            IntPtr hf);
 
         [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
         public delegate int FdiSeekFn(
-            int hf,
+            IntPtr hf,
             int dist,
             int seektype);
 
@@ -352,7 +352,7 @@ namespace Cab
         [DllImport("cabinet.dll", CallingConvention = CallingConvention.Cdecl)]
         [return: MarshalAs(UnmanagedType.Bool)]
         public static extern bool FDIIsCabinet(
-            int hf,
+            IntPtr hf,
             ref FDICABINETINFO pfdici);
 
         [DllImport("cabinet.dll", CallingConvention = CallingConvention.Cdecl)]
