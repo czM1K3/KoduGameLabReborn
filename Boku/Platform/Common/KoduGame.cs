@@ -41,6 +41,12 @@ namespace Boku.Platform
             graphics.SynchronizeWithVerticalRetrace = BokuSettings.Settings.Vsync;
             graphics.PreferMultiSampling = BokuSettings.Settings.AntiAlias;
 
+            // PORT: XNA ran on D3D9, where pixel centres sit half a pixel off GL's. Kodu's screen-space code
+            // compensates by hand ("magical half pixel offset" in ScreenSpaceQuad, HelpOverlay, ...), and its
+            // filters assume it. Without D3D9 emulation the full-screen passes were shifted by half a
+            // pixel: a black/darkened last column and row, and a grey line with post effects on.
+            graphics.PreferHalfPixelOffset = true;
+
             // PORT: the original hooked PreparingDeviceSettings (BokuGame.PreparingDeviceSettingsHandler) to
             // keep the back buffer's contents when switching render targets. Without it MonoGame uses
             // DiscardContents and clears the window to black on every SetRenderTarget(null) in mid-frame,
