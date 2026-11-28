@@ -275,6 +275,12 @@ namespace Boku
                 Boku.Platform.ModelFixups.Apply(resource as Model);
             }
 
+            // PORT: content is often loaded lazily in mid-frame. MonoGame GL binds a texture it creates on
+            // the active unit without restoring the previous binding, so its texture cache no longer
+            // matches GL and later sampler settings can land on the wrong texture (key cap labels in
+            // SpriteFont mode turned into black boxes: their font was loaded mid-batch).
+            Boku.Platform.GraphicsResync.AfterResourceCreated(BokuGame.bokuGame.GraphicsDevice);
+
             if (resource is Texture2D)
             {
                 // Protect against breakage on older video cards.

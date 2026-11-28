@@ -82,6 +82,7 @@ namespace ContentCheck
         {
             if (args.Length > 3 && args[1] == "--compare") { new CompareGame(Path.GetFullPath(args[0]), Path.GetFullPath(args[2]), args[3]).Run(); return 0; }
             if (args.Length > 2 && args[1] == "--fx") { new FxDumpGame(Path.GetFullPath(args[0]), args[2]).Run(); return 0; }
+            if (args.Length > 2 && args[1] == "--font") { new FontDumpGame(Path.GetFullPath(args[0]), args.Skip(2).ToArray()).Run(); return 0; }
             var g = new CheckGame(Path.GetFullPath(args.Length > 0 ? args[0] : "."), args.Length > 1 ? args[1] : null);
             g.Run();
             return g.Failures == 0 ? 0 : 1;
@@ -183,3 +184,50 @@ namespace ContentCheck
     }
 }
 
+
+namespace ContentCheck
+{
+    /// <summary>SpriteFont dump: texture format and alpha statistics (0 / partial / 255) per font.</summary>
+    class FontDumpGame : Game
+    {
+        readonly string root; readonly string[] assets;
+        public FontDumpGame(string root, string[] assets)
+        {
+            this.root = root; this.assets = assets;
+            new GraphicsDeviceManager(this) { GraphicsProfile = GraphicsProfile.HiDef, PreferredBackBufferWidth = 320, PreferredBackBufferHeight = 200 };
+        }
+
+        protected override void LoadContent()
+        {
+            var cm = new ContentManager(Services, root);
+            foreach (var asset in assets)
+            {
+                var font = cm.Load<SpriteFont>(asset);
+                var tex = font.Texture;
+                string stats = "";
+                if (tex.Format == SurfaceFormat.Color)
+                {
+                    var px = new Color[tex.Width * tex.Height];
+                    tex.GetData(px);
+                    int zero = px.Count(p => p.A == 0), full = px.Count(p => p.A == 255);
+                    stats = $" alpha: 0={zero} 255={full} partial={px.Length - zero - full}; rgb>alpha (not premultiplied) = {px.Count(p => p.R > p.A)}";
+                }
+                Console.WriteLine($"{asset}: {tex.Width}x{tex.Height} {tex.Format} glyphs={font.Glyphs.Length} lineSpacing={font.LineSpacing}{stats}");
+
+                // Render "enter" dark on white (as on a key cap) and white on dark, save as PNG next to the exe.
+                var rt = new RenderTarget2D(GraphicsDevice, 200, 80);
+                GraphicsDevice.SetRenderTarget(rt);
+                GraphicsDevice.Clear(Color.White);
+                var batch = new SpriteBatch(GraphicsDevice);
+                batch.Begin();
+                batch.DrawString(font, "enter tab", new Vector2(4, 4), new Color(40, 40, 40));
+                batch.End();
+                GraphicsDevice.SetRenderTarget(null);
+                string png = Path.Combine(AppContext.BaseDirectory, "font_" + asset.Replace('/', '_') + (root.Contains("Original") ? "_ref" : "") + ".png");
+                using (var s = File.Create(png)) rt.SaveAsPng(s, rt.Width, rt.Height);
+                Console.WriteLine("  -> " + png);
+            }
+            Exit();
+        }
+    }
+}
