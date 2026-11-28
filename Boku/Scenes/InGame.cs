@@ -2259,6 +2259,14 @@ namespace Boku
                     options |= ClearOptions.DepthBuffer | ClearOptions.Stencil;
                 }
             }
+            else if (device.PresentationParameters.DepthStencilFormat != DepthFormat.None)
+            {
+                // PORT: the back buffer has depth too. The original never cleared it here, but the
+                // MonoGame host used DiscardContents, whose implicit clear on SetRenderTarget(null)
+                // also reset depth. With PlatformContents (KoduGame, keeps the colour) stale depth from
+                // earlier frames made the programming pie menu fail its depth test (broken slices).
+                options |= ClearOptions.DepthBuffer | ClearOptions.Stencil;
+            }
             device.Clear(options, color, 1.0f, 0);
         }
         static public void SetRenderTarget(RenderTarget2D targ)
