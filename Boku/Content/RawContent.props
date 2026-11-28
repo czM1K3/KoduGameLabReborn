@@ -668,7 +668,7 @@
     <Content Include="$(KoduSourceContent)\Audio\Win\In Memory Wave Bank.xwb" Link="Content\Audio\In Memory Wave Bank.xwb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\In Memory Wave Bank2.xwb" Link="Content\Audio\In Memory Wave Bank2.xwb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\Kodu.xgs" Link="Content\Audio\Kodu.xgs" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Audio\Win\Sound Bank.xsb" Link="Content\Audio\Sound Bank.xsb" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(MSBuildThisFileDirectory)Audio\Sound Bank.xsb" Link="Content\Audio\Sound Bank.xsb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\Startup Sound Bank.xsb" Link="Content\Audio\Startup Sound Bank.xsb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\Startup Wave Bank.xwb" Link="Content\Audio\Startup Wave Bank.xwb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\Streaming Wave Bank.xwb" Link="Content\Audio\Streaming Wave Bank.xwb" CopyToOutputDirectory="PreserveNewest" />

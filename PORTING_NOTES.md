@@ -10,8 +10,8 @@ The shared memory between sessions. **Read this first every session; update it b
 
 ## Current status
 
-**Phase:** 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
-**Next: Phase 4 (audio).** The banks are already copied to `Content\Audio\`; `Audio.cs` still has to be tried against the MonoGame XACT runtime.
+**Phase:** 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
+**Next: Phase 5 (platform code).** Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`). Two fixes were needed (patched `.xsb`, streaming bank loaded into memory), see R2. Not heard in the game yet, because the exe still stops before `LoadContent` finishes (next paragraph).
 **Where the exe stops now:** localization and window/device creation work; `BokuGame.LoadContent` then asserts in `EffectCache.LoadParameters` ("Parameter 'WorldMatrix' not found in shader", `Billboard.fx`). Cause and plan are in §6 (first open issue). This belongs to Phase 6 (R10), but it is the first thing to fix once Phase 4/5 are out of the way, because nothing renders before it.
 
 ---
@@ -98,7 +98,13 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
   The MojoShader "TEXLD using undeclared sampler" cases from Phase 1 did not show up.
 
 **R2 — XACT audio.** 374 cues, 9 categories, 8 variables, 3 RPCs, 6 banks (Startup, In Memory ×2, Streaming ~107 MB). MonoGame 3.8.6.1 still has the XACT **runtime** (`AudioEngine`/`SoundBank`/`WaveBank`/`Cue`/`Apply3D`), but mgcb can't build `.xap`. Prebuilt PCM banks (Format Tag 0) are in `Boku/Content/Audio/Win/`. The repo also has `KoduMG.xap`, which drops the "Attenuation" RPC and zeroes some fades, so someone already found MonoGame XACT limits.
-*Proposal:* **keep XACT.** Copy the prebuilt `.xgs/.xsb/.xwb` as raw files and keep `Audio.cs`/`AudioCue.cs` almost unchanged. Fallback if MonoGame's XACT parser chokes on these banks: an `IAudioBackend` that maps cue names to `SoundEffect` instances made from the 602 source `.wav` files (cue→wave table taken from `Kodu.xap`), with categories as volume groups and distance attenuation done in code. Test early in Phase 4.
+*Phase 4 outcome (R2):* **XACT kept, no fallback backend needed.** `AudioEngine`, the 4 wave banks and both sound banks load through MonoGame 3.8.6.1 on DesktopGL, and 366/366 cues of `Sound Bank.xsb` plus `Boku Enter` play, with Apply3D, `SetVariable("Volume")` and the category calls (`Stop`/`Pause`/`Resume`/`SetVolume`) accepted (`tools/AudioCheck`). Three runtime gaps, all handled:
+1. **`Set Pitch` clip events** (type 7) make MonoGame throw `NotImplementedException("Pitch event")` and the whole bank is rejected. Kodu.xap has exactly two (slow pitch ramps on UI_Water cues, +0.3/-0.1 over 4 s). `tools/XsbPatch` walks the bank like MonoGame's parser and rewrites them as absolute 0 dB Set Volume events (same 16-byte payload, so offsets stay valid). The patched file is committed as `Boku/Content/Audio/Sound Bank.xsb` (26 KB); `Generate-Mgcb.ps1` uses it in `RawContent.props` in place of the original. **Effect lost:** those two cues no longer glide in pitch.
+2. **No XACT streaming on DesktopGL** (`WaveBank.PlatformCreateStream` throws), so every cue from the 107 MB `Streaming Wave Bank.xwb` (104 music/ambience cues) failed. `Audio.cs` now loads it as a normal in-memory bank (about 107 MB RAM, loaded in `LoadContent`).
+3. **`TitleContainer` rejects absolute paths** (and drops `..`), so `Audio.cs` uses `Content\Audio\<file>` relative to the exe.
+Also: the original swallowed every bank-load exception; `Audio.cs` now logs them with `PortLog`.
+
+*Original proposal:* **keep XACT.** Copy the prebuilt `.xgs/.xsb/.xwb` as raw files and keep `Audio.cs`/`AudioCue.cs` almost unchanged. Fallback if MonoGame's XACT parser chokes on these banks: an `IAudioBackend` that maps cue names to `SoundEffect` instances made from the 602 source `.wav` files (cue→wave table taken from `Kodu.xap`), with categories as volume groups and distance attenuation done in code. Test early in Phase 4.
 
 **R3 — System font text (SysFont/TextBlob).** `Common/SysFont*.cs` renders UI text with GDI+ (`System.Drawing.Graphics.DrawString` into a `Bitmap`, then copied into a `Texture2D`). This covers localization, including CJK. `System.Drawing.Common` is Windows-only on .NET 6+.
 *Proposal:* an `ISystemFontRasterizer` interface. **Windows:** a GDI+ implementation in `Platform/Windows` (`System.Drawing.Common`), which keeps the look identical. **Linux/macOS later:** SkiaSharp or FontStashSharp. SpriteFont-based text is unaffected.
@@ -177,8 +183,9 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - [x] Model checker + smoke test: `tools/ContentCheck` (`ContentCheck <output dir> [filter]`, or `ContentCheck <output dir> --compare <reference dir> Content/Models/X`)
 
 ### Phase 4 — Audio
-- [ ] Load the prebuilt XACT banks with the MonoGame runtime; log missing cues
-- [ ] Fallback SoundEffect backend if needed (R2)
+- [x] Load the prebuilt XACT banks with the MonoGame runtime; log missing cues (`tools/AudioCheck`: 366/366 cues)
+- [x] Fallback SoundEffect backend: **not needed** (R2 outcome)
+- [ ] Still to check in the running game (Phase 6): audible output, 3D attenuation (RPC curves), music/ambience loops, `Cue.IsPlaying` handling in `Foley.cs`/`AudioCue.cs`, load time and memory of the in-memory streaming bank
 
 ### Phase 5 — Platform code
 - [ ] Text rendering (R3), keyboard/text input (R6), clipboard (Windows: Win32; later SDL)
@@ -220,6 +227,11 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - `Compat/TouchHookStubs.cs` — empty `TouchHook` namespace types, so `UnityTouchEmulation` compiles. No events ever fire, so touch is reported unavailable.
 - `Compat/XnaStubs.cs` — empty `Storage` namespace and the `NetworkSessionEndReason` enum. `Compat/GlobalUsings.cs` — `global using KeyboardInput = Boku.Common.KeyboardInput;` (MonoGame 3.8.6 has its own `Input.KeyboardInput`).
 
+**Audio (Phase 4)**
+- `Audio/Audio.cs` — relative `Content\Audio\...` paths, streaming bank loaded in memory (R2 items 2 and 3), exceptions logged instead of swallowed, two `PortLog` lines.
+- `Boku/Content/Audio/Sound Bank.xsb` — **patched copy** of the original (R2 item 1), generated by `tools/XsbPatch`; do not replace it with the original. `Generate-Mgcb.ps1` picks it up automatically when a file of the same name exists in `Boku/Content/Audio/`.
+- `tools/XsbPatch/` (`XsbPatch <in.xsb> [out.xsb]`, only reports without an output path) and `tools/AudioCheck/` (`AudioCheck <dir with Content\Audio> [probe]`, stages the banks next to itself because of `TitleContainer`). Both are in the solution.
+
 **Other code edits**
 - `Common/LevelPackage.cs` — DotNetZip → `ZipArchive` for importing `.Kodu2` (R7). Export still uses `ZipPackage` (`System.IO.Packaging`), so exported files are the same format as before.
 - `Programming/Print.cs` — **printing disabled** (logs + message box). The original showed a `PrintDialog`; silent printing would be a behavior change.
@@ -246,6 +258,7 @@ Kodu does **not** use `Microsoft.Xna.Framework.Game`. `Program.Main` → `Applic
 - **Case-sensitivity:** content names mix cases (`sound bank.xsb` vs `Sound Bank.xsb`, `.WAV`, `.Dds`/`.dds`). Fine on Windows, a Linux-phase item.
 - **Language is empty in the log** (`Language: `) after localization init; check once the UI renders (Phase 6).
 - ~~Startup hangs without content~~ — fixed by Phase 3 (`Locales.xml` is now copied). Localization init still spends 5 s in `UpdateResources default` at every start (seen in `Log.txt`); not investigated, probably the original's wait for the community-server update that never answers (R11).
+- **Audio in the game is unverified** (Phase 6): nothing could be heard yet because the exe stops before `LoadContent` ends. Pitch glide lost on two UI cues (R2). The streaming bank costs about 107 MB RAM. Bank file names now use the on-disk casing (`In Memory Wave Bank.xwb`, `Sound Bank.xsb`), which helps the Linux phase.
 - **File open/save dialogs** (level export from the Load Level menu, import from the main menu) return null until the Windows comdlg32 implementation is written (Phase 5).
 - **Printing** disabled (see §5).
 - **Touch** disabled (stubs). Replace with `TouchPanel` in Phase 5.

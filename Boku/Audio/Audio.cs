@@ -15,6 +15,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Boku.Base;
 using Boku.Common;
 using Boku.Common.Xml;
+using Boku.Platform;
 
 namespace Boku.Audio
 {
@@ -69,6 +70,13 @@ namespace Boku.Audio
         }
         #endregion Accessors
 
+        // PORT: MonoGame's XACT classes open files through TitleContainer, which rejects absolute paths (and
+        // resolves relative ones against the exe folder), so Storage4.TitleLocation is no longer prefixed.
+        private static string AudioPath(string file)
+        {
+            return Path.Combine("Content", "Audio", file);
+        }
+
         #region Public
         public Audio(bool enabled)
         {
@@ -76,7 +84,7 @@ namespace Boku.Audio
             {
                 try
                 {
-                    engine = new AudioEngine(Path.Combine(Storage4.TitleLocation, @"Content\Audio\Kodu.xgs"));
+                    engine = new AudioEngine(AudioPath("Kodu.xgs"));
 
                     listener = new AudioListener();
                     emitter = new AudioEmitter();
@@ -84,8 +92,8 @@ namespace Boku.Audio
                     // Load these early and synchronously so that the title screen
                     // can play the startup sound while we asynchronously load
                     // additional assets, including the "real" sound and wave banks.
-                    startupWavebank = new WaveBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\Startup Wave Bank.xwb"));
-                    startupSoundbank = new SoundBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\Startup Sound Bank.xsb"));
+                    startupWavebank = new WaveBank(engine, AudioPath("Startup Wave Bank.xwb"));
+                    startupSoundbank = new SoundBank(engine, AudioPath("Startup Sound Bank.xsb"));
 
                     // Load these later.
                     //inMemoryWavebank = new WaveBank(engine, @"Content\Audio\In Memory Wave Bank.xwb");
@@ -99,13 +107,12 @@ namespace Boku.Audio
                     SetVolume("UI", XmlOptionsData.UIVolume);
                     SetVolume("Foley", XmlOptionsData.FoleyVolume);
                     SetVolume("Music", XmlOptionsData.MusicVolume);
+                    PortLog.Write("Audio: engine and startup banks OK");   // PORT
 
                 }
                 catch(Exception e)
                 {
-                    if (e == null)
-                    {
-                    }
+                    PortLog.Write("Audio: engine/startup banks failed, audio disabled", e);   // PORT: the original swallowed this silently
                     // Failed to create AudioEngine, so run with audio disabled.
                     // Note that this will modify audio-based gameplay since the
                     // hearable database is driven by what audio cues are active.
@@ -123,39 +130,36 @@ namespace Boku.Audio
                 {
                     try
                     {
-                        inMemoryWavebank = new WaveBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\in memory wave bank.xwb"));
+                        inMemoryWavebank = new WaveBank(engine, AudioPath("In Memory Wave Bank.xwb"));
                     }
                     catch (Exception e)
                     {
-                        if (e == null)
-                        {
-                        }
+                        PortLog.Write("Audio: In Memory Wave Bank failed", e);
                     }
                 }
                 if (inMemoryWavebank2 == null)
                 {
                     try
                     {
-                        inMemoryWavebank2 = new WaveBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\in memory wave bank2.xwb"));
+                        inMemoryWavebank2 = new WaveBank(engine, AudioPath("In Memory Wave Bank2.xwb"));
                     }
                     catch (Exception e)
                     {
-                        if (e == null)
-                        {
-                        }
+                        PortLog.Write("Audio: In Memory Wave Bank2 failed", e);
                     }
                 }
                 if (streamingWavebank == null)
                 {
                     try
                     {
-                        streamingWavebank = new WaveBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\streaming wave bank.xwb"), 0, 16);
+                        // PORT: MonoGame's DesktopGL XACT runtime has no streaming (PlatformCreateStream throws
+                        // NotImplementedException, which would make every music/ambience cue fail), so the bank is
+                        // loaded fully into memory like the other two (about 107 MB of PCM).
+                        streamingWavebank = new WaveBank(engine, AudioPath("Streaming Wave Bank.xwb"));
                     }
                     catch (Exception e)
                     {
-                        if (e == null)
-                        {
-                        }
+                        PortLog.Write("Audio: Streaming Wave Bank failed", e);
                     }
                 }
 
@@ -163,18 +167,17 @@ namespace Boku.Audio
                 {
                     try
                     {
-                        soundbank = new SoundBank(engine, Path.Combine(Storage4.TitleLocation, @"Content\Audio\sound bank.xsb"));
+                        soundbank = new SoundBank(engine, AudioPath("Sound Bank.xsb"));
                     }
                     catch (Exception e)
                     {
-                        if (e == null)
-                        {
-                        }
+                        PortLog.Write("Audio: Sound Bank failed", e);
                     }
                 }
 
                 // Needed to init the streaming wavebank.
                 engine.Update();
+                PortLog.Write("Audio: banks loaded, sound bank " + (soundbank != null ? "OK" : "MISSING"));   // PORT
             }
         }
 

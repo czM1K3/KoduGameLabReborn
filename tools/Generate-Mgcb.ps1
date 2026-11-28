@@ -153,7 +153,10 @@ function New-Mgcb {
             $nraw++
         }
         foreach ($f in (Get-ChildItem (Join-Path $SourceRoot 'Audio\Win') -File | Sort-Object Name)) {
-            [void]$r.AppendLine("    <Content Include=`"`$(KoduSourceContent)\Audio\Win\$($f.Name)`" Link=`"Content\Audio\$($f.Name)`" CopyToOutputDirectory=`"PreserveNewest`" />")
+            # A patched copy in Boku\Content\Audio (made by tools\XsbPatch, PORTING_NOTES Phase 4) wins over the original.
+            $src = "`$(KoduSourceContent)\Audio\Win\$($f.Name)"
+            if (Test-Path (Join-Path $outDir "Audio\$($f.Name)")) { $src = "`$(MSBuildThisFileDirectory)Audio\$($f.Name)" }
+            [void]$r.AppendLine("    <Content Include=`"$src`" Link=`"Content\Audio\$($f.Name)`" CopyToOutputDirectory=`"PreserveNewest`" />")
             $nraw++
         }
         [void]$r.AppendLine('  </ItemGroup>')
