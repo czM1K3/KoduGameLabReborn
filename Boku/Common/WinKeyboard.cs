@@ -51,6 +51,13 @@ namespace Boku.Common
 
         void OnTextInput(object sender, TextInputEventArgs e)
         {
+            // PORT: MonoGame's SDL backend also raises TextInput for control keys (Backspace, Tab,
+            // Enter, Esc, ...) straight from KeyDown. The game handles those keys through
+            // KeyboardInput's polled OnKey path; the text handlers ignore them, except the sign-in
+            // dialog, which toggled its focus twice on Tab (char + key). Pass only real characters.
+            if (char.IsControl(e.Character))
+                return;
+
             if (CharacterEntered != null)
             {
                 CharacterEntered(e.Character);

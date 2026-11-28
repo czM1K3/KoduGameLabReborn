@@ -169,6 +169,7 @@ namespace Boku.Common
         private static int curScrollValue = 0;
         private static int prevScrollValue = 0;
         private static int accumulatedScrollValue = 0;
+        private static int lastHardwareWheel = int.MinValue;   // PORT: see Update; MinValue = not sampled yet
 
         // This is the object that was clicked on.  Should only be activated if the user
         // releases the button still over this object.  Note that on the frame after a
@@ -381,6 +382,13 @@ namespace Boku.Common
                 // NOTE: because of the WinPrc changes, this is the only way
                 // we get scroll info.  The Mouse.GetState() call always
                 // returns 0.
+                // PORT: the WinKeyboard WndProc used to add WM_MOUSEWHEEL ticks to accumulatedScrollValue.
+                // MonoGame reports the same units (120 per notch) as a running total; feed its delta.
+                int hwWheel = Mouse.GetState().ScrollWheelValue;
+                if (lastHardwareWheel != int.MinValue)
+                    accumulatedScrollValue += hwWheel - lastHardwareWheel;
+                lastHardwareWheel = hwWheel;
+
                 prevScrollValue = curScrollValue;
                 curScrollValue += accumulatedScrollValue;
 

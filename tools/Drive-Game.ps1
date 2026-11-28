@@ -7,7 +7,10 @@
 #   click:<x>,<y>    left click at window coordinates (window rect, title bar included)
 #   rclick:<x>,<y>   right click
 #   move:<x>,<y>     move the mouse
-#   key:<keys>       SendKeys syntax, e.g. key:{ESC} or key:{TAB}
+#   wheel:<notches>  mouse wheel at the current cursor position (+ = away from the user)
+#   key:<keys>       SendKeys syntax, for typing text (key:Hello)
+#   press:<Key>      hold a key 100 ms (Keys enum name, "Control+Z" for chords); use for
+#                    Enter/Esc/Tab/F-keys, which the game polls once per frame
 #   shot:<name>      save the window as <OutDir>/<name>.png
 #   kill             stop the game
 # Example (sign in, New World, blank world, screenshot):
@@ -33,6 +36,8 @@ public static class KoduDriveWin32 {
     [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
     [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
     [DllImport("user32.dll")] public static extern void mouse_event(int flags, int dx, int dy, int data, int extra);
+    [DllImport("user32.dll")] public static extern void keybd_event(byte vk, byte scan, int flags, int extra);
+    [DllImport("user32.dll")] public static extern uint MapVirtualKey(uint code, uint mapType);
 }
 "@
 
@@ -66,6 +71,27 @@ foreach ($step in $Steps.Split(';')) {
         'move'   { $r = Get-GameRect; $x, $y = $arg.Split(','); [KoduDriveWin32]::SetCursorPos($r.Left + [int]$x, $r.Top + [int]$y) | Out-Null }
         'click'  { Send-Click $arg 2 4 }
         'rclick' { Send-Click $arg 8 16 }
+        'press'  {
+            # Held for 100 ms: the game polls Keyboard.GetState() once per frame, so SendKeys'
+            # instant down+up is missed for non-character keys. Names: System.Windows.Forms.Keys
+            # (Enter, Escape, Tab, F4, Delete, Left, ...); "Control+Z" holds the modifier.
+            Get-GameRect | Out-Null
+            $names = $arg.Split('+')
+            $vks = $names | ForEach-Object { [byte][int][System.Windows.Forms.Keys]$_ }
+            # SDL identifies keys by scan code (scan 0 only works for a few keys), so send one.
+            $ext = @(0x21,0x22,0x23,0x24,0x25,0x26,0x27,0x28,0x2D,0x2E)   # PgUp..Down, Insert, Delete: extended keys
+            foreach ($vk in $vks) {
+                $flags = if ($ext -contains $vk) { 1 } else { 0 }
+                [KoduDriveWin32]::keybd_event($vk, [byte][KoduDriveWin32]::MapVirtualKey($vk, 0), $flags, 0); Start-Sleep -Milliseconds 30
+            }
+            Start-Sleep -Milliseconds 100
+            [array]::Reverse($vks)
+            foreach ($vk in $vks) {
+                $flags = if ($ext -contains $vk) { 3 } else { 2 }
+                [KoduDriveWin32]::keybd_event($vk, [byte][KoduDriveWin32]::MapVirtualKey($vk, 0), $flags, 0); Start-Sleep -Milliseconds 30
+            }
+        }
+        'wheel'  { Get-GameRect | Out-Null; [KoduDriveWin32]::mouse_event(0x0800, 0, 0, [int]$arg * 120, 0) }
         'key'    { Get-GameRect | Out-Null; [System.Windows.Forms.SendKeys]::SendWait($arg) }
         'shot'   {
             $r = Get-GameRect
