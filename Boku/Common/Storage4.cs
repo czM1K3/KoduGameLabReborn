@@ -12,16 +12,15 @@ using System.Text;
 using System.IO;
 using System.IO.Compression;
 using System.Diagnostics;
-using System.Management;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Xml.Serialization;
 
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Storage;
-using Microsoft.Win32;
 
 using Boku;
+using Boku.Platform;   // PORT: IMachineIdentity
 
 namespace Boku.Common
 {
@@ -124,24 +123,57 @@ namespace Boku.Common
             // have multiple machines writing to the same network disk space we get per machine
             // settings and per machine AutoSave stacks.
 
-            string id = "";
-            try
-            {
-                RegistryKey regKey = Microsoft.Win32.RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, Microsoft.Win32.RegistryView.Registry64);
-                RegistryKey subKey = regKey.OpenSubKey(@"SOFTWARE\Microsoft\Cryptography");
-                id = subKey.GetValue("MachineGuid").ToString();
-            }
-            catch 
-            { 
-            }
+            // PORT (Phase 5, R9): the Registry/WMI lookups moved behind IMachineIdentity (Platform/Windows).
+            // Other platforms get a random GUID kept in the user folder.
+            IMachineIdentity identity = PlatformServices.MachineIdentity ?? new FileMachineIdentity(userLocation);
 
-            // If the registry entry fails, fall back to the MAC address.
+            string id = identity.GetMachineId();
+
+            // If that fails, fall back to the MAC address.
             if (String.IsNullOrEmpty(id))
             {
-                id = GetHashedMACAddress();
+                id = identity.GetFirstMacAddress();
             }
 
-            uniqueMachineID = id.GetHashCode().ToString();
+            // PORT: string.GetHashCode() is randomized per process on .NET Core+, which would give a new
+            // options file and AutoSave folder at every start. Use the stable hash of .NET Framework 4 x86 instead,
+            // so existing per-machine files from the original game are still found.
+            uniqueMachineID = LegacyStringHash(id ?? string.Empty).ToString();
+        }
+
+        /// <summary>
+        /// PORT: the non-randomized string hash of .NET Framework 4.x (32-bit), which the original used for
+        /// the machine id. Reads the string as pairs of chars (ints) with a zero terminator, like the original.
+        /// </summary>
+        public static int LegacyStringHash(string s)
+        {
+            unchecked
+            {
+                int hash1 = (5381 << 16) + 5381;
+                int hash2 = hash1;
+                int total = s.Length;
+                int len = total;
+                int i = 0;
+                // Reads the char pair at index n as one int; chars past the end read as the zero terminator.
+                Func<int, int> pair = n =>
+                {
+                    int lo = n < total ? s[n] : 0;
+                    int hi = n + 1 < total ? s[n + 1] : 0;
+                    return lo | (hi << 16);
+                };
+                while (len > 2)
+                {
+                    hash1 = ((hash1 << 5) + hash1 + (int)((uint)hash1 >> 27)) ^ pair(i);
+                    hash2 = ((hash2 << 5) + hash2 + (int)((uint)hash2 >> 27)) ^ pair(i + 2);
+                    i += 4;
+                    len -= 4;
+                }
+                if (len > 0)
+                {
+                    hash1 = ((hash1 << 5) + hash1 + (int)((uint)hash1 >> 27)) ^ pair(i);
+                }
+                return hash1 + (hash2 * 1566083941);
+            }
         }
 
         /// <summary>
@@ -633,53 +665,6 @@ namespace Boku.Common
                 File.SetLastAccessTimeUtc(fullPath, dateTimeUtc);
             }
         }   // end of SetLastWriteTimeUtc()
-
-        /// <summary>
-        /// Gets the hashed MAC address of the current machine.  Used to make autosave files unique.
-        /// No longer used
-        /// </summary>
-        /// <returns></returns>
-        private static string GetHashedMACAddress()
-        {
-            string MACAddress = String.Empty;
-
-            try
-            {
-                List<string> macs = new List<string>();
-
-                ManagementClass mc = new ManagementClass("Win32_NetworkAdapterConfiguration");
-                ManagementObjectCollection moc = mc.GetInstances();
-                foreach (ManagementObject mo in moc)
-                {
-                    if ((bool)mo["IPEnabled"] == true)
-                    {
-                        string mac = mo["MacAddress"].ToString();
-                        if (!String.IsNullOrEmpty(mac))
-                        {
-                            macs.Add(mac);
-                        }
-                    }
-
-                    if (MACAddress == String.Empty) // only return MAC Address from first card
-                    {
-                        if ((bool)mo["IPEnabled"] == true) MACAddress = mo["MacAddress"].ToString();
-                    }
-                    mo.Dispose();
-                }
-
-                MACAddress = MACAddress.Replace(":", "");
-            }
-            catch(Exception e)
-            {
-                if (e != null)
-                {
-                }
-            }
-
-            MACAddress = MACAddress.GetHashCode().ToString();
-
-            return MACAddress;
-        }   // end of GetHashedMACAddress()
 
 
         public static StreamWriter OpenStreamWriter(string filePath, Encoding encoding = null)

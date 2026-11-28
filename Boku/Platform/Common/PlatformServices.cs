@@ -33,6 +33,9 @@ namespace Boku.Platform
         public static IPlatformDialogs Dialogs = new NullPlatformDialogs();
         public static IPlatformClipboard Clipboard = new NullPlatformClipboard();
 
+        /// <summary>PORT (R9): null until a platform registers one; Storage4 then uses a <see cref="FileMachineIdentity"/>.</summary>
+        public static IMachineIdentity MachineIdentity = null;
+
         /// <summary>PORT: replaces SystemInformation.MouseButtonsSwapped.</summary>
         public static bool MouseButtonsSwapped
         {
