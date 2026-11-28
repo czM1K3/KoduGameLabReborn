@@ -1,14 +1,13 @@
 // PORT: new file (not in the original). MIT license, same as the rest of the port.
 //
-// MonoGame's effect compiler only exports the uniforms that a compiled shader actually reads.
-// XNA kept every declared parameter, and Kodu relies on that: EffectCache and many call sites
-// look up and set parameters that some effects declare but never use (e.g. Billboard.fx's
-// WorldMatrix). In MonoGame those lookups return null.
+// Runs MonoGame's stock EffectProcessor, then post-processes the MGFX blob (MgfxPatcher) so the
+// effect's parameters behave like XNA's for the same .fx file: uniforms the compiler dropped are
+// added back (Kodu looks up and sets parameters that some effects declare but never use, e.g.
+// Billboard.fx's WorldMatrix), initializer defaults are applied, matrices get their declared
+// size, and constant buffers / GLSL registers are laid out consistently.
 //
-// This processor runs the stock EffectProcessor, then appends a typed parameter to the MGFX
-// blob for every top-level uniform declared in the source (and its includes) that the compiler
-// dropped. The added parameters are not bound to any constant buffer or sampler, so setting
-// them does nothing, exactly like setting an unused parameter did in XNA.
+// The parameter information comes from the HLSL source itself (HlslUniformScanner), because the
+// compiled shaders only describe what they use.
 
 using System;
 using System.Collections.Generic;
@@ -25,7 +24,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace Boku.ContentPipeline.Effects
 {
-    [ContentProcessor(DisplayName = "Kodu Effect (keeps unused parameters)")]
+    [ContentProcessor(DisplayName = "Kodu Effect (XNA-compatible parameters)")]
     public class KoduEffectProcessor : EffectProcessor
     {
         public override CompiledEffectContent Process(EffectContent input, ContentProcessorContext context)
@@ -36,16 +35,33 @@ namespace Boku.ContentPipeline.Effects
             List<HlslUniform> declared = HlslUniformScanner.Scan(input.EffectCode, sourceFile, context.Logger);
 
             byte[] code = compiled.GetEffectCode();
-            List<string> added;
-            byte[] patched = MgfxParameterInjector.AddMissing(code, declared, out added);
+            MgfxPatcher.CurrentEffectName = Path.GetFileNameWithoutExtension(sourceFile)
+                + (sourceFile != null && sourceFile.Replace('\\', '/').Contains("/ContentHiDef/") ? ".HiDef" : "");
+            MgfxPatcher.Result patched = MgfxPatcher.Patch(code, declared);
 
-            if (added.Count == 0)
+            foreach (string warning in patched.Warnings)
+                context.Logger.LogWarning(null, input.Identity, "{0}", warning);
+
+            if (patched.Code == code)
                 return compiled;
 
-            context.Logger.LogMessage("{0}: added {1} unused parameter(s): {2}",
-                Path.GetFileName(sourceFile), added.Count, string.Join(", ", added));
+            if (patched.ResizedMatrices.Count > 0)
+                context.Logger.LogMessage("{0}: restored declared size of: {1}",
+                    Path.GetFileName(sourceFile), string.Join(", ", patched.ResizedMatrices));
+            if (patched.SplitVertexShaders > 0)
+                context.Logger.LogMessage("{0}: {1} vertex shader copies for (vertex, pixel) shader pairs",
+                    Path.GetFileName(sourceFile), patched.SplitVertexShaders);
+            if (patched.RemappedShaders > 0)
+                context.Logger.LogMessage("{0}: remapped GLSL uniform registers in {1} shader(s)",
+                    Path.GetFileName(sourceFile), patched.RemappedShaders);
+            if (patched.Defaults.Count > 0)
+                context.Logger.LogMessage("{0}: applied initializer defaults: {1}",
+                    Path.GetFileName(sourceFile), string.Join(", ", patched.Defaults));
+            if (patched.AddedParameters.Count > 0)
+                context.Logger.LogMessage("{0}: added {1} unused parameter(s): {2}",
+                    Path.GetFileName(sourceFile), patched.AddedParameters.Count, string.Join(", ", patched.AddedParameters));
 
-            return new CompiledEffectContent(patched) { Identity = compiled.Identity, Name = compiled.Name };
+            return new CompiledEffectContent(patched.Code) { Identity = compiled.Identity, Name = compiled.Name };
         }
     }
 
@@ -58,6 +74,7 @@ namespace Boku.ContentPipeline.Effects
         public int Rows;
         public int Columns;
         public int ArrayLength;     // 0 = not an array
+        public float[] Default;     // initializer value (Rows * Columns floats), null if none
 
         public bool SameShape(HlslUniform o)
         {
@@ -253,7 +270,123 @@ namespace Boku.ContentPipeline.Effects
         }
 
         static readonly Regex TypeRx = new Regex("^(float|half|double|int|uint|dword|bool)([1-4])?(?:x([1-4]))?$", RegexOptions.Compiled);
-        static readonly Regex DeclRx = new Regex("^([A-Za-z_]\\w*)\\s*(?:\\[([^\\]]*)\\])?\\s*(?::.*)?(?:=.*)?$", RegexOptions.Compiled | RegexOptions.Singleline);
+        static readonly Regex DeclRx = new Regex("^([A-Za-z_]\\w*)\\s*(?:\\[([^\\]]*)\\])?\\s*(?::[^=]*)?(?:=(.*))?$", RegexOptions.Compiled | RegexOptions.Singleline);
+        /// <summary>
+        /// Evaluates a constant initializer ("1.0f", "0.5f / 256.0f", "float3(1, 0.5, 0.5)",
+        /// "float4x4(float4(...), ...)", "true") into count floats, in HLSL row-major reading order.
+        /// A single value is broadcast, as HLSL does. Returns null for anything else.
+        /// </summary>
+        static float[] ParseInitializer(string init, int count)
+        {
+            try
+            {
+                var p = new ConstExprParser(init);
+                float[] values = p.ParseList();
+                if (!p.AtEnd)
+                    return null;
+                if (values.Length == 1 && count > 1)
+                    return Enumerable.Repeat(values[0], count).ToArray();
+                return values.Length == count ? values : null;
+            }
+            catch (FormatException)
+            {
+                return null;
+            }
+        }
+
+        /// <summary>Tiny recursive-descent evaluator for HLSL constant initializers.</summary>
+        class ConstExprParser
+        {
+            readonly string s;
+            int pos;
+
+            public ConstExprParser(string s) { this.s = s; }
+
+            public bool AtEnd { get { SkipWs(); return pos >= s.Length; } }
+
+            void SkipWs() { while (pos < s.Length && char.IsWhiteSpace(s[pos])) pos++; }
+
+            bool Eat(char c)
+            {
+                SkipWs();
+                if (pos < s.Length && s[pos] == c) { pos++; return true; }
+                return false;
+            }
+
+            // list := expr (',' expr)*   (values concatenated, as in constructor arguments)
+            public float[] ParseList()
+            {
+                var all = new List<float>(ParseExpr());
+                while (Eat(','))
+                    all.AddRange(ParseExpr());
+                return all.ToArray();
+            }
+
+            float[] ParseExpr()
+            {
+                float[] v = ParseTerm();
+                while (true)
+                {
+                    if (Eat('+')) v = Combine(v, ParseTerm(), (a, b) => a + b);
+                    else if (Eat('-')) v = Combine(v, ParseTerm(), (a, b) => a - b);
+                    else return v;
+                }
+            }
+
+            float[] ParseTerm()
+            {
+                float[] v = ParseFactor();
+                while (true)
+                {
+                    if (Eat('*')) v = Combine(v, ParseFactor(), (a, b) => a * b);
+                    else if (Eat('/')) v = Combine(v, ParseFactor(), (a, b) => a / b);
+                    else return v;
+                }
+            }
+
+            float[] ParseFactor()
+            {
+                SkipWs();
+                if (Eat('-')) return ParseFactor().Select(x => -x).ToArray();
+                if (Eat('+')) return ParseFactor();
+                if (Eat('('))
+                {
+                    float[] v = ParseExpr();
+                    if (!Eat(')')) throw new FormatException();
+                    return v;
+                }
+                if (pos < s.Length && (char.IsLetter(s[pos]) || s[pos] == '_'))
+                {
+                    int start = pos;
+                    while (pos < s.Length && (char.IsLetterOrDigit(s[pos]) || s[pos] == '_')) pos++;
+                    string ident = s.Substring(start, pos - start);
+                    if (ident == "true") return new[] { 1f };
+                    if (ident == "false") return new[] { 0f };
+                    if (!Eat('(')) throw new FormatException();      // a name we can't resolve
+                    float[] args = ParseList();
+                    if (!Eat(')')) throw new FormatException();
+                    return args;                                        // floatN(...) / floatRxC(...)
+                }
+                int numStart = pos;
+                while (pos < s.Length && (char.IsDigit(s[pos]) || s[pos] == '.' || s[pos] == 'e' || s[pos] == 'E'
+                       || ((s[pos] == '-' || s[pos] == '+') && pos > numStart && (s[pos - 1] == 'e' || s[pos - 1] == 'E'))))
+                    pos++;
+                string num = s.Substring(numStart, pos - numStart);
+                if (pos < s.Length && "fFhHlL".IndexOf(s[pos]) >= 0) pos++;
+                float value;
+                if (num.Length == 0 || !float.TryParse(num, NumberStyles.Float, CultureInfo.InvariantCulture, out value))
+                    throw new FormatException();
+                return new[] { value };
+            }
+
+            static float[] Combine(float[] a, float[] b, Func<float, float, float> op)
+            {
+                if (a.Length == b.Length) return a.Select((x, i) => op(x, b[i])).ToArray();
+                if (a.Length == 1) return b.Select(y => op(a[0], y)).ToArray();
+                if (b.Length == 1) return a.Select(x => op(x, b[0])).ToArray();
+                throw new FormatException();
+            }
+        }
 
         static IEnumerable<HlslUniform> ParseDeclaration(string st, Dictionary<string, string> defines, ContentBuildLogger logger)
         {
@@ -297,6 +430,22 @@ namespace Boku.ContentPipeline.Effects
                     }
                     u.ArrayLength = n;
                 }
+                else if (m.Groups[3].Success)
+                {
+                    u.Default = ParseInitializer(m.Groups[3].Value, u.Rows * u.Columns);
+                    if (u.Default != null && u.Class == EffectParameterClass.Matrix)
+                    {
+                        // HLSL lists matrix values row by row; MonoGame's parameter data is
+                        // column-major (EffectParameter.SetValue(Matrix): data[c * Rows + r] = M[r][c]).
+                        var colMajor = new float[u.Default.Length];
+                        for (int r = 0; r < u.Rows; r++)
+                            for (int c = 0; c < u.Columns; c++)
+                                colMajor[c * u.Rows + r] = u.Default[r * u.Columns + c];
+                        u.Default = colMajor;
+                    }
+                    if (u.Default == null && logger != null && u.Class != EffectParameterClass.Object)
+                        logger.LogMessage("Initializer of '{0}' not understood ({1}); default stays zero.", u.Name, m.Groups[3].Value.Trim());
+                }
                 yield return u;
             }
         }
@@ -304,22 +453,18 @@ namespace Boku.ContentPipeline.Effects
         static IEnumerable<string> SplitDeclarators(string s)
         {
             int depth = 0;
-            bool inInit = false;
             var cur = new StringBuilder();
             foreach (char c in s)
             {
                 if (c == '(' || c == '{' || c == '[') depth++;
                 else if (c == ')' || c == '}' || c == ']') depth--;
-                else if (c == '=' && depth == 0) inInit = true;
                 if (c == ',' && depth == 0)
                 {
                     yield return cur.ToString();
                     cur.Clear();
-                    inInit = false;
                     continue;
                 }
-                if (!inInit || c == '=')
-                    cur.Append(c);
+                cur.Append(c);
             }
             if (cur.Length > 0)
                 yield return cur.ToString();
@@ -396,163 +541,4 @@ namespace Boku.ContentPipeline.Effects
         }
     }
 
-    /// <summary>
-    /// Reads just enough of a MonoGame MGFX effect (versions 10 and 11, layout of
-    /// Microsoft.Xna.Framework.Graphics.Effect.ReadEffect in 3.8.6) to find the parameter list,
-    /// and appends parameters to it. Constant buffers and samplers refer to parameters by index,
-    /// so appending keeps every existing reference valid.
-    /// </summary>
-    public static class MgfxParameterInjector
-    {
-        const int HeaderSize = 10;
-
-        public static byte[] AddMissing(byte[] code, List<HlslUniform> declared, out List<string> added)
-        {
-            added = new List<string>();
-            int version = code[4];
-            if (BitConverter.ToInt32(code, 0) != 0x5846474D /* "MGFX" */ || version < 10 || version > 11)
-                throw new InvalidContentException("KoduEffectProcessor: unexpected MGFX header (version " + version + ").");
-
-            int paramCountPos, paramEnd;
-            var existing = new HashSet<string>();
-            using (var ms = new MemoryStream(code, false))
-            using (var r = new BinaryReader(ms))
-            {
-                ms.Position = HeaderSize;
-                SkipConstantBuffers(r);
-                SkipShaders(r, version);
-                paramCountPos = (int)ms.Position;
-                int count = r.ReadInt32();
-                for (int i = 0; i < count; i++)
-                    existing.Add(ReadParameter(r));
-                paramEnd = (int)ms.Position;
-            }
-
-            var missing = declared.Where(u => !existing.Contains(u.Name)).ToList();
-            if (missing.Count == 0)
-                return code;
-            int oldCount = BitConverter.ToInt32(code, paramCountPos);
-            if (oldCount + missing.Count > 255)
-                throw new InvalidContentException("KoduEffectProcessor: more than 255 parameters.");
-
-            using (var ms = new MemoryStream(code.Length + missing.Count * 64))
-            using (var w = new BinaryWriter(ms))
-            {
-                w.Write(code, 0, paramCountPos);
-                w.Write(oldCount + missing.Count);
-                w.Write(code, paramCountPos + 4, paramEnd - (paramCountPos + 4));
-                foreach (HlslUniform u in missing)
-                {
-                    WriteParameter(w, u, u.Name, true);
-                    added.Add(u.Name);
-                }
-                w.Write(code, paramEnd, code.Length - paramEnd);
-                w.Flush();
-                return ms.ToArray();
-            }
-        }
-
-        static void SkipConstantBuffers(BinaryReader r)
-        {
-            int count = r.ReadInt32();
-            for (int i = 0; i < count; i++)
-            {
-                r.ReadString();
-                r.ReadInt16();
-                int n = r.ReadInt32();
-                for (int j = 0; j < n; j++)
-                {
-                    r.ReadInt32();
-                    r.ReadUInt16();
-                }
-            }
-        }
-
-        static void SkipShaders(BinaryReader r, int version)
-        {
-            int count = r.ReadInt32();
-            for (int i = 0; i < count; i++)
-            {
-                r.ReadBoolean();
-                if (version > 10)
-                {
-                    r.ReadString();
-                    r.ReadString();
-                }
-                int len = r.ReadInt32();
-                r.ReadBytes(len);
-                int samplers = r.ReadByte();
-                for (int s = 0; s < samplers; s++)
-                {
-                    r.ReadBytes(3);                 // type, texture slot, sampler slot
-                    if (r.ReadBoolean())
-                        r.ReadBytes(3 + 4 + 1 + 4 + 4 + 4);   // address UVW, border color, filter, anisotropy, max mip, mip bias
-                    r.ReadString();                 // name
-                    r.ReadByte();                   // parameter index
-                }
-                int cbuffers = r.ReadByte();
-                r.ReadBytes(cbuffers);
-                int attributes = r.ReadByte();
-                for (int a = 0; a < attributes; a++)
-                {
-                    r.ReadString();
-                    r.ReadByte();
-                    r.ReadByte();
-                    r.ReadInt16();
-                }
-            }
-        }
-
-        /// <summary>Reads one parameter (recursively) and returns its name.</summary>
-        static string ReadParameter(BinaryReader r)
-        {
-            r.ReadByte();                           // class
-            var type = (EffectParameterType)r.ReadByte();
-            string name = r.ReadString();
-            r.ReadString();                         // semantic
-            int annotations = r.ReadInt32();
-            if (annotations != 0)
-                throw new InvalidContentException("KoduEffectProcessor: MGFX annotations are not supported.");
-            int rows = r.ReadByte();
-            int cols = r.ReadByte();
-            int elements = r.ReadInt32();
-            for (int i = 0; i < elements; i++) ReadParameter(r);
-            int members = r.ReadInt32();
-            for (int i = 0; i < members; i++) ReadParameter(r);
-            if (elements == 0 && members == 0 &&
-                (type == EffectParameterType.Bool || type == EffectParameterType.Int32 || type == EffectParameterType.Single))
-            {
-                r.ReadBytes(rows * cols * 4);
-            }
-            return name;
-        }
-
-        static void WriteParameter(BinaryWriter w, HlslUniform u, string name, bool outer)
-        {
-            bool array = outer && u.ArrayLength > 0;
-            w.Write((byte)u.Class);
-            w.Write((byte)u.Type);
-            w.Write(name);
-            w.Write("");                            // semantic
-            w.Write(0);                             // annotations
-            w.Write((byte)u.Rows);
-            w.Write((byte)u.Columns);
-            if (array)
-            {
-                w.Write(u.ArrayLength);
-                for (int i = 0; i < u.ArrayLength; i++)
-                    WriteParameter(w, u, "", false);
-            }
-            else
-            {
-                w.Write(0);
-            }
-            w.Write(0);                             // struct members
-            if (!array && (u.Type == EffectParameterType.Bool || u.Type == EffectParameterType.Int32 || u.Type == EffectParameterType.Single))
-            {
-                for (int i = 0; i < u.Rows * u.Columns; i++)
-                    w.Write(0f);
-            }
-        }
-    }
 }

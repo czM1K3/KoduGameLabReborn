@@ -81,6 +81,7 @@ namespace ContentCheck
         static int Main(string[] args)
         {
             if (args.Length > 3 && args[1] == "--compare") { new CompareGame(Path.GetFullPath(args[0]), Path.GetFullPath(args[2]), args[3]).Run(); return 0; }
+            if (args.Length > 2 && args[1] == "--fx") { new FxDumpGame(Path.GetFullPath(args[0]), args[2]).Run(); return 0; }
             var g = new CheckGame(Path.GetFullPath(args.Length > 0 ? args[0] : "."), args.Length > 1 ? args[1] : null);
             g.Run();
             return g.Failures == 0 ? 0 : 1;
@@ -120,3 +121,65 @@ namespace ContentCheck
         }
     }
 }
+
+namespace ContentCheck
+{
+    /// <summary>Effect layout dump: parameters, constant buffers (offsets), shaders (cbuffers, samplers). Uses reflection on MonoGame internals.</summary>
+    class FxDumpGame : Game
+    {
+        readonly string root, asset;
+        public FxDumpGame(string root, string asset)
+        {
+            this.root = root; this.asset = asset;
+            new GraphicsDeviceManager(this) { GraphicsProfile = GraphicsProfile.HiDef, PreferredBackBufferWidth = 320, PreferredBackBufferHeight = 200 };
+        }
+
+        static object Get(object o, string name)
+        {
+            const System.Reflection.BindingFlags F = System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic;
+            var t = o.GetType();
+            while (t != null)
+            {
+                var f = t.GetField(name, F); if (f != null) return f.GetValue(o);
+                var p = t.GetProperty(name, F); if (p != null) return p.GetValue(o);
+                t = t.BaseType;
+            }
+            throw new Exception("no member " + name);
+        }
+
+        protected override void LoadContent()
+        {
+            var fx = new ContentManager(Services, root).Load<Effect>(asset);
+            Console.WriteLine($"{asset}: {fx.Parameters.Count} parameters");
+            for (int i = 0; i < fx.Parameters.Count; i++)
+            {
+                var p = fx.Parameters[i];
+                var data = Get(p, "Data") as float[];
+                Console.WriteLine($"  [{i}] {p.Name} {p.ParameterClass}/{p.ParameterType} {p.RowCount}x{p.ColumnCount} elems={p.Elements.Count}" + (data != null && data.Length <= 4 ? " = " + string.Join(",", data) : ""));
+            }
+            var cbs = (Array)Get(fx, "ConstantBuffers");
+            for (int c = 0; c < cbs.Length; c++)
+            {
+                var cb = cbs.GetValue(c);
+                var ps = (int[])Get(cb, "_parameters"); var offs = (int[])Get(cb, "_offsets");
+                Console.WriteLine($"  cbuffer {c} '{Get(cb, "_name")}' size={((byte[])Get(cb, "_buffer")).Length}");
+                for (int j = 0; j < ps.Length; j++) Console.WriteLine($"     @{offs[j],4} {fx.Parameters[ps[j]].Name}");
+            }
+            var shaders = (Array)Get(fx, "_shaders");
+            for (int s = 0; s < shaders.Length; s++)
+            {
+                var sh = shaders.GetValue(s);
+                var samplers = (Array)Get(sh, "Samplers");
+                var sdesc = string.Join(", ", samplers.Cast<object>().Select(x => $"{Get(x, "name")}(tex{Get(x, "textureSlot")}/s{Get(x, "samplerSlot")} param={Get(x, "parameter")})"));
+                var attrs = (Array)Get(sh, "Attributes");
+                var adesc = string.Join(", ", attrs.Cast<object>().Select(x => $"{Get(x, "name")}={Get(x, "usage")}{Get(x, "index")}@{Get(x, "location")}"));
+                Console.WriteLine($"  shader {s} {Get(sh, "Stage")} {Get(sh, "Entrypoint")} cbuffers=[{string.Join(",", (int[])Get(sh, "CBuffers"))}] samplers=[{sdesc}] attrs=[{adesc}]");
+            }
+            foreach (var t in fx.Techniques)
+                foreach (var pass in t.Passes)
+                    Console.WriteLine($"  tech {t.Name}/{pass.Name} vs={Array.IndexOf(shaders, Get(pass, "_vertexShader"))} ps={Array.IndexOf(shaders, Get(pass, "_pixelShader"))}");
+            Exit();
+        }
+    }
+}
+
