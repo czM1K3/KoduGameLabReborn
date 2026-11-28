@@ -16,7 +16,11 @@ dotnet tool restore                            # inside Boku/ if mgcb is missing
 dotnet mgcb /@:Content/Content.mgcb            # inside Boku/, content only (add /platform:DesktopGL /outputDir:... to run by hand)
 powershell -File tools/Generate-Mgcb.ps1       # regenerate the .mgcb/.props files after changing mapping rules
 dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.0   # load every built asset
+dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.0 --fx ContentHiDef/Shaders/Standard   # dump one effect
+powershell -File tools/Drive-Game.ps1 -Steps "start;wait:22;click:648,495;wait:6;shot:menu;kill"   # run the game, click, screenshot
 ```
+After changing `Boku.ContentPipeline`: build it with `dotnet build Boku.ContentPipeline --no-incremental` (the incremental build has skipped it), then delete `Boku/Content/obj/**/Shaders` and `Boku/ContentHiDef/obj/**/Shaders`, because mgcb does not rebuild content when only the processor changed. `KODU_FX_DUMP=<folder>` during a content build writes each effect's unpatched layout and GLSL.
+The game log is `Documents\SavedGames\Boku\Player1\Log.txt` (`PortLog`).
 Git Bash mangles `/@:` arguments: run mgcb from PowerShell, or set `MSYS2_ARG_CONV_EXCL='*'`.
 Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on files that contain them.
 `dotnet-mgcb` runs on .NET 8, so `Boku.ContentPipeline` targets net8.0 (the game is net9.0 with `RollForward=Major`).
@@ -26,8 +30,8 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 - `Boku/Platform/{Common,Windows}` — all OS-specific code behind interfaces
 - `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources stay in `KoduOriginal` (not copied, PORTING_NOTES D8)
 - `BokuShared/` — shared lib (from the original)
-- `Boku.ContentPipeline/` — mgcb extension (ported custom processors)
-- `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test and model checker), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame), `CabCheck/` (extracts a CAB with the ported Cab wrapper)
+- `Boku.ContentPipeline/` — mgcb extension (ported custom processors, and `Effects/` = `KoduEffectProcessor`/`MgfxPatcher`, which make MonoGame GL effects behave like XNA's; PORTING_NOTES R10)
+- `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test, model checker, `--fx` effect dump), `Drive-Game.ps1` (scripted clicks/keys/screenshots of the running game), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame), `CabCheck/` (extracts a CAB with the ported Cab wrapper)
 
 ## Conventions
 - Keep the gameplay logic as it is. Only change what the port needs.
