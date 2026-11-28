@@ -367,6 +367,13 @@ namespace Boku.Common
 
         public static void Update()
         {
+            // PORT: no WM_TOUCH message pump any more; read MonoGame's TouchPanel once per frame,
+            // which raises the Down/Move/Up handlers above.
+            if (cwTouchHook != null)
+            {
+                cwTouchHook.Poll();
+            }
+
             //first remove old eventTouches, and Touches
             bool removedOld = true;
             while (removedOld)
@@ -486,7 +493,8 @@ namespace Boku.Common
 
                 // HACK (****)  The touch position seems to be off.  Offset it here to be more accurate.
                 // Need to really figure out why.
-                currentTouchThisFrame.position += new Vector2(18, 18);
+                // PORT: that offset compensated the tuned frame margins above, which are gone.
+                //currentTouchThisFrame.position += new Vector2(18, 18);
 
                 currentTouchThisFrame.deltaPosition = eventTouch.deltaPosition;
                 currentTouchThisFrame.fingerId = eventTouch.fingerId;
@@ -517,16 +525,9 @@ namespace Boku.Common
 
         private static Vector2 ScreenToClient(int x, int y)
         {
-            Vector2 mainFormLocation = new Vector2(Boku.Platform.KoduGame.Instance.Location.X, Boku.Platform.KoduGame.Instance.Location.Y);  // PORT: window position
-            int marginX = 0;  // PORT: MonoGame reports the client position directly, no frame margins
-            int marginY = 0;
-            // Margin values tuned by looking at my screen and seeing the dotsdisplay.
-            // Note that the display doesn't seem quite centered.  It changes depending on it's size.
-            // It's like it's not being rendered correctly.
-            marginX = 28;
-            marginY = 50;
-            Vector2 screenPos = mainFormLocation + new Vector2(marginX, marginY);
-            return new Vector2(x - screenPos.X, y - screenPos.Y);
+            // PORT: TouchPanel already reports window client coordinates, so the original conversion from
+            // desktop coordinates (window position + hand tuned frame margins of 28/50) is not needed.
+            return new Vector2(x, y);
         }
 
         #endregion Utils
