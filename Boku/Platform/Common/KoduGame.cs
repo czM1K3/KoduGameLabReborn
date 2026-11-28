@@ -41,6 +41,15 @@ namespace Boku.Platform
             graphics.SynchronizeWithVerticalRetrace = BokuSettings.Settings.Vsync;
             graphics.PreferMultiSampling = BokuSettings.Settings.AntiAlias;
 
+            // PORT: the original hooked PreparingDeviceSettings (BokuGame.PreparingDeviceSettingsHandler) to
+            // keep the back buffer's contents when switching render targets. Without it MonoGame uses
+            // DiscardContents and clears the window to black on every SetRenderTarget(null) in mid-frame,
+            // e.g. when a hover label is rendered into a texture (black flash on the toolbar icons).
+            graphics.PreparingDeviceSettings += (sender, e) =>
+            {
+                e.GraphicsDeviceInformation.PresentationParameters.RenderTargetUsage = RenderTargetUsage.PlatformContents;
+            };
+
             // 800x600 is our minimum allowable size.
             graphics.PreferredBackBufferWidth = Math.Max(800, BokuSettings.Settings.ResolutionX);
             graphics.PreferredBackBufferHeight = Math.Max(600, BokuSettings.Settings.ResolutionY);
@@ -57,7 +66,9 @@ namespace Boku.Platform
         {
             base.Initialize();   // creates the GraphicsDevice
 
-            PortLog.Write("GraphicsDevice: " + GraphicsDevice.Adapter.Description + ", profile " + GraphicsDevice.GraphicsProfile);
+            PortLog.Write("GraphicsDevice: " + GraphicsDevice.Adapter.Description + ", profile " + GraphicsDevice.GraphicsProfile
+                + ", back buffer " + GraphicsDevice.PresentationParameters.RenderTargetUsage
+                + ", MSAA " + GraphicsDevice.PresentationParameters.MultiSampleCount);
 
             BokuGame.hwSupportsReach = true;
             BokuGame.hwSupportsHiDef = true;
