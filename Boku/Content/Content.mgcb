@@ -256,112 +256,112 @@
 
 #begin Shaders/Billboard.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Billboard.fx;Shaders/Billboard
 
 #begin Shaders/Box4x4BlurFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Box4x4BlurFilter.fx;Shaders/Box4x4BlurFilter
 
 #begin Shaders/CameraSpaceQuad.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/CameraSpaceQuad.fx;Shaders/CameraSpaceQuad
 
 #begin Shaders/CopyFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/CopyFilter.fx;Shaders/CopyFilter
 
 #begin Shaders/DistortFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/DistortFilter.fx;Shaders/DistortFilter
 
 #begin Shaders/DOF_Filter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/DOF_Filter.fx;Shaders/DOF_Filter
 
 #begin Shaders/EditFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/EditFilter.fx;Shaders/EditFilter
 
 #begin Shaders/GaussianFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/GaussianFilter.fx;Shaders/GaussianFilter
 
 #begin Shaders/HelpOverlay.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/HelpOverlay.fx;Shaders/HelpOverlay
 
 #begin Shaders/Particle2D.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Particle2D.fx;Shaders/Particle2D
 
 #begin Shaders/Particle3D.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Particle3D.fx;Shaders/Particle3D
 
 #begin Shaders/Road.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Road.fx;Shaders/Road
 
 #begin Shaders/ScreenSpaceQuad.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/ScreenSpaceQuad.fx;Shaders/ScreenSpaceQuad
 
 #begin Shaders/SimpleQuad.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/SimpleQuad.fx;Shaders/SimpleQuad
 
 #begin Shaders/SkyBox.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/SkyBox.fx;Shaders/SkyBox
 
 #begin Shaders/Standard.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Standard.fx;Shaders/Standard
 
 #begin Shaders/ThoughtBalloon.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/ThoughtBalloon.fx;Shaders/ThoughtBalloon
 
 #begin Shaders/ThresholdFilter.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/ThresholdFilter.fx;Shaders/ThresholdFilter
 
 #begin Shaders/TitleScreen.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/TitleScreen.fx;Shaders/TitleScreen
 
 #begin Shaders/UI.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/UI.fx;Shaders/UI
 
 #begin Shaders/UI2D.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/UI2D.fx;Shaders/UI2D
 
 #begin Shaders/Utils.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Utils.fx;Shaders/Utils
 
 #begin Textures/FloatbotFaceEyePupil.tga
@@ -1473,7 +1473,7 @@
 
 #begin Shaders/Red.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Red.fx;Shaders/Red
 
 #begin Textures/Ui2d/DPadRightLeft.png
@@ -1526,12 +1526,12 @@
 
 #begin Shaders/Water.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Water.fx;Shaders/Water
 
 #begin Shaders/HealthBar.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/HealthBar.fx;Shaders/HealthBar
 
 #begin Textures/Terrain/GroundTextures/hewn-neg-x-top.TGA
@@ -2093,7 +2093,7 @@
 
 #begin Shaders/ScoreEffect.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/ScoreEffect.fx;Shaders/ScoreEffect
 
 #begin Textures/Terrain/GroundTextures/muffin-norm-pos-x-mask.dds
@@ -2177,17 +2177,17 @@
 
 #begin Shaders/FPEGlow.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/FPEGlow.fx;Shaders/FPEGlow
 
 #begin Shaders/FPEDistort.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/FPEDistort.fx;Shaders/FPEDistort
 
 #begin Shaders/SharedParticle2D.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/SharedParticle2D.fx;Shaders/SharedParticle2D
 
 #begin Textures/MainMenuWidescreen.png
@@ -3209,7 +3209,7 @@
 
 #begin Shaders/Shield.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Shield.fx;Shaders/Shield
 
 #begin Textures/IconDarkRig.PNG
@@ -3297,7 +3297,7 @@
 
 #begin Shaders/ShowBudget.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/ShowBudget.fx;Shaders/ShowBudget
 
 #begin Textures/BudgetBackground.tga
@@ -4760,7 +4760,7 @@
 
 #begin Shaders/Ripple.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Ripple.fx;Shaders/Ripple
 
 #begin Textures/BullsEye1.dds
@@ -6447,12 +6447,12 @@
 
 #begin Shaders/Terrain_FD_Color.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FD_Color.fx;Shaders/Terrain_FD_Color
 
 #begin Shaders/Terrain_FD_Edit.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FD_Edit.fx;Shaders/Terrain_FD_Edit
 
 #begin Textures/Tiles/group.game.png

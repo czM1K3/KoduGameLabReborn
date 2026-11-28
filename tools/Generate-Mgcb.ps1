@@ -120,7 +120,9 @@ function New-Mgcb {
 
         [void]$sb.AppendLine("#begin $src")
         [void]$sb.AppendLine("/importer:$($i.Importer)")
-        [void]$sb.AppendLine("/processor:$($i.Processor)")
+        # PORT (R10): effects go through KoduEffectProcessor, which keeps the uniforms MonoGame's compiler drops.
+        $proc = if ($i.Processor -eq 'EffectProcessor') { 'KoduEffectProcessor' } else { $i.Processor }
+        [void]$sb.AppendLine("/processor:$proc")
         $allowed = $passthroughParams[$i.Processor]
         foreach ($c in $i.ChildNodes) {
             if ($c.LocalName -like 'ProcessorParameters_*') {

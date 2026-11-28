@@ -17,46 +17,46 @@
 
 #begin Shaders/Road.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Road.fx;Shaders/Road
 
 #begin Shaders/NoiseParticle2D.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/NoiseParticle2D.fx;Shaders/NoiseParticle2D
 
 #begin Shaders/Standard.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Standard.fx;Shaders/Standard
 
 #begin Shaders/Terrain_FA.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FA.fx;Shaders/Terrain_FA
 
 #begin Shaders/Terrain_FA_Color.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FA_Color.fx;Shaders/Terrain_FA_Color
 
 #begin Shaders/Terrain_FA_Edit.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FA_Edit.fx;Shaders/Terrain_FA_Edit
 
 #begin Shaders/Terrain_FD.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FD.fx;Shaders/Terrain_FD
 
 #begin Shaders/Terrain_FD_Color.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FD_Color.fx;Shaders/Terrain_FD_Color
 
 #begin Shaders/Terrain_FD_Edit.fx
 /importer:EffectImporter
-/processor:EffectProcessor
+/processor:KoduEffectProcessor
 /build:Shaders/Terrain_FD_Edit.fx;Shaders/Terrain_FD_Edit
 
