@@ -269,6 +269,12 @@ namespace Boku
                 resource = ContentLoader.ContentManager.Load<T>(path);
             }
 
+            // PORT: blend weights stored as Color are not normalized on MonoGame GL (see ModelFixups).
+            if (resource is Model)
+            {
+                Boku.Platform.ModelFixups.Apply(resource as Model);
+            }
+
             if (resource is Texture2D)
             {
                 // Protect against breakage on older video cards.
