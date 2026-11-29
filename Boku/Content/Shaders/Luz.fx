@@ -67,7 +67,11 @@ void AverageLuz(in float3 pos, in float3 norm, out float3 avgDir, out float3 avg
 	{
 		AvgLuz(pos, norm, LightPosition[i], LightColor[i], accDir, accColor, accWgt);
 	}
-	accWgt = accWgt > 0.0f ? 1.0f / accWgt : 1.0f;
+	// PORT: fxc compiles the original "accWgt > 0 ? 1 / accWgt : 1" to (accWgt > 0) * (1 / accWgt) + ..., which is
+	// 0 * inf = NaN on GL where no point light reaches (D3D9 treated 0 * inf as 0). A NaN vertex blanked every
+	// triangle touching it (dark blocks around lights, worst on the merged flat-terrain quads). Same result otherwise:
+	// accDir is 0 whenever accWgt is 0.
+	accWgt = 1.0f / max(accWgt, 1e-6f);
 	
 	avgDir = accDir * accWgt;
 	avgColor = accColor;
