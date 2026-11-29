@@ -533,7 +533,7 @@ namespace Boku
             string ShowExportDialog(LevelMetadata level)
             {
                 // PORT: was a WinForms SaveFileDialog. Now goes through IPlatformDialogs.
-                // (Windows implementation is still a stub that returns null, see PORTING_NOTES.md.)
+                // (Windows: comdlg32; Linux: zenity/kdialog; macOS: osascript.)
                 string title = (level.PreviousLink() != null || level.NextLink() != null)
                     ? Strings.Localize("loadLevelMenu.exportMultiDialogTitle")
                     : Strings.Localize("loadLevelMenu.exportDialogTitle");

@@ -30,7 +30,7 @@ namespace Boku.Platform
     /// </summary>
     public static class PlatformServices
     {
-        public static IPlatformDialogs Dialogs = new NullPlatformDialogs();
+        public static IPlatformDialogs Dialogs = new PortablePlatformDialogs();
         public static IPlatformClipboard Clipboard = new NullPlatformClipboard();
 
         /// <summary>PORT (R9): null until a platform registers one; Storage4 then uses a <see cref="FileMachineIdentity"/>.</summary>
@@ -115,9 +115,9 @@ namespace Boku.Platform
 
     /// <summary>
     /// PORT (§7 item 7): non-Windows message boxes through SDL_ShowSimpleMessageBox (logged too).
-    /// File pickers are not implemented yet (§7 item 8).
+    /// File pickers through zenity/kdialog (Linux) or osascript (macOS), see UnixFileDialogs (§7 item 8).
     /// </summary>
-    class NullPlatformDialogs : IPlatformDialogs
+    class PortablePlatformDialogs : IPlatformDialogs
     {
         public void ShowMessage(string text, string caption, MessageIcon icon)
         {
@@ -137,8 +137,8 @@ namespace Boku.Platform
                 PortLog.Write("SDL_ShowSimpleMessageBox", e);
             }
         }
-        public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory) { return null; }
-        public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName) { return null; }
+        public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory) { return UnixFileDialogs.Open(title, filter, initialDirectory); }
+        public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName) { return UnixFileDialogs.Save(title, filter, initialDirectory, defaultFileName); }
     }
 
     /// <summary>
