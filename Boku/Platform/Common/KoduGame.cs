@@ -179,7 +179,56 @@ namespace Boku.Platform
 
         public void ToggleFullScreen()
         {
+            // PORT: MonoGame (SdlGameWindow.EndScreenDeviceChange) leaves borderless full screen by
+            // clearing SDL's full screen flag, which brings back a window still flagged maximized,
+            // and then forces it to the old back buffer size. The result was a small window in the
+            // corner with the "restore" caption button. Remember whether the window was maximized
+            // and maximize it again properly.
+            bool leaving = graphics.IsFullScreen;
+            if (!leaving)
+            {
+                maximizedBeforeFullScreen = Sdl.IsMaximized(Window.Handle);
+            }
+
             graphics.ToggleFullScreen();
+
+            if (leaving && maximizedBeforeFullScreen)
+            {
+                Sdl.Maximize(Window.Handle);
+            }
+        }
+        bool maximizedBeforeFullScreen = false;
+
+        /// <summary>The few SDL2 calls MonoGame DesktopGL does not expose (SDL2 ships with it on every OS).</summary>
+        static class Sdl
+        {
+            const string Lib = "SDL2";
+            const uint WindowMaximized = 0x00000080;   // SDL_WINDOW_MAXIMIZED
+
+            [System.Runtime.InteropServices.DllImport(Lib, CallingConvention = System.Runtime.InteropServices.CallingConvention.Cdecl)]
+            static extern uint SDL_GetWindowFlags(IntPtr window);
+            [System.Runtime.InteropServices.DllImport(Lib, CallingConvention = System.Runtime.InteropServices.CallingConvention.Cdecl)]
+            static extern void SDL_RestoreWindow(IntPtr window);
+            [System.Runtime.InteropServices.DllImport(Lib, CallingConvention = System.Runtime.InteropServices.CallingConvention.Cdecl)]
+            static extern void SDL_MaximizeWindow(IntPtr window);
+
+            public static bool IsMaximized(IntPtr window)
+            {
+                try { return (SDL_GetWindowFlags(window) & WindowMaximized) != 0; }
+                catch (Exception e) { PortLog.Write("SDL_GetWindowFlags", e); return false; }
+            }
+
+            public static void Maximize(IntPtr window)
+            {
+                try
+                {
+                    // Restore first: the window still carries the maximized flag, so a plain
+                    // SDL_MaximizeWindow would be ignored.
+                    SDL_RestoreWindow(window);
+                    SDL_MaximizeWindow(window);
+                }
+                catch (Exception e) { PortLog.Write("SDL_MaximizeWindow", e); }
+            }
         }
 
         public void RequestExit()
