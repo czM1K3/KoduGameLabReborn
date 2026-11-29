@@ -37,7 +37,8 @@ namespace Boku.ContentPipeline.Effects
             byte[] code = compiled.GetEffectCode();
             MgfxPatcher.CurrentEffectName = Path.GetFileNameWithoutExtension(sourceFile)
                 + (sourceFile != null && sourceFile.Replace('\\', '/').Contains("/ContentHiDef/") ? ".HiDef" : "");
-            MgfxPatcher.Result patched = MgfxPatcher.Patch(code, declared);
+            List<D3D9ShaderConstants> constantTables = D3D9ConstantTable.Compile(input, context, DebugMode == EffectProcessorDebugMode.Debug, Defines);
+            MgfxPatcher.Result patched = MgfxPatcher.Patch(code, declared, constantTables);
 
             foreach (string warning in patched.Warnings)
                 context.Logger.LogWarning(null, input.Identity, "{0}", warning);
@@ -51,6 +52,9 @@ namespace Boku.ContentPipeline.Effects
             if (patched.SplitVertexShaders > 0)
                 context.Logger.LogMessage("{0}: {1} vertex shader copies for (vertex, pixel) shader pairs",
                     Path.GetFileName(sourceFile), patched.SplitVertexShaders);
+            if (patched.CtabRemapped.Count > 0)
+                context.Logger.LogMessage("{0}: GLSL registers placed by the D3D constant table (MonoGame's offsets disagreed) in: {1}",
+                    Path.GetFileName(sourceFile), string.Join(", ", patched.CtabRemapped));
             if (patched.RemappedShaders > 0)
                 context.Logger.LogMessage("{0}: remapped GLSL uniform registers in {1} shader(s)",
                     Path.GetFileName(sourceFile), patched.RemappedShaders);

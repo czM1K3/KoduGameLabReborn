@@ -44,6 +44,7 @@ namespace Boku.ContentPipeline.Effects
             public List<string> Defaults = new List<string>();
             public List<string> ResizedMatrices = new List<string>();
             public int RemappedShaders;
+            public List<string> CtabRemapped = new List<string>();
             public int SplitVertexShaders;
             public List<string> Warnings = new List<string>();
         }
@@ -106,7 +107,7 @@ namespace Boku.ContentPipeline.Effects
             public byte[] Attributes;               // raw attribute block (count byte included)
         }
 
-        public static Result Patch(byte[] code, List<HlslUniform> declared)
+        public static Result Patch(byte[] code, List<HlslUniform> declared, List<D3D9ShaderConstants> constantTables = null)
         {
             var result = new Result();
             int version = code[4];
@@ -251,9 +252,18 @@ namespace Boku.ContentPipeline.Effects
                 layoutChanged |= Relayout(cb, parameters, result);
 
             // (4) GLSL register remap.
-            foreach (ShaderRecord s in shaders)
+            if (constantTables != null && constantTables.Count != shaders.Count)
             {
-                byte[] fixedCode = RemapGlsl(s, cbuffers, result);
+                result.Warnings.Add(string.Format("{0} D3D constant tables for {1} shaders; GLSL registers follow MonoGame's offsets", constantTables.Count, shaders.Count));
+                constantTables = null;
+            }
+            for (int si = 0; si < shaders.Count; si++)
+            {
+                ShaderRecord s = shaders[si];
+                List<D3D9Constant> ctab = null;
+                if (constantTables != null && (s.Entrypoint == null || s.Entrypoint == constantTables[si].Entrypoint))
+                    ctab = constantTables[si].Constants;
+                byte[] fixedCode = RemapGlsl(s, cbuffers, parameters, ctab, result);
                 if (fixedCode != s.Bytecode)
                 {
                     s.Bytecode = fixedCode;
@@ -538,7 +548,7 @@ namespace Boku.ContentPipeline.Effects
         /// constant buffer puts it. Returns the same array if the bytecode is not MojoShader GLSL
         /// or nothing changes.
         /// </summary>
-        static byte[] RemapGlsl(ShaderRecord s, List<CBuffer> cbuffers, Result result)
+        static byte[] RemapGlsl(ShaderRecord s, List<CBuffer> cbuffers, List<Param> parameters, List<D3D9Constant> ctab, Result result)
         {
             // Latin-1 keeps every byte as one char, so the rest of the text round-trips exactly.
             Encoding latin1 = Encoding.Latin1;
@@ -554,11 +564,42 @@ namespace Boku.ContentPipeline.Effects
             }
             CBuffer cb = cbuffers[s.CBufferIndices[0]];
 
-            Func<int, int> map = reg =>
+            // MonoGame's offsets taken as D3D registers. MonoGame packs arrays first, so this is
+            // only right when fxc happened to allocate the arrays first too.
+            Func<int, int> byOffsets = reg =>
             {
                 foreach (int[] e in cb.Map)
                     if (reg >= e[0] && reg < e[0] + e[1])
                         return e[2] + (reg - e[0]);
+                return -1;
+            };
+            // The shader's CTAB: D3D register N belongs to uniform X, placed at X's new offset.
+            Func<int, int> byCtab = reg =>
+            {
+                if (ctab == null)
+                    return -1;
+                foreach (D3D9Constant c in ctab)
+                {
+                    if (c.RegisterSet != D3D9Constant.Float4 || reg < c.Index || reg >= c.Index + c.Count)
+                        continue;
+                    for (int k = 0; k < cb.ParamIndices.Count; k++)
+                        if (parameters[cb.ParamIndices[k]].Name == c.Name)
+                            return cb.Offsets[k] / 16 + (reg - c.Index);
+                }
+                return -1;
+            };
+            bool ctabDiffers = false;
+            Func<int, int> map = reg =>
+            {
+                int old = byOffsets(reg);
+                int idx = byCtab(reg);
+                if (idx >= 0)
+                {
+                    ctabDiffers |= idx != old;
+                    return idx;
+                }
+                if (old >= 0)
+                    return old;
                 result.Warnings.Add(string.Format("shader {0}: register c{1} is outside every parameter", s.Entrypoint, reg));
                 return reg;
             };
@@ -576,6 +617,8 @@ namespace Boku.ContentPipeline.Effects
                 maxIndex = Math.Max(maxIndex, idx);
                 return "#define ARRAYBASE_" + m.Groups[1].Value + " " + idx;
             });
+            if (ctabDiffers)
+                result.CtabRemapped.Add(s.Entrypoint ?? "?");
             int size = Math.Max(cb.NewRegisters, maxIndex + 1);
             glsl = UniformArrayRx.Replace(glsl, "uniform vec4 $1_uniforms_vec4[" + size + "];", 1);
 
