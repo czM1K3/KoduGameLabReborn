@@ -5,7 +5,7 @@ Port of Kodu Game Lab (XNA 4.0) to MonoGame 3.8.6.1 / .NET 9.
 
 ## Paths
 - `E:\Kodu\KoduGameLabReborn` — this repo, the only place to make changes.
-- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.**
+- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.** The build no longer needs it, except `RequiredFonts\BRLNSDB.TTF` and the `.contentproj` metadata when regenerating the `.mgcb` files.
 - `E:\Kodu\KoduOriginalCompiled` — original binaries/content for reference. **Read-only**, can't be run here.
 
 ## Build
@@ -28,7 +28,7 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 ## Layout
 - `Boku/` — the game (copied from `KoduOriginal/main/Boku`, same folder structure)
 - `Boku/Platform/{Common,Windows}` — all OS-specific code behind interfaces
-- `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources stay in `KoduOriginal` (not copied, PORTING_NOTES D8)
+- `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources are in `Boku/Content/**` themselves (imported by `tools/Import-Assets.ps1`, binary types in **Git LFS**, run `git lfs install` once and clone with LFS; PORTING_NOTES D8). `Boku/Content/Prebuilt/` = XNA-built model `.xnb` for the FBX 6.x models
 - `BokuShared/` — shared lib (from the original)
 - `Boku.ContentPipeline/` — mgcb extension (ported custom processors, and `Effects/` = `KoduEffectProcessor`/`MgfxPatcher`, which make MonoGame GL effects behave like XNA's; PORTING_NOTES R10)
 - `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test, model checker, `--fx` effect dump), `Drive-Game.ps1` (scripted clicks/keys/touch taps/screenshots of the running game), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame)
@@ -39,5 +39,5 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 - Keep the original MIT copyright headers on copied files.
 - Fix build errors in batches by category.
 - Commit small logical steps (`Port: <what>`). Never commit bin/obj.
-- Don't add new Windows-only dependencies outside `Platform/Windows`.
+- Don't commit large binary assets outside the LFS patterns in `.gitattributes`; check `git lfs ls-files` after adding assets. Don't add new Windows-only dependencies outside `Platform/Windows`.
 - Generated files (`*.mgcb`, `*.props` in `Boku/Content*`) change only through `tools/Generate-Mgcb.ps1`.

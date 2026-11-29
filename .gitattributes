@@ -1,0 +1,19 @@
+# Game assets (imported by tools/Import-Assets.ps1). Binary assets go to Git LFS.
+Boku/Content/**/*.xwb  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.xgs  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.dds  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.tga  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.png  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.bmp  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.jpg  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.Map  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.fbx  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.xnb  filter=lfs diff=lfs merge=lfs -text
+
+# Text assets stay in plain git, but without line-ending conversion (levels and settings must stay byte-identical).
+Boku/Content/**/*.xml  -text
+Boku/Content/**/*.Xml  -text
+Boku/Content/**/*.csv  -text
+Boku/Content/**/*.txt  -text
+Boku/Content/**/*.spritefont -text
+Boku/Content/**/*.xsb  -text
