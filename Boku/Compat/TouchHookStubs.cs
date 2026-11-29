@@ -15,17 +15,13 @@ namespace TouchHook
 {
     public enum HookType { WH_GETMESSAGE = 3, WH_CALLWNDPROC = 4 }
 
+    // PORT (Phase 7): only the fields UnityTouchEmulation reads (the WM_TOUCH mask/flags/contact size are gone).
     public class TouchEventArgs : EventArgs
     {
-        public bool IsPrimaryContact { get { return false; } }
         public int x;
         public int y;
         public int id;
-        public int mask;
-        public int flags;
         public int time;
-        public int contactX;
-        public int contactY;
     }
 
     public class WM_TouchHook

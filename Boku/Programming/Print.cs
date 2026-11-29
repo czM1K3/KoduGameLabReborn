@@ -473,65 +473,12 @@ namespace Boku.Programming
         {
             // PORT: the original showed a WinForms PrintDialog and then printed the page via System.Drawing.Printing.
             // There is no cross-platform print dialog, and printing silently to the default printer would be a
-            // behavior change, so printing is disabled until a platform print dialog exists (Phase 5).
+            // behavior change, so printing is disabled until a platform print dialog exists. The programs are
+            // still written to the text file, and its path is shown. (The System.Drawing.Printing code that
+            // printed the file, PageToPrinter/PrintDocumentPrintPage, was removed in Phase 7.)
             Boku.Platform.PortLog.Write("Print requested but not supported yet: " + fullPath);
             Boku.Platform.MessageBox.Show("Printing is not supported in this version yet.\n" + fullPath);
         }   // end of SendToPrinter()
-
-        static System.IO.StreamReader fileToPrint;
-        static System.Drawing.Font printFont;
-        static System.Drawing.Printing.PrintDocument printDocument;
-
-        private static void PageToPrinter(string fullPath, System.Drawing.Printing.PrinterSettings printerSettings)  // PORT: was PrintDialog
-        {
-            try
-            {
-                printDocument = new System.Drawing.Printing.PrintDocument();
-                // Set the output to go to the print the user picked.
-                printDocument.PrinterSettings = printerSettings;
-
-                printDocument.PrintPage += PrintDocumentPrintPage;
-
-                // This suppresses the status dialog which can cause full screen Kodu to minimize.
-                printDocument.PrintController = new System.Drawing.Printing.StandardPrintController();
-
-                fileToPrint = new System.IO.StreamReader(fullPath);
-                printFont = new System.Drawing.Font("Arial", 10);
-                printDocument.Print();
-                fileToPrint.Close();
-            }
-            catch (Exception e)
-            {
-                if (e != null)
-                {
-                }
-            }
-        }
-
-        private static void PrintDocumentPrintPage(object sender, System.Drawing.Printing.PrintPageEventArgs e)
-        {
-            float yPos = 0f;
-            int count = 0;
-            float leftMargin = e.MarginBounds.Left;
-            float topMargin = e.MarginBounds.Top;
-            string line = null;
-            float linesPerPage = e.MarginBounds.Height / printFont.GetHeight(e.Graphics);
-            while (count < linesPerPage)
-            {
-                line = fileToPrint.ReadLine();
-                if (line == null)
-                {
-                    break;
-                }
-                yPos = topMargin + count * printFont.GetHeight(e.Graphics);
-                e.Graphics.DrawString(line, printFont, System.Drawing.Brushes.Black, leftMargin, yPos, new System.Drawing.StringFormat());
-                count++;
-            }
-            if (line != null)
-            {
-                e.HasMorePages = true;
-            }
-        }
 
         #endregion
 

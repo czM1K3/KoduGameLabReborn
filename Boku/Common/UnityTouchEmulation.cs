@@ -367,8 +367,8 @@ namespace Boku.Common
 
         public static void Update()
         {
-            // PORT: no WM_TOUCH message pump any more; read MonoGame's TouchPanel once per frame,
-            // which raises the Down/Move/Up handlers above.
+            // PORT: no WM_TOUCH message pump any more; Poll() drains the SDL finger events once per frame
+            // (Platform/Common/SdlTouch.cs), which raises the Down/Move/Up handlers above.
             if (cwTouchHook != null)
             {
                 cwTouchHook.Poll();
@@ -525,7 +525,7 @@ namespace Boku.Common
 
         private static Vector2 ScreenToClient(int x, int y)
         {
-            // PORT: TouchPanel already reports window client coordinates, so the original conversion from
+            // PORT: WM_TouchHook.Poll() already reports window client coordinates, so the original conversion from
             // desktop coordinates (window position + hand tuned frame margins of 28/50) is not needed.
             return new Vector2(x, y);
         }
