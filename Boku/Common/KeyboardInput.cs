@@ -795,7 +795,7 @@ namespace Boku.Common
 
             if (key >= Keys.A && key <= Keys.Z)
             {
-                kbdShift ^= Console.CapsLock;
+                kbdShift ^= Boku.Platform.LockKeys.CapsLock;   // PORT: Console.CapsLock is Windows-only
             }
 
             result = kbdShift ? keyCharMap[(int)key].shift : keyCharMap[(int)key].normal;

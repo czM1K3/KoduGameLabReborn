@@ -148,6 +148,18 @@ namespace Boku.Platform
             base.Draw(gameTime);
         }
 
+        // PORT: an exception escaping Run() skips OnExiting, and the using block in Program.Main disposes the
+        // game before the crash handler runs. The mouse sampling thread then hit an NRE in Game.IsActive
+        // (second crash, while the report was shown). Stop it before the platform goes away.
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                try { Boku.Common.MouseInput.StopMouseWorkerThread(); } catch (Exception) { }
+            }
+            base.Dispose(disposing);
+        }
+
         protected override void OnExiting(object sender, ExitingEventArgs args)
         {
             try

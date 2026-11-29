@@ -78,14 +78,14 @@ namespace Boku.Input
         {
             get
             {
-                return Console.CapsLock;
+                return Boku.Platform.LockKeys.CapsLock;   // PORT: Console.CapsLock is Windows-only
             }
         }
         public bool NumLock
         {
             get
             {
-                return Console.NumberLock;
+                return Boku.Platform.LockKeys.NumLock;   // PORT: Console.NumberLock is Windows-only
             }
         }
         
