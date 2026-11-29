@@ -51,7 +51,7 @@ float4x4	PreWorld = float4x4(1.f, 0.f, 0.f, 0.f,
 float4		Opacity = 1.f;
 
 #include "Flex.fx"
-#include "Skin.fx"
+#include "skin.fx" // PORT: file name case (Linux)
 
 struct DISTORT_VS_OUTPUT
 {

@@ -14,7 +14,7 @@ float4x4    WorldMatrix;
 #include "Fog.fx"
 #include "DOF.fx"
 #include "Flex.fx"
-#include "Skin.fx"
+#include "skin.fx" // PORT: file name case (Linux)
 #include "Light.fx"
 #include "Luz.fx"
 #include "PrepXform.fx"

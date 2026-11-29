@@ -41,9 +41,9 @@ $fallbackAssets = New-Object System.Collections.Generic.List[string]
 
 # PORT (R8): fonts that are not installed on a stock Windows. The spritefont is copied with FontName
 # changed to the TTF file name (MonoGame looks for "<FontName>.ttf" next to the .spritefont first);
-# the TTF is staged from RequiredFonts by Boku.csproj (not committed: font licence).
+# the TTF is committed in Boku/Content/Fonts (lower-case .ttf: MonoGame only probes lower-case extensions on Linux).
 $fontOverrides = @{
-    'Fonts/LineNumbers.spritefont' = @{ FontName = 'BRLNSDB'; Ttf = 'BRLNSDB.TTF' }
+    'Fonts/LineNumbers.spritefont' = @{ FontName = 'BRLNSDB'; Ttf = 'BRLNSDB.ttf' }
 }
 
 # Importer / processor names that exist in MonoGame under the same name.

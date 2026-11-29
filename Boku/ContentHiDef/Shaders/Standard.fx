@@ -15,7 +15,7 @@ float4x4    WorldMatrixInverseTranspose;
 #include "Fog.fx"
 #include "DOF.fx"
 #include "Flex.fx"
-#include "Skin.fx"
+#include "skin.fx" // PORT: file name case (Linux)
 #include "StandardLight.fx"
 #include "SurfaceLight.fx"
 #include "Luz.fx"
