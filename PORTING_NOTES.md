@@ -13,7 +13,7 @@ The shared memory between sessions. **Read this first every session; update it b
 **Phase:** 5 (platform code) is done, see the Phase 5 list in §4. Phase 4 (audio) is done, see R2 outcome. Phase 3 (content pipeline) is done: `dotnet build Boku/Boku.csproj` builds all content (about 50 s clean) and gives **0 errors**. `tools/ContentCheck` loads **1232/1232** built assets (1071 textures, 43 effects, 14 fonts, 103 models, Censor DB) through MonoGame's `ContentManager` with the real Boku readers. Plan approved by the user, D1 = DesktopGL.
 **Phase 6 (running game) in progress.** The game now runs end to end with the mouse: sign-in dialog → main menu (3D Kodu) → New World → editor (blank world and the sample worlds) → Play mode and back. Terrain, sky, water, roads, skinned and wind-animated models, particles (smoke), blob shadows, the 2D UI and GDI+ text render correctly as far as can be judged from screenshots (no reference screenshots of the original here). The rendering fixes are in R10 "Phase 6 outcome": four MonoGame GL effect bugs worked around at build time by `KoduEffectProcessor`/`MgfxPatcher`, plus one vertex format bug at load time (`ModelFixups`).
 Keyboard/text input, mouse wheel, gamepad, the programming UI, save/load, `.Kodu2` export/import and importing a world from the original Kodu now work too (Phase 6 checklist in §4). Closing the window no longer crashes (mouse thread, §5); the user saw no regressions after that fix (2026-11-29).
-**Next in Phase 6:** the graphical glitches the user has seen (to be described); write and run a small program (e.g. WHEN keyboard arrows DO move) in Play mode; the wider visual pass (all built-in worlds, actors, special effects); confirm old `.Kodu` (CAB) import from inside the game. Test with `tools/Drive-Game.ps1`.
+**Next in Phase 6:** the graphical glitches the user has seen (to be described); write and run a small program (e.g. WHEN keyboard arrows DO move) in Play mode; the wider visual pass (all built-in worlds, actors, special effects). Test with `tools/Drive-Game.ps1`.
 Phase 5 result: file dialogs, machine identity, touch and the x64 CAB import are done and tested where this machine allows; the GDI+ text rasterizer interface was deliberately deferred to Phase 7 (D3, R3). Phase 4 result: all 7 prebuilt XACT banks load with the MonoGame runtime and all 366 cues of the Sound Bank can be created and played (`tools/AudioCheck`), see R2.
 
 ---
@@ -26,7 +26,7 @@ Phase 5 result: file dialogs, machine identity, touch and the x64 CAB import are
 |---|---|---|---|
 | **Boku** | WinExe, net40, x86, XNA 4.0 (Reach, with a HiDef path) | The game. 654 compiled `.cs` files (866 on disk; the rest are dead or Xbox-only and not in the csproj) | **Port** |
 | **BokuShared** | Class library | `Auth`, `CmdLine`, `Compression` (GZip), `StorageHelper`, `Wire` (XmlSerializer DTOs), `XmlData`. Plain BCL code | **Port as is** (SDK-style lib) |
-| **Cab** | Class library | P/Invoke to `cabinet.dll` (FCI/FDI). Used by `LevelPackage` for the legacy `.Kodu` package format | **Port behind a platform interface** (Windows only) |
+| **Cab** | Class library | P/Invoke to `cabinet.dll` (FCI/FDI). Used by `LevelPackage` for the legacy `.Kodu` package format | ~~Port behind a platform interface~~ **Removed** in Phase 6 (R7) |
 | **TouchHook** | Class library | WinForms + Win32 hooks for WM_TOUCH/WM_GESTURE/mouse | **Drop.** Replace with MonoGame `TouchPanel`, stub the hooks |
 | **BokuContent** (`Boku/Content/BokuContent.contentproj`) | XNA content project | All game content (Reach) | **Convert to `.mgcb`** |
 | **ContentHiDef** | XNA content project | HiDef variants of 9 shaders, built in a post-build step | **Convert to `.mgcb`** (HiDef shaders) |
@@ -127,6 +127,8 @@ Also: the original swallowed every bank-load exception; `Audio.cs` now logs them
 
 *Phase 5 outcome (R7):* the ported `Cab` wrapper was written for x86 and **did not work on x64**: `FDINOTIFICATION.hf` and every FDI file handle (`FdiOpen/Read/Write/Close/Seek`, the `FdiNotify` return value) are `INT_PTR` in `fdi.h` but were `int`. Fixed in `Cabinet.cs`/`Decompressor.cs` (the handle is still an index into the stream list, converted at the callback boundary). Verified with `tools/CabCheck` against a cabinet made by `makecab` (`Level\` and `Stuff\` folders, extracted files byte-identical, 64-bit process). The FCI side (`Compressor`, old-format export) was **not** touched and is still x86-only; it is only used inside `#if WRITE_CAB_FILES`, which is not defined, so export of the old `.Kodu` format stays off. `.Kodu2` import/export already goes through `ZipArchive`/`ZipPackage` (Phase 2).
 
+*Phase 6 decision (R7, 2026-11-29):* **old `.Kodu` (CAB) support removed** at the user's request: `Platform/Windows/Cab/`, `tools/CabCheck/`, `LevelPackage.ImportLevels` (the CAB import), the `Compressor`/`Decompressor` subclasses and the `WRITE_CAB_FILES` export block are gone. `ImportAllLevels` only runs `ImportLevels2` (`.Kodu2`), and the import dialog filter is `*.Kodu2`. A `.Kodu` file dropped into `Imports` is ignored. This also drops the only remaining `cabinet.dll` dependency (one less Linux/macOS item).
+
 **R8 — SpriteFonts need installed fonts.** Calibri and Segoe UI come with Windows; `RequiredFonts/` (Berlin Sans, Creative Block BB, LilyUPC, Segoe UI Light) must be installed on the build machine, or the `.spritefont` files must point to the TTF files by path. *Proposal:* copy the TTFs into `Content/Fonts/` and reference them by file name; check the font licenses before committing (Microsoft fonts can't be redistributed → for Linux, use the XNA-built SpriteFont `.xnb` or a replacement font later).
 
 *Phase 3 outcome (R8):* all 14 built SpriteFonts use Arial, Calibri, Consolas, Segoe UI (stock Windows, found in `C:\Windows\Fonts`) except `LineNumbers` (Berlin Sans FB Demi). MonoGame wants `<FontName>.ttf` next to the spritefont, so the generator writes a copy of `LineNumbers.spritefont` with `FontName=BRLNSDB` and `Boku.csproj` stages `RequiredFonts\BRLNSDB.TTF` beside it at build time (`StageRequiredFonts`; the TTF is git-ignored for licence reasons). Fonts are baked into the `.xnb`, so a machine without them can still run the game. Linux/macOS builds still need the Windows fonts or replacements.
@@ -210,7 +212,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 ### Phase 5 — Platform code (done)
 - [x] Text rendering (R3): **deferred**, GDI+ kept without an interface (R3 outcome). Keyboard/text input (R6): `WinKeyboard` bridge from Phase 2; the unused `FindWindow` P/Invoke and the `PerfTimer` QueryPerformanceCounter P/Invokes are gone (Stopwatch). Clipboard: Win32 (Phase 2)
 - [x] Message boxes and crash report (Phase 2), machine identity (`IMachineIdentity`, R9 outcome), user paths (unchanged `Documents\SavedGames\Boku\Player1`)
-- [x] Level packages: `ZipArchive` import (Phase 2), Windows CAB import fixed for x64 and tested (R7 outcome), file open/save dialogs through comdlg32 (`Platform/Windows/WindowsFileDialogs.cs`; the open and save dialogs were shown and closed by a test program)
+- [x] Level packages: `ZipArchive` import (Phase 2), Windows CAB import fixed for x64 and tested (R7 outcome; removed again in Phase 6), file open/save dialogs through comdlg32 (`Platform/Windows/WindowsFileDialogs.cs`; the open and save dialogs were shown and closed by a test program)
 - [x] Touch → `TouchPanel` (`WM_TouchHook.Poll()` called from `Input.Update`). **Not tried with touch hardware**
 
 ### Phase 6 — Running game
@@ -219,12 +221,12 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - [x] Input: text entry (sign-in, save dialog description), Tab/Enter/Backspace/arrows/Esc/Home, mouse wheel zoom (fixed), right-click context menu. Gamepad/controller input works (tried by the user, 2026-11-29). IME/dead keys not tried (not testable here)
 - [x] Programming UI: Program from the context menu, WHEN/DO pie menus, adding a tile, Esc back to the editor. Running a written program not tried yet
 - [x] Audio heard in the game: confirmed by the user ("sounds good"), 2026-11-28
-- [x] Save/load: Save my world (thumbnails from the render target are correct, not flipped), Load World browser, load into editor, Export `.Kodu2` through the comdlg32 save dialog (dialog opens in front of the game window), Import from desktop through the open dialog. Same package layout as the original (`Level/ Stuff/ Thumbnail/ Terrain/` + `[Content_Types].xml`); no original-built `.Kodu2` here to compare byte for byte. Importing a world saved by the original Kodu works (tried by the user, 2026-11-29; whether the file was the old `.Kodu` CAB or `.Kodu2` was not recorded)
+- [x] Save/load: Save my world (thumbnails from the render target are correct, not flipped), Load World browser, load into editor, Export `.Kodu2` through the comdlg32 save dialog (dialog opens in front of the game window), Import from desktop through the open dialog. Same package layout as the original (`Level/ Stuff/ Thumbnail/ Terrain/` + `[Content_Types].xml`); no original-built `.Kodu2` here to compare byte for byte. Importing a world saved by the original Kodu works (tried by the user, 2026-11-29; `.Kodu2`). Old `.Kodu` (CAB) support removed (R7 Phase 6 decision)
 - [ ] Wider visual pass: all built-in worlds, every actor type, water/glass/ghost/distort effects, post effects (bloom, DOF), the HiDef-only `NoiseParticle2D` (R1 item 3)
 
 ### Phase 7 — Cleanup
 - [ ] Remove dead stubs, update notes, list known issues
-- [ ] Linux/macOS readiness list (path case, fonts, CAB, clipboard, IME)
+- [ ] Linux/macOS readiness list (path case, fonts, clipboard, IME)
 
 ---
 
@@ -252,12 +254,13 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 **Platform shims**
 - `Platform/Common/DialogShims.cs` — `MessageBox`/`Clipboard`/`DialogResult` with the WinForms call shape, used by the ~25 original call sites (only their namespace changed, in 14 files). Forward to `PlatformServices`.
 - `Platform/Windows/WindowsPlatform.cs` — Win32 `MessageBoxW`, clipboard, `GetSystemMetrics(SM_SWAPBUTTON)`. **File dialogs are stubs returning null.**
-- `Platform/Windows/Cab/*` — the `Cab` project copied as-is (namespace `Cab`, P/Invoke `cabinet.dll`) for legacy `.Kodu` import.
+- ~~`Platform/Windows/Cab/*`~~ — removed in Phase 6 with old `.Kodu` support (R7).
 - `Common/WinKeyboard.cs` — rewritten as a bridge to `Window.TextInput` (R6). Dead-key/IME handling now comes from SDL.
 - `Compat/TouchHookStubs.cs` — `TouchHook` namespace types kept for `UnityTouchEmulation`; `WM_TouchHook` now polls `TouchPanel.GetState()` (Pressed/Moved/Released → TouchDown/Move/Up, a missing Down is synthesized) and reports `TouchPanel.GetCapabilities()` as availability. `Common/UnityTouchEmulation.cs`: `Input.Update` calls `Poll()`, `ScreenToClient` returns the position as is (TouchPanel already gives client coordinates; the original subtracted the window position plus tuned frame margins 28/50) and the `+18,+18` hack that compensated for those margins is commented out.
 - `Platform/Common/IMachineIdentity.cs`, `Platform/Windows/WindowsMachineIdentity.cs`, `Common/Storage4.cs` (`Init`, new `LegacyStringHash`, `GetHashedMACAddress` removed) — see R9 outcome.
 - `Platform/Windows/WindowsFileDialogs.cs` — comdlg32 pickers behind `IPlatformDialogs` (WinForms filter string converted, multi-select parsed, owner is `GetActiveWindow()`, failures logged with `CommDlgExtendedError`).
-- `Platform/Windows/Cab/Cabinet.cs`, `Decompressor.cs` — FDI handles are `IntPtr` (R7 outcome). `tools/CabCheck/` (`CabCheck <file.cab> <folder>`, in the solution) links the Cab sources and extracts a cabinet.
+- ~~`Platform/Windows/Cab/Cabinet.cs`, `Decompressor.cs`, `tools/CabCheck/`~~ — removed in Phase 6 (R7).
+- `Common/LevelPackage.cs` — CAB import (`ImportLevels`), `Compressor`/`Decompressor` and the `WRITE_CAB_FILES` export block removed; `ImportAllLevels` imports `.Kodu2` only. `Scenes/MainMenu.cs` — import filter `*.Kodu2` (R7 Phase 6 decision).
 - `Common/PerfTimer.cs` (Stopwatch instead of Kernel32), `Common/KeyboardInput.cs` (unused `FindWindow` removed).
 - `Compat/XnaStubs.cs` — empty `Storage` namespace and the `NetworkSessionEndReason` enum. `Compat/GlobalUsings.cs` — `global using KeyboardInput = Boku.Common.KeyboardInput;` (MonoGame 3.8.6 has its own `Input.KeyboardInput`).
 
@@ -302,7 +305,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - **File open/save dialogs** (level export, import) work since Phase 5 but were not tried from inside the running game. The export dialog's default folder is the original's nonexistent `c:/My Documents/Kodu`, which comdlg32 ignores. The owner window is `GetActiveWindow()`; with a borderless full screen window the dialog may open behind it (check in Phase 6).
 - **Printing** disabled (see §5).
 - **Touch** reads `TouchPanel` since Phase 5 but was never tried with a touch screen. SDL also turns touches into mouse events, so a touch may act as a touch and a click at once (check in Phase 6). The `TitleScreenMode` notice for fewer than 5 touch points depends on `TouchPanel.GetCapabilities().MaximumTouchCount`.
-- **FCI / old `.Kodu` export** is x86-only and unused (`WRITE_CAB_FILES` is not defined).
+- ~~FCI / old `.Kodu` export~~ — removed with old `.Kodu` support (R7 Phase 6 decision).
 - **System text** (`SysFont`, GDI+) has not run yet in the port and is Windows-only (R3 outcome).
 - ~~Mouse wheel~~ — fixed: `MouseInput.Update` adds the MonoGame wheel delta to `accumulatedScrollValue` (what the old WndProc did with WM_MOUSEWHEEL).
 - **Text input control characters:** MonoGame raises `TextInput` for Backspace/Tab/Enter/Esc as well; `WinKeyboard` now forwards only non-control characters, because those keys are handled by `KeyboardInput`'s polled `OnKey` (the sign-in dialog toggled its focus twice on Tab otherwise). If a text field ever needs `'\t'`/`'\r'` as characters, handle them through `OnKey`.

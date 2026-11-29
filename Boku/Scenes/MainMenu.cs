@@ -759,9 +759,9 @@ namespace Boku
             bool levelsImported = false;
 
             // PORT: was a WinForms OpenFileDialog. Now goes through IPlatformDialogs.
-            // (Windows implementation is still a stub that returns null, see PORTING_NOTES.md.)
+            // PORT: old .Kodu (CAB) packages are no longer supported, so the filter is .Kodu2 only.
             string[] fullPaths = Boku.Platform.PlatformServices.Dialogs.ShowOpenFilesDialog(
-                "Import Kodu Levels", "Kodu Levels|*.Kodu2;*.Kodu", null);
+                "Import Kodu Levels", "Kodu Levels|*.Kodu2", null);
 
             if (fullPaths != null)
             {
