@@ -2071,7 +2071,16 @@ namespace Boku.Common
                 MouseInput.Middle.Reset();
                 MouseInput.Right.Reset();
             }
+
+            // PORT: log mode switches (keyboard/mouse, gamepad, touch), to check input on hardware we don't have.
+            if (activeMode != loggedMode)
+            {
+                loggedMode = activeMode;
+                Boku.Platform.PortLog.Write("Input mode: " + activeMode);
+            }
         }
+
+        private static InputMode loggedMode = InputMode.KeyboardMouse;
 
 
 

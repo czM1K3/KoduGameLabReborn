@@ -2,11 +2,14 @@
 // Licensed under the MIT license.
 
 // PORT (Phase 5): the original TouchHook project (WinForms + Win32 WM_TOUCH hooks) is dropped. This keeps the
-// event-shaped API that UnityTouchEmulation (Common.Input) was written against, but the events now come from
-// MonoGame's TouchPanel, polled once per frame via Poll(). Positions are window client coordinates.
+// event-shaped API that UnityTouchEmulation (Common.Input) was written against; the events are raised from
+// Poll(), once per frame. Positions are window client coordinates.
+// PORT (Phase 6): the events used to come from MonoGame's TouchPanel, which DesktopGL never fills (no touch
+// support in MonoGame 3.8.6.1 DesktopGL), so the game never switched to touch mode. They now come from SDL's
+// finger events (Boku.Platform.SdlTouch).
 using System;
 using System.Collections.Generic;
-using Microsoft.Xna.Framework.Input.Touch;
+using Boku.Platform;
 
 namespace TouchHook
 {
@@ -33,68 +36,74 @@ namespace TouchHook
         public event EventHandler<TouchEventArgs> TouchMove;
         public event EventHandler<TouchEventArgs> TouchUp;
 
-        // Ids that have been reported down and not yet up.
-        readonly HashSet<int> active = new HashSet<int>();
+        readonly List<SdlTouch.Contact> contacts = new List<SdlTouch.Contact>();
+        readonly List<SdlTouch.Contact> deferred = new List<SdlTouch.Contact>();
+        readonly HashSet<int> downThisFrame = new HashSet<int>();
 
         public WM_TouchHook(IntPtr windowHandle, HookType hookType) { }
-        public void InstallHook() { }
+
+        public void InstallHook()
+        {
+            SdlTouch.Start();
+        }
 
         public bool IsTouchAvailable()
         {
-            try { return TouchPanel.GetCapabilities().IsConnected; }
-            catch (Exception) { return false; }
+            return SdlTouch.Available && PlatformServices.MaxTouchPoints > 0;
         }
 
         public int GetMaxTouches()
         {
-            try { return TouchPanel.GetCapabilities().MaximumTouchCount; }
-            catch (Exception) { return 0; }
+            return PlatformServices.MaxTouchPoints;
         }
 
-        /// <summary>Reads TouchPanel and raises Down/Move/Up events. Call once per frame.</summary>
+        /// <summary>Raises Down/Move/Up for the finger events SDL reported since the last call. Call once per frame.</summary>
         public void Poll()
         {
-            TouchCollection state;
-            try { state = TouchPanel.GetState(); }
-            catch (Exception) { return; }
+            contacts.Clear();
+            contacts.AddRange(deferred);
+            deferred.Clear();
+            SdlTouch.Drain(contacts);
+            if (contacts.Count == 0)
+            {
+                return;
+            }
 
-            foreach (TouchLocation loc in state)
+            // A quick tap can deliver Down and Up in the same frame; the game would then never see the finger
+            // as touching. Hold such an Up (and anything after it) back to the next frame.
+            downThisFrame.Clear();
+            for (int i = 0; i < contacts.Count; ++i)
+            {
+                SdlTouch.Contact c = contacts[i];
+                if (c.Phase == SdlTouch.Phase.Down)
+                {
+                    downThisFrame.Add(c.Id);
+                }
+                else if (c.Phase == SdlTouch.Phase.Up && downThisFrame.Contains(c.Id))
+                {
+                    deferred.AddRange(contacts.GetRange(i, contacts.Count - i));
+                    contacts.RemoveRange(i, contacts.Count - i);
+                    break;
+                }
+            }
+
+            KoduGame host = KoduGame.Instance;
+            int width = host != null ? host.ClientWidth : 0;
+            int height = host != null ? host.ClientHeight : 0;
+
+            foreach (SdlTouch.Contact c in contacts)
             {
                 TouchEventArgs e = new TouchEventArgs();
-                e.id = loc.Id;
-                e.x = (int)loc.Position.X;
-                e.y = (int)loc.Position.Y;
+                e.id = c.Id;
+                e.x = (int)(c.X * width);
+                e.y = (int)(c.Y * height);
                 e.time = Environment.TickCount;
 
-                switch (loc.State)
+                switch (c.Phase)
                 {
-                    case TouchLocationState.Pressed:
-                        active.Add(loc.Id);
-                        Raise(TouchDown, e);
-                        break;
-
-                    case TouchLocationState.Moved:
-                        if (!active.Contains(loc.Id))
-                        {
-                            // Missed the press (it happened between polls): synthesize it.
-                            active.Add(loc.Id);
-                            Raise(TouchDown, e);
-                        }
-                        else
-                        {
-                            Raise(TouchMove, e);
-                        }
-                        break;
-
-                    case TouchLocationState.Released:
-                        if (!active.Contains(loc.Id))
-                        {
-                            // Pressed and released within one frame: report both.
-                            Raise(TouchDown, e);
-                        }
-                        active.Remove(loc.Id);
-                        Raise(TouchUp, e);
-                        break;
+                    case SdlTouch.Phase.Down: Raise(TouchDown, e); break;
+                    case SdlTouch.Phase.Move: Raise(TouchMove, e); break;
+                    case SdlTouch.Phase.Up: Raise(TouchUp, e); break;
                 }
             }
         }

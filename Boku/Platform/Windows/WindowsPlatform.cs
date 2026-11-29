@@ -13,6 +13,9 @@ namespace Boku.Platform.Windows
         [DllImport("user32.dll")] static extern int GetSystemMetrics(int index);
         public static bool MouseButtonsSwapped() { return GetSystemMetrics(23 /* SM_SWAPBUTTON */) != 0; }
 
+        /// <summary>Touch points the digitizer supports, 0 without a touch screen (SM_MAXIMUMTOUCHES).</summary>
+        public static int MaxTouchPoints() { return GetSystemMetrics(95 /* SM_MAXIMUMTOUCHES */); }
+
         public static void Register()
         {
             PlatformServices.Dialogs = new WindowsDialogs();

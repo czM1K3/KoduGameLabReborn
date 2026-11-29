@@ -42,6 +42,15 @@ namespace Boku.Platform
             get { return OperatingSystem.IsWindows() && Windows.WindowsPlatform.MouseButtonsSwapped(); }
         }
 
+        /// <summary>
+        /// PORT: touch points the touch screen supports, 0 if there is none or the OS can't tell. SDL only
+        /// learns about a touch device on its first touch, so this asks the OS instead (Windows only for now).
+        /// </summary>
+        public static int MaxTouchPoints
+        {
+            get { return OperatingSystem.IsWindows() ? Windows.WindowsPlatform.MaxTouchPoints() : 0; }
+        }
+
         public static void Init()
         {
             if (OperatingSystem.IsWindows())

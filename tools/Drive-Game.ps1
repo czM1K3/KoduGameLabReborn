@@ -6,6 +6,7 @@
 #   wait:<seconds>   sleep
 #   click:<x>,<y>    left click at window coordinates (window rect, title bar included)
 #   rclick:<x>,<y>   right click
+#   tap:<x>,<y>      touch tap (Windows touch injection, no touch screen needed)
 #   move:<x>,<y>     move the mouse
 #   wheel:<notches>  mouse wheel at the current cursor position (+ = away from the user)
 #   key:<keys>       SendKeys syntax, for typing text (key:Hello)
@@ -40,6 +41,34 @@ public static class KoduDriveWin32 {
     [DllImport("user32.dll")] public static extern void mouse_event(int flags, int dx, int dy, int data, int extra);
     [DllImport("user32.dll")] public static extern void keybd_event(byte vk, byte scan, int flags, int extra);
     [DllImport("user32.dll")] public static extern uint MapVirtualKey(uint code, uint mapType);
+
+    // Touch injection (Windows 8+, works without a touch screen).
+    [StructLayout(LayoutKind.Sequential)] public struct POINT { public int X, Y; }
+    [StructLayout(LayoutKind.Sequential)] public struct POINTER_INFO {
+        public int pointerType; public uint pointerId; public uint frameId; public int pointerFlags;
+        public IntPtr sourceDevice; public IntPtr hwndTarget;
+        public POINT ptPixelLocation, ptHimetricLocation, ptPixelLocationRaw, ptHimetricLocationRaw;
+        public uint dwTime; public uint historyCount; public int InputData; public uint dwKeyStates;
+        public ulong PerformanceCount; public int ButtonChangeType;
+    }
+    [StructLayout(LayoutKind.Sequential)] public struct POINTER_TOUCH_INFO {
+        public POINTER_INFO pointerInfo; public int touchFlags; public int touchMask;
+        public RECT rcContact, rcContactRaw; public uint orientation, pressure;
+    }
+    [DllImport("user32.dll", SetLastError = true)] public static extern bool InitializeTouchInjection(uint maxCount, int mode);
+    [DllImport("user32.dll", SetLastError = true)] public static extern bool InjectTouchInput(uint count, [In] POINTER_TOUCH_INFO[] contacts);
+    static bool touchReady;
+    public static void Touch(int x, int y, int flags) {
+        if (!touchReady) { touchReady = InitializeTouchInjection(1, 1 /* TOUCH_FEEDBACK_DEFAULT */); }
+        var c = new POINTER_TOUCH_INFO();
+        c.pointerInfo.pointerType = 2;   // PT_TOUCH
+        c.pointerInfo.pointerFlags = flags;
+        c.pointerInfo.ptPixelLocation.X = x; c.pointerInfo.ptPixelLocation.Y = y;
+        c.touchMask = 7;                 // contact area, orientation, pressure
+        c.rcContact.Left = x - 2; c.rcContact.Right = x + 2; c.rcContact.Top = y - 2; c.rcContact.Bottom = y + 2;
+        c.orientation = 90; c.pressure = 32000;
+        if (!InjectTouchInput(1, new[] { c })) { throw new System.ComponentModel.Win32Exception(); }
+    }
 }
 "@
 
@@ -72,6 +101,13 @@ foreach ($step in $Steps.Split(';')) {
         'wait'   { Start-Sleep -Milliseconds ([double]$arg * 1000) }
         'move'   { $r = Get-GameRect; $x, $y = $arg.Split(','); [KoduDriveWin32]::SetCursorPos($r.Left + [int]$x, $r.Top + [int]$y) | Out-Null }
         'click'  { Send-Click $arg 2 4 }
+        'tap'    {
+            # Injected touch: down, a few held frames, up (flags: DOWN|INRANGE|INCONTACT, UPDATE|INRANGE|INCONTACT, UP).
+            $r = Get-GameRect; $x, $y = $arg.Split(','); $x = $r.Left + [int]$x; $y = $r.Top + [int]$y
+            [KoduDriveWin32]::Touch($x, $y, 0x10006)
+            for ($i = 0; $i -lt 6; $i++) { Start-Sleep -Milliseconds 25; [KoduDriveWin32]::Touch($x, $y, 0x20006) }
+            [KoduDriveWin32]::Touch($x, $y, 0x40000)
+        }
         'rclick' { Send-Click $arg 8 16 }
         'press'  {
             # Held for 100 ms: the game polls Keyboard.GetState() once per frame, so SendKeys'
