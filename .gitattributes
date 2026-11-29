@@ -1,19 +1,20 @@
 # Game assets (imported by tools/Import-Assets.ps1). Binary assets go to Git LFS.
-Boku/Content/**/*.xwb  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.xgs  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.dds  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.tga  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.png  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.bmp  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.jpg  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.Map  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.fbx  filter=lfs diff=lfs merge=lfs -text
-Boku/Content/**/*.xnb  filter=lfs diff=lfs merge=lfs -text
+# PORT: extensions are case-insensitive globs: on Linux git matches attributes case-sensitively, so *.dds
+# did not cover the .DDS/.Dds files and they were checked out as LFS pointer text.
+Boku/Content/**/*.[xX][wW][bB]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[xX][gG][sS]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[dD][dD][sS]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[tT][gG][aA]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[pP][nN][gG]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[bB][mM][pP]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[jJ][pP][gG]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[mM][aA][pP]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[fF][bB][xX]  filter=lfs diff=lfs merge=lfs -text
+Boku/Content/**/*.[xX][nN][bB]  filter=lfs diff=lfs merge=lfs -text
 
 # Text assets stay in plain git, but without line-ending conversion (levels and settings must stay byte-identical).
-Boku/Content/**/*.xml  -text
-Boku/Content/**/*.Xml  -text
-Boku/Content/**/*.csv  -text
-Boku/Content/**/*.txt  -text
-Boku/Content/**/*.spritefont -text
-Boku/Content/**/*.xsb  -text
+Boku/Content/**/*.[xX][mM][lL]  -text
+Boku/Content/**/*.[cC][sS][vV]  -text
+Boku/Content/**/*.[tT][xX][tT]  -text
+Boku/Content/**/*.[sS][pP][rR][iI][tT][eE][fF][oO][nN][tT] -text
+Boku/Content/**/*.[xX][sS][bB]  -text
