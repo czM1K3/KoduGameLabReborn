@@ -5,8 +5,6 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Drawing;
-using System.Drawing.Imaging;
 using System.Text;
 
 using Microsoft.Xna.Framework;
@@ -19,7 +17,6 @@ namespace Boku.Common
     using Color = Microsoft.Xna.Framework.Color;
 
     using Rectangle = System.Drawing.Rectangle;
-    using TextRenderingHint = System.Drawing.Text.TextRenderingHint;
 
 	public static partial class SysFont
 	{
@@ -37,7 +34,7 @@ namespace Boku.Common
                                         // gets thicker.  We do, however, stretch the clipRect if needed.
             public float cameraZoom;    // Zoom from camera.  Needed to scale a bunch of things.
 
-            public SizeF size;          // Size of layed out glyphs without padding.
+            public System.Drawing.SizeF size;          // Size of layed out glyphs without padding.
             public System.Drawing.RectangleF clipRect;
 
             public Color outlineColor;
@@ -95,7 +92,7 @@ namespace Boku.Common
 
                 Vector2 textSize = font.MeasureString(text);
 
-                entry.size = new SizeF(textSize.X + 2.0f * cameraZoom * outlineWidth, textSize.Y);
+                entry.size = new System.Drawing.SizeF(textSize.X + 2.0f * cameraZoom * outlineWidth, textSize.Y);
                 if (clipRect == default(RectangleF))
                 {
                     // No clipRect was given so make one to fit the text.

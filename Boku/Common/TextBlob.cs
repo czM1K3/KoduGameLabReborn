@@ -781,7 +781,7 @@ namespace Boku.Common
                         {
                             float keyFontSize = 30.0f;
                             string keyFontName = "Calibri";
-                            System.Drawing.FontStyle keyFontStyle = System.Drawing.FontStyle.Regular;
+                            FontStyle keyFontStyle = FontStyle.Regular;   // PORT (D3): was System.Drawing.FontStyle
 
                             // Use the next smaller size font for keycap display.  Note this
                             // is really tied to whatever system fonts we happen to have.

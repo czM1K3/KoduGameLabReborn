@@ -8,8 +8,7 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Drawing;
-using System.Drawing.Imaging;
+using Boku.Platform;   // PORT: GDI+ moved behind ISystemFontRasterizer (D3)
 using System.Text;
 #if PARALLEL
 using System.Threading.Tasks;
@@ -25,7 +24,6 @@ namespace Boku.Common
     using Color = Microsoft.Xna.Framework.Color;
 
     using Rectangle = System.Drawing.Rectangle;
-    using TextRenderingHint = System.Drawing.Text.TextRenderingHint;
 
     /// <summary>
     /// Static class to provide system style font rendering for XNA apps.
@@ -38,8 +36,8 @@ namespace Boku.Common
         static public int MaxWidth = 2048;
         static public int MaxHeight = 1024;
 
-        static Graphics graphics;
-        static Bitmap bitmap;
+        // PORT (D3): was a GDI+ Graphics + Bitmap pair; the bitmap now lives in the rasterizer.
+        static ISystemFontRasterizer rasterizer;
         static byte[][] argbValues;
         static string mostRecentlyRenderedString;   // string which matches content of bitmap.  This allows repeated rendering of 
                                                     // text bigger than the cache size to also act as if it is cached.  Note this
@@ -49,10 +47,6 @@ namespace Boku.Common
         // clipping when text would exceed bitmap area.
         static Rectangle bitmapRect;
         static Microsoft.Xna.Framework.Rectangle targetRect;
-
-        static SolidBrush brushBlack;
-        static SolidBrush brushWhite;
-        static StringFormat format;
 
         static SpriteCamera camera;             // Camera set for current batch.
         static bool inBatch = false;
@@ -66,8 +60,6 @@ namespace Boku.Common
 
         static List<CacheEntry> cacheList = new List<CacheEntry>();
 
-        static System.Drawing.Drawing2D.Matrix identityMatrix = new System.Drawing.Drawing2D.Matrix();
-
         static int frame = -1;
         static int numMisses;
         static int numCached;       // Number served by the cache.
@@ -78,9 +70,10 @@ namespace Boku.Common
 
         #region Accessors
 
-        public static Graphics Graphics
+        /// <summary>PORT (D3): replaces the GDI+ Graphics accessor (SystemFont used it to measure).</summary>
+        public static ISystemFontRasterizer Rasterizer
         {
-            get { return graphics; }
+            get { return rasterizer; }
         }
 
         #endregion
@@ -102,7 +95,9 @@ namespace Boku.Common
                 CacheEntry.MaxEntries = 2;
             }
 
-            bitmap = new Bitmap(width, height, PixelFormat.Format32bppPArgb);
+            // PORT (D3): the GDI+ bitmap/graphics setup moved into the rasterizer.
+            rasterizer = PlatformServices.CreateTextRasterizer();
+            rasterizer.Init(width, height);
 
             bitmapRect = new System.Drawing.Rectangle(0, 0, width, height);
 
@@ -111,15 +106,6 @@ namespace Boku.Common
             {
                 argbValues[j] = new byte[width * 4];
             }
-
-            graphics = Graphics.FromImage(bitmap);
-            graphics.TextRenderingHint = TextRenderingHint.AntiAlias;
-
-            format = new StringFormat();
-            brushBlack = new SolidBrush(System.Drawing.Color.Black);
-            brushWhite = new SolidBrush(System.Drawing.Color.White);
-
-            graphics.Clear(System.Drawing.Color.Transparent);
 
             systemFonts = new Dictionary<string, SystemFont>();
             entries = new List<BatchEntry>();
@@ -141,10 +127,7 @@ namespace Boku.Common
             {
                 font.Font.Dispose();
             }
-            brushBlack.Dispose();
-            format.Dispose();
-            graphics.Dispose();
-            bitmap.Dispose();
+            rasterizer.Dispose();   // PORT (D3): was the GDI+ brush/format/graphics/bitmap
 
             BokuGame.Release(ref texture);
 
@@ -246,7 +229,7 @@ namespace Boku.Common
                     // Grow batchRect to include this entry.
                     batchRectF = System.Drawing.RectangleF.Union(batchRectF, entry.clipRect);
 
-                    cacheString += entry.text + entry.textColor.ToString() + entry.font.Font.ToString() + entry.font.Font.SizeInPoints.ToString();
+                    cacheString += entry.text + entry.textColor.ToString() + entry.font.Font.ToString() + entry.font.Font.Size.ToString();
                     if (entry.outlineWidth != 0)
                     {
                         cacheString += entry.outlineColor.ToString() + entry.outlineWidth.ToString();
@@ -329,11 +312,11 @@ namespace Boku.Common
                         cacheList.Insert(0, ce);
 
                         // Draw each entry to the bitmap.
-                        DrawIntoBitmap(entries, bitmap, offset);
+                        DrawIntoBitmap(entries, offset);
 
                         // Move the data from the bitmap to the texture.
                         Microsoft.Xna.Framework.Rectangle cachedTargetRect;
-                        CopyBitmapToTexture(clipRect, bitmapRect, bitmap, ce.Texture, textureColorData, out cachedTargetRect);
+                        CopyBitmapToTexture(clipRect, bitmapRect, ce.Texture, textureColorData, out cachedTargetRect);
 
                         // Render the texture to the backbuffer.
                         RenderTexture(camera, ce.Texture, cachedTargetRect, offset);
@@ -341,7 +324,7 @@ namespace Boku.Common
                         // Clear the bitmap for next call.
                         // TODO (****) is there a dirty rect version of this that is faster?
                         // Maybe try DrawRectangle?
-                        graphics.Clear(System.Drawing.Color.Transparent);
+                        rasterizer.Clear();   // PORT: was graphics.Clear(Transparent)
 
                         // Save info for cache testing.
                         ce.TargetRect = cachedTargetRect;
@@ -358,10 +341,10 @@ namespace Boku.Common
                     if (cacheString != mostRecentlyRenderedString)
                     {
                         // Draw each entry to the bitmap.
-                        DrawIntoBitmap(entries, bitmap, offset);
+                        DrawIntoBitmap(entries, offset);
 
                         // Move the data from the bitmap to the texture.
-                        CopyBitmapToTexture(clipRect, bitmapRect, bitmap, texture, textureColorData, out targetRect);
+                        CopyBitmapToTexture(clipRect, bitmapRect, texture, textureColorData, out targetRect);
 
                         mostRecentlyRenderedString = cacheString;
 #if DEBUG_SPEW
@@ -381,7 +364,7 @@ namespace Boku.Common
                     // Clear the bitmap for next call.
                     // TODO (****) is there a dirty rect version of this that is faster?
                     // Maybe try DrawRectangle?
-                    graphics.Clear(System.Drawing.Color.Transparent);
+                    rasterizer.Clear();   // PORT: was graphics.Clear(Transparent)
                 }
 
                 inBatch = false;
@@ -401,74 +384,20 @@ namespace Boku.Common
 
         #region Internal
 
-        static void DrawIntoBitmap(List<BatchEntry> entries, Bitmap bitmap, Point offset)
+        static void DrawIntoBitmap(List<BatchEntry> entries, Point offset)
         {
             // Draw each entry to the bitmap.
+            // PORT (D3): the GDI+ drawing (DrawString, or an outlined GraphicsPath, under a scale transform)
+            // moved into the rasterizer. Position and outline width are computed here as before.
+
+            float zoom = camera != null ? camera.Zoom : 1.0f;
 
             foreach (BatchEntry entry in entries)
             {
-                System.Drawing.Color brushColorFill = System.Drawing.Color.FromArgb(entry.textColor.A, entry.textColor.R, entry.textColor.G, entry.textColor.B);
-                SolidBrush brushFill = new SolidBrush(brushColorFill);
+                Vector2 position = new Vector2(entry.position.X - offset.X - entry.font.Padding, entry.position.Y - offset.Y);
 
-                PointF position = new PointF(entry.position.X - offset.X - entry.font.Padding, entry.position.Y - offset.Y);
-
-                bool scaled = false;
-                if (entry.scaling != Vector2.One)
-                {
-                    System.Drawing.Drawing2D.Matrix mat = new System.Drawing.Drawing2D.Matrix();
-                    mat.Scale(entry.scaling.X, entry.scaling.Y);
-                    graphics.Transform = mat;
-                    scaled = true;
-                }
-
-                // Draw outlined?
-                if (entry.outlineWidth != 0)
-                {
-                    System.Drawing.Color brushColorOutline = System.Drawing.Color.FromArgb(entry.outlineColor.A, entry.outlineColor.R, entry.outlineColor.G, entry.outlineColor.B);
-                    SolidBrush brushOutline = new SolidBrush(brushColorOutline);
-
-                    System.Drawing.Drawing2D.GraphicsPath myPath = new System.Drawing.Drawing2D.GraphicsPath();
-
-                    StringFormat format = StringFormat.GenericDefault;
-
-                    // Add the string to the path.
-                    myPath.AddString(entry.text,
-                        entry.font.Font.FontFamily,
-                        (int)entry.font.Font.Style,
-                        entry.font.Font.Size * 96.0f / 72.0f,
-                        position,
-                        format);
-
-                    // Draw outline.
-                    graphics.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
-                    float zoom = camera != null ? camera.Zoom : 1.0f;
-                    // We use 2 * outlineWidth since stroke is centered on edge of text.  For instance,
-                    // to get an outline of 3 pixels we need to have a 6 pixel wide stroke since half
-                    // the outline stroke will be hidden underneath the main glyph rendering.
-                    Pen pen = new Pen(brushOutline, 2.0f * entry.outlineWidth * zoom);
-                    pen.LineJoin = System.Drawing.Drawing2D.LineJoin.Round;
-                    graphics.DrawPath(pen, myPath);
-
-                    // Fill in center.
-                    graphics.FillPath(brushFill, myPath);
-
-                    format.Dispose();
-                    myPath.Dispose();
-                    brushOutline.Dispose();
-                }
-                else
-                {
-                    // Non-outlined case.
-                    // Render text with offset.
-                    graphics.DrawString(entry.text, entry.font.Font, brushFill, position);
-                }
-
-                if (scaled)
-                {
-                    graphics.Transform = identityMatrix;
-                }
-
-                brushFill.Dispose();
+                rasterizer.DrawString(entry.font.Font, entry.text, position, entry.textColor, entry.scaling,
+                    entry.outlineColor, entry.outlineWidth != 0 ? entry.outlineWidth * zoom : 0.0f);
             }
         }   // end of DrawIntoBitmap()
 
@@ -481,7 +410,7 @@ namespace Boku.Common
         /// <param name="texture"></param>
         /// <param name="textureData"></param>
         /// <param name="targetRect"></param>
-        static void CopyBitmapToTexture(Rectangle batchRect, Rectangle bitmapRect, Bitmap bitmap, Texture2D texture, Color[] textureData, out Microsoft.Xna.Framework.Rectangle targetRect)
+        static void CopyBitmapToTexture(Rectangle batchRect, Rectangle bitmapRect, Texture2D texture, Color[] textureData, out Microsoft.Xna.Framework.Rectangle targetRect)
         {
             //
             // Transfer the results from the bitmap to the texture.
@@ -495,17 +424,8 @@ namespace Boku.Common
             // Note this needs to take into account the offset value.
 
 
-            // Lock down source bits. 
-            BitmapData bmpData = bitmap.LockBits(batchRect, ImageLockMode.ReadOnly, PixelFormat.Format32bppArgb);
-
-            // Get the address of the first line.
-            IntPtr ptr = bmpData.Scan0;
-            // Copy data for each scanline.
-            for (int i = 0; i < bmpData.Height; i++)
-            {
-                System.Runtime.InteropServices.Marshal.Copy(ptr + i * bmpData.Stride, argbValues[i], 0, bmpData.Width * 4);
-            }
-            bitmap.UnlockBits(bmpData);
+            // PORT (D3): was Bitmap.LockBits + Marshal.Copy; same BGRA rows from the rasterizer.
+            rasterizer.ReadPixels(new Microsoft.Xna.Framework.Rectangle(batchRect.X, batchRect.Y, batchRect.Width, batchRect.Height), argbValues);
 
 
             // Copy the data to the texture's local memory array.

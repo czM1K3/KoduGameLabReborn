@@ -5,13 +5,13 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using System.Drawing;
-using System.Drawing.Imaging;
 using System.Text;
 
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Content;
 using Microsoft.Xna.Framework.Graphics;
+
+using Boku.Platform;   // PORT (D3): ISystemFontFace replaces System.Drawing.Font
 
 namespace Boku.Common
 {
@@ -22,10 +22,10 @@ namespace Boku.Common
     /// </summary>
     public class SystemFont
     {
-        Font font;
-        float padding;
+        // PORT (D3): was a System.Drawing.Font; the GDI+ measuring code moved to GdiTextRasterizer.
+        ISystemFontFace font;
 
-        public Font Font
+        public ISystemFontFace Font
         {
             get { return font; }
         }
@@ -36,30 +36,17 @@ namespace Boku.Common
         /// </summary>
         public float Padding
         {
-            get
-            {
-                if (padding == 0)
-                {
-                    Graphics graphics = SysFont.Graphics;
-
-                    StringFormat format = new StringFormat(StringFormatFlags.MeasureTrailingSpaces);
-                    SizeF m = graphics.MeasureString("M", font, PointF.Empty, format);
-                    SizeF mm = graphics.MeasureString("MM", font, PointF.Empty, format);
-
-                    padding = Math.Max(0.0f, (2.0f * m.Width - mm.Width) / 2.0f);
-                }
-                return padding;
-            }
+            get { return font.Padding; }
         }
 
         public int LineSpacing
         {
-            get { return (int)font.GetHeight(); }
+            get { return font.LineSpacing; }
         }
 
-        public SystemFont(string familyName, float emSize, System.Drawing.FontStyle style = FontStyle.Regular)
+        public SystemFont(string familyName, float emSize, FontStyle style = FontStyle.Regular)
         {
-            font = new Font(familyName, emSize, style);
+            font = SysFont.Rasterizer.CreateFont(familyName, emSize, style);
         }
 
         /// <summary>
@@ -69,12 +56,7 @@ namespace Boku.Common
         /// <returns></returns>
         public Vector2 MeasureString(string text)
         {
-            Graphics graphics = SysFont.Graphics;
-            Vector2 result = Vector2.Zero;
-
-            StringFormat format = new StringFormat(StringFormatFlags.MeasureTrailingSpaces);
-            SizeF size = graphics.MeasureString(text, font, PointF.Empty, format);
-            result = new Vector2(size.Width, size.Height);
+            Vector2 result = font.MeasureString(text);
 
             // Remove padding.
             result.X -= 2.0f * Padding;

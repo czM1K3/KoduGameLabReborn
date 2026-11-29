@@ -88,6 +88,22 @@ namespace Boku.Platform
         }
         static string defaultUserFolder;
 
+        /// <summary>
+        /// PORT (D3, §7 item 1): SysFont's text rasterizer. Windows: GDI+ (the original look). Elsewhere, or with
+        /// the environment variable KODU_TEXT_RASTERIZER=fontstash: FontStashSharp.
+        /// </summary>
+        public static ISystemFontRasterizer CreateTextRasterizer()
+        {
+            bool forceFontStash = string.Equals(Environment.GetEnvironmentVariable("KODU_TEXT_RASTERIZER"), "fontstash", StringComparison.OrdinalIgnoreCase);
+            if (OperatingSystem.IsWindows() && !forceFontStash)
+            {
+                PortLog.Write("Text rasterizer: GDI+");
+                return new Windows.GdiTextRasterizer();
+            }
+            PortLog.Write("Text rasterizer: FontStashSharp");
+            return new FontStashTextRasterizer();
+        }
+
         public static void Init()
         {
             if (OperatingSystem.IsWindows())
