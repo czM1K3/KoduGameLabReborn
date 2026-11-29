@@ -5,7 +5,7 @@ Port of Kodu Game Lab (XNA 4.0) to MonoGame 3.8.6.1 / .NET 9.
 
 ## Paths
 - `E:\Kodu\KoduGameLabReborn` — this repo, the only place to make changes.
-- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.** The build no longer needs it, except `RequiredFonts\BRLNSDB.TTF` and the `.contentproj` metadata when regenerating the `.mgcb` files.
+- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.** The build does not need it (the repo is self-contained, including `Boku/Content/Fonts/BRLNSDB.TTF`); only `tools/Generate-Mgcb.ps1` and `Import-Assets.ps1` read it.
 - `E:\Kodu\KoduOriginalCompiled` — original binaries/content for reference. **Read-only**, can't be run here.
 
 ## Build

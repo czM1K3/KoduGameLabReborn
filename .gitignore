@@ -23,8 +23,5 @@ Content/obj/
 # Logs
 *.log
 
-# Staged fonts (not redistributable)
-Boku/Content/Fonts/*.TTF
-Boku/Content/Fonts/*.ttf
 Boku.ContentPipeline/bin/
 .build-logs/
