@@ -442,6 +442,11 @@ namespace Boku.Common
 
         public static void ShowOnScreenKeyboard()
         {
+            // PORT: TabTip/osk are Windows programs. Elsewhere .NET hands the shell-execute path to xdg-open/open,
+            // which opened "c:\Program Files\...\TabTip" in the browser on every click into a text field.
+            if (!OperatingSystem.IsWindows())
+                return;
+
             try
             {
                 Process tabTip = new Process();
