@@ -35,8 +35,9 @@
     <PackageReference Include="System.IO.Packaging" Version="9.0.0" />
     <PackageReference Include="System.Management" Version="9.0.0" />
     <ProjectReference Include="..\BokuShared\BokuShared.csproj" />
-    <!-- PORT: builds the mgcb pipeline extension (referenced from the .mgcb files); not linked into the game. -->
-    <ProjectReference Include="..\Boku.ContentPipeline\Boku.ContentPipeline.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
+    <!-- PORT: builds the mgcb pipeline extension (referenced from the .mgcb files); not linked into the game.
+         RuntimeIdentifier/SelfContained are removed so "dotnet publish -r <rid>" still builds it into bin/pipeline/. -->
+    <ProjectReference Include="..\Boku.ContentPipeline\Boku.ContentPipeline.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained" />
   </ItemGroup>
 
   <!-- PORT (D8): the content sources are in the repo (Boku/Content, big files in Git LFS; tools/Import-Assets.ps1 copied them
