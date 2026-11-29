@@ -129,7 +129,9 @@ namespace Boku.Platform
                 : SdlNative.SDL_MESSAGEBOX_INFORMATION;
             try
             {
-                IntPtr window = KoduGame.Instance != null ? KoduGame.Instance.Window.Handle : IntPtr.Zero;
+                // PORT: Game.Window throws once the game is disposed (crash report after a failed start); show it unparented then.
+                IntPtr window = IntPtr.Zero;
+                try { if (KoduGame.Instance != null) window = KoduGame.Instance.Window.Handle; } catch (Exception) { }
                 SdlNative.ShowSimpleMessageBox(flags, caption, text, window);
             }
             catch (Exception e)
