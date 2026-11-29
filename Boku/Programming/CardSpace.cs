@@ -910,7 +910,7 @@ namespace Boku.Programming
 #if PROGRAMMING_TILE_HACK
             string foo = id;
             foo += ".png";
-            foo = Path.GetFileName(foo);
+            foo = Boku.Platform.PlatformPath.GetFileName(foo);   // PORT: also splits on \ off Windows
             foo = Path.Combine("Tiles_" + Localizer.LocalLanguage + @"\", foo);
             Storage4.TextureSaveAsPng(cardFace, foo);
 #endif
@@ -1402,7 +1402,7 @@ p { page-break-before: always; }
         {
             string foo = item.upid;
             foo += ".png";
-            foo = Path.GetFileName(foo);
+            foo = Boku.Platform.PlatformPath.GetFileName(foo);   // PORT: also splits on \ off Windows
             foo = Path.Combine(path, foo);
             Storage4.TextureSaveAsPng(Cards.textures[item.upid], foo);
         }

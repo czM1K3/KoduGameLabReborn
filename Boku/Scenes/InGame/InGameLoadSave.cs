@@ -884,7 +884,7 @@ namespace Boku
             {
                 string srcName = Path.Combine(Storage4.UserLocation, "Content", BokuGame.DownloadsStuffPath, currentGuid.ToString() + ".Xml");
                 string dstName = Path.Combine(Storage4.UserLocation, "Content", BokuGame.MyWorldsStuffPath, newGuid.ToString() + ".Xml");
-                File.Copy(srcName, dstName);
+                File.Copy(Boku.Platform.PlatformPath.Resolve(srcName), Boku.Platform.PlatformPath.Resolve(dstName));   // PORT: Linux paths
 #if DEEP_COPY_DEBUG
                 Debug.Print("Copying " + srcName + " to " + dstName);
 #endif
@@ -894,7 +894,7 @@ namespace Boku
             {
                 string srcName = Path.Combine(Storage4.UserLocation, "Content", BokuGame.TerrainPath, currentGuid.ToString() + ".Map");
                 string dstName = Path.Combine(Storage4.UserLocation, "Content", BokuGame.TerrainPath, newGuid.ToString() + ".Map");
-                File.Copy(srcName, dstName);
+                File.Copy(Boku.Platform.PlatformPath.Resolve(srcName), Boku.Platform.PlatformPath.Resolve(dstName));   // PORT: Linux paths
 #if DEEP_COPY_DEBUG
                 Debug.Print("Copying " + srcName + " to " + dstName);
 #endif
@@ -922,7 +922,7 @@ namespace Boku
                             string dstName = filename.Replace("Downloads", "MyWorlds");
                             // Change to new guid.
                             dstName = dstName.Replace(currentGuidString, newGuidString);
-                            File.Copy(filename, dstName);
+                            File.Copy(filename, Boku.Platform.PlatformPath.Resolve(dstName));   // PORT: Linux paths
 #if DEEP_COPY_DEBUG
                             Debug.Print("Copying " + filename + " to " + dstName);
 #endif

@@ -537,12 +537,12 @@ namespace Boku.Common.Xml
             {
                 if (Filename == null || Filename == String.Empty)
                     return id.ToString();
-                Guid guid = new Guid(Path.GetFileNameWithoutExtension(Filename));
+                Guid guid = new Guid(Boku.Platform.PlatformPath.GetFileNameWithoutExtension(Filename));   // PORT: also splits on \ off Windows
                 return guid.ToString();
             }
             catch
             {
-                return Path.GetFileNameWithoutExtension(Filename);
+                return Boku.Platform.PlatformPath.GetFileNameWithoutExtension(Filename);   // PORT: also splits on \ off Windows
             }
         }   // end of GetImageFilenameWithoutExtension()
 

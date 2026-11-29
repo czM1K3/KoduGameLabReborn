@@ -23,10 +23,7 @@ namespace Boku.Platform
             {
                 if (path == null)
                 {
-                    string dir = Path.Combine(
-                        Environment.GetFolderPath(Environment.SpecialFolder.Personal),
-                        "SavedGames", "Boku", "Player1");
-                    path = Path.Combine(dir, "Log.txt");
+                    path = Path.Combine(PlatformServices.DefaultUserFolder, "Log.txt");
                 }
                 return path;
             }

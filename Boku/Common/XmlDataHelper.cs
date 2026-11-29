@@ -114,7 +114,7 @@ namespace Boku.Common
             try
             {
                 string localLevelPath = BokuGame.Settings.MediaPath + bucket;
-                string worldFilename = Path.GetFileName(worldFullPathAndName);
+                string worldFilename = Boku.Platform.PlatformPath.GetFileName(worldFullPathAndName);   // PORT: also splits on \ off Windows
 
                 // Read contents of world xml to retrieve the names of the dependent
                 // files we need to upload

@@ -135,7 +135,7 @@ namespace Boku.Common.Localization
             {
                 // DebugLog.WriteLine("    failed read, can't find file : " + fileName + " " + source.ToString());
                 Debug.Assert(false, "We're trying to read a localization file that doesn't exist!");
-                Localizer.ReportMissing(Path.GetFileName(fileName), "CAN'T FIND FILE!");
+                Localizer.ReportMissing(Boku.Platform.PlatformPath.GetFileName(fileName), "CAN'T FIND FILE!");   // PORT: also splits on \ off Windows
                 return result;
             }
 

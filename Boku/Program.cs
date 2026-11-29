@@ -158,6 +158,14 @@ namespace Boku
 
                     // If we didn't create the shared mutex, then another
                     // instance of Boku already exists.
+                    // PORT: Process.MainWindowHandle is always 0 off Windows, so the zombie check below would
+                    // kill a healthy running instance. Elsewhere a second instance just exits.
+                    if (!instanceMutexCreated && !OperatingSystem.IsWindows())
+                    {
+                        PortLog.Write("Another instance is running, exiting");
+                        return;
+                    }
+
                     if (!instanceMutexCreated)
                     {
                         // If we get here it's because there is already another version of Kodu

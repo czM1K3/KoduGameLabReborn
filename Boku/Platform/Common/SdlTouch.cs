@@ -61,17 +61,14 @@ namespace Boku.Platform
             {
                 // MonoGame loads SDL2 through its own loader; use the very same library handle so the watch
                 // is installed on the SDL instance that owns the window.
-                Type sdl = typeof(Microsoft.Xna.Framework.Game).Assembly.GetType("Sdl");
-                FieldInfo field = sdl == null ? null : sdl.GetField("NativeLibrary", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
-                IntPtr lib = field == null ? IntPtr.Zero : (IntPtr)field.GetValue(null);
-                if (lib == IntPtr.Zero)
+                if (SdlNative.Library == IntPtr.Zero)
                 {
                     PortLog.Write("SdlTouch: MonoGame's SDL2 handle not found, no touch input");
                     return;
                 }
 
-                IntPtr fn;
-                if (!NativeLibrary.TryGetExport(lib, "SDL_AddEventWatch", out fn))
+                IntPtr fn = SdlNative.GetExport("SDL_AddEventWatch");
+                if (fn == IntPtr.Zero)
                 {
                     PortLog.Write("SdlTouch: SDL_AddEventWatch not exported, no touch input");
                     return;

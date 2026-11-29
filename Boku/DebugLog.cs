@@ -44,7 +44,7 @@ namespace Boku
                 
                 try
                 {
-                    string dirPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
+                    string dirPath = PlatformServices.DefaultUserFolder;   // PORT: per-OS user folder (unchanged on Windows)
                     string filePath = Path.Combine(dirPath, filename);
 
                     if (!Directory.Exists(dirPath))
@@ -125,7 +125,7 @@ namespace Boku
 
                 try
                 {
-                    string dirPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
+                    string dirPath = PlatformServices.DefaultUserFolder;   // PORT: per-OS user folder (unchanged on Windows)
                     string filePath = Path.Combine(dirPath, IndianaFilename);
 
                     if (!Directory.Exists(dirPath))

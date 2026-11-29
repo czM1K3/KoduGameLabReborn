@@ -329,7 +329,7 @@ namespace Boku.Common
                 // Save away guid.
                 if (mainFilename != null)
                 {
-                    guid = new Guid(Path.GetFileNameWithoutExtension(mainFilename));
+                    guid = new Guid(Boku.Platform.PlatformPath.GetFileNameWithoutExtension(mainFilename));   // PORT: also splits on \ off Windows
                 }
             }
 
@@ -544,7 +544,7 @@ namespace Boku.Common
 
         static void AddFileToZipPackage(Package package, string folder, string path)
         {
-            string filename = Path.GetFileName(path);
+            string filename = Boku.Platform.PlatformPath.GetFileName(path);   // PORT: also splits on \ off Windows
             //Uri partUri = new Uri(Path.Combine(folder, filename), UriKind.Relative);
             Uri partUri = new Uri(@"/" + folder + "/" + filename, UriKind.Relative);
             PackagePart part = package.CreatePart(partUri, System.Net.Mime.MediaTypeNames.Text.Xml, CompressionOption.Maximum);

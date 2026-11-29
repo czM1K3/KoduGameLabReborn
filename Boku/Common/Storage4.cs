@@ -115,7 +115,7 @@ namespace Boku.Common
             Debug.Assert(userOverrideLocation == null, "Init should be called before this is set.");
 
             // Create default user location.
-            userLocation = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
+            userLocation = PlatformServices.DefaultUserFolder;   // PORT: was Documents\SavedGames\Boku\Player1 on every OS (still that on Windows)
 
             // For some reason, MAC addresses seem to change regularly so
             // changing this to use a hash of the MachineGuid registry entry.
@@ -184,7 +184,7 @@ namespace Boku.Common
         public static void ResetUserOverrideLocation()
         {
             // Create default user location.
-            userLocation = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
+            userLocation = PlatformServices.DefaultUserFolder;   // PORT: was Documents\SavedGames\Boku\Player1 on every OS (still that on Windows)
             userOverrideLocation = null;
         }
 
@@ -205,7 +205,7 @@ namespace Boku.Common
                 // Try UserSpace.
                 if ((sources & StorageSource.UserSpace) != 0)
                 {
-                    string fullPath = Path.Combine(UserLocation, filePath);
+                    string fullPath = FullPath(UserLocation, filePath);
                     if (File.Exists(fullPath))
                     {
                         stream = File.OpenRead(fullPath);
@@ -215,7 +215,7 @@ namespace Boku.Common
                 // Try TitleSpace.
                 if (stream == null && (sources & StorageSource.TitleSpace) != 0)
                 {
-                    string fullPath = Path.Combine(TitleLocation, filePath);
+                    string fullPath = FullPath(TitleLocation, filePath);
                     if (File.Exists(fullPath))
                     {
                         stream = File.OpenRead(fullPath);
@@ -247,7 +247,7 @@ namespace Boku.Common
 
             try
             {
-                string fullPath = Path.Combine(UserLocation, filePath);
+                string fullPath = FullPath(UserLocation, filePath);
                 // If file exists, delete.
                 if(FileExists(filePath, StorageSource.UserSpace))
                 {
@@ -281,7 +281,7 @@ namespace Boku.Common
 
             try
             {
-                string fullPath = Path.Combine(UserLocation, filePath);
+                string fullPath = FullPath(UserLocation, filePath);
 
                 // Ensure the directory exists.
                 string dirPath = Path.GetDirectoryName(fullPath);
@@ -348,7 +348,7 @@ namespace Boku.Common
 
             if ((sources & StorageSource.TitleSpace) != 0)
             {
-                string fullPath = Path.Combine(TitleLocation, path);
+                string fullPath = FullPath(TitleLocation, path);
                 if(string.IsNullOrEmpty(pattern))
                 {
                     if (Directory.Exists(fullPath))
@@ -360,14 +360,14 @@ namespace Boku.Common
                 {
                     if (Directory.Exists(fullPath))
                     {
-                        list = Directory.GetFiles(fullPath, pattern);
+                        list = PlatformPath.GetFiles(fullPath, pattern);   // PORT: case-insensitive pattern off Windows
                     }
                 }
             }
 
             if ((sources & StorageSource.UserSpace) != 0)
             {
-                string fullPath = Path.Combine(UserLocation, path);
+                string fullPath = FullPath(UserLocation, path);
                 if (Directory.Exists(fullPath))
                 {
                     string[] userList = null;
@@ -382,7 +382,7 @@ namespace Boku.Common
                     {
                         if (Directory.Exists(fullPath))
                         {
-                            userList = Directory.GetFiles(fullPath, pattern);
+                            userList = PlatformPath.GetFiles(fullPath, pattern);   // PORT: case-insensitive pattern off Windows
                         }
                     }
                     list = Concat(userList, list);
@@ -409,14 +409,14 @@ namespace Boku.Common
                     // Test user space first.
                     if ((sources & StorageSource.UserSpace) != 0)
                     {
-                        string fullPath = Path.Combine(UserLocation, filePath);
+                        string fullPath = FullPath(UserLocation, filePath);
                         result = File.Exists(fullPath);
                     }
 
                     // If not found, try title space.
                     if (result == false && (sources & StorageSource.TitleSpace) != 0)
                     {
-                        string fullPath = Path.Combine(TitleLocation, filePath);
+                        string fullPath = FullPath(TitleLocation, filePath);
                         result = File.Exists(fullPath);
                     }
                 }
@@ -479,14 +479,14 @@ namespace Boku.Common
                 // Test user space first.
                 if ((sources & StorageSource.UserSpace) != 0)
                 {
-                    string fullPath = Path.Combine(UserLocation, path);
+                    string fullPath = FullPath(UserLocation, path);
                     result = Directory.Exists(fullPath);
                 }
 
                 // Test title space.
                 if (result == false && (sources & StorageSource.TitleSpace) != 0)
                 {
-                    string fullPath = Path.Combine(TitleLocation, path);
+                    string fullPath = FullPath(TitleLocation, path);
                     result = Directory.Exists(fullPath);
                 }
             }
@@ -514,7 +514,7 @@ namespace Boku.Common
         {
             try
             {
-                string fullPath = Path.Combine(UserLocation, dirPath);
+                string fullPath = FullPath(UserLocation, dirPath);
                 Directory.CreateDirectory(fullPath);
             }
             catch (Exception e)
@@ -540,7 +540,7 @@ namespace Boku.Common
 
             try
             {
-                string fullPath = Path.Combine(UserLocation, filePath);
+                string fullPath = FullPath(UserLocation, filePath);
 
                 if (IsReadOnly(fullPath))
                 {
@@ -604,7 +604,7 @@ namespace Boku.Common
             {
                 if(FileExists(filePath, StorageSource.UserSpace))
                 {
-                    string fullPath = Path.Combine(UserLocation, filePath);
+                    string fullPath = FullPath(UserLocation, filePath);
                     lines = File.ReadAllLines(fullPath);
                 }
             }
@@ -613,7 +613,7 @@ namespace Boku.Common
             {
                 if (FileExists(filePath, StorageSource.TitleSpace))
                 {
-                    string fullPath = Path.Combine(TitleLocation, filePath);
+                    string fullPath = FullPath(TitleLocation, filePath);
                     lines = File.ReadAllLines(fullPath);
                 }
             }
@@ -635,7 +635,7 @@ namespace Boku.Common
             {
                 if (FileExists(filePath, StorageSource.UserSpace))
                 {
-                    string fullPath = Path.Combine(UserLocation, filePath);
+                    string fullPath = FullPath(UserLocation, filePath);
                     time = File.GetLastWriteTimeUtc(fullPath);
                 }
             }
@@ -644,7 +644,7 @@ namespace Boku.Common
             {
                 if (FileExists(filePath, StorageSource.TitleSpace))
                 {
-                    string fullPath = Path.Combine(TitleLocation, filePath);
+                    string fullPath = FullPath(TitleLocation, filePath);
                     time = File.GetLastWriteTimeUtc(fullPath);
                 }
             }
@@ -661,7 +661,7 @@ namespace Boku.Common
         {
             if (FileExists(filePath, StorageSource.UserSpace))
             {
-                string fullPath = Path.Combine(UserLocation, filePath);
+                string fullPath = FullPath(UserLocation, filePath);
                 File.SetLastAccessTimeUtc(fullPath, dateTimeUtc);
             }
         }   // end of SetLastWriteTimeUtc()
@@ -681,6 +681,15 @@ namespace Boku.Common
         #endregion
 
         #region Internal
+
+        /// <summary>
+        /// PORT (Linux/macOS): every user/title space path goes through here. Windows: plain Path.Combine.
+        /// Elsewhere '\' becomes '/' and existing components are matched case-insensitively (PlatformPath).
+        /// </summary>
+        private static string FullPath(string root, string relativePath)
+        {
+            return PlatformPath.Resolve(Path.Combine(root, relativePath));
+        }
 
         /// <summary>
         /// Combine two arrays of file names

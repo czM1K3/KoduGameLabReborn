@@ -127,8 +127,8 @@ namespace Boku.Programming
         static private string GetFullPath(bool fixup)
         {
             string filename = NewFileName(fixup);
-            string fullPath = Path.Combine(Storage4.UserLocation, filename);
-            
+            string fullPath = Boku.Platform.PlatformPath.Resolve(Path.Combine(Storage4.UserLocation, filename));   // PORT: "..\Kode" off Windows
+
             return fullPath;
         }   // end of GetFullPath()
 

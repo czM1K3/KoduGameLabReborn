@@ -51,6 +51,43 @@ namespace Boku.Platform
             get { return OperatingSystem.IsWindows() ? Windows.WindowsPlatform.MaxTouchPoints() : 0; }
         }
 
+        /// <summary>
+        /// PORT (D6, §7 item 4): the default user folder (saved worlds, options, logs).
+        /// Windows: Documents\SavedGames\Boku\Player1, unchanged, so existing worlds are found.
+        /// Linux: $XDG_DATA_HOME/Kodu (default ~/.local/share/Kodu). macOS: ~/Library/Application Support/Kodu.
+        /// </summary>
+        public static string DefaultUserFolder
+        {
+            get
+            {
+                if (defaultUserFolder == null)
+                {
+                    if (OperatingSystem.IsWindows())
+                    {
+                        defaultUserFolder = System.IO.Path.Combine(
+                            Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
+                    }
+                    else if (OperatingSystem.IsMacOS())
+                    {
+                        defaultUserFolder = System.IO.Path.Combine(
+                            Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "Application Support", "Kodu");
+                    }
+                    else
+                    {
+                        string dataHome = Environment.GetEnvironmentVariable("XDG_DATA_HOME");
+                        if (string.IsNullOrEmpty(dataHome) || !System.IO.Path.IsPathRooted(dataHome))
+                        {
+                            dataHome = System.IO.Path.Combine(
+                                Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share");
+                        }
+                        defaultUserFolder = System.IO.Path.Combine(dataHome, "Kodu");
+                    }
+                }
+                return defaultUserFolder;
+            }
+        }
+        static string defaultUserFolder;
+
         public static void Init()
         {
             if (OperatingSystem.IsWindows())
@@ -60,21 +97,77 @@ namespace Boku.Platform
         }
     }
 
+    /// <summary>
+    /// PORT (§7 item 7): non-Windows message boxes through SDL_ShowSimpleMessageBox (logged too).
+    /// File pickers are not implemented yet (§7 item 8).
+    /// </summary>
     class NullPlatformDialogs : IPlatformDialogs
     {
         public void ShowMessage(string text, string caption, MessageIcon icon)
         {
             Debug.WriteLine("[" + caption + "] " + text);
+            PortLog.Write("Message box [" + caption + "] " + text);
+
+            uint flags = icon == MessageIcon.Error ? SdlNative.SDL_MESSAGEBOX_ERROR
+                : icon == MessageIcon.Warning ? SdlNative.SDL_MESSAGEBOX_WARNING
+                : SdlNative.SDL_MESSAGEBOX_INFORMATION;
+            try
+            {
+                IntPtr window = KoduGame.Instance != null ? KoduGame.Instance.Window.Handle : IntPtr.Zero;
+                SdlNative.ShowSimpleMessageBox(flags, caption, text, window);
+            }
+            catch (Exception e)
+            {
+                PortLog.Write("SDL_ShowSimpleMessageBox", e);
+            }
         }
         public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory) { return null; }
         public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName) { return null; }
     }
 
+    /// <summary>
+    /// PORT (§7 item 6): non-Windows clipboard through SDL. Keeps an in-process copy for when SDL is not
+    /// reachable or its video subsystem is not up yet (SDL's clipboard needs it).
+    /// </summary>
     class NullPlatformClipboard : IPlatformClipboard
     {
         string text = string.Empty;
-        public bool ContainsText() { return text.Length > 0; }
-        public string GetText() { return text; }
-        public void SetText(string t) { text = t ?? string.Empty; }
+
+        public bool ContainsText()
+        {
+            try
+            {
+                if (SdlNative.ClipboardAvailable && SdlNative.HasClipboardText()) { return true; }
+            }
+            catch (Exception e) { PortLog.Write("SDL clipboard", e); }
+            return text.Length > 0;
+        }
+
+        public string GetText()
+        {
+            try
+            {
+                if (SdlNative.ClipboardAvailable && SdlNative.HasClipboardText())
+                {
+                    string s = SdlNative.GetClipboardText();
+                    if (s != null) { return s; }
+                }
+            }
+            catch (Exception e) { PortLog.Write("SDL clipboard", e); }
+            return text;
+        }
+
+        public void SetText(string t)
+        {
+            text = t ?? string.Empty;
+            try
+            {
+                if (SdlNative.ClipboardAvailable)
+                {
+                    SdlNative.SetClipboardText(text);
+                }
+            }
+            catch (Exception e) { PortLog.Write("SDL clipboard", e); }
+        }
     }
 }
