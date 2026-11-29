@@ -121,6 +121,24 @@ namespace Boku.Platform
             }
         }
 
+        /// <summary>
+        /// PORT (Linux): true when the game runs under gamescope (Valve's micro-compositor: Steam Deck game mode,
+        /// or nested with `gamescope -- ...`). gamescope sets GAMESCOPE_WAYLAND_DISPLAY for its clients, and its
+        /// session sets XDG_CURRENT_DESKTOP=gamescope.
+        /// </summary>
+        public static bool IsRunningInGamescope
+        {
+            get
+            {
+                if (!OperatingSystem.IsLinux())
+                    return false;
+                if (!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("GAMESCOPE_WAYLAND_DISPLAY")))
+                    return true;
+                string desktop = Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP");
+                return desktop != null && desktop.IndexOf("gamescope", StringComparison.OrdinalIgnoreCase) >= 0;
+            }
+        }
+
         public static void Init()
         {
             if (OperatingSystem.IsWindows())
