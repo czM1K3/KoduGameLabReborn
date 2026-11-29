@@ -839,7 +839,7 @@ namespace Boku
             {
                 UIGridModularButtonElement.UIButtonElementEvent onA = delegate()
                 {
-                    Process.Start("https://www.kodugamelab.com/EULA#code_of_conduct");
+                    Boku.Platform.PlatformServices.OpenUrl("https://www.kodugamelab.com/EULA#code_of_conduct");   // PORT: Process.Start(url) throws on .NET 5+
                 };
 
                 showCodeOfConduct = new UIGridModularButtonElement(blob, Strings.Localize("optionsParams.viewCodeOfConduct"), Strings.Localize("optionsParams.viewButtonLabel"), onA, null, null);
@@ -849,7 +849,7 @@ namespace Boku
             {
                 UIGridModularButtonElement.UIButtonElementEvent onA = delegate()
                 {
-                    Process.Start("https://www.kodugamelab.com/privacy");
+                    Boku.Platform.PlatformServices.OpenUrl("https://www.kodugamelab.com/privacy");   // PORT: Process.Start(url) throws on .NET 5+
                 };
 
                 showPrivacyStatement = new UIGridModularButtonElement(blob, Strings.Localize("optionsParams.viewPrivacyStatement"), Strings.Localize("optionsParams.viewButtonLabel"), onA, null, null);
@@ -859,7 +859,7 @@ namespace Boku
             {
                 UIGridModularButtonElement.UIButtonElementEvent onA = delegate()
                 {
-                    Process.Start("https://www.kodugamelab.com/EULA#eula");
+                    Boku.Platform.PlatformServices.OpenUrl("https://www.kodugamelab.com/EULA#eula");   // PORT: Process.Start(url) throws on .NET 5+
                 };
 
                 showEULA = new UIGridModularButtonElement(blob, Strings.Localize("optionsParams.viewEULA"), Strings.Localize("optionsParams.viewButtonLabel"), onA, null, null);

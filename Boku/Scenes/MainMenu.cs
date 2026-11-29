@@ -309,7 +309,7 @@ namespace Boku
                             (null != touch && shared.urlBox.Contains(touch.position)))
                         {
 
-                            Process.Start(KoduGameLabUrl);
+                            Boku.Platform.PlatformServices.OpenUrl(KoduGameLabUrl);   // PORT: Process.Start(url) throws on .NET 5+
                             MouseInput.Left.ClearAllWasPressedState();
                         }
 
@@ -405,7 +405,7 @@ namespace Boku
                     if (shared.urlBox.Contains(mouseHit) || (shared.urlBox.Contains(touchHit) && TouchInput.WasLastReleased))
                     {
 
-                        Process.Start(KoduGameLabUrl);
+                        Boku.Platform.PlatformServices.OpenUrl(KoduGameLabUrl);   // PORT: Process.Start(url) throws on .NET 5+
                         MouseInput.Left.ClearAllWasPressedState();
                         inputHandled = true;
                     }

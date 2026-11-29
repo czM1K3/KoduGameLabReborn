@@ -104,6 +104,23 @@ namespace Boku.Platform
             return new FontStashTextRasterizer();
         }
 
+        /// <summary>
+        /// PORT: opens a web link in the default browser. The original called Process.Start(url), which on .NET 5+
+        /// no longer goes through the shell (UseShellExecute defaults to false) and throws on every OS.
+        /// With UseShellExecute .NET uses the Windows shell, xdg-open on Linux and open on macOS.
+        /// </summary>
+        public static void OpenUrl(string url)
+        {
+            try
+            {
+                using (Process.Start(new ProcessStartInfo(url) { UseShellExecute = true })) { }
+            }
+            catch (Exception e)
+            {
+                PortLog.Write("OpenUrl " + url, e);
+            }
+        }
+
         public static void Init()
         {
             if (OperatingSystem.IsWindows())
