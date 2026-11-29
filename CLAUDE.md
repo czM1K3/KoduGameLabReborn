@@ -20,7 +20,8 @@ dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.
 powershell -File tools/Drive-Game.ps1 -Steps "start;wait:22;click:648,495;wait:6;shot:menu;kill"   # run the game, click, screenshot
 ```
 After changing `Boku.ContentPipeline`: build it with `dotnet build Boku.ContentPipeline --no-incremental` (the incremental build has skipped it), then delete `Boku/Content/obj/**/Shaders` and `Boku/ContentHiDef/obj/**/Shaders`, because mgcb does not rebuild content when only the processor changed. `KODU_FX_DUMP=<folder>` during a content build writes each effect's unpatched layout and GLSL.
-The game log is `Documents\SavedGames\Boku\Player1\Log.txt` (`PortLog`).
+The game log is `Documents\SavedGames\Boku\Player1\Log.txt` (`PortLog`; Linux `~/.local/share/Kodu/Log.txt`, macOS `~/Library/Application Support/Kodu/Log.txt`).
+Paths built with `\` and mixed-case file names are fine as long as file access goes through `Storage4`, `BokuGame.Load<T>` or `Platform/Common/PlatformPath` (new direct `File.*`/`Directory.*` calls must use `PlatformPath.Resolve`).
 Git Bash mangles `/@:` arguments: run mgcb from PowerShell, or set `MSYS2_ARG_CONV_EXCL='*'`.
 Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on files that contain them.
 `dotnet-mgcb` runs on .NET 8, so `Boku.ContentPipeline` targets net8.0 (the game is net9.0 with `RollForward=Major`).
