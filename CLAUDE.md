@@ -5,7 +5,7 @@ Port of Kodu Game Lab (XNA 4.0) to MonoGame 3.8.6.1 / .NET 9.
 
 ## Paths
 - `E:\Kodu\KoduGameLabReborn` — this repo, the only place to make changes.
-- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.** The build does not need it (the repo is self-contained, including `Boku/Content/Fonts/BRLNSDB.TTF`); only `tools/Generate-Mgcb.ps1` and `Import-Assets.ps1` read it.
+- `E:\Kodu\KoduOriginal\main` — original source. **Read-only.** The build does not need it (the repo is self-contained, including `Boku/Content/Fonts/BRLNSDB.ttf`); only `tools/Generate-Mgcb.ps1` and `Import-Assets.ps1` read it.
 - `E:\Kodu\KoduOriginalCompiled` — original binaries/content for reference. **Read-only**, can't be run here.
 
 ## Build
@@ -19,6 +19,7 @@ dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.
 dotnet tools/ContentCheck/bin/Debug/net9.0/ContentCheck.dll Boku/bin/Debug/net9.0 --fx ContentHiDef/Shaders/Standard   # dump one effect
 powershell -File tools/Drive-Game.ps1 -Steps "start;wait:22;click:648,495;wait:6;shot:menu;kill"   # run the game, click, screenshot
 ```
+Linux: the same `dotnet build` works (effects need MonoGame's Wine `mgfxc` setup, `MGFXC_WINE_PATH`; SpriteFonts get substitutes from `tools/Stage-BuildFonts.sh`, needs `fc-match` and e.g. Liberation + Carlito fonts). Run with `dotnet Boku/bin/Debug/net9.0/Boku.dll`. `Drive-Game.ps1` is Windows-only. See PORTING_NOTES §8.
 After changing `Boku.ContentPipeline`: build it with `dotnet build Boku.ContentPipeline --no-incremental` (the incremental build has skipped it), then delete `Boku/Content/obj/**/Shaders` and `Boku/ContentHiDef/obj/**/Shaders`, because mgcb does not rebuild content when only the processor changed. `KODU_FX_DUMP=<folder>` during a content build writes each effect's unpatched layout and GLSL.
 The game log is `Documents\SavedGames\Boku\Player1\Log.txt` (`PortLog`; Linux `~/.local/share/Kodu/Log.txt`, macOS `~/Library/Application Support/Kodu/Log.txt`).
 Paths built with `\` and mixed-case file names are fine as long as file access goes through `Storage4`, `BokuGame.Load<T>` or `Platform/Common/PlatformPath` (new direct `File.*`/`Directory.*` calls must use `PlatformPath.Resolve`).
