@@ -269,7 +269,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 - `Common/LevelPackage.cs` — DotNetZip → `ZipArchive` for importing `.Kodu2` (R7). Export still uses `ZipPackage` (`System.IO.Packaging`), so exported files are the same format as before.
 - `Programming/Print.cs` — **printing disabled** (logs + message box). The original showed a `PrintDialog`; silent printing would be a behavior change.
 - `Scenes/LoadLevelMenu.cs` (export), `Scenes/MainMenu.cs` (import) — WinForms file dialogs → `IPlatformDialogs`.
-- `Common/MouseInput.cs` — `Form.ActiveForm`/`SystemInformation.MouseButtonsSwapped` → `KoduGame.IsFocused`/`PlatformServices`.
+- `Common/MouseInput.cs` — `Form.ActiveForm`/`SystemInformation.MouseButtonsSwapped` → `KoduGame.IsFocused`/`PlatformServices`. The mouse sampling thread used `Thread.Abort` to stop (throws on .NET 5+, swallowed by `EndRun`'s try/catch), so it outlived the disposed `Game` and crashed with an NRE in `Game.IsActive` when the window was closed. Now it is a background thread that stops on a `volatile` flag, and `StopMouseWorkerThread` joins it (R13).
 - `Common/UnityTouchEmulation.cs` — native window handles and frame margins removed.
 - `Base/PartInfo.cs` — `GetValueSingleArray(3)` (not in MonoGame) → `GetValueVector3()`.
 - `Ui2d/UIGridMaterialElement.cs`, `Ui2d/UIGridWaterElement.cs` — `new Color(…, (int)byteAlpha)` (ctor ambiguity in MonoGame).

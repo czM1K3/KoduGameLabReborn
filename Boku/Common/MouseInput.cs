@@ -63,7 +63,7 @@ namespace Boku.Common
 
             public void SampleMouseState()
             {
-                while (true)
+                while (!stopMouseWorker)   // PORT: was while (true) + Thread.Abort, which throws on .NET 5+
                 {
                     bool active = Boku.Platform.KoduGame.Instance.IsFocused;  // PORT: was Form.ActiveForm != null
                     bool ignoreUntilReleased = false;
@@ -196,6 +196,7 @@ namespace Boku.Common
         public static List<MouseState2> MouseStateQueue = new List<MouseState2>();
         private static MouseState prevMouseState = new MouseState();
         private static Thread mouseWorkerThread;
+        private static volatile bool stopMouseWorker = false;   // PORT: replaces Thread.Abort
 #endif
 
         #endregion
@@ -346,6 +347,7 @@ namespace Boku.Common
                     MouseWorker worker = new MouseWorker();
 
                     mouseWorkerThread = new Thread(new ThreadStart(worker.SampleMouseState));
+                    mouseWorkerThread.IsBackground = true;   // PORT: never keep the process alive on exit
                     mouseWorkerThread.Start();
 
                     initialized = true;
@@ -432,7 +434,14 @@ namespace Boku.Common
         public static void StopMouseWorkerThread()
         {
 #if THREADED_MOUSE_INPUT
-            mouseWorkerThread.Abort();
+            // PORT: Thread.Abort throws PlatformNotSupportedException on .NET 5+, so the thread kept
+            // running after the Game was disposed and crashed in KoduGame.IsFocused. Ask it to stop and
+            // wait for it (it sleeps 5 ms per loop).
+            stopMouseWorker = true;
+            if (mouseWorkerThread != null && mouseWorkerThread != Thread.CurrentThread)
+            {
+                mouseWorkerThread.Join(500);
+            }
 #endif
         }   // end of StopMouseWorkerThread()
 
