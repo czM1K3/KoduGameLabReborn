@@ -722,12 +722,15 @@ namespace Boku.Common
                             {
                                 if (desiredHelpLevel == 2 || (desiredHelpLevel == 1 && top.bottom.mid == true))
                                 {
-                                    int width = (int)screenSize.X - 2 * horizontalMargin;
+                                    // PORT: TextBlob clamps its width to SysFont.MaxWidth (2048), so on screens wider
+                                    // than that the text was centered in a block that started at the left margin.
+                                    // Clamp here too and center the block itself on the screen.
+                                    int width = Math.Min((int)screenSize.X - 2 * horizontalMargin, SysFont.MaxWidth);
                                     blob.RawText = top.bottom.text;
                                     blob.Width = width;
                                     blob.Justification = Boku.UI2D.UIGridElement.Justification.Center;
 
-                                    int x = horizontalMargin;
+                                    int x = ((int)screenSize.X - width) / 2;
                                     y = (int)screenSize.Y - bottomMargin - (blob.NumLines - 1) * blob.Font().LineSpacing;
                                     pos = new Vector2(x, y);
 
@@ -820,12 +823,13 @@ namespace Boku.Common
                             {
                                 if (desiredHelpLevel == 2 || (desiredHelpLevel == 1 && top.keyMouseBottom.mid == true))
                                 {
-                                    int width = (int)screenSize.X - 2 * horizontalMargin;
+                                    // PORT: see the gamepad bottom text above (SysFont.MaxWidth clamp).
+                                    int width = Math.Min((int)screenSize.X - 2 * horizontalMargin, SysFont.MaxWidth);
                                     blob.RawText = top.keyMouseBottom.text;
                                     blob.Width = width;
                                     blob.Justification = Boku.UI2D.UIGridElement.Justification.Center;
 
-                                    int x = horizontalMargin;
+                                    int x = ((int)screenSize.X - width) / 2;
                                     y = (int)screenSize.Y - bottomMargin - (blob.NumLines - 1) * blob.Font().LineSpacing;
                                     pos = new Vector2(x, y);
 
@@ -917,12 +921,13 @@ namespace Boku.Common
                             {
                                 if (desiredHelpLevel == 2 || (desiredHelpLevel == 1 && top.touchBottom.mid == true))
                                 {
-                                    int width = (int)screenSize.X - 2 * horizontalMargin;
+                                    // PORT: see the gamepad bottom text above (SysFont.MaxWidth clamp).
+                                    int width = Math.Min((int)screenSize.X - 2 * horizontalMargin, SysFont.MaxWidth);
                                     blob.RawText = top.touchBottom.text;
                                     blob.Width = width;
                                     blob.Justification = Boku.UI2D.UIGridElement.Justification.Center;
 
-                                    int x = horizontalMargin;
+                                    int x = ((int)screenSize.X - width) / 2;
                                     y = (int)screenSize.Y - bottomMargin - (blob.NumLines - 1) * blob.Font().LineSpacing;
                                     pos = new Vector2(x, y);
 
