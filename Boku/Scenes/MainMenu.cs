@@ -455,16 +455,17 @@ namespace Boku
                     --skipFrames;
                     return;
                 }
+                // PORT: the original drew the whole menu, background included, into the 720p target and
+                // stretched that to the window, so a high resolution background lost its detail. The
+                // target now only holds the 2D overlay (url or dialogs) on a transparent background.
                 InGame.SetRenderTarget(rt);
 
                 // Clear the screen & z-buffer.
-                InGame.Clear(Color.Black);
+                InGame.Clear(Color.Transparent);
 
-                // Apply the background.
                 ScreenSpaceQuad quad = ScreenSpaceQuad.GetInstance();
 
-                Vector2 position = Vector2.Zero;
-                quad.Render(shared.backgroundTexture, position, rtSize, @"TexturedNoAlpha");
+                bool showMenu = !parent.newWorldDialog.Active && !shared.optionsMenu.Active;
 
                 Color textColor = new Color(21, 125, 178);
 
@@ -497,6 +498,29 @@ namespace Boku
                     TextHelper.DrawString(Font, shared.screenUrl, pos, textColor);
                     batch.End();
                     shared.urlBox.Set(pos, pos + size);
+                }
+
+                InGame.RestoreRenderTarget();
+
+                InGame.Clear(new Color(20, 20, 20));
+                InGame.SetViewportToScreen();
+
+                ScreenWarp.FitRtToScreen(rtSize);
+
+                // PORT: background straight to the backbuffer at window resolution, overlay on top.
+                quad.Render(shared.backgroundTexture, ScreenWarp.RenderPosition, ScreenWarp.RenderSize, @"TexturedNoAlpha");
+                quad.Render(rt, ScreenWarp.RenderPosition, ScreenWarp.RenderSize, @"TexturedPreMultAlpha");
+
+                if (showMenu)
+                {
+                    // PORT: menu and Boku also go straight to the backbuffer, in the area the 720p
+                    // target is stretched to, so their cameras and the mouse coordinates still match.
+                    Viewport screenViewport = device.Viewport;
+                    device.Viewport = new Viewport(
+                        screenViewport.X + (int)ScreenWarp.RenderPosition.X,
+                        screenViewport.Y + (int)ScreenWarp.RenderPosition.Y,
+                        (int)ScreenWarp.RenderSize.X,
+                        (int)ScreenWarp.RenderSize.Y);
 
                     // Hide the menu if auth UI is active.  Just keeps things cleaner.
                     if (!AuthUI.IsModalActive)
@@ -531,18 +555,7 @@ namespace Boku
                     //Luz.SetToEffect(false); // re-enable scene point lights
                     BokuGame.bokuGame.shaderGlobals.PopLightRig(oldRig);
 
-                }
-
-                InGame.RestoreRenderTarget();
-
-                InGame.Clear(new Color(20, 20, 20));
-                InGame.SetViewportToScreen();
-
-                // Copy the rendered scene to the backbuffer.
-                {
-                    ScreenWarp.FitRtToScreen(rtSize);
-
-                    quad.Render(rt, ScreenWarp.RenderPosition, ScreenWarp.RenderSize, @"TexturedNoAlpha");
+                    device.Viewport = screenViewport;
                 }
 
                 // Hide overlay if auth UI is active.
