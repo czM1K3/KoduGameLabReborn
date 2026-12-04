@@ -55,11 +55,13 @@ namespace Boku.Platform
             {
                 e.GraphicsDeviceInformation.PresentationParameters.RenderTargetUsage = RenderTargetUsage.PlatformContents;
 
-                // PORT (Linux): with PreferMultiSampling MonoGame asks SDL for a 32-sample GL context. Windows drivers
-                // round that down; Mesa refuses it and device creation fails (NRE in GL.LoadExtensions). 8 works there.
+                // PORT: with PreferMultiSampling MonoGame asks SDL for a 32-sample GL context. The original asked for 4
+                // (GraphicsDeviceService: MultiSampleCount = 4 with AntiAlias on). Mesa refuses 32 and device creation
+                // fails (NRE in GL.LoadExtensions); a driver that grants 16 or 32 makes every back buffer pass (the
+                // post-effect composite, all UI) and the present resolve several times more expensive. Use 4 everywhere.
                 var pp = e.GraphicsDeviceInformation.PresentationParameters;
-                if (!OperatingSystem.IsWindows() && pp.MultiSampleCount > 8)
-                    pp.MultiSampleCount = 8;
+                if (pp.MultiSampleCount > 4)
+                    pp.MultiSampleCount = 4;
             };
 
             // 800x600 is our minimum allowable size.
