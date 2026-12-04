@@ -470,7 +470,8 @@ namespace Boku.Common
             // Copy the new texture data to the GPU.
             int level = 0;
             targetRect = new Microsoft.Xna.Framework.Rectangle(0, 0, batchRect.Width, batchRect.Height);
-            texture.SetData<Color>(level, targetRect, textureData, 0, batchRect.Width * batchRect.Height);
+            // PORT: was texture.SetData, which ends with glFinish on MonoGame GL (a full CPU/GPU sync whenever text changes).
+            Boku.Platform.TextureUpload.SetData<Color>(texture, level, targetRect, textureData, 0, batchRect.Width * batchRect.Height);
 
         }   // end of CopyBitmapToTexture()
 

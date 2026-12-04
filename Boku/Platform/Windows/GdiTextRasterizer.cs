@@ -180,8 +180,19 @@ namespace Boku.Platform.Windows
 
             public int LineSpacing
             {
-                get { return (int)Font.GetHeight(); }
+                // PORT: cached. Font.GetHeight() gets a screen DC and builds a Graphics on every call, and
+                // Scoreboard asks for it per flying score per frame: 43% of the frame time in a world with
+                // thousands of scoring actors. The font never changes, so the value doesn't either.
+                get
+                {
+                    if (lineSpacing < 0)
+                    {
+                        lineSpacing = (int)Font.GetHeight();
+                    }
+                    return lineSpacing;
+                }
             }
+            int lineSpacing = -1;
 
             public XnaVector2 MeasureString(string text)
             {

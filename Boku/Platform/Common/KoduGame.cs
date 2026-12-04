@@ -55,11 +55,13 @@ namespace Boku.Platform
             {
                 e.GraphicsDeviceInformation.PresentationParameters.RenderTargetUsage = RenderTargetUsage.PlatformContents;
 
-                // PORT (Linux): with PreferMultiSampling MonoGame asks SDL for a 32-sample GL context. Windows drivers
-                // round that down; Mesa refuses it and device creation fails (NRE in GL.LoadExtensions). 8 works there.
+                // PORT: with PreferMultiSampling MonoGame asks SDL for a 32-sample GL context. The original asked for 4
+                // (GraphicsDeviceService: MultiSampleCount = 4 with AntiAlias on). Mesa refuses 32 and device creation
+                // fails (NRE in GL.LoadExtensions); a driver that grants 16 or 32 makes every back buffer pass (the
+                // post-effect composite, all UI) and the present resolve several times more expensive. Use 4 everywhere.
                 var pp = e.GraphicsDeviceInformation.PresentationParameters;
-                if (!OperatingSystem.IsWindows() && pp.MultiSampleCount > 8)
-                    pp.MultiSampleCount = 8;
+                if (pp.MultiSampleCount > 4)
+                    pp.MultiSampleCount = 4;
             };
 
             // 800x600 is our minimum allowable size.
@@ -155,6 +157,37 @@ namespace Boku.Platform
                 BokuGame.bokuGame.DoFrame();
             }
             base.Draw(gameTime);
+
+            if (perfLog)
+            {
+                LogFrameRate();
+            }
+        }
+
+        // PORT: KODU_PERF_LOG=1 writes the frame rate and the worst frame time to Log.txt every 2 seconds
+        // (for comparing performance between drivers/changes; off by default).
+        static readonly bool perfLog = Environment.GetEnvironmentVariable("KODU_PERF_LOG") == "1";
+        readonly Stopwatch perfClock = Stopwatch.StartNew();
+        double perfLastTime = 0;
+        double perfLastFrame = 0;
+        double perfWorstFrame = 0;
+        int perfFrames = 0;
+
+        void LogFrameRate()
+        {
+            double now = perfClock.Elapsed.TotalMilliseconds;
+            perfWorstFrame = Math.Max(perfWorstFrame, now - perfLastFrame);
+            perfLastFrame = now;
+            perfFrames++;
+            if (now - perfLastTime >= 2000.0)
+            {
+                double fps = perfFrames * 1000.0 / (now - perfLastTime);
+                PortLog.Write(string.Format(System.Globalization.CultureInfo.InvariantCulture,
+                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms", fps, 1000.0 / fps, perfWorstFrame));
+                perfLastTime = now;
+                perfFrames = 0;
+                perfWorstFrame = 0;
+            }
         }
 
         // PORT: an exception escaping Run() skips OnExiting, and the using block in Program.Main disposes the
