@@ -154,7 +154,10 @@ namespace Boku.Platform
             // Wraps BokuGame.Update and Draw.
             if (bokuGameInitialized)
             {
+                double t0 = perfLog ? perfClock.Elapsed.TotalMilliseconds : 0;
                 BokuGame.bokuGame.DoFrame();
+                if (perfLog)
+                    perfGameTime += perfClock.Elapsed.TotalMilliseconds - t0;
             }
             base.Draw(gameTime);
 
@@ -170,6 +173,7 @@ namespace Boku.Platform
         readonly Stopwatch perfClock = Stopwatch.StartNew();
         double perfLastTime = 0;
         double perfLastCpu = 0;
+        double perfGameTime = 0;    // time inside BokuGame.DoFrame (update + draw calls, without Present)
         double perfLastFrame = 0;
         double perfWorstFrame = 0;
         int perfFrames = 0;
@@ -188,8 +192,9 @@ namespace Boku.Platform
                 double cpu = Process.GetCurrentProcess().TotalProcessorTime.TotalMilliseconds;
                 double cpuDelta = cpu - perfLastCpu;
                 PortLog.Write(string.Format(System.Globalization.CultureInfo.InvariantCulture,
-                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms, cpu {3:F2} ms/frame ({4:F0}% of a core)",
-                    fps, 1000.0 / fps, perfWorstFrame, cpuDelta / perfFrames, 100.0 * cpuDelta / (now - perfLastTime)));
+                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms, game {5:F3} ms/frame, cpu {3:F2} ms/frame ({4:F0}% of a core)",
+                    fps, 1000.0 / fps, perfWorstFrame, cpuDelta / perfFrames, 100.0 * cpuDelta / (now - perfLastTime), perfGameTime / perfFrames));
+                perfGameTime = 0;
                 perfLastCpu = cpu;
                 perfLastTime = now;
                 perfFrames = 0;
