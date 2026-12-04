@@ -169,6 +169,7 @@ namespace Boku.Platform
         static readonly bool perfLog = Environment.GetEnvironmentVariable("KODU_PERF_LOG") == "1";
         readonly Stopwatch perfClock = Stopwatch.StartNew();
         double perfLastTime = 0;
+        double perfLastCpu = 0;
         double perfLastFrame = 0;
         double perfWorstFrame = 0;
         int perfFrames = 0;
@@ -182,8 +183,14 @@ namespace Boku.Platform
             if (now - perfLastTime >= 2000.0)
             {
                 double fps = perfFrames * 1000.0 / (now - perfLastTime);
+                // Process CPU time (all threads, including the GL driver's) per frame and as a share of one core:
+                // steadier than fps for comparing CPU-side changes when the frame is present/GPU bound.
+                double cpu = Process.GetCurrentProcess().TotalProcessorTime.TotalMilliseconds;
+                double cpuDelta = cpu - perfLastCpu;
                 PortLog.Write(string.Format(System.Globalization.CultureInfo.InvariantCulture,
-                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms", fps, 1000.0 / fps, perfWorstFrame));
+                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms, cpu {3:F2} ms/frame ({4:F0}% of a core)",
+                    fps, 1000.0 / fps, perfWorstFrame, cpuDelta / perfFrames, 100.0 * cpuDelta / (now - perfLastTime)));
+                perfLastCpu = cpu;
                 perfLastTime = now;
                 perfFrames = 0;
                 perfWorstFrame = 0;
