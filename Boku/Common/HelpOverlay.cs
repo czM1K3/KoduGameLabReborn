@@ -612,7 +612,7 @@ namespace Boku.Common
                     // when the menu is active.  So, also force the help level to mid so that we don't
                     // show the tips for moving the camera.
                     desiredHelpLevel = XmlOptionsData.HelpLevel;
-                    if (XmlOptionsData.ModalToolMenu && top != null && top.id.StartsWith("ToolMenu") && desiredHelpLevel == 2)
+                    if (XmlOptionsData.ModalToolMenu && top != null && top.id.StartsWith("ToolMenu", StringComparison.Ordinal) /* PORT (performance): ordinal, runs every frame; ids are ASCII */ && desiredHelpLevel == 2)
                     {
                         desiredHelpLevel = 1;
                     }
