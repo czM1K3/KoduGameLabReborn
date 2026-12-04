@@ -155,6 +155,37 @@ namespace Boku.Platform
                 BokuGame.bokuGame.DoFrame();
             }
             base.Draw(gameTime);
+
+            if (perfLog)
+            {
+                LogFrameRate();
+            }
+        }
+
+        // PORT: KODU_PERF_LOG=1 writes the frame rate and the worst frame time to Log.txt every 2 seconds
+        // (for comparing performance between drivers/changes; off by default).
+        static readonly bool perfLog = Environment.GetEnvironmentVariable("KODU_PERF_LOG") == "1";
+        readonly Stopwatch perfClock = Stopwatch.StartNew();
+        double perfLastTime = 0;
+        double perfLastFrame = 0;
+        double perfWorstFrame = 0;
+        int perfFrames = 0;
+
+        void LogFrameRate()
+        {
+            double now = perfClock.Elapsed.TotalMilliseconds;
+            perfWorstFrame = Math.Max(perfWorstFrame, now - perfLastFrame);
+            perfLastFrame = now;
+            perfFrames++;
+            if (now - perfLastTime >= 2000.0)
+            {
+                double fps = perfFrames * 1000.0 / (now - perfLastTime);
+                PortLog.Write(string.Format(System.Globalization.CultureInfo.InvariantCulture,
+                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms", fps, 1000.0 / fps, perfWorstFrame));
+                perfLastTime = now;
+                perfFrames = 0;
+                perfWorstFrame = 0;
+            }
         }
 
         // PORT: an exception escaping Run() skips OnExiting, and the using block in Program.Main disposes the
