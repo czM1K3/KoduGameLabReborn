@@ -132,10 +132,12 @@ namespace Boku.Fx
                 colors[i] = Vector4.Zero;
             }
 
-            if (effect.Parameters["LightPosition"] != null)
+            // PORT (performance): cached parameter lookups (see GlobalEffectParams).
+            GlobalEffectParams p = GlobalEffectParams.For(effect);
+            if (p.LightPosition != null)
             {
-                effect.Parameters["LightPosition"].SetValue(positions);
-                effect.Parameters["LightColor"].SetValue(colors);
+                p.LightPosition.SetValue(positions);
+                p.LightColor.SetValue(colors);
             }
         }
 

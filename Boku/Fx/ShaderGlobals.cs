@@ -761,32 +761,36 @@ namespace Boku.Fx
                     return;
                 }
 
+                // PORT (performance): parameters looked up once per effect (GlobalEffectParams) instead of
+                // by name on every set; same parameters, same values, same order.
+                GlobalEffectParams p = GlobalEffectParams.For(effect);
+
                 // All from Globals.fx
-                if (effect.Parameters["UILightDirection0"] != null)
+                if (p.UILightDirection0 != null)
                 {
-                    effect.Parameters["UILightDirection0"].SetValue(shared.light0.Direction);
-                    effect.Parameters["UILightColor0"].SetValue(shared.light0.Color);
-                    effect.Parameters["UILightDirection1"].SetValue(shared.light1.Direction);
-                    effect.Parameters["UILightColor1"].SetValue(shared.light1.Color);
-                    effect.Parameters["UILightDirection2"].SetValue(shared.light2.Direction);
-                    effect.Parameters["UILightColor2"].SetValue(shared.light2.Color);
+                    p.UILightDirection0.SetValue(shared.light0.Direction);
+                    p.UILightColor0.SetValue(shared.light0.Color);
+                    p.UILightDirection1.SetValue(shared.light1.Direction);
+                    p.UILightColor1.SetValue(shared.light1.Color);
+                    p.UILightDirection2.SetValue(shared.light2.Direction);
+                    p.UILightColor2.SetValue(shared.light2.Color);
 
-                    effect.Parameters["FogColor"].SetValue(new Vector3(0.75f, 0.88f, 0.95f/*, 1.0f*/));  // Hazy, light blue.
-                    effect.Parameters["FogVector"].SetValue(FogVector);
+                    p.FogColor.SetValue(new Vector3(0.75f, 0.88f, 0.95f/*, 1.0f*/));  // Hazy, light blue.
+                    p.FogVector.SetValue(FogVector);
 
-                    effect.Parameters["EyeLocation"].SetValue(new Vector4(InGame.inGame.shared.camera.ActualFrom, 1.0f));
-                    effect.Parameters["CameraDir"].SetValue(new Vector4(InGame.inGame.shared.camera.ViewDir, 1.0f));
-                    effect.Parameters["CameraUp"].SetValue(new Vector4(InGame.inGame.shared.camera.ViewUp, 1.0f));
-                    effect.Parameters["WorldToCamera"].SetValue(InGame.inGame.shared.camera.ViewMatrix);
+                    p.EyeLocation.SetValue(new Vector4(InGame.inGame.shared.camera.ActualFrom, 1.0f));
+                    p.CameraDir.SetValue(new Vector4(InGame.inGame.shared.camera.ViewDir, 1.0f));
+                    p.CameraUp.SetValue(new Vector4(InGame.inGame.shared.camera.ViewUp, 1.0f));
+                    p.WorldToCamera.SetValue(InGame.inGame.shared.camera.ViewMatrix);
 
-                    effect.Parameters["BloomColor"].SetValue(Vector4.One);
-                    effect.Parameters["BloomStrength"].SetValue(3.00f);
+                    p.BloomColor.SetValue(Vector4.One);
+                    p.BloomStrength.SetValue(3.00f);
 
                     float focalDist = InGame.inGame.shared.camera.GetFocalDistance();
-                    effect.Parameters["DOF_NearPlane"].SetValue(0.0f);         // currently not used.
-                    effect.Parameters["DOF_FocalPlane"].SetValue(focalDist);   // Distance at which everything is in focus.  ie blur starts here.
-                    effect.Parameters["DOF_FarPlane"].SetValue(100.0f);        // Far distance at which blur is max.
-                    effect.Parameters["DOF_MaxBlur"].SetValue(0.8f);           // Max amount of blur, only applies to far plane.
+                    p.DOF_NearPlane.SetValue(0.0f);         // currently not used.
+                    p.DOF_FocalPlane.SetValue(focalDist);   // Distance at which everything is in focus.  ie blur starts here.
+                    p.DOF_FarPlane.SetValue(100.0f);        // Far distance at which blur is max.
+                    p.DOF_MaxBlur.SetValue(0.8f);           // Max amount of blur, only applies to far plane.
                 }
 
                 //
@@ -808,18 +812,18 @@ namespace Boku.Fx
                 Luz.SetToEffect(effect, false);
 
 
-                if (effect.Parameters["Shininess"] != null) // In StandardLight.fx
+                if (p.Shininess != null) // In StandardLight.fx
                 {
-                    effect.Parameters["Shininess"].SetValue(1.0f);
+                    p.Shininess.SetValue(1.0f);
                 }
-                if (effect.Parameters["ShadowAttenuation"] != null) // In Light.fx
+                if (p.ShadowAttenuation != null) // In Light.fx
                 {
-                    effect.Parameters["ShadowAttenuation"].SetValue(0.7f);
+                    p.ShadowAttenuation.SetValue(0.7f);
                 }
 
-                if (effect.Parameters["EnvironmentMap"] != null)    // In light.fx and others.
+                if (p.EnvironmentMap != null)    // In light.fx and others.
                 {
-                    effect.Parameters["EnvironmentMap"].SetValue(envTexture);
+                    p.EnvironmentMap.SetValue(envTexture);
                 }
 
 
