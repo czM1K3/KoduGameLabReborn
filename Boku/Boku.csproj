@@ -21,6 +21,12 @@
     <NoWarn>$(NoWarn);CS0618;CS0168;CS0219;CS0649;CS0169;CS0414;CS0108;CS0114;CS0162;CS0067;CS1717;SYSLIB0011;SYSLIB0012;CA1416</NoWarn>
   </PropertyGroup>
   <ItemGroup>
+    <!-- PORT: culture-aware string calls (StartsWith/IndexOf/Compare without StringComparison, all over the original code)
+         go through ICU on .NET 5+, several times slower than the NLS that .NET Framework used: about 10% of the frame
+         in a world with thousands of actors (GameActor.IsRoverRock). NLS on Windows, as the original had; ignored elsewhere. -->
+    <RuntimeHostConfigurationOption Include="System.Globalization.UseNls" Value="true" />
+  </ItemGroup>
+  <ItemGroup>
     <None Remove="Icon.ico" />
     <None Remove="Icon.bmp" />
     <EmbeddedResource Include="Icon.ico"><LogicalName>Icon.ico</LogicalName></EmbeddedResource>
