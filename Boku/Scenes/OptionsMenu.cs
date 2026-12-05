@@ -531,12 +531,13 @@ namespace Boku
                     GamePadInput.InvertXAxis(lastTouched));
                 invertXAxis.Label = Strings.Localize("optionsParams.invertXAxis") + gamerTag;
 
+                // PORT: GamePadInput.InvertCamX/Y() return the flipped sense, negate them to get the stored flag.
                 invertCamY.Check = XmlOptionsData.GetInvertCamY(gamerTag,
-                    GamePadInput.InvertCamY());
+                    !GamePadInput.InvertCamY());
                 invertCamY.Label = Strings.Localize("optionsParams.invertCamY") + gamerTag;
 
                 invertCamX.Check = XmlOptionsData.GetInvertCamX(gamerTag,
-                    GamePadInput.InvertCamX());
+                    !GamePadInput.InvertCamX());
                 invertCamX.Label = Strings.Localize("optionsParams.invertCamX") + gamerTag;
 
                 grid.Dirty = true;

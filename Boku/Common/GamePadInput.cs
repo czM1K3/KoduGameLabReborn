@@ -902,7 +902,9 @@ namespace Boku.Common
         /// <returns></returns>
         public static bool InvertCamY()
         {
-            return GetGamePad(RealToGamePad(LastTouched)).invertCamY;
+            // PORT: the right stick camera sense is flipped against the original (user request);
+            // checking the option gives the original sense back.
+            return !GetGamePad(RealToGamePad(LastTouched)).invertCamY;
         }
         /// <summary>
         /// Set whether the input logical player wants camera X control inverted.
@@ -920,7 +922,8 @@ namespace Boku.Common
         /// <returns></returns>
         public static bool InvertCamX()
         {
-            return GetGamePad(RealToGamePad(LastTouched)).invertCamX;
+            // PORT: flipped against the original, see InvertCamY().
+            return !GetGamePad(RealToGamePad(LastTouched)).invertCamX;
         }
 
 
@@ -1674,6 +1677,10 @@ namespace Boku.Common
             string gamerTag = GetGamerTag(player);
             gamePad.invertYAxis = Xml.XmlOptionsData.GetInvertYAxis(gamerTag, gamePad.invertYAxis);
             gamePad.invertXAxis = Xml.XmlOptionsData.GetInvertXAxis(gamerTag, gamePad.invertXAxis);
+            // PORT: the original never read the saved camera invert options back, so they were
+            // shown as checked in the options menu but reset to off on every start.
+            gamePad.invertCamY = Xml.XmlOptionsData.GetInvertCamY(gamerTag, false);
+            gamePad.invertCamX = Xml.XmlOptionsData.GetInvertCamX(gamerTag, false);
             /// Then use this in GamePadStickFilter.MatchAction.
         }
 

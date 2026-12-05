@@ -241,6 +241,10 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 ## 5. Stubs / TODOs log
 (Every `// PORT:` deviation goes here: file — what — why.)
 
+**Gamepad camera (2026-12-05, user request)**
+- `Common/GamePadInput.cs` (`InvertCamX`/`InvertCamY`) — return the **negated** stored flag, so the right stick camera (turn and pitch) runs opposite to the original by default; the "Invert Stick for Camera …" options give the original sense back. `Scenes/OptionsMenu.cs` (`UpdateInvertAxis`) negates them again to show the stored flag. All camera code reads the flags through these two methods (`InGameEditBase`, `InGameRunSim`).
+- `Common/GamePadInput.cs` (`CheckGameDefaults`) — also loads `invertCamX`/`invertCamY` from `XmlOptionsData` on a pad's first touch. **Original bug:** only the bot invert flags were read back, so the camera options were saved and shown checked after a restart but not applied.
+
 **Project / build**
 - `Boku/Boku.csproj` — DesktopGL (D1); `System.Configuration.ConfigurationManager`, `System.Drawing.Common`, `System.Management`, `System.IO.Packaging` packages; `GenerateAssemblyInfo=false` (original AssemblyInfo kept); NoWarn list for the old code's warnings.
 - `Boku/Content/Content.mgcb` — generated (Phase 3), see "Content pipeline" below.
