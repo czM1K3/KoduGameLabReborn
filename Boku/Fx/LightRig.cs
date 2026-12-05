@@ -265,6 +265,9 @@ namespace Boku.Fx
         {
             if (LightList != null)
             {
+                // PORT (performance): cached parameter lookups instead of building "LightDirection" + i
+                // and looking it up by name per light per effect per frame (see GlobalEffectParams).
+                GlobalEffectParams p = GlobalEffectParams.For(effect);
                 for(int i = 0; i < LightList.Length; ++i)
                 {
                     Light light = LightList[i];
@@ -275,15 +278,15 @@ namespace Boku.Fx
                     lightColors[i] = light.Color;
                     lightDir[i] = new Vector4(light.Direction, maxChan);
 
-                    string dirParam = "LightDirection" + i.ToString();
-                    if (effect.Parameters[dirParam] != null)
+                    EffectParameter dirParam = p.LightDirectionN(i);
+                    if (dirParam != null)
                     {
-                        effect.Parameters[dirParam].SetValue(new Vector4(light.Direction, maxChan));
+                        dirParam.SetValue(new Vector4(light.Direction, maxChan));
                     }
-                    string colorParam = "LightColor" + i.ToString();
-                    if (effect.Parameters[colorParam] != null)
+                    EffectParameter colorParam = p.LightColorN(i);
+                    if (colorParam != null)
                     {
-                        effect.Parameters[colorParam].SetValue(light.Color);
+                        colorParam.SetValue(light.Color);
                     }
                 }
 
@@ -294,22 +297,24 @@ namespace Boku.Fx
 
         public void SetToEffectWhileTransitioning(Effect effect)
         {
+            // PORT (performance): cached parameter lookups (see GlobalEffectParams).
+            GlobalEffectParams p = GlobalEffectParams.For(effect);
             for (int i = 0; i < lightColors.Length; i++)
             {
-                string dirParam = "LightDirection" + i.ToString();
-                if (effect.Parameters[dirParam] != null)
+                EffectParameter dirParam = p.LightDirectionN(i);
+                if (dirParam != null)
                 {
-                    effect.Parameters[dirParam].SetValue(lightDir[i]);
+                    dirParam.SetValue(lightDir[i]);
                 }
-                string colorParam = "LightColor" + i.ToString();
-                if (effect.Parameters[colorParam] != null)
+                EffectParameter colorParam = p.LightColorN(i);
+                if (colorParam != null)
                 {
-                    effect.Parameters[colorParam].SetValue(lightColors[i]);
+                    colorParam.SetValue(lightColors[i]);
                 }
             }
-            if (effect.Parameters["LightWrap"] != null)
+            if (p.LightWrap != null)
             {
-                effect.Parameters["LightWrap"].SetValue(ShaderGlobals.MakeWrapVec(lightWrap));
+                p.LightWrap.SetValue(ShaderGlobals.MakeWrapVec(lightWrap));
             }
 
         }   // end of SetToEffectWhileTransitioning()

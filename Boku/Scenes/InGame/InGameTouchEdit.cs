@@ -173,7 +173,7 @@ namespace Boku
                         if (valid && depth > 0)
                         {
                             string curHelp = HelpOverlay.Peek(depth - 1);
-                            valid = valid && curHelp != null && curHelp.StartsWith("TouchEdit");
+                            valid = valid && curHelp != null && curHelp.StartsWith("TouchEdit", StringComparison.Ordinal);   // PORT (performance): ordinal, ids are ASCII
                         }
 
                         if (!valid)

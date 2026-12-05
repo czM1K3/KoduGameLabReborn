@@ -154,7 +154,10 @@ namespace Boku.Platform
             // Wraps BokuGame.Update and Draw.
             if (bokuGameInitialized)
             {
+                double t0 = perfLog ? perfClock.Elapsed.TotalMilliseconds : 0;
                 BokuGame.bokuGame.DoFrame();
+                if (perfLog)
+                    perfGameTime += perfClock.Elapsed.TotalMilliseconds - t0;
             }
             base.Draw(gameTime);
 
@@ -169,6 +172,8 @@ namespace Boku.Platform
         static readonly bool perfLog = Environment.GetEnvironmentVariable("KODU_PERF_LOG") == "1";
         readonly Stopwatch perfClock = Stopwatch.StartNew();
         double perfLastTime = 0;
+        double perfLastCpu = 0;
+        double perfGameTime = 0;    // time inside BokuGame.DoFrame (update + draw calls, without Present)
         double perfLastFrame = 0;
         double perfWorstFrame = 0;
         int perfFrames = 0;
@@ -182,8 +187,15 @@ namespace Boku.Platform
             if (now - perfLastTime >= 2000.0)
             {
                 double fps = perfFrames * 1000.0 / (now - perfLastTime);
+                // Process CPU time (all threads, including the GL driver's) per frame and as a share of one core:
+                // steadier than fps for comparing CPU-side changes when the frame is present/GPU bound.
+                double cpu = Process.GetCurrentProcess().TotalProcessorTime.TotalMilliseconds;
+                double cpuDelta = cpu - perfLastCpu;
                 PortLog.Write(string.Format(System.Globalization.CultureInfo.InvariantCulture,
-                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms", fps, 1000.0 / fps, perfWorstFrame));
+                    "Perf: {0:F1} fps, avg {1:F2} ms, worst {2:F2} ms, game {5:F3} ms/frame, cpu {3:F2} ms/frame ({4:F0}% of a core)",
+                    fps, 1000.0 / fps, perfWorstFrame, cpuDelta / perfFrames, 100.0 * cpuDelta / (now - perfLastTime), perfGameTime / perfFrames));
+                perfGameTime = 0;
+                perfLastCpu = cpu;
                 perfLastTime = now;
                 perfFrames = 0;
                 perfWorstFrame = 0;
