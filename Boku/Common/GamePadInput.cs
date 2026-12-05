@@ -106,8 +106,126 @@ namespace Boku.Common
 
         // These are set in MicrobitManager.GetDeviceDesc() and are meant
         // to be used to control which icons are shown to the user.
+        // PORT: never set, also in the original (always Xbox 360 Start/Back icons). Replaced by IconStyle.
         public static bool Xbox360ControllerFound = false;
         public static bool XboxOneControllerFound = false;
+
+        /// <summary>
+        /// PORT: which button pictures to show. Picked from the controller that was used last
+        /// (or forced by XmlOptionsData.ButtonIcons), see IconStyle.
+        /// </summary>
+        public enum ButtonIconStyle
+        {
+            Xbox360,
+            XboxOne,
+            PlayStation,
+        }
+
+        /// <summary>Detected style per real pad index (PlayerIndex.One..Four), null while disconnected.</summary>
+        private static ButtonIconStyle?[] padStyles = new ButtonIconStyle?[4];
+        /// <summary>Style of the pad that was used last; kept after it disconnects.</summary>
+        private static ButtonIconStyle lastPadStyle = ButtonIconStyle.Xbox360;
+        /// <summary>False until a pad is used; until then the first connected pad picks the style.</summary>
+        private static bool padStyleTouched = false;
+        private static ButtonIconStyle reportedIconStyle = ButtonIconStyle.Xbox360;
+
+        private static ButtonIconStyle CurrentPadStyle
+        {
+            get
+            {
+                if (!padStyleTouched)
+                {
+                    foreach (ButtonIconStyle? s in padStyles)
+                    {
+                        if (s != null)
+                        {
+                            return s.Value;
+                        }
+                    }
+                }
+                return lastPadStyle;
+            }
+        }
+
+        /// <summary>
+        /// PORT: goes up by one whenever IconStyle changes. UI that draws button pictures into a
+        /// texture once (help/OK squares) compares it to know when to redraw.
+        /// </summary>
+        public static int IconStyleVersion = 0;
+
+        /// <summary>
+        /// PORT: the button icon style to draw. Auto (XmlOptionsData.ButtonIcons == 0) follows the
+        /// controller that was used last, so with a DualSense and an Xbox pad the icons switch
+        /// to whichever one was touched most recently.
+        /// </summary>
+        public static ButtonIconStyle IconStyle
+        {
+            get
+            {
+                switch (Xml.XmlOptionsData.ButtonIcons)
+                {
+                    case Xml.XmlOptionsData.ButtonIconsXbox:
+                        return CurrentPadStyle == ButtonIconStyle.XboxOne ? ButtonIconStyle.XboxOne : ButtonIconStyle.Xbox360;
+                    case Xml.XmlOptionsData.ButtonIconsPlayStation:
+                        return ButtonIconStyle.PlayStation;
+                    default:
+                        return CurrentPadStyle;
+                }
+            }
+        }
+
+        /// <summary>
+        /// PORT: classify a controller from what SDL reports (MonoGame GamePadCapabilities).
+        /// On DesktopGL Identifier looks like "56570003-054c-0000-e60c-000000016800": the second group
+        /// is the USB vendor id (054c Sony, 045e Microsoft).
+        /// </summary>
+        public static ButtonIconStyle ClassifyController(string displayName, string identifier)
+        {
+            string name = (displayName ?? "").ToLowerInvariant();
+            string[] idParts = (identifier ?? "").ToLowerInvariant().Split('-');
+            string vendor = idParts.Length > 1 ? idParts[1] : "";
+
+            if (vendor == "054c"    // Sony
+                || name.Contains("ps3") || name.Contains("ps4") || name.Contains("ps5")
+                || name.Contains("dualsense") || name.Contains("dualshock")
+                || name.Contains("playstation") || name.Contains("sony"))
+            {
+                return ButtonIconStyle.PlayStation;
+            }
+            if (name.Contains("xbox one") || name.Contains("xbox series") || name.Contains("xbox wireless")
+                || name.Contains("xbox elite") || name.Contains("xbox adaptive"))
+            {
+                return ButtonIconStyle.XboxOne;
+            }
+            // Xbox 360, XInput pads that don't say which, and everything else: the original pictures.
+            return ButtonIconStyle.Xbox360;
+        }
+
+        private static void UpdatePadStyle(PlayerIndex realPlayer, bool connected)
+        {
+            int i = (int)realPlayer;
+            if (!connected)
+            {
+                padStyles[i] = null;
+                return;
+            }
+            if (padStyles[i] == null)
+            {
+                string name = null;
+                string identifier = null;
+                try
+                {
+                    GamePadCapabilities caps = GamePad.GetCapabilities(realPlayer);
+                    name = caps.DisplayName;
+                    identifier = caps.Identifier;
+                }
+                catch (Exception)
+                {
+                }
+                padStyles[i] = ClassifyController(name, identifier);
+                Boku.Platform.PortLog.Write("Gamepad " + (i + 1) + ": \"" + name + "\" (" + identifier + ") -> " + padStyles[i]);
+            }
+        }
 
         /// <summary>
         /// Contains the info for a single button.
@@ -1193,6 +1311,15 @@ namespace Boku.Common
             CheckControllers();
 
             CheckKeyboardMouseActive();
+
+            // PORT: let UI that bakes button pictures into textures know when it has to redraw them.
+            ButtonIconStyle style = IconStyle;
+            if (style != reportedIconStyle)
+            {
+                reportedIconStyle = style;
+                ++IconStyleVersion;
+                Boku.Platform.PortLog.Write("Button icons: " + style);
+            }
         }   // end of GamePadInput Update()
 
         /// <summary>
@@ -1499,6 +1626,9 @@ namespace Boku.Common
 
             isConnected = state.IsConnected;
 
+            // PORT: remember what kind of controller sits at this real index (button icon style).
+            UpdatePadStyle(player, state.IsConnected);
+
             // Only check buttons if connected.  Else leave in default state.
             if (isConnected)
             {
@@ -1596,6 +1726,12 @@ namespace Boku.Common
                 if (wasTouched)
                 {
                     lastTouched = player;
+                    // PORT: button icons follow the controller that was used last.
+                    if (padStyles[(int)player] != null)
+                    {
+                        lastPadStyle = padStyles[(int)player].Value;
+                        padStyleTouched = true;
+                    }
                 }
 
             }   // end if controller is connected.

@@ -46,6 +46,17 @@ $fontOverrides = @{
     'Fonts/LineNumbers.spritefont' = @{ FontName = 'BRLNSDB'; Ttf = 'BRLNSDB.ttf' }
 }
 
+# PORT: textures the port added to Boku/Content (paths relative to it). PlayStation button pictures are
+# drawn by tools/Draw-PlayStationIcons.ps1.
+$portTextures = @(
+    'Textures/Ui2d/PSCrossButton.png',
+    'Textures/Ui2d/PSCircleButton.png',
+    'Textures/Ui2d/PSSquareButton.png',
+    'Textures/Ui2d/PSTriangleButton.png',
+    'Textures/Ui2d/PSOptionsButton.png',
+    'Textures/Ui2d/PSCreateButton.png'
+)
+
 # Importer / processor names that exist in MonoGame under the same name.
 $passthroughParams = @{
     'TextureProcessor' = @('ColorKeyEnabled','PremultiplyAlpha','GenerateMipmaps','TextureFormat')
@@ -139,6 +150,24 @@ function New-Mgcb {
         [void]$sb.AppendLine("/build:$buildSrc;$dest")
         [void]$sb.AppendLine()
         $count++
+    }
+
+    if ($SourceRoot -like '*\Boku\Content') {
+        # PORT: textures added by the port (not in BokuContent.contentproj), same settings as the UI2D button pictures.
+        foreach ($src in $portTextures) {
+            $dest = $src.Substring(0, $src.LastIndexOf('.'))
+            if ($seen.ContainsKey($dest.ToLower())) { throw "Duplicate asset: $dest" }
+            $seen[$dest.ToLower()] = 1
+            if (-not (Test-Path (Join-Path $outDir $src))) { throw "Port texture missing: $src" }
+            [void]$sb.AppendLine("#begin $src")
+            [void]$sb.AppendLine("/importer:TextureImporter")
+            [void]$sb.AppendLine("/processor:TextureProcessor")
+            [void]$sb.AppendLine("/processorParam:ColorKeyEnabled=False")
+            [void]$sb.AppendLine("/processorParam:PremultiplyAlpha=False")
+            [void]$sb.AppendLine("/build:$src;$dest")
+            [void]$sb.AppendLine()
+            $count++
+        }
     }
     [IO.File]::WriteAllText($OutFile, $sb.ToString(), (New-Object Text.UTF8Encoding($false)))
     Write-Host "$OutFile : $count assets"

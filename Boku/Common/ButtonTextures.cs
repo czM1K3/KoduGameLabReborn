@@ -49,6 +49,13 @@ namespace Boku.Common
         static Texture2D backButtonXbox360;
         static Texture2D startButtonXboxOne;
         static Texture2D backButtonXboxOne;
+        // PORT: PlayStation style pictures, drawn for the port (Textures\UI2D\PS*).
+        static Texture2D psCrossButton;
+        static Texture2D psCircleButton;
+        static Texture2D psSquareButton;
+        static Texture2D psTriangleButton;
+        static Texture2D psOptionsButton;
+        static Texture2D psCreateButton;
         static Texture2D gamepad;
 
         static Texture2D keyboard;
@@ -154,21 +161,27 @@ namespace Boku.Common
 
         #region Accessors
 
+        // PORT: face buttons and Start/Back follow GamePadInput.IconStyle (Xbox or PlayStation pictures).
+        // PlayStation buttons by position: A = Cross, B = Circle, X = Square, Y = Triangle, Start = Options, Back = Create.
+        static bool PlayStationIcons
+        {
+            get { return GamePadInput.IconStyle == GamePadInput.ButtonIconStyle.PlayStation; }
+        }
         public static Texture2D AButton
         {
-            get { return aButton; }
+            get { return PlayStationIcons ? psCrossButton : aButton; }
         }
         public static Texture2D BButton
         {
-            get { return bButton; }
+            get { return PlayStationIcons ? psCircleButton : bButton; }
         }
         public static Texture2D XButton
         {
-            get { return xButton; }
+            get { return PlayStationIcons ? psSquareButton : xButton; }
         }
         public static Texture2D YButton
         {
-            get { return yButton; }
+            get { return PlayStationIcons ? psTriangleButton : yButton; }
         }
         public static Texture2D DPadUpDown
         {
@@ -238,7 +251,13 @@ namespace Boku.Common
         {
             get
             {
-                if (GamePadInput.XboxOneControllerFound)
+                // PORT: was GamePadInput.XboxOneControllerFound, which nothing ever set.
+                GamePadInput.ButtonIconStyle style = GamePadInput.IconStyle;
+                if (style == GamePadInput.ButtonIconStyle.PlayStation)
+                {
+                    return psOptionsButton;
+                }
+                if (style == GamePadInput.ButtonIconStyle.XboxOne)
                 {
                     return startButtonXboxOne;
                 }
@@ -252,7 +271,13 @@ namespace Boku.Common
         {
             get
             {
-                if (GamePadInput.XboxOneControllerFound)
+                // PORT: was GamePadInput.XboxOneControllerFound, which nothing ever set.
+                GamePadInput.ButtonIconStyle style = GamePadInput.IconStyle;
+                if (style == GamePadInput.ButtonIconStyle.PlayStation)
+                {
+                    return psCreateButton;
+                }
+                if (style == GamePadInput.ButtonIconStyle.XboxOne)
                 {
                     return backButtonXboxOne;
                 }
@@ -662,6 +687,12 @@ namespace Boku.Common
             backButtonXbox360 = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\BackButton");
             startButtonXboxOne = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\StartButtonXboxOne");
             backButtonXboxOne = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\BackButtonXboxOne");
+            psCrossButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSCrossButton");
+            psCircleButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSCircleButton");
+            psSquareButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSSquareButton");
+            psTriangleButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSTriangleButton");
+            psOptionsButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSOptionsButton");
+            psCreateButton = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\UI2D\PSCreateButton");
             
             gamepad = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\Buttons\Gamepad");
             keyboard = BokuGame.Load<Texture2D>(BokuGame.Settings.MediaPath + @"Textures\Buttons\Keyboard");
@@ -795,6 +826,12 @@ namespace Boku.Common
             BokuGame.Release(ref backButtonXbox360);
             BokuGame.Release(ref startButtonXboxOne);
             BokuGame.Release(ref backButtonXboxOne);
+            BokuGame.Release(ref psCrossButton);
+            BokuGame.Release(ref psCircleButton);
+            BokuGame.Release(ref psSquareButton);
+            BokuGame.Release(ref psTriangleButton);
+            BokuGame.Release(ref psOptionsButton);
+            BokuGame.Release(ref psCreateButton);
 
             BokuGame.Release(ref gamepad);
             BokuGame.Release(ref keyboard);

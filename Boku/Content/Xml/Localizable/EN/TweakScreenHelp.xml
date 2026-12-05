@@ -348,6 +348,12 @@ When a hint is displayed, you are given the option of choosing to disable the hi
 Turning this off also means that the left stick is now used to control the camera so you must use the DPad or the Triggers to select the tool you want.</desc>
   </helpText>
 
+  <helpText id="ButtonIcons">
+    <desc>Chooses the button pictures shown in help and on-screen hints.
+Match Controller shows the buttons of the controller you used last, so they change when you pick up a different controller.  Xbox always shows A, B, X and Y.  PlayStation always shows Cross, Circle, Square and Triangle.
+The buttons work the same either way: Cross is A, Circle is B, Square is X and Triangle is Y.</desc>
+  </helpText>
+
   <helpText id ="RestoreDisabledHints">
     <desc>This clears the 'disabled' flag on any hints you've previously chosen to disable so that they will appear again.</desc>
   </helpText>

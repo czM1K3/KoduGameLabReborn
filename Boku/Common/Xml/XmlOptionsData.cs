@@ -44,6 +44,9 @@ namespace Boku.Common.Xml
         public bool showFramerate = false;
         public bool modalToolMenu = true;
 
+        // PORT: gamepad button pictures. 0 = follow the controller used last, 1 = Xbox, 2 = PlayStation.
+        public int buttonIcons = 0;
+
         public int helpLevel = 2;   // 0 = none, 1 = mid, 2 = full
 
         public string username = "";
@@ -206,6 +209,26 @@ namespace Boku.Common.Xml
                 if (Instance.showFramerate != value)
                 {
                     Instance.showFramerate = value; 
+                    Save();
+                }
+            }
+        }
+
+        public const int ButtonIconsAuto = 0;
+        public const int ButtonIconsXbox = 1;
+        public const int ButtonIconsPlayStation = 2;
+
+        /// <summary>
+        /// PORT: which gamepad button pictures to show (ButtonIconsAuto/Xbox/PlayStation).
+        /// </summary>
+        public static int ButtonIcons
+        {
+            get { return Instance.buttonIcons; }
+            set
+            {
+                if (Instance.buttonIcons != value)
+                {
+                    Instance.buttonIcons = value;
                     Save();
                 }
             }

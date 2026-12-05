@@ -57,6 +57,7 @@ namespace Boku
         private UIGridModularCheckboxElement invertCamY = null;
         private UIGridModularCheckboxElement invertCamX = null;
         private UIGridModularCheckboxElement modalToolMenu = null;
+        private UIGridModularRadioBoxElement buttonIcons = null;    // PORT: Xbox / PlayStation button pictures
         private UIGridModularFloatSliderElement terrainSpeed;
         private UIGridModularFloatSliderElement uiVolume;
         private UIGridModularFloatSliderElement foleyVolume;
@@ -447,6 +448,7 @@ namespace Boku
                 showFramerate.Check = XmlOptionsData.ShowFramerate;
                 //helpLevel.CurIndex = XmlOptionsData.HelpLevel;
                 modalToolMenu.Check = XmlOptionsData.ModalToolMenu;
+                buttonIcons.CurIndex = XmlOptionsData.ButtonIcons;
 
                 terrainSpeed.CurrentValue = XmlOptionsData.TerrainSpeed;
 
@@ -700,6 +702,21 @@ namespace Boku
                 modalToolMenu.HelpID = "ModalToolMenu";
                 // Add to grid.
                 grid.Add(modalToolMenu, 0, index++);
+            }
+
+            // PORT: gamepad button pictures. The order matches XmlOptionsData.ButtonIconsAuto/Xbox/PlayStation.
+            {
+                buttonIcons = new UIGridModularRadioBoxElement(blob, Strings.Localize("optionsParams.buttonIcons"));
+                buttonIcons.AddText(Strings.Localize("optionsParams.buttonIconsAuto"));
+                buttonIcons.AddText(Strings.Localize("optionsParams.buttonIconsXbox"));
+                buttonIcons.AddText(Strings.Localize("optionsParams.buttonIconsPlayStation"));
+                buttonIcons.CurIndex = XmlOptionsData.ButtonIcons;
+                buttonIcons.OnChange = delegate(UIGridModularRadioBoxElement.ListEntry entry)
+                {
+                    XmlOptionsData.ButtonIcons = buttonIcons.CurIndex;
+                };
+                buttonIcons.HelpID = "ButtonIcons";
+                grid.Add(buttonIcons, 0, index++);
             }
 
             #region Stick Inverting

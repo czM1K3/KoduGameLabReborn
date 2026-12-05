@@ -25,6 +25,7 @@ namespace Boku.UI2D
         #region Members
 
         private Texture2D texture;
+        private int iconStyleVersion = -1;  // PORT: rebuild the texture when the button icon style changes
         private Vector2 position;
         private float size;
         private float alpha;
@@ -74,7 +75,8 @@ namespace Boku.UI2D
 
         public void Update()
         {
-            if (texture == null)
+            // PORT: also rebuild when the button icon style (Xbox/PlayStation) changed.
+            if (texture == null || iconStyleVersion != GamePadInput.IconStyleVersion)
             {
                 GraphicsDevice device = BokuGame.bokuGame.GraphicsDevice;
                 RenderTarget2D rt = UI2D.Shared.RenderTarget128_128;
@@ -103,6 +105,8 @@ namespace Boku.UI2D
                 
                 InGame.RestoreRenderTarget();
 
+                iconStyleVersion = GamePadInput.IconStyleVersion;
+                BokuGame.Release(ref texture);
                 texture = new Texture2D(device, 128, 128, false, SurfaceFormat.Color);
 
                 // Copy rendertarget result into texture.

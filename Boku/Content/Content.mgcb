@@ -8361,3 +8361,45 @@
 /processorParam:PremultiplyAlpha=False
 /build:Textures/Ui2d/StartButtonXboxOne.png;Textures/Ui2d/StartButtonXboxOne
 
+#begin Textures/Ui2d/PSCrossButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSCrossButton.png;Textures/Ui2d/PSCrossButton
+
+#begin Textures/Ui2d/PSCircleButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSCircleButton.png;Textures/Ui2d/PSCircleButton
+
+#begin Textures/Ui2d/PSSquareButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSSquareButton.png;Textures/Ui2d/PSSquareButton
+
+#begin Textures/Ui2d/PSTriangleButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSTriangleButton.png;Textures/Ui2d/PSTriangleButton
+
+#begin Textures/Ui2d/PSOptionsButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSOptionsButton.png;Textures/Ui2d/PSOptionsButton
+
+#begin Textures/Ui2d/PSCreateButton.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyEnabled=False
+/processorParam:PremultiplyAlpha=False
+/build:Textures/Ui2d/PSCreateButton.png;Textures/Ui2d/PSCreateButton
+

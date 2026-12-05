@@ -615,6 +615,10 @@ At any time, if you want to create a new account you can do so by picking a new 
     <restoreDisabledHints>Restore Disabled Hints</restoreDisabledHints>
     <showFramerate>Show Framerate</showFramerate>
     <modalToolMenu>Make Gamepad ToolMenu Modal</modalToolMenu>
+    <buttonIcons>Gamepad Button Icons</buttonIcons>
+    <buttonIconsAuto>Match Controller</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Help Overlay Amount</helpLevel>
     <lowHelp>None</lowHelp>
     <midHelp>Some</midHelp>
