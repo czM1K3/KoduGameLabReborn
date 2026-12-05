@@ -68,7 +68,7 @@ namespace Boku.Common
                     bool active = Boku.Platform.KoduGame.Instance.IsFocused;  // PORT: was Form.ActiveForm != null
                     bool ignoreUntilReleased = false;
 
-                    MouseState state = Mouse.GetState();
+                    MouseState state = Boku.Platform.PlatformServices.GetMouseState();   // PORT: was Mouse.GetState() (wrong position on Wayland)
 
                     // Adjust position for tutorial mode.
                     int x = state.X - (int)BokuGame.ScreenPosition.X;
@@ -329,7 +329,7 @@ namespace Boku.Common
                 }
 
 #if !THREADED_MOUSE_INPUT               
-                MouseState state = Mouse.GetState();
+                MouseState state = Boku.Platform.PlatformServices.GetMouseState();   // PORT: was Mouse.GetState() (wrong position on Wayland)
 
                 // Adjust position for tutorial mode.
                 if (Boku.Platform.PlatformServices.MouseButtonsSwapped  /* PORT: was SystemInformation */)
@@ -457,7 +457,7 @@ namespace Boku.Common
 
 #if MOVE_MOUSE_WITHOUT_FOCUS
                 // Keep the position alive just to help debugging.
-                MouseState state = Mouse.GetState();
+                MouseState state = Boku.Platform.PlatformServices.GetMouseState();   // PORT: was Mouse.GetState() (wrong position on Wayland)
                 // Adjust position for tutorial mode.
                 if (Boku.Platform.PlatformServices.MouseButtonsSwapped  /* PORT: was SystemInformation */)
                 {

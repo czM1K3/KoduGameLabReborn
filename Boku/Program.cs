@@ -84,6 +84,7 @@ namespace Boku
                 PlatformServices.Init();
                 PortLog.NewRun();
                 PortLog.Write("Startup, version " + Assembly.GetExecutingAssembly().GetName().Version);
+                PlatformServices.PrepareSdlVideo();   // PORT: native Wayland on Linux, see PORTING_NOTES §8 item 9
 
                 ThisVersion = Assembly.GetExecutingAssembly().GetName().Version;
 

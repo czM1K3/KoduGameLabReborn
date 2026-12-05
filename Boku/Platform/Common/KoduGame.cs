@@ -92,7 +92,8 @@ namespace Boku.Platform
 
             PortLog.Write("GraphicsDevice: " + GraphicsDevice.Adapter.Description + ", profile " + GraphicsDevice.GraphicsProfile
                 + ", back buffer " + GraphicsDevice.PresentationParameters.RenderTargetUsage
-                + ", MSAA " + GraphicsDevice.PresentationParameters.MultiSampleCount);
+                + ", MSAA " + GraphicsDevice.PresentationParameters.MultiSampleCount
+                + ", SDL video driver " + SdlNative.CurrentVideoDriver());
 
             BokuGame.hwSupportsReach = true;
             BokuGame.hwSupportsHiDef = true;
