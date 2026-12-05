@@ -3,6 +3,7 @@
 
 using System;
 using System.Diagnostics;
+using Microsoft.Xna.Framework.Input;
 
 namespace Boku.Platform
 {
@@ -137,6 +138,69 @@ namespace Boku.Platform
                 string desktop = Environment.GetEnvironmentVariable("XDG_CURRENT_DESKTOP");
                 return desktop != null && desktop.IndexOf("gamescope", StringComparison.OrdinalIgnoreCase) >= 0;
             }
+        }
+
+        /// <summary>
+        /// PORT (Linux): run as a native Wayland client when there is a Wayland session. SDL2 (what MonoGame
+        /// DesktopGL uses) prefers X11 whenever DISPLAY is set, so under a Wayland compositor it went through
+        /// XWayland. "wayland,x11" keeps X11 as the fallback (no Wayland libraries, compositor refuses).
+        /// SDL_VIDEODRIVER in the environment still overrides this (e.g. SDL_VIDEODRIVER=x11).
+        /// The Wayland app_id defaults to the executable name ("dotnet" when started as `dotnet Boku.dll`),
+        /// so it is set to "kodu" unless SDL_VIDEO_WAYLAND_WMCLASS is already set. Must run before SDL_Init
+        /// (the KoduGame constructor).
+        /// </summary>
+        public static void PrepareSdlVideo()
+        {
+            if (!OperatingSystem.IsLinux())
+                return;
+            string session = Environment.GetEnvironmentVariable("WAYLAND_DISPLAY");
+            string driver = Environment.GetEnvironmentVariable("SDL_VIDEODRIVER");
+            if (!string.IsNullOrEmpty(driver))
+            {
+                PortLog.Write("SDL video driver from SDL_VIDEODRIVER: " + driver);
+            }
+            else if (!string.IsNullOrEmpty(session))
+            {
+                bool ok = SdlNative.SetHint("SDL_VIDEODRIVER", "wayland,x11");
+                PortLog.Write("Wayland session: SDL video driver hint wayland,x11" + (ok ? "" : " (failed)"));
+            }
+            SdlNative.SetEnv("SDL_VIDEO_WAYLAND_WMCLASS", "kodu", false);
+        }
+
+        static int waylandVideo = -1;   // -1 = not known yet (SDL not initialized), 0 = no, 1 = yes
+
+        /// <summary>True once SDL runs with its Wayland video driver.</summary>
+        public static bool IsWaylandVideo
+        {
+            get
+            {
+                if (waylandVideo < 0)
+                {
+                    string driver = SdlNative.CurrentVideoDriver();
+                    if (driver == null)
+                        return false;   // before SDL_Init: ask again later
+                    waylandVideo = driver == "wayland" ? 1 : 0;
+                }
+                return waylandVideo == 1;
+            }
+        }
+
+        /// <summary>
+        /// PORT (Wayland): Mouse.GetState() with a correct position. MonoGame (Mouse.SDL.cs) computes the
+        /// position as SDL_GetGlobalMouseState minus the window position. Wayland has neither: SDL2 returns
+        /// the window-relative position as the "global" one, and reports the window position as the origin
+        /// of the display the window is on. On any display not at (0,0) the mouse was shifted by that origin
+        /// (off screen for Kodu, so every click was dropped). Under Wayland the position comes from
+        /// SDL_GetMouseState (window-relative) instead; buttons and wheel stay MonoGame's.
+        /// </summary>
+        public static MouseState GetMouseState()
+        {
+            MouseState state = Mouse.GetState();
+            int x, y;
+            if (!IsWaylandVideo || !SdlNative.GetMouseState(out x, out y))
+                return state;
+            return new MouseState(x, y, state.ScrollWheelValue, state.LeftButton, state.MiddleButton, state.RightButton,
+                state.XButton1, state.XButton2, state.HorizontalScrollWheelValue);
         }
 
         public static void Init()

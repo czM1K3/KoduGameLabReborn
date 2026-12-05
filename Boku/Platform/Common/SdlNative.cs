@@ -140,6 +140,63 @@ namespace Boku.Platform
 
         #endregion
 
+        #region Hints
+
+        static IntPtr pSetHint, pSetEnv;
+
+        /// <summary>SDL_SetHint at normal priority: an environment variable of the same name still wins. Call before SDL_Init.</summary>
+        public static bool SetHint(string name, string value)
+        {
+            IntPtr fn = Get(ref pSetHint, "SDL_SetHint");
+            if (fn == IntPtr.Zero) { return false; }
+            fixed (byte* n = Utf8(name))
+            fixed (byte* v = Utf8(value))
+            {
+                return ((delegate* unmanaged[Cdecl]<byte*, byte*, int>)fn)(n, v) != 0;
+            }
+        }
+
+        /// <summary>
+        /// SDL_setenv (the C runtime's setenv). Needed for the settings SDL2 reads with getenv only: .NET's
+        /// Environment.SetEnvironmentVariable does not reach the native environment off Windows.
+        /// </summary>
+        public static bool SetEnv(string name, string value, bool overwrite)
+        {
+            IntPtr fn = Get(ref pSetEnv, "SDL_setenv");
+            if (fn == IntPtr.Zero) { return false; }
+            fixed (byte* n = Utf8(name))
+            fixed (byte* v = Utf8(value))
+            {
+                return ((delegate* unmanaged[Cdecl]<byte*, byte*, int, int>)fn)(n, v, overwrite ? 1 : 0) == 0;
+            }
+        }
+
+        static IntPtr pGetCurrentVideoDriver, pGetMouseState;
+
+        /// <summary>SDL_GetMouseState: the position relative to the window with mouse focus. False if SDL can't be reached.</summary>
+        public static bool GetMouseState(out int x, out int y)
+        {
+            x = y = 0;
+            IntPtr fn = Get(ref pGetMouseState, "SDL_GetMouseState");
+            if (fn == IntPtr.Zero) { return false; }
+            int mx, my;
+            ((delegate* unmanaged[Cdecl]<int*, int*, uint>)fn)(&mx, &my);
+            x = mx;
+            y = my;
+            return true;
+        }
+
+        /// <summary>"wayland", "x11", "windows", "cocoa", ... or null.</summary>
+        public static string CurrentVideoDriver()
+        {
+            IntPtr fn = Get(ref pGetCurrentVideoDriver, "SDL_GetCurrentVideoDriver");
+            if (fn == IntPtr.Zero) { return null; }
+            IntPtr name = ((delegate* unmanaged[Cdecl]<IntPtr>)fn)();
+            return name == IntPtr.Zero ? null : Marshal.PtrToStringUTF8(name);
+        }
+
+        #endregion
+
         #region Message box
 
         public const uint SDL_MESSAGEBOX_ERROR = 0x10;
