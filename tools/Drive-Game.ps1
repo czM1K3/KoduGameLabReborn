@@ -2,7 +2,7 @@
 # Usage:
 #   powershell -File tools/Drive-Game.ps1 -Steps "<step>;<step>;..." [-OutDir <folder>] [-Exe <path>]
 # Steps:
-#   start            start Boku.exe (from its own folder)
+#   start[:<args>]   start Boku.exe (from its own folder), optionally with command line arguments
 #   wait:<seconds>   sleep
 #   click:<x>,<y>    left click at window coordinates (window rect, title bar included)
 #   rclick:<x>,<y>   right click
@@ -97,7 +97,7 @@ function Send-Click([string]$at, [int]$down, [int]$up) {
 foreach ($step in $Steps.Split(';')) {
     $kind, $arg = $step.Trim().Split(':', 2)
     switch ($kind) {
-        'start'  { Start-Process $Exe -WorkingDirectory (Split-Path $Exe) | Out-Null }
+        'start'  { if ($arg) { Start-Process $Exe -ArgumentList $arg -WorkingDirectory (Split-Path $Exe) | Out-Null } else { Start-Process $Exe -WorkingDirectory (Split-Path $Exe) | Out-Null } }
         'wait'   { Start-Sleep -Milliseconds ([double]$arg * 1000) }
         'move'   { $r = Get-GameRect; $x, $y = $arg.Split(','); [KoduDriveWin32]::SetCursorPos($r.Left + [int]$x, $r.Top + [int]$y) | Out-Null }
         'click'  { Send-Click $arg 2 4 }

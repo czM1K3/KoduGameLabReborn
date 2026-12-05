@@ -61,12 +61,11 @@ namespace Boku
         private UIGridModularFloatSliderElement uiVolume;
         private UIGridModularFloatSliderElement foleyVolume;
         private UIGridModularFloatSliderElement musicVolume;
-        private UIGridModularCheckboxElement checkForUpdates;
-        private UIGridModularCheckboxElement sendInstrumentation;
+        // PORT: checkForUpdates, sendInstrumentation and showIntroVideo removed: dead settings
+        // (no update check, instrumentation or intro video exists, not even in the original).
         private UIGridModularButtonElement showCodeOfConduct;
         private UIGridModularButtonElement showPrivacyStatement;
         private UIGridModularButtonElement showEULA;
-        private UIGridModularCheckboxElement showIntroVideo = null;
         private UIGridModularCheckboxElement showTutorialDebug = null;
         private UIGridModularButtonElement showVersion;
 
@@ -455,10 +454,8 @@ namespace Boku
                 foleyVolume.CurrentValue = XmlOptionsData.FoleyVolume * 100.0f;
                 musicVolume.CurrentValue = XmlOptionsData.MusicVolume * 100.0f;
 
-                checkForUpdates.Check = XmlOptionsData.CheckForUpdates;
-                sendInstrumentation.Check = XmlOptionsData.SendInstrumentation;
-                showIntroVideo.Check = false;
-                showTutorialDebug.Check = XmlOptionsData.ShowTutorialDebug;
+                if (showTutorialDebug != null)   // PORT: only exists with /TUTORIALDEBUG, see InitGrid
+                    showTutorialDebug.Check = XmlOptionsData.ShowTutorialDebug;
 
                 language.SetValueByKey(XmlOptionsData.Language);
                 prevLanguage = XmlOptionsData.Language;
@@ -821,22 +818,9 @@ namespace Boku
             #endregion Audio Volumes
 
             #region Privacy Settings
-            {
-                checkForUpdates = new UIGridModularCheckboxElement(blob, Strings.Localize("optionsParams.checkForUpdates"));
-                checkForUpdates.OnCheck = delegate() { XmlOptionsData.CheckForUpdates = true; };
-                checkForUpdates.OnClear = delegate() { XmlOptionsData.CheckForUpdates = false; };
-                checkForUpdates.HelpID = "CheckForUpdates";
-                // Add to grid.
-                grid.Add(checkForUpdates, 0, index++);
-            }
-            {
-                sendInstrumentation = new UIGridModularCheckboxElement(blob, Strings.Localize("optionsParams.sendInstrumentation"));
-                sendInstrumentation.OnCheck = delegate() { XmlOptionsData.SendInstrumentation = true; };
-                sendInstrumentation.OnClear = delegate() { XmlOptionsData.SendInstrumentation = false; };
-                sendInstrumentation.HelpID = "SendInstrumentation";
-                // Add to grid.
-                grid.Add(sendInstrumentation, 0, index++);
-            }
+            // PORT: "Check for Updates at Startup" and "Gather Usage Information" removed. Their
+            // values were never read by anything (the original had no update check or instrumentation
+            // code left either). XmlOptionsData keeps the fields so old option files still load.
             {
                 UIGridModularButtonElement.UIButtonElementEvent onA = delegate()
                 {
@@ -869,18 +853,13 @@ namespace Boku
             }
             #endregion
 
-            #region ShowIntroVideo
-            {
-                showIntroVideo = new UIGridModularCheckboxElement(blob, Strings.Localize("optionsParams.showIntroVideo"));
-                showIntroVideo.OnCheck = delegate() { XmlOptionsData.ShowIntroVideo = true; };
-                showIntroVideo.OnClear = delegate() { XmlOptionsData.ShowIntroVideo = false; };
-                showIntroVideo.HelpID = "ShowIntroVideo";
-                // Add to grid.
-                grid.Add(showIntroVideo, 0, index++);
-            }
-            #endregion
+            // PORT: "Show Video at Next Startup" removed. There is no intro video or video player
+            // (the original had none either), and Activate() always showed the box unchecked.
 
             #region ShowTutorialDebug
+            // PORT: a tool for tutorial authors, hidden unless Kodu was started with /TUTORIALDEBUG.
+            // Also shown while the saved setting is on, so it can still be switched off.
+            if (Program2.CmdLine.Exists("TUTORIALDEBUG") || XmlOptionsData.ShowTutorialDebug)
             {
                 showTutorialDebug = new UIGridModularCheckboxElement(blob, Strings.Localize("optionsParams.showTutorialDebug"));
                 showTutorialDebug.OnCheck = delegate() { XmlOptionsData.ShowTutorialDebug = true; };

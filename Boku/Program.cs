@@ -110,6 +110,7 @@ namespace Boku
                         "  /ANALYTICS \t- run analytics on game being loaded\r\n" +
                         "  /LOCALIZATION <language> \t- report localization information that is missing in the specified language.\r\n" +
                         "  /PIESIZE <int> \t- pie menu maximum size.\r\n" +
+                        "  /TUTORIALDEBUG \t- show the tutorial debugging option in Options.\r\n" +   // PORT: new switch
                         "");
 
                     return;
