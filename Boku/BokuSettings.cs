@@ -45,7 +45,6 @@ namespace Boku
         // On the XBox, settings are never loaded from disk, so these defaults are always used
         private bool fullScreen = false;
         private bool postFX = false;
-        private bool lowModels = false;
         private bool antiAlias = false;
         private bool animation = false;
         private bool audio = false;
@@ -70,12 +69,6 @@ namespace Boku
         {
             get { return postFX; }
             set { postFX = value; }
-        }
-
-        public bool LowModels
-        {
-            get { return lowModels; }
-            set { lowModels = value; }
         }
 
         public bool AntiAlias
@@ -210,7 +203,6 @@ namespace Boku
         {
             Settings.PreferReach = true;
             Settings.PostEffects = false;
-            Settings.LowModels = true;
         }
 
         /* Save the settings singleton into a file, creating if necessary.

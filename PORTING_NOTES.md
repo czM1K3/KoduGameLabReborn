@@ -241,6 +241,11 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 ## 5. Stubs / TODOs log
 (Every `// PORT:` deviation goes here: file — what — why.)
 
+**Boku Settings cleanup (2026-12-07, user request)**
+- `Platform/Common/KoduGame.cs` — `graphics.IsFullScreen = BokuSettings.Settings.FullScreen`, so `<FullScreen>true</FullScreen>` and `/F` start in borderless full screen. `FullScreen` used to be dead: its only reader was `BokuGame.InitializeComponent` (`BokuGame.Designer.cs`), which nothing calls. `Program.cs` applies `/F` before `KoduGame` is constructed.
+- `BokuSettings.cs`, `Program.cs` — `LowModels` removed (property, field, `ConstrainToReach` write, `/LowModels` switch); nothing ever read it. `Lowest`/`Highest Boku Settings.xml` still contain `<LowModels>`/`<FPS>`/`<PreferShaderModel2>`, which the XML serializer ignores.
+- `Content/Xml/Boku Settings.xml` — `FPS`, `LowModels`, `PreferShaderModel2` removed (no matching property, or unused); `PreferReach` (false), `UseSystemFontRendering` (true) and `UserFolder` (empty) added with their code defaults.
+
 **Gamepad camera (2026-12-05, user request)**
 - `Common/GamePadInput.cs` (`InvertCamX`/`InvertCamY`) — return the **negated** stored flag, so the right stick camera (turn and pitch) runs opposite to the original by default; the "Invert Stick for Camera …" options give the original sense back. `Scenes/OptionsMenu.cs` (`UpdateInvertAxis`) negates them again to show the stored flag. All camera code reads the flags through these two methods (`InGameEditBase`, `InGameRunSim`).
 - `Common/GamePadInput.cs` (`CheckGameDefaults`) — also loads `invertCamX`/`invertCamY` from `XmlOptionsData` on a pad's first touch. **Original bug:** only the bot invert flags were read back, so the camera options were saved and shown checked after a restart but not applied.

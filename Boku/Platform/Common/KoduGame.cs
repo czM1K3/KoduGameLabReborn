@@ -69,6 +69,10 @@ namespace Boku.Platform
             graphics.PreferredBackBufferHeight = Math.Max(600, BokuSettings.Settings.ResolutionY);
             graphics.HardwareModeSwitch = false;    // borderless full screen, like the original's maximized borderless form.
 
+            // PORT: the original's InitializeComponent (BokuGame.Designer.cs) always started windowed, and nothing
+            // read the FullScreen setting any more. Start in (borderless) full screen when the setting (or /F) asks for it.
+            graphics.IsFullScreen = BokuSettings.Settings.FullScreen;
+
             // PORT (Linux): under gamescope a windowed start shows the saved window size scaled/letterboxed into
             // gamescope's output. Start in (borderless) full screen there, which takes gamescope's own
             // resolution (-w/-h). Alt+Enter still toggles it.

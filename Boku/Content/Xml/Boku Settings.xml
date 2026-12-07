@@ -4,28 +4,26 @@
   <!-- General
 -->
   <FullScreen>false</FullScreen>
-  <FPS>true</FPS>
   <PostEffects>true</PostEffects>
-  <LowModels>false</LowModels>
   <AntiAlias>true</AntiAlias>
   <Animation>true</Animation>
   <Audio>true</Audio>
-  <PreferShaderModel2>false</PreferShaderModel2>
+  <PreferReach>false</PreferReach>
   <TerrainRenderMethod>2</TerrainRenderMethod>
   <ResolutionX>1024</ResolutionX>
   <ResolutionY>576</ResolutionY>
   <Language></Language>
   <Vsync>false</Vsync>
+  <UseSystemFontRendering>true</UseSystemFontRendering>
+  <UserFolder></UserFolder>
 
   <!-- Academic
   <FullScreen>false</FullScreen>
-  <FPS>false</FPS>
   <PostEffects>true</PostEffects>
-  <LowModels>false</LowModels>
   <AntiAlias>true</AntiAlias>
   <Animation>true</Animation>
   <Audio>true</Audio>
-  <PreferShaderModel2>false</PreferShaderModel2>
+  <PreferReach>false</PreferReach>
   <TerrainRenderMethod>2</TerrainRenderMethod>
   <ResolutionX>640</ResolutionX>
   <ResolutionY>480</ResolutionY>

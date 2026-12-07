@@ -386,7 +386,6 @@ namespace Boku
                     }
                     settings.PostEffects = CmdLine.GetBool("Effects", settings.PostEffects);
                     settings.PostEffects = !CmdLine.GetBool("NoEffects", !settings.PostEffects);
-                    settings.LowModels = CmdLine.GetBool("LowModels", settings.LowModels);
                     settings.Audio = !CmdLine.GetBool("NoAudio", !settings.Audio);
 
 
