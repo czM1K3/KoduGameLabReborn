@@ -53,41 +53,12 @@ namespace Boku.Platform
         }
 
         /// <summary>
-        /// PORT (D6, §7 item 4): the default user folder (saved worlds, options, logs).
-        /// Windows: Documents\SavedGames\Boku\Player1, unchanged, so existing worlds are found.
-        /// Linux: $XDG_DATA_HOME/Kodu (default ~/.local/share/Kodu). macOS: ~/Library/Application Support/Kodu.
+        /// PORT (D6, §7 item 4): the default user folder (saved worlds, options, logs), see <see cref="UserFolders"/>.
         /// </summary>
         public static string DefaultUserFolder
         {
-            get
-            {
-                if (defaultUserFolder == null)
-                {
-                    if (OperatingSystem.IsWindows())
-                    {
-                        defaultUserFolder = System.IO.Path.Combine(
-                            Environment.GetFolderPath(Environment.SpecialFolder.Personal), @"SavedGames\Boku\Player1");
-                    }
-                    else if (OperatingSystem.IsMacOS())
-                    {
-                        defaultUserFolder = System.IO.Path.Combine(
-                            Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Library", "Application Support", "Kodu");
-                    }
-                    else
-                    {
-                        string dataHome = Environment.GetEnvironmentVariable("XDG_DATA_HOME");
-                        if (string.IsNullOrEmpty(dataHome) || !System.IO.Path.IsPathRooted(dataHome))
-                        {
-                            dataHome = System.IO.Path.Combine(
-                                Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share");
-                        }
-                        defaultUserFolder = System.IO.Path.Combine(dataHome, "Kodu");
-                    }
-                }
-                return defaultUserFolder;
-            }
+            get { return UserFolders.Default; }
         }
-        static string defaultUserFolder;
 
         /// <summary>
         /// PORT (D3, §7 item 1): SysFont's text rasterizer. Windows: GDI+ (the original look). Elsewhere, or with

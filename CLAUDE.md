@@ -32,6 +32,7 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 - `Boku/Platform/{Common,Windows}` — all OS-specific code behind interfaces
 - `Boku/Content/`, `Boku/ContentHiDef/` — generated `.mgcb`/`.props` files (do not edit) + the shaders. The asset sources are in `Boku/Content/**` themselves (imported by `tools/Import-Assets.ps1`, binary types in **Git LFS**, run `git lfs install` once and clone with LFS; PORTING_NOTES D8). `Boku/Content/Prebuilt/` = XNA-built model `.xnb` for the FBX 6.x models
 - `BokuShared/` — shared lib (from the original)
+- `BokuSettings/` — the "Kodu Settings" app (Avalonia, replaces BokuPreBoot). Builds/publishes into Boku's output folder together with the game; links `Boku/BokuSettings.cs`, `PlatformPath.cs`, `UserFolders.cs` (keep those three free of MonoGame/game dependencies)
 - `Boku.ContentPipeline/` — mgcb extension (ported custom processors, and `Effects/` = `KoduEffectProcessor`/`MgfxPatcher`, which make MonoGame GL effects behave like XNA's; PORTING_NOTES R10)
 - `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test, model checker, `--fx` effect dump), `Drive-Game.ps1` (scripted clicks/keys/touch taps/screenshots of the running game), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame)
 

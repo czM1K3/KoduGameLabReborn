@@ -1,0 +1,75 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Boku.SettingsApp.MainWindow"
+        Title="Kodu Settings"
+        Icon="/Assets/BokuSettings.ico"
+        Width="560"
+        SizeToContent="Height"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen">
+  <Window.Styles>
+    <Style Selector="Border.group">
+      <Setter Property="BorderBrush" Value="{DynamicResource SystemControlForegroundBaseLowBrush}" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="4" />
+      <Setter Property="Padding" Value="10,6,10,8" />
+    </Style>
+    <Style Selector="TextBlock.header">
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Margin" Value="0,0,0,2" />
+    </Style>
+  </Window.Styles>
+
+  <Grid Margin="12" RowDefinitions="Auto,Auto,12,Auto,Auto,Auto" ColumnDefinitions="*,12,*">
+
+    <!-- Logo and status, as in the original. -->
+    <Grid Grid.Row="0" Grid.ColumnSpan="3" ColumnDefinitions="Auto,*" Margin="0,0,0,12">
+      <Image Source="/Assets/VectorBoku.png" Width="54" Height="64" Stretch="Uniform" VerticalAlignment="Top" />
+      <TextBlock x:Name="StatusText" Grid.Column="1" Margin="12,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" />
+    </Grid>
+
+    <Border Grid.Row="1" Grid.Column="0" Classes="group">
+      <StackPanel>
+        <TextBlock Classes="header" Text="Graphics Quality" />
+        <RadioButton x:Name="ShadMod2RB" GroupName="GraphicsQuality" Content="Standard (Reach)" />
+        <RadioButton x:Name="ShadMod3RB" GroupName="GraphicsQuality" Content="Advanced (HiDef)" />
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="3" Grid.Column="0" Classes="group">
+      <StackPanel>
+        <TextBlock Classes="header" Text="Other Settings" />
+        <CheckBox x:Name="AudioCk" Content="Enable Audio" />
+        <CheckBox x:Name="FullScreenCk" Content="Fullscreen" />
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.RowSpan="3" Grid.Column="2" Classes="group">
+      <StackPanel>
+        <TextBlock Classes="header" Text="Visual Effects" />
+        <CheckBox x:Name="PostFXCk" Content="Glow, Distortion, and Focus" />
+        <CheckBox x:Name="AntiAliasCk" Content="Smoothing (FSAA)" />
+        <CheckBox x:Name="AnimationCk" Content="Animation" />
+        <CheckBox x:Name="VsyncCk" Content="VSync" />
+        <CheckBox x:Name="SpriteFontCk" Content="Use SpriteFont Text Rendering" />
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="4" Grid.ColumnSpan="3" Classes="group" Margin="0,12,0,0">
+      <StackPanel>
+        <TextBlock Classes="header" Text="Save Folder" />
+        <Grid ColumnDefinitions="*,Auto" Margin="0,4,0,0">
+          <TextBox x:Name="SavePath" />
+          <Button x:Name="BrowseBtn" Grid.Column="1" Content="..." Margin="8,0,0,0" MinWidth="40"
+                  HorizontalContentAlignment="Center" ToolTip.Tip="Choose the folder for saved worlds" />
+        </Grid>
+      </StackPanel>
+    </Border>
+
+    <StackPanel Grid.Row="5" Grid.ColumnSpan="3" Orientation="Horizontal" HorizontalAlignment="Right"
+                Spacing="8" Margin="0,12,0,0">
+      <Button x:Name="CancelBtn" Content="Cancel" MinWidth="89" HorizontalContentAlignment="Center" IsCancel="True" />
+      <Button x:Name="OkBtn" Content="OK" MinWidth="89" HorizontalContentAlignment="Center" IsDefault="True" Classes="accent" />
+    </StackPanel>
+  </Grid>
+</Window>
