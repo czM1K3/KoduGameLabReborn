@@ -27,10 +27,19 @@ namespace Boku.Platform.Windows
         Rectangle bitmapRect;
         System.Drawing.Drawing2D.Matrix identityMatrix = new System.Drawing.Drawing2D.Matrix();
 
+        /// <summary>The DPI all text is laid out at, whatever the Windows display scaling is.</summary>
+        const float LayoutDpi = 96.0f;
+
         public void Init(int width, int height)
         {
             bitmap = new Bitmap(width, height, PixelFormat.Format32bppPArgb);
             bitmapRect = new Rectangle(0, 0, width, height);
+
+            // PORT: the original exe was DPI-unaware, so GDI+ always saw 96 DPI and Windows stretched the
+            // whole window. The port is per-monitor DPI-aware (app.manifest), and a new Bitmap takes the
+            // screen DPI, so point-sized fonts came out 1.5x too big at 150% scaling while the layout
+            // (in pixels) stayed the same. Font sizes are designed for 96 DPI.
+            bitmap.SetResolution(LayoutDpi, LayoutDpi);
 
             graphics = Graphics.FromImage(bitmap);
             graphics.TextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAlias;
@@ -187,7 +196,8 @@ namespace Boku.Platform.Windows
                 {
                     if (lineSpacing < 0)
                     {
-                        lineSpacing = (int)Font.GetHeight();
+                        // PORT: GetHeight() uses the screen DPI; see Init.
+                        lineSpacing = (int)Font.GetHeight(LayoutDpi);
                     }
                     return lineSpacing;
                 }

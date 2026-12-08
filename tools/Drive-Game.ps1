@@ -37,6 +37,7 @@ public static class KoduDriveWin32 {
     [StructLayout(LayoutKind.Sequential)] public struct RECT { public int Left, Top, Right, Bottom; }
     [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
     [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+    [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
     [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
     [DllImport("user32.dll")] public static extern void mouse_event(int flags, int dx, int dy, int data, int extra);
     [DllImport("user32.dll")] public static extern void keybd_event(byte vk, byte scan, int flags, int extra);
@@ -71,6 +72,10 @@ public static class KoduDriveWin32 {
     }
 }
 "@
+
+# The game is DPI-aware: without this, window rects, screenshots and clicks are in scaled (virtualized)
+# coordinates and shots are cropped when Windows display scaling is above 100%. Coordinates are physical pixels.
+[KoduDriveWin32]::SetProcessDPIAware() | Out-Null
 
 New-Item -ItemType Directory -Force $OutDir | Out-Null
 
