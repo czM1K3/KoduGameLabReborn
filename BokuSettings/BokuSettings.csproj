@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- PORT: replaces the WinForms BokuPreBoot ("Kodu Settings") with a cross-platform Avalonia app.
+       It edits the same "Content\Xml\Boku Settings.xml" the game reads (user copy in the default user folder,
+       factory defaults next to the exe), so it must run from the game's folder: the output goes straight into
+       Boku's output folder, and Boku.csproj builds and publishes it along with the game. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Boku.SettingsApp</RootNamespace>
+    <AssemblyName>BokuSettings</AssemblyName>
+    <Version>1.0.0</Version>
+    <ApplicationIcon>Assets\BokuSettings.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <!-- Same folder as Boku.exe (bin\<Configuration>\net9.0[\<rid>]\, and its publish\ folder). -->
+    <OutputPath>$(MSBuildThisFileDirectory)..\Boku\bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\VectorBoku.png" />
+    <AvaloniaResource Include="Assets\BokuSettings.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The settings class and the path helpers are shared with the game, so both read and write the same XML. -->
+    <Compile Include="..\Boku\BokuSettings.cs" Link="Shared\BokuSettings.cs" />
+    <Compile Include="..\Boku\Platform\Common\PlatformPath.cs" Link="Shared\PlatformPath.cs" />
+    <Compile Include="..\Boku\Platform\Common\UserFolders.cs" Link="Shared\UserFolders.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+  </ItemGroup>
+</Project>

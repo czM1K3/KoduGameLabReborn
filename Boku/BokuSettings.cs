@@ -180,15 +180,16 @@ namespace Boku
                     theInstance = Load(SettingsFileName());
                     System.Diagnostics.Debug.Assert(null != theInstance, "Default settings file is missing.");
 
-                    if (theInstance.PreferReach)
-                    {
-                        ConstrainToReach();
-                    }
-
                     // disaster recovery: preferred on-disk defaults are missing; throw in some workable options
+                    // PORT: moved before the PreferReach check, which threw a NullReferenceException when no file existed.
                     if (null == theInstance)
                     {
                         theInstance = new BokuSettings();
+                    }
+
+                    if (theInstance.PreferReach)
+                    {
+                        ConstrainToReach();
                     }
                 }
                 return theInstance;

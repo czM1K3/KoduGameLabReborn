@@ -2,6 +2,7 @@
   <Project Path="Boku/Boku.csproj" />
   <Project Path="Boku.ContentPipeline/Boku.ContentPipeline.csproj" />
   <Project Path="BokuShared/BokuShared.csproj" />
+  <Project Path="BokuSettings/BokuSettings.csproj" />
   <Project Path="tools/ContentCheck/ContentCheck.csproj" />
   <Project Path="tools/AudioCheck/AudioCheck.csproj" />
 </Solution>

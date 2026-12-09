@@ -44,7 +44,14 @@
     <!-- PORT: builds the mgcb pipeline extension (referenced from the .mgcb files); not linked into the game.
          RuntimeIdentifier/SelfContained are removed so "dotnet publish -r <rid>" still builds it into bin/pipeline/. -->
     <ProjectReference Include="..\Boku.ContentPipeline\Boku.ContentPipeline.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" GlobalPropertiesToRemove="RuntimeIdentifier;SelfContained" />
+    <!-- PORT: BokuSettings (the Avalonia "Kodu Settings" app, replaces BokuPreBoot). Not linked into the game: it builds
+         into this project's output folder itself (its OutputPath), and KoduPublishSettingsApp below publishes it next to Boku. -->
+    <ProjectReference Include="..\BokuSettings\BokuSettings.csproj" ReferenceOutputAssembly="false" />
   </ItemGroup>
+  <Target Name="KoduPublishSettingsApp" AfterTargets="Publish">
+    <!-- Same global properties (Configuration, RuntimeIdentifier, SelfContained, ...), so its default PublishDir is ours. -->
+    <MSBuild Projects="..\BokuSettings\BokuSettings.csproj" Targets="Publish" />
+  </Target>
 
   <!-- PORT (D8): the content sources are in the repo (Boku/Content, big files in Git LFS; tools/Import-Assets.ps1 copied them
        from the original tree). Prebuilt = XNA-built model .xnb for the FBX 6.x models (R4). -->

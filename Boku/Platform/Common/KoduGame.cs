@@ -34,7 +34,8 @@ namespace Boku.Platform
 
             graphics = new GraphicsDeviceManager(this);
 
-            // PORT: D1 - always HiDef. (Reach/HiDef detection is meaningless on GL.)
+            // PORT: D1 - the device is always HiDef (Reach/HiDef detection is meaningless on GL). The Reach
+            // preference only picks Kodu's own Reach paths, see Initialize.
             graphics.GraphicsProfile = GraphicsProfile.HiDef;
             graphics.PreferredDepthStencilFormat = DepthFormat.Depth24Stencil8;
             graphics.PreferredBackBufferFormat = SurfaceFormat.Color;
@@ -101,7 +102,12 @@ namespace Boku.Platform
 
             BokuGame.hwSupportsReach = true;
             BokuGame.hwSupportsHiDef = true;
-            BokuGame.hidef = true;
+            // PORT: as BokuGame.InitializeComponent did: HiDef unless the user prefers Reach ("Graphics Quality:
+            // Standard" in BokuSettings). The device stays on the HiDef profile (D1); only Kodu's own Reach paths
+            // (Reach shaders, simpler terrain, no post effects) are selected. BokuSettings.Settings already applied
+            // ConstrainToReach when PreferReach is set.
+            BokuGame.hidef = !BokuSettings.Settings.PreferReach;
+            PortLog.Write("Graphics quality: " + (BokuGame.hidef ? "HiDef" : "Reach (PreferReach)"));
 
             ShowLoadingScreen();
 
