@@ -48,7 +48,7 @@ namespace Boku
 
         public void RegisterCreatable(GameActor actor)
         {
-            Debug.Assert(actor.CreatableId != null && actor.CreatableId != Guid.Empty && actor.Creatable);
+            Debug.Assert(actor.CreatableId != Guid.Empty && actor.Creatable);
 
             if (!creatables.ContainsKey(actor.CreatableId))
                 creatables.Add(actor.CreatableId, actor);

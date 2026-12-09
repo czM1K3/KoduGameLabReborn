@@ -340,8 +340,8 @@ namespace BokuShared.Wire
     }
     public class PostLikeByWorldIdPacket : PostLikePacket
     {
-        public long UserId;
-        public bool Liked;
+        public new long UserId;
+        public new bool Liked;
         public Guid WorldId;
     }
 

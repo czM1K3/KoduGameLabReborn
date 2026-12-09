@@ -138,13 +138,13 @@ namespace Boku.Common
                 // VirtualMap
                 file = Storage4.OpenRead(BokuGame.Settings.MediaPath + xmlWorldData.xmlTerrainData2.virtualMapFile, StorageSource.All);
                 packet.Data.VirtualMapBytes = new byte[file.Length];
-                file.Read(packet.Data.VirtualMapBytes, 0, (int)file.Length);
+                file.ReadExactly(packet.Data.VirtualMapBytes); // PORT: ReadExactly instead of Read (CA2022)
                 Storage4.Close(file);
 
                 // Stuff xml
                 file = Storage4.OpenRead(BokuGame.Settings.MediaPath + xmlWorldData.stuffFilename, StorageSource.All);
                 packet.Data.StuffXmlBytes = new byte[file.Length];
-                file.Read(packet.Data.StuffXmlBytes, 0, (int)file.Length);
+                file.ReadExactly(packet.Data.StuffXmlBytes); // PORT: ReadExactly instead of Read (CA2022)
                 Storage4.Close(file);
 
                 // Optional: don't worry if we don't have a thumbnail image.
@@ -156,7 +156,7 @@ namespace Boku.Common
                     if (file != null)
                     {
                         packet.Info.ThumbnailBytes = new byte[file.Length];
-                        file.Read(packet.Info.ThumbnailBytes, 0, (int)file.Length);
+                        file.ReadExactly(packet.Info.ThumbnailBytes); // PORT: ReadExactly instead of Read (CA2022)
                         Storage4.Close(file);
                     }
                 }
@@ -172,7 +172,7 @@ namespace Boku.Common
                     if (file != null)
                     {
                         packet.Info.ScreenshotBytes = new byte[file.Length];
-                        file.Read(packet.Info.ScreenshotBytes, 0, (int)file.Length);
+                        file.ReadExactly(packet.Info.ScreenshotBytes); // PORT: ReadExactly instead of Read (CA2022)
                         Storage4.Close(file);
                     }
                 }
@@ -182,7 +182,7 @@ namespace Boku.Common
                 // We've successfully read all required files. We may now upload them to the server.
                 file = Storage4.OpenRead(localLevelPath + worldFilename, StorageSource.All);
                 packet.Data.WorldXmlBytes = new byte[file.Length];
-                file.Read(packet.Data.WorldXmlBytes, 0, (int)file.Length);
+                file.ReadExactly(packet.Data.WorldXmlBytes); // PORT: ReadExactly instead of Read (CA2022)
                 Storage4.Close(file);
 
                 //todo scoy. this is the same event that is generated in KoduService. 
