@@ -159,7 +159,7 @@ namespace Boku.Common
                             if (texStream != null)
                             {
                                 level.ThumbnailBytes = new byte[texStream.Length];
-                                texStream.Read(level.ThumbnailBytes, 0, (int)texStream.Length);
+                                texStream.ReadExactly(level.ThumbnailBytes); // PORT: ReadExactly instead of Read (CA2022)
                                 Storage4.Close(texStream);
                                 thumbnailCompletions.Add(level);
                             }

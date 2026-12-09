@@ -187,7 +187,7 @@ namespace Boku.Common
         {
             // Figure out what kind of file it is from the header signature.
             byte[] magic = new byte[8];
-            stream.Read(magic, 0, 8);
+            stream.ReadAtLeast(magic, 8, throwOnEndOfStream: false); // PORT: read the whole header (CA2022); a shorter file still leaves zeros as before
             stream.Seek(0, SeekOrigin.Begin);
 
             TextureType textureType = TextureFormat(magic);

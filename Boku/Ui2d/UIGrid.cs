@@ -640,11 +640,9 @@ namespace Boku.UI2D
             }
 
             // Update grid state
-            if (parentMatrix != null)
-            {
-                worldMatrix = localMatrix * parentMatrix;
-                worldMatrix.Translation -= scrollOffset;
-            }
+            // PORT: dropped the always-true 'parentMatrix != null' check (Matrix is a struct, CS8073).
+            worldMatrix = localMatrix * parentMatrix;
+            worldMatrix.Translation -= scrollOffset;
         }   // end of UIGrid Update()
 
         /// <summary>

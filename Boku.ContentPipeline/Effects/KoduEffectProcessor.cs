@@ -29,9 +29,14 @@ namespace Boku.ContentPipeline.Effects
     {
         public override CompiledEffectContent Process(EffectContent input, ContentProcessorContext context)
         {
-            CompiledEffectContent compiled = base.Process(input, context);
+            // The original shaders' intended X3206/X3576 warnings are counted instead of printed (HlslWarningFilter.cs).
+            var quietContext = new HlslWarningFilterContext(context);
+            CompiledEffectContent compiled = base.Process(input, quietContext);
 
             string sourceFile = input.Identity?.SourceFilename;
+            if (quietContext.FilterLogger.Dropped.Count > 0)
+                context.Logger.LogMessage("{0}: ignored intended HLSL warnings: {1}", Path.GetFileName(sourceFile),
+                    string.Join(", ", quietContext.FilterLogger.Dropped.Select(d => d.Key + " x" + d.Value)));
             List<HlslUniform> declared = HlslUniformScanner.Scan(input.EffectCode, sourceFile, context.Logger);
 
             byte[] code = compiled.GetEffectCode();
