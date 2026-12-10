@@ -288,7 +288,7 @@ namespace Boku.Audio
             if (engine != null)
             {
                 StopGameMusic();
-                engine.GetCategory("Foley").Stop(AudioStopOptions.Immediate);
+                ForCategoryTree("Foley", c => c.Stop(AudioStopOptions.Immediate));
             }
         }
         /// <summary>
@@ -299,7 +299,7 @@ namespace Boku.Audio
             if (engine != null)
             {
                 engine.GetCategory("Music").Pause();
-                engine.GetCategory("Foley").Pause();
+                ForCategoryTree("Foley", c => c.Pause());
                 engine.GetCategory("EnvTemp").Pause();
             }
         }
@@ -312,7 +312,7 @@ namespace Boku.Audio
             if (engine != null)
             {
                 engine.GetCategory("Music").Resume();
-                engine.GetCategory("Foley").Resume();
+                ForCategoryTree("Foley", c => c.Resume());
                 engine.GetCategory("EnvTemp").Resume();
             }
         }
@@ -326,10 +326,33 @@ namespace Boku.Audio
         {
             if (engine != null)
             {
-                engine.GetCategory(category).SetVolume(volume);
+                ForCategoryTree(category, c => c.SetVolume(volume));
                 if (category == "Foley")
                 {
                     engine.GetCategory("EnvTemp").SetVolume(volume);
+                }
+            }
+        }
+
+        // PORT: XACT categories are hierarchical (Kodu.xap: "User" and "Characters" are children of "Foley"),
+        // and XNA's AudioCategory Pause/Resume/Stop/SetVolume also act on the child categories. MonoGame's
+        // AudioCategory only touches the sounds assigned directly to that category, so the character idle/move
+        // loops (Kodu, boat, ...) kept playing in the main menu after PauseGameAudio(). Apply each call to the
+        // children too. Copying the parent's volume to a child matches XNA because the children are authored at 0 dB.
+        private static readonly Dictionary<string, string[]> childCategories = new Dictionary<string, string[]>()
+        {
+            { "Foley", new string[] { "User", "Characters" } },
+        };
+
+        private void ForCategoryTree(string category, Action<AudioCategory> action)
+        {
+            action(engine.GetCategory(category));
+            string[] children;
+            if (childCategories.TryGetValue(category, out children))
+            {
+                foreach (string child in children)
+                {
+                    ForCategoryTree(child, action);
                 }
             }
         }
