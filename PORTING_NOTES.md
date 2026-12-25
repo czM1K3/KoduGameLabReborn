@@ -319,7 +319,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 
 **Other code edits**
 - `Common/LevelPackage.cs` — DotNetZip → `ZipArchive` for importing `.Kodu2` (R7). Export still uses `ZipPackage` (`System.IO.Packaging`), so exported files are the same format as before.
-- `Programming/Print.cs` — **printing disabled** (logs + message box with the path of the text file, which is still written). The original showed a `PrintDialog`; silent printing would be a behavior change. The `System.Drawing.Printing` code was removed in Phase 7.
+- `Programming/Print.cs` — printing goes through `IPlatformDialogs.PrintTextFile` (2026-12-25; it was disabled before). The listing is still written to `Kode####.txt` first. A failure shows a message with the file's path (the original swallowed it). Windows: `Platform/Windows/WindowsPrinting.cs`, comdlg32 `PrintDlgW` instead of the WinForms `PrintDialog`, then the original's `System.Drawing.Printing` page code (Arial 10); checked in the game with Home menu → "Print kode for level" → Microsoft Print to PDF (2 pages, correct). Linux/macOS: `Platform/Common/UnixPrinting.cs`, printer list from `lpstat`, picked with zenity/kdialog/osascript, printed with `lp` (CUPS' own text layout); **not run yet**.
 - `Scenes/LoadLevelMenu.cs` (export), `Scenes/MainMenu.cs` (import) — WinForms file dialogs → `IPlatformDialogs`.
 - `Common/MouseInput.cs` — `Form.ActiveForm`/`SystemInformation.MouseButtonsSwapped` → `KoduGame.IsFocused`/`PlatformServices`. The mouse sampling thread used `Thread.Abort` to stop (throws on .NET 5+, swallowed by `EndRun`'s try/catch), so it outlived the disposed `Game` and crashed with an NRE in `Game.IsActive` when the window was closed. Now it is a background thread that stops on a `volatile` flag, and `StopMouseWorkerThread` joins it (R13).
 - `Common/HelpOverlay.cs` (bottom text, gamepad/keyboard+mouse/touch blocks) — the bottom text was not centered on screens wider than 2048 px (e.g. 1440p, 2560 wide). `TextBlob.Width` clamps to `SysFont.MaxWidth` (2048), but the overlay asked for `screenWidth - 8` and put the block at the left margin, so the text was centered inside a 2048 px block at the left. Now the width is clamped to `SysFont.MaxWidth` and the block is placed at `(screenWidth - width) / 2` (same result at 1080p). Not seen running at 1440p here (no such display); the cause matches the user's screenshot (text center at about 1028 px of 2560). Other full-width text blobs could have the same problem.
@@ -359,7 +359,7 @@ Not affected: shared parameters (`shared` in the .fx) are pushed to every regist
 Resolved items from earlier phases (dropped shader parameters, empty language, startup hang without content, mouse wheel, FCI export, content path layout) are gone from this list; their fixes are in R10, §4 and §5.
 
 **Behaviour that differs from the original**
-- **Printing is disabled** (`Programming/Print.cs`): the program listing is written to a text file and its path is shown; nothing is sent to a printer.
+- **Printing on Linux/macOS** uses CUPS with a plain printer list instead of a full print dialog, and has not been run there (§5 "Other code edits").
 - **Old `.Kodu` (CAB) worlds can't be imported**, only `.Kodu2` (R7 Phase 6 decision, at the user's request).
 - **`NoiseParticle2D` has no noise displacement** (vertex texture fetch stubbed, R1 item 3). The user saw no visible difference.
 - **Two UI water cues lose their pitch glide** (XACT `Set Pitch` events patched out, R2 item 1).

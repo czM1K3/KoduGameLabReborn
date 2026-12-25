@@ -79,6 +79,46 @@ namespace Boku.Platform
             }
         }
 
+        /// <summary>One choice from a list, the first preselected on macOS/KDE. Null if cancelled.</summary>
+        internal static string ChooseFromList(string title, string column, List<string> items)
+        {
+            List<string> args = new List<string>();
+            string program;
+            if (OperatingSystem.IsMacOS())
+            {
+                program = "osascript";
+                args.AddRange(new[]
+                {
+                    "-e", "on run argv",
+                    "-e", "set chosen to choose from list (items 2 thru -1 of argv) with prompt (item 1 of argv) default items {item 2 of argv}",
+                    "-e", "if chosen is false then error number -128",
+                    "-e", "return item 1 of chosen",
+                    "-e", "end run",
+                    title,
+                });
+                args.AddRange(items);
+            }
+            else if ((program = LinuxTool()) == "kdialog")
+            {
+                // --menu takes tag/label pairs and prints the tag.
+                args.AddRange(new[] { "--title", title, "--default", items[0], "--menu", column });
+                foreach (string item in items)
+                {
+                    args.Add(item);
+                    args.Add(item);
+                }
+            }
+            else
+            {
+                args.AddRange(new[] { "--list", "--title=" + title, "--column=" + column });
+                args.AddRange(items);
+            }
+
+            string output = Run(program, args);
+            string chosen = output == null ? string.Empty : output.Split('\n')[0].TrimEnd('\r');
+            return chosen.Length > 0 ? chosen : null;
+        }
+
         #region Filters
 
         class Filter
@@ -147,7 +187,7 @@ namespace Boku.Platform
         static int zenityMajor;
 
         /// <summary>"kdialog", "zenity" or null (then the player is told what to install).</summary>
-        static string LinuxTool()
+        internal static string LinuxTool()
         {
             if (!linuxToolChecked)
             {
@@ -286,7 +326,7 @@ namespace Boku.Platform
         }
 
         /// <summary>Runs the program and returns its standard output, or null if it failed, was cancelled or is missing.</summary>
-        static string Run(string program, IEnumerable<string> args)
+        internal static string Run(string program, IEnumerable<string> args)
         {
             ProcessStartInfo info = new ProcessStartInfo(program);
             foreach (string a in args)

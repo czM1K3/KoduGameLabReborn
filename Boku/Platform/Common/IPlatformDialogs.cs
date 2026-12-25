@@ -10,6 +10,8 @@ namespace Boku.Platform
     /// </summary>
     public enum MessageIcon { None, Information, Warning, Error }
 
+    public enum PrintResult { Sent, Cancelled, Failed }
+
     public interface IPlatformDialogs
     {
         /// <summary>Show a modal message box with an OK button.</summary>
@@ -20,5 +22,10 @@ namespace Boku.Platform
 
         /// <summary>Save-file picker. Returns null if cancelled or unsupported.</summary>
         string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName);
+
+        /// <summary>
+        /// Ask which printer to use, then print a text file on it. <paramref name="error"/> says why on Failed.
+        /// </summary>
+        PrintResult PrintTextFile(string path, out string error);
     }
 }
