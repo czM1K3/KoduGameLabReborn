@@ -5,8 +5,9 @@
   
 	<!--  To HomeMenu, yes you can get here from anywhere -->
 	<Crumb id="HomeMenu0">
-      <gamepadText>按下 &lt;start&gt; 以移至首頁功能表。</gamepadText>
-      <mouseText>按下 [esc] 以移至首頁功能表。</mouseText>
+      <gamepadText>按下 &lt;start&gt; 以移至首頁選單。</gamepadText>
+      <mouseText>按下 [esc] 以移至首頁選單。</mouseText>
+      <touchText>點一下螢幕下方，即可前往首頁選單。</touchText>
     </Crumb>
 	
 	
@@ -15,34 +16,43 @@
 	<Crumb id="MouseCameraMove0">
       <gamepadText>按下 &lt;back&gt; 以移至編輯模式。</gamepadText>
       <mouseText>按下 [esc] 以移至編輯模式。</mouseText>
-      <touchText>點選 [here] 以移至編輯模式。</touchText>
+      <touchText>點一下螢幕下方，即可前往編輯模式。</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>按下 &lt;back&gt; 以移至編輯模式。</gamepadText>
+      <mouseText>按下 [esc] 以移至編輯模式。</mouseText>
+      <touchText>點一下螢幕下方，即可前往編輯模式。</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
       <gamepadText>按下 &lt;back&gt; 以移至編輯模式。</gamepadText>
       <mouseText>按下 [esc] 以移至編輯模式。</mouseText>
-      <touchText>點選 [here] 以移至編輯模式。</touchText>    
+      <touchText>點一下螢幕下方，即可前往編輯模式。</touchText>    
     </Crumb>
 	
 	<!--  From MainMenu  -->
 	<Crumb id="InGame0">
-      <gamepadText>選取 [繼續]，然後按 &lt;a&gt;。</gamepadText>
-      <mouseText>點選 [繼續]。</mouseText>
+      <gamepadText>選取「繼續」，然後按 &lt;a&gt;。</gamepadText>
+      <mouseText>點選「繼續」。</mouseText>
+      <touchText>點選「繼續」。</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>選取 [載入世界]，然後按 &lt;a&gt;。</gamepadText>
-      <mouseText>點選 [載入世界]。</mouseText>
+      <gamepadText>選取「載入世界」，然後按 &lt;a&gt;。</gamepadText>
+      <mouseText>點選「載入世界」。</mouseText>
+      <touchText>點選「載入世界」。</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>選取 [選項]，然後按 &lt;a&gt;。</gamepadText>
-      <mouseText>點選 [選項]。</mouseText>
+      <gamepadText>選取「選項」，然後按 &lt;a&gt;。</gamepadText>
+      <mouseText>點選「選項」。</mouseText>
+      <touchText>點選「選項」。</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>選取 [說明]，然後按 &lt;a&gt;。</gamepadText>
-      <mouseText>點選 [說明]。</mouseText>
+      <gamepadText>選取「說明」，然後按 &lt;a&gt;。</gamepadText>
+      <mouseText>點選「說明」。</mouseText>
+      <touchText>點選「說明」。</touchText>
     </Crumb>
 	
 	<!--  From SharingHub -->
@@ -52,13 +62,15 @@
 	<!--  From OptionsMenu  -->
 	<Crumb id="MainMenu1">
       <gamepadText>按下 &lt;b&gt; 以回到主選單。</gamepadText>
-      <mouseText>按下 [esc] 或點選關閉功能表項目以回到主選單。</mouseText>
+      <mouseText>按下 [esc] 或點選選單項目以外的地方，即可回到主選單。</mouseText>
+      <touchText>按下 [esc] 或點選選單項目以外的地方，即可回到主選單。</touchText>
     </Crumb>
 	
 	<!--  From HelpScreens  -->
 	<Crumb id="MainMenu2">
       <gamepadText>按下 &lt;b&gt; 以回到主選單。</gamepadText>
       <mouseText>按下 [esc] 以回到主選單。</mouseText>
+      <tapText>點一下左下角即可回到主選單。</tapText>
     </Crumb>
 	
 	<!--  From LoadLevelMenu  -->
@@ -68,75 +80,78 @@
 		按下綠色箭頭以捲動，按下遊戲方塊以選擇遊戲。
 		使用 [leftarrow][rightarrow] 以捲動，按下 [enter] 以選擇遊戲。
 	  </mouseText>
+      <touchText>點選綠色箭頭或拖曳即可捲動，點選遊戲方塊即可選擇遊戲。</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
       <gamepadText>按下 &lt;b&gt; 以回到主選單。</gamepadText>
       <mouseText>按下 [esc] 以回到主選單。</mouseText>
+      <touchText>按下 [esc] 以回到主選單。</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>按下 &lt;b&gt; 以回到首頁功能表。</gamepadText>
-      <mouseText>按下 [esc] 以回到首頁功能表。</mouseText>
+      <gamepadText>按下 &lt;b&gt; 以回到首頁選單。</gamepadText>
+      <mouseText>按下 [esc] 以回到首頁選單。</mouseText>
+      <touchText>按下 [esc] 以回到首頁選單。</touchText>
     </Crumb>
 	
 	<!--  ToolMenu from any tool to every other. Gamepad only.  -->
 	
 	<Crumb id="InGame1">
-      <gamepadText>使用發射鍵選擇 [開始玩] &lt;play&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇「玩遊戲」&lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>使用發射鍵選擇 [物件編輯] &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇「物件編輯」&lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 	
 	<!-- Lead user through EditObjectFocus to get to Programming -->
 	<Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>按下 &lt;a&gt; 編排物件程式。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 編寫物件程式。</gamepadText>
       <mouseText></mouseText>
-      <touchText>點選 &lt;Kodu&gt; 編排物件程式。</touchText>
+      <touchText>點選 &lt;Kodu&gt; 編寫物件程式。</touchText>
     </Crumb>
 	
 	<!-- Lead user through EditObject to get to Programming -->
 	<Crumb id="Programming0">
-      <gamepadText>使用發射鍵選擇 [物件編輯] &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇「物件編輯」&lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>使用發射鍵選擇地域平緩/高度工具 &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇地形平滑/整平工具 &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>使用發射鍵選擇地域刷色工具 &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇地形刷色工具 &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>使用發射鍵選擇山尖/山巒工具 &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇山尖/山巒工具 &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>使用發射鍵選擇地域升高/降低工具 &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇地形升高/降低工具 &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>使用發射鍵選擇水工具 &lt;water&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇水工具 &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>使用發射鍵選擇刪除物件工具 &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇刪除物件工具 &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>使用發射鍵選擇世界設定 &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>使用扳機鍵選擇世界設定 &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 	
@@ -160,32 +175,32 @@
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>按下 &lt;a&gt; 以新增、編輯物件，或編排物件程式。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以新增、編輯物件，或編寫物件程式。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>按下 &lt;a&gt; 以變更你的地域。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以變更你的地形。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>按下 &lt;a&gt; 以增加地域或為你的地域刷色。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以增加地形或為你的地形刷色。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>按下 &lt;a&gt; 以變更你的地域。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以變更你的地形。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>按下 &lt;a&gt; 以新增、編輯物件，或編排物件程式。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以新增、編輯物件，或編寫物件程式。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>按下 &lt;a&gt; 以升高及降低你的地域。</gamepadText>
+      <gamepadText>按下 &lt;a&gt; 以升高及降低你的地形。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -244,25 +259,25 @@
 	
 	<Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>點選 [開始玩] &lt;play&gt; 以執行你的遊戲。</mouseText>
-      <touchText>點選 [開始玩] &lt;play&gt; 以執行你的遊戲。</touchText>
+      <mouseText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</mouseText>
+      <touchText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>點選 [開始玩] &lt;play&gt; 以執行你的遊戲。</mouseText>
-      <touchText>點選 [開始玩] &lt;play&gt; 以執行你的遊戲。</touchText>
+      <mouseText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</mouseText>
+      <touchText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>點選首頁功能表 &lt;homemenu&gt;</mouseText>
-      <touchText>點選首頁功能表 &lt;homemenu&gt;</touchText>
+      <mouseText>點選首頁選單 &lt;homemenu&gt;</mouseText>
+      <touchText>點選首頁選單 &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>點選首頁功能表 &lt;homemenu&gt;</mouseText>
-      <touchText>點選首頁功能表 &lt;homemenu&gt;</touchText>
+      <mouseText>點選首頁選單 &lt;homemenu&gt;</mouseText>
+      <touchText>點選首頁選單 &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
@@ -273,8 +288,13 @@
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編排物件程式。</mouseText>
-      <touchText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編排物件程式。</touchText>
+      <mouseText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編寫物件程式。</mouseText>
+      <touchText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編寫物件程式。</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>點一下選單以外的地方或按下 [Esc]，即可回到物件工具 &lt;ObjectEdit&gt;。</mouseText>
+      <touchText>點一下選單以外的地方，即可回到物件工具 &lt;ObjectEdit&gt;。</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
@@ -285,26 +305,26 @@
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>點選下方選單中的地域工具 &lt;terrainpaint&gt; 以增加或刷色地域。</mouseText>
-      <touchText>點選下方選單中的地域工具 &lt;terrainpaint&gt; 以增加或刷色地域。</touchText>
+      <mouseText>點選下方選單中的地形工具 &lt;terrainpaint&gt; 以增加或刷色地形。</mouseText>
+      <touchText>點選下方選單中的地形工具 &lt;terrainpaint&gt; 以增加或刷色地形。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>點選下方選單中的地域上下工具 &lt;terrainUpDown&gt; 以修改你的地域。</mouseText>
-      <touchText>點選下方選單中的地域上下工具 &lt;terrainUpDown&gt; 以修改你的地域。</touchText>
+      <mouseText>點選下方選單中的地形上下工具 &lt;terrainUpDown&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的地形上下工具 &lt;terrainUpDown&gt; 以修改你的地形。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>點選下方選單中的地域平滑/高度起伏工具 &lt;terrainsmoothlevel&gt; 以修改你的地域。</mouseText>
-      <touchText>點選下方選單中的地域平滑/高度起伏工具 &lt;terrainsmoothlevel&gt; 以修改你的地域。</touchText>
+      <mouseText>點選下方選單中的地形平滑/整平工具 &lt;terrainsmoothlevel&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的地形平滑/整平工具 &lt;terrainsmoothlevel&gt; 以修改你的地形。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地域。</mouseText>
-      <touchText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地域。</touchText>
+      <mouseText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地形。</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
@@ -324,54 +344,153 @@
       <mouseText>點選下方選單中的世界設定 &lt;worldsettings&gt;。</mouseText>
       <touchText>點選下方選單中的世界設定 &lt;worldsettings&gt;。</touchText>
     </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</mouseText>
+      <touchText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</mouseText>
+      <touchText>點選「玩遊戲」&lt;play&gt; 以執行你的遊戲。</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>點選首頁選單 &lt;homemenu&gt;</mouseText>
+      <touchText>點選首頁選單 &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>點選首頁選單 &lt;homemenu&gt;</mouseText>
+      <touchText>點選首頁選單 &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>點選攝影機移動 &lt;cameramove&gt;</mouseText>
+      <touchText>點選攝影機移動 &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編寫物件程式。</mouseText>
+      <touchText>點選下方選單中的物件工具 &lt;ObjectEdit&gt; 以增加物件，或編寫物件程式。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>點一下選單以外的地方或按下 [Esc]，即可回到物件工具 &lt;ObjectEdit&gt;。</mouseText>
+      <touchText>點一下選單以外的地方，即可回到物件工具 &lt;ObjectEdit&gt;。</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的路徑工具 &lt;paths&gt; 以增加或編輯路徑。</mouseText>
+      <touchText>點選下方選單中的路徑工具 &lt;paths&gt; 以增加或編輯路徑。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的地形工具 &lt;terrainpaint&gt; 以增加或刷色地形。</mouseText>
+      <touchText>點選下方選單中的地形工具 &lt;terrainpaint&gt; 以增加或刷色地形。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的地形上下工具 &lt;terrainUpDown&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的地形上下工具 &lt;terrainUpDown&gt; 以修改你的地形。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的地形平滑/整平工具 &lt;terrainsmoothlevel&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的地形平滑/整平工具 &lt;terrainsmoothlevel&gt; 以修改你的地形。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地形。</mouseText>
+      <touchText>點選下方選單中的山尖/山巒工具 &lt;terrainspikeyhilly&gt; 以修改你的地形。</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的水工具 &lt;water&gt; 以增加或變更水。</mouseText>
+      <touchText>點選下方選單中的水工具 &lt;water&gt; 以增加或變更水。</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的刪除物件工具 &lt;deleteobjects&gt; 以快速地從你的世界移除物件。</mouseText>
+      <touchText>點選下方選單中的刪除物件工具 &lt;deleteobjects&gt; 以快速地從你的世界移除物件。</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>點選下方選單中的世界設定 &lt;worldsettings&gt;。</mouseText>
+      <touchText>點選下方選單中的世界設定 &lt;worldsettings&gt;。</touchText>
+    </Crumb>
 	
 	<!--  Into pickers  -->
 	
 	<Crumb id="MaterialPicker0">
       <gamepadText>按下 &lt;y&gt; 以選取新的材質紋理。</gamepadText>
       <mouseText>按一下工具圖示上方的材質紋理挑選器圖示 &lt;materialtype&gt; 以選取新的材質紋理。</mouseText>
+      <touchText>點選工具圖示上方的材質紋理挑選器圖示 &lt;materialtype&gt;，即可選取新的材質紋理。</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
       <gamepadText>按下 &lt;x&gt; 以選取新刷具。</gamepadText>
       <mouseText>按一下工具圖示上方的刷具挑選器圖示 &lt;brushtype&gt; 以選取新刷具。</mouseText>
+      <touchText>點選工具圖示上方的刷具挑選器圖示 &lt;brushtype&gt;，即可選取新刷具。</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
       <gamepadText>按下 &lt;y&gt; 以選取新的水色。</gamepadText>
       <mouseText>按一下工具圖示上方的水挑選器圖示 &lt;watertype&gt; 以選取新的水色。</mouseText>
+      <touchText>點選工具圖示上方的水挑選器圖示 &lt;watertype&gt;，即可選取新的水色。</touchText>
     </Crumb>
 	
 	<!--  Out of pickers  -->
 	
 	<Crumb id="MouseTerrainPaint1">
-      <gamepadText>使用發射鍵選擇材質紋理，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇材質紋理，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇材質紋理，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選材質紋理，點一下即可選取。</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>使用發射鍵選擇水，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇水，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇水，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選水，點一下即可選取。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>使用發射鍵選擇刷具，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇刷具，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇刷具，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選刷具，點一下即可選取。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>使用扳機鍵選擇材質紋理，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <mouseText>使用 [leftarrow][rightarrow] 選擇材質紋理，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選材質紋理，點一下即可選取。</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>使用扳機鍵選擇水，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <mouseText>使用 [leftarrow][rightarrow] 選擇水，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選水，點一下即可選取。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>使用扳機鍵選擇刷具，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <mouseText>使用 [leftarrow][rightarrow] 選擇刷具，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選刷具，點一下即可選取。</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>使用發射鍵選擇材質紋理，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇材質紋理，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇材質紋理，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選材質紋理，點一下即可選取。</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>使用發射鍵選擇水，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇水，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇水，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選水，點一下即可選取。</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>使用發射鍵選擇刷具，按下 &lt;a&gt; 即可選取。</gamepadText>
+      <gamepadText>使用扳機鍵選擇刷具，按下 &lt;a&gt; 即可選取。</gamepadText>
       <mouseText>使用 [leftarrow][rightarrow] 選擇刷具，按下 [enter] 或按一下需要的選項即可選取。</mouseText>
+      <touchText>拖曳以挑選刷具，點一下即可選取。</touchText>
     </Crumb>
 
 
@@ -379,6 +498,7 @@
     <Crumb id="ToolMenuEditObject5">
       <gamepadText>按下 &lt;b&gt; 以退出。</gamepadText>
       <mouseText>按下 [esc] 或按一下選單以外範圍。</mouseText>
+      <touchText>按下 [esc] 或點一下選單以外的地方。</touchText>
     </Crumb>
 	
 	<!-- From HomeMenu -->
@@ -386,32 +506,43 @@
 	<Crumb id="MainMenu5">
       <gamepadText>選取主選單。</gamepadText>
       <mouseText>按一下主選單。</mouseText>
+      <touchText>點選主選單。</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
       <gamepadText>選取重新啟動世界。</gamepadText>
       <mouseText>按一下重新啟動世界。</mouseText>
+      <touchText>點選「重新啟動世界」。</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>選取編輯世界。</gamepadText>
-      <mouseText>按一下編輯世界。</mouseText>
+      <gamepadText>選取「編輯世界」。</gamepadText>
+      <mouseText>按一下「編輯世界」。</mouseText>
+      <touchText>點選「編輯世界」。</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>選取編輯世界。</gamepadText>
-      <mouseText>按一下編輯世界。</mouseText>
+      <gamepadText>選取「編輯世界」。</gamepadText>
+      <mouseText>按一下「編輯世界」。</mouseText>
+      <touchText>點選「編輯世界」。</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>選取「編輯世界」。</gamepadText>
+      <mouseText>按一下「編輯世界」。</mouseText>
+      <touchText>點選「編輯世界」。</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
       <gamepadText>選取載入世界。</gamepadText>
       <mouseText>按一下載入世界。</mouseText>
+      <touchText>點選「載入世界」。</touchText>
     </Crumb>
 	
 	<!-- Into Add Item -->
 	<Crumb id="AddItem0">
       <gamepadText>移動游標至你想增加新物件的位置，再按下 &lt;a&gt;。</gamepadText>
       <mouseText>在地面上以滑鼠左鍵 &lt;leftmouse&gt; 按一下任何位置，即可增加新物件。</mouseText>
+      <touchText>在地面任何位置點兩下，即可增加新物件。</touchText>
     </Crumb>
 	
 	<!-- From mouse world settings -->
@@ -419,11 +550,17 @@
       <gamepadText></gamepadText>
       <mouseText>按下 [esc] 以回到工具選單。</mouseText>
     </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>按下 [esc] 或點一下選單以外的地方，即可回到工具選單。</touchText>
+    </Crumb>
 	
 	<!-- To and From Programming -->
 	<Crumb id="Programming1">
       <gamepadText>按下 &lt;B&gt; 以返回。</gamepadText>
       <mouseText>按下 [esc] 以返回。</mouseText>
+      <touchText>點一下背景或按下 [esc] 即可返回。</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
@@ -436,18 +573,35 @@
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>按下 &lt;Y&gt;，進入編排程式模式。</gamepadText>
-      <mouseText>在角色上按一下滑鼠右鍵，再選取 [程式]。</mouseText>
-      <touchText>按兩下物件，再選取 [程式]。</touchText>
+      <gamepadText>按下 &lt;Y&gt;，進入編寫程式模式。</gamepadText>
+      <mouseText>在角色上按一下滑鼠右鍵，再選取「編寫程式」。</mouseText>
+      <touchText>點兩下物件，再選取「編寫程式」。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>按下 &lt;Y&gt;，進入編寫程式模式。</gamepadText>
+      <mouseText>在角色上按一下滑鼠右鍵，再選取「編寫程式」。</mouseText>
+      <touchText>點兩下物件，再選取「編寫程式」。</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>點選「編寫程式」。</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
       <gamepadText>按下 &lt;B&gt; 以關閉，回到編輯選單。</gamepadText>
       <mouseText>按下 [esc] 回到編輯選單。</mouseText>
+      <touchText>按下 [esc] 回到編輯選單。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>按下 &lt;B&gt; 以關閉，回到編輯選單。</gamepadText>
+      <mouseText>按下 [esc] 回到編輯選單。</mouseText>
+      <touchText>點一下背景或按下 [esc]，即可回到編輯選單。</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
       <gamepadText>按下 &lt;B&gt; 以關閉，回到編輯選單。</gamepadText>
       <mouseText>按下 [esc] 回到編輯選單。</mouseText>
+      <touchText>按下 [esc] 回到編輯選單。</touchText>
     </Crumb>
 	
 	

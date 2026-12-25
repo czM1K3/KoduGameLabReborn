@@ -63,7 +63,7 @@
     <octopus>章魚</octopus>
     <starfish>海星</starfish>
     <fan>風扇</fan>
-    <inkjet>烏雲</inkjet>
+    <inkjet>墨汁雲</inkjet>
   </actorNames>
 
   <colorNames>
@@ -85,6 +85,38 @@
     <back>上一步</back>
     <exitTutorial>退出教學課程</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>登入</signInTitle>
+    <signOutTitle>登出</signOutTitle>
+    <newUserTitle>新增創作者</newUserTitle>
+    
+    <creator>創作者</creator>
+    <currentlySignedInAs>目前登入身分：</currentlySignedInAs>
+    <pin>PIN 碼</pin>
+    <pinError>PIN 碼無效</pinError>
+    <pinTooShort>太短了，必須是 4 位數字。</pinTooShort>
+    <pinTooSimple>太簡單了。</pinTooSimple>
+
+    <keepSignedIn>結束 Kodu 後保持登入。</keepSignedIn>
+
+    <ok>確定</ok>
+    <cancel>取消</cancel>
+    <signOut>登出</signOut>
+
+    <helpText>歡迎來到 Kodu 登入頁面。你可以在這裡建立新帳號，或登入現有帳號。
+
+要建立新帳號，請選一個創作者名稱和一組 PIN 碼。創作者名稱會顯示在你建立的世界上，讓你在 Kodu 和 Kodu 社群網站上找到自己的世界。為了你的網路安全，創作者名稱請只用自己的名字（不含姓氏），最好用暱稱。不要使用姓氏、電子郵件地址，或任何能讓別人在網路上認出你的資訊，因為如果你把世界上傳到 Kodu 社群網站，大家都看得到這個名稱。
+
+PIN 碼要有 4 位數字，它就是你的私人密碼。像 1111 或 1234 這種太簡單的組合不能使用。
+
+建立帳號後，就可以用同一組創作者名稱和 PIN 碼登入。
+
+你也可以不建立帳號。只要按「確定」，就會以訪客帳號登入。
+
+之後想建立新帳號時，隨時可以選新的創作者名稱和 PIN 碼。</helpText>
+
+    <helpTextShort>為了你的網路安全，創作者名稱請只用自己的名字（不含姓氏），最好用暱稱。不要使用姓氏、電子郵件地址，或任何能讓別人在網路上認出你的資訊。</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
@@ -95,7 +127,7 @@
     <options>選項</options>
     <help>說明</help>
     <exit>退出 KODU</exit>
-    <paused>Kodu 已暫停。復原至全螢幕以繼續。</paused>
+    <paused>Kodu 已暫停。還原為全寬即可繼續。</paused>
   </mainMenu>
 
   <programming>
@@ -103,14 +135,14 @@
     <back>上一步</back>
     <save>儲存</save>
     <fullScreen>全螢幕</fullScreen>
-    <thoughtBalloonSequential>想法球形文字說明，依序挑選行</thoughtBalloonSequential>
-    <thoughtBalloonRandom>想法球形文字說明，隨機挑選行</thoughtBalloonRandom>
+    <thoughtBalloonSequential>思考泡泡，依序挑選台詞</thoughtBalloonSequential>
+    <thoughtBalloonRandom>思考泡泡，隨機挑選台詞</thoughtBalloonRandom>
 
-    <triggerAtBeginning>當我聽到時就開始比賽。</triggerAtBeginning>
-    <triggerAtEnd>在我聽到後開始比賽。</triggerAtEnd>
+    <triggerAtBeginning>一聽到就立刻符合。</triggerAtBeginning>
+    <triggerAtEnd>聽完之後才符合。</triggerAtEnd>
 
-    <when>WHEN</when>
-    <do>DO</do>
+    <when>當</when>
+    <do>做</do>
 
     <help>說明</help>
     <cutTile>剪下方塊</cutTile>
@@ -125,27 +157,27 @@
   </programming>
 
   <miniHub>
-    <minihub>首頁功能表</minihub>
+    <minihub>首頁選單</minihub>
     <emptyLevel>新世界</emptyLevel>
-    <reset>播放世界</reset>
+    <reset>玩這個世界</reset>
     <edit>編輯世界</edit>
     <save>儲存我的世界</save>
     <load>載入世界</load>
-    <print>列印階層 Kode</print>
-    <quit>退出主選單</quit>
+    <print>列印此關卡的 Kode</print>
+    <quit>返回主選單</quit>
 
   </miniHub>
 
   <toolBar>
-    <home>首頁功能表</home>
+    <home>首頁選單</home>
     <runGame>玩遊戲</runGame>
     <cameraMove>放置及旋轉攝影機</cameraMove>
-    <objectEdit>新增、編輯，編排物件程式</objectEdit>
+    <objectEdit>新增、編輯物件及編寫程式</objectEdit>
     <paths>新增及編輯路徑</paths>
-    <terrainPaint>為地域刷上材質紋理</terrainPaint>
-    <terrainRaiseLower>升高和降低地域</terrainRaiseLower>
-    <terrainSmoothLevel>讓地域平滑和高度起伏</terrainSmoothLevel>
-    <terrainSpikeyHilly>讓地域粗糙化</terrainSpikeyHilly>
+    <terrainPaint>為地形刷上材質紋理</terrainPaint>
+    <terrainRaiseLower>升高和降低地形</terrainRaiseLower>
+    <terrainSmoothLevel>讓地形平滑和整平</terrainSmoothLevel>
+    <terrainSpikeyHilly>讓地形粗糙化</terrainSpikeyHilly>
     <waterRaiseLower>新增、升高或降低水</waterRaiseLower>
     <deleteObjects>刪除物件</deleteObjects>
     <worldTweak>變更世界設定</worldTweak>
@@ -156,8 +188,9 @@
     <worldTweak>變更世界設定</worldTweak>
     <paste>貼上</paste>
     <empty>空白</empty>
+    <rename>重新命名</rename>
 
-    <program>編排程式</program>
+    <program>編寫程式</program>
     <objectTweak>變更設定</objectTweak>
     <cut>剪下</cut>
     <copy>複製</copy>
@@ -196,17 +229,17 @@
 
     <title>標題</title>
     <tags>標籤</tags>
-    <creator>創造者</creator>
+    <creator>創作者</creator>
     <description>說明</description>
     <editTags>編輯標籤</editTags>
     <delete>刪除</delete>
     <sortBy>排序：</sortBy>
-    <authoredBy>由</authoredBy>
+    <authoredBy>作者：</authoredBy>
     <playLevel>玩</playLevel>
     <editLevel>編輯</editLevel>
     <export>匯出</export>
-    <exportDialogTitle>您要將檔案匯出至何處？</exportDialogTitle>
-    <exportMultiDialogTitle>您要將檔案匯出至何處 (包含所有附加的層級)？</exportMultiDialogTitle>
+    <exportDialogTitle>你要將檔案匯出到哪裡？</exportDialogTitle>
+    <exportMultiDialogTitle>你要將檔案匯出到哪裡 (包含所有附加的關卡)？</exportMultiDialogTitle>
     <videoOut>影像輸出</videoOut>
     <attach>附加</attach>
     <back>上一步</back>
@@ -214,52 +247,52 @@
     <showDownloads>下載</showDownloads>
     <showLessons>課程</showLessons>
     <showSamples>範例</showSamples>
-    <showStarterWorlds>初學者</showStarterWorlds>
+    <showStarterWorlds>入門</showStarterWorlds>
     <showAll>全部</showAll>
 
     <sortDate>日期</sortDate>
-    <sortCreator>創造者</sortCreator>
+    <sortCreator>創作者</sortCreator>
     <sortTitle>標題</sortTitle>
     <sortRank>排名</sortRank>
 
     <loadingLevelMessage>正在載入世界，請稍候...</loadingLevelMessage>
     <deletingLevelMessage>正在刪除世界，請稍候...</deletingLevelMessage>
 
-    <levelNotFirstMessage>其他階層已連結至這一層。你要載入鏈結中的第一層嗎？</levelNotFirstMessage>
-    <levelLinksBrokenMessage>這一層屬於鏈結的一部分，鏈結中包含部分破損的連結 - 某些階層可能未正確連結。</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>你不能建構圓形階層連結。請連結至不在此鏈結中的階層。</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>已連結此階層。如果你繼續進行，將移除之前的連結。</targetAlreadyLinkedMessage>
+    <levelNotFirstMessage>其他關卡已連結至這一關。你要載入鏈結中的第一層嗎？</levelNotFirstMessage>
+    <levelLinksBrokenMessage>這一關屬於鏈結的一部分，鏈結中包含部分破損的連結 - 某些關卡可能未正確連結。</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>關卡連結不能形成循環。請連結到不在這串連結中的關卡。</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>已連結此關卡。如果你繼續進行，將移除之前的連結。</targetAlreadyLinkedMessage>
     <preserveLinksMessage>偵測到新名稱或版本。
-	  你想保留其他階層的連結嗎？
-	  選取「否」會清除此階層的所有連結。</preserveLinksMessage>
-    <brokenLevelExportMessage>此階層包含破損的連結。請編輯階層，並且在匯出前更新或移除連結。</brokenLevelExportMessage>
-    <brokenLevelShareMessage>此階層包含破損的連結。請編輯階層，並且在分享前更新或移除連結。</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>此階層已附加連結的階層。已下載所有附加的階層。</confirmLinkedDownloadMessage>
+      你想保留其他關卡的連結嗎？
+      選取「否」會清除此關卡的所有連結。</preserveLinksMessage>
+    <brokenLevelExportMessage>此關卡包含破損的連結。請編輯關卡，並且在匯出前更新或移除連結。</brokenLevelExportMessage>
+    <brokenLevelShareMessage>此關卡包含破損的連結。請編輯關卡，並且在分享前更新或移除連結。</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>此關卡已附加連結的關卡。已下載所有附加的關卡。</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>此階層包含未儲存的變更。馬上儲存及繼續？</saveRequiredBeforeLink>
-    <nextLevelNotFound>已執行「下一層」方塊，但此世界的下一層屬性遺失或無效。請更新連結，或嘗試重新下載階層。</nextLevelNotFound>
-    <previousLevelNotFound>已執行「下一層」方塊，但另一階層未連結到此階層 (或該連結無效)。請更新連結，或嘗試重新下載階層。</previousLevelNotFound>
+    <saveRequiredBeforeLink>此關卡包含未儲存的變更。馬上儲存及繼續？</saveRequiredBeforeLink>
+    <nextLevelNotFound>已執行「下一關」方塊，但此世界的下一關屬性遺失或無效。請更新連結，或嘗試重新下載關卡。</nextLevelNotFound>
+    <previousLevelNotFound>已執行「上一關」方塊，但沒有其他關卡連結到此關卡 (或該連結無效)。請更新連結，或嘗試重新下載關卡。</previousLevelNotFound>
   </inGame>
 
   <tools>
     <heightMapTool>升高/降低</heightMapTool>
     <noiseTool>粗糙/平滑</noiseTool>
-    <levelTool>高低起伏</levelTool>
+    <levelTool>整平</levelTool>
     <addTool>材質紋理</addTool>
     <waterAdd>水</waterAdd>
     <delObjTool>刪除事物</delObjTool>
     <tooManyLights>抱歉，你無法新增其他光源。每個世界只能擁有 8 個光源。</tooManyLights>
     <balloonText>
-&lt;Y&gt; 程式
-&lt;a&gt; 挑選</balloonText>
+&lt;y&gt; 程式
+&lt;a&gt; 拿起</balloonText>
     <balloonTextMouse>
-&lt;Rightmouse&gt; 程式
+&lt;rightmouse&gt; 程式
 &lt;leftmouse&gt; 拖曳</balloonTextMouse>
     <balloonTextTouch>
-	  &lt;Rotate&gt; 旋轉
-	  &lt;pinch&gt; 規模</balloonTextTouch>
+	  &lt;rotate&gt; 旋轉
+      &lt;pinch&gt; 縮放</balloonTextTouch>
   </tools>
 
   <editWorldParams>
@@ -277,46 +310,46 @@
     <setCamera>設定攝影機</setCamera>
     <cameraSpringStrength>攝影機彈簧強度</cameraSpringStrength>
     <showCompassCheckbox>顯示指南針</showCompassCheckbox>
-    <showResourceMeterCheckbox>顯示資源狀態</showResourceMeterCheckbox>
+    <showResourceMeterCheckbox>顯示資源計量表</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>啟用資源限制</enableResourceLimitingCheckbox>
     <waveHeight>波浪高度</waveHeight>
-    <waterStrength>波浪強度</waterStrength>
+    <waterStrength>水的強度</waterStrength>
     <skyPictureList>天空</skyPictureList>
     <lightRigPictureList>光</lightRigPictureList>
-    <windMin>最低風量的微風</windMin>
-    <windMax>最高風量的微風</windMax>
+    <windMin>最小風力</windMin>
+    <windMax>最大風力</windMax>
 
     <preGame>開始遊戲時顯示：</preGame>
     <nothing>無</nothing>
     <countdown>倒數</countdown>
-    <countdownWithDesc>倒數說明</countdownWithDesc>
+    <countdownWithDesc>說明加倒數</countdownWithDesc>
     <levelTitle>世界標題</levelTitle>
     <levelDesc>世界說明</levelDesc>
 
     <debugPathFollow>偵錯路徑追蹤</debugPathFollow>
     <debugDisplayCollisions>偵錯顯示碰撞數據</debugDisplayCollisions>
-    <debugDisplayLinesOfPerception>偵錯景象與聲音行</debugDisplayLinesOfPerception>
-    <debugDisplayCurrentPage>偵錯目前程式編排頁面</debugDisplayCurrentPage>
+    <debugDisplayLinesOfPerception>偵錯視線和聽覺線</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>偵錯目前程式編寫頁面</debugDisplayCurrentPage>
     <foleyVolume>效果音量</foleyVolume>
     <musicVolume>音樂音量</musicVolume>
 
     <scoreVisibility>分數可見性： </scoreVisibility>
     <scorePersistence>分數持久性： </scorePersistence>
-    <loudLabel>大聲標記</loudLabel>
+    <loudLabel>大聲 (有標籤)</loudLabel>
     <loud>大聲</loud>
-    <quietLabel>安靜標記</quietLabel>
+    <quietLabel>安靜 (有標籤)</quietLabel>
     <quiet>安靜</quiet>
     <on>開啟</on>
     <off>關閉</off>
 
     <guiButtonVisibility>GUI 按鈕可見性： </guiButtonVisibility>
-    <labeledButton>標記</labeledButton>
-    <solidButton>沒有標記</solidButton>
+    <labeledButton>有標籤</labeledButton>
+    <solidButton>無標籤</solidButton>
 
     <showVirtualController>顯示虛擬控制器</showVirtualController>
 
-    <nextLevel>下一層</nextLevel>
-    <noLevelSelected>未選取階層</noLevelSelected>
+    <nextLevel>下一關</nextLevel>
+    <noLevelSelected>未選取關卡</noLevelSelected>
     <clearNextLevel>清除</clearNextLevel>
   </editWorldParams>
 
@@ -347,7 +380,7 @@
   <lightRigNames>
     <day>日</day>
     <night>夜</night>
-    <space>空間</space>
+    <space>太空</space>
     <dream>夢</dream>
     <venus>金星</venus>
     <mars>火星</mars>
@@ -360,14 +393,16 @@
     <back>上一步</back>
     <pushRange>推進範圍</pushRange>
     <pushStrength>推進力道</pushStrength>
+    <renameTitle>重新命名此角色</renameTitle>
+    <rename>重新命名</rename>
     <lightrange>光亮範圍</lightrange>
     <immobile>不動</immobile>
     <invulnerable>無敵</invulnerable>
     <creatable>可創造</creatable>
-    <maxCreated>已達創造數量上限</maxCreated>
+    <maxCreated>最大創造數量</maxCreated>
     <mute>靜音</mute>
     <stayAboveWater>停留在水面上</stayAboveWater>
-    <hearing>聽見</hearing>
+    <hearing>聽力</hearing>
     <nearByDistance>附近範圍</nearByDistance>
     <farAwayDistance>遠處範圍</farAwayDistance>
     <showSensors>顯示感應器</showSensors>
@@ -375,14 +410,15 @@
     <maxHitPoints>最大生命值</maxHitPoints>
     <camouflaged>偽裝</camouflaged>
     <kickStrength>踢的力量</kickStrength>
-    <kickRate>命中率</kickRate>
-    <reScale>大小規模</reScale>
-    <holdDistance>捕抓的距離</holdDistance>
-    <movementSpeedMultiplier>向前移動的速度增加器</movementSpeedMultiplier>
-    <turningSpeedMultiplier>旋轉的速度增加器</turningSpeedMultiplier>
-    <linearAccelerationMultiplier>向前加速的速度增加器</linearAccelerationMultiplier>
-    <turningAccelerationMultiplier>旋轉加速的速度增加器</turningAccelerationMultiplier>
-    <verticalSpeedMultiplier>值線速度增加器</verticalSpeedMultiplier>
+    <kickRate>踢的頻率</kickRate>
+    <reScale>大小比例</reScale>
+    <holdDistance>抓住距離</holdDistance>
+    <movementSpeedMultiplier>向前速度倍率</movementSpeedMultiplier>
+    <turningSpeedMultiplier>旋轉速度倍率</turningSpeedMultiplier>
+    <linearAccelerationMultiplier>向前加速度倍率</linearAccelerationMultiplier>
+    <turningAccelerationMultiplier>旋轉加速度倍率</turningAccelerationMultiplier>
+    <verticalSpeedMultiplier>垂直速度倍率</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>垂直加速度倍率</verticalAccelerationMultiplier>
     <bounciness>反彈力</bounciness>
     <friction>摩擦力</friction>
 
@@ -390,25 +426,25 @@
     <blipReloadTime>星光彈裝填時間</blipReloadTime>
     <blipSpeed>星光彈速度</blipSpeed>
     <blipRange>星光彈範圍</blipRange>
-    <blipsInAir>立即發射星光彈</blipsInAir>
+    <blipsInAir>同時星光彈數</blipsInAir>
 
-    <missileDamage>火箭傷害量</missileDamage>
-    <missileReloadTime>火箭裝填時間</missileReloadTime>
-    <missileSpeed>火箭速度</missileSpeed>
-    <missileRange>火箭範圍</missileRange>
-    <missilesInAir>立即發射火箭</missilesInAir>
-    <missileTrails>火箭煙霧</missileTrails>
+    <missileDamage>飛彈傷害量</missileDamage>
+    <missileReloadTime>飛彈裝填時間</missileReloadTime>
+    <missileSpeed>飛彈速度</missileSpeed>
+    <missileRange>飛彈範圍</missileRange>
+    <missilesInAir>同時飛彈數</missilesInAir>
+    <missileTrails>飛彈煙霧</missileTrails>
 
-    <shieldEffects>遮蔽效果</shieldEffects>
+    <shieldEffects>護盾效果</shieldEffects>
     <invisible>隱形</invisible>
-    <ignored>鬼</ignored>
+    <ignored>幽靈</ignored>
 
     <glowAmt>光芒強度</glowAmt>
     <glowLights>光源的光強度</glowLights>
-    <glowEmission>自行發光的光芒</glowEmission>
-    <displayLOS>障礙的偵錯行</displayLOS>
-    <displayLOP>景象和聲音的偵錯行</displayLOP>
-    <displayCurrentPage>顯示目前正在編排程式的頁面。</displayCurrentPage>
+    <glowEmission>自體發光</glowEmission>
+    <displayLOS>偵錯障礙物線</displayLOS>
+    <displayLOP>偵錯視線和聽覺線</displayLOP>
+    <displayCurrentPage>顯示目前正在編寫程式的頁面。</displayCurrentPage>
 
   </editObjectParams>
 
@@ -417,7 +453,11 @@
     <showHints>顯示提示</showHints>
     <restoreDisabledHints>還原停用的提示</restoreDisabledHints>
     <showFramerate>顯示畫面播放速率</showFramerate>
-    <modalToolMenu>讓遊戲手把強制回應工具選單</modalToolMenu>
+    <modalToolMenu>手把工具選單獨佔模式</modalToolMenu>
+    <buttonIcons>手把按鈕圖示</buttonIcons>
+    <buttonIconsAuto>依照控制器</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>說明顯示數量</helpLevel>
     <lowHelp>無</lowHelp>
     <midHelp>部分</midHelp>
@@ -435,23 +475,23 @@
     <invertCamX>
 	  反轉攝影機的旋轉搖桿設定：
 	</invertCamX>
-    <terrainSpeed>地域編輯速度</terrainSpeed>
+    <terrainSpeed>地形編輯速度</terrainSpeed>
     <uiVolume>UI 音量</uiVolume>
     <foleyVolume>效果音量</foleyVolume>
     <musicVolume>音樂音量</musicVolume>
-    <viewCodeOfConduct>管理辦法</viewCodeOfConduct>
+    <viewCodeOfConduct>行為準則</viewCodeOfConduct>
     <viewPrivacyStatement>隱私權聲明</viewPrivacyStatement>
     <viewEULA>使用者授權合約</viewEULA>
     <viewButtonLabel>檢視</viewButtonLabel>
     <showTutorialDebug>顯示教學課程偵錯資訊。</showTutorialDebug>
-    <changeLanguageMessage>變更語言需要退出及重新啟動 Kodu。你要退出 Kodu　嗎？</changeLanguageMessage>
+    <changeLanguageMessage>變更語言需要退出並重新啟動 Kodu。你要退出 Kodu 嗎？</changeLanguageMessage>
     <noContinue>不，繼續</noContinue>
     <yesQuitKodu>是，退出 Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
     <edit>編輯此世界</edit>
-    <browse>首頁功能表</browse>
+    <browse>首頁選單</browse>
     <restart>重新啟動世界</restart>
     <team>團隊</team>
   </gameOver>
@@ -459,10 +499,10 @@
   <textDialog>
     <saveChangesPrompt>儲存變更嗎？</saveChangesPrompt>
     <deletePrompt>刪除此世界？</deletePrompt>
-    <deleteLinkedPrompt>此世界已連結至其他階層。刪除此世界會破壞這些連結。繼續？</deleteLinkedPrompt>
-    <linkedLevelExport>此世界已連結至其他階層。將匯出所有連結的階層。</linkedLevelExport>
-    <levelExported>已匯出階層至： </levelExported>
-    <logonPrompt>輸入你的使用者名稱。這會用於你建構的階層之「創造者」名稱欄位。</logonPrompt>
+    <deleteLinkedPrompt>此世界已連結至其他關卡。刪除此世界會破壞這些連結。繼續？</deleteLinkedPrompt>
+    <linkedLevelExport>此世界已連結至其他關卡。將匯出所有連結的關卡。</linkedLevelExport>
+    <levelExported>已匯出關卡至： </levelExported>
+    <logonPrompt>輸入你的使用者名稱。它會成為你所建立關卡的「創作者」名稱。</logonPrompt>
     <save>儲存</save>
     <back>上一步</back>
     <ok>確定</ok>
@@ -758,6 +798,10 @@
     <wisp>
       <alias>wisp</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
 	<!-- Tools -->
 	<play>
@@ -976,6 +1020,7 @@
     <overwrite>儲存</overwrite>
     <back>上一步</back>
     <incrementVersion>累加及儲存</incrementVersion>
+    <safetyWarning>為了你的網路安全，請勿在世界名稱或說明中使用你的姓名、電子郵件地址或任何網址。</safetyWarning>
 
   </saveLevelDialog>
 
@@ -985,7 +1030,7 @@
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>你匯入的一或多個階層是以較新版本的 Kodu 所建立。在你升級前，無法看到這些階層。</text>
+    <text>你匯入的一或多個關卡是以較新版本的 Kodu 所建立。在你升級前，無法看到這些關卡。</text>
     <action> 繼續</action>
   </newerVersionDialog>
 
@@ -1007,56 +1052,56 @@
 
 	<resourceMeterToast>太多東西了！</resourceMeterToast>
     <resourceMeterModal>
-	  螢幕右側的測量儀顯示你快要用光這個世界的資源了。這會讓畫面播放速度變慢，也會讓動畫看起來很怪異。
-	  世界中的地域和角色都需要使用資源，所以減少任一種都能改善你的遊戲效能。
+	  螢幕右側的溫度計顯示你快要用光這個世界的資源了。這會讓畫面播放速度變慢，也會讓動畫看起來很怪異。
+      世界中的地形和角色都需要使用資源，所以減少任一種都能改善你的遊戲效能。
 	</resourceMeterModal>
 
     <fullResourceToast>已達到最大資源量上限。</fullResourceToast>
     <fullResourceModal>
-	  嗡嗡作響的噪音和螢幕右側的測量儀顯示你已經用光這個世界的資源了。
-	  目前，你無法再增加地域或角色至遊戲中。
-	  世界中的地域和角色都需要使用資源，所以減少任一種都能改善你的遊戲效能。
+	  嗡嗡作響的噪音和螢幕右側的溫度計顯示你已經用光這個世界的資源了。
+      目前，你無法再增加地形或角色至遊戲中。
+      世界中的地形和角色都需要使用資源，所以減少任一種都能改善你的遊戲效能。
 	</fullResourceModal>
 
-    <noControllerToast>需要控制器才能玩這個階層。</noControllerToast>
+    <noControllerToast>需要控制器才能玩這個關卡。</noControllerToast>
     <noControllerModal>
-	  此階層需要遊戲手把控制器才能玩。
-	  在你的系統中偵測不到控制器。
-	  你仍舊可以玩遊戲，但你可能需要修改程式，才能使用鍵盤控制。
+	  此關卡需要遊戲手把控制器才能玩。
+      在你的系統中偵測不到控制器。
+      你仍舊可以玩遊戲，但你可能需要修改程式，才能使用鍵盤控制。
 	</noControllerModal>
 
     <quietMainMenuToast>嘗試選取「載入世界」</quietMainMenuToast>
     <quietMainMenuModal>
 	  歡迎。如果你是新使用者，你可能想先從「載入世界」開始試試看。
-	  這能讓你載入已經建置好的階層，並且開始玩遊戲。
+      這能讓你載入已經建置好的關卡，並且開始玩遊戲。
 	</quietMainMenuModal>
 
-    <waterTerrainToast>水的流動。</waterTerrainToast>
+    <waterTerrainToast>水會流動。</waterTerrainToast>
     <waterTerrainModal>
 	  當你新增水到世界中，這些水會到處流動，填滿所有空間。
-	  如果你希望把水保留在某一處，你需要使用地域編輯工具，升高注水區域周圍的地面。
+      如果你希望把水保留在某一處，你需要使用地形編輯工具，升高注水區域周圍的地面。
 
-	  「保持空靈之心，無形，無法，就像水一樣。水倒入杯中就成了杯子的形狀，倒入瓶中就成為瓶子的形狀，倒入茶壺中就成為茶壺的形狀。而水能載舟亦能覆舟。像水一樣吧，我的朋友。」
-	  李小龍
+      「保持空靈之心，無形，無法，就像水一樣。水倒入杯中就成了杯子的形狀，倒入瓶中就成為瓶子的形狀，倒入茶壺中就成為茶壺的形狀。而水能載舟亦能覆舟。像水一樣吧，我的朋友。」
+      李小龍
 	</waterTerrainModal>
 
-    <waterNoTerrainToast>水會流出地域外。</waterNoTerrainToast>
-    <waterNoTerrainModal>僅可將水新增至地域的頂端。在新增水之前，增加陸地，或是移動游標至現有的陸地。</waterNoTerrainModal>
+    <waterNoTerrainToast>水必須放在地形上。</waterNoTerrainToast>
+    <waterNoTerrainModal>水只能加在地形上。加水前，請先增加陸地，或將游標移到現有的陸地上。</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>先使用地面刷具 &lt;terrainpaint&gt; 增加地域。</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>先使用地面刷具 &lt;terrainpaint&gt; 增加地形。</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-	  在你升高山丘前，你需要使用地面刷具 &lt;terrainpaint&gt; 增加地域。
+	  在你升高山丘前，你需要使用地面刷具 &lt;terrainpaint&gt; 增加地形。
 	</noTerrainToRaiseModal>
 
-    <gamepadNoFilterToast>你已使用遊戲手把編排程式，但未指定任何檢查按鈕或搖桿。</gamepadNoFilterToast>
+    <gamepadNoFilterToast>你編寫了使用手把的程式，但沒有指定要檢查哪個按鈕或搖桿。</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-	  編排你的角色程式以回應遊戲手把時，你也需要指定測試用的搖桿或按鈕。
-	  例如：
-	  當<![CDATA[<gamepad><leftstick>]]> 做「移動」
-	  當<![CDATA[<gamepad><abutton>]]> 做「射擊」
+	  編寫你的角色程式以回應遊戲手把時，你也需要指定測試用的搖桿或按鈕。
+      例如：
+      當&lt;gamepad&gt;&lt;leftstick&gt; 做「移動」
+      當&lt;gamepad&gt;&lt;abutton&gt; 做「射擊」
 	</gamepadNoFilterModal>
 
-    <switchNoTargetToast>你已編排了切換的程式，但未指定要切換至哪一頁。</switchNoTargetToast>
+    <switchNoTargetToast>你已編寫了切換的程式，但未指定要切換至哪一頁。</switchNoTargetToast>
     <switchNoTargetModal>
 	  使用切換 &lt;actuator.switchtask&gt; 方塊時，你也需要讓系統知道要切換至哪一頁。
 
@@ -1066,7 +1111,7 @@
   </toast>
 
   <warning>
-    <noncomplianttouch_title>Windows 8 相容</noncomplianttouch_title>
+    <noncomplianttouch_title>Windows 8 相容性</noncomplianttouch_title>
     <noncomplianttouch>偵測到的觸控裝置與 Windows 8 不相容，可能無法精確地瞭解所有 Kodu 的觸控手勢。
 
 如果你的裝置無法正確回應觸控手勢，請使用相容的裝置，或回復為其他輸入方式。</noncomplianttouch>
@@ -1076,7 +1121,7 @@
     <all>全部</all>
     <action>動作</action>
     <adventure>冒險</adventure>
-    <puzzle>拼圖</puzzle>
+    <puzzle>益智</puzzle>
     <racing>賽車</racing>
     <rpg>RPG</rpg>
     <shooter>射擊</shooter>
@@ -1091,7 +1136,7 @@
     <lessons>課程</lessons>
     <sampleWorlds>範例世界</sampleWorlds>
     <starterWorlds>初學者的世界</starterWorlds>
-    <finishedWorlds>已結束</finishedWorlds>
+    <finishedWorlds>已完成</finishedWorlds>
 
     <builtInWorlds>內建的世界</builtInWorlds>
     <myWorlds>我的世界</myWorlds>

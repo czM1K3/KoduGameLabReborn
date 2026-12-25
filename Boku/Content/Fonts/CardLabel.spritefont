@@ -53,7 +53,12 @@ with.
       </CharacterRegion>
       <CharacterRegion>
         <Start>&#x0370;</Start>
-        <End>&#x0451;</End>
+        <!-- PORT: up to U+045F and U+0490-0491 for Ukrainian -->
+        <End>&#x045f;</End>
+      </CharacterRegion>
+      <CharacterRegion>
+        <Start>&#x0490;</Start>
+        <End>&#x0491;</End>
       </CharacterRegion>
       <CharacterRegion>
         <Start>&#x0590;</Start>

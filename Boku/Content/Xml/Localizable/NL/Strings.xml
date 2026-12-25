@@ -3,29 +3,82 @@
 
   <foo>Foo</foo>
   
-  <actorNames><balloon>Ballon</balloon> <bigYucca1>Boom</bigYucca1> <boku>Kodu</boku> <bullet>Kogel</bullet> <cloud>Wolk</cloud> <castle>Kasteel</castle> <coin>Munt</coin> <cycle>Motor</cycle> <soccerBall>Bal</soccerBall> <daisy>Boterbloem</daisy> <drum>Drum</drum> <factory>Fabriek</factory> <floatBot>Schip</floatBot> <flower>Bloem</flower> <flyFish>Vliegende vis</flyFish> <fruit>Appel</fruit> <heart>Hart</heart> <hut>Hut</hut> <jet>Jet</jet> <light>Licht</light> <mine>Mijn</mine> <popsy>Popsy</popsy> <puck>Puck</puck> <pushPad>Push Pad</pushPad> <rock>Rots</rock> <saucer>Schotel</saucer> <sputnik>Spoetnik</sputnik> <star>Ster</star> <stick>Stick</stick> <sub>Onderzeeër</sub> <swimFish>Vis</swimFish> <turtle>Schildpad</turtle> <terraCannon>Kanon</terraCannon> <wayPoint>Pad</wayPoint> <windBlimp>Zeppelin</windBlimp> <wisp>Zoeklicht</wisp> <yucca1>Boom</yucca1> <yucca2>Boom</yucca2> <yucca3>Boom</yucca3> <pathGeneric>gewoon</pathGeneric> <pathRoad>weg</pathRoad> <pathWall>muur</pathWall> <pathVeggie>planten</pathVeggie></actorNames>
+  <actorNames><balloon>Ballon</balloon> <bigYucca1>Boom</bigYucca1> <boku>Kodu</boku> <bullet>Munitie</bullet> <cloud>Wolk</cloud> <castle>Kasteel</castle> <coin>Munt</coin> <cycle>Motor</cycle> <soccerBall>Bal</soccerBall> <daisy>Madeliefje</daisy> <drum>Trommel</drum> <factory>Fabriek</factory> <floatBot>Schip</floatBot> <flower>Bloem</flower> <flyFish>Vliegende vis</flyFish> <fruit>Appel</fruit> <heart>Hart</heart> <hut>Hut</hut>
+    <iceBerg>IJsberg</iceBerg> <jet>Jet</jet> <light>Licht</light> <mine>Mijn</mine> <popsy>Popsy</popsy> <puck>Puck</puck> <pushPad>Duwblok</pushPad> <rock>Rots</rock>
+    <rockLowValue>Stollingsrots</rockLowValue>
+    <rockHighValue>Sedimentrots</rockHighValue>
+    <rockLowValueUnknown>Onbekend (stollingsrots)</rockLowValueUnknown>
+    <rockHighValueUnknown>Onbekend (sedimentrots)</rockHighValueUnknown>
+    <rockUnknown>Onbekende rots</rockUnknown> <saucer>Schotel</saucer> <sputnik>Spoetnik</sputnik> <star>Ster</star> <stick>Stok</stick> <sub>Onderzeeër</sub> <swimFish>Vis</swimFish> <turtle>Schildpad</turtle> <terraCannon>Kanon</terraCannon> <wayPoint>Pad</wayPoint> <windBlimp>Zeppelin</windBlimp> <wisp>Dwaallicht</wisp>
+    <pipestraight>Rechte buis</pipestraight>
+    <pipecross>Kruisbuis</pipecross>
+    <pipecorner>Hoekbuis</pipecorner> <yucca1>Boom</yucca1> <yucca2>Boom</yucca2> <yucca3>Boom</yucca3> <pathGeneric>gewoon</pathGeneric> <pathRoad>weg</pathRoad> <pathWall>muur</pathWall> <pathVeggie>planten</pathVeggie>
+    <rover>Rover</rover>
+    <clam>Schelp</clam>
+    <lilypad>Lelieblad</lilypad>
+    <seagrass>Zeegras</seagrass>
+    <octopus>Octopus</octopus>
+    <starfish>Zeester</starfish>
+    <fan>Ventilator</fan>
+    <inkjet>Inktwolk</inkjet></actorNames>
 
   <colorNames><white>Wit</white> <black>Zwart</black> <grey>Grijs</grey> <red>Rood</red> <green>Groen</green> <blue>Blauw</blue> <orange>Oranje</orange> <yellow>Geel</yellow> <purple>Paars</purple> <pink>Roze</pink> <brown>Bruin</brown></colorNames>
 
-  <tutorial><continue>Doorgaan</continue> <back>Terug</back> <exitTutorial>Handleiding afsluiten</exitTutorial></tutorial>
+  <tutorial><continue>Doorgaan</continue> <back>Terug</back> <exitTutorial>Uitleg afsluiten</exitTutorial></tutorial>
+  <auth>
+    <signInTitle>Aanmelden</signInTitle>
+    <signOutTitle>Afmelden</signOutTitle>
+    <newUserTitle>Nieuwe maker</newUserTitle>
+    
+    <creator>Maker</creator>
+    <currentlySignedInAs>Aangemeld als:</currentlySignedInAs>
+    <pin>Pincode</pin>
+    <pinError>Onjuiste pincode</pinError>
+    <pinTooShort>Te kort, moet 4 cijfers zijn.</pinTooShort>
+    <pinTooSimple>Te makkelijk.</pinTooSimple>
 
-  <mainMenu><mainMenu></mainMenu> <resume>DOORGAAN</resume> <play>WERELD LADEN</play> <options>OPTIES</options> <help>HELP</help> <exit>KODU AFSLUITEN</exit></mainMenu>
+    <keepSignedIn>Aangemeld blijven als Kodu sluit.</keepSignedIn>
 
-  <programming><page>Pagina</page> <back>Terug</back> <save>Opslaan</save> <fullScreen>Volledig scherm</fullScreen> <thoughtBalloonSequential>Denkballon, kies een lijn op volgorde</thoughtBalloonSequential> <thoughtBalloonRandom>Denkballon, kies een willekeurige lijn</thoughtBalloonRandom>
+    <ok>OK</ok>
+    <cancel>Annuleren</cancel>
+    <signOut>Afmelden</signOut>
 
-    <triggerAtBeginning>Overeenkomst gelijk als ik iets hoor.</triggerAtBeginning> <triggerAtEnd>Overeenkomst nadat ik iets heb gehoord.</triggerAtEnd>
+    <helpText>Welkom op de aanmeldpagina van Kodu.  Hier kun je een nieuw account maken of je aanmelden bij een bestaand account.
 
-    <when>Als</when> <do>Doe</do>
+Kies voor een nieuw account een makersnaam en een pincode.  De makersnaam staat bij de werelden die je maakt.  Zo vind je je werelden terug in Kodu en op de Kodu-communitywebsite.  Kies voor je veiligheid online alleen je voornaam, of nog beter, een bijnaam.  Gebruik niet je achternaam, e-mailadres of andere gegevens waarmee iemand je online kan herkennen, want deze naam is zichtbaar als je werelden op de Kodu-communitywebsite zet.
+
+De pincode moet 4 cijfers zijn.  Dit is je geheime wachtwoord.  Makkelijke reeksen zoals 1111 of 1234 mogen niet.
+
+Als je een account hebt, kun je je aanmelden met dezelfde makersnaam en pincode.
+
+Je hoeft geen account te maken.  Klik dan gewoon op 'OK' en je wordt aangemeld als gast.
+
+Als je later een nieuw account wilt, kies je gewoon een nieuwe makersnaam en pincode.</helpText>
+
+    <helpTextShort>Kies voor je veiligheid online als makersnaam alleen je voornaam, of nog beter, een bijnaam.  Gebruik niet je achternaam, e-mailadres of andere gegevens waarmee iemand je online kan herkennen.</helpTextShort>
+  </auth>
+
+  <mainMenu><mainMenu></mainMenu> <resume>DOORGAAN</resume>
+    <new>NIEUWE WERELD</new> <play>WERELD LADEN</play>
+    <import>VAN BUREAUBLAD HALEN</import> <options>OPTIES</options> <help>HELP</help> <exit>KODU AFSLUITEN</exit>
+    <paused>Kodu is gepauzeerd.  Maak het venster weer volledig breed om door te gaan.</paused></mainMenu>
+
+  <programming><page>Pagina</page> <back>Terug</back> <save>Opslaan</save> <fullScreen>Volledig scherm</fullScreen> <thoughtBalloonSequential>Denkballon, regels op volgorde kiezen</thoughtBalloonSequential> <thoughtBalloonRandom>Denkballon, regels willekeurig kiezen</thoughtBalloonRandom>
+
+    <triggerAtBeginning>Reageer zodra ik het hoor.</triggerAtBeginning> <triggerAtEnd>Reageer nadat ik het helemaal gehoord heb.</triggerAtEnd>
+
+    <when>ALS</when> <do>DOE</do>
 
     <help>Help</help> <cutTile>Tegel knippen</cutTile> <copyTile>Tegel kopiëren</copyTile> <pasteTile>Tegel plakken</pasteTile> <cutRow>Rij knippen</cutRow> <copyRow>Rij kopiëren</copyRow> <pasteRow>Rij plakken</pasteRow> <cutPage>Pagina knippen</cutPage> <copyPage>Pagina kopiëren</copyPage> <pastePage>Pagina plakken</pastePage></programming>
 
-  <miniHub><minihub>Thuismenu</minihub> <emptyLevel>Nieuwe lege wereld</emptyLevel> <reset>Wereld spelen</reset> <edit>Wereld bewerken</edit> <save>Mijn wereld opslaan</save> <load>Wereld laden</load> <print>Code voor niveau afdrukken</print> <quit>Naar hoofdmenu gaan</quit>
+  <miniHub><minihub>Startmenu</minihub> <emptyLevel>Nieuwe lege wereld</emptyLevel> <reset>Wereld spelen</reset> <edit>Wereld bewerken</edit> <save>Mijn wereld opslaan</save> <load>Wereld laden</load> <print>Kode van niveau afdrukken</print> <quit>Naar hoofdmenu gaan</quit>
     
   </miniHub>
 
-  <toolBar><home>Thuismenu</home> <runGame>Spel spelen</runGame> <cameraMove>Camera plaatsen en draaien</cameraMove> <objectEdit>Object toevoegen, bewerken en programmeren</objectEdit> <paths>Paden toevoegen en bewerken</paths> <terrainPaint>Terreinmateriaal schilderen</terrainPaint> <terrainRaiseLower>Terrein verhogen en verlagen</terrainRaiseLower> <terrainSmoothLevel>Terrein vlak en waterpas maken</terrainSmoothLevel> <terrainSpikeyHilly>Terrein ruw maken</terrainSpikeyHilly> <waterRaiseLower>Water toevoegen, verhogen of verlagen</waterRaiseLower> <deleteObjects>Object verwijderen</deleteObjects> <worldTweak>Wereldinstellingen wijzigen</worldTweak></toolBar>
+  <toolBar><home>Startmenu</home> <runGame>Spel spelen</runGame> <cameraMove>Camera plaatsen en draaien</cameraMove> <objectEdit>Object toevoegen, bewerken en programmeren</objectEdit> <paths>Paden toevoegen en bewerken</paths> <terrainPaint>Terreinmateriaal schilderen</terrainPaint> <terrainRaiseLower>Terrein verhogen en verlagen</terrainRaiseLower> <terrainSmoothLevel>Terrein glad en waterpas maken</terrainSmoothLevel> <terrainSpikeyHilly>Terrein ruw maken</terrainSpikeyHilly> <waterRaiseLower>Water toevoegen, verhogen of verlagen</waterRaiseLower> <deleteObjects>Object verwijderen</deleteObjects> <worldTweak>Wereldinstellingen wijzigen</worldTweak></toolBar>
 
   <mouseEdit><addObject>Object toevoegen</addObject> <worldTweak>Wereldinstellingen wijzigen</worldTweak> <paste>Plakken</paste> <empty>leeg</empty>
+    <rename>Naam wijzigen</rename>
 
     <program>Programmeren</program> <objectTweak>Instellingen wijzigen</objectTweak> <cut>Knippen</cut> <copy>Kopiëren</copy> <size>Grootte wijzigen</size> <rotate>Draaien</rotate> <height>Hoogte wijzigen</height>
 
@@ -33,39 +86,73 @@
 
     <addNodePlain>Gewoon pad toevoegen</addNodePlain> <addNodeRoad>Weg toevoegen</addNodeRoad> <addNodeWall>Muur toevoegen</addNodeWall> <addNodeFlora>Planten toevoegen</addNodeFlora>
 
-    <addMore>Add More Nodes</addMore> <type>Change Type</type> <delete>Verwijderen</delete> <directions>Richting wijzigen</directions> <split>Splitsen</split>
+    <addMore>Meer knooppunten</addMore> <type>Type wijzigen</type> <delete>Verwijderen</delete> <directions>Richting wijzigen</directions> <split>Splitsen</split>
 
   </mouseEdit>
 
-  <shareHub><appName>Kodu-spellenlaboratorium</appName></shareHub>
+  <shareHub><appName>Kodu Game Lab</appName></shareHub>
 
   <loadLevelMenu><localTitle>LOKAAL</localTitle>
 
-    <noMatch>Je zoekopdracht heeft geen werelden opgeleverd</noMatch> <noLevels>Er zijn geen werelden gevonden</noLevels> <searching>Zoeken...</searching> <date>datum</date>
+    <noMatch>Je zoekopdracht heeft geen werelden opgeleverd</noMatch> <noLevels>Er zijn geen werelden gevonden</noLevels> <searching>Zoeken...</searching> <date>Datum</date>
 
     <title>TITEL</title>
-    <tags>Labels</tags> <creator>MAKER</creator> <description>BESCHRIJVING</description> <editTags>Labels bewerken</editTags> <delete>Verwijderen</delete> <sortBy>Sorteren:</sortBy> <authoredBy>door</authoredBy> <playLevel>Spelen</playLevel> <export>Exporteren</export> <exportDialogTitle>Waar wil je jouw bestand naar exporteren?</exportDialogTitle> <videoOut>Video-uit</videoOut> <back>Terug</back> <showMyWorlds>Mijn werelden</showMyWorlds> <showDownloads>Downloads</showDownloads> <showLessons>Lessen</showLessons> <showSamples>Voorbeelden</showSamples> <showStarterWorlds>Starters</showStarterWorlds> <showAll>Alles</showAll>
+    <tags>Labels</tags> <creator>MAKER</creator> <description>BESCHRIJVING</description> <editTags>Labels bewerken</editTags> <delete>Verwijderen</delete> <sortBy>Sorteren:</sortBy> <authoredBy>door</authoredBy> <playLevel>Spelen</playLevel>
+    <editLevel>Bewerken</editLevel> <export>Exporteren</export> <exportDialogTitle>Waar wil je het bestand naartoe exporteren?</exportDialogTitle>
+    <exportMultiDialogTitle>Waar wil je het bestand naartoe exporteren (met alle gekoppelde niveaus)?</exportMultiDialogTitle> <videoOut>Video-uit</videoOut>
+    <attach>Koppelen</attach> <back>Terug</back> <showMyWorlds>Mijn werelden</showMyWorlds> <showDownloads>Downloads</showDownloads> <showLessons>Lessen</showLessons> <showSamples>Voorbeelden</showSamples> <showStarterWorlds>Starters</showStarterWorlds> <showAll>Alles</showAll>
 
     <sortDate>Datum</sortDate> <sortCreator>Maker</sortCreator> <sortTitle>Titel</sortTitle>
+    <sortRank>Beoordeling</sortRank>
 
-    <loadingLevelMessage>Wereld wordt geladen, wacht eventjes...</loadingLevelMessage> <deletingLevelMessage>Wereld wordt verwijderd, wacht eventjes...</deletingLevelMessage></loadLevelMenu>
+    <loadingLevelMessage>Wereld wordt geladen, wacht eventjes...</loadingLevelMessage> <deletingLevelMessage>Wereld wordt verwijderd, wacht eventjes...</deletingLevelMessage>
+    <levelNotFirstMessage>Andere niveaus zijn aan dit niveau gekoppeld.  Wil je het eerste niveau van de reeks laden?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Dit niveau hoort bij een reeks met kapotte koppelingen. Sommige niveaus zijn misschien niet goed gekoppeld.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Niveaus mogen niet in een kringetje gekoppeld worden.  Koppel aan een niveau dat nog niet in deze reeks zit.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Er is al een koppeling naar dit niveau.  Als je doorgaat, wordt die oude koppeling verwijderd.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Nieuwe naam of versie gevonden.
+      Wil je de koppelingen met andere niveaus houden?
+      Kies je ‘Nee’, dan worden alle koppelingen van en naar dit niveau gewist.</preserveLinksMessage>
+    <brokenLevelExportMessage>Dit niveau heeft kapotte koppelingen.  Bewerk het niveau en pas de koppelingen aan of verwijder ze voordat je exporteert.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Dit niveau heeft kapotte koppelingen.  Bewerk het niveau en pas de koppelingen aan of verwijder ze voordat je deelt.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>Dit niveau had gekoppelde niveaus.  Alle gekoppelde niveaus zijn gedownload.</confirmLinkedDownloadMessage></loadLevelMenu>
+  <inGame>
+    <saveRequiredBeforeLink>Dit niveau heeft wijzigingen die niet zijn opgeslagen.  Nu opslaan en doorgaan?</saveRequiredBeforeLink>
+    <nextLevelNotFound>Er is een tegel 'Volgend niveau' uitgevoerd, maar het volgende niveau van deze wereld ontbreekt of klopt niet.  Pas de koppeling aan of download het niveau opnieuw.</nextLevelNotFound>
+    <previousLevelNotFound>Er is een tegel 'Vorig niveau' uitgevoerd, maar geen ander niveau is aan dit niveau gekoppeld (of de koppeling klopt niet).  Pas de koppeling aan of download het niveau opnieuw.</previousLevelNotFound>  
+  </inGame>
 
   <tools> <heightMapTool>Verhogen/verlagen</heightMapTool> <noiseTool>Ruw/vlak</noiseTool> <levelTool>Waterpas</levelTool> <addTool>Materiaal</addTool> <waterAdd>Water</waterAdd> <delObjTool>Dingen verwijderen</delObjTool> <tooManyLights>Sorry, je kunt geen licht meer toevoegen.  Je kunt maar 8 lichten per wereld hebben.</tooManyLights> 
-  <balloonText>&lt;y&gt; Programmeren &lt;a&gt; Oppakken</balloonText> 
+  <balloonText>&lt;y&gt; Programmeren
+&lt;a&gt; Oppakken</balloonText> 
   <balloonTextMouse>
-      &lt;rechtermuisknop&gt; Programmeren &lt;
-      rechtermuisknop&gt; Slepen
-    </balloonTextMouse></tools>
+      &lt;rightmouse&gt; Programmeren
+&lt;leftmouse&gt; Slepen
+    </balloonTextMouse>
+    <balloonTextTouch>&lt;rotate&gt; Draaien
+      &lt;pinch&gt; Grootte</balloonTextTouch></tools>
 
   <editWorldParams><changeHistoryTitle>Wijzigingsgeschiedenis</changeHistoryTitle> <viewHistory>Weergeven</viewHistory> <clearHistory>Alles verwijderen</clearHistory> <noHistory>Er is geen geschiedenis voor deze wereld.</noHistory>
 
-    <glassWallsCheckbox>Glazen muren</glassWallsCheckbox> <cameraMode>Cameramodus</cameraMode> <cameraModeFixedPosition>Vaste positie</cameraModeFixedPosition> <cameraModeFixedOffset>Vaste marge</cameraModeFixedOffset> <cameraModeFree>Los</cameraModeFree> <startingCameraCheckbox>Startende camera</startingCameraCheckbox> <setCamera>Camera instellen</setCamera> <cameraSpringStrength>Veringssterkte van camera</cameraSpringStrength> <showCompassCheckbox>Kompas weergeven</showCompassCheckbox> <showResourceMeterCheckbox>Bronnenmeter weergeven</showResourceMeterCheckbox> <enableResourceLimitingCheckbox>Bronbeperking inschakelen</enableResourceLimitingCheckbox> <waveHeight>Golfhoogte</waveHeight> <waterStrength>Waterkracht</waterStrength> <skyPictureList>Lucht</skyPictureList> <lightRigPictureList>Belichting</lightRigPictureList> <windMin>Min. windkracht</windMin> <windMax>Max. windkracht</windMax>
+    <glassWallsCheckbox>Glazen muren</glassWallsCheckbox> <cameraMode>Cameramodus</cameraMode> <cameraModeFixedPosition>Vaste positie</cameraModeFixedPosition> <cameraModeFixedOffset>Vaste afstand</cameraModeFixedOffset> <cameraModeFree>Vrij</cameraModeFree> <startingCameraCheckbox>Startcamera</startingCameraCheckbox> <setCamera>Camera instellen</setCamera> <cameraSpringStrength>Veringssterkte van camera</cameraSpringStrength> <showCompassCheckbox>Kompas weergeven</showCompassCheckbox> <showResourceMeterCheckbox>Ruimtemeter tonen</showResourceMeterCheckbox> <enableResourceLimitingCheckbox>Ruimtebeperking inschakelen</enableResourceLimitingCheckbox> <waveHeight>Golfhoogte</waveHeight> <waterStrength>Waterkracht</waterStrength> <skyPictureList>Lucht</skyPictureList> <lightRigPictureList>Belichting</lightRigPictureList> <windMin>Min. windkracht</windMin> <windMax>Max. windkracht</windMax>
 
     <preGame>Spel starten met:</preGame> <nothing>Niets</nothing> <countdown>Aftellen</countdown> <countdownWithDesc>Beschrijving en aftellen</countdownWithDesc> <levelTitle>Titel van wereld</levelTitle> <levelDesc>Beschrijving van wereld</levelDesc>
 
-    <debugPathFollow>Pad volgen debuggen</debugPathFollow> <debugDisplayCollisions>Weergave van botsingsgegevens debuggen</debugDisplayCollisions> <debugDisplayLinesOfPerception>Zicht- en geluidslijnen debuggen</debugDisplayLinesOfPerception> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume>
+    <debugPathFollow>Pad volgen debuggen</debugPathFollow> <debugDisplayCollisions>Weergave van botsingsgegevens debuggen</debugDisplayCollisions> <debugDisplayLinesOfPerception>Zicht- en geluidslijnen debuggen</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Huidige pagina debuggen</debugDisplayCurrentPage> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume>
 
-    <scoreVisibility>Scorezichtbaarheid: </scoreVisibility> <loud>Luid</loud> <quiet>Rustig</quiet> <off>Uit</off>
+    <scoreVisibility>Scorezichtbaarheid: </scoreVisibility>
+    <scorePersistence>Score bewaren:</scorePersistence>
+    <loudLabel>Luid met naam</loudLabel> <loud>Luid</loud>
+    <quietLabel>Rustig met naam</quietLabel> <quiet>Rustig</quiet>
+    <on>Aan</on> <off>Uit</off>
+    <guiButtonVisibility>Schermknoppen:</guiButtonVisibility>
+    <labeledButton>Met naam</labeledButton>
+    <solidButton>Zonder naam</solidButton>
+    <showVirtualController>Virtuele controller tonen</showVirtualController>
+    <nextLevel>Volgend niveau</nextLevel>
+    <noLevelSelected>Geen niveau gekozen</noLevelSelected>
+    <clearNextLevel>Wissen</clearNextLevel>
 
   </editWorldParams>
 
@@ -73,7 +160,15 @@
 
   <lightRigNames><day>Dag</day> <night>Nacht</night> <space>Ruimte</space> <dream>Droom</dream> <venus>Venus</venus> <mars>Mars</mars> <dark>Donker</dark> <realdark>Heel erg donker</realdark></lightRigNames>
 
-  <editObjectParams><help>Help</help> <lightrange>Lichtbereik</lightrange> <immobile>Onverplaatsbaar</immobile> <invulnerable>Onverwoestbaar</invulnerable> <creatable>Maakbaar</creatable> <maxCreated>Max. aantal gemaakt</maxCreated> <mute>Gedempt</mute> <stayAboveWater>Boven water blijven</stayAboveWater> <hearing>Gehoor</hearing> <nearByDistance>Dicht in de buurt</nearByDistance> <farAwayDistance>Ver weg</farAwayDistance> <showSensors>Sensoren weergeven</showSensors> <showHitPoints>Trefferpunten weergeven</showHitPoints> <maxHitPoints>Max. aantal trefferpunten</maxHitPoints> <kickStrength>Schotsterkte</kickStrength> <kickRate>Schotfrequentie</kickRate> <reScale>Schaalgrootte</reScale> <movementSpeedMultiplier>Vermenigvuldiging van voorwaartse snelheid</movementSpeedMultiplier> <turningSpeedMultiplier>Vermenigvuldiging van draaisnelheid</turningSpeedMultiplier> <linearAccelerationMultiplier>Vermenigvuldiging van voorwaartse versnelling</linearAccelerationMultiplier> <turningAccelerationMultiplier>Vermenigvuldiging van draaiversnelling</turningAccelerationMultiplier> <verticalSpeedMultiplier>Vermenigvuldiging van verticale snelheid</verticalSpeedMultiplier> <bounciness>Botskracht</bounciness> <friction>Wrijving</friction>
+  <editObjectParams><help>Help</help>
+    <back>Terug</back>
+    <pushRange>Duwbereik</pushRange>
+    <pushStrength>Duwkracht</pushStrength>
+    <renameTitle>Dit karakter een naam geven</renameTitle>
+    <rename>Naam wijzigen</rename> <lightrange>Lichtbereik</lightrange> <immobile>Onverplaatsbaar</immobile> <invulnerable>Onverwoestbaar</invulnerable> <creatable>Maakbaar</creatable> <maxCreated>Max. aantal gemaakt</maxCreated> <mute>Gedempt</mute> <stayAboveWater>Boven water blijven</stayAboveWater> <hearing>Gehoor</hearing> <nearByDistance>Bereik dichtbij</nearByDistance> <farAwayDistance>Bereik ver weg</farAwayDistance> <showSensors>Sensoren weergeven</showSensors> <showHitPoints>Energiepunten tonen</showHitPoints> <maxHitPoints>Max. energiepunten</maxHitPoints>
+    <camouflaged>Camouflage</camouflaged> <kickStrength>Schotsterkte</kickStrength> <kickRate>Schotfrequentie</kickRate> <reScale>Schaalgrootte</reScale>
+    <holdDistance>Houdafstand</holdDistance> <movementSpeedMultiplier>Vermenigvuldiging van voorwaartse snelheid</movementSpeedMultiplier> <turningSpeedMultiplier>Vermenigvuldiging van draaisnelheid</turningSpeedMultiplier> <linearAccelerationMultiplier>Vermenigvuldiging van voorwaartse versnelling</linearAccelerationMultiplier> <turningAccelerationMultiplier>Vermenigvuldiging van draaiversnelling</turningAccelerationMultiplier> <verticalSpeedMultiplier>Vermenigvuldiging van verticale snelheid</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Vermenigvuldiging van verticale versnelling</verticalAccelerationMultiplier> <bounciness>Botskracht</bounciness> <friction>Wrijving</friction>
 
     <blipDamage>Blipschade</blipDamage> <blipReloadTime>Tijd om blips opnieuw te laden</blipReloadTime> <blipSpeed>Blipsnelheid</blipSpeed> <blipRange>Blipbereik</blipRange> <blipsInAir>Blips tegelijkertijd</blipsInAir>
 
@@ -82,44 +177,488 @@
     <shieldEffects>Schildeffecten</shieldEffects> <invisible>Onzichtbaar</invisible> <ignored>Spook</ignored>
 
     <glowAmt>Gloeisterkte</glowAmt> <glowLights>Gloeilichtsterkte</glowLights> <glowEmission>Zelfbelichting door gloeien</glowEmission> <displayLOS>Lijnen naar grenzen debuggen</displayLOS> <displayLOP>Zicht- en geluidslijnen debuggen</displayLOP>
+    <displayCurrentPage>Huidige pagina tonen.</displayCurrentPage>
 
   </editObjectParams>
 
-  <optionsParams><showToolTips>Knopinfo weergeven</showToolTips> <showHints>Hints weergeven</showHints> <restoreDisabledHints>Uitgeschakelde hints herstellen</restoreDisabledHints> <modalToolMenu>Gamepad-gereedschapsmenu modaal maken</modalToolMenu> <helpLevel>Dekkingsniveau van Help</helpLevel> <lowHelp>Geen</lowHelp> <midHelp>Een beetje</midHelp> <highHelp>Volledig</highHelp> <invertYAxis>Stickbeweging omdraaien voor bot omhoog/omlaag:</invertYAxis> <invertXAxis>Stickbeweging omdraaien voor draaien van bot:</invertXAxis> <invertCamY>Stickbeweging omdraaien voor camerahoogte:</invertCamY> <invertCamX>Stickbeweging omdraaien voor draaien van camera:</invertCamX> <terrainSpeed>Snelheid van terreinbewerking</terrainSpeed> <uiVolume>Volume van gebruikersinterface</uiVolume> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume> <viewCodeOfConduct>Gedragscode</viewCodeOfConduct> <viewPrivacyStatement>Privacyverklaring</viewPrivacyStatement> <viewEULA>Eindgebruikers-licentieovereenkomst</viewEULA> <viewButtonLabel>Weergeven</viewButtonLabel> <showTutorialDebug>Debuginformatie van handleiding weergeven</showTutorialDebug></optionsParams>
+  <optionsParams><showToolTips>Knopinfo weergeven</showToolTips> <showHints>Hints weergeven</showHints> <restoreDisabledHints>Uitgeschakelde hints herstellen</restoreDisabledHints>
+    <showFramerate>Framerate tonen</showFramerate> <modalToolMenu>Gamepad-gereedschapsmenu modaal maken</modalToolMenu>
+    <buttonIcons>Knoppen van gamepad</buttonIcons>
+    <buttonIconsAuto>Zoals controller</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation> <helpLevel>Dekkingsniveau van Help</helpLevel> <lowHelp>Geen</lowHelp> <midHelp>Een beetje</midHelp> <highHelp>Volledig</highHelp>
+    <language>Taal</language> <invertYAxis>Stickbeweging omdraaien voor bot omhoog/omlaag:</invertYAxis> <invertXAxis>Stickbeweging omdraaien voor draaien van bot:</invertXAxis> <invertCamY>Stickbeweging omdraaien voor camerahoogte:</invertCamY> <invertCamX>Stickbeweging omdraaien voor draaien van camera:</invertCamX> <terrainSpeed>Snelheid van terreinbewerking</terrainSpeed> <uiVolume>Volume van gebruikersinterface</uiVolume> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume> <viewCodeOfConduct>Gedragscode</viewCodeOfConduct> <viewPrivacyStatement>Privacyverklaring</viewPrivacyStatement> <viewEULA>Eindgebruikers-licentieovereenkomst</viewEULA> <viewButtonLabel>Weergeven</viewButtonLabel> <showTutorialDebug>Debuginformatie van handleiding weergeven</showTutorialDebug>
+    <changeLanguageMessage>Om de taal te wijzigen moet Kodu sluiten en opnieuw starten.  Wil je Kodu sluiten?</changeLanguageMessage>
+    <noContinue>Nee, doorgaan</noContinue>
+    <yesQuitKodu>Ja, Kodu sluiten</yesQuitKodu></optionsParams>
 
-  <gameOver><edit>Deze wereld bewerken</edit> <browse>Thuismenu</browse> <restart>Wereld opnieuw starten</restart> <team>Team</team></gameOver>
+  <gameOver><edit>Deze wereld bewerken</edit> <browse>Startmenu</browse> <restart>Wereld opnieuw starten</restart> <team>Team</team></gameOver>
 
-  <textDialog> <saveChangesPrompt>Wijzigingen opslaan?</saveChangesPrompt> <deletePrompt>Deze wereld verwijderen?</deletePrompt> <levelExported>Niveau geëxporteerd naar: </levelExported> <logonPrompt>Geef je gebruikersnaam op.  Deze naam wordt gebruikt als de 'Maker'-naam voor de niveaus die je bouwt.</logonPrompt> <save>Opslaan</save> <back>Terug</back> <ok>OK</ok> <continue>Doorgaan</continue> <accept>Accepteren</accept> <cancel>Annuleren</cancel> <discard>Negeren</discard> <delete>Verwijderen</delete> <signOut>Afmelden</signOut> <yes>Ja</yes> <no>Nee</no></textDialog>
+  <textDialog> <saveChangesPrompt>Wijzigingen opslaan?</saveChangesPrompt> <deletePrompt>Deze wereld verwijderen?</deletePrompt>
+    <deleteLinkedPrompt>Deze wereld is gekoppeld aan andere niveaus.  Als je hem verwijdert, gaan die koppelingen kapot.  Doorgaan?</deleteLinkedPrompt>
+    <linkedLevelExport>Deze wereld is gekoppeld aan andere niveaus.  Alle gekoppelde niveaus worden geëxporteerd.</linkedLevelExport> <levelExported>Niveau geëxporteerd naar: </levelExported> <logonPrompt>Geef je gebruikersnaam op.  Deze naam wordt gebruikt als de 'Maker'-naam voor de niveaus die je bouwt.</logonPrompt> <save>Opslaan</save> <back>Terug</back> <ok>OK</ok> <continue>Doorgaan</continue> <accept>Accepteren</accept> <cancel>Annuleren</cancel> <discard>Niet bewaren</discard> <delete>Verwijderen</delete> <signOut>Afmelden</signOut> <yes>Ja</yes> <no>Nee</no></textDialog>
 
-  <buttonAliasStrings><aButton><alias>a</alias> <alias>abutton</alias> <alias>a-knop</alias> <alias>buttona</alias> <alias>knop a</alias></aButton> <bButton><alias>b</alias> <alias>bbutton</alias> <alias>b-knop</alias> <alias>buttonb</alias> <alias>knop b</alias></bButton> <xButton><alias>x</alias> <alias>xbutton</alias> <alias>x-knop</alias> <alias>buttonx</alias> <alias>knop x</alias></xButton> <yButton><alias>y</alias> <alias>ybutton</alias> <alias>y-knop</alias> <alias>buttony</alias> <alias>knop y</alias></yButton> <leftStick><alias>ls</alias> <alias>l-stick</alias> <alias>lstick</alias> <alias>linkerstick</alias> <alias>leftstick</alias></leftStick> <rightStick><alias>rs</alias> <alias>r-stick</alias> <alias>rstick</alias> <alias>rechterstick</alias> <alias>rightstick</alias></rightStick> <leftShoulder><alias>lb</alias> <alias>l-schouder</alias> <alias>lshoulder</alias> <alias>linkerschouder</alias> <alias>leftshoulder</alias> <alias>l-bumper</alias> <alias>lbumper</alias> <alias>linkerbumper</alias> <alias>leftbumper</alias></leftShoulder> <rightShoulder><alias>rb</alias> <alias>r-schouder</alias> <alias>rshoulder</alias> <alias>rechterschouder</alias> <alias>rightshoulder</alias> <alias>r-bumper</alias> <alias>rbumper</alias> <alias>rechterbumper</alias> <alias>rightbumper</alias></rightShoulder> <leftTrigger><alias>lt</alias> <alias>l-trekker</alias> <alias>ltrigger</alias> <alias>linkertrekker</alias> <alias>lefttrigger</alias></leftTrigger> <rightTrigger><alias>rt</alias> <alias>r-trekker</alias> <alias>rtrigger</alias> <alias>rechtertrekker</alias> <alias>righttrigger</alias></rightTrigger> <dpadUpDown><alias>dpadupdown</alias> <alias>dpad omhoog/omlaag</alias> <alias>dpadvertical</alias> <alias>dpad verticaal</alias></dpadUpDown> <dpadUp><alias>dpadup</alias> <alias>dpad omhoog</alias></dpadUp> <dpadDown><alias>dpaddown</alias> <alias>dpad omlaag</alias></dpadDown> <dpadRightLeft><alias>dpadrightleft</alias> <alias>dpad rechts/links</alias> <alias>dpadhorizontal</alias> <alias>dpad horizontaal</alias></dpadRightLeft> <dpadRight><alias>dpadright</alias> <alias>dpad rechts</alias></dpadRight> <dpadLeft><alias>dpadleft</alias> <alias>dpad links</alias></dpadLeft> <start><alias>start</alias> <alias>startknop</alias></start> <back><alias>terug</alias> <alias>terug-knop</alias></back> <gamepad><alias>gamepad</alias></gamepad>
+  <buttonAliasStrings><aButton>
+      <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
+      <alias>a-knop</alias>
+      <alias>knop a</alias></aButton> <bButton>
+      <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
+      <alias>b-knop</alias>
+      <alias>knop b</alias></bButton> <xButton>
+      <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
+      <alias>x-knop</alias>
+      <alias>knop x</alias></xButton> <yButton>
+      <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
+      <alias>y-knop</alias>
+      <alias>knop y</alias></yButton> <leftStick>
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
+      <alias>l-stick</alias>
+      <alias>linkerstick</alias>
+      <alias>linker stick</alias></leftStick> <rightStick>
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
+      <alias>r-stick</alias>
+      <alias>rechterstick</alias></rightStick> <leftShoulder>
+      <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
+      <alias>l-schouder</alias>
+      <alias>linkerschouder</alias>
+      <alias>l-bumper</alias>
+      <alias>linkerbumper</alias></leftShoulder> <rightShoulder>
+      <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
+      <alias>r-schouder</alias>
+      <alias>rechterschouder</alias>
+      <alias>r-bumper</alias>
+      <alias>rechterbumper</alias></rightShoulder> <leftTrigger>
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
+      <alias>l-trekker</alias>
+      <alias>linkertrekker</alias></leftTrigger> <rightTrigger>
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
+      <alias>r-trekker</alias>
+      <alias>rechtertrekker</alias></rightTrigger> <dpadUpDown>
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
+      <alias>dpad omhoog/omlaag</alias>
+      <alias>dpad verticaal</alias></dpadUpDown> <dpadUp>
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
+      <alias>dpad omhoog</alias></dpadUp> <dpadDown>
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
+      <alias>dpad omlaag</alias></dpadDown> <dpadRightLeft>
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
+      <alias>dpad rechts/links</alias>
+      <alias>dpad horizontaal</alias></dpadRightLeft> <dpadRight>
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
+      <alias>dpad rechts</alias></dpadRight> <dpadLeft>
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
+      <alias>dpad links</alias></dpadLeft> <start>
+      <alias>start</alias>
+      <alias>start button</alias>
+      <alias>startknop</alias></start> <back>
+      <alias>back</alias>
+      <alias>back button</alias>
+      <alias>terug</alias>
+      <alias>terug-knop</alias>
+      <alias>terugknop</alias></back> <gamepad><alias>gamepad</alias></gamepad>
 
-    <!-- GLYPH SUBSTITUTIONS --> <apple><alias>appel</alias> <alias>fruit</alias></apple> <ball><alias>bal</alias> <alias>voetbal</alias></ball> <balloon><alias>ballon</alias></balloon> <blimp><alias>zeppelin</alias> <alias>windzeppelin</alias></blimp> <boat><alias>boot</alias> <alias>schip</alias> <alias>floatbot</alias></boat> <boku><alias>kodu</alias></boku> <bullet><alias>kogel</alias></bullet> <castle><alias>kasteel</alias></castle> <cloud><alias>wolk</alias></cloud> <coin><alias>munt</alias></coin> <cursor><alias>cursor</alias></cursor> <drum><alias>drum</alias></drum> <factory><alias>fabriek</alias></factory> <fastbot><alias>fastbot</alias> <alias>motor</alias></fastbot> <flyfish><alias>vliegende vis</alias></flyfish> <heart><alias>hart</alias></heart> <hut><alias>hut</alias></hut> <jet><alias>jet</alias></jet> <light><alias>licht</alias></light> <mine><alias>mijn</alias></mine> <missile><alias>ammo</alias></missile> <pad><alias>pad</alias> <alias>pushpad</alias></pad> <puck><alias>puck</alias></puck> <rock><alias>rots</alias></rock> <satellite><alias>satelliet</alias> <alias>spoetnik</alias></satellite> <saucer><alias>schotel</alias></saucer> <star><alias>ster</alias></star> <stick><alias>stick</alias> <alias>stickboy</alias></stick> <sub><alias>onderzeeër</alias> <alias>subbot</alias></sub> <swimfish><alias>vis</alias> <alias>zwemvis</alias></swimfish> <terracannon><alias>kanon</alias> <alias>terrakanon</alias></terracannon> <tree><alias>boom</alias></tree> <turtle><alias>schildpad</alias></turtle> <wisp><alias>zoeklicht</alias></wisp>
+    <!-- GLYPH SUBSTITUTIONS --> <apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
+      <alias>appel</alias></apple> <ball>
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
+      <alias>bal</alias>
+      <alias>voetbal</alias></ball> <balloon>
+      <alias>balloon</alias>
+      <alias>ballon</alias></balloon> <blimp>
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
+      <alias>zeppelin</alias>
+      <alias>windzeppelin</alias></blimp> <boat>
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
+      <alias>boot</alias>
+      <alias>schip</alias></boat> <boku><alias>kodu</alias></boku> <bullet>
+      <alias>bullet</alias>
+      <alias>kogel</alias>
+      <alias>munitie</alias></bullet> <castle>
+      <alias>castle</alias>
+      <alias>kasteel</alias></castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>schelp</alias>
+    </clam> <cloud>
+      <alias>cloud</alias>
+      <alias>wolk</alias></cloud> <coin>
+      <alias>coin</alias>
+      <alias>munt</alias></coin> <cursor><alias>cursor</alias></cursor> <drum>
+      <alias>drum</alias>
+      <alias>trommel</alias></drum> <factory>
+      <alias>factory</alias>
+      <alias>fabriek</alias></factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>ventilator</alias>
+    </fan> <fastbot>
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
+      <alias>motor</alias></fastbot> <flyfish>
+      <alias>flyfish</alias>
+      <alias>vliegende vis</alias></flyfish> <heart>
+      <alias>heart</alias>
+      <alias>hart</alias></heart> <hut><alias>hut</alias></hut>
+    <iceBerg>
+      
+      <alias>iceBerg</alias>
+      <alias>ijsberg</alias>
+    </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>inkt</alias>
+      <alias>inktwolk</alias>
+    </inkjet> <jet><alias>jet</alias></jet> <light>
+      <alias>light</alias>
+      <alias>licht</alias></light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>lelieblad</alias>
+    </lilypad> <mine>
+      <alias>mine</alias>
+      <alias>mijn</alias></mine> <missile>
+      <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>munitie</alias>
+      <alias>raket</alias></missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+    </octopus> <pad><alias>pad</alias> <alias>pushpad</alias></pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>buis</alias>
+    </pipe> <puck><alias>puck</alias></puck> <rock>
+      <alias>rock</alias>
+      <alias>rots</alias></rock>
+    <rockLowValue>
+      
+      <alias>rockLowValue</alias>
+      <alias>stollingsrots</alias>
+    </rockLowValue>
+    <rockHighValue>
+      
+      <alias>rockHighValue</alias>
+      <alias>sedimentrots</alias>
+    </rockHighValue>
+    <rockLowValueUnknown>
+      
+      <alias>rockLowValueUnknown</alias>
+      <alias>onbekendestollingsrots</alias>
+    </rockLowValueUnknown>
+    <rockHighValueUnknown>
+      
+      <alias>rockHighValueUnknown</alias>
+      <alias>onbekendesedimentrots</alias>
+    </rockHighValueUnknown>
+    <rockUnknown>
+      
+      <alias>rockUnknown</alias>
+      <alias>onbekenderots</alias>
+    </rockUnknown> <satellite>
+      <alias>satellite</alias>
+      <alias>sputnik</alias>
+      <alias>satelliet</alias>
+      <alias>spoetnik</alias></satellite> <saucer>
+      <alias>saucer</alias>
+      <alias>schotel</alias></saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>zeegras</alias>
+    </seagrass> <star>
+      <alias>star</alias>
+      <alias>ster</alias></star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>zeester</alias>
+    </starfish> <stick>
+      <alias>stick</alias>
+      <alias>stickboy</alias>
+      <alias>stok</alias></stick> <sub>
+      <alias>sub</alias>
+      <alias>subbot</alias>
+      <alias>onderzeeër</alias></sub> <swimfish>
+      <alias>fish</alias>
+      <alias>swimfish</alias>
+      <alias>vis</alias>
+      <alias>zwemvis</alias></swimfish> <terracannon>
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
+      <alias>kanon</alias>
+      <alias>terrakanon</alias></terracannon> <tree>
+      <alias>tree</alias>
+      <alias>boom</alias></tree> <turtle>
+      <alias>turtle</alias>
+      <alias>schildpad</alias></turtle>
+    <rover>
+      
+      <alias>rover</alias>
+    </rover> <wisp>
+      <alias>wisp</alias>
+      <alias>zoeklicht</alias>
+      <alias>dwaallicht</alias></wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
-    <!-- Tools --> <play><alias>play</alias></play> <homeMenu><alias>thuismenu</alias></homeMenu> <cameraMove><alias>camerabeweging</alias></cameraMove> <objectEdit><alias>objecctbewerken</alias></objectEdit> <objectSettings><alias>objectinstellingen</alias></objectSettings> <paths><alias>paden</alias></paths> <terrainPaint><alias>terreinschilderen</alias></terrainPaint> <terrainUpDown><alias>terreinomhoogomlaag</alias></terrainUpDown> <terrainSmoothLevel><alias>terreinvlakwaterpas</alias></terrainSmoothLevel> <terrainSpikeyHilly><alias>terreinspitsheuvelachtig</alias></terrainSpikeyHilly> <deleteObjects><alias>objectenverwijderen</alias></deleteObjects> <water><alias>water</alias></water> <worldSettings><alias>wereldinstellingen</alias></worldSettings> <waterType><alias>watertype</alias></waterType> <materialType><alias>materiaaltype</alias></materialType> <brushType><alias>penseeltype</alias></brushType>
+    <!-- Tools --> <play><alias>play</alias></play> <homeMenu>
+      <alias>homeMenu</alias>
+      <alias>thuismenu</alias></homeMenu> <cameraMove>
+      <alias>cameraMove</alias>
+      <alias>camerabeweging</alias></cameraMove> <objectEdit>
+      <alias>objectEdit</alias>
+      <alias>objectbewerken</alias></objectEdit> <objectSettings>
+      <alias>objectSettings</alias>
+      <alias>objectinstellingen</alias></objectSettings> <paths>
+      <alias>paths</alias>
+      <alias>paden</alias></paths> <terrainPaint>
+      <alias>terrainPaint</alias>
+      <alias>terreinschilderen</alias></terrainPaint> <terrainUpDown>
+      <alias>terrainUpDown</alias>
+      <alias>terreinomhoogomlaag</alias></terrainUpDown> <terrainSmoothLevel>
+      <alias>terrainSmoothLevel</alias>
+      <alias>terreinvlakwaterpas</alias></terrainSmoothLevel> <terrainSpikeyHilly>
+      <alias>terrainSpikeyHilly</alias>
+      <alias>terreinspitsheuvelachtig</alias></terrainSpikeyHilly> <deleteObjects>
+      <alias>deleteObjects</alias>
+      <alias>objectenverwijderen</alias></deleteObjects> <water><alias>water</alias></water> <worldSettings>
+      <alias>worldSettings</alias>
+      <alias>wereldinstellingen</alias></worldSettings> <waterType>
+      <alias>waterType</alias>
+      <alias>watertype</alias></waterType> <materialType>
+      <alias>materialType</alias>
+      <alias>materiaaltype</alias></materialType> <brushType>
+      <alias>brushType</alias>
+      <alias>penseeltype</alias></brushType>
 
-    <heartIcon><alias>hartpictogram</alias></heartIcon> <brokenHeartIcon><alias>gebrokenhardpictogram</alias></brokenHeartIcon> <reportAbuseIcon><alias>aanstootgevendpictogram</alias></reportAbuseIcon> <reportAbuseGreyIcon><alias>aanstootgevendgrijspictogram</alias></reportAbuseGreyIcon>
+    <heartIcon>
+      <alias>heartIcon</alias>
+      <alias>hartpictogram</alias></heartIcon> <brokenHeartIcon>
+      <alias>brokenHeartIcon</alias>
+      <alias>gebrokenhartpictogram</alias></brokenHeartIcon> <reportAbuseIcon>
+      <alias>reportAbuseIcon</alias>
+      <alias>aanstootgevendpictogram</alias></reportAbuseIcon> <reportAbuseGreyIcon>
+      <alias>reportAbuseGreyIcon</alias>
+      <alias>aanstootgevendgrijspictogram</alias></reportAbuseGreyIcon>
 
-    <scoreblack><alias>score zwart</alias> <alias>scorezwart</alias></scoreblack> <scorewhite><alias>score wit</alias> <alias>scorewit</alias></scorewhite> <scoregrey><alias>score grijs</alias> <alias>scoregrijs</alias> <alias>score grijs</alias> <alias>scoregrijs</alias></scoregrey> <scorered><alias>score rood</alias> <alias>scorerood</alias></scorered> <scoregreen><alias>score groen</alias> <alias>scoregroen</alias></scoregreen> <scoreblue><alias>score blauw</alias> <alias>scoreblauw</alias></scoreblue> <scoreorange><alias>score oranje</alias> <alias>scoreoranje</alias></scoreorange> <scorepurple><alias>score paars</alias> <alias>scorepaars</alias></scorepurple> <scoreyellow><alias>score geel</alias> <alias>scoregeel</alias></scoreyellow> <scorebrown><alias>score bruin</alias> <alias>scorebruin</alias></scorebrown> <scorepink><alias>score roze</alias> <alias>scoreroze</alias></scorepink>
+    <scoreblack>
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
+      <alias>score zwart</alias>
+      <alias>scorezwart</alias></scoreblack> <scorewhite>
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
+      <alias>score wit</alias>
+      <alias>scorewit</alias></scorewhite> <scoregrey>
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
+      <alias>score grijs</alias>
+      <alias>scoregrijs</alias></scoregrey> <scorered>
+      <alias>score red</alias>
+      <alias>scorered</alias>
+      <alias>score rood</alias>
+      <alias>scorerood</alias></scorered> <scoregreen>
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
+      <alias>score groen</alias>
+      <alias>scoregroen</alias></scoregreen> <scoreblue>
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
+      <alias>score blauw</alias>
+      <alias>scoreblauw</alias></scoreblue> <scoreorange>
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
+      <alias>score oranje</alias>
+      <alias>scoreoranje</alias></scoreorange> <scorepurple>
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
+      <alias>score paars</alias>
+      <alias>scorepaars</alias></scorepurple> <scoreyellow>
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
+      <alias>score geel</alias>
+      <alias>scoregeel</alias></scoreyellow> <scorebrown>
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
+      <alias>score bruin</alias>
+      <alias>scorebruin</alias></scorebrown> <scorepink>
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
+      <alias>score roze</alias>
+      <alias>scoreroze</alias></scorepink>
 
-    <arrowleft><alias>pijl-links</alias> <alias>links</alias></arrowleft> <arrowright><alias>pijl-rechts</alias> <alias>rechts</alias></arrowright> <arrowup><alias>pijl-omhoog</alias> <alias>omhoog</alias></arrowup> <arrowdown><alias>pijl-omlaag</alias> <alias>omlaag</alias></arrowdown>
+    <arrowleft>
+      <alias>leftarrow</alias>
+      <alias>left</alias>
+      <alias>pijl-links</alias>
+      <alias>links</alias></arrowleft> <arrowright>
+      <alias>rightarrow</alias>
+      <alias>right</alias>
+      <alias>pijl-rechts</alias>
+      <alias>rechts</alias></arrowright> <arrowup>
+      <alias>uparrow</alias>
+      <alias>up</alias>
+      <alias>pijl-omhoog</alias>
+      <alias>omhoog</alias></arrowup> <arrowdown>
+      <alias>downarrow</alias>
+      <alias>down</alias>
+      <alias>pijl-omlaag</alias>
+      <alias>omlaag</alias></arrowdown>
 
-    <keyboard><alias>toetsenbord</alias></keyboard> <mouse><alias>muis</alias></mouse> <leftmouse><alias>linkermuisknop</alias></leftmouse> <middlemouse><alias>middelste muisknop</alias></middlemouse> <rightmouse><alias>rechtermuisknop</alias></rightmouse>
+    <keyboard>
+      <alias>keyboard</alias>
+      <alias>toetsenbord</alias></keyboard> <mouse>
+      <alias>mouse</alias>
+      <alias>muis</alias></mouse> <leftmouse>
+      <alias>leftmouse</alias>
+      <alias>linkermuisknop</alias></leftmouse> <middlemouse>
+      <alias>middlemouse</alias>
+      <alias>middelste muisknop</alias></middlemouse> <rightmouse>
+      <alias>rightmouse</alias>
+      <alias>rechtermuisknop</alias></rightmouse>
+    <drag>
+      
+      <alias>drag</alias>
+      <alias>slepen</alias>
+    </drag>
+    <doubleDrag>
+      
+      <alias>doubleDrag</alias>
+      <alias>dubbelslepen</alias>
+    </doubleDrag>
+    <rotate>
+      
+      <alias>rotate</alias>
+      <alias>draaien</alias>
+    </rotate>
+    <pinch>
+      
+      <alias>pinch</alias>
+      <alias>knijpen</alias>
+    </pinch>
+    <tap>
+      
+      <alias>tap</alias>
+      <alias>tik</alias>
+    </tap>
+    <doubleTap>
+      
+      <alias>doubleTap</alias>
+      <alias>dubbeltik</alias>
+    </doubleTap>
+    <touchHold>
+      
+      <alias>touchHold</alias>
+      <alias>vasthouden</alias>
+    </touchHold>
+    <brushBigger>
+      
+      <alias>brushBigger</alias>
+      <alias>penseelgroter</alias>
+    </brushBigger>
+    <brushSmaller>
+      
+      <alias>brushSmaller</alias>
+      <alias>penseelkleiner</alias>
+    </brushSmaller>
 
-    <undo><alias>ongedaan maken</alias></undo> <redo><alias>opnieuw</alias></redo></buttonAliasStrings>
+    <undo>
+      <alias>undo</alias>
+      <alias>ongedaan maken</alias></undo> <redo>
+      <alias>redo</alias>
+      <alias>opnieuw</alias></redo></buttonAliasStrings>
 
   <helpCard><back>Terug</back> <examples>Voorbeelden</examples> <insert>Voorbeeld invoegen</insert> <noDescription><![CDATA[Druk op <a> om een tegel toe te voegen.]]></noDescription> <noLabel>Leeg</noLabel> <create>Maak een voorbeeldkarakter</create> <choose>Kiezen</choose></helpCard>
 
   <toolTips> <examples>Voorbeelden</examples> <change>Wijzigen</change> <add>Toevoegen</add> <group>groep</group> <groupDesc><![CDATA[Druk op <a> voor meer...]]></groupDesc>
 
-    <pageHandleLabel>pagina-ingang</pageHandleLabel> <pageHandleDesc><![CDATA[Jouw programma kan twaalf pagina's hebben.  Gebruik de OVERSCHAKELEN-actie om pagina's te wijzigen.]]></pageHandleDesc> <rowHandleLabel>rij-ingang</rowHandleLabel> <rowHandleDesc><![CDATA[Gebruik <linkertrekker> om rijen te knippen en <rechtertrekker> om rijen te plakken.  De getallen geven de prioriteit van de regels aan.]]></rowHandleDesc></toolTips>
+    <pageHandleLabel>paginagreep</pageHandleLabel> <pageHandleDesc>Je programma kan tot twaalf pagina's hebben.  Gebruik de actie WISSEL om van pagina te wisselen.</pageHandleDesc> <rowHandleLabel>rijgreep</rowHandleLabel> <rowHandleDesc>Gebruik &lt;lt&gt; om rijen te knippen en &lt;rt&gt; om ze te plakken.  De nummers geven de volgorde van de regels aan.</rowHandleDesc></toolTips>
 
   <saveLevelDialog><change>Wijzigen</change> <save>Opslaan</save> <cancel>Annuleren</cancel> <name>Naam: </name> <description>Beschrijving: </description> <version>v</version> <tags>Labels:</tags> <noTags>Geen</noTags>
 
     <overwriteWarning>Waarschuwing: je gaat een bestaand bestand overschrijven.</overwriteWarning> <overwrite>Opslaan</overwrite> <back>Terug</back> <incrementVersion>Nieuwe versie maken en opslaan</incrementVersion>
+    <safetyWarning>Gebruik voor je veiligheid online geen eigen naam, e-mailadres of webadres in de naam of beschrijving van de wereld.</safetyWarning>
 
   </saveLevelDialog>
 
-  <gamePadInputDialog> <unPluggedMoron>Een controller is losgekoppeld. Druk op de knop A als je wilt doorgaan.</unPluggedMoron> <unPluggedAction> Doorgaan</unPluggedAction></gamePadInputDialog>
+  <gamePadInputDialog> <unPluggedMoron>Een controller is losgekoppeld. Druk op knop A als je wilt doorgaan.</unPluggedMoron> <unPluggedAction> Doorgaan</unPluggedAction></gamePadInputDialog>
 
   <newerVersionDialog><text>Een of meer van de geïmporteerde niveaus zijn met een nieuwere versie van Kodu gemaakt.  Je kunt deze niet zien totdat je een upgrade van Kodu uitvoert.</text> <action> Doorgaan</action></newerVersionDialog>
 
@@ -131,31 +670,49 @@
 
     <!--       The *Toast strings are the short version which is displayed in the toast pop-up.       The *Modal strings are the longer strings displayed in the modal help dialog.     -->
 
-    <resourceMeterToast>Te veel dingen!</resourceMeterToast> <resourceMeterModal>De thermometer aan de rechterkant van het scherm geeft aan dat je bijna alle bronnen van de wereld hebt verbruikt.  Hierdoor kan de beeldschermfrequentie zo laag worden dat de animatie blokkerig lijkt. Zowel het terrein als de karakters in de wereld gebruiken bronnen, dus als je minder terrein of karakters gebruikt, verbeteren de prestaties van het spel.</resourceMeterModal>
+    <resourceMeterToast>Te veel dingen!</resourceMeterToast> <resourceMeterModal>De thermometer rechts op het scherm laat zien dat je bijna alle ruimte van de wereld hebt gebruikt.  Daardoor kan het beeld gaan haperen.
+      Zowel het terrein als de karakters in de wereld gebruiken ruimte, dus met minder terrein of karakters werkt je spel beter.</resourceMeterModal>
 
-    <fullResourceToast>Maximum aantal bronnen bereikt.</fullResourceToast> <fullResourceModal>Het nare brommende geluid en de thermometer aan de rechterkant van het scherm geven aan dat je alle beschikbare bronnen van de wereld hebt verbruikt. Je kunt nu geen terrein of karakters meer aan het spel toevoegen. Zowel het terrein als de karakters in de wereld gebruiken bronnen, dus als je minder terrein of karakters gebruikt, verbeteren de prestaties van het spel.</fullResourceModal>
+    <fullResourceToast>De wereld is vol.</fullResourceToast> <fullResourceModal>Het nare brommende geluid en de thermometer rechts op het scherm laten zien dat je alle ruimte van de wereld hebt gebruikt.
+      Je kunt nu geen terrein of karakters meer aan je spel toevoegen.
+      Zowel het terrein als de karakters in de wereld gebruiken ruimte, dus met minder terrein of karakters werkt je spel beter.</fullResourceModal>
 
-    <noControllerToast>Om dit niveau te kunnen spelen heb je een controller nodig.</noControllerToast> <noControllerModal>Het lijkt erop dat je dit niveau alleen kunt spelen met een gamepad. We hebben geen gamepad in je systeem gevonden. Je kunt het spel wel spelen, maar je moet waarschijnlijk de programmering aanpassen om toetsenbordbesturing toe te staan.</noControllerModal>
+    <noControllerToast>Om dit niveau te kunnen spelen heb je een controller nodig.</noControllerToast> <noControllerModal>Voor dit niveau lijkt een gamepad nodig te zijn.
+      We vinden er geen op je computer.
+      Je kunt het spel toch spelen, maar je moet waarschijnlijk het programma aanpassen om met het toetsenbord te spelen.</noControllerModal>
 
-    <quietMainMenuToast>Probeer 'Wereld laden' te selecteren</quietMainMenuToast> <quietMainMenuModal>Welkom.  Als je een nieuwe gebruiker bent, kun je het beste beginnen door 'Wereld laden' te selecteren. Hiermee kun je een bestaand niveau laden en spelen.</quietMainMenuModal>
+    <quietMainMenuToast>Probeer 'Wereld laden' te selecteren</quietMainMenuToast> <quietMainMenuModal>Welkom.  Ben je nieuw, kies dan eerst 'Wereld laden'.
+      Daarmee kun je een niveau laden en spelen dat al klaar is.</quietMainMenuModal>
 
-    <waterTerrainToast>Water stroomt.</waterTerrainToast> <waterTerrainModal>Als je water aan de wereld toevoegt, stroomt het water uit over zoveel mogelijk terrein. Als je het water wilt beheersen, moet je de gereedschappen voor terreinbewerking gebruiken om het land te verhogen rond het gebied waar je water wilt hebben.
+    <waterTerrainToast>Water stroomt.</waterTerrainToast> <waterTerrainModal>Als je water aan de wereld toevoegt, stroomt het uit over zoveel mogelijk ruimte.
+      Wil je het water op zijn plek houden, maak dan met de terreingereedschappen het land hoger rond de plek waar je water wilt.
 
-      "Maak je gedachten leeg, wordt vormloos - net als water. Als je water in een beker schenkt, wordt het de beker. Als je water in een fles schenkt, wordt het de fles. Als je water in een theepot schenkt, wordt het de theepot. Water kan stromen of het kan crashen. Wees water, mijn vriend." Bruce Lee</waterTerrainModal>
+      "Maak je hoofd leeg, word vormeloos, zonder gestalte, net als water. Schenk je water in een kopje, dan wordt het het kopje. Schenk je water in een fles, dan wordt het de fles. Schenk je het in een theepot, dan wordt het de theepot. Water kan stromen of water kan beuken. Wees water, mijn vriend."
+      Bruce Lee</waterTerrainModal>
 
     <waterNoTerrainToast>Water moet over terrein stromen.</waterNoTerrainToast> <waterNoTerrainModal>Water kan alleen boven op terrein worden toegevoegd.  Voeg wat terrein toe of verplaats de cursor over bestaand terrein voordat je water toevoegt.</waterNoTerrainModal>
 
     <noTerrainToRaiseToast>Voeg eerst terrein toe met het terreinpenseel &lt;terrainpaint&gt;.</noTerrainToRaiseToast> <noTerrainToRaiseModal>Voordat je heuvels kunt verhogen, moet je eerst terrein toevoegen met het terreinpenseel &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>Je hebt geprogrammeerd om een gamepad te gebruiken zonder aan te geven welke knoppen of sticks moeten worden gebruikt.</gamepadNoFilterToast> <gamepadNoFilterModal>Als je jouw karakter programmeert om te reageren op een gamepad, moet je ook aangeven welke stick of knop hiervoor wordt getest. Bijvoorbeeld: When <![CDATA[<gamepad><leftstick>]]> Do Move When <![CDATA[<gamepad><abutton>]]> Do Shoot</gamepadNoFilterModal>
+    <gamepadNoFilterToast>Je gebruikt een gamepad in je programma zonder te kiezen welke knop of stick.</gamepadNoFilterToast> <gamepadNoFilterModal>Als je karakter op de gamepad moet reageren, moet je ook kiezen op welke stick of knop.
+      Bijvoorbeeld:
+      ALS &lt;gamepad&gt;&lt;leftstick&gt; DOE Bewegen
+      ALS &lt;gamepad&gt;&lt;abutton&gt; DOE Schieten</gamepadNoFilterModal>
 
-    <switchNoTargetToast>Je hebt een schakelaar geprogrammeerd zonder aan te geven naar welke pagina moet worden overgeschakeld.</switchNoTargetToast> <switchNoTargetModal>Als je de tegel Overschakelen &lt;actuator.switchtask&gt; gebruikt, moet je het systeem ook vertellen naar welke pagina moet worden overgeschakeld.
+    <switchNoTargetToast>Je hebt Wissel gebruikt zonder te zeggen naar welke pagina.</switchNoTargetToast> <switchNoTargetModal>Als je de tegel Wissel &lt;actuator.switchtask&gt; gebruikt, moet je ook zeggen naar welke pagina.
       
       Bijvoorbeeld: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
     
   </toast>
+  <warning>
+    <noncomplianttouch_title>Geschikt voor Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>Het gevonden aanraakscherm is niet geschikt voor Windows 8 en herkent misschien niet alle aanraakgebaren van Kodu goed.
+
+Gebruik een geschikt apparaat of bedien Kodu op een andere manier als je apparaat niet goed op gebaren reageert.</noncomplianttouch>
+  </warning>
 
   <genres><all>Alles</all> <action>Actie</action> <adventure>Avontuur</adventure> <puzzle>Puzzel</puzzle> <racing>Racespel</racing> <rpg>RPG</rpg> <shooter>Shooter</shooter> <sports>Sport</sports> <strategy>Strategie</strategy> <multiplayer>Multiplayer</multiplayer> <favorite>Favoriet</favorite> <keyboard>Toetsenbord/muis</keyboard> <controller>Xbox-controller</controller>
+    <touch>Aanraken</touch>
 
     <lessons>Lessen</lessons> <sampleWorlds>Voorbeeldwerelden</sampleWorlds> <starterWorlds>Starterwerelden</starterWorlds> <finishedWorlds>Voltooid</finishedWorlds>
 

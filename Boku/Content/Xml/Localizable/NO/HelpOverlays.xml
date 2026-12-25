@@ -4,15 +4,15 @@
   <overlay>
     <id>MiniHub</id>
     <a>Velg</a>
-    <back>Fortsette</back>
-    <bottom>Trykk &lt;start&gt; når som helst for å komme tilbake hit.</bottom>
+    <back>Fortsett</back>
+    <bottom>Trykk &lt;start&gt; når som helst for å komme hit.</bottom>
 
     <keyMouse>
       [Enter] Velg
     </keyMouse>
-    <keyMouseBottom>Trykk [home] når som helst for å komme tilbake hit.</keyMouseBottom>
+    <keyMouseBottom>Trykk [home] når som helst for å komme hit.</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Trykk [home] når som helst for å komme tilbake hit.</touchBottom>
+    <touchBottom>Trykk på [home] når som helst for å komme hit.</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Trykk <![CDATA[<back>]]> for å gå tilbake til forrige meny.</bottom>
+    <bottom mid="false">Trykk &lt;back&gt; for å gå til forrige meny.</bottom>
 
-    <keyMouseBottom>Trykk [Esc] for å gå tilbake til forrige meny.</keyMouseBottom>
-    <touchBottom>Trykk her for å gå tilbake til forrige meny.</touchBottom>
+    <keyMouseBottom>Trykk [Esc] for å gå til forrige meny.</keyMouseBottom>
+    <touchBottom>Trykk her for å gå til forrige meny.</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,25 +57,25 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Trykk <![CDATA[<back>]]> for å gå tilbake til forrige meny.</bottom>
+    <bottom mid="false">Trykk &lt;back&gt; for å gå til forrige meny.</bottom>
 
-    <keyMouseBottom>Trykk [Esc] for å gå tilbake til forrige meny.</keyMouseBottom>
-    <touchBottom>Trykk her for å gå tilbake til forrige meny.</touchBottom>
+    <keyMouseBottom>Trykk [Esc] for å gå til forrige meny.</keyMouseBottom>
+    <touchBottom>Trykk her for å gå til forrige meny.</touchBottom>
   </overlay>  
 
   <overlay>
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Grunnleggende musredigering</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Hjem meny</keyMouseBottom>
+    <keyMouseBottom>Hjem-meny</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Hjem meny</touchBottom>
+    <touchBottom>Hjem-meny</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
@@ -90,18 +90,19 @@
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Dra terreng
-      &lt;rightmouse&gt; Beveg kamera
-      &lt;middlemouse&gt; rullehjul zoom
+      &lt;leftmouse&gt; Dra terrenget
+      &lt;rightmouse&gt; Drei kamera
+      &lt;middlemouse&gt; Rullehjul: zoom
       [Tab] Finn neste karakter
+      [F4] Sentrer kamera
 
     </keyMouse>
     <keyMouseBottom>Flytt kamera</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Dra terreng
-      &lt;drag&gt; Bevege kamera til sidene
-      &lt;rotate&gt; Bevege kamera opp og ned
+      &lt;doubleDrag&gt; Dra terrenget
+      &lt;drag&gt; Vipp kamera
+      &lt;rotate&gt; Drei kamera
       &lt;pinch&gt; Zoom
     </touch>
     <touchBottom>Flytt kamera</touchBottom>
@@ -148,233 +149,235 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Legg til/velg objekt
-      &lt;rightmouse&gt; Alternativer
+      &lt;rightmouse&gt; Valg
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
       [Tab] Finn neste karakter
+      [F3] Fest til rutenett av/på
+      [F4] Sentrer kamera
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Objekt verktøy: Legg til eller rediger karakterer og objekter</keyMouseBottom>
+    <keyMouseBottom>Objektverktøy: Legg til eller endre karakterer og objekter</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Legg til objekt      
       &lt;tap&gt; Velg objekt
       &lt;drag&gt; Dra objekt
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Objekt verktøy: Legg til eller rediger karakterer og objekter</touchBottom>
+    <touchBottom>Objektverktøy: Legg til eller endre karakterer og objekter</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Dra objekt
-      &lt;rightmouse&gt; Alternativer
-      [leftarrow][rightarrow] Endre farge
+      &lt;rightmouse&gt; Valg
+      [leftarrow][rightarrow] Bytt farge
+      [uparrow][downarrow] Rett mot N/S/Ø/V
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
       [Tab] Finn neste karakter
-      [Space] Flytt karakter
-      [Home] Hjem meny
-      [Esc] løp
+      [F3] Fest til rutenett av/på
+      [F4] Sentrer kamera
+      [Space] Flytt kamera
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Objekt verktøy: Legg til eller redigere karakterer og objekter</keyMouseBottom>
+    <keyMouseBottom>Objektverktøy: Legg til eller endre karakterer og objekter</keyMouseBottom>
 	
     <touch>
       &lt;doubleTap&gt; Legg til objekt
       &lt;tap&gt; Velg objekt
       &lt;drag&gt; Dra objekt
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
       &lt;rotate&gt; Roter objekt
-      &lt;pinch&gt; Skala objekt
+      &lt;pinch&gt; Skaler objekt
     </touch>
-    <touchBottom>Objekt verktøy: Legg til eller rediger karakterer og objekter</touchBottom>    
+    <touchBottom>Objektverktøy: Legg til eller endre karakterer og objekter</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Dra objekt
-      &lt;rightmouse&gt; Alternativer
-      [leftarrow][rightarrow] Endre farge
-      [uparrow][downarrow] Endre tretype
+      &lt;rightmouse&gt; Valg
+      [leftarrow][rightarrow] Bytt farge
+      [uparrow][downarrow] Bytt tretype
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Objekt verktøy: Legg til eller rediger karakterene og objektene</keyMouseBottom>
+    <keyMouseBottom>Objektverktøy: Legg til eller endre karakterer og objekter</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Legg til objekt
       &lt;tap&gt; Velg objekt
       &lt;drag&gt; Dra objekt
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
       &lt;rotate&gt; Roter objekt
-      &lt;pinch&gt; Skala objekt
+      &lt;pinch&gt; Skaler objekt
     </touch>
-    <touchBottom>Objekt verktøy: Legg til eller rediger karakterer og objekter</touchBottom>
+    <touchBottom>Objektverktøy: Legg til eller endre karakterer og objekter</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Drag Node or Edge Lone
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
+      &lt;leftmouse&gt; Dra node eller kant
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
 
       HelpLevelMid
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Node or Edge Lone
-      &lt;drag&gt; Drag Node or Edge Lone
-      &lt;touchHold&gt; Alternativer
+      &lt;tap&gt; Velg node eller kant
+      &lt;drag&gt; Dra node eller kant
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: Legg til eller rediger sti</touchBottom>
+    <touchBottom>Stiverktøy: Legg til eller endre stier</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Drag Node or Edge Lone
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
+      &lt;leftmouse&gt; Dra node eller kant
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
 
       HelpLevelMid
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Velg sti
       &lt;drag&gt; Dra sti
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: legg til eller rediger sti (Handle på sti)</touchBottom>
+    <touchBottom>Stiverktøy: Legg til eller endre stier (hele stien)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-      &lt;leftmouse&gt; Drag Node or Edge Lone
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
+      &lt;leftmouse&gt; Dra node eller kant
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
 
       HelpLevelMid
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Add Node or Connect to Node Lone
-      &lt;touchHold&gt; Alternativer
+      &lt;tap&gt; Legg til node eller koble til node
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: Legg til sti</touchBottom>
+    <touchBottom>Stiverktøy: Legg til stier</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeletePath</id>
     <touch>
-      &lt;tap&gt; Slett fullstendig sti
-      &lt;touchHold&gt; Alternativer
+      &lt;tap&gt; Slett hele stien
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: Slett sti</touchBottom>
+    <touchBottom>Stiverktøy: Slett stier</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-      &lt;tap&gt; Delete Node Lone
-      &lt;touchHold&gt; Alternativer
+      &lt;tap&gt; Slett node
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Path Tool: Delete Nodes</touchBottom> Lone
-  </overlay>
+    <touchBottom>Stiverktøy: Slett noder</touchBottom></overlay>
 
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Drag Node Lone
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
-      [leftarrow][rightarrow] Endre farge
-      [uparrow][downarrow] Endre sti type
+      &lt;leftmouse&gt; Dra node
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
+      [leftarrow][rightarrow] Bytt farge
+      [uparrow][downarrow] Bytt stitype
 
       HelpLevelMid
-      [Space] flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Space] Flytt kamera
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Node Lone
-      &lt;drag&gt; Drag Node Lone
-      &lt;touchHold&gt; Alternativer
+      &lt;tap&gt; Velg node
+      &lt;drag&gt; Dra node
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: Legg til eller rediger sti</touchBottom>
+    <touchBottom>Stiverktøy: Legg til eller endre stier</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Dra kant
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
-      [leftarrow][rightarrow] Endre farge
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
+      [leftarrow][rightarrow] Bytt farge
 
       HelpLevelMid
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Velg kant
       &lt;drag&gt; Dra kant
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: legg til eller rediger sti</touchBottom>    
+    <touchBottom>Stiverktøy: Legg til eller endre stier</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Dra sti
-      &lt;rightmouse&gt; Alternativer
-      [Shift] Handle på fullstendig sti
-      [leftarrow][rightarrow] Endre farge
+      &lt;rightmouse&gt; Valg
+      [Shift] Gjelder hele stien
+      [leftarrow][rightarrow] Bytt farge
 
       HelpLevelMid
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Sti verktøy: Legg til eller rediger sti</keyMouseBottom>
+    <keyMouseBottom>Stiverktøy: Legg til eller endre stier</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Velg sti
       &lt;drag&gt; Dra sti
-      &lt;touchHold&gt; Alternativer
+      &lt;touchHold&gt; Valg
     </touch>
-    <touchBottom>Sti verktøy: Legg til eller rediger sti</touchBottom>    
+    <touchBottom>Stiverktøy: Legg til eller endre stier</touchBottom>    
   </overlay>
 
 
@@ -382,115 +385,114 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Mal og legg til material
-      [Shift] +&lt;leftmouse&gt; Mal material
-      [Ctrl] +&lt;leftmouse&gt; Legg til material
+      &lt;leftmouse&gt; Mal og legg til materiale
+      [Shift] +&lt;leftmouse&gt; Mal materiale
+      [Ctrl] +&lt;leftmouse&gt; Legg til materiale
       &lt;rightmouse&gt; Slett
 
-      [leftarrow][rightarrow] Endre størrelsen på penselen
+      [leftarrow][rightarrow] Endre penselstørrelse
 
       HelpLevelMid
-      [Alt] Plukk materialer fra terreng
-      [F3] Toggle Snap to Grid Lone
+      [Alt] Hent materiale fra terrenget
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
 	  </keyMouse>
-    <keyMouseBottom>Bakke pensel: Mal, legg til eller slett bakke</keyMouseBottom>
+    <keyMouseBottom>Bakkepensel: Mal, legg til eller slett bakke</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;drag&gt; Flytt pensel
     </touch>
-    <touchBottom>Bakke pensel: Mal, legg til eller slett bakke</touchBottom>
+    <touchBottom>Bakkepensel: Mal, legg til eller slett bakke</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Legg til malings materialer (Jevn)
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Legg til og mal materiale (glatt)
     </touch>
-    <touchBottom>Bakke pensel: Legg til og mal bakke (Jevn)</touchBottom>
+    <touchBottom>Bakkepensel: Legg til og mal bakke (glatt)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Legg til og mal material (cubic) Lone
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Legg til og mal materiale (klosser)
     </touch>
-    <touchBottom>Bakke pensel: Legg til og mal bakke (Cubic)</touchBottom> Lone
-  </overlay>
+    <touchBottom>Bakkepensel: Legg til og mal bakke (klosser)</touchBottom></overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;drag&gt; Fjern bakke
     </touch>
-    <touchBottom>Bakke pensel: fjern bakke</touchBottom>
+    <touchBottom>Bakkepensel: Fjern bakke</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Mal og legg til materialer
-      [Shift] +&lt;leftmouse&gt; Mal materialer
-      [Ctrl] +&lt;leftmouse&gt; Legg til materialer
+      &lt;leftmouse&gt; Mal og legg til materiale
+      [Shift] +&lt;leftmouse&gt; Mal materiale
+      [Ctrl] +&lt;leftmouse&gt; Legg til materiale
       &lt;rightmouse&gt; Slett
 
-      [leftarrow][rightarrow] Endre pensel størrelse
-      [uparrow] Style: Cubic Lone
-      [downarrow] type: Jevn
+      [leftarrow][rightarrow] Endre penselstørrelse
+      [uparrow] Stil: klosser
+      [downarrow] Stil: glatt
 
       HelpLevelMid
-      [Alt] Plukk materialer fra terreng
-      [F3] Toggle Snap to Grid Lone
+      [Alt] Hent materiale fra terrenget
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Bakke pensel: Mal, legg till eller slett bakke</keyMouseBottom>
+    <keyMouseBottom>Bakkepensel: Mal, legg til eller slett bakke</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
-      &lt;drag&gt; Mal og legg til materialer
+      &lt;drag&gt; Mal og legg til materiale
     </touch>
-    <touchBottom>Bakke pensel: Mal, legg til eller slett bakke</touchBottom>    
+    <touchBottom>Bakkepensel: Mal, legg til eller slett bakke</touchBottom>    
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Hev terreng
-      &lt;middlemouse&gt; Jevn terreng
-      &lt;rightmouse&gt; Senk terreng
+      &lt;leftmouse&gt; Hev terrenget
+      &lt;middlemouse&gt; Glatt ut terrenget
+      &lt;rightmouse&gt; Senk terrenget
 
-      [leftarrow][rightarrow] Endre pensel størrelse
+      [leftarrow][rightarrow] Endre penselstørrelse
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
     <keyMouseBottom>Opp/ned: Lag topper og daler</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
     </touch>
     <touchBottom>Opp/ned: Lag topper og daler</touchBottom>    
@@ -499,9 +501,9 @@
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Hev terreng
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Hev terrenget
     </touch>
     <touchBottom>Opp/ned: Lag topper og daler</touchBottom>
   </overlay>
@@ -509,9 +511,9 @@
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Senk terreng
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Senk terrenget
     </touch>
     <touchBottom>Opp/ned: Lag topper og daler</touchBottom>
   </overlay>
@@ -520,105 +522,100 @@
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Lag jevn
-      &lt;middlemouse&gt; Jevn terreng
-      &lt;rightmouse&gt; Lag nivå
+      &lt;leftmouse&gt; Gjør glatt
+      &lt;middlemouse&gt; Glatt ut terrenget
+      &lt;rightmouse&gt; Gjør flatt
 
-      [leftarrow][rightarrow] Endre pensel størrelse
+      [leftarrow][rightarrow] Endre penselstørrelse
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Flatten: Make Ground Smooth or Level</keyMouseBottom> Lone
-
-    <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+    <keyMouseBottom>Jevn ut: Gjør bakken glatt eller flat</keyMouseBottom><touch>
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom> Lone
-  </overlay>
+    <touchBottom>Jevn ut: Gjør bakken glatt eller flat</touchBottom></overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Flatten Terrain Lone
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Flat ut terrenget
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom> Lone
-  </overlay>
+    <touchBottom>Jevn ut: Gjør bakken glatt eller flat</touchBottom></overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;drag&gt; Jevn terreng
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;drag&gt; Glatt ut terrenget
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom> Lone
-  </overlay>
+    <touchBottom>Jevn ut: Gjør bakken glatt eller flat</touchBottom></overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Lag pigger
-      &lt;middlemouse&gt; Jevn terreng
-      &lt;rightmouse&gt; Lag topper 
+      &lt;middlemouse&gt; Glatt ut terrenget
+      &lt;rightmouse&gt; Lag bakker
 
-      [leftarrow][rightarrow] Endre pensel størrelse
+      [leftarrow][rightarrow] Endre penselstørrelse
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Ujevn: lag pigger eller bakketopper</keyMouseBottom>
+    <keyMouseBottom>Ujevn: Lag piggete eller kupert bakke</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
     </touch>
-    <touchBottom>Ujevn: Lag pigger eller bakketopper</touchBottom>
+    <touchBottom>Ujevn: Lag piggete eller kupert bakke</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;tap&gt; Jevn terreng
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;tap&gt; Glatt ut terrenget
     </touch>
-    <touchBottom>Ujevn: Lag pigger eller bakketopper</touchBottom>
+    <touchBottom>Ujevn: Lag piggete eller kupert bakke</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;tap&gt; Lag topper
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;tap&gt; Lag bakker
     </touch>
-    <touchBottom>Ujevn: Lag pigger eller bakketopper</touchBottom>
+    <touchBottom>Ujevn: Lag piggete eller kupert bakke</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Lag pigger
     </touch>
-    <touchBottom>Ujevn: Lag pigger eller bakketopper</touchBottom>
+    <touchBottom>Ujevn: Lag piggete eller kupert bakke</touchBottom>
   </overlay>
   
 
@@ -626,44 +623,44 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Hev vann
-      &lt;middlemouse&gt; Endre vannfargen
-      &lt;rightmouse&gt; Senk vann
+      &lt;leftmouse&gt; Hev vannet
+      &lt;middlemouse&gt; Bytt vannfarge
+      &lt;rightmouse&gt; Senk vannet
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
+      [F3] Fest til rutenett av/på
       [Space] Flytt kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Vann verktøy: legg till, fjern eller møkke til vannet</keyMouseBottom>
+    <keyMouseBottom>Vannverktøy: Legg til, fjern eller farg vann</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
     </touch>
-    <touchBottom>Vann verktøy: legg til, fjern eller møkke til vannet</touchBottom>
+    <touchBottom>Vannverktøy: Legg til, fjern eller farg vann</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;tap&gt; Hev vann
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;tap&gt; Hev vannet
     </touch>
-    <touchBottom>Vann verktøy: legg til, fjern eller møkke til vannet</touchBottom>
+    <touchBottom>Vannverktøy: Legg til, fjern eller farg vann</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
-      &lt;tap&gt; Senk vann
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
+      &lt;tap&gt; Senk vannet
     </touch>
-    <touchBottom>Vann verktøy: legg til, fjern eller møkke til vannet </touchBottom>
+    <touchBottom>Vannverktøy: Legg til, fjern eller farg vann </touchBottom>
   </overlay>
 
   <overlay>
@@ -671,48 +668,48 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Slett
-      &lt;rightmouse&gt; Ingen ting her, fortsett videre.
+      &lt;rightmouse&gt; Ingenting her, gå videre.
 
-      [leftarrow][rightarrow] Endre pensel størrelse
+      [leftarrow][rightarrow] Endre penselstørrelse
 
       HelpLevelMid
-      [F3] Toggle Snap to Grid Lone
-      [Space] Fjerne kamera
-      [Home] Hjem meny
-      [Esc] Løp
+      [F3] Fest til rutenett av/på
+      [Space] Flytt kamera
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Slette verktøy: bruk en pensel for å slette objekter</keyMouseBottom>
+    <keyMouseBottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Flytt pensel
     </touch>
-    <touchBottom>Slette verktøy: bruk en pensel for å slette objekter</touchBottom>
+    <touchBottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Øke pensel størrelse
-      &lt;brushSmaller&gt; Redusere pensel størrelse
+      &lt;brushBigger&gt; Større pensel
+      &lt;brushSmaller&gt; Mindre pensel
       &lt;tap&gt; Slett objekter
     </touch>
-    <touchBottom>Slette verktøy: bruk en pensel for å slette objekter</touchBottom>
+    <touchBottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</touchBottom>
   </overlay> 
 
   <overlay>
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      Endre verdens innstilinger
+      Endre verdensinnstillinger
 
       HelpLevelMid
- Lone      [Home] Hjem meny
-      [Esc] Løp
+      [Home] Hjem-meny
+      [Esc] Spill
     </keyMouse>
-    <keyMouseBottom>Endre verdens innstilinger</keyMouseBottom>
-    <touchBottom>Endre verdens innstilinger</touchBottom>
+    <keyMouseBottom>Endre verdensinnstillinger</keyMouseBottom>
+    <touchBottom>Endre verdensinnstillinger</touchBottom>
   </overlay>
 
   <overlay>
@@ -720,317 +717,308 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Endre verdi
-      [Esc] Aksepter
+      [Esc] Godta
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>ToolMenu</id>
-    <!-- Placeholder, should not be seen. -->
- Lone    <back>Kjør spill</back>
+    <!-- Placeholder, should not be seen. --><back>Start spill</back>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick>Flytt markør</leftStick>
-    <rightStick>Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick>Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder>Zoom ut</leftShoulder>
-    <rightShoulder>Zoom Inn</rightShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
   <overlay>
     <id>ToolMenuRunSim</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Spill</a>
-    <leftStick mid="false">Fjern markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
+    <leftStick mid="false">Flytt markør</leftStick>
+    <rightStick mid="false">Drei kamera</rightStick>
 
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
     <bottom>Spill</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       HelpLevelMid
- Lone      &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>spill</keyMouseBottom>
-    <touchBottom>spill</touchBottom>
+    <keyMouseBottom>Spill</keyMouseBottom>
+    <touchBottom>Spill</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny
+    <back>Start spill</back>
+    <start>Hjem-meny
    </start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Hjem meny</a>
+    <a>Hjem-meny</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
+    <rightStick mid="false">Drei kamera</rightStick>
 
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Hjem meny</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Hjem-meny</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       HelpLevelMid
- Lone      &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
     <keyMouseBottom>Spill</keyMouseBottom>
    <touchBottom>Spill</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Objekt verktøy: Legg til eller rediger karaterer og objekter</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Objektverktøy: Legg til eller endre karakterer og objekter</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Objekt verktøy: legg til eller rediger karakterer og objekter</keyMouseBottom>
+    <keyMouseBottom>Objektverktøy: Legg til eller endre karakterer og objekter</keyMouseBottom>
 
-    <touchBottom>Object verktøy: legg til eller rediger karakterer og objekter</touchBottom>
+    <touchBottom>Objektverktøy: Legg til eller endre karakterer og objekter</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Slett verktøy: Bruk en pensel til å slette objekter</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Slette verktøy: Bruk en pensel for å slette objekter</keyMouseBottom>
+    <keyMouseBottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</keyMouseBottom>
 
-    <touchBottom>Slette verktøy: Bruk en pensel for å slette objekter</touchBottom>
+    <touchBottom>Sletteverktøy: Bruk en pensel til å fjerne objekter</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Flatten: Make Ground Smooth or Level</bottom> Lone
-
-    <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Jevn ut: Gjør bakken glatt eller flat</bottom><keyMouse>
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Flatten: Make Ground Smooth or Level</keyMouseBottom> Lone
-
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom> Lone
-
-  </overlay>
+    <keyMouseBottom>Jevn ut: Gjør bakken glatt eller flat</keyMouseBottom><touchBottom>Jevn ut: Gjør bakken glatt eller flat</touchBottom></overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Bakke pensel: legg til og fjern bakke</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Bakkepensel: legg til og fjern bakke</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Bakke pensel: mal, legg til eller slett bakke</keyMouseBottom>
+    <keyMouseBottom>Bakkepensel: Mal, legg til eller slett bakke</keyMouseBottom>
 
-    <touchBottom>Bakke pensel: mal, legg til eller slett bakke</touchBottom>
+    <touchBottom>Bakkepensel: Mal, legg til eller slett bakke</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Ujevn: lag pigger og bakketopper</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Ujevn: Lag piggete eller kupert bakke</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Ujevn: lag pigger eller bakketopper</keyMouseBottom>
+    <keyMouseBottom>Ujevn: Lag piggete eller kupert bakke</keyMouseBottom>
 
-    <touchBottom>Ujevn: lag pigger eller bakketopper</touchBottom>
+    <touchBottom>Ujevn: Lag piggete eller kupert bakke</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Opp/ned: lag topper og daler</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Opp/ned: Lag topper og daler</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Opp/ned: lag topper og daler</keyMouseBottom>
+    <keyMouseBottom>Opp/ned: Lag topper og daler</keyMouseBottom>
 
-    <touchBottom>Opp/ned: lag topper og daler</touchBottom>
+    <touchBottom>Opp/ned: Lag topper og daler</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Vann verktøy: legg til, fjern eller farge vannet</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Vannverktøy: Legg til, fjern eller farg vann</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Vann verktøy: legg til, fjer eller farg vannet</keyMouseBottom>
+    <keyMouseBottom>Vannverktøy: Legg til, fjern eller farg vann</keyMouseBottom>
 
-    <touchBottom>Vann verktøy: legg til, fjern eller farg vannet</touchBottom>
+    <touchBottom>Vannverktøy: Legg til, fjern eller farg vann</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
-    <back>Kjør spill</back>
-    <start>Hjem meny</start>
+    <back>Start spill</back>
+    <start>Hjem-meny</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Velg verktøy</a>
     <leftStick mid="false">Flytt markør</leftStick>
-    <rightStick mid="false">Flytt kamera rundt</rightStick>
-    <dpadHorizontal>Endre utvalg</dpadHorizontal>
+    <rightStick mid="false">Drei kamera</rightStick>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
     <leftShoulder mid="false">Zoom ut</leftShoulder>
-    <rightShoulder mid="false">Zoom Inn</rightShoulder>
-    <bottom>Endre verdens innstilinger</bottom>
+    <rightShoulder mid="false">Zoom inn</rightShoulder>
+    <bottom>Endre verdensinnstillinger</bottom>
 
     <keyMouse>
-      [Esc] Løp
-      [Home] Hjem meny
+      [Esc] Spill
+      [Home] Hjem-meny
       &lt;leftmouse&gt; Flytt kamera
-      &lt;rightmouse&gt; Flytt kamera rundt
+      &lt;rightmouse&gt; Drei kamera
     </keyMouse>
-    <keyMouseBottom>Endre verdens innstilinger</keyMouseBottom>
+    <keyMouseBottom>Endre verdensinnstillinger</keyMouseBottom>
 
-    <touchBottom>Endre verdens innstilinger</touchBottom>
+    <touchBottom>Endre verdensinnstillinger</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Accept and Switch to Material Picker</y> Lone
-    <b>Avbryt</b>
+    <y>Godta og velg materiale</y><b>Avbryt</b>
     <a>Velg pensel</a>
     <leftTrigger>Forrige pensel</leftTrigger>
     <rightTrigger>Neste pensel</rightTrigger>
-    <bottom>Kvadrat pensel</bottom>
+    <bottom>Firkantet pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker Lone
-      [leftarrow][rightarrow] Endre pensel
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
       [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Kvadrat pensel</keyMouseBottom>
+    <keyMouseBottom>Firkantet pensel</keyMouseBottom>
 
-    <touchBottom>Kvadrat pensel</touchBottom>
+    <touchBottom>Firkantet pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Accept and Switch to Material Picker</y> Lone
-    <b>Avbryt</b>
+    <y>Godta og velg materiale</y><b>Avbryt</b>
     <a>Velg pensel</a>
     <leftTrigger>Forrige pensel</leftTrigger>
     <rightTrigger>Neste pensel</rightTrigger>
     <bottom>Lineær firkantet pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker Lone
-      [leftarrow][rightarrow] Endre pensel
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
       [Enter] Velg pensel
     </keyMouse>
     <keyMouseBottom>Lineær firkantet pensel</keyMouseBottom>
@@ -1039,196 +1027,195 @@
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Accept and Switch to Material Picker</y> Lone
+    <y>Godta og velg materiale</y><b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Hard rund pensel</bottom>
+
+    <keyMouse>
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
+    </keyMouse>
+    <keyMouseBottom>Hard rund pensel</keyMouseBottom>
+
+    <touchBottom>Hard rund pensel</touchBottom>
+  </overlay>
+  <overlay>
+    <id>BrushPickerMediumRound</id>
+    <y>Godta og velg materiale</y>
     <b>Avbryt</b>
     <a>Velg pensel</a>
     <leftTrigger>Forrige pensel</leftTrigger>
     <rightTrigger>Neste pensel</rightTrigger>
-    <bottom>Hard rundt pensel</bottom>
+    <bottom>Middels rund pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker Lone
-      [leftarrow][rightarrow] Endre pensel
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
       [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Hard rundt penselround brush</keyMouseBottom>
+    <keyMouseBottom>Middels rund pensel</keyMouseBottom>
 
-    <touchBottom>Hard round brush</touchBottom>
-  </overlay>
-  <overlay>
-    <id>BrushPickerMediumRound</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Medium round brush</bottom>
-
-    <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
-    </keyMouse>
-    <keyMouseBottom>Medium round brush</keyMouseBottom>
-
-    <touchBottom>Medium round brush</touchBottom>
+    <touchBottom>Middels rund pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Soft round brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Myk rund pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Soft round brush</keyMouseBottom>
+    <keyMouseBottom>Myk rund pensel</keyMouseBottom>
 
-    <touchBottom>Soft round brush</touchBottom>
+    <touchBottom>Myk rund pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Linear hard round brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Lineær hard rund pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Linear hard round brush</keyMouseBottom>
+    <keyMouseBottom>Lineær hard rund pensel</keyMouseBottom>
 
-    <touchBottom>Linear hard round brush</touchBottom>
+    <touchBottom>Lineær hard rund pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Linear medium round brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Lineær middels rund pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Linear medium round brush</keyMouseBottom>
+    <keyMouseBottom>Lineær middels rund pensel</keyMouseBottom>
 
-    <touchBottom>Linear medium round brush</touchBottom>
+    <touchBottom>Lineær middels rund pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Linear soft round brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Lineær myk rund pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Linear soft round brush</keyMouseBottom>
+    <keyMouseBottom>Lineær myk rund pensel</keyMouseBottom>
 
-    <touchBottom>Linear soft round brush</touchBottom>
+    <touchBottom>Lineær myk rund pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Mottled brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Flekkete pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Mottled brush</keyMouseBottom>
+    <keyMouseBottom>Flekkete pensel</keyMouseBottom>
 
-    <touchBottom>Mottled brush</touchBottom>
+    <touchBottom>Flekkete pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Linear mottled brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Lineær flekkete pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Linear mottled brush</keyMouseBottom>
+    <keyMouseBottom>Lineær flekkete pensel</keyMouseBottom>
 
-    <touchBottom>Linear mottled brush</touchBottom>
+    <touchBottom>Lineær flekkete pensel</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Accept and Switch to Material Picker</y>
-    <b>Cancel</b>
-    <a>Select brush</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Magic brush</bottom>
+    <y>Godta og velg materiale</y>
+    <b>Avbryt</b>
+    <a>Velg pensel</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Magisk pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
-    <keyMouseBottom>Magic brush</keyMouseBottom>
+    <keyMouseBottom>Magisk pensel</keyMouseBottom>
 
-    <touchBottom>Magic brush</touchBottom>
+    <touchBottom>Magisk pensel</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>CameraSetMode</id>
-    <a>Accept</a>
-    <bottom>Move the camera to the position you want, then press &lt;A&gt;</bottom>
+    <a>Godta</a>
+    <bottom>Flytt kameraet dit du vil, og trykk &lt;A&gt;</bottom>
 
     <keyMouse>
-      [Enter] Accept
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      [Enter] Godta
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
     </keyMouse>
-    <keyMouseBottom>Move the camera to the position you want, then press [Enter]</keyMouseBottom>
+    <keyMouseBottom>Flytt kameraet dit du vil, og trykk [Enter]</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Drag Terrain
-      &lt;drag&gt; Pitch Camera
-      &lt;rotate&gt; Orbit Camera
+      &lt;doubleDrag&gt; Dra terrenget
+      &lt;drag&gt; Vipp kamera
+      &lt;rotate&gt; Drei kamera
       &lt;pinch&gt; Zoom
     </touch>
 
-    <touchBottom>Move the camera to the position you want, then tap here.</touchBottom>
+    <touchBottom>Flytt kameraet dit du vil, og trykk her.</touchBottom>
 
   </overlay>
 
@@ -1238,27 +1225,27 @@
     <id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>Tool Menu</b>
-    <a>Add</a>
+    <b>Verktøymeny</b>
+    <a>Legg til</a>
 
-    <leftTrigger ghosted="true">Cut</leftTrigger>
-    <rightTrigger ghosted="false">Paste</rightTrigger>
+    <leftTrigger ghosted="true">Klipp ut</leftTrigger>
+    <rightTrigger ghosted="false">Lim inn</rightTrigger>
 
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Alt]+&lt;leftmouse&gt; Paste
-      [Space]+&lt;leftmouse&gt; Add
+      [Alt]+&lt;leftmouse&gt; Lim inn
+      [Space]+&lt;leftmouse&gt; Legg til
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
@@ -1267,60 +1254,60 @@
     <id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>Tool Menu</b>
-    <a>Add</a>
+    <b>Verktøymeny</b>
+    <a>Legg til</a>
 
-    <leftTrigger ghosted="true">Cut</leftTrigger>
-    <rightTrigger ghosted="true">Paste</rightTrigger>
+    <leftTrigger ghosted="true">Klipp ut</leftTrigger>
+    <rightTrigger ghosted="true">Lim inn</rightTrigger>
 
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Space]+&lt;leftmouse&gt; Add
+      [Space]+&lt;leftmouse&gt; Legg til
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
-    <a>Put Here</a>
-    <leftTrigger>Cut</leftTrigger>
-    <rightTrigger>Clone</rightTrigger>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <y>Programmer</y>
+    <x>Innstillinger</x>
+    <a>Sett her</a>
+    <leftTrigger>Klipp ut</leftTrigger>
+    <rightTrigger>Klon</rightTrigger>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <dpadVertical>Flytt opp/ned</dpadVertical>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
-    <b>Tool Menu</b>
-    <a>Pick Up</a>
-    <leftTrigger>Cut</leftTrigger>
-    <rightTrigger>Clone</rightTrigger>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <dpadVertical>Change Size</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <y>Programmer</y>
+    <x>Innstillinger</x>
+    <b>Verktøymeny</b>
+    <a>Plukk opp</a>
+    <leftTrigger>Klipp ut</leftTrigger>
+    <rightTrigger>Klon</rightTrigger>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <dpadVertical>Endre størrelse</dpadVertical>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
@@ -1328,65 +1315,65 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
-    <b>Tool Menu</b>
-    <a>Pick Up</a>
-    <leftTrigger>Cut</leftTrigger>
-    <rightTrigger>Clone</rightTrigger>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <dpadVertical>Change Type</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <y>Programmer</y>
+    <x>Innstillinger</x>
+    <b>Verktøymeny</b>
+    <a>Plukk opp</a>
+    <leftTrigger>Klipp ut</leftTrigger>
+    <rightTrigger>Klon</rightTrigger>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <dpadVertical>Bytt type</dpadVertical>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-      [Y] Program
-      [X] Settings
-      [leftarrow][rightarrow] Change Color
-      [uparrow][downarrow] Change Size
+      [Y] Programmer
+      [X] Innstillinger
+      [leftarrow][rightarrow] Bytt farge
+      [uparrow][downarrow] Endre størrelse
 
-      &lt;leftmouse&gt; Drag
-      [Shift]+&lt;leftmouse&gt; Raise/Lower
-      [Shift]+&lt;rightmouse&gt; Rotate
+      &lt;leftmouse&gt; Dra
+      [Shift]+&lt;leftmouse&gt; Hev/senk
+      [Shift]+&lt;rightmouse&gt; Roter
 
-      [Space]+&lt;leftmouse&gt; Add
-      [Alt]+&lt;leftmouse&gt; Clone
-      [Ctrl]+&lt;leftmouse&gt; Cut
+      [Space]+&lt;leftmouse&gt; Legg til
+      [Alt]+&lt;leftmouse&gt; Klon
+      [Ctrl]+&lt;leftmouse&gt; Klipp ut
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-      [Y] Program
-      [X] Settings
-      [leftarrow][rightarrow] Change Color
-      [uparrow][downarrow] Change Size
-      [Tab] Change Type
+      [Y] Programmer
+      [X] Innstillinger
+      [leftarrow][rightarrow] Bytt farge
+      [uparrow][downarrow] Endre størrelse
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Drag
-      [Shift]+&lt;leftmouse&gt; Raise/Lower
-      [Shift]+&lt;rightmouse&gt; Rotate
+      &lt;leftmouse&gt; Dra
+      [Shift]+&lt;leftmouse&gt; Hev/senk
+      [Shift]+&lt;rightmouse&gt; Roter
 
-      [Space]+&lt;leftmouse&gt; Add
-      [Alt]+&lt;leftmouse&gt; Clone
-      [Ctrl]+&lt;leftmouse&gt; Cut
+      [Space]+&lt;leftmouse&gt; Legg til
+      [Alt]+&lt;leftmouse&gt; Klon
+      [Ctrl]+&lt;leftmouse&gt; Klipp ut
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
@@ -1395,75 +1382,75 @@
     <id>ObjectTweak</id>
     <y></y>
     <x></x>
-    <b>Tool Menu</b>
+    <b>Verktøymeny</b>
     <a></a>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>Tool Menu</b>
-    <a>Tweak Settings</a>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <b>Verktøymeny</b>
+    <a>Endre innstillinger</a>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>Program</y>
+    <y>Programmer</y>
     <x></x>
-    <b>Tool Menu</b>
-    <a>Tweak Settings</a>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <b>Verktøymeny</b>
+    <a>Endre innstillinger</a>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
   <overlay>
     <id>TextDisplay</id>
-    <a>Continue</a>
+    <a>Fortsett</a>
   </overlay>
 
   <overlay>
     <id>ScrollableTextDisplay</id>
-    <a>Continue</a>
-    <leftStick>Scroll Text</leftStick>
+    <a>Fortsett</a>
+    <leftStick>Rull teksten</leftStick>
   </overlay>
 
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
-    <b>Cancel</b>
-    <leftStick>Select Tile</leftStick>
+    <b>Avbryt</b>
+    <leftStick>Velg brikke</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
-    <a>Add Tile</a>
-    <b>Cancel</b>
-    <y>Help</y>
-    <leftStick>Select Item</leftStick>
+    <a>Legg til brikke</a>
+    <b>Avbryt</b>
+    <y>Hjelp</y>
+    <leftStick>Velg element</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItemNoSelection</id>
-    <b>Cancel</b>
-    <leftStick>Select Item</leftStick>
+    <b>Avbryt</b>
+    <leftStick>Velg element</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Add Selection</a>
-    <b>Cancel</b>
-    <y>Help</y>
-    <leftStick>Select Item</leftStick>
+    <a>Legg til valgt</a>
+    <b>Avbryt</b>
+    <y>Hjelp</y>
+    <leftStick>Velg element</leftStick>
   </overlay>
   <overlay>
     <id>HelpCardProgramming</id>
@@ -1496,759 +1483,758 @@
     <y></y>
     <x></x>
 
-    <b>Cancel</b>
-    <a>Accept</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Choose a Brush</bottom>
+    <b>Avbryt</b>
+    <a>Godta</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Velg en pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Accept and Switch to Material Picker</y>
+    <y>Godta og velg materiale</y>
     <x></x>
 
-    <b>Cancel</b>
-    <a>Accept</a>
-    <leftTrigger>Previous Brush</leftTrigger>
-    <rightTrigger>Next Brush</rightTrigger>
-    <bottom>Choose a Brush</bottom>
+    <b>Avbryt</b>
+    <a>Godta</a>
+    <leftTrigger>Forrige pensel</leftTrigger>
+    <rightTrigger>Neste pensel</rightTrigger>
+    <bottom>Velg en pensel</bottom>
 
     <keyMouse>
-      [Y] Accept and Switch to Material Picker
-      [leftarrow][rightarrow] Change Brush
-      [Enter] Select brush
+      [Y] Godta og velg materiale
+      [leftarrow][rightarrow] Bytt pensel
+      [Enter] Velg pensel
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Select Material Under Cursor</y>
-    <x>Accept and Switch to Brush Picker</x>
-    <b>Cancel</b>
-    <a>Accept</a>
-    <dpadUp>Style: Cubic</dpadUp>
-    <dpadDown>Style: Smooth</dpadDown>
-    <leftTrigger>Previous Material</leftTrigger>
-    <rightTrigger>Next Material</rightTrigger>
-    <bottom>Choose a Material</bottom>
+    <y>Velg materiale under markøren</y>
+    <x>Godta og velg pensel</x>
+    <b>Avbryt</b>
+    <a>Godta</a>
+    <dpadUp>Stil: klosser</dpadUp>
+    <dpadDown>Stil: glatt</dpadDown>
+    <leftTrigger>Forrige materiale</leftTrigger>
+    <rightTrigger>Neste materiale</rightTrigger>
+    <bottom>Velg et materiale</bottom>
 
     <keyMouse>
-      [X] Accept and Switch to Brush Picker
-      [leftarrow][rightarrow] Change Material
-      [uparrow] Style: Cubic
-      [downarrow] Style: Smooth
-      [Enter] Select Material
-      &lt;leftmouse&gt; Select Material Under Cursor
-      [Alt] + &lt;leftmouse&gt;  Select Material from World
+      [X] Godta og velg pensel
+      [leftarrow][rightarrow] Bytt materiale
+      [uparrow] Stil: klosser
+      [downarrow] Stil: glatt
+      [Enter] Velg materiale
+      &lt;leftmouse&gt; Velg materiale under markøren
+      [Alt] + &lt;leftmouse&gt;  Velg materiale fra verdenen
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Select Material Under Bot</y>
+    <y>Velg materiale under roboten</y>
     <x></x>
-    <b>Cancel</b>
-    <a>Accept</a>
-    <leftTrigger>Previous Material</leftTrigger>
-    <rightTrigger>Next Material</rightTrigger>
-    <bottom>Choose a Material</bottom>
+    <b>Avbryt</b>
+    <a>Godta</a>
+    <leftTrigger>Forrige materiale</leftTrigger>
+    <rightTrigger>Neste materiale</rightTrigger>
+    <bottom>Velg et materiale</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Material
-      [Enter] Select Material
+      [leftarrow][rightarrow] Bytt materiale
+      [Enter] Velg materiale
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Select Water At Cursor</y>
+    <y>Velg vannet ved markøren</y>
     <x></x>
-    <leftTrigger>Previous Water</leftTrigger>
-    <rightTrigger>Next Water</rightTrigger>
+    <leftTrigger>Forrige vann</leftTrigger>
+    <rightTrigger>Neste vann</rightTrigger>
 
-    <b>Cancel</b>
-    <a>Accept</a>
-    <bottom>Choose a Water Type</bottom>
+    <b>Avbryt</b>
+    <a>Godta</a>
+    <bottom>Velg en vanntype</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Water Type
-      [Enter] Select Water Type
+      [leftarrow][rightarrow] Bytt vanntype
+      [Enter] Velg vanntype
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower</leftTrigger>
-    <rightTrigger>Raise</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Senk</leftTrigger>
+    <rightTrigger>Hev</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; Senk
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Hev
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower Ground</leftTrigger>
-    <rightTrigger>Raise Ground</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Hopp over</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Senk bakken</leftTrigger>
+    <rightTrigger>Hev bakken</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; Senk
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Hev
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Skip Line
+      [Esc] Hopp over linje
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower Ground</leftTrigger>
-    <rightTrigger>Raise Ground</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Senk bakken</leftTrigger>
+    <rightTrigger>Hev bakken</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; Senk
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Hev
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>AddTool</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Change Ground Color</a>
-    <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger>Add Ground</rightTrigger>
+    <y>Materialvalg</y>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Bytt bakkefarge</a>
+    <leftTrigger>Visk ut bakke</leftTrigger>
+    <rightTrigger>Legg til bakke</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] Materialvalg
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; Visk ut bakke
+      [Alt]+&lt;leftmouse&gt; Bytt bakkefarge
+      [Space]+&lt;leftmouse&gt; Legg til bakke
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Change Ground Color</a>
-    <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger ghosted="true">Add Ground</rightTrigger>
+    <y>Materialvalg</y>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Bytt bakkefarge</a>
+    <leftTrigger>Visk ut bakke</leftTrigger>
+    <rightTrigger ghosted="true">Legg til bakke</rightTrigger>
 
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <dpadUp>Style: Cubic</dpadUp>
-    <dpadDown>Style: Smooth</dpadDown>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <dpadUp>Stil: klosser</dpadUp>
+    <dpadDown>Stil: glatt</dpadDown>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
-      [uparrow] Style: Cubic
-      [downarrow] Style: Smooth
+      [Y] Materialvalg
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
+      [uparrow] Stil: klosser
+      [downarrow] Stil: glatt
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
+      [Ctrl]+&lt;leftmouse&gt; Visk ut bakke
+      [Alt]+&lt;leftmouse&gt; Bytt bakkefarge
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
 
   </overlay>
   <overlay>
     <id>AddToolStart</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
-    <a>Change Material</a>
-    <leftTrigger>Erase</leftTrigger>
-    <rightTrigger>Add</rightTrigger>
+    <y>Materialvalg</y>
+    <x>Penselvalg</x>
+    <b>Hopp over</b>
+    <a>Bytt materiale</a>
+    <leftTrigger>Visk ut</leftTrigger>
+    <rightTrigger>Legg til</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] Materialvalg
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; Visk ut bakke
+      [Alt]+&lt;leftmouse&gt; Bytt bakkefarge
+      [Space]+&lt;leftmouse&gt; Legg til bakke
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Skip Line
+      [Esc] Hopp over linje
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolGoing</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Change Material</a>
-    <leftTrigger>Erase</leftTrigger>
-    <rightTrigger>Add</rightTrigger>
+    <y>Materialvalg</y>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Bytt materiale</a>
+    <leftTrigger>Visk ut</leftTrigger>
+    <rightTrigger>Legg til</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] Materialvalg
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; Visk ut bakke
+      [Alt]+&lt;leftmouse&gt; Bytt bakkefarge
+      [Space]+&lt;leftmouse&gt; Legg til bakke
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>NoiseTool</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Pigger</leftTrigger>
+    <rightTrigger>Bakker</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; Pigger
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Bakker
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Hopp over</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Pigger</leftTrigger>
+    <rightTrigger>Bakker</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; Pigger
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Bakker
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Skip Line
+      [Esc] Hopp over linje
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Glatt ut</a>
+    <leftTrigger>Pigger</leftTrigger>
+    <rightTrigger>Bakker</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; Pigger
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Bakker
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>LevelTool</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
     <a></a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Level</rightTrigger>
+    <leftTrigger>Glatt ut</leftTrigger>
+    <rightTrigger>Flat ut</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Level
+      [Alt]+&lt;leftmouse&gt; Glatt ut
+      [Space]+&lt;leftmouse&gt; Flat ut
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>LevelToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <a>Pave Instantly</a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Pave Slowly</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <a>Legg dekke straks</a>
+    <leftTrigger>Glatt ut</leftTrigger>
+    <rightTrigger>Legg dekke sakte</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Smooth
-      [Alt]+&lt;leftmouse&gt; Pave Instantly
-      [Space]+&lt;leftmouse&gt; Pave Slowly
+      [Ctrl]+&lt;leftmouse&gt; Glatt ut
+      [Alt]+&lt;leftmouse&gt; Legg dekke straks
+      [Space]+&lt;leftmouse&gt; Legg dekke sakte
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Skip Line
+      [Esc] Hopp over linje
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Done</b>
-    <a>Pave Instantly</a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Pave Slowly</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Ferdig</b>
+    <a>Legg dekke straks</a>
+    <leftTrigger>Glatt ut</leftTrigger>
+    <rightTrigger>Legg dekke sakte</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Smooth
-      [Alt]+&lt;leftmouse&gt; Pave Instantly
-      [Space]+&lt;leftmouse&gt; Pave Slowly
+      [Ctrl]+&lt;leftmouse&gt; Glatt ut
+      [Alt]+&lt;leftmouse&gt; Legg dekke straks
+      [Space]+&lt;leftmouse&gt; Legg dekke sakte
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>WaterAdd</id>
-    <y>Pick Water Type</y>
+    <y>Velg vanntype</y>
     <x></x>
-    <b>Tool Menu</b>
-    <a>Set Water Type</a>
-    <leftTrigger>Lower Water</leftTrigger>
-    <rightTrigger>Raise Water</rightTrigger>
+    <b>Verktøymeny</b>
+    <a>Sett vanntype</a>
+    <leftTrigger>Senk vannet</leftTrigger>
+    <rightTrigger>Hev vannet</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Pick Water Type
+      [Y] Velg vanntype
 
-      [Ctrl]+&lt;leftmouse&gt; Lower Water
-      [Alt]+&lt;leftmouse&gt; Set Water Type
-      [Space]+&lt;leftmouse&gt; Raise Water
+      [Ctrl]+&lt;leftmouse&gt; Senk vannet
+      [Alt]+&lt;leftmouse&gt; Sett vanntype
+      [Space]+&lt;leftmouse&gt; Hev vannet
 
-      &lt;leftmouse&gt; Move Cursor
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>DelObjTool</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Tool Menu</b>
-    <leftTrigger>Delete Objects</leftTrigger>
-    <rightTrigger>Delete Objects</rightTrigger>
+    <x>Penselvalg</x>
+    <b>Verktøymeny</b>
+    <leftTrigger>Slett objekter</leftTrigger>
+    <rightTrigger>Slett objekter</rightTrigger>
     <rightTrigger></rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>Penselstørrelse</dpadHorizontal>
+    <leftStick>Flytt pensel</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] Penselvalg
+      [leftarrow][rightarrow] Penselstørrelse
 
-      [Ctrl]+&lt;leftmouse&gt; Delete
-      [Space]+&lt;leftmouse&gt; Delete
+      [Ctrl]+&lt;leftmouse&gt; Slett
+      [Space]+&lt;leftmouse&gt; Slett
 
-      &lt;leftmouse&gt; Move Camera
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;leftmouse&gt; Flytt kamera
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Add More Nodes</y>
-    <x>Select Whole Path</x>
-    <b>Done</b>
-    <a>Pick Up</a>
-    <dpadVertical>Change Type</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Node</leftTrigger>
+    <y>Legg til flere noder</y>
+    <x>Velg hele stien</x>
+    <b>Ferdig</b>
+    <a>Plukk opp</a>
+    <dpadVertical>Bytt type</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett node</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEdge</id>
-    <y>Change Direction</y>
-    <x>Select Whole Path</x>
-    <b>Done</b>
-    <a>Pick Up</a>
-    <dpadVertical>Change Type</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Edge</leftTrigger>
-    <rightTrigger>Split Edge</rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <y>Bytt retning</y>
+    <x>Velg hele stien</x>
+    <b>Ferdig</b>
+    <a>Plukk opp</a>
+    <dpadVertical>Bytt type</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett kant</leftTrigger>
+    <rightTrigger>Del kant</rightTrigger>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointPath</id>
-    <y>Change Direction</y>
-    <x>Select Node/Edge</x>
-    <b>Done</b>
-    <a>Pick Up</a>
-    <dpadVertical>Change Type</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Path</leftTrigger>
+    <y>Bytt retning</y>
+    <x>Velg node/kant</x>
+    <b>Ferdig</b>
+    <a>Plukk opp</a>
+    <dpadVertical>Bytt type</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett sti</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Pick Up Whole Path</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Node</leftTrigger>
+    <x>Plukk opp hele stien</x>
+    <b>Ferdig</b>
+    <a>Sett ned</a>
+    <dpadVertical>Endre høyde</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett node</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveEdge</id>
-    <y>Change Direction</y>
-    <x>Pick Up Whole Path</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Edge</leftTrigger>
+    <y>Bytt retning</y>
+    <x>Plukk opp hele stien</x>
+    <b>Ferdig</b>
+    <a>Sett ned</a>
+    <dpadVertical>Endre høyde</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett kant</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMovePath</id>
-    <y>Change Direction</y>
-    <x>Select Node/Edge</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <leftTrigger>Delete Path</leftTrigger>
+    <y>Bytt retning</y>
+    <x>Velg node/kant</x>
+    <b>Ferdig</b>
+    <a>Sett ned</a>
+    <dpadVertical>Endre høyde</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
+    <leftTrigger>Slett sti</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Put Node and Done</y>
+    <y>Sett node og avslutt</y>
     <x></x>
-    <b>Done</b>
-    <a>Put Node</a>
-    <dpadVertical>Change Type</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
+    <b>Ferdig</b>
+    <a>Sett node</a>
+    <dpadVertical>Bytt type</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Flytt markør</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEndAddNode</id>
     <y></y>
     <x></x>
-    <b>Done</b>
+    <b>Ferdig</b>
     <a></a>
-    <dpadVertical>Change Type</dpadVertical>
-    <dpadHorizontal>Change Color</dpadHorizontal>
+    <dpadVertical>Bytt type</dpadVertical>
+    <dpadHorizontal>Bytt farge</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>New Position</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>Ny plass</leftStick>
+    <rightStick>Drei kamera</rightStick>
+    <leftShoulder>Zoom ut</leftShoulder>
+    <rightShoulder>Zoom inn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointNodeFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Color
-      [Tab] Change Type
+      [leftarrow][rightarrow] Bytt farge
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Drag Node
-      [Shift]+&lt;leftmouse&gt; Raise/Lower Node
-      [X] Whole Path Mode
+      &lt;leftmouse&gt; Dra node
+      [Shift]+&lt;leftmouse&gt; Hev/senk node
+      [X] Hele stien
 
-      [Space]+&lt;leftmouse&gt; Add More Nodes
-      [Ctrl]+&lt;leftmouse&gt; Delete Node
+      [Space]+&lt;leftmouse&gt; Legg til flere noder
+      [Ctrl]+&lt;leftmouse&gt; Slett node
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEdgeFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Color
-      [Tab] Change Type
+      [leftarrow][rightarrow] Bytt farge
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Drag Edge
-      [Shift]+&lt;leftmouse&gt; Raise/Lower Edge
-      [X] Whole Path Mode
+      &lt;leftmouse&gt; Dra kant
+      [Shift]+&lt;leftmouse&gt; Hev/senk kant
+      [X] Hele stien
 
-      [Space]+&lt;leftmouse&gt; Split Edge
-      [Ctrl]+&lt;leftmouse&gt; Delete Edge
+      [Space]+&lt;leftmouse&gt; Del kant
+      [Ctrl]+&lt;leftmouse&gt; Slett kant
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointPathFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Color
-      [Tab] Change Type
+      [leftarrow][rightarrow] Bytt farge
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Drag Path
-      [Shift]+&lt;leftmouse&gt; Raise/Lower Path
-      [X] Node/Edge Mode
+      &lt;leftmouse&gt; Dra sti
+      [Shift]+&lt;leftmouse&gt; Hev/senk sti
+      [X] Node/kant
 
-      [Space]+&lt;leftmouse&gt; Add More Nodes
-      [Ctrl]+&lt;leftmouse&gt; Delete Path
+      [Space]+&lt;leftmouse&gt; Legg til flere noder
+      [Ctrl]+&lt;leftmouse&gt; Slett sti
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Tool Menu
+      [Esc] Verktøymeny
     </keyMouse>
   </overlay>
 
@@ -2256,31 +2242,31 @@
     <id>EditWayPointAddFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Color
-      [Tab] Change Type
+      [leftarrow][rightarrow] Bytt farge
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Add Node and Continue
-      [Alt]+&lt;leftmouse&gt; Add Node and Done
+      &lt;leftmouse&gt; Legg til node og fortsett
+      [Alt]+&lt;leftmouse&gt; Legg til node og avslutt
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Done Adding
+      [Esc] Ferdig
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEndFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Color
-      [Tab] Change Type
+      [leftarrow][rightarrow] Bytt farge
+      [Tab] Bytt type
 
-      &lt;leftmouse&gt; Done Adding
+      &lt;leftmouse&gt; Ferdig
 
-      &lt;rightmouse&gt; Orbit Camera
-      [PgUp][PgDn] Zoom In/Out
+      &lt;rightmouse&gt; Drei kamera
+      [PgUp][PgDn] Zoom inn/ut
 
-      [Esc] Done Adding
+      [Esc] Ferdig
     </keyMouse>
   </overlay>
 
@@ -2290,10 +2276,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<back>]]> to edit.</bottom>
+    <bottom mid="false">Trykk &lt;back&gt; for å endre.</bottom>
 
-    <keyMouseBottom>Press [Esc] to edit.</keyMouseBottom>
-    <touchBottom>Tap here to edit.</touchBottom>
+    <keyMouseBottom>Trykk [Esc] for å endre.</keyMouseBottom>
+    <touchBottom>Trykk her for å endre.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2302,10 +2288,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<a>]]> to continue.</bottom>
+    <bottom mid="false">Trykk &lt;a&gt; for å fortsette.</bottom>
 
-    <keyMouseBottom>Press [Enter] to continue.</keyMouseBottom>
-    <touchBottom>Tap here to continue.</touchBottom>
+    <keyMouseBottom>Trykk [Enter] for å fortsette.</keyMouseBottom>
+    <touchBottom>Trykk her for å fortsette.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2313,15 +2299,15 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Resume</a>
-    <bottom>Game paused, press <![CDATA[<a>]]> to resume.</bottom>
+    <a>Fortsett</a>
+    <bottom>Spillet er satt på pause, trykk &lt;a&gt; for å fortsette.</bottom>
 
     <keyMouse>
-      [Pause] Resume
+      [Pause] Fortsett
     </keyMouse>
 
-    <keyMouseBottom>Game paused, press [Pause] to resume.</keyMouseBottom>
-    <touchBottom>Game paused, tap here to resume.</touchBottom>
+    <keyMouseBottom>Spillet er satt på pause, trykk [Pause] for å fortsette.</keyMouseBottom>
+    <touchBottom>Spillet er satt på pause, trykk her for å fortsette.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2335,156 +2321,156 @@
 
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Page</x>
-    <b>Close</b>
+    <y>Skriv ut kode</y>
+    <x>Kopier side</x>
+    <b>Lukk</b>
     <a></a>
-    <leftTrigger>Cut Page</leftTrigger>
-    <rightTrigger>Paste Page</rightTrigger>
+    <leftTrigger>Klipp ut side</leftTrigger>
+    <rightTrigger>Lim inn side</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Switch Page
-      [Delete] Cut Page
-      [Insert] Paste Page
-      [Esc] Back
-      [Ctrl-P] Print Kode
+      [leftarrow][rightarrow] Bytt side
+      [Delete] Klipp ut side
+      [Insert] Lim inn side
+      [Esc] Tilbake
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Switch Page
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; Bytt side
+      &lt;touchHold&gt; Valg
     </touch>    
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Page</x>
-    <b>Close</b>
+    <y>Skriv ut kode</y>
+    <x>Kopier side</x>
+    <b>Lukk</b>
     <a></a>
-    <leftTrigger>Cut Page</leftTrigger>
-    <rightTrigger ghosted="true">Paste Page</rightTrigger>
+    <leftTrigger>Klipp ut side</leftTrigger>
+    <rightTrigger ghosted="true">Lim inn side</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Switch Page
-      [Delete] Cut Page
-      [Esc] Back
-      [Ctrl-P] Print Kode
+      [leftarrow][rightarrow] Bytt side
+      [Delete] Klipp ut side
+      [Esc] Tilbake
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Switch Page
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; Bytt side
+      &lt;touchHold&gt; Valg
     </touch>
     
   </overlay>
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Row</x>
-    <b>Close</b>
-    <a>Move Row</a>
-    <leftTrigger>Cut Row</leftTrigger>
-    <rightTrigger>Paste Row</rightTrigger>
+    <y>Skriv ut kode</y>
+    <x>Kopier rad</x>
+    <b>Lukk</b>
+    <a>Flytt rad</a>
+    <leftTrigger>Klipp ut rad</leftTrigger>
+    <rightTrigger>Lim inn rad</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Pick Up Row
-      &lt;rightmouse&gt; Cut Row
-      [Enter] Pick Up Row
-      [Tab] Next Page
-      [Shift][Tab] Prev Page
-      [Delete] Cut Row
-      [Insert] Paste Row
-      [Esc] Back
-      [Ctrl-P] Print Kode
+      &lt;leftmouse&gt; Plukk opp rad
+      &lt;rightmouse&gt; Klipp ut rad
+      [Enter] Plukk opp rad
+      [Tab] Neste side
+      [Shift][Tab] Forrige side
+      [Delete] Klipp ut rad
+      [Insert] Lim inn rad
+      [Esc] Tilbake
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; Velg rad
+      &lt;drag&gt; Flytt rad
+      &lt;touchHold&gt; Valg
     </touch>
 
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Row</x>
-    <b>Close</b>
-    <a>Move Row</a>
-    <leftTrigger>Cut Row</leftTrigger>
-    <rightTrigger ghosted="true">Paste Row</rightTrigger>
+    <y>Skriv ut kode</y>
+    <x>Kopier rad</x>
+    <b>Lukk</b>
+    <a>Flytt rad</a>
+    <leftTrigger>Klipp ut rad</leftTrigger>
+    <rightTrigger ghosted="true">Lim inn rad</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Pick Up Row
-      &lt;rightmouse&gt; Cut Row
-      [Enter] Pick Up Row
-      [Tab] Next Page
-      [Shift][Tab] Prev Page
-      [Delete] Cut Row
-      [Esc] Back
-      [Ctrl-P] Print Kode
+      &lt;leftmouse&gt; Plukk opp rad
+      &lt;rightmouse&gt; Klipp ut rad
+      [Enter] Plukk opp rad
+      [Tab] Neste side
+      [Shift][Tab] Forrige side
+      [Delete] Klipp ut rad
+      [Esc] Tilbake
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options      
+      &lt;tap&gt; Velg rad
+      &lt;drag&gt; Flytt rad
+      &lt;touchHold&gt; Valg      
     </touch>
     
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Print Kode</y>
+    <y>Skriv ut kode</y>
     <x></x>
-    <b>Close</b>
-    <leftStick>Change Row Priority</leftStick>
-    <a>Put Row Here</a>
+    <b>Lukk</b>
+    <leftStick>Endre radens prioritet</leftStick>
+    <a>Sett raden her</a>
     <bottom></bottom>
 
     <keyMouse>
-      [uparrow] Move Up
-      [downarrow] Move Down
-      [rightarrow] Indent Block
-      [leftarrow] Unindent Block
-      [Enter] Put Here
-      [Ctrl-P] Print Kode
+      [uparrow] Flytt opp
+      [downarrow] Flytt ned
+      [rightarrow] Rykk inn blokken
+      [leftarrow] Rykk ut blokken
+      [Enter] Sett her
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; Velg rad
+      &lt;drag&gt; Flytt rad
+      &lt;touchHold&gt; Valg
 
     </touch>
   </overlay>
   <overlay>
     <id>Tile</id>
-    <y>Help</y>
-    <x>Delete Tile</x>
-    <b>Close</b>
-    <a>Change Tile</a>
-    <leftTrigger>Delete Tile</leftTrigger>
+    <y>Hjelp</y>
+    <x>Slett brikke</x>
+    <b>Lukk</b>
+    <a>Bytt brikke</a>
+    <leftTrigger>Slett brikke</leftTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Add/Change Tile
-      &lt;rightmouse&gt; Delete Tile
-      [Enter] Add/Change Tile
-      [Tab] Next Page
-      [Shift][Tab] Prev Page
-      [Delete] Delete Tile
-      [Esc] Return
-      [Ctrl-P] Print Kode
+      &lt;leftmouse&gt; Legg til/bytt brikke
+      &lt;rightmouse&gt; Slett brikke
+      [Enter] Legg til/bytt brikke
+      [Tab] Neste side
+      [Shift][Tab] Forrige side
+      [Delete] Slett brikke
+      [Esc] Tilbake
+      [Ctrl-P] Skriv ut kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Add/Change Tile
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; Legg til/bytt brikke
+      &lt;touchHold&gt; Valg
     </touch>
   </overlay>
   <overlay>
@@ -2492,8 +2478,8 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Select</a>
-    <bottom>World Settings</bottom>
+    <a>Velg</a>
+    <bottom>Verdensinnstillinger</bottom>
   </overlay>
   <overlay>
     <id>EditObjectParameters</id>
@@ -2501,34 +2487,34 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>Character Settings</bottom>
+    <bottom>Karakterinnstillinger</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
-    <a>Change</a>
-    <dpadVertical>Switch Property</dpadVertical>
+    <b>Avslutt</b>
+    <a>Endre</a>
+    <dpadVertical>Bytt egenskap</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>UIGridPictureList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
+    <b>Avslutt</b>
     <a></a>
-    <dpadHorizontal>Left/Right to Change</dpadHorizontal>
-    <dpadVertical>Switch Property</dpadVertical>
+    <dpadHorizontal>Venstre/høyre for å endre</dpadHorizontal>
+    <dpadVertical>Bytt egenskap</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>UIGridTextList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
-    <a>Select Next Option</a>
-    <dpadVertical>Switch Property</dpadVertical>
+    <b>Avslutt</b>
+    <a>Velg neste valg</a>
+    <dpadVertical>Bytt egenskap</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2546,92 +2532,92 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Start Game</a>
+    <a>Start spillet</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Press &lt;a&gt; to Start Game</bottom>
+    <bottom>Trykk &lt;a&gt; for å starte spillet</bottom>
 
     <keyMouse>
-      [Enter] Start Game
+      [Enter] Start spillet
     </keyMouse>
-    <keyMouseBottom>Press [Enter] to Start Game</keyMouseBottom>
-    <touchBottom>Tap here to Start Game</touchBottom>
+    <keyMouseBottom>Trykk [Enter] for å starte spillet</keyMouseBottom>
+    <touchBottom>Trykk her for å starte spillet</touchBottom>
   </overlay>
 
   <overlay>
     <id>ModularMenu</id>
-    <a>Select</a>
-    <leftStick>Change Selection</leftStick>
+    <a>Velg</a>
+    <leftStick>Bytt valg</leftStick>
   </overlay>
   <overlay>
     <id>ModularPictureList</id>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Setting
-      [Esc] Back
+      [leftarrow][rightarrow] Endre innstilling
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCameraMode</id>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
+    <dpadHorizontal>Bytt valg</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Change Camera
-      [X] Set Camera
-      [Esc] Back
+      [leftarrow][rightarrow] Bytt kamera
+      [X] Sett kamera
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckbox</id>
-    <a>Change</a>
+    <a>Endre</a>
     <keyMouse>
-      [Enter] Change
-      [Esc] Back
+      [Enter] Endre
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularNextLevel</id>
-    <a>Change</a>
+    <a>Endre</a>
     <keyMouse>
-      [Enter] Change
-      [Esc] Back
+      [Enter] Endre
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularSlider</id>
-    <dpadHorizontal>Change Value</dpadHorizontal>
+    <dpadHorizontal>Endre verdi</dpadHorizontal>
     <keyMouse>
-      [leftarrow][rightarrow] Change Value
-      [Esc] Back
+      [leftarrow][rightarrow] Endre verdi
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
-    <a>Change</a>
+    <a>Endre</a>
     <keyMouse>
-      [Enter] Change Selection
-      [Esc] Back
+      [Enter] Bytt valg
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckboxList</id>
-    <a>Change</a>
-    <b>Done</b>
+    <a>Endre</a>
+    <b>Ferdig</b>
     <keyMouse>
-      [uparrow][downarrow] Select Tag
-      [Enter] Toggle Tag
-      [Esc] Back
+      [uparrow][downarrow] Velg merkelapp
+      [Enter] Merkelapp av/på
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>View Change History</a>
-    <x>Delete Change History</x>
+    <a>Vis endringslogg</a>
+    <x>Slett endringslogg</x>
     <keyMouse>
-      [A] View Change History
-      [X] Delete Change History
-      [Esc] Back
+      [A] Vis endringslogg
+      [X] Slett endringslogg
+      [Esc] Tilbake
     </keyMouse>
   </overlay>
 

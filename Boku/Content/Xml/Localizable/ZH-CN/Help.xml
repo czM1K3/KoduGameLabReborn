@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我听到 Kodu 的声音时，朝着它前进。</description>
+      <description>当我听到 Kodu 时，朝它移动。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我的分数达到 100 点时，即为此游戏的赢家。</description>
+      <description>当我得到100分时，游戏胜利。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -99,7 +99,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我的体力为 0 点时，结束游戏。</description>
+      <description>当我的生命值为0时，结束游戏。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>被飞船抓住时，变成红色。</description>
+      <description>被飞船拿着时，把自己变成红色。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>当 1 号玩家按下 A 按钮时，直接对他发射粉红色火箭。</description>
+      <description>当1号玩家按下 A 按钮时，笔直向上发射一枚粉红色导弹。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>身处于特定地域时，治疗自己 10 点体力。</description>
+      <description>在某种地形上时，给自己恢复10点生命值。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>无论我看到什么都避开它。</description>
+      <description>当我看到任何东西时，避开它。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>身处于特定类型的水中时，跳一次。仅特定角色会跳跃。</description>
+      <description>在某种水里时，跳一次。只有部分角色会跳。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>在 0 至 5 秒间，弹射岩石。</description>
+      <description>每隔0到5秒之间的某个时间，发射一块岩石。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>在 5 至 10 秒间，弹射钱币。</description>
+      <description>每隔5到10秒之间的某个时间，发射一枚金币。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我的分数超过 20 点时，即为此游戏的赢家。</description>
+      <description>当我的分数超过20分时，游戏胜利。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我看到 Kody 在附近时，说几句话。</description>
+      <description>当我看到附近有 Kodu 时，说点什么。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>每次都要播放声音。</description>
+      <description>一直播放声音。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>持续保持近距离。仅适用于某些角色。</description>
+      <description>一直保持关闭。只对部分角色有效。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>持续开启。仅适用于某些角色。</description>
+      <description>一直保持开启。只对部分角色有效。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我射击时，如果击中机器人，使其昏迷。</description>
+      <description>当我的弹药打中任何机器人时，把它击晕。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我射击时，如果击中鬼火，则消灭它。</description>
+      <description>当我的弹药打中鬼火时，把它击倒。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我射击时，如果击中水雷，使其爆炸。</description>
+      <description>当我的弹药打中水雷时，让它爆炸。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我射击时，如果击中水雷，使其消失。</description>
+      <description>当我的弹药打中人造卫星时，让它消失。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -510,7 +510,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我处于特定类型地域时，把我带的东西都丢掉。</description>
+      <description>当我处于特定类型地形时，把我带的东西都丢掉。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -536,7 +536,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我体力为 0 时，重设游戏。</description>
+      <description>当我生命值为 0 时，重置游戏。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我射击时，如果击中船，就减去一点。</description>
+      <description>当我的弹药打中船时，扣1分。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>按下 A 按钮时，让摄影机跟着我。</description>
+      <description>按下 A 按钮时，让镜头跟着我。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>按下 B 按钮时，让摄影机忽略我。</description>
+      <description>按下 B 按钮时，让镜头忽略我。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>移动左游戏杆时，向上或向下飞。</description>
+      <description>移动左摇杆时，向上或向下飞。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>移动左游戏杆时，向右转。</description>
+      <description>移动左摇杆时，向右转。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我的火箭击中黄色的 Kodu 时，减少 Kodu 5 点体力。</description>
+      <description>当我的导弹打中黄色 Kodu 时，让它损失5点生命值。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>移动右游戏杆时，以南北轴方向移动。</description>
+      <description>移动右摇杆时，以南北轴方向移动。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>移动右游戏杆时，以东西轴方向移动。</description>
+      <description>移动右摇杆时，以东西轴方向移动。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>按下左发射键时，缓慢地向前移动。</description>
+      <description>按下左扳机键时，缓慢地向前移动。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>按下右发射键时，快速地向前移动。</description>
+      <description>按下右扳机键时，快速地向前移动。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我听见竞技场的声音时，向天空发射出一颗大心。</description>
+      <description>当我听到竞技场声音时，用力向高空发射一颗爱心。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我的火箭击中绿色 Kodu 时，为红色分数增加 5 点。</description>
+      <description>当我的导弹打中绿色 Kodu 时，给红色分数加5分。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>发射一次火箭。</description>
+      <description>发射一次导弹。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当我碰到岩石，给蓝队 1 分。</description>
+      <description>当我撞到岩石时，给蓝队加1分。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>当左游戏杆移动时，移动我的角色。</description>
+      <description>当左摇杆移动时，移动我的角色。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,7 +870,7 @@
       <value>
         <ActorHelp>
           <description>
-			Kodu 行动较缓慢，并且难以爬上陡峭的山坡。
+			Kodu 走得有点慢，很难爬上陡坡。
 		  </description>
           <upid>filter.boku</upid>
           <programs>
@@ -883,7 +883,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的 Kodu。左游戏杆控制行动。A 按钮可让 Kodu 跳跃。
+				创造你可以驾驶的 Kodu。左摇杆控制行动。A 按钮可让 Kodu 跳跃。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -950,7 +950,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1017,6 +1017,64 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>蛤蜊是可以打开和合上的角色。</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>创造一只会打开和合上的蛤蜊。</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>打开和合上</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>海星可以生活在陆地上，也可以生活在水里。</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
 	
 	<!-- ====================  CLAM ==========================-->
 	<item>
@@ -1026,19 +1084,17 @@
       <value>
         <ActorHelp>
           <upid>filter.clam</upid>
-          <description>
-			蛤蜊是可以打开及合上的角色。
-		  </description>
+          
 
           <programs>
 			<!-- Enter the example program here -->
 			<ExampleProgram>
-              <description>创造会打开及上的蛤蜊。</description>
-              <tileUpid>actuator.open</tileUpid>
+              
+              
               <pages>
 
                 <ExamplePage>
-                  <description>打开及合上</description>
+                  
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1073,7 +1129,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>海星可以生活在陆地上，也可以生活在水中。</description>
+          
 
           <programs>
           </programs>
@@ -1239,7 +1295,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1270,13 +1326,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的加农炮。左游戏杆控制行动。A 按钮可让加农炮跳跃。
+				创造你可以驾驶的加农炮。左摇杆控制行动。A 按钮可让加农炮跳跃。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-				  这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+				  这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1306,7 +1362,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1394,7 +1450,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1425,13 +1481,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的飞鱼。左游戏杆控制行动。
+				创造你可以驾驶的飞鱼。左摇杆控制行动。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1454,7 +1510,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1529,20 +1585,20 @@
       <value>
         <ActorHelp>
           <description>
-			喷射机通常会沿着地面巡航，但你可以编排向上飞或向下飞的程序。
+			喷气机通常会沿着地面巡航，但你可以编排向上飞或向下飞的程序。
 		  </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-				创造寻找和吃苹果的喷射机。
+				创造寻找和吃苹果的喷气机。
 			  </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1573,13 +1629,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的喷射机。左游戏杆控制行动。
+				创造你可以驾驶的喷气机。左摇杆控制行动。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1596,13 +1652,13 @@
 
             <ExampleProgram>
               <description>
-				创造跟着绿色路径行动的喷射机。
+				创造跟着绿色路径行动的喷气机。
 			  </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1619,7 +1675,7 @@
 
             <ExampleProgram>
               <description>
-				创造使用页面在两个不同的行为间切换的喷射机。按下 A 按钮，在发出红光及发出蓝光间切换。
+				创造使用页面在两个不同的行为间切换的喷气机。按下 A 按钮，在发出红光及发出蓝光间切换。
 			  </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1684,13 +1740,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的船。左游戏杆控制行动。
+				创造你可以驾驶的船。左摇杆控制行动。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1713,7 +1769,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1761,13 +1817,13 @@
 
             <ExampleProgram>
               <description>
-				创造使用者控制的单轮车。左游戏杆控制行动。A 按钮可让单轮车跳跃。
+				创造玩家控制的单轮车。左摇杆控制行动。A 按钮可让单轮车跳跃。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1801,20 +1857,20 @@
       <value>
         <ActorHelp>
           <description>
-			炮台不会移动，但可以藉由关闭炮台，将自己隐身于地底下。关闭时为无敌状态。
+			炮台不会移动，但可以通过关闭炮台，将自己隐身于地底下。关闭时为无敌状态。
 		  </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-				创造使用者控制的炮台。Y 和 A 按钮可以开启和关闭炮台。B 按钮可以发射火箭。
+				创造玩家控制的炮台。Y 和 A 按钮可以开启和关闭炮台。B 按钮可以发射导弹。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1862,13 +1918,13 @@
 
             <ExampleProgram>
               <description>
-				创造使用者控制的潜水艇。左游戏杆控制行动。Y 和 A 按钮可让潜水艇浮出水面及潜水。
+				创造玩家控制的潜水艇。左摇杆控制行动。Y 和 A 按钮可让潜水艇浮出水面及潜水。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1909,19 +1965,19 @@
       <value>
         <ActorHelp>
           <description>
-			你可以编排风扇的程序，让它将对象吹开，或是将对象拉过来。
+			可以给风扇编程，让它把物体吹开或吸过来。
 		  </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-				创造寻找及追踪飞碟的光源。
+				创造一个寻找并跟随飞碟的风扇。
 			  </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1961,7 +2017,7 @@
 		  
 			<!-- Enter the example program here -->
 			<ExampleProgram>
-              <description>创造可以伪装自己，并且再次回复常态的章鱼。</description>
+              <description>创造可以伪装自己，并且再次恢复原样的章鱼。</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2033,7 +2089,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2074,13 +2130,13 @@
 
             <ExampleProgram>
               <description>
-				创造寻找及追踪其它鬼火的鬼火。
+				创造寻找及追踪其他鬼火的鬼火。
 			  </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2114,20 +2170,20 @@
       <value>
         <ActorHelp>
           <description>
-			飞碟是速度最快且最灵活的角色。它们可以立即改变方向。
+			飞碟是最快、最灵活的角色。它可以瞬间改变方向。
 		  </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-				创造会抓取和移动苹果的飞碟。此范例使用了多个页面。
+				创造会抓取和移动苹果的飞碟。此示例使用了多个页面。
 			  </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2163,7 +2219,7 @@
 
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2192,7 +2248,7 @@
 
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2217,13 +2273,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的飞碟。左游戏杆控制行动，右游戏杆射击。
+				创造你可以驾驶的飞碟。左摇杆控制行动，右摇杆射击。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2265,13 +2321,13 @@
 
             <ExampleProgram>
               <description>
-				创造使用者控制的飞艇。左游戏杆控制行动。
+				创造玩家控制的飞艇。左摇杆控制行动。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2305,13 +2361,13 @@
 
             <ExampleProgram>
               <description>
-				创造使用者控制的热气球。左游戏杆控制行动。Y 和 A 按钮可让热气球上升和下降。
+				创造玩家控制的热气球。左摇杆控制行动。Y 和 A 按钮可让热气球上升和下降。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2391,13 +2447,13 @@
 
             <ExampleProgram>
               <description>
-				创造你可以驾驶的乌龟。左游戏杆控制行动。A 按钮可以让乌龟藏进自己的壳中，Y 按钮可以让乌龟不再隐藏。
+				创造你可以驾驶的乌龟。左摇杆控制行动。A 按钮可以让乌龟藏进自己的壳中，Y 按钮可以让乌龟不再隐藏。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2454,7 +2510,7 @@
       <value>
         <ActorHelp>
           <description>
-			云是为了向我们的好天气表达敬意。
+			云是为了向我们雷德蒙德的天气致敬。
 		  </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2470,7 +2526,7 @@
       <value>
         <ActorHelp>
           <description>
-			水雷浑身长满了刺，可以伸出来，也可以缩回去。使用「开启」秀出这些刺，使用「关闭」可以收回这些刺。
+			水雷身上的尖刺可以伸出或收起。用“开启”动作伸出尖刺，用“关闭”动作收起来。
 		  </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2582,7 +2638,7 @@
       <value>
         <ActorHelp>
           <description>
-			苹果很好吃，丢苹果也很好玩。
+			苹果很好吃，发射起来也很好玩。
 		  </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2662,7 +2718,7 @@
       <value>
         <ActorHelp>
           <description>
-			当火星漫游车扫描未知的岩石，将其显示为火成岩。
+			一块未知岩石，漫游车扫描后会发现它是火成岩。
 		  </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2734,7 @@
       <value>
         <ActorHelp>
           <description>
-			当火星漫游车扫描未知的岩石，将其显示为沉积岩。
+			一块未知岩石，漫游车扫描后会发现它是沉积岩。
 		  </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2710,7 +2766,7 @@
       <value>
         <ActorHelp>
           <description>
-			所有经典的大型电玩，都一定会有金币。
+			每个经典街机游戏都少不了金币。
 		  </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2726,7 +2782,7 @@
       <value>
         <ActorHelp>
           <description>
-			可为其编排程序，或到处踢着玩。不管是哪种方式，这就是颗球。
+			可以给它编程，也可以踢着玩。不管怎样，它就是个球。
 		  </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2748,13 +2804,13 @@
           <programs>
             <ExampleProgram>
               <description>
-				创造城堡，让某些东西碰上它时，会自行被撞飞。
+				创造一座城堡，有东西撞到它时就爆炸。
 			  </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2781,7 +2837,7 @@
       <value>
         <ActorHelp>
           <description>
-			这些对恢复体力很有用。
+			很适合用作回血道具。
 		  </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2797,7 +2853,7 @@
       <value>
         <ActorHelp>
           <description>
-			这和飞弹的效果一样好。
+			很适合用作弹药包。
 		  </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2813,7 +2869,7 @@
       <value>
         <ActorHelp>
           <description>
-			无论什么样的游戏，这些令人叹为观止的工厂都是最佳地标。
+			无论什么游戏，ACME 工厂都是很棒的地标。
 		  </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2885,7 @@
       <value>
         <ActorHelp>
           <description>
-			无论什么样的游戏，这些可爱的小屋都是最佳地标。
+			无论什么游戏，小屋都是很棒的地标。
 		  </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2901,7 @@
       <value>
         <ActorHelp>
           <description>
-			路径非常弹性。你可以使用它们定义机器人要遵循的路径。一般来说，我们看不到路径，但变更路径类型，可将它们变成道路或墙。编排机器人遵循路径的程序时，你也可以设定它们要遵循的路径颜色。变更路径颜色的方法与变更机器人颜色的方法相同。在世界选项中，你可以选择「侦错路径追踪」，以便在运转你的世界时，将其显示为看不见的路径。
+			路径非常灵活。你可以用它给机器人规定要走的路线。路径通常是看不见的，但更改路径类型可以把它变成道路或墙。给机器人编程沿路径移动时，还可以指定跟随哪种颜色的路径。路径颜色的更改方法和机器人一样。在世界设置中勾选“调试：路径跟随”，运行世界时就能显示原本看不见的路径。
 		  </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2918,7 @@
       <value>
         <ActorHelp>
           <description>
-			路径非常弹性。你可以使用它们定义机器人要遵循的路径。一般来说，在游戏运作时，我们看不到路径。编排机器人遵循路径的程序时，你也可以设定它们要遵循的路径颜色。变更路径颜色的方法与变更机器人颜色的方法相同。在世界选项中，你可以选择「侦错路径追踪」，以便在运转你的世界时，将其显示为看不见的路径。
+			路径非常灵活。你可以用它给机器人规定要走的路线。游戏运行时，路径通常是看不见的。给机器人编程沿路径移动时，还可以指定跟随哪种颜色的路径。路径颜色的更改方法和机器人一样。在世界设置中勾选“调试：路径跟随”，运行世界时就能显示原本看不见的路径。
 		  </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2879,7 +2935,7 @@
       <value>
         <ActorHelp>
           <description>
-			花朵路径能让你在世界中排放各种样式的花朵。
+			花丛路径让你在世界里摆出花朵图案。
 		  </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2943,7 +2999,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>
@@ -2994,7 +3050,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-					这是页面说明。非用于竞赛说明，而是用于编排程序说明。
+					这是页面说明。非用于竞赛说明，而是用于编程说明。
 				  </description>
                   <reflexes>
                     <reflex>

@@ -1,0 +1,685 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Crumbs>
+
+    <!--  To HomeMenu, yes you can get here from anywhere -->
+    <Crumb id="HomeMenu0">
+      <gamepadText>Trykk &lt;start&gt; for å gå til Hjem-menyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå til Hjem-menyen.</mouseText>
+      <touchText>Trykk nederst på skjermen for å gå til Hjem-menyen.</touchText>
+    </Crumb>
+
+
+
+    <!--  From InGame  -->
+    <Crumb id="MouseCameraMove0">
+      <gamepadText>Trykk &lt;back&gt; for å gå til redigeringsmodus.</gamepadText>
+      <mouseText>Trykk [esc] for å gå til redigeringsmodus.</mouseText>
+      <touchText>Trykk nederst på skjermen for å gå til redigeringsmodus.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Trykk &lt;back&gt; for å gå til redigeringsmodus.</gamepadText>
+      <mouseText>Trykk [esc] for å gå til redigeringsmodus.</mouseText>
+      <touchText>Trykk nederst på skjermen for å gå til redigeringsmodus.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject0">
+      <gamepadText>Trykk &lt;back&gt; for å gå til redigeringsmodus.</gamepadText>
+      <mouseText>Trykk [esc] for å gå til redigeringsmodus.</mouseText>
+      <touchText>Trykk nederst på skjermen for å gå til redigeringsmodus.</touchText>
+    </Crumb>
+
+    <!--  From MainMenu  -->
+    <Crumb id="InGame0">
+      <gamepadText>Velg FORTSETT og trykk &lt;a&gt;.</gamepadText>
+      <mouseText>Klikk på FORTSETT.</mouseText>
+      <touchText>Trykk på FORTSETT.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu0">
+      <gamepadText>Velg LAST INN VERDEN og trykk &lt;a&gt;.</gamepadText>
+      <mouseText>Klikk på LAST INN VERDEN.</mouseText>
+      <touchText>Trykk på LAST INN VERDEN.</touchText>
+    </Crumb>
+
+    <Crumb id="OptionsMenu0">
+      <gamepadText>Velg ALTERNATIVER og trykk &lt;a&gt;.</gamepadText>
+      <mouseText>Klikk på ALTERNATIVER.</mouseText>
+      <touchText>Trykk på ALTERNATIVER.</touchText>
+    </Crumb>
+
+    <Crumb id="HelpScreens0">
+      <gamepadText>Velg HJELP og trykk &lt;a&gt;.</gamepadText>
+      <mouseText>Klikk på HJELP.</mouseText>
+      <touchText>Trykk på HJELP.</touchText>
+    </Crumb>
+
+    <!--  From SharingHub DEPRICATED: XBOX ONLY -->
+
+    <!--  From SharingSession DEPRICATED: XBOX ONLY -->
+
+    <!--  From OptionsMenu  -->
+    <Crumb id="MainMenu1">
+      <gamepadText>Trykk &lt;b&gt; for å gå tilbake til hovedmenyen.</gamepadText>
+      <mouseText>Trykk [esc] eller klikk utenfor menyvalgene for å gå tilbake til hovedmenyen.</mouseText>
+      <touchText>Trykk [esc] eller trykk utenfor menyvalgene for å gå tilbake til hovedmenyen.</touchText>
+    </Crumb>
+
+    <!--  From HelpScreens  -->
+    <Crumb id="MainMenu2">
+      <gamepadText>Trykk &lt;b&gt; for å gå tilbake til hovedmenyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til hovedmenyen.</mouseText>
+      <tapText>Trykk nede til venstre for å gå tilbake til hovedmenyen.</tapText>
+    </Crumb>
+
+    <!--  From LoadLevelMenu  -->
+    <Crumb id="Unknown0">
+      <gamepadText>Trykk &lt;b&gt; for å gå tilbake til hovedmenyen.</gamepadText>
+      <mouseText>Klikk på de grønne pilene for å bla, og klikk på et spill for å velge det.
+        Bruk [leftarrow][rightarrow] for å bla, og trykk [enter] for å velge spill.</mouseText>
+      <touchText>Trykk på de grønne pilene eller dra for å bla, og trykk på et spill for å velge det.</touchText>
+    </Crumb>
+
+    <Crumb id="MainMenu3">
+      <gamepadText>Trykk &lt;b&gt; for å gå tilbake til hovedmenyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til hovedmenyen.</mouseText>
+      <touchText>Trykk [esc] for å gå tilbake til hovedmenyen.</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu1">
+      <gamepadText>Trykk &lt;b&gt; for å gå tilbake til Hjem-menyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til Hjem-menyen.</mouseText>
+      <touchText>Trykk [esc] for å gå tilbake til Hjem-menyen.</touchText>
+    </Crumb>
+
+    <!--  ToolMenu from any tool to every other. Gamepad only.  -->
+
+    <Crumb id="InGame1">
+      <gamepadText>Bruk avtrekkerne til å velge Spill &lt;play&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject1">
+      <gamepadText>Bruk avtrekkerne til å velge Objektverktøyet &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObjectFocus to get to Programming -->
+    <Crumb id="GamepadEditObjectFocus0">
+      <gamepadText>Trykk &lt;a&gt; for å programmere objekter.</gamepadText>
+      <mouseText></mouseText>
+      <touchText>Trykk på &lt;Kodu&gt; for å programmere objekter.</touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObject to get to Programming -->
+    <Crumb id="Programming0">
+      <gamepadText>Bruk avtrekkerne til å velge Objektverktøyet &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSmoothLevel0">
+      <gamepadText>Bruk avtrekkerne til å velge verktøyet Glatt/flat terreng &lt;terrainsmoothlevel&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainPaint0">
+      <gamepadText>Bruk avtrekkerne til å velge verktøyet Mal terreng &lt;terrainpaint&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSpikeyHilly0">
+      <gamepadText>Bruk avtrekkerne til å velge verktøyet Piggete/kupert terreng &lt;terrainspikeyhilly&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainUpDown0">
+      <gamepadText>Bruk avtrekkerne til å velge verktøyet Hev/senk terreng &lt;terrainUpDown&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWater0">
+      <gamepadText>Bruk avtrekkerne til å velge vannverktøyet &lt;water&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuDeleteObjects0">
+      <gamepadText>Bruk avtrekkerne til å velge verktøyet Slett objekter &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWorldSettings0">
+      <gamepadText>Bruk avtrekkerne til å velge Verdensinnstillinger &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  GamePad Tools, from any tool back to the ToolBar -->
+
+    <Crumb id="ToolMenuEditObject2">
+      <gamepadText>Trykk &lt;back&gt; for å gå til verktøymenyen.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject3">
+      <gamepadText>Trykk &lt;back&gt; for å avslutte.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Gamepad tools, from toolbar to actual tool  -->
+
+    <Crumb id="InGame2">
+      <gamepadText>Trykk &lt;a&gt; for å starte spillet ditt.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject0">
+      <gamepadText>Trykk &lt;a&gt; for å legge til, programmere eller endre objekter.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSmoothLevel0">
+      <gamepadText>Trykk &lt;a&gt; for å endre terrenget.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint0">
+      <gamepadText>Trykk &lt;a&gt; for å legge til eller male terreng.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSpikeyHilly0">
+      <gamepadText>Trykk &lt;a&gt; for å endre terrenget.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject1">
+      <gamepadText>Trykk &lt;a&gt; for å legge til, programmere eller endre objekter.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainUpDown0">
+      <gamepadText>Trykk &lt;a&gt; for å heve og senke terrenget.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater0">
+      <gamepadText>Trykk &lt;a&gt; for å legge til eller endre vann.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadDeleteObjects0">
+      <gamepadText>Trykk &lt;a&gt; for å bruke verktøyet Slett objekter &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWorldSettings0">
+      <gamepadText>Trykk &lt;a&gt; for å endre Verdensinnstillinger &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- From gamepad tools back to tool menu -->
+    <Crumb id="ToolMenuEditObject4">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainPaint1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainUpDown1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSmoothLevel1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSpikeyHilly1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuWater1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuDeleteObjects1">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="InGame3">
+      <gamepadText>Trykk &lt;back&gt; for å gå tilbake til verktøymenyen</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Mouse Tools, from every tool to every other tool -->
+
+    <Crumb id="MousePlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Spill &lt;play&gt; for å starte spillet ditt.</mouseText>
+      <touchText>Trykk på Spill &lt;play&gt; for å starte spillet ditt.</touchText>
+    </Crumb>
+    <Crumb id="InGame4">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Spill &lt;play&gt; for å starte spillet ditt.</mouseText>
+      <touchText>Trykk på Spill &lt;play&gt; for å starte spillet ditt.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Hjem-meny &lt;homemenu&gt;</mouseText>
+      <touchText>Trykk på Hjem-meny &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu3">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Hjem-meny &lt;homemenu&gt;</mouseText>
+      <touchText>Trykk på Hjem-meny &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Flytt kamera &lt;cameramove&gt;</mouseText>
+      <touchText>Trykk på Flytt kamera &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Objektverktøyet &lt;ObjectEdit&gt; i menyen nedenfor for å legge til eller programmere objekter.</mouseText>
+      <touchText>Trykk på Objektverktøyet &lt;ObjectEdit&gt; i menyen nedenfor for å legge til eller programmere objekter.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk utenfor menyen eller trykk [Esc] for å gå tilbake til Objektverktøyet &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Trykk utenfor menyen for å gå tilbake til Objektverktøyet &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="MousePaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Stiverktøyet &lt;paths&gt; i menyen nedenfor for å legge til eller endre stier.</mouseText>
+      <touchText>Trykk på Stiverktøyet &lt;paths&gt; i menyen nedenfor for å legge til eller endre stier.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Terrengverktøyet &lt;terrainpaint&gt; i menyen nedenfor for å legge til eller male terreng.</mouseText>
+      <touchText>Trykk på Terrengverktøyet &lt;terrainpaint&gt; i menyen nedenfor for å legge til eller male terreng.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Hev/senk terreng &lt;terrainUpDown&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Hev/senk terreng &lt;terrainUpDown&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Glatt/flat terreng &lt;terrainsmoothlevel&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Glatt/flat terreng &lt;terrainsmoothlevel&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Piggete/kupert terreng &lt;terrainspikeyhilly&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Piggete/kupert terreng &lt;terrainspikeyhilly&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Vannverktøyet &lt;water&gt; i menyen nedenfor for å legge til eller endre vann.</mouseText>
+      <touchText>Trykk på Vannverktøyet &lt;water&gt; i menyen nedenfor for å legge til eller endre vann.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Slett objekter &lt;deleteobjects&gt; i menyen nedenfor for å fjerne objekter fra verdenen raskt.</mouseText>
+      <touchText>Trykk på verktøyet Slett objekter &lt;deleteobjects&gt; i menyen nedenfor for å fjerne objekter fra verdenen raskt.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Verdensinnstillinger &lt;worldsettings&gt; i menyen nedenfor.</mouseText>
+      <touchText>Trykk på Verdensinnstillinger &lt;worldsettings&gt; i menyen nedenfor.</touchText>
+    </Crumb>
+
+    <!--  Touch Tools, from every tool to every other tool -->
+
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Spill &lt;play&gt; for å starte spillet ditt.</mouseText>
+      <touchText>Trykk på Spill &lt;play&gt; for å starte spillet ditt.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Spill &lt;play&gt; for å starte spillet ditt.</mouseText>
+      <touchText>Trykk på Spill &lt;play&gt; for å starte spillet ditt.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Hjem-meny &lt;homemenu&gt;</mouseText>
+      <touchText>Trykk på Hjem-meny &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Hjem-meny &lt;homemenu&gt;</mouseText>
+      <touchText>Trykk på Hjem-meny &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Flytt kamera &lt;cameramove&gt;</mouseText>
+      <touchText>Trykk på Flytt kamera &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Objektverktøyet &lt;ObjectEdit&gt; i menyen nedenfor for å legge til eller programmere objekter.</mouseText>
+      <touchText>Trykk på Objektverktøyet &lt;ObjectEdit&gt; i menyen nedenfor for å legge til eller programmere objekter.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk utenfor menyen eller trykk [Esc] for å gå tilbake til Objektverktøyet &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Trykk utenfor menyen for å gå tilbake til Objektverktøyet &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Stiverktøyet &lt;paths&gt; i menyen nedenfor for å legge til eller endre stier.</mouseText>
+      <touchText>Trykk på Stiverktøyet &lt;paths&gt; i menyen nedenfor for å legge til eller endre stier.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Terrengverktøyet &lt;terrainpaint&gt; i menyen nedenfor for å legge til eller male terreng.</mouseText>
+      <touchText>Trykk på Terrengverktøyet &lt;terrainpaint&gt; i menyen nedenfor for å legge til eller male terreng.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Hev/senk terreng &lt;terrainUpDown&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Hev/senk terreng &lt;terrainUpDown&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Glatt/flat terreng &lt;terrainsmoothlevel&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Glatt/flat terreng &lt;terrainsmoothlevel&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Piggete/kupert terreng &lt;terrainspikeyhilly&gt; i menyen nedenfor for å endre terrenget.</mouseText>
+      <touchText>Trykk på verktøyet Piggete/kupert terreng &lt;terrainspikeyhilly&gt; i menyen nedenfor for å endre terrenget.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Vannverktøyet &lt;water&gt; i menyen nedenfor for å legge til eller endre vann.</mouseText>
+      <touchText>Trykk på Vannverktøyet &lt;water&gt; i menyen nedenfor for å legge til eller endre vann.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på verktøyet Slett objekter &lt;deleteobjects&gt; i menyen nedenfor for å fjerne objekter fra verdenen raskt.</mouseText>
+      <touchText>Trykk på verktøyet Slett objekter &lt;deleteobjects&gt; i menyen nedenfor for å fjerne objekter fra verdenen raskt.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikk på Verdensinnstillinger &lt;worldsettings&gt; i menyen nedenfor.</mouseText>
+      <touchText>Trykk på Verdensinnstillinger &lt;worldsettings&gt; i menyen nedenfor.</touchText>
+    </Crumb>
+
+
+
+
+
+
+
+    <!--  Into pickers  -->
+
+    <Crumb id="MaterialPicker0">
+      <gamepadText>Trykk &lt;y&gt; for å velge et nytt materiale.</gamepadText>
+      <mouseText>Klikk på materialikonet &lt;materialtype&gt; over verktøyikonet for å velge et nytt materiale.</mouseText>
+      <touchText>Trykk på materialikonet &lt;materialtype&gt; over verktøyikonet for å velge et nytt materiale.</touchText>
+    </Crumb>
+
+    <Crumb id="BrushPicker0">
+      <gamepadText>Trykk &lt;x&gt; for å velge en ny pensel.</gamepadText>
+      <mouseText>Klikk på penselikonet &lt;brushtype&gt; over verktøyikonet for å velge en ny pensel.</mouseText>
+      <touchText>Trykk på penselikonet &lt;brushtype&gt; over verktøyikonet for å velge en ny pensel.</touchText>
+    </Crumb>
+
+    <Crumb id="WaterPicker0">
+      <gamepadText>Trykk &lt;y&gt; for å velge en ny vannfarge.</gamepadText>
+      <mouseText>Klikk på vannikonet &lt;watertype&gt; over verktøyikonet for å velge en ny vannfarge.</mouseText>
+      <touchText>Trykk på vannikonet &lt;watertype&gt; over verktøyikonet for å velge en ny vannfarge.</touchText>
+    </Crumb>
+
+    <!--  Out of pickers  -->
+
+    <Crumb id="MouseTerrainPaint1">
+      <gamepadText>Bruk avtrekkerne til å finne et materiale, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne et materiale, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne et materiale, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater1">
+      <gamepadText>Bruk avtrekkerne til å finne vann, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne vann, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne vann, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint2">
+      <gamepadText>Bruk avtrekkerne til å finne en pensel, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne en pensel, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne en pensel, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Bruk avtrekkerne til å finne et materiale, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne et materiale, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne et materiale, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater1">
+      <gamepadText>Bruk avtrekkerne til å finne vann, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne vann, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne vann, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Bruk avtrekkerne til å finne en pensel, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne en pensel, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne en pensel, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint1">
+      <gamepadText>Bruk avtrekkerne til å finne et materiale, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne et materiale, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne et materiale, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater1">
+      <gamepadText>Bruk avtrekkerne til å finne vann, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne vann, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne vann, og trykk for å velge.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint2">
+      <gamepadText>Bruk avtrekkerne til å finne en pensel, og trykk &lt;a&gt; for å velge.</gamepadText>
+      <mouseText>Bruk [leftarrow][rightarrow] til å finne en pensel, og trykk [enter] eller klikk for å velge.</mouseText>
+      <touchText>Dra for å finne en pensel, og trykk for å velge.</touchText>
+    </Crumb>
+
+
+
+    <Crumb id="ToolMenuEditObject5">
+      <gamepadText>Trykk &lt;b&gt; for å avslutte.</gamepadText>
+      <mouseText>Trykk [esc] eller klikk utenfor menyen.</mouseText>
+      <touchText>Trykk [esc] eller trykk utenfor menyen.</touchText>
+    </Crumb>
+
+    <!-- From HomeMenu -->
+
+    <Crumb id="MainMenu5">
+      <gamepadText>Velg Hovedmeny.</gamepadText>
+      <mouseText>Klikk på Hovedmeny.</mouseText>
+      <touchText>Trykk på Hovedmeny.</touchText>
+    </Crumb>
+
+    <Crumb id="InGame6">
+      <gamepadText>Velg Start verden på nytt.</gamepadText>
+      <mouseText>Klikk på Start verden på nytt.</mouseText>
+      <touchText>Trykk på Start verden på nytt.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject6">
+      <gamepadText>Velg Endre verden.</gamepadText>
+      <mouseText>Klikk på Endre verden.</mouseText>
+      <touchText>Trykk på Endre verden.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove2">
+      <gamepadText>Velg Endre verden.</gamepadText>
+      <mouseText>Klikk på Endre verden.</mouseText>
+      <touchText>Trykk på Endre verden.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Velg Endre verden.</gamepadText>
+      <mouseText>Klikk på Endre verden.</mouseText>
+      <touchText>Trykk på Endre verden.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu1">
+      <gamepadText>Velg Last inn verden.</gamepadText>
+      <mouseText>Klikk på Last inn verden.</mouseText>
+      <touchText>Trykk på Last inn verden.</touchText>
+    </Crumb>
+
+    <!-- Into Add Item -->
+    <Crumb id="AddItem0">
+      <gamepadText>Flytt markøren dit du vil ha et nytt objekt, og trykk &lt;a&gt;.</gamepadText>
+      <mouseText>Venstreklikk &lt;leftmouse&gt; hvor som helst på bakken for å legge til et nytt objekt.</mouseText>
+      <touchText>Dobbelttrykk hvor som helst på bakken for å legge til et nytt objekt.</touchText>
+    </Crumb>
+
+    <!-- From mouse world settings -->
+    <Crumb id="MouseCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til verktøymenyen.</mouseText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Trykk [esc] eller trykk utenfor menyen for å gå tilbake til verktøymenyen.</touchText>
+    </Crumb>
+
+    <!-- To and From Programming -->
+    <Crumb id="Programming1">
+      <gamepadText>Trykk &lt;B&gt; for å gå tilbake.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake.</mouseText>
+      <touchText>Trykk på bakgrunnen eller trykk [esc] for å gå tilbake.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObjectFocus1">
+      <gamepadText>Flytt markøren til karakteren.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject2">
+      <gamepadText>Flytt markøren til et tomt område.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="Programming2">
+      <gamepadText>Trykk &lt;Y&gt; for å åpne programmeringen.</gamepadText>
+      <mouseText>Høyreklikk på karakteren og velg Programmer.</mouseText>
+      <touchText>Dobbelttrykk på objektet og velg Programmer.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Trykk &lt;Y&gt; for å åpne programmeringen.</gamepadText>
+      <mouseText>Høyreklikk på karakteren og velg Programmer.</mouseText>
+      <touchText>Dobbelttrykk på objektet og velg Programmer.</touchText>
+    </Crumb>
+
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Trykk på Programmer.</touchText>
+    </Crumb>
+
+    <!-- Out of programming -->
+    <Crumb id="MouseEditObject2">
+      <gamepadText>Trykk &lt;B&gt; for å lukke og gå tilbake til redigeringsmenyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til redigeringsmenyen.</mouseText>
+      <touchText>Trykk [esc] for å gå tilbake til redigeringsmenyen.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Trykk &lt;B&gt; for å lukke og gå tilbake til redigeringsmenyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til redigeringsmenyen.</mouseText>
+      <touchText>Trykk på bakgrunnen eller trykk [esc] for å gå tilbake til redigeringsmenyen.</touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject3">
+      <gamepadText>Trykk &lt;B&gt; for å lukke og gå tilbake til redigeringsmenyen.</gamepadText>
+      <mouseText>Trykk [esc] for å gå tilbake til redigeringsmenyen.</mouseText>
+      <touchText>Trykk [esc] for å gå tilbake til redigeringsmenyen.</touchText>
+    </Crumb>
+
+
+    <!--  Transitions that don't make sense  -->
+    <Crumb id="HomeMenu5">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="InGame7">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+
+  </Crumbs>
+</CrumbList>
+
+

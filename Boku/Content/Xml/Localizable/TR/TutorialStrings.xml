@@ -5,44 +5,54 @@
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Ana Menü'ye gitmek için şuna bas: &lt;start&gt; .</gamepadText>
-      <mouseText>Ana Menü'ye gitmek için  [esc] tuşuna bas.</mouseText>
+      <gamepadText>Ana Menü'ye gitmek için &lt;start&gt; düğmesine bas.</gamepadText>
+      <mouseText>Ana Menü'ye gitmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Ana Menü'ye gitmek için ekranın alt kısmına dokun.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Düzenleme moduna gitmek için şuna bas:  &lt;back&gt; .</gamepadText>
+      <gamepadText>Düzenleme moduna gitmek için &lt;back&gt; düğmesine bas.</gamepadText>
       <mouseText>Düzenleme moduna gitmek için [esc] tuşuna bas.</mouseText>
-      <touchText>Düzenleme moduna gitmek için [buraya] dokun.</touchText>
+      <touchText>Düzenleme moduna gitmek için ekranın alt kısmına dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Düzenleme moduna gitmek için &lt;back&gt; düğmesine bas.</gamepadText>
+      <mouseText>Düzenleme moduna gitmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Düzenleme moduna gitmek için ekranın alt kısmına dokun.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Düzenleme moduna gitmek için şuna bas:  &lt;back&gt; .</gamepadText>
+      <gamepadText>Düzenleme moduna gitmek için &lt;back&gt; düğmesine bas.</gamepadText>
       <mouseText>Düzenleme moduna gitmek için [esc] tuşuna bas.</mouseText>
-      <touchText>Düzenleme moduna gitmek için [buraya] dokun.</touchText>    
+      <touchText>Düzenleme moduna gitmek için ekranın alt kısmına dokun.</touchText>    
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>DEVAM ET komutunu seç ve şuna bas: &lt;a&gt;.</gamepadText>
+      <gamepadText>DEVAM ET'i seç ve &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText>DEVAM ET'e tıkla.</mouseText>
+      <touchText>DEVAM ET'e dokun.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>DÜNYA YÜKLE komutunu seç ve şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>DÜNYA YÜKLE'yi seç ve &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText>DÜNYA YÜKLE'ye tıkla.</mouseText>
+      <touchText>DÜNYA YÜKLE'ye dokun.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>SEÇENEKLER'i seç ve şuna bas : &lt;a&gt;.</gamepadText>
+      <gamepadText>SEÇENEKLER'i seç ve &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText>SEÇENEKLER'e tıkla.</mouseText>
+      <touchText>SEÇENEKLER'e dokun.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>YARDIM'ı seç ve şuna bas: &lt;a&gt;.</gamepadText>
+      <gamepadText>YARDIM'ı seç ve &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText>YARDIM'a tıkla.</mouseText>
+      <touchText>YARDIM'a dokun.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
@@ -51,192 +61,197 @@
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Ana menüye dönmek için şuna bas: &lt;b&gt;.</gamepadText>
+      <gamepadText>Ana Menü'ye dönmek için &lt;b&gt; düğmesine bas.</gamepadText>
       <mouseText>Ana Menü'ye dönmek için [esc] tuşuna bas ya da menü öğelerinin dışında bir yere tıkla.</mouseText>
+      <touchText>Ana Menü'ye dönmek için [esc] tuşuna bas ya da menü öğelerinin dışında bir yere dokun.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Ana menüye dönmek için şuna bas: &lt;b&gt;.</gamepadText>
-      <mouseText>Ana menüye dönmek için [esc] tuşuna bas.</mouseText>
+      <gamepadText>Ana Menü'ye dönmek için &lt;b&gt; düğmesine bas.</gamepadText>
+      <mouseText>Ana Menü'ye dönmek için [esc] tuşuna bas.</mouseText>
+      <tapText>Ana Menü'ye dönmek için sol alt köşeye dokun.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Ana menüye dönmek için şuna bas: &lt;b&gt;.</gamepadText>
+      <gamepadText>Ana Menü'ye dönmek için &lt;b&gt; düğmesine bas.</gamepadText>
       <mouseText>
-        Kaydırmak için yeşil okları tıkla, oyun seçmek için oyun karosuna tıkla.
-Kaydırmak için [leftarrow][rightarrow] komutlarını kullan, oyun seçmek için [enter] tuşuna bas.
+        Kaydırmak için yeşil oklara tıkla, oyun seçmek için oyun karosuna tıkla.
+Kaydırmak için [leftarrow][rightarrow] tuşlarını kullan, oyun seçmek için [enter] tuşuna bas.
       </mouseText>
+      <touchText>Kaydırmak için yeşil oklara dokun ya da sürükle, oyun seçmek için oyun karosuna dokun.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Ana menüye dönmek için şuna bas: &lt;b&gt;.</gamepadText>
-      <mouseText>Ana menüye dönmek için [esc] tuşuna bas.</mouseText>
+      <gamepadText>Ana Menü'ye dönmek için &lt;b&gt; düğmesine bas.</gamepadText>
+      <mouseText>Ana Menü'ye dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Ana Menü'ye dönmek için [esc] tuşuna bas.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Ana menüye dönmek için şuna bas: &lt;b&gt;.</gamepadText>
-      <mouseText>Ana menüye dönmek için [esc] tuşuna bas.</mouseText>
+      <gamepadText>Ana Menü'ye dönmek için &lt;b&gt; düğmesine bas.</gamepadText>
+      <mouseText>Ana Menü'ye dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Ana Menü'ye dönmek için [esc] tuşuna bas.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Oyna  &lt;play&gt; komutunu seçmek için tetikleri kullan.</gamepadText>
+      <gamepadText>Oyunu Başlat'ı &lt;play&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Nesne Düzenlemeyi &lt;ObjectEdit&gt; seçmek için tetikleri kullan.</gamepadText>
+      <gamepadText>Nesne Aracı'nı &lt;ObjectEdit&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Nesneleri programlamak için şuna bas: &lt;a&gt;.</gamepadText>
+      <gamepadText>Nesneleri programlamak için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
-      <touchText>Nesneleri programlamak için şuna dokun: &lt;Kodu&gt;</touchText>
+      <touchText>Nesneleri programlamak için &lt;Kodu&gt; simgesine dokun.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Nesne Düzenlemeyi &lt;ObjectEdit&gt; seçmek için tetikleri kullan</gamepadText>
+      <gamepadText>Nesne Aracı'nı &lt;ObjectEdit&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Zemin Yumuşat/Düzelt aracını &lt;terrainsmoothlevel&gt; kullanmak için tetikleri kullan</gamepadText>
+      <gamepadText>Düzleştir aracını &lt;terrainsmoothlevel&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Zemin Boyama aracını &lt;terrainpaint&gt; kullanmak için tetikleri kullan</gamepadText>
+      <gamepadText>Zemin Fırçası'nı &lt;terrainpaint&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Engebeli/Tepeli aracını &lt;terrainspikeyhilly&gt; kullanmak için tetikleri kullan.</gamepadText>
+      <gamepadText>Engebelileştir aracını &lt;terrainspikeyhilly&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Zemini Yükselt/Alçalt aracını &lt;terrainUpDown&gt; kullanmak için tetikleri kullan</gamepadText>
+      <gamepadText>Yukarı/Aşağı aracını &lt;terrainUpDown&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Su aracını &lt;water&gt; kullanmak için tetikleri kullan</gamepadText>
+      <gamepadText>Su Aracı'nı &lt;water&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Nesneleri Silme aracını &lt;deleteobjects&gt; kullanmak için tetikleri kullan</gamepadText>
+      <gamepadText>Silme Aracı'nı &lt;deleteobjects&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Dünya Ayarlarını &lt;worldsettings&gt; seçmek için tetikleri kullan</gamepadText>
+      <gamepadText>Dünya Ayarları'nı &lt;worldsettings&gt; seçmek için tetikleri kullan</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Araç Menüsüne gitmek için şuna bas: &lt;worldsettings&gt;.</gamepadText>
+      <gamepadText>Araç Menüsü'ne gitmek için &lt;back&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Çıkmak için şuna bas: &lt;back&gt;.</gamepadText>
+      <gamepadText>Çıkmak için &lt;back&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Oyununu başlatmak için şuna bas: &lt;a&gt;.</gamepadText>
+      <gamepadText>Oyununu çalıştırmak için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Nesneleri eklemek, programlamak ya da düzenlemek için şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>Nesne eklemek, programlamak ya da düzenlemek için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Oyununun zeminini değiştirmek için şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>Araziyi değiştirmek için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Zeminine ekleme yapmak ya da boyamak için şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>Arazi eklemek ya da boyamak için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Oyunun zeminini değiştirmek için şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>Araziyi değiştirmek için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Nesneleri eklemek, programlamak ya da düzenlemek için şuna bas: &lt;a&gt; .</gamepadText>
+      <gamepadText>Nesne eklemek, programlamak ya da düzenlemek için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Oyunun zeminini yükseltip alçaltmak için şuna bas: &lt;a&gt;</gamepadText>
+      <gamepadText>Araziyi yükseltip alçaltmak için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Su eklemek ya da değiştirmek için şuna bas: &lt;a&gt;</gamepadText>
+      <gamepadText>Su eklemek ya da değiştirmek için &lt;a&gt; düğmesine bas.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Nesneleri Sil aracını kullanmak için şuna bas: &lt;a&gt;</gamepadText>
+      <gamepadText>Silme Aracı'nı &lt;deleteobjects&gt; kullanmak için &lt;a&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Dünya Ayarlarını &lt;worldsettings&gt; değiştirmek için şuna bas: &lt;a&gt;</gamepadText>
+      <gamepadText>Dünya Ayarları'nı &lt;worldsettings&gt; değiştirmek için &lt;a&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Araç Menüsüne dönmek için şuna bas. &lt;back&gt;</gamepadText>
+      <gamepadText>Araç Menüsü'ne dönmek için &lt;back&gt; düğmesine bas</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -244,211 +259,349 @@ Kaydırmak için [leftarrow][rightarrow] komutlarını kullan, oyun seçmek içi
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Oyununu çalıştırmak için şuna tıkla: &lt;play&gt; </mouseText>
-      <touchText>Oyununu çalıştırmak için şuna dokun &lt;play&gt;</touchText>
+      <mouseText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; tıkla. </mouseText>
+      <touchText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; dokun.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Oyununu çalıştırmak için şuna tıkla: &lt;play&gt;.</mouseText>
-      <touchText>Oyununu çalıştırmak için şuna dokun &lt;play&gt;.</touchText>
+      <mouseText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; tıkla.</mouseText>
+      <touchText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Ana Sayfa Menüsünü &lt;homemenu&gt; tıkla</mouseText>
-      <touchText>Ana sayfa menüsüne &lt; homemenu &gt; dokun</touchText>
+      <mouseText>Ana Menü'ye &lt;homemenu&gt; tıkla</mouseText>
+      <touchText>Ana Menü'ye &lt;homemenu&gt; dokun</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Ana Sayfa Menüsünü &lt;homemenu&gt; tıkla</mouseText>
-      <touchText>Ana sayfa menüsüne &lt; homemenu &gt; dokun</touchText>
+      <mouseText>Ana Menü'ye &lt;homemenu&gt; tıkla</mouseText>
+      <touchText>Ana Menü'ye &lt;homemenu&gt; dokun</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Kamera Hareketine &lt;cameramove&gt; tıkla</mouseText>
-      <touchText>Kamera Hareketine &lt;cameramove&gt; dokun</touchText>
+      <mouseText>Kamera Hareketi'ne &lt;cameramove&gt; tıkla</mouseText>
+      <touchText>Kamera Hareketi'ne &lt;cameramove&gt; dokun</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Nesne eklemek ya da programlamak için Nesne Aracını &lt;ObjectEdit&gt; tıkla.</mouseText>
-      <touchText>Nesne eklemek ya da programlamak için Nesne Aracına &lt;ObjectEdit&gt; dokun.</touchText>
+      <mouseText>Nesne eklemek ya da programlamak için aşağıdaki menüden Nesne Aracı'na &lt;ObjectEdit&gt; tıkla.</mouseText>
+      <touchText>Nesne eklemek ya da programlamak için aşağıdaki menüden Nesne Aracı'na &lt;ObjectEdit&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Nesne Aracı'na &lt;ObjectEdit&gt; dönmek için menünün dışına tıkla ya da [Esc] tuşuna bas.</mouseText>
+      <touchText>Nesne Aracı'na &lt;ObjectEdit&gt; dönmek için menünün dışına dokun.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Patika eklemek ve düzenlemek için aşağıdaki Patikalar Aracına &lt;paths&gt; tıkla.</mouseText>
-      <touchText>Patika eklemek ve düzenlemek için aşağıdaki Patikalar Aracına &lt;paths&gt; dokun.</touchText>
+      <mouseText>Patika eklemek ya da düzenlemek için aşağıdaki menüden Patika Aracı'na &lt;paths&gt; tıkla.</mouseText>
+      <touchText>Patika eklemek ya da düzenlemek için aşağıdaki menüden Patika Aracı'na &lt;paths&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Arazi eklemek ya da arazi boyamak için Arazi Aracına &lt;terrainpaint&gt; tıkla.</mouseText>
-      <touchText>Arazi eklemek ya da arazi boyamak için Arazi Aracına &lt;terrainpaint&gt; dokun.</touchText>
+      <mouseText>Arazi eklemek ya da boyamak için aşağıdaki menüden Zemin Fırçası'na &lt;terrainpaint&gt; tıkla.</mouseText>
+      <touchText>Arazi eklemek ya da boyamak için aşağıdaki menüden Zemin Fırçası'na &lt;terrainpaint&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Zemini değiştirmek için aşağıdaki menüde Arazi YukarıAşağı Aracına &lt;terrainUpDown&gt; tıkla.</mouseText>
-      <touchText>Arazini değiştirmek için aşağıdaki menüde Arazi YukarıAşağı Aracına &lt;terrainUpDown&gt; dokun.</touchText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Yukarı/Aşağı aracına &lt;terrainUpDown&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Yukarı/Aşağı aracına &lt;terrainUpDown&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Zemini değiştirmek için aşağıdaki menüden Arazi Yumuşat/Düzelt Aracına &lt;terrainsmoothlevel&gt; tıkla.</mouseText>
-      <touchText>Zemini değiştirmek için aşağıdaki menüden Arazi Yumuşat/Düzelt Aracına &lt;terrainsmoothlevel&gt; dokun.</touchText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Düzleştir aracına &lt;terrainsmoothlevel&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Düzleştir aracına &lt;terrainsmoothlevel&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Zemini değiştirmek için aşağıdaki menüden Arazi Engebeli/Tepeli Aracına &lt;terrainspikeyhilly&gt; tıkla.</mouseText>
-      <touchText>Zemini değiştirmek için aşağıdaki menüden Arazi Engebeli/Tepeli Aracına &lt;terrainspikeyhilly&gt; dokun.</touchText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Engebelileştir aracına &lt;terrainspikeyhilly&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Engebelileştir aracına &lt;terrainspikeyhilly&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Su ekleyip değiştirmek için aşağıdaki menüde Su Aracına &lt;water&gt; tıkla.</mouseText>
-      <touchText>Su ekleyip değiştirmek için aşağıdaki menüde Su Aracına &lt;water&gt; dokun.</touchText>
+      <mouseText>Su eklemek ya da değiştirmek için aşağıdaki menüden Su Aracı'na &lt;water&gt; tıkla.</mouseText>
+      <touchText>Su eklemek ya da değiştirmek için aşağıdaki menüden Su Aracı'na &lt;water&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Dünyandan nesneleri çabukça kaldırmak için aşağıdaki menüde Nesneleri Kaldır &lt;deleteobjects&gt; aracına tıkla.</mouseText>
-      <touchText>Dünyandan nesneleri çabukça kaldırmak için aşağıdaki menüde Nesneleri Kaldır &lt;deleteobjects&gt; aracına dokun.</touchText>
+      <mouseText>Dünyandan nesneleri hızlıca kaldırmak için aşağıdaki menüden Silme Aracı'na &lt;deleteobjects&gt; tıkla.</mouseText>
+      <touchText>Dünyandan nesneleri hızlıca kaldırmak için aşağıdaki menüden Silme Aracı'na &lt;deleteobjects&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Aşağıdaki menüde Dünya Ayarlarına &lt;worldsettings&gt; tıkla.</mouseText>
-      <touchText>Aşağıdaki menüde Dünya Ayarlarına &lt;worldsettings&gt; dokun.</touchText>
+      <mouseText>Aşağıdaki menüden Dünya Ayarları'na &lt;worldsettings&gt; tıkla.</mouseText>
+      <touchText>Aşağıdaki menüden Dünya Ayarları'na &lt;worldsettings&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; tıkla.</mouseText>
+      <touchText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; tıkla.</mouseText>
+      <touchText>Oyununu çalıştırmak için Oyunu Başlat'a &lt;play&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Ana Menü'ye &lt;homemenu&gt; tıkla</mouseText>
+      <touchText>Ana Menü'ye &lt;homemenu&gt; dokun</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Ana Menü'ye &lt;homemenu&gt; tıkla</mouseText>
+      <touchText>Ana Menü'ye &lt;homemenu&gt; dokun</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Kamera Hareketi'ne &lt;cameramove&gt; tıkla</mouseText>
+      <touchText>Kamera Hareketi'ne &lt;cameramove&gt; dokun</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Nesne eklemek ya da programlamak için aşağıdaki menüden Nesne Aracı'na &lt;ObjectEdit&gt; tıkla.</mouseText>
+      <touchText>Nesne eklemek ya da programlamak için aşağıdaki menüden Nesne Aracı'na &lt;ObjectEdit&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Nesne Aracı'na &lt;ObjectEdit&gt; dönmek için menünün dışına tıkla ya da [Esc] tuşuna bas.</mouseText>
+      <touchText>Nesne Aracı'na &lt;ObjectEdit&gt; dönmek için menünün dışına dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Patika eklemek ya da düzenlemek için aşağıdaki menüden Patika Aracı'na &lt;paths&gt; tıkla.</mouseText>
+      <touchText>Patika eklemek ya da düzenlemek için aşağıdaki menüden Patika Aracı'na &lt;paths&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Arazi eklemek ya da boyamak için aşağıdaki menüden Zemin Fırçası'na &lt;terrainpaint&gt; tıkla.</mouseText>
+      <touchText>Arazi eklemek ya da boyamak için aşağıdaki menüden Zemin Fırçası'na &lt;terrainpaint&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Yukarı/Aşağı aracına &lt;terrainUpDown&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Yukarı/Aşağı aracına &lt;terrainUpDown&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Düzleştir aracına &lt;terrainsmoothlevel&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Düzleştir aracına &lt;terrainsmoothlevel&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Araziyi değiştirmek için aşağıdaki menüden Engebelileştir aracına &lt;terrainspikeyhilly&gt; tıkla.</mouseText>
+      <touchText>Araziyi değiştirmek için aşağıdaki menüden Engebelileştir aracına &lt;terrainspikeyhilly&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Su eklemek ya da değiştirmek için aşağıdaki menüden Su Aracı'na &lt;water&gt; tıkla.</mouseText>
+      <touchText>Su eklemek ya da değiştirmek için aşağıdaki menüden Su Aracı'na &lt;water&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Dünyandan nesneleri hızlıca kaldırmak için aşağıdaki menüden Silme Aracı'na &lt;deleteobjects&gt; tıkla.</mouseText>
+      <touchText>Dünyandan nesneleri hızlıca kaldırmak için aşağıdaki menüden Silme Aracı'na &lt;deleteobjects&gt; dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Aşağıdaki menüden Dünya Ayarları'na &lt;worldsettings&gt; tıkla.</mouseText>
+      <touchText>Aşağıdaki menüden Dünya Ayarları'na &lt;worldsettings&gt; dokun.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Yeni bir malzeme seçmek için şuna bas: &lt;y&gt;</gamepadText>
-      <mouseText>Yeni bir malzeme seçmek için araç işaretinin üstündeki malzeme seçici işaretine &lt;materialtype&gt; tıkla.</mouseText>
+      <gamepadText>Yeni bir malzeme seçmek için &lt;y&gt; düğmesine bas.</gamepadText>
+      <mouseText>Yeni bir malzeme seçmek için araç simgesinin üstündeki malzeme seçici simgesine &lt;materialtype&gt; tıkla.</mouseText>
+      <touchText>Yeni bir malzeme seçmek için araç simgesinin üstündeki malzeme seçici simgesine &lt;materialtype&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Yeni bir fırça seçmek için &lt; x &gt; düğmesine bas.</gamepadText>
-      <mouseText>Yeni bir fırça seçmek için araç işaretinin üstündeki fırça seçici işaretine &lt;brushtype&gt; tıkla.</mouseText>
+      <gamepadText>Yeni bir fırça seçmek için &lt;x&gt; düğmesine bas.</gamepadText>
+      <mouseText>Yeni bir fırça seçmek için araç simgesinin üstündeki fırça seçici simgesine &lt;brushtype&gt; tıkla.</mouseText>
+      <touchText>Yeni bir fırça seçmek için araç simgesinin üstündeki fırça seçici simgesine &lt;brushtype&gt; dokun.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
       <gamepadText>Yeni bir su rengi seçmek için &lt;y&gt; düğmesine bas.</gamepadText>
-      <mouseText>Yeni bir su rengi seçmek için araç işaretinin üstündeki su seçici işaretini 
-&lt;watertype&gt; tıkla.</mouseText>
+      <mouseText>Yeni bir su rengi seçmek için araç simgesinin üstündeki su seçici simgesine &lt;watertype&gt; tıkla.</mouseText>
+      <touchText>Yeni bir su rengi seçmek için araç simgesinin üstündeki su seçici simgesine &lt;watertype&gt; dokun.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Malzemeyi seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt; .</gamepadText>
-      <mouseText>Malzemeleri gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir malzeme bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla malzemelerde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Malzemelerde gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Su seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Su türlerini gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir su türü bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla su türlerinde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Su türlerinde gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Fırçayı seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Fırça türlerini gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir fırça bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla fırçalarda gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Fırçalarda gezinmek için sürükle, seçmek için dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Tetiklerle bir malzeme bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla malzemelerde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Malzemelerde gezinmek için sürükle, seçmek için dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Tetiklerle bir su türü bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla su türlerinde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Su türlerinde gezinmek için sürükle, seçmek için dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Tetiklerle bir fırça bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla fırçalarda gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Fırçalarda gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Malzemeyi seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Malzemeleri gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir malzeme bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla malzemelerde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Malzemelerde gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Su seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Su türlerini gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir su türü bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla su türlerinde gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Su türlerinde gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Fırçayı seçmek için tetikleri kullan ve seçmek için şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Fırça türlerini gezinmek için  [leftarrow][rightarrow] düğmelerini kullan, seçmek için [enter] a bas ya da tıkla.</mouseText>
+      <gamepadText>Tetiklerle bir fırça bul, seçmek için &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>[leftarrow][rightarrow] tuşlarıyla fırçalarda gezin, seçmek için [enter] tuşuna bas ya da tıkla.</mouseText>
+      <touchText>Fırçalarda gezinmek için sürükle, seçmek için dokun.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
       <gamepadText>Çıkmak için &lt;b&gt; düğmesine bas.</gamepadText>
-      <mouseText>Menünün dışına çıkmak için [esc] i tıkla.</mouseText>
+      <mouseText>[esc] tuşuna bas ya da menünün dışına tıkla.</mouseText>
+      <touchText>[esc] tuşuna bas ya da menünün dışına dokun.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Ana Menüyü Seç.</gamepadText>
-      <mouseText>Ana Menüyü Seç.</mouseText>
+      <gamepadText>Ana Menü'yü seç.</gamepadText>
+      <mouseText>Ana Menü'ye tıkla.</mouseText>
+      <touchText>Ana Menü'ye dokun.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
       <gamepadText>Dünyayı Yeniden Başlat'ı seç.</gamepadText>
-      <mouseText>Dünyayı Yeniden Başlat'ı tıkla.</mouseText>
+      <mouseText>Dünyayı Yeniden Başlat'a tıkla.</mouseText>
+      <touchText>Dünyayı Yeniden Başlat'a dokun.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
       <gamepadText>Dünyayı Düzenle'yi seç.</gamepadText>
-      <mouseText>Dünyayı Düzenle'yi Tıkla.</mouseText>
+      <mouseText>Dünyayı Düzenle'ye tıkla.</mouseText>
+      <touchText>Dünyayı Düzenle'ye dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Dünyayı Düzenle'yi Seç.</gamepadText>
-      <mouseText>Dünyayı Düzenle'yi Tıkla.</mouseText>
+      <gamepadText>Dünyayı Düzenle'yi seç.</gamepadText>
+      <mouseText>Dünyayı Düzenle'ye tıkla.</mouseText>
+      <touchText>Dünyayı Düzenle'ye dokun.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Dünyayı Düzenle'yi seç.</gamepadText>
+      <mouseText>Dünyayı Düzenle'ye tıkla.</mouseText>
+      <touchText>Dünyayı Düzenle'ye dokun.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Dünyayı Yükle'yi Seç.</gamepadText>
-      <mouseText>Dünyayı Yükle'yi tıkla.</mouseText>
+      <gamepadText>Dünyayı Yükle'yi seç.</gamepadText>
+      <mouseText>Dünyayı Yükle'ye tıkla.</mouseText>
+      <touchText>Dünyayı Yükle'ye dokun.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>İmleci yeni nesne eklemek istediğin yere taşı ve şuna bas: &lt;a&gt;.</gamepadText>
-      <mouseText>Yeni bir nesne eklemek için zemin üzerinde herhangi bir yerde sol tıkla &lt;leftmouse&gt;.</mouseText>
+      <gamepadText>İmleci yeni nesneyi eklemek istediğin yere götür ve &lt;a&gt; düğmesine bas.</gamepadText>
+      <mouseText>Yeni bir nesne eklemek için zeminde herhangi bir yere sol tıkla &lt;leftmouse&gt;.</mouseText>
+      <touchText>Yeni bir nesne eklemek için zeminde herhangi bir yere çift dokun.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Araç menüsüne geri dönmek için [esc] tuşuna bas.</mouseText>
+      <mouseText>Araç Menüsü'ne dönmek için [esc] tuşuna bas.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Araç Menüsü'ne dönmek için [esc] tuşuna bas ya da menünün dışına dokun.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
       <gamepadText>Geri dönmek için &lt;B&gt; düğmesine bas.</gamepadText>
-      <mouseText>Press [esc] to go back.</mouseText>
+      <mouseText>Geri dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Geri dönmek için arka plana dokun ya da [esc] tuşuna bas.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>İmleci karakter üzerine getir.</gamepadText>
+      <gamepadText>İmleci karakterin üzerine götür.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>İmleci boş bir alana getir.</gamepadText>
+      <gamepadText>İmleci boş bir yere götür.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Programlamak için &lt;Y&gt; düğmesine bas.</gamepadText>
-      <mouseText>Karakteri sağ tıkla ve Program'ı seç.</mouseText>
-      <touchText>Nesneye çift dokun ve Program'ı seç.</touchText>
+      <gamepadText>Programlamaya geçmek için &lt;Y&gt; düğmesine bas.</gamepadText>
+      <mouseText>Karaktere sağ tıkla ve Programla'yı seç.</mouseText>
+      <touchText>Nesneye çift dokun ve Programla'yı seç.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Programlamaya geçmek için &lt;Y&gt; düğmesine bas.</gamepadText>
+      <mouseText>Karaktere sağ tıkla ve Programla'yı seç.</mouseText>
+      <touchText>Nesneye çift dokun ve Programla'yı seç.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Programla'ya dokun.</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>Kapatıp Düzenleme Menüsü'ne dönmek için &lt;B&gt; düğmesine bas.</gamepadText>
+      <mouseText>Düzenleme Menüsü'ne dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Düzenleme Menüsü'ne dönmek için [esc] tuşuna bas.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Kapatıp Düzenleme Menüsü'ne dönmek için &lt;B&gt; düğmesine bas.</gamepadText>
+      <mouseText>Düzenleme Menüsü'ne dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Düzenleme Menüsü'ne dönmek için arka plana dokun ya da [esc] tuşuna bas.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Kapatıp Düzenle Menüsüne dönmek için &lt;Y&gt; düğmesine bas.</gamepadText>
-      <mouseText>Düzenle Menüsüne dönmek için [esc] tuşuna bas.</mouseText>
+      <gamepadText>Kapatıp Düzenleme Menüsü'ne dönmek için &lt;B&gt; düğmesine bas.</gamepadText>
+      <mouseText>Düzenleme Menüsü'ne dönmek için [esc] tuşuna bas.</mouseText>
+      <touchText>Düzenleme Menüsü'ne dönmek için [esc] tuşuna bas.</touchText>
     </Crumb>
 
 

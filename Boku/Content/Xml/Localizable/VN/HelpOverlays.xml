@@ -4,7 +4,7 @@
     
     <a>Lựa chọn</a>
     
-    <back>Quay lại</back>
+    <back>Tiếp tục</back>
     
     <bottom>Bấm &lt;start&gt; bất kể lúc nào để quay trở lại đây.</bottom>
     
@@ -12,10 +12,10 @@
       [Enter] Lựa chọn
     </keyMouse>
     
-    <keyMouseBottom>Bấm [home] bất kỳ lúc nào để quay trở lại đây</keyMouseBottom>
+    <keyMouseBottom>Bấm [home] bất cứ lúc nào để quay lại đây.</keyMouseBottom>
     <touch></touch>
     
-    <touchBottom>Bấm phím [home] bất kỳ lúc nào để trở lại đây</touchBottom>
+    <touchBottom>Chạm [home] bất cứ lúc nào để quay lại đây.</touchBottom>
   </overlay>
   <overlay>
     <id>ModularMessageDialog</id>
@@ -67,7 +67,7 @@
     <id>MouseEditBase</id>
     <keyMouse></keyMouse>
     
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Chỉnh sửa bằng chuột</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
@@ -93,7 +93,7 @@
     <keyMouse>
       &lt;leftmouse&gt; Kéo địa hình
       &lt;rightmouse&gt; Quay máy quay
-      &lt;middlemouse&gt; Phóng to thu nhỏ
+      &lt;middlemouse&gt; Cuộn để phóng to/thu nhỏ
       [Tab] Tìm nhân vật tiếp theo
       [F4] Tập trung máy quay vào vật thể
 
@@ -174,6 +174,7 @@
       &lt;leftmouse&gt; Kéo vật thể
       &lt;rightmouse&gt; Tuỳ chỉnh vật thể
       [leftarrow][rightarrow] Thay đổi màu sắc
+      [uparrow][downarrow] Canh theo Bắc/Nam/Đông/Tây
 
       HelpLevelMid
       [Tab] Tìm nhân vật tiếp theo
@@ -213,7 +214,7 @@
       [Esc] Chạy trò chơi
     </keyMouse>
     
-    <keyMouseBottom>Công cụ vật thể</keyMouseBottom>
+    <keyMouseBottom>Công cụ vật thể: Thêm hoặc chỉnh sửa nhân vật và vật thể</keyMouseBottom>
     
     <touch>
       &lt;doubleTap&gt; Thêm vật thể
@@ -245,7 +246,7 @@
     <touch>
       &lt;tap&gt; Chọn nút hoặc đoạn
       &lt;drag&gt; Di chuyển nút hoặc đoạn
-      &lt;touchHold&gt; Cạnh
+      &lt;touchHold&gt; Tuỳ chỉnh
     </touch>
     
     <touchBottom>Công cụ đường đi: Thêm hoặc chỉnh sửa đường đi</touchBottom>
@@ -397,7 +398,7 @@
     <id>MouseEditTerrainPaint</id>
     
     <keyMouse>
-      &lt;leftmouse&gt; Tô màu và vẽ địa hình
+      &lt;leftmouse&gt; Tô màu và thêm địa hình
       [Shift] +&lt;leftmouse&gt; Tô màu địa hình
       [Ctrl] +&lt;leftmouse&gt; Thêm địa hình
       &lt;rightmouse&gt; Xoá
@@ -508,7 +509,7 @@
     
     <touch>
       &lt;brushBigger&gt; Tăng kích cỡ bút vẽ
-      &lt;brushSmaller&gt; Tăng kích cỡ bút vẽ
+      &lt;brushSmaller&gt; Giảm kích cỡ bút vẽ
       &lt;tap&gt; Di chuyển bút vẽ
     </touch>
     
@@ -617,7 +618,7 @@
     
     <touch>
       &lt;brushBigger&gt; Tăng kích cỡ bút vẽ
-      &lt;brushSmaller&gt; Tăng kích cỡ bút vẽ
+      &lt;brushSmaller&gt; Giảm kích cỡ bút vẽ
       &lt;tap&gt; Làm mượt địa hình
     </touch>
     
@@ -770,7 +771,7 @@
     
     <leftShoulder>Thu nhỏ</leftShoulder>
     
-    <rightShoulder>Thu nhỏ</rightShoulder>
+    <rightShoulder>Phóng to</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -821,9 +822,9 @@
     
     <a>Menu chính</a>
     
-    <leftStick mid="false">Di chuyển con trò</leftStick>
+    <leftStick mid="false">Di chuyển con trỏ</leftStick>
     
-    <rightStick mid="false">Di chuyển máy quay</rightStick>
+    <rightStick mid="false">Quay máy quay</rightStick>
     
     <dpadHorizontal>Thay đổi lựa chọn</dpadHorizontal>
     
@@ -867,7 +868,7 @@
     
     <rightShoulder mid="false">Phóng to</rightShoulder>
     
-    <bottom>Công cụ vật thể: Thêm hoặc bớt nhân vật hoặc vật thể</bottom>
+    <bottom>Công cụ vật thể: Thêm hoặc chỉnh sửa nhân vật hoặc vật thể</bottom>
     
     <keyMouse>
       [Esc] Chạy trò chơi
@@ -876,9 +877,9 @@
       &lt;rightmouse&gt; Quay máy quay
     </keyMouse>
     
-    <keyMouseBottom>Công cụ vật thể: Thêm hoặc bớt nhân vật hoặc vật thể</keyMouseBottom>
+    <keyMouseBottom>Công cụ vật thể: Thêm hoặc chỉnh sửa nhân vật hoặc vật thể</keyMouseBottom>
     
-    <touchBottom>Công cụ vật thể: Thêm hoặc bớt nhân vật hoặc vật thể</touchBottom>
+    <touchBottom>Công cụ vật thể: Thêm hoặc chỉnh sửa nhân vật hoặc vật thể</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
@@ -981,16 +982,16 @@
       &lt;rightmouse&gt; Quay máy quay
     </keyMouse>
     
-    <keyMouseBottom>Bút vẽ địa hình: Thêm và bớt địa hình</keyMouseBottom>
+    <keyMouseBottom>Bút vẽ địa hình: Tô màu, thêm hoặc xoá địa hình</keyMouseBottom>
     
-    <touchBottom>Bút vẽ địa hình: Thêm và bớt địa hình</touchBottom>
+    <touchBottom>Bút vẽ địa hình: Tô màu, thêm hoặc xoá địa hình</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
     
     <back>Chạy trò chơi</back>
     
-    <start>Bắt đầu trò chơi</start>
+    <start>Menu chính</start>
     <y></y>
     <x></x>
     <b></b>
@@ -1211,7 +1212,7 @@
     
     <rightTrigger>Bút sau</rightTrigger>
     
-    <bottom>Bút tròn cứng vừa</bottom>
+    <bottom>Bút tròn vừa</bottom>
     
     <keyMouse>
       [Y] Chấp nhận và chuyển sang Bảng màu địa hình
@@ -1219,9 +1220,9 @@
       [Enter] Chọn bút
     </keyMouse>
     
-    <keyMouseBottom>Bút tròn cứng vừa</keyMouseBottom>
+    <keyMouseBottom>Bút tròn vừa</keyMouseBottom>
     
-    <touchBottom>Bút tròn cứng vừa</touchBottom>
+    <touchBottom>Bút tròn vừa</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
@@ -1286,7 +1287,7 @@
     
     <rightTrigger>Bút sau</rightTrigger>
     
-    <bottom>Bút kẻ đầu tròn cứng vừa</bottom>
+    <bottom>Bút kẻ đầu tròn vừa</bottom>
     
     <keyMouse>
       [Y] Chấp nhận và chuyển sang Bảng màu địa hình
@@ -1294,9 +1295,9 @@
       [Enter] Chọn bút
     </keyMouse>
     
-    <keyMouseBottom>Bút kẻ đầu tròn cứng vừa</keyMouseBottom>
+    <keyMouseBottom>Bút kẻ đầu tròn vừa</keyMouseBottom>
     
-    <touchBottom>Bút kẻ đầu tròn cứng vừa</touchBottom>
+    <touchBottom>Bút kẻ đầu tròn vừa</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
@@ -1503,7 +1504,7 @@
     
     <leftTrigger>Cắt</leftTrigger>
     
-    <rightTrigger>Nhân đôi</rightTrigger>
+    <rightTrigger>Nhân bản</rightTrigger>
     
     <dpadHorizontal>Đổi màu</dpadHorizontal>
     
@@ -1591,7 +1592,7 @@
       [Shift]+&lt;rightmouse&gt; Xoay
 
       [Space]+&lt;leftmouse&gt; Thêm vào
-      [Alt]+&lt;leftmouse&gt; Nhân đôi
+      [Alt]+&lt;leftmouse&gt; Nhân bản
       [Ctrl]+&lt;leftmouse&gt; Cắt
 
       &lt;rightmouse&gt; Quay máy quay
@@ -1615,7 +1616,7 @@
       [Shift]+&lt;rightmouse&gt; Xoay
 
       [Space]+&lt;leftmouse&gt; Thêm vào
-      [Alt]+&lt;leftmouse&gt; Nhân đôi
+      [Alt]+&lt;leftmouse&gt; Nhân bản
       [Ctrl]+&lt;leftmouse&gt; Cắt
 
       &lt;rightmouse&gt; Quay máy quay
@@ -2004,7 +2005,7 @@
     
     <b>Menu công cụ</b>
     
-    <a>Đổi màu nền địa hình</a>
+    <a>Đổi màu địa hình</a>
     
     <leftTrigger>Xoá địa hình</leftTrigger>
     
@@ -2015,7 +2016,7 @@
     
     <leftStick>Di chuyển bút</leftStick>
     
-    <rightStick>Quay bút</rightStick>
+    <rightStick>Quay máy quay</rightStick>
     
     <leftShoulder>Thu nhỏ</leftShoulder>
     
@@ -2158,7 +2159,7 @@
     <keyMouse>
       [Y] Bảng màu địa hình
       [X] Bảng loại bút
-      [leftarrow][rightarrow] Bảng cỡ bút
+      [leftarrow][rightarrow] Kích cỡ bút
 
       [Ctrl]+&lt;leftmouse&gt; Xoá địa hình
       [Alt]+&lt;leftmouse&gt; Đổi màu địa hình
@@ -2201,9 +2202,9 @@
       [X] Bảng loại bút
       [leftarrow][rightarrow] Kích cỡ bút
 
-      [Ctrl]+&lt;leftmouse&gt; Đồi núi
+      [Ctrl]+&lt;leftmouse&gt; Lởm chởm
       [Alt]+&lt;leftmouse&gt; Làm mượt
-      [Space]+&lt;leftmouse&gt; Lởm chởm
+      [Space]+&lt;leftmouse&gt; Đồi núi
 
       &lt;leftmouse&gt; Di chuyển máy quay
       &lt;rightmouse&gt; Quay máy quay
@@ -2242,9 +2243,9 @@
       [X] Bảng loại bút
       [leftarrow][rightarrow] Kích cỡ bút
 
-      [Ctrl]+&lt;leftmouse&gt; Đồi núi
+      [Ctrl]+&lt;leftmouse&gt; Lởm chởm
       [Alt]+&lt;leftmouse&gt; Làm mượt
-      [Space]+&lt;leftmouse&gt; Lởm chởm
+      [Space]+&lt;leftmouse&gt; Đồi núi
 
       &lt;leftmouse&gt; Di chuyển máy quay
       &lt;rightmouse&gt; Quay máy quay
@@ -2282,9 +2283,9 @@
       [X] Bảng loại bút
       [leftarrow][rightarrow] Kích cỡ bút
 
-      [Ctrl]+&lt;leftmouse&gt; Đồi núi
+      [Ctrl]+&lt;leftmouse&gt; Lởm chởm
       [Alt]+&lt;leftmouse&gt; Làm mượt
-      [Space]+&lt;leftmouse&gt; Lởm chởm
+      [Space]+&lt;leftmouse&gt; Đồi núi
 
       &lt;leftmouse&gt; Di chuyển máy quay
       &lt;rightmouse&gt; Quay máy quay
@@ -2377,7 +2378,7 @@
     <id>LevelToolGoing</id>
     <y></y>
     
-    <x>Bảng loại bú</x>
+    <x>Bảng loại bút</x>
     
     <b>Xong</b>
     
@@ -2388,7 +2389,7 @@
     <rightTrigger>Lát đường từ từ</rightTrigger>
     <dpadVertical></dpadVertical>
     
-    <dpadHorizontal>Bảng kích cỡ bút</dpadHorizontal>
+    <dpadHorizontal>Kích cỡ bút</dpadHorizontal>
     
     <leftStick>Di chuyển bút</leftStick>
     
@@ -2422,7 +2423,7 @@
     
     <b>Menu công cụ</b>
     
-    <a>Chọn loại nước</a>
+    <a>Đặt loại nước</a>
     
     <leftTrigger>Giảm mực nước</leftTrigger>
     
@@ -2443,10 +2444,9 @@
       [Y] Chọn loại nước
 
       [Ctrl]+&lt;leftmouse&gt; Giảm mực nước
-      [Alt]+&lt;leftmouse&gt; Chọn loại nước
+      [Alt]+&lt;leftmouse&gt; Đặt loại nước
       [Space]+&lt;leftmouse&gt; Tăng mực nước
 
-      &lt;leftmouse&gt; Di chuyển con trỏ
       &lt;leftmouse&gt; Di chuyển máy quay
       &lt;rightmouse&gt; Quay máy quay
       [PgUp][PgDn] Phóng to/Thu nhỏ
@@ -2553,7 +2553,7 @@
     
     <y>Đổi hướng</y>
     
-    <x>Chọn Cạnh/Đường</x>
+    <x>Chọn Nút/Đoạn</x>
     
     <b>Xong</b>
     
@@ -2616,7 +2616,7 @@
     
     <dpadHorizontal>Đổi màu</dpadHorizontal>
     
-    <leftTrigger>Xoá cạnh</leftTrigger>
+    <leftTrigger>Xoá đoạn</leftTrigger>
     <rightTrigger></rightTrigger>
     
     <leftStick>Di chuyển con trỏ</leftStick>
@@ -2633,7 +2633,7 @@
     
     <y>Thay đổi hướng</y>
     
-    <x>Chọn Nút/Cạnh</x>
+    <x>Chọn Nút/Đoạn</x>
     
     <b>Xong</b>
     
@@ -2643,7 +2643,7 @@
     
     <dpadHorizontal>Đổi màu</dpadHorizontal>
     
-    <leftTrigger>Thay đổi độ cao</leftTrigger>
+    <leftTrigger>Xoá đường</leftTrigger>
     <rightTrigger></rightTrigger>
     
     <leftStick>Di chuyển con trỏ</leftStick>
@@ -2752,7 +2752,7 @@
 
       &lt;leftmouse&gt; Di chuyển đường đi
       [Shift]+&lt;leftmouse&gt; Nâng hạ đường đi
-      [X] Chế độ Nút/Cạnh
+      [X] Chế độ Nút/Đoạn
 
       [Space]+&lt;leftmouse&gt; Thêm nút
       [Ctrl]+&lt;leftmouse&gt; Xoá đường đi
@@ -2851,7 +2851,7 @@
     
     <y>In Kode</y>
     
-    <x>Copy trang</x>
+    <x>Sao chép trang</x>
     
     <b>Đóng</b>
     <a></a>
@@ -2879,14 +2879,14 @@
     
     <y>In Kode</y>
     
-    <x>Copy Trang</x>
+    <x>Sao chép trang</x>
     
     <b>Đóng</b>
     <a></a>
     
-    <leftTrigger>Cắt Trang</leftTrigger>
+    <leftTrigger>Cắt trang</leftTrigger>
     
-    <rightTrigger ghosted="true">Dán Trang</rightTrigger>
+    <rightTrigger ghosted="true">Dán trang</rightTrigger>
     <bottom></bottom>
     
     <keyMouse>
@@ -2906,7 +2906,7 @@
     
     <y>In Kode</y>
     
-    <x>Copy Hàng</x>
+    <x>Sao chép hàng</x>
     
     <b>Đóng</b>
     
@@ -2940,7 +2940,7 @@
     
     <y>In Kode</y>
     
-    <x>Dán hàng</x>
+    <x>Sao chép hàng</x>
     
     <b>Đóng</b>
     
@@ -2971,7 +2971,7 @@
   <overlay>
     <id>RowMove</id>
     
-    <y>In hàng</y>
+    <y>In Kode</y>
     <x></x>
     
     <b>Đóng</b>
@@ -3000,30 +3000,30 @@
     
     <id>Tile</id>
     
-    <y>Hướng dẫn</y>
+    <y>Trợ giúp</y>
     
-    <x>Xoá khối lệnh</x>
+    <x>Xoá ô lệnh</x>
     
     <b>Đóng</b>
     
-    <a>Đổi khối lệnh</a>
+    <a>Đổi ô lệnh</a>
     
-    <leftTrigger>Xoá khối lệnh</leftTrigger>
+    <leftTrigger>Xoá ô lệnh</leftTrigger>
     <bottom></bottom>
     
     <keyMouse>
-      &lt;leftmouse&gt; Thêm/Đổi khối lệnh
-      &lt;rightmouse&gt; Xoá khối lệnh
-      [Enter] Thêm/Đổi khối lệnh
+      &lt;leftmouse&gt; Thêm/Đổi ô lệnh
+      &lt;rightmouse&gt; Xoá ô lệnh
+      [Enter] Thêm/Đổi ô lệnh
       [Tab] Trang sau
       [Shift][Tab] Trang trước
-      [Delete] Xoá khối lệnh
+      [Delete] Xoá ô lệnh
       [Esc] Trở lại
       [Ctrl-P] In Kode
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Thêm/Sửa khối lệnh
+      &lt;tap&gt; Thêm/Sửa ô lệnh
       &lt;touchHold&gt; Tuỳ chỉnh
     </touch>
   </overlay>
@@ -3062,7 +3062,7 @@
     <id>UIGridPictureList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
+    <b>Thoát</b>
     <a></a>
     
     <dpadHorizontal>Trái/Phải để thay đổi</dpadHorizontal>
@@ -3098,7 +3098,7 @@
     <x></x>
     <b></b>
     
-    <a>Trò chơi mới</a>
+    <a>Bắt đầu</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
     
@@ -3198,12 +3198,12 @@
     
     <a>Xem lịch sử chỉnh sửa</a>
     
-    <x>Xoá lịch sử chính sửa</x>
+    <x>Xoá lịch sử chỉnh sửa</x>
     
     <keyMouse>
       [A] Xem lịch sử chỉnh sửa
       [X] Xoá lịch sử chỉnh sửa
-      [Esc] Back
+      [Esc] Trở lại
     </keyMouse>
   </overlay>
 </XmlOverlayData>

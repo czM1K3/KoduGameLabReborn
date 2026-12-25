@@ -10,6 +10,9 @@
   <helpText id="PushStrength">
     <desc>Nustato, kokia jėga veikėjas stumia objektus. Ši jėga gali būti keičiama jėgos daugikliu.</desc>
   </helpText>
+  <helpText id="Rename">
+    <desc>Pervadina šį veikėją.</desc>
+  </helpText>
   
   <helpText id="LightRange">
     <desc>Nustato, kaip toli siekia ši šviesa (galioja tik šviečiantiems objektams).</desc>
@@ -17,13 +20,13 @@
   <helpText id="SpeedMultiplier">
     <desc>
 Šiuo daugikliu galima reguliuoti veikėjo greitį.
-Daugiklio reiškmė 1.0 atitinka standartinį greitį.
+Reikšmė 1.0 atitinka standartinį greitį.
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
 Šiuo daugikliu galima reguliuoti veikėjo įsibėgėjimą.
-Daugiklio reiškmė 1.0 atitinka standartinį įsibėgėjimą.
+Reikšmė 1.0 atitinka standartinį įsibėgėjimą.
     </desc>
   </helpText>
   <helpText id="Immobile">
@@ -50,6 +53,9 @@ Tačiau nepamiršk, kad taip gali lengvai išnaudoti visus pasaulio išteklius, 
     <desc>
 Sukuriamiems veikėjams šis skaičius nustato, kiek jų gali būti sukurta žaidimo metu. Klonai, kuriuos tu sukuri žaidimo programavimo metu, neįskaičiuojami. Šis nustatymas apriboja tik kitų veikėjų žaidimo metu sukuriamų objektų skaičių.
     </desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>Nustato, kokiu atstumu nešamas paimtas objektas.</desc>
   </helpText>
   <helpText id="Bounciness">
     <desc>Nustato, kaip stipriai veikėjas atšoks, susidūręs su žeme, sienomis ar kitais veikėjais.</desc>
@@ -130,7 +136,7 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Jei įjungta, veikėjas yra užsimaskavęs, bet vis tiek gali susidurti su aplinka.</desc>
+    <desc>Kiti veikėjai šio veikėjo nemato ir negirdi, bet jis vis tiek gali atsitrenkti į daiktus.</desc>
   </helpText>
   
   <helpText id="KickStrength">
@@ -143,10 +149,10 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
     <desc>Padidina arba sumažina veikėją. Reikšmė 1.0 atitinka normalų dydį.</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Nustato, kaip stipriai švyti šis veikėjas. Atminkite, kad švytintys veikėjai paprastai neapšviečia kitų veikėjų.</desc>
+    <desc>Nustato, kaip ryškiai švyti šis veikėjas. Atmink, kad švytintys veikėjai paprastai neapšviečia kitų veikėjų.</desc>
   </helpText>
   <helpText id="GlowLightStrength">
-    <desc>Įjungus šį nustatymą, švytėdamas šis veikėjas apšvies kitus veikėjus. Nustatykite, kiek stiprus bus šis apšvietimo efektas.</desc>
+    <desc>Įjungus, švytintis veikėjas apšvies kitus, o čia nustatomas šio efekto stiprumas.</desc>
   </helpText>
   <helpText id="GlowEmission">
     <desc>Nustato, kiek stipriai švytėjimas apšviečia patį veikėją.</desc>
@@ -158,6 +164,9 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>Jei veikėjas naudoja matymą ar girdėjimą, šis nustatymas parodo, kuriuos kitus veikėjus jis gali matyti ar girdėti.</desc>
   </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Virš veikėjo rodo dabartinį programos lapą.</desc>
+  </helpText>
   <helpText id="ShowSensors">
     <desc>Šis nustatymas dar neįgyvendintas.</desc>
   </helpText>
@@ -165,9 +174,9 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
   <!-- Help for World Edit Tweak Screen-->
 
   <helpText id="GlassWalls">
-    <desc>Sukuria nematomas sienas aplink pasaulį palei jo kraštus. Tai apsaugo veikėjus, kad jie nenukristų nuo pasaulio krašto.
+    <desc>Sukuria nematomas sienas palei pasaulio kraštus. Jos neleidžia veikėjams nukristi nuo pasaulio krašto.
     
-Bet Balionas, Debesis, Turbo, Blykstė, Lėkštė, Ceplius, Žaltvykslė ar Raketa gali perskristi per stiklinę sieną.</desc>
+Balionas, Debesis, Turbo, Blyksė, Lėkštė, Ceplis, Žaltvykslė ir Raketa gali praskristi pro stiklinę sieną.</desc>
   </helpText>
   <helpText id="ChangeHistory">
     <desc>Parodo, kas anksčiau keitė šį pasaulį.</desc>
@@ -175,13 +184,11 @@ Bet Balionas, Debesis, Turbo, Blykstė, Lėkštė, Ceplius, Žaltvykslė ar Rake
   <helpText id="CameraMode">
     <desc>Leidžia pasirinkti, kaip žaidimo metu juda kamera.
     
-Pasirinkus "Stovi vietoje", kamera žaidimo metu nejudės. Tinka tokiems žaidimams, kai vaizdas rodomas iš viršaus. Atsiminkite, kad plačiuose ekranuose vaizdas gali atrodyti šiek tiek kitaip.
+Pasirinkus "Stovi vietoje", kamera žaidimo metu nejuda. Tinka žaidimams, kur vaizdas rodomas iš viršaus. Atmink, kad plačiuose ekranuose vaizdas gali atrodyti kitaip.
 
-Pasirinkus "Juda paskui", kamera seks pasirinkto objekto judėjimo kryptimi, atsilikusi per tam tikrą atstumą. Pasirinktas objektas gali būti pelės žymeklis ar veikėjas. Tinka "slenkančio vaizdo" žaidimams.
+Pasirinkus "Juda paskui", kamera laikosi to paties atstumo ir krypties nuo stebimo objekto – pelės žymeklio ar veikėjo. Tinka slenkančio vaizdo žaidimams.
 
-Laisvas kameros judėjimas yra numatytoji parinktis, leidžianti kamerai klajoti po pasaulį, jei tik kažkurio veikėjo programoje nėra nustatyta, kad kamera rodytų pasaulį jo akimis ar kad kamera jį sektų.
-
-Jei pasirenkate stovinčią vietoje ar judančią paskui kamerą, paspaudę &lt;X&gt; mygtuką, galite nustatyti kameros vietą.
+"Juda laisvai" yra numatytoji parinktis: kamera laisvai klajoja, nebent veikėjo programa liepia rodyti pasaulį jo akimis ar jį sekti. Jei naudoji stovinčią ar paskui judančią kamerą, paspaudęs &lt;X&gt; mygtuką nustatysi jos vietą.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
@@ -225,10 +232,11 @@ Sukurk savo žaidimui tinkamą nuotaiką, derindamas dangaus spalvas ir apšviet
   </helpText>
   <helpText id="PreGame">
     <desc>Nustato, ką rodyti prieš prasidedant žaidimui:
-"Nieko" tiesiog iš karto pradeda žaidimą, be jokių efektų.
-"Pasaulio antraštė" 3 sekundes rodo pasaulio pavadinimą ir tada pradeda žaidimą.
-"Pasaulio aprašymas" parodo pasaulio pavadinimą bei aprašymą ir prašo žaidėją paspausti &lt;a&gt;, kad pradėti žaidimą. Čia rodomas aprašymas, kurį įrašai išsaugodamas žaidimą.
-"Starto atskaita" rodo 3-2-1 atskaitą prieš žaidimo pradžią. Puikiai tinka lenktynių žaidimams.</desc>
+"Nieko" iš karto pradeda žaidimą, be jokių efektų.
+"Pasaulio antraštę" 3 sekundes rodo pasaulio pavadinimą ir tada pradeda žaidimą.
+"Pasaulio aprašymą" parodo pasaulio pavadinimą ir prašo žaidėjo paspausti &lt;a&gt;, kad pradėtų žaisti. Rodomas aprašymas, kurį įrašai išsaugodamas žaidimą.
+"Starto atskaitą" prieš žaidimą rodo 3-2-1 atskaitą. Puikiai tinka lenktynėms.
+"Aprašymą su atskaita" parodo pasaulio aprašymą ir tada pradeda atskaitą.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>Kai veikėjai keliauja nustatytais takais, šis nustatymas rodo, kur link juda kiekvienas veikėjas. Veikėjo tikslas yra nuspalvintas ta pačia spalva, kaip ir pats veikėjas, kuris link jo juda.</desc>
@@ -238,6 +246,9 @@ Sukurk savo žaidimui tinkamą nuotaiką, derindamas dangaus spalvas ir apšviet
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
     <desc>Jei veikėjas naudoja matymą ar girdėjimą, rodo, kuriuos kitus veikėjus jis gali matyti ar girdėti.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Rodo dabartinį programuotų veikėjų programos lapą.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
     <desc>Žemės formavimo greitis. Mažesnis skaičius - lėčiau, didesnis - greičiau.</desc>
@@ -309,21 +320,32 @@ Išjungta: taškai vėl prasidės nuo nulio, kai bus pereita į kitą lygį.
   </helpText>
 
   <helpText id="ShowHints">
-    <desc>Leidžia išjunti patarimus. Patarimai rodomi tada, kai sistema nustato situaciją, galinčią sukelti problemų.
-Kai patarimas yra rodomas, kartu yra suteikiama ir galimybė jį išjungti.</desc>
+    <desc>Leidžia išjungti patarimus. Patarimai rodomi, kai sistema pastebi, kad gali kilti problemų.
+Kartu su patarimu galima pasirinkti jį išjungti.</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Kai rodomas valdymo pultelio įrankių meniu, paprastai fonas būna neryškus ir negalima valdyti kameros. Išjungus šią parinktį, kamera išliks aktyvi, tačiau prieš atliekant kitus veiksmus žaidimo pasaulyje, reikės pasirinkti įrankį.
-Išjungus šią parinktį, kairė pultelio svirtelė bus naudojama kamerai valdyti, todėl įrankio pasirinkimui teks naudoti mygtukus ar jungiklius.</desc>
+    <desc>Kai rodomas pultelio įrankių meniu, fonas paprastai būna neryškus ir kameros judinti negalima. Išjungus šią parinktį, kamera lieka aktyvi, bet prieš ką nors darant pasaulyje vis tiek reikia pasirinkti įrankį.
+Tada kairė svirtelė valdo kamerą, todėl įrankį rinkis kryžiuko mygtukais ar gaidukais.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Parenka, kokie mygtukų paveikslėliai rodomi pagalboje ir patarimuose ekrane.
+„Pagal pultelį“ rodo paskutinį kartą naudoto pultelio mygtukus, todėl jie pasikeičia paėmus kitą pultelį. „Xbox“ visada rodo A, B, X ir Y. „PlayStation“ visada rodo kryžiuką, apskritimą, kvadratą ir trikampį.
+Mygtukai veikia vienodai: kryžiukas yra A, apskritimas – B, kvadratas – X, o trikampis – Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
     <desc>Ši parinktis leidžia išvalyti visas patarimų išjungimo žymas, kad visi patarimai būtų vėl rodomi.</desc>
   </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Įjungus, apatiniame kairiajame ekrano kampe rodomas kadrų dažnis (FPS).</desc>
+  </helpText>
 
   <helpText id="HelpOverlayAmount">
     <desc>Nustato, kiek pagalbos teksto bus rodoma viršutiniame kairiajame ekrano kampe.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Nustato, kokia kalba naudojama. Kodu verčia mūsų bendruomenė. Jei nori padėti išversti Kodu į savo kalbą, parašyk el. laišką adresu KoduSupport@microsoft.com.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">

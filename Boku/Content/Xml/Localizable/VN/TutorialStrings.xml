@@ -54,20 +54,20 @@
 
     <Crumb id="LoadLevelMenu0">
       
-      <gamepadText>Chọn MỞ TRÒ CHƠI TRONG MÁY và bấm &lt;a&gt;.</gamepadText>
+      <gamepadText>Chọn MỞ THẾ GIỚI và bấm &lt;a&gt;.</gamepadText>
       
-      <mouseText>Bấm vào MỞ TRÒ CHƠI TRONG MÁY</mouseText>
+      <mouseText>Bấm vào MỞ THẾ GIỚI</mouseText>
       
-      <touchText>Chạm vào MỞ TRÒ CHƠI TRONG MÁY</touchText>
+      <touchText>Chạm vào MỞ THẾ GIỚI</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
       
-      <gamepadText>Chọn CÀI ĐẶT và bấm &lt;a&gt;.</gamepadText>
+      <gamepadText>Chọn TÙY CHỌN và bấm &lt;a&gt;.</gamepadText>
       
-      <mouseText>Click vào CÀI ĐẶT</mouseText>
+      <mouseText>Bấm vào TÙY CHỌN.</mouseText>
       
-      <touchText>Chạm vào CÀI ĐẶT</touchText>
+      <touchText>Chạm vào TÙY CHỌN</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
@@ -82,45 +82,45 @@
     
     <Crumb id="MainMenu1">
       
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính.</gamepadText>
+      <gamepadText>Bấm &lt;b&gt; để trở lại Trang chủ.</gamepadText>
       
-      <mouseText>Bấm [esc] hoặc bấm ra ngoài để trở lại menu chính.</mouseText>
+      <mouseText>Bấm [esc] hoặc bấm ra ngoài để trở lại Trang chủ.</mouseText>
       
-      <touchText>Bấm [esc] hoặc bấm ra ngoài để trở lại menu chính.</touchText>
+      <touchText>Bấm [esc] hoặc bấm ra ngoài để trở lại Trang chủ.</touchText>
     </Crumb>
 
     
     <Crumb id="MainMenu2">
       
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính.</gamepadText>
+      <gamepadText>Bấm &lt;b&gt; để trở lại Trang chủ.</gamepadText>
       
-      <mouseText>Bấm [esc] để trở lại menu chính</mouseText>
+      <mouseText>Bấm [esc] để trở lại Trang chủ</mouseText>
       
-      <tapText>Chạm vào góc dưới bên trái để trở lại menu chính</tapText>
+      <tapText>Chạm vào góc dưới bên trái để trở lại Trang chủ</tapText>
     </Crumb>
 
     
     <Crumb id="Unknown0">
       
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính</gamepadText>
+      <gamepadText>Bấm &lt;b&gt; để trở lại Trang chủ</gamepadText>
       
       <mouseText>
-        Bấm vào mũi tên màu xanh để cuộn danh sách, bấm vào tên game để chọn trò chơi
+        Bấm vào mũi tên màu xanh để cuộn danh sách, bấm vào ô trò chơi để chọn trò chơi
         Bấm [leftarrow][rightarrow] để cuộn danh sách, bấm [enter] để chọn trò chơi
       </mouseText>
       
       <touchText>
-        Chạm vào mũi tên màu xanh hoặc kéo để cuộn danh sách, chạm vào tên trò chơi để chọn.
+        Chạm vào mũi tên màu xanh hoặc kéo để cuộn danh sách, chạm vào ô trò chơi để chọn.
       </touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
       
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính</gamepadText>
+      <gamepadText>Bấm &lt;b&gt; để trở lại Trang chủ</gamepadText>
       
-      <mouseText>Bấm [esc] để trở lại menu chính</mouseText>
+      <mouseText>Bấm [esc] để trở lại Trang chủ</mouseText>
       
-      <touchText>Bấm [esc] để trở lại menu chính</touchText>
+      <touchText>Bấm [esc] để trở lại Trang chủ</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
@@ -135,16 +135,11 @@
     
     <Crumb id="Unknown1">
       
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính.</gamepadText>
       
-      <mouseText>
-        Bấm vào mũi tên màu xanh để cuộn danh sách, bấm vào tên game để chọn trò chơi
-        Bấm [leftarrow][rightarrow] để cuộn danh sách, bấm [enter] để chọn trò chơi
-      </mouseText>
       
-      <touchText>
-        Chạm vào mũi tên màu xanh hoặc kéo để cuộn danh sách, chạm vào tên trò chơi để chọn.
-      </touchText>
+      
+      
+      
     </Crumb>
 
     
@@ -326,8 +321,7 @@
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
       
-      <gamepadText>Bấm &lt;back&gt; để trở lại Menu công cụ</gamepadText> --&gt;
-      <mouseText></mouseText>
+      <gamepadText>Bấm &lt;back&gt; để trở lại Menu công cụ</gamepadText><mouseText></mouseText>
       <touchText></touchText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
@@ -374,15 +368,17 @@
       <gamepadText></gamepadText>
       
       <mouseText>Bấm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      <touchText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</touchText>
       
-      <mouseText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
       
       <mouseText>Bấm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      <touchText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</touchText>
       
-      <mouseText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      
     </Crumb>
 
     <Crumb id="MouseHome0">
@@ -390,7 +386,7 @@
       
       <mouseText>Bấm vào Menu chính &lt;homemenu&gt;</mouseText>
       
-      <touchText>Chàm vào Menu chính &lt;homemenu&gt;</touchText>
+      <touchText>Chạm vào Menu chính &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
@@ -398,7 +394,7 @@
       
       <mouseText>Bấm vào Menu chính &lt;homemenu&gt;</mouseText>
       
-      <touchText>Chạm vào &lt;homemenu&gt;</touchText>
+      <touchText>Chạm vào Menu chính &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
@@ -495,15 +491,17 @@
       <gamepadText></gamepadText>
       
       <mouseText>Bấm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      <touchText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</touchText>
       
-      <mouseText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      
     </Crumb>
     <Crumb id="InGame5">
       <gamepadText></gamepadText>
       
       <mouseText>Bấm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      <touchText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</touchText>
       
-      <mouseText>Chạm vào Chơi &lt;play&gt; để chơi trò chơi.</mouseText>
+      
     </Crumb>
 
     <Crumb id="TouchHome0">
@@ -619,21 +617,21 @@
     
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new material.</gamepadText>
-      <mouseText>Click on the material picker icon &lt;materialtype&gt; above the tool icon to select a new material.</mouseText>
-      <touchText>Tap on the material picker icon &lt;materialtype&gt; above the tool icon to select a new material.</touchText>
+      <gamepadText>Bấm &lt;y&gt; để chọn màu địa hình mới.</gamepadText>
+      <mouseText>Bấm vào biểu tượng bảng màu địa hình &lt;materialtype&gt; phía trên biểu tượng công cụ để chọn màu mới.</mouseText>
+      <touchText>Chạm vào biểu tượng bảng màu địa hình &lt;materialtype&gt; phía trên biểu tượng công cụ để chọn màu mới.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Press &lt;x&gt; to select a new brush.</gamepadText>
-      <mouseText>Click on the brush picker icon &lt;brushtype&gt; above the tool icon to select a new brush.</mouseText>
-      <touchText>Tap on the brush picker icon &lt;brushtype&gt; above the tool icon to select a new brush.</touchText>
+      <gamepadText>Bấm &lt;x&gt; để chọn bút mới.</gamepadText>
+      <mouseText>Bấm vào biểu tượng chọn bút &lt;brushtype&gt; phía trên biểu tượng công cụ để chọn bút mới.</mouseText>
+      <touchText>Chạm vào biểu tượng chọn bút &lt;brushtype&gt; phía trên biểu tượng công cụ để chọn bút mới.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new water color.</gamepadText>
-      <mouseText>Click on the water picker icon &lt;watertype&gt; above the tool icon to select a new water color.</mouseText>
-      <touchText>Tap on the water picker icon &lt;watertype&gt; above the tool icon to select a new water color.</touchText>
+      <gamepadText>Bấm &lt;y&gt; để chọn màu nước mới.</gamepadText>
+      <mouseText>Bấm vào biểu tượng chọn nước &lt;watertype&gt; phía trên biểu tượng công cụ để chọn màu nước mới.</mouseText>
+      <touchText>Chạm vào biểu tượng chọn nước &lt;watertype&gt; phía trên biểu tượng công cụ để chọn màu nước mới.</touchText>
     </Crumb>
 
     
@@ -734,20 +732,20 @@
 
     <Crumb id="MainMenu5">
       
-      <gamepadText>Chọn Menu chính.</gamepadText>
+      <gamepadText>Chọn Trang chủ.</gamepadText>
       
-      <mouseText>Bấm vào Menu chính.</mouseText>
+      <mouseText>Bấm vào Trang chủ.</mouseText>
       
-      <touchText>Chạm vào Menu chính.</touchText>
+      <touchText>Chạm vào Trang chủ.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
       
-      <gamepadText>Chọn Chạy lại Thế giới</gamepadText>
+      <gamepadText>Chọn Chơi lại thế giới</gamepadText>
       
-      <mouseText>Bấm vào Chạy lại Thế giới.</mouseText>
+      <mouseText>Bấm vào Chơi lại thế giới.</mouseText>
       
-      <touchText>Chạm vào Chạy lại Thế giới.</touchText>
+      <touchText>Chạm vào Chơi lại thế giới.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
@@ -779,11 +777,11 @@
 
     <Crumb id="LoadLevelMenu1">
       
-      <gamepadText>Chọn Mở Trò chơi trong máy</gamepadText>
+      <gamepadText>Chọn Mở thế giới</gamepadText>
       
-      <mouseText>Bấm vào Mở Trò chơi trong máy.</mouseText>
+      <mouseText>Bấm vào Mở thế giới.</mouseText>
       
-      <touchText>Chạm vào Mở Trò chơi trong máy.</touchText>
+      <touchText>Chạm vào Mở thế giới.</touchText>
     </Crumb>
 
     

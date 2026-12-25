@@ -8,24 +8,29 @@
   </helpText>
 
   <helpText id="PushStrength">
-    <desc>Nesnelerin itilmesi için ne kadar kuvvet uygulanacağını kontrol eder. Güç Ayarları kısmından ayarlanır.</desc>
+    <desc>Nesnelerin ne kadar kuvvetle itileceğini ayarlar. Güç niteleyicileri bunu değiştirir.</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>Bu karakteri yeniden adlandır.</desc>
   </helpText>
   
   <helpText id="LightRange">
-    <desc>Bu ışığın ne kadar uzağa parlayacağını ayarlar (sadece ışıklar için geçerlidir).</desc>
+    <desc>Bu ışığın ne kadar uzağı aydınlatacağını ayarlar (sadece ışıklar için).</desc>
   </helpText>
   <helpText id="SpeedMultiplier">
     <desc>
-Bu robotun hızının ince ayarını yap. 1.0 varsayılan değerdir.
+Bu robotun hızına ince ayar yap.
+1.0 değeri varsayılan hızdır.
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-Bu robotun ivmesinin ince ayarını yap. 1.0 varsayılan değerdir.
+Bu robotun ivmesine ince ayar yap.
+1.0 değeri varsayılan ivmedir.
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Bu robotun konumunu hiç bir yere hareket edemeyeceği şekilde kilitle. Fakat hala dönebilsin.</desc>
+    <desc>Bu robotun yerini kilitler; hiçbir yöne gidemez. Yine de dönebilir.</desc>
   </helpText>
   <helpText id="Invulnerable">
     <desc>Bu robotu yokedilemez hale getirir.</desc>
@@ -34,20 +39,23 @@ Bu robotun ivmesinin ince ayarını yap. 1.0 varsayılan değerdir.
     <desc>Ayarlandığında bu robotun kafasının tepesinde ne kadar sağlığının kaldığını gösteren küçük bir çubuk görünür.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Bu robotun başlangıçta ne kadar vuruş puanı olacağını ayarlamanı sağlar. Robot hasar gördükçe vuruş puanı aşağı, iyileştikçe de yukarı gidecek.</desc>
+    <desc>Bu robotun başlangıçtaki sağlık puanını ayarlamanı sağlar. Robot hasar gördükçe puan azalır, iyileştikçe artar.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-Bir robot "Yaratılabilir" olarak işaretlendiğinde iki şekilde önemli bir hale gelir.
-ilk olarak, bu robotu klonladığında diğer tüm klonlar aynı beyni paylaşır - birine yapılan değişikler hepsine uygulanır.  Yaratılabilenler ve onların klonları arasındaki ilişkiyi noktalı çizgiler olarak görebilirsin (düzenlerken).
-İkincisi, şimdi diğer robotları bu robotu mevcut programıyla birlikte Yaratabilecekleri şekilde programlayabilirsin.  Bu sürekli düşman yaratmak isteyeceğin oyunlar için mükemmeldir.
-Yalnız bu durum dünyanın bütçesinin aşılmasına sebep olacaktır ve "Yarat" çalışmayı durduracaktır.
+Bir robot "Yaratılabilir" olarak işaretlenince iki şekilde özel olur.
+Birincisi, bu robotu klonlarsan tüm klonlar aynı beyni paylaşır; birinde yaptığın değişiklik hepsini değiştirir. Yaratılabilirler ile klonları arasındaki bağı (düzenlerken) noktalı çizgiler olarak görebilirsin.
+İkincisi, artık diğer robotları bu robotu programıyla birlikte Yaratacak şekilde programlayabilirsin. Sürekli düşman yaratmak istediğin oyunlar için harikadır.
+Bunun dünyanın kaynak sınırını kolayca aşabileceğini unutma; o zaman Yarat çalışmaz olur.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-Bu sayım oyun sırasında yaratılacak Yaratılabilenler sayısını sınırlar. Düzenleme sırasında oluşturduğun klonlar bu sayıya dahil değildir. Bu sayı sadece oyun sırasında başka robotlar tarafından yaratılan robotların sayısını kısıtlar.
+Yaratılabilirler için, oyun sırasında yaratılabilecek robot sayısını sınırlar. Düzenlerken koyduğun klonlar sayılmaz; yalnızca oyun sırasında başka robotların Yarat ile oluşturabileceği sayıyı sınırlar.
     </desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>"Tutulan" bir nesnenin ne kadar uzakta taşınacağını ayarlar.</desc>
   </helpText>
   <helpText id="Bounciness">
     <desc>Bu bir robotun araziye, duvarlara ve diğer robotlara çarptığında ne kadar zıplayacağını ayarlar.</desc>
@@ -61,28 +69,29 @@ Bu sayım oyun sırasında yaratılacak Yaratılabilenler sayısını sınırlar
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-"Fişek yeniden yükleme zamanı" bir robot ateş ettikten ne kadar süre sonra tekrar ateş edebileceğini ayarlar. Bu saniye olarak ölçülür.
+Fişek yükleme süresi, bir robotun fişek attıktan ne kadar sonra tekrar ateş edebileceğini ayarlar.
+Saniye olarak ölçülür.
     </desc>
   </helpText>
   <helpText id="BlipRange">
     <desc>Yok olmadan önce fişeklerin ne kadar uzağa gideceğini ayarlar.</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Fişeklerin bu robottan ateşlendiğinde ne kadar hızlı hareket edeceğini ayarlar.</desc>
+    <desc>Bu robottan ateşlenen fişeklerin ne kadar hızlı gideceğini ayarlar.</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Bir robottan ateşlenen fişeklerden kaç tanesinin aynı anda havada olabileceğini ayarlar.
-Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da maksimum menziline ulaşmadan robot tekrar fişek ateşleyemez.
+Bu robotun aynı anda havada kaç fişeği olabileceğini ayarlar.
+Robot bu sayıya ulaşınca, bazı fişekler bir şeye çarpana ya da en uzak menzile ulaşana kadar tekrar ateş edemez.
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Bu robottan ateşlenen füzeden hedefte yaratılan hasar miktarını ayarlar.</desc>
+    <desc>Bu robottan ateşlenen bir füzenin hedefe isabet edince kaç sağlık puanı hasar vereceğini ayarlar.</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-Bir robotun ne sıklıkta füze ateşleyebileceğini ayarlar. 
+Bir robotun iki füze arasında ne kadar beklemesi gerektiğini ayarlar.
 Saniye olarak ölçülür.
     </desc>
   </helpText>
@@ -90,12 +99,12 @@ Saniye olarak ölçülür.
     <desc>Yok olmadan önce füzelerin ne kadar uzağa gideceğini ayarlar.</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>Bu füzeden ateşlenen füzelerin ne kadar hızlı hareket edeceğini ayarlar.</desc>
+    <desc>Bu robottan ateşlenen füzelerin ne kadar hızlı gideceğini ayarlar.</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Bir robottan ateşlenen füzelerden kaç tanesinin aynı anda havada olabileceğini ayarlar.
-Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da maksimum menziline ulaşmadan robot tekrar fişek ateşleyemez.
+Bu robotun aynı anda havada kaç füzesi olabileceğini ayarlar.
+Robot bu sayıya ulaşınca, bazı füzeler bir şeye çarpana ya da en uzak menzile ulaşana kadar tekrar ateş edemez.
     </desc>
   </helpText>
   <helpText id="MissileSmoke">
@@ -111,11 +120,11 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Bu robotun diğer robotlar tarafından duyulup, görülüp ve çarpılıp çarpılmadığını ayarlar. Hayalet robotlar başkalarını hala görüp duyabilirler fakat onlara çarpamazlar.</desc>
+    <desc>Bu robotun diğer robotlarca görülüp duyulamayacağını ve onlara çarpılıp çarpılamayacağını ayarlar. Hayalet robotlar başkalarını yine görüp duyabilir ama onlara çarpamaz.</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Bu karakterden gelen bütün sesleri devre dışı dırak. Programlanmış sesler oynamaya devam edecektir. Ne var ki diğer karakterler bu karakterin varlığını dinleyerek tespit edebilmeye devam edeceklerdir.</desc>
+    <desc>Bu karakterin kendi seslerinin tümünü kapatır. Programlanan sesler yine çalar. Diğer karakterler bu karakteri dinleyerek yine fark edebilir.</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
@@ -127,7 +136,7 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Eğer robot hayalet olmuşsa fakat hala ortama çarpabiliyorsa doğru.</desc>
+    <desc>Diğer robotlar bu robotu göremez ve duyamaz ama robot yine de bir şeylere çarpabilir.</desc>
   </helpText>
   
   <helpText id="KickStrength">
@@ -137,7 +146,7 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
     <desc>Bir robotun bir nesneye tekme attıktan sonra ikinci bir nesneye ne kadar hızlı vurabileceğini ayarlar.</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Bir robotun yukarı (daha büyük) ya da aşağı (daha küçük) oranla. 1.0 oran sayısı normal boyuttur.</desc>
+    <desc>Robotu büyüt ya da küçült. 1.0 normal boyuttur.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Bu karakter için ışıldama efektinin ne kadar parlayacağını ayarlar. Parıldayan karakterler normalde diğer karakterleri aydınlatmazlar.</desc>
@@ -150,13 +159,16 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>Karakterler bir şeyin çevresinde gezindiğinde, daire çizdiğinde, ya da bir şeyden uzaklaştığında bu izlediği yolda herhangi bir engel olup olmadığını gösterir.</desc>
+    <desc>Karakterler gezinmek, daire çizmek ya da bir şeyden uzaklaşmak için programlandığında, yollarını kapatan engelleri gösterir.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>Eğer bu robot görüp işitebiliyorsa hangi robotları görüp duyabileceğini gösterir.</desc>
   </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Robotun üzerinde geçerli program sayfasını gösterir.</desc>
+  </helpText>
   <helpText id="ShowSensors">
-    <desc>Şu anda uygulanmamakta.</desc>
+    <desc>Şu anda kullanılmıyor.</desc>
   </helpText>
 
   <!-- Help for World Edit Tweak Screen-->
@@ -170,21 +182,21 @@ Balon, Bulut, Jet, Işık, Ufo, Zeplin, Ufaklık ve Füze cam duvarın içinden 
     <desc>Bu dünyayı değiştirmiş kişilerin tarihçesini görüntüler.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Oyun çalışırken kameranın nasıl hareket edeceğini kontrol etmeni sağlar.
+    <desc>Oyun çalışırken kameranın nasıl hareket edeceğini ayarlamanı sağlar.
     
-Sabit Pozisyon seçeneği oyun oynanırken kameranın hareket etmesine mani olur.  Üstten görünüm gerektiren arcade tarzı oyunlarda işe yarar. Geniş ekran monitörlerde görünüm farklı olacaktır.
+Sabit Pozisyon seçeneği, oyun sırasında kameranın hiç hareket etmemesini sağlar. Üstten görünüm gerektiren arcade tarzı oyunlarda işe yarar. Geniş ekranlarda görünüm farklı olur.
 
-Sabit ofset seçeneği kamerayı takip ettiği nesneden sabit bir mesafede ve açıda tutar.  Bu bir imleç ya da robot olabilir.  Yandan görünümlü oyunlar için faydalıdır.
+Sabit Ofset seçeneği, kamerayı takip ettiği nesneden hep aynı uzaklıkta ve yönde tutar. Bu imleç ya da bir robot olabilir. Yandan görünümlü oyunlar için kullanışlıdır.
 
-Varsayılan "Serbest" seçeneğidir ve bir robot'un programı kameranın kendisini takip etmesini belirtmedikçe kameranın serbestçe dolaşmasını sağlar.  Sabit ya da ofset kamera seçeneğini kullanıyorsanız, &lt;X&gt; düğmesine basmanız kameranın pozisyonunu ayarlamınızı sağlayacaktır.
+Serbest seçeneği varsayılandır; bir robotun programı kameraya birinci kişi görünümüne geçmesini ya da onu takip etmesini söylemedikçe kamera serbestçe dolaşır. Sabit ya da ofset kamera kullanıyorsan &lt;X&gt; düğmesine basarak kameranın yerini ayarlayabilirsin.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Oyun başladığında kameranın nerede konumlanacağını denetler.  Kullanmak için oyun başladığındakamerayı istediğin yere hareket ettir ve Dünya Ayarlarını aç ve kutuyu tıkla.
-Daha sonra pozisyonu değiştirmek istersen,  &lt;x&gt; düğmesine basman kamerayı istediğin gibi hizalamana izin verecek bir moda geçmene izin veren bir moda geçmeni sağlayacaktır.</desc>
+    <desc>Oyun başladığında kameranın nerede duracağını ayarlar. Kullanmak için kamerayı oyun başlarken olmasını istediğin yere götür, Dünya Ayarları'nı aç ve kutuyu işaretle.
+Daha sonra yerini değiştirmek istersen &lt;x&gt; düğmesine bas; kamerayı istediğin gibi ayarlayabileceğin moda geçersin.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Kamera'nın kullanıcı tarafından kontrol edilen bir karakterin arkasında ne şiddette sallandığını kontrol eder. </desc>
+    <desc>Kameranın, kullanıcının kontrol ettiği karakterin arkasına ne kadar güçlü döneceğini ayarlar. </desc>
   </helpText>
   <helpText id="ShowCompass">
     <desc>Normalde ekranın sağ alt köşesinde beliren Pusula'yı gizlemeni sağlar. Pusula düzenleme sırasında sürekli gösterilir ve sadece oyunu başlattığında gizlenir.</desc>
@@ -218,10 +230,12 @@ Oyunun için bir ruh hali oluşturmak için Gökyüzü ve Işık ayarlarını bi
     <desc>Oyunda ağaçların arasında esen en sert rüzgarı denetler.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Oyun nasıl başlatacağını kontrol et: "Hiçbir şey" oyunu efektsiz olarak başlatır.
-"Dünya Başllığı" dünyanın ismini 3 saniyeliğine gösterip sonra oynamaya başlar.
-"Dünya Tanımı" dünyanın ismini görüntüler ve oyuna başlamak için kullanıcının &lt;a&gt; düğmesine basmasını ister.  Bu oyunu kaydettiğinde yazdığın tanımı kulllanır.
-"Geri Sayım" oyun başlamadan önce 3-2-1 geri sayımını görüntüler.  Bu yarış oyunları için çok iyidir.</desc>
+    <desc>Oyununu oynadığında nasıl başlayacağını ayarlar:
+"Hiçbir şey" oyunu hiçbir efekt olmadan normal başlatır.
+"Dünya Başlığı" dünyanın adını 3 saniye gösterir, sonra oyun başlar.
+"Dünya Tanımı" dünyanın adını gösterir ve oyuncudan başlamak için &lt;a&gt; düğmesine basmasını ister. Oyunu kaydederken yazdığın tanımı kullanır.
+"Geri Sayım" oyun başlamadan önce 3-2-1 geri sayımı gösterir. Yarış oyunları için harikadır.
+"Tanım ve Geri Sayım" önce dünya tanımını gösterir, sonra geri sayım yapar.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>Karakterler patikaları izlediğinde bu karakterlerin hangi istikamete doğru gittiğini gösterir. Hedefler çizgilerle gösterilir ve onlara doğru ilerleyen karakterle aynı renktedirler</desc>
@@ -232,23 +246,26 @@ Oyunun için bir ruh hali oluşturmak için Gökyüzü ve Işık ayarlarını bi
   <helpText id="Debug:ShowLinesOfPerception">
     <desc>Bir robot görüp işitebiliyorsa, hangi robotları görüp duyabildiğini görüntüler.</desc>
   </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Programlanmış robotların geçerli program sayfasını gösterir.</desc>
+  </helpText>
   <helpText id="TerrainSpeed">
     <desc>Arazi düzenlemeleri için hız faktörü. Büyüdükçe hız artar.</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Menüler ve düğmelerdeki gibi kullanıcı arabirim ses efektlerini kontrol eder.</desc>
+    <desc>Menüler ve düğmeler gibi arayüz ses efektlerinin ses düzeyini ayarlar.</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Oyundakki efekterin ses ayarını kontrol eder. Patlamalar, çarpışmalar ve robotların yaptığı sesler bu ayara dahildir.</desc>
+    <desc>Oyunundaki efektlerin ses düzeyini ayarlar. Patlamalar, çarpışmalar ve robotların çıkardığı sesler buna dahildir.</desc>
   </helpText>
   <helpText id="MusicVolume">
-    <desc>Oyunun için seçtiğin arka plan seslerini kontrol eder.</desc>
+    <desc>Oyunun için seçtiğin fon müziğinin ses düzeyini ayarlar.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Bu renk için skorlandırmanın ne kadar belirgin olacağını kontrol eder.
+    <desc>Bu renkteki skor olaylarının ne kadar dikkat çekeceğini ayarlar.
 Kapalı: skor hiç gösterilmez.
-Sessiz: skor köşede gösterilir, fakat skor efektleri yoktur.
-Gürültülü: oyun sırasında skor animasyon olarak görüntülenecek.
+Sessiz: skor köşede gösterilir ama skor efektleri olmaz.
+Sesli: skor olayları oyundaki yerlerinden skor tablosuna doğru uçar.
     </desc>
   </helpText>
 
@@ -312,41 +329,52 @@ Bir ipucu görüntülendiğinde, ipucunu devre dışı bırakma seçeneği de ve
     <desc>Normalde Oyunkolu Araç Menüsü aktif olduğunda, geri plan bulanıktır ve kamerayı ortalıkta hareket ettiremezsin.  Bu seçeneği kapalıya getirince kamera hala "canlı" kalacaktır.  Ne var ki dünyayla etkileşime geçmeden önce hala bir araç seçmelisin.
 Bunu kapatınca kamerayı sol çubuk kontrol etmeye başlar, bu durumda istediğin aracı seçmek için  ya DPadi ya da Tetikleri kullanmalısın.</desc>
   </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Yardımda ve ekrandaki ipuçlarında gösterilen düğme resimlerini seçer.
+Oyun Koluna Göre, en son kullandığın oyun kolunun düğmelerini gösterir; başka bir kol alınca resimler değişir. Xbox hep A, B, X ve Y gösterir. PlayStation hep Çarpı, Daire, Kare ve Üçgen gösterir.
+Düğmeler her durumda aynı çalışır: Çarpı A, Daire B, Kare X, Üçgen Y'dir.</desc>
+  </helpText>
 
   <helpText id="RestoreDisabledHints">
     <desc>Bu daha önce görüntülenmelerini engellemek için koyduğun 'devredışı' bayraklarını kaldırır ve tekrar görüntülenmelerini sağlar.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Açık olduğunda geçerli kare hızı (FPS) ekranın sol alt köşesinde gösterilir.</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
     <desc>Ekranın üst sol köşesinde görüntülenen yardım metni miktarını ayarlar.</desc>
   </helpText>
+  <helpText id="Language">
+    <desc>Hangi dilin kullanılacağını ayarlar. Kodu çevirilerini topluluğumuz yapar. Kodu'yu kendi diline çevirmeye yardım etmek istersen bilgi için KoduSupport@microsoft.com adresine e-posta gönder.</desc>
+  </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Çubuğu aşağı itmenin robotu aşağı doğru hareket ettirmesini sağla.</desc>
+    <desc>Çubuğu yukarı itmek robotu aşağı hareket ettirsin.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Çubuğu sola itmenin robotu sola doğru hareket ettirmesini sağla.</desc>
+    <desc>Çubuğu sola itmek robotu sağa döndürsün.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Çubuğu ileri itince kamerayı yukarı kaldır.</desc>
+    <desc>Çubuğu ileri itmek kamerayı yukarı eğsin.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Çubuğu sola itmenin kamerayı sağa çevirmesini sağla.</desc>
+    <desc>Çubuğu sola itmek kamerayı sağa döndürsün.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>Görme ve duyma sensörlerince faydalanılan Yakın  filtresi tarafından kullanılan menzil. Metre olarak ölçülür. Referans açısından:  Bir arazi karosu yarım metredir.</desc>
+    <desc>Görme ve duyma sensörlerinin kullandığı Yakın filtresinin menzili. Birim metredir. Fikir vermesi için: bir arazi karosu yarım metredir.</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>Görme ve duyma sensörlerince faydalanılan Uzak filtresi tarafından kullanılan menzil. Metre olarak ölçülür. Referans açısından:  Bir arazi karosu yarım metredir.</desc>
+    <desc>Görme ve duyma sensörlerinin kullandığı Uzak filtresinin menzili. Birim metredir. Fikir vermesi için: bir arazi karosu yarım metredir.</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">
-    <desc>This is an aid for people creating their own tutorials.  When turned on and running a tutorial level this will display debug information overlayed on the screen.</desc>
+    <desc>Kendi eğitimlerini hazırlayanlar için bir yardımcıdır. Açıkken bir eğitim seviyesi çalıştırıldığında ekranda hata ayıklama bilgileri gösterilir.</desc>
   </helpText>
 
 </XmlHelpTextData>

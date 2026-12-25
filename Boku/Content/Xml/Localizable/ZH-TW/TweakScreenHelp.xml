@@ -8,7 +8,10 @@
   </helpText>
 
   <helpText id="PushStrength">
-    <desc>控制推物件時要使用多少力量。使用力量修改器修改。</desc>
+    <desc>控制推物件的力量。可用力道修改器調整。</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>重新命名此角色。</desc>
   </helpText>
   
   <helpText id="LightRange">
@@ -22,8 +25,8 @@
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-微調此機器人的加速速度。
-數值若為 1.0，即為預設加速速度。
+微調此機器人的加速度。
+數值 1.0 即為預設加速度。
 	</desc>
   </helpText>
   <helpText id="Immobile">
@@ -33,16 +36,16 @@
     <desc>讓此機器人堅不可摧。</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>設定時，機器人頭上會出現一條小小的橫條，顯示機器人還有多少體力。</desc>
+    <desc>設定時，機器人頭上會出現一條小小的橫條，顯示機器人還有多少生命值。</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>這能讓你控制機器人體力值的起始數字。當機器人受到傷害時，體力值數字會下降，接受治療後，提力值數字會上升。</desc>
+    <desc>這能讓你控制機器人生命值的起始數字。當機器人受到傷害時，生命值數字會下降，接受治療後，生命值數字會上升。</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
 當機器人被標示為「可創造」時，會有兩種特殊狀況。
 第一，如果你複製此機器人，則複製後的機器人會與原本的機器人共用相同的大腦 - 變更其一就會變更全部。在編輯時，你可以看到原本標記為「可創造」的機器人與它的複製人之間有虛線相連。
-第二，你現在可以編排其他機器人的程式，完整地創造一個機器人。如果你想在遊戲中持續創造敵人的話，這是個很好用的方法。
+第二，你現在可以編寫其他機器人的程式，完整地創造一個機器人。如果你想在遊戲中持續創造敵人的話，這是個很好用的方法。
 請記住，這可能會讓你在不經意間用完這個世界的預算，屆時，創造就會自動停止。
 	</desc>
   </helpText>
@@ -62,7 +65,7 @@
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>控制此機器人所發射的星光彈會造成多大的傷害。.</desc>
+    <desc>控制此機器人發射的星光彈造成多少傷害。</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
@@ -74,7 +77,7 @@
     <desc>控制星光彈在消失前可飛行的距離。</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>控制此機器人在行進間發射星光彈的速度。</desc>
+    <desc>控制此機器人發射的星光彈飛行速度。</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
@@ -84,44 +87,44 @@
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>控制此機器人發射的火箭在擊中目標後，會對目標造成多少傷害點數。</desc>
+    <desc>控制此機器人發射的飛彈在擊中目標後，會對目標造成多少傷害點數。</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-控制機器人在發射兩枚火箭間需要等候多久。
+控制機器人在發射兩枚飛彈間需要等候多久。
 單位為秒。
 	</desc>
   </helpText>
   <helpText id="MissileRange">
-    <desc>控制火箭在消失前可飛行的距離。</desc>
+    <desc>控制飛彈在消失前可飛行的距離。</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>控制此機器人在行進間發射火箭的速度。</desc>
+    <desc>控制此機器人發射的飛彈飛行速度。</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-控制此機器人同時可有多少火箭在空中飛行。
-當發射至此數量後，在已發射的火箭擊中物件或達到最大飛行距離前，機器人無法再次發射。
+控制此機器人同時可有多少飛彈在空中飛行。
+當發射至此數量後，在已發射的飛彈擊中物件或達到最大飛行距離前，機器人無法再次發射。
 	</desc>
   </helpText>
   <helpText id="MissileSmoke">
-    <desc>控制此機器人所發射的火箭是否會噴出煙霧。沒有煙霧的火箭速度較快。</desc>
+    <desc>控制此機器人所發射的飛彈是否會噴出煙霧。沒有煙霧的飛彈速度較快。</desc>
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>控制此機器人擊中某物或受到傷害時，是否顯示遮蔽視覺效果。</desc>
+    <desc>控制此機器人撞到東西或受到傷害時，是否顯示護盾視覺效果。</desc>
   </helpText>
 
   <helpText id="Invisible">
-    <desc>控制是否完整顯示此機器人。其他機器人仍舊可以看見及聽到此機器人。</desc>
+    <desc>控制是否要顯示此機器人。其他機器人仍可看見和聽到它。</desc>
   </helpText>
 
   <helpText id="Ignored">
-    <desc>控制其他機器人是否可以看見、聽到，或是碰到此機器人。鬼機器人仍舊可以看見和聽到彼此，但無法觸碰。</desc>
+    <desc>控制其他機器人能否看見、聽到或碰到此機器人。幽靈機器人仍可看見和聽到別人，但無法碰到他們。</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>停用此角色的所有內建音效。仍會播放已編排程式的音效。請注意，其它角色仍舊可以藉由聽覺偵測到此角色現身。</desc>
+    <desc>停用此角色的所有內建音效。仍會播放已編寫程式的音效。請注意，其它角色仍舊可以藉由聽覺偵測到此角色現身。</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
@@ -133,7 +136,7 @@
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>設為「真」會讓變成鬼的機器人仍舊可以碰撞環境地形。</desc>
+    <desc>其他機器人看不到也聽不到此機器人，但它仍會撞到東西。</desc>
   </helpText>
   
   <helpText id="KickStrength">
@@ -156,13 +159,13 @@
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>當角色的程式編排為漫遊、繞圈圈，或是遠離某物時，這會顯示出阻擋其路徑的障礙。</desc>
+    <desc>當角色的程式編寫為漫遊、繞圈圈，或是遠離某物時，這會顯示出阻擋其路徑的障礙。</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>如果此機器人使用視覺或聽覺，顯示此機器人可看到及聽到哪些機器人。</desc>
   </helpText>
   <helpText id="Debug:DrawCurrentPage">
-    <desc>在機器人上方顯示目前編排程式的頁面。</desc>
+    <desc>在機器人上方顯示目前編寫程式的頁面。</desc>
   </helpText>
   <helpText id="ShowSensors">
     <desc>目前未實行。</desc>
@@ -173,7 +176,7 @@
   <helpText id="GlassWalls">
     <desc>沿著你的世界邊緣創造隱形障礙。這可以預防機器人掉出世界邊緣。
 	
-熱氣球、雲、噴射機、光源、飛碟、飛船、鬼火，以及火箭可以穿過玻璃牆。</desc>
+熱氣球、雲、噴射機、光源、飛碟、飛船、鬼火，以及飛彈可以穿過玻璃牆。</desc>
   </helpText>
   <helpText id="ChangeHistory">
     <desc>顯示變更此世界人員的歷程記錄。</desc>
@@ -189,8 +192,8 @@
 	</desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>控制你的遊戲開始時，攝影機的擺放位置。如要使用此選項，並且移動攝影機至遊戲開始時想要的擺放位置，請開啟世界設定，選取核取方塊。
-如果你稍後想要變更位置，可以按下 &lt;x&gt; 按鈕，這會進入讓你能自由擺放攝影機至想要位置的模式。</desc>
+    <desc>控制遊戲開始時攝影機的位置。使用方法：把攝影機移到遊戲開始時想要的位置，開啟世界設定，然後勾選核取方塊。
+如果之後想改位置，可以按 &lt;x&gt;，進入可自由把攝影機對準任何位置的模式。</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
     <desc>控制攝影機在使用者控制的角色後方擺動的程度。 </desc>
@@ -199,11 +202,11 @@
     <desc>讓你隱藏通常顯示於螢幕右下角的指南針。編輯時會出現指南針，只在執行你的遊戲時會隱藏起來。</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>讓你隱藏資源狀態 (測量儀)，這通常顯示在螢幕右側。編輯時會出現資源狀態，只在執行你的遊戲時會隱藏起來。</desc>
+    <desc>讓你隱藏資源計量表 (溫度計)，這通常顯示在螢幕右側。編輯時會出現資源計量表，只在執行你的遊戲時會隱藏起來。</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-讓你關閉資源狀態 (測量儀) 所顯示的資源限制，這通常顯示在螢幕右側。關閉此選項可讓你隨心所欲地增加想要的地域和物件數量。
+讓你關閉資源計量表 (溫度計) 所顯示的資源限制，這通常顯示在螢幕右側。關閉此選項可讓你隨心所欲地增加想要的地形和物件數量。
 警告：如果沒有此限制，你可能會讓 Kodu 的執行速度變得異常緩慢。你也可能會用盡你的系統記憶體，造成 Kodu 當機。
 	</desc>
   </helpText>
@@ -222,17 +225,18 @@
 結合天空和光線設定，可以為你的遊戲增添不同氣氛。</desc>
   </helpText>
   <helpText id="MinBreeze">
-    <desc>在遊戲中，讓微風以最輕柔的方式吹過樹梢。</desc>
+    <desc>控制遊戲中吹過樹木的風最弱有多弱。</desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>在遊戲中，讓微風以最猛烈的方式吹過樹梢。</desc>
+    <desc>控制遊戲中吹過樹木的風最強有多強。</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>控制在你玩遊戲時，要如何啟動：
-「無」：僅啟動遊戲，沒有任何效果。
-「世界標題」：顯示此世界的標題 3 秒，然後開始玩。
-「世界說明」：顯示世界的名稱，提示使用者按下 &lt;a&gt; 開始玩。這會使用你在儲存遊戲時提供的說明。
-「倒數」：在遊戲開始錢顯示 3-2-1 的倒數。這非常適合賽車遊戲。</desc>
+    <desc>控制遊戲開始的方式：
+「無」：直接開始遊戲，沒有任何效果。
+「世界標題」：顯示世界名稱 3 秒，然後開始玩。
+「世界說明」：顯示世界名稱，並提示使用者按 &lt;a&gt; 開始玩。內容是你儲存遊戲時輸入的說明。
+「倒數」：遊戲開始前顯示 3-2-1 倒數。很適合賽車遊戲。
+「說明加倒數」：先顯示世界說明，再開始倒數。</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>當角色遵循著路徑行動時，這會顯示每個角色正朝著哪個導航點前進。目標終點會顯示有顏色的線框，這個線框的顏色會與正朝其前進的角色顏色相同。</desc>
@@ -244,10 +248,10 @@
     <desc>如果機器人使用視覺或聽覺，顯示它們可看到及聽到哪些機器人。</desc>
   </helpText>
   <helpText id="Debug:ShowCurrentPage">
-    <desc>在編排程式的機器人上方顯示目前編排程式的頁面。</desc>
+    <desc>在編寫程式的機器人上方顯示目前編寫程式的頁面。</desc>
   </helpText>
   <helpText id="TerrainSpeed">
-    <desc>地域編輯的速度係數。數字越小就越慢，越大則越快。</desc>
+    <desc>地形編輯的速度係數。數字越小就越慢，越大則越快。</desc>
   </helpText>
   <helpText id="UIVolume">
     <desc>控制使用者介面音效的音量，如選單和按鈕。</desc>
@@ -267,9 +271,9 @@
   </helpText>
 
   <helpText id="ScorePersistence">
-    <desc>控制在下一階層/上一階層動作中，已獲得的分數是否會繼續保留。
-開啟：保留分數，在新階層載入時，數字會維持不變。
-關閉：載入新階層時，分數會重設為零。
+    <desc>控制在下一關/上一關動作中，已獲得的分數是否會繼續保留。
+開啟：保留分數，在新關卡載入時，數字會維持不變。
+關閉：載入新關卡時，分數會重設為零。
 	</desc>
   </helpText>
 
@@ -279,28 +283,28 @@
 
   <helpText id="GuiButtonVisibility">
     <desc>
-	  控制如何顯示 GUI 按鈕。
-	  關閉：不顯示按鈕。
-	  沒有標記：顯示按鈕，但不會伴隨文字。
-	  標記：顯示按鈕，同時顯示可識別按鈕的文字。
+	  控制 GUI 按鈕的顯示方式。
+      關閉：不顯示按鈕。
+      無標籤：顯示按鈕，但上面沒有文字。
+      有標籤：顯示按鈕，並加上文字方便辨認。
 	</desc>
   </helpText>
 
   <helpText id="NextLevel">
     <desc>
-	  設定「下一階層」方塊要載入的階層。同時啟用「上一階層」方塊，可從該階層將玩家帶回目前的階層。
+	  設定「下一關」方塊要載入的關卡。同時啟用「上一關」方塊，可從該關卡將玩家帶回目前的關卡。
 	</desc>
   </helpText>
 
   <helpText id="WaterRaise">
     <desc>
-	  升高水面至此物件下方。
+	  升高此物件下方的水面。
 	</desc>
   </helpText>
 
   <helpText id="WaterLower">
     <desc>
-	  降低水面至此物件下方。
+	  降低此物件下方的水面。
 	</desc>
   </helpText>
   
@@ -324,7 +328,12 @@
 
   <helpText id="ModalToolMenu">
     <desc>通常在遊戲手把工具選單開啟時，背景會變得模糊，你無法在此時移動攝影機。
-關閉此選項，就能讓攝影機保持「活動」狀態。不過，你仍然需要在與世界互動前先選取一項工具。關閉此選項也代表左搖桿現在用於控制攝影機，所以你必須使用方向鍵或發射鍵選取你要使用的工具。</desc>
+關閉此選項，就能讓攝影機保持「活動」狀態。不過，你仍然需要在與世界互動前先選取一項工具。關閉此選項也代表左搖桿現在用於控制攝影機，所以你必須使用方向鍵或扳機鍵選取你要使用的工具。</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>選擇說明和畫面提示中顯示的按鈕圖案。
+「依照控制器」會顯示你最後使用的控制器按鈕，所以換另一個控制器時圖案會改變。Xbox 一律顯示 A、B、X 和 Y。PlayStation 一律顯示叉、圈、方和三角。
+按鈕功能都一樣：叉是 A，圈是 B，方是 X，三角是 Y。</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
@@ -332,7 +341,7 @@
   </helpText>
 
   <helpText id="ShowFramerate">
-    <desc>啟用目前的畫面播放速率 (FPS) 時，會顯示於螢幕左下角。</desc>
+    <desc>啟用後，目前的畫面播放速率 (FPS) 會顯示在螢幕左下角。</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
@@ -344,7 +353,7 @@
   </helpText>
 
   <helpText id="InvertYAxis">
-    <desc>推動搖桿讓機器人向下移動。</desc>
+    <desc>向上推搖桿時讓機器人向下移動。</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
@@ -360,15 +369,15 @@
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>此範圍用於視野和聽覺感應器中的「附近」篩選器。單位是公尺。參考用：地域方塊的長度為半公尺。</desc>
+    <desc>此範圍用於視野和聽覺感應器中的「附近」篩選器。單位是公尺。參考用：地形方塊的長度為半公尺。</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>此範圍用於視野和聽覺感應器中的「遠處」篩選器。單位是公尺。參考用：地域方塊的長度為半公尺。</desc>
+    <desc>此範圍用於視野和聽覺感應器中的「遠處」篩選器。單位是公尺。參考用：地形方塊的長度為半公尺。</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">
-    <desc>這能協助人們建立屬於自己的教學課程。開啟後，執行教學課程階層時，這會在螢幕上顯示偵錯資訊。</desc>
+    <desc>這能協助人們建立屬於自己的教學課程。開啟後，執行教學課程關卡時，這會在螢幕上顯示偵錯資訊。</desc>
   </helpText>
 
 </XmlHelpTextData>

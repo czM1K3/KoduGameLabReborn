@@ -419,18 +419,6 @@
   </overlay>
 
   <overlay>
-    <id>MouseEditTerrainPaintMagicBrush</id>
-
-    <touch>
-      &lt;brushBigger&gt; Stækka pensil
-      &lt;brushSmaller&gt; Minnka pensil
-      &lt;tap&gt; Færa pensil
-      &lt;drag&gt; Mála og bæta við efni
-    </touch>
-    <touchBottom>Landpensill: Mála, búa til og eyða landi</touchBottom>
-  </overlay>
-
-  <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
@@ -476,6 +464,13 @@
 
     
         
+    <touch>
+      &lt;brushBigger&gt; Stækka pensil
+      &lt;brushSmaller&gt; Minnka pensil
+      &lt;tap&gt; Færa pensil
+      &lt;drag&gt; Mála og bæta við efni
+    </touch>
+    <touchBottom>Landpensill: Mála, búa til og eyða landi</touchBottom>
   </overlay>
 
   <overlay>
@@ -2622,17 +2617,12 @@
   <overlay>
     <id>ModularCheckboxList</id>
     <a>Breyta</a>
+    <b>Lokið</b>
     <keyMouse>
       [uparrow][downarrow] Velja merki
       [Enter] Val á/af
       [Esc] Til baka
     </keyMouse>
-  </overlay>
-  <overlay>
-    <id>ModularCheckboxList</id>
-    
-    <b>Lokið</b>
-    
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>

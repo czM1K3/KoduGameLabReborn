@@ -18,7 +18,7 @@
     <factory>Fabrika</factory>
     <floatBot>Gemi</floatBot>
     <flower>Çiçek</flower>
-    <flyFish>UçanBalık</flyFish>
+    <flyFish>Uçan Balık</flyFish>
     <fruit>Elma</fruit>
     <heart>Kalp</heart>
     <hut>Kulübe</hut>
@@ -39,7 +39,7 @@
     <sputnik>Sputnik</sputnik>
     <star>Yıldız</star>
     <stick>Sopa</stick>
-    <sub>DenizAltı</sub>
+    <sub>Denizaltı</sub>
     <swimFish>Balık</swimFish>
     <turtle>Tosbağa</turtle>
     <terraCannon>Savaş Topu</terraCannon>
@@ -57,7 +57,7 @@
     <pathWall>duvar</pathWall>
     <pathVeggie>bitki örtüsü</pathVeggie>
     <rover>Rover</rover>
-    <clam>İstridye</clam>
+    <clam>İstiridye</clam>
     <lilypad>Zambak Yaprağı</lilypad>
     <seagrass>Yosun</seagrass>
     <octopus>Ahtapot</octopus>
@@ -85,17 +85,49 @@
     <back>Geri</back>
     <exitTutorial>Eğitimden Çık</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Oturum Aç</signInTitle>
+    <signOutTitle>Oturumu Kapat</signOutTitle>
+    <newUserTitle>Yeni Yaratıcı Ekle</newUserTitle>
+    
+    <creator>Yaratıcı</creator>
+    <currentlySignedInAs>Oturum açan :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>Geçersiz PIN</pinError>
+    <pinTooShort>Çok kısa, 4 rakam olmalı.</pinTooShort>
+    <pinTooSimple>Çok basit.</pinTooSimple>
+
+    <keepSignedIn>Kodu kapanınca oturumum açık kalsın.</keepSignedIn>
+
+    <ok>Tamam</ok>
+    <cancel>İptal</cancel>
+    <signOut>Oturumu Kapat</signOut>
+
+    <helpText>Kodu oturum açma sayfasına hoş geldin. Burada yeni bir hesap oluşturabilir ya da var olan bir hesapta oturum açabilirsin.
+
+Yeni hesap oluşturmak için bir Yaratıcı adı ve bir PIN numarası seç. Yaratıcı adı, oluşturduğun dünyalarda görünür. Böylece dünyalarını hem Kodu'da hem de Kodu topluluk sitesinde bulabilirsin. İnternette güvende kalmak için yalnızca adını ya da daha iyisi bir takma ad kullan. Soyadını, e-posta adresini ya da internette kim olduğunu belli edebilecek başka bir bilgiyi kullanma; çünkü dünyalarını Kodu topluluk sitesine yüklersen bu ad görünür.
+
+PIN numarası 4 rakam olmalı. Bu senin gizli şifrendir. 1111 ya da 1234 gibi basit sayılar kabul edilmez.
+
+Hesabını oluşturduktan sonra aynı Yaratıcı adı ve PIN ile oturum açabilirsin.
+
+İstersen hesap oluşturmayabilirsin. O zaman 'Tamam'a tıkla, Misafir hesabıyla oturum açarsın.
+
+Yeni bir hesap istediğinde yeni bir Yaratıcı adı ve PIN seçerek istediğin zaman oluşturabilirsin.</helpText>
+
+    <helpTextShort>İnternette güvende kalmak için yalnızca adını ya da daha iyisi bir takma adı Yaratıcı adı olarak seç. Soyadını, e-posta adresini ya da internette kim olduğunu belli edebilecek başka bir bilgiyi kullanma.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>DEVAM ET</resume>
     <new>YENİ DÜNYA</new>
     <play>DÜNYA YÜKLE</play>
-    <import>MASA ÜSTÜNDEN İTHAL ET</import>
+    <import>MASAÜSTÜNDEN AL</import>
     <options>SEÇENEKLER</options>
     <help>YARDIM</help>
-    <exit>KAPAT</exit>
-    <paused>Kodu duraklatıldı. Devam etmek için tam genişliğe geri yükle.</paused>
+    <exit>KODU'DAN ÇIK</exit>
+    <paused>Kodu duraklatıldı. Devam etmek için pencereyi yeniden tam genişliğe getir.</paused>
   </mainMenu>
 
   <programming>
@@ -106,8 +138,8 @@
     <thoughtBalloonSequential>Düşünce Balonu, sırayla satırları seç</thoughtBalloonSequential>
     <thoughtBalloonRandom>Düşünce Balonu, rasgele sıra seç</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Duyar duymaz denkleştir.</triggerAtBeginning>
-    <triggerAtEnd>Ben duyduktan sonra denkleştir.</triggerAtEnd>
+    <triggerAtBeginning>Duyar duymaz eşleştir.</triggerAtBeginning>
+    <triggerAtEnd>Tamamını duyunca eşleştir.</triggerAtEnd>
 
     <when>EĞER</when>
     <do>YAP</do>
@@ -117,7 +149,7 @@
     <copyTile>Karoyu Kopyala</copyTile>
     <pasteTile>Karoyu Yapıştır</pasteTile>
     <cutRow>Satırı Kes</cutRow>
-    <copyRow>Satır Kopyala</copyRow>
+    <copyRow>Satırı Kopyala</copyRow>
     <pasteRow>Satırı Yapıştır</pasteRow>
     <cutPage>Sayfayı Kes</cutPage>
     <copyPage>Sayfayı Kopyala</copyPage>
@@ -131,7 +163,7 @@
     <edit>Dünyayı Düzenle</edit>
     <save>Dünyayı Kaydet</save>
     <load>Dünyayı Yükle</load>
-    <print>Seviye için kod yazdır.</print>
+    <print>Seviyenin kodunu yazdır</print>
     <quit>Ana Menüye Dön</quit>
     
   </miniHub>
@@ -140,13 +172,13 @@
     <home>Ana Menü</home>
     <runGame>Oyunu Başlat</runGame>
     <cameraMove>Kamerayı Konumla ve Çevir</cameraMove>
-    <objectEdit>Nesneyi Ekle, Düzenle ve Programla</objectEdit>
+    <objectEdit>Nesne Ekle, Düzenle ve Programla</objectEdit>
     <paths>Patikaları Ekle ve Düzenle</paths>
     <terrainPaint>Arazi Malzemesini Boya</terrainPaint>
-    <terrainRaiseLower>Zemini Yükselt ve Alçalt</terrainRaiseLower>
-    <terrainSmoothLevel>Pürüzsüz ve Dümdüz Arazi</terrainSmoothLevel>
-    <terrainSpikeyHilly>Zemini Engebelileştir</terrainSpikeyHilly>
-    <waterRaiseLower>Suyu Yükselt Alçalt</waterRaiseLower>
+    <terrainRaiseLower>Araziyi Yükselt ve Alçalt</terrainRaiseLower>
+    <terrainSmoothLevel>Araziyi Yumuşat ve Düzle</terrainSmoothLevel>
+    <terrainSpikeyHilly>Araziyi Engebelileştir</terrainSpikeyHilly>
+    <waterRaiseLower>Su Ekle, Yükselt ya da Alçalt</waterRaiseLower>
     <deleteObjects>Nesneyi Sil</deleteObjects>
     <worldTweak>Dünya Ayarlarını Değiştir</worldTweak>
   </toolBar>
@@ -156,23 +188,24 @@
     <worldTweak>Dünya Ayarlarını Değiştir</worldTweak>
     <paste>Yapıştır</paste>
     <empty>boş</empty>
+    <rename>Yeniden Adlandır</rename>
 
     <program>Programla</program>
     <objectTweak>Ayarları Değiştir</objectTweak>
     <cut>Kes</cut>
     <copy>Kopyala</copy>
-    <size>Büyült/Küçült</size>
+    <size>Boyutu Değiştir</size>
     <rotate>Döndür</rotate>
     <height>Yükseklik Değiştir</height>
 
     <sizeValue>Boyut</sizeValue>
-    <rotationValue>Döndür</rotationValue>
+    <rotationValue>Açı</rotationValue>
     <heightValue>Yükseklik</heightValue>
 
     <addNodePlain>Düz Patika Ekle</addNodePlain>
-    <addNodeRoad>Patika Ekle</addNodeRoad>
+    <addNodeRoad>Yol Ekle</addNodeRoad>
     <addNodeWall>Duvar Ekle</addNodeWall>
-    <addNodeFlora>Flora Ekle</addNodeFlora>
+    <addNodeFlora>Çiçek Yolu Ekle</addNodeFlora>
 
     <addMore>Daha Fazla Uç Nokta Ekle</addMore>
     <type>Tür Değiştir</type>
@@ -183,14 +216,14 @@
   </mouseEdit>
 
   <shareHub>
-    <appName>Kodu Oyun Laboratuarı</appName>
+    <appName>Kodu Game Lab</appName>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>YEREL</localTitle>
 
-    <noMatch>Aramanda eşleşen bir dünya yok</noMatch>
-    <noLevels>Hiç dünya bulunmadı</noLevels>
+    <noMatch>Aramanla eşleşen dünya yok</noMatch>
+    <noLevels>Hiç dünya bulunamadı</noLevels>
     <searching>Aranıyor...</searching>
     <date>Tarih</date>
 
@@ -201,17 +234,17 @@
     <editTags>Etiketleri Düzenle</editTags>
     <delete>Sil</delete>
     <sortBy>Sırala:</sortBy>
-    <authoredBy>tarafından</authoredBy>
+    <authoredBy>yapan:</authoredBy>
     <playLevel>Oyna</playLevel>
     <editLevel>Düzenle</editLevel>
     <export>Dışa Aktar</export>
-    <exportDialogTitle>Dosyalarını nereye aktarmak istersin?</exportDialogTitle>
-    <exportMultiDialogTitle>Dosyanı nereye aktarmak istersin(tüm bağlı düzeyler dahil)?</exportMultiDialogTitle>
+    <exportDialogTitle>Dosyanı nereye aktarmak istersin?</exportDialogTitle>
+    <exportMultiDialogTitle>Dosyanı nereye aktarmak istersin (bağlı tüm seviyeler dahil)?</exportMultiDialogTitle>
     <videoOut>Video Çıkışı</videoOut>
-    <attach>Ekle</attach>
+    <attach>Bağla</attach>
     <back>Geri</back>
     <showMyWorlds>Benim Dünyalarım</showMyWorlds>
-    <showDownloads>İndirim Sayısı</showDownloads>
+    <showDownloads>İndirilenler</showDownloads>
     <showLessons>Dersler</showLessons>
     <showSamples>Örnekler</showSamples>
     <showStarterWorlds>Başlangıçlar</showStarterWorlds>
@@ -220,36 +253,37 @@
     <sortDate>Tarih</sortDate>
     <sortCreator>Yaratıcı</sortCreator>
     <sortTitle>Başlık</sortTitle>
+    <sortRank>Puan Sırası</sortRank>
 
     <loadingLevelMessage>Dünya Yükleniyor, Lütfen Bekle...</loadingLevelMessage>
     <deletingLevelMessage>Dünya Siliniyor, Lütfen Bekle...</deletingLevelMessage>
 
-    <levelNotFirstMessage>Bu seviyede ona bağlanan başka seviyeler var. Sıradaki ilk seviyeyi eklemek ister misin?</levelNotFirstMessage>
-    <levelLinksBrokenMessage>Bu seviye bazı bozuk linkler barındıran bir zincirin parçası-bazı seviyeler düzgün şekilde bağlanamayabilir.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>Dairesel seviyede bağlantı yapamazsın. Lütfen bu zincirde bulunmayan bir seviyeye bağlantı yap.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Bu seviyeye bağlantı yapılmış. Devam edersen önceki seviye kaldırılacak.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>Yeni İsim veya Versiyon tespit edildi.
-Linkleri diğer seviyelere bağlamak istiyor musun?
-"Hayır"ı seçersen bu seviyeye gelen ve giden bütün linkleri silecek.</preserveLinksMessage>
-    <brokenLevelExportMessage>Bu seviye kırık linkler barındırıyor. Lütfen dışarı aktarmadan önce seviyeyi düzenle ve bağlantıları güncelle ve seviyeyi düzenle.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>Bu seviye kırık linkler barındırıyor. Lütfen paylaşmadan önce seviyeyi düzenle ve bağlantıları güncelle ve seviyeyi düzenle.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>Bu seviye bağlı linkler bulunduruyordu. Bütün bağlı seviyeler indirildi.</confirmLinkedDownloadMessage>
+    <levelNotFirstMessage>Bu seviyeye bağlanan başka seviyeler var. Zincirdeki ilk seviyeyi yüklemek ister misin?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Bu seviye, bozuk bağlantılar içeren bir zincirin parçası; bazı seviyeler düzgün bağlanmayabilir.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Seviyeleri döngü oluşturacak şekilde bağlayamazsın. Lütfen bu zincirde olmayan bir seviyeye bağlan.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Bu seviyeye zaten bir bağlantı var. Devam edersen önceki bağlantı kaldırılacak.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Yeni bir ad ya da sürüm algılandı.
+      Diğer seviyelere olan bağlantıları korumak istiyor musun?
+      "Hayır"ı seçersen bu seviyeye gelen ve giden tüm bağlantılar silinir.</preserveLinksMessage>
+    <brokenLevelExportMessage>Bu seviyede bozuk bağlantılar var. Dışa aktarmadan önce lütfen seviyeyi düzenle ve bağlantıları güncelle ya da kaldır.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Bu seviyede bozuk bağlantılar var. Paylaşmadan önce lütfen seviyeyi düzenle ve bağlantıları güncelle ya da kaldır.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>Bu seviyeye bağlı seviyeler vardı. Bağlı seviyelerin hepsi indirildi.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>Bu seviye kaydedilmemiş değişiklikler barındırıyor. Şimdi kaydedilip devam edilsin mi?</saveRequiredBeforeLink>
-    <nextLevelNotFound>Bir "Sonraki Seviye" karo komutu yerine getirildi, ancak bu dünya için bir sonraki seviye özelliği ya kayıp ya da geçersiz. Lütfen linki güncelle ya da seviyeyi tekrar indirmeyi dene.</nextLevelNotFound>
-    <previousLevelNotFound>Bir "Önceki Seviye" karo komutu yerine getirildi, ancak bu seviye başka bir seviyeden link almıyor(ya da link geçersiz). Lütfen linki güncelle ya da seviyeyi tekrar indirmeyi dene.</previousLevelNotFound>  
+    <saveRequiredBeforeLink>Bu seviyede kaydedilmemiş değişiklikler var. Şimdi kaydedip devam edilsin mi?</saveRequiredBeforeLink>
+    <nextLevelNotFound>Bir "Sonraki Seviye" karosu çalıştı ama bu dünyanın sonraki seviyesi eksik ya da geçersiz. Lütfen bağlantıyı güncelle ya da seviyeyi yeniden indirmeyi dene.</nextLevelNotFound>
+    <previousLevelNotFound>Bir "Önceki Seviye" karosu çalıştı ama bu seviyeye başka bir seviyeden bağlantı yok (ya da bağlantı geçersiz). Lütfen bağlantıyı güncelle ya da seviyeyi yeniden indirmeyi dene.</previousLevelNotFound>  
   </inGame>
 
   <tools>
-    <heightMapTool>Kaldır/İndir</heightMapTool>
-    <noiseTool>Sert/Yumuşak</noiseTool>
-    <levelTool>Seviye</levelTool>
+    <heightMapTool>Yükselt/Alçalt</heightMapTool>
+    <noiseTool>Engebeli/Pürüzsüz</noiseTool>
+    <levelTool>Düzle</levelTool>
     <addTool>Malzeme</addTool>
     <waterAdd>Su</waterAdd>
     <delObjTool>Nesneleri Sil</delObjTool>
-    <tooManyLights>Üzgünüz, ama başka ışık ekleyemezsin. Dünya başına sadece 8 ışık koyabilirsin.</tooManyLights>
+    <tooManyLights>Üzgünüz, başka ışık ekleyemezsin. Her dünyada en fazla 8 ışık olabilir.</tooManyLights>
     <balloonText>
 &lt;y&gt; Programla
 &lt;a&gt; Topla</balloonText>
@@ -257,13 +291,13 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
 &lt;rightmouse&gt; Programla
 &lt;leftmouse&gt; Taşı</balloonTextMouse>
     <balloonTextTouch>
-      &lt;rotate&gt; Çeviri
-      &lt;pinch&gt; Büyült/Küçült</balloonTextTouch>
+      &lt;rotate&gt; Döndür
+      &lt;pinch&gt; Büyüt/Küçült</balloonTextTouch>
   </tools>
 
   <editWorldParams>
-    <changeHistoryTitle>Geçmişi Değiştir</changeHistoryTitle>
-    <viewHistory>Görünüm</viewHistory>
+    <changeHistoryTitle>Değişiklik Geçmişi</changeHistoryTitle>
+    <viewHistory>Görüntüle</viewHistory>
     <clearHistory>Tümünü Sil</clearHistory>
     <noHistory>Bu dünya için hiç geçmiş yok.</noHistory>
 
@@ -288,21 +322,22 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <preGame>Oyunu Şununla Başlat:</preGame>
     <nothing>Hiçbir şey</nothing>
     <countdown>Geri sayım</countdown>
-    <countdownWithDesc>Geri Sayım ile Tanımlama</countdownWithDesc>
+    <countdownWithDesc>Tanım ve Geri Sayım</countdownWithDesc>
     <levelTitle>Dünya Başlığı</levelTitle>
-    <levelDesc>Dünya Tarifi</levelDesc>
+    <levelDesc>Dünya Tanımı</levelDesc>
 
-    <debugPathFollow>Patika Takipte Hata Ayıkla</debugPathFollow>
-    <debugDisplayCollisions>Ekran Çarpışma Verisinde Hata Ayıkla</debugDisplayCollisions>
-    <debugDisplayLinesOfPerception>Görüntü ve Ses Çizgilerinde Hata Ayıkla</debugDisplayLinesOfPerception>
+    <debugPathFollow>Hata Ayıklama: Patika Takibi</debugPathFollow>
+    <debugDisplayCollisions>Hata Ayıklama: Çarpışmalar</debugDisplayCollisions>
+    <debugDisplayLinesOfPerception>Hata Ayıklama: Görüş ve Ses Çizgileri</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Hata Ayıklama: Geçerli Program Sayfası</debugDisplayCurrentPage>
     <foleyVolume>Efektler Ses Ayarı</foleyVolume>
     <musicVolume>Müzik Ses Ayarı</musicVolume>
 
     <scoreVisibility>Skor Görünürlük: </scoreVisibility>
     <scorePersistence>Skor Süreklilik: </scorePersistence>
-    <loudLabel>Yüksek Ses Etiketli</loudLabel>
-    <loud>Gürültülü Etiketli</loud>
-    <quietLabel>Sessiz Etiketli</quietLabel>
+    <loudLabel>Sesli, Etiketli</loudLabel>
+    <loud>Sesli</loud>
+    <quietLabel>Sessiz, Etiketli</quietLabel>
     <quiet>Sessiz</quiet>
     <on>Açık</on>
     <off>Kapalı</off>
@@ -315,7 +350,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
 
     <nextLevel>Sonraki Seviye</nextLevel>
     <noLevelSelected>Seviye Seçili Değil</noLevelSelected>
-    <clearNextLevel>Açık</clearNextLevel>
+    <clearNextLevel>Temizle</clearNextLevel>
   </editWorldParams>
 
   <skyGradientNames>
@@ -358,39 +393,43 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <back>Geri</back>
     <pushRange>İtme Menzili</pushRange>
     <pushStrength>İtme Gücü</pushStrength>
+    <renameTitle>Bu Karakteri Yeniden Adlandır</renameTitle>
+    <rename>Yeniden Adlandır</rename>
     <lightrange>Işık Menzili</lightrange>
     <immobile>Hareketsiz</immobile>
-    <invulnerable>Yaralanmaz</invulnerable>
+    <invulnerable>Zarar Görmez</invulnerable>
     <creatable>Yaratılabilir</creatable>
-    <maxCreated>En Fazla Hazırlandı</maxCreated>
+    <maxCreated>En Fazla Yaratılan</maxCreated>
     <mute>Sesi Kapat</mute>
     <stayAboveWater>Suyun Üstünde Kal</stayAboveWater>
     <hearing>İşitme</hearing>
     <nearByDistance>Yakın Mesafe</nearByDistance>
     <farAwayDistance>Uzak Mesafe</farAwayDistance>
     <showSensors>Sensörleri Göster</showSensors>
-    <showHitPoints>Kalan Canını Göster</showHitPoints>
-    <maxHitPoints>Maksimum İsabet Puanı</maxHitPoints>
+    <showHitPoints>Sağlık Puanını Göster</showHitPoints>
+    <maxHitPoints>En Fazla Sağlık Puanı</maxHitPoints>
     <camouflaged>Kamuflaj</camouflaged>
-    <kickStrength>Vuruş Gücü</kickStrength>
-    <kickRate>Vuruş Oranı</kickRate>
+    <kickStrength>Tekme Gücü</kickStrength>
+    <kickRate>Tekme Sıklığı</kickRate>
     <reScale>Boyut Oranı</reScale>
+    <holdDistance>Tutma Mesafesi</holdDistance>
     <movementSpeedMultiplier>İleri Hız Çarpanı</movementSpeedMultiplier>
     <turningSpeedMultiplier>Dönüş Hız Çarpanı</turningSpeedMultiplier>
     <linearAccelerationMultiplier>İleri İvme Çarpanı</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Dönüş İvme Çarpanı</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Dikey Hız Çarpanı</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Dikey İvme Çarpanı</verticalAccelerationMultiplier>
     <bounciness>Zıplama Oranı</bounciness>
     <friction>Sürtünme</friction>
 
     <blipDamage>Fişek Hasarı</blipDamage>
-    <blipReloadTime>Fişek Yükleme Zamanı</blipReloadTime>
+    <blipReloadTime>Fişek Yükleme Süresi</blipReloadTime>
     <blipSpeed>Fişek Hızı</blipSpeed>
     <blipRange>Fişek Menzili</blipRange>
     <blipsInAir>Tek Seferdeki Fişek Sayısı</blipsInAir>
 
     <missileDamage>Füze Hasarı</missileDamage>
-    <missileReloadTime>Füze Yükleme Zamanı</missileReloadTime>
+    <missileReloadTime>Füze Yükleme Süresi</missileReloadTime>
     <missileSpeed>Füze Hızı</missileSpeed>
     <missileRange>Füze Menzili</missileRange>
     <missilesInAir>Bir Seferdeki Füze Sayısı</missilesInAir>
@@ -403,8 +442,9 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <glowAmt>Parıldama Gücü</glowAmt>
     <glowLights>Parıldama Işık Gücü</glowLights>
     <glowEmission>Kendi Parlama Işığı</glowEmission>
-    <displayLOS>Satırlardan Engellere Hata Ayıkla</displayLOS>
-    <displayLOP>Işık ve Ses Satırlarında Hata Ayıkla</displayLOP>
+    <displayLOS>Hata Ayıklama: Engel Çizgileri</displayLOS>
+    <displayLOP>Hata Ayıklama: Görüş ve Ses Çizgileri</displayLOP>
+    <displayCurrentPage>Geçerli program sayfasını göster.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -412,13 +452,19 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <showToolTips>Araç İpuçlarını Göster</showToolTips>
     <showHints>İpuçlarını Göster</showHints>
     <restoreDisabledHints>Devre Dışı İpuçlarını Geri Yükle</restoreDisabledHints>
+    <showFramerate>Kare Hızını Göster</showFramerate>
     <modalToolMenu>Oyun Kolu Araç Menüsünü Modal Yap</modalToolMenu>
-    <helpLevel>Bindirme Miktarı Yardımı</helpLevel>
+    <buttonIcons>Oyun Kolu Düğme Simgeleri</buttonIcons>
+    <buttonIconsAuto>Oyun Koluna Göre</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Yardım Yazısı Miktarı</helpLevel>
     <lowHelp>Hiçbiri</lowHelp>
-    <midHelp>Bazı</midHelp>
+    <midHelp>Biraz</midHelp>
     <highHelp>Hepsi</highHelp>
+    <language>Dil</language>
     <invertYAxis>
-      Robot için Yukarı/Aşağı Çubuğunu Ters Çevir:
+      Robot Yukarı/Aşağı Çubuğunu Ters Çevir:
     </invertYAxis>
     <invertXAxis>
       Robot Döndürme Çubuğunu Ters Çevir:
@@ -430,14 +476,17 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
       Kamera Çevirme Çubuğunu Ters Çevir:
     </invertCamX>
     <terrainSpeed>Arazi Düzenleme Hızı</terrainSpeed>
-    <uiVolume>Kullanıcı Arayüz Hızı</uiVolume>
+    <uiVolume>Arayüz Ses Ayarı</uiVolume>
     <foleyVolume>Efektler Ses Ayarı</foleyVolume>
     <musicVolume>Müzik Ses Ayarı</musicVolume>
     <viewCodeOfConduct>Kullanım Kuralları</viewCodeOfConduct>
     <viewPrivacyStatement>Gizlilik Bildirimi</viewPrivacyStatement>
     <viewEULA>Son Kullanıcı Lisans Sözleşmesi</viewEULA>
-    <viewButtonLabel>Görünüm</viewButtonLabel>
-    <showTutorialDebug>Eğitim hata ayıklama bilgilerini yükle.</showTutorialDebug>
+    <viewButtonLabel>Görüntüle</viewButtonLabel>
+    <showTutorialDebug>Eğitim hata ayıklama bilgilerini göster.</showTutorialDebug>
+    <changeLanguageMessage>Dili değiştirmek için Kodu'nun kapatılıp yeniden açılması gerekir. Kodu'dan çıkmak istiyor musun?</changeLanguageMessage>
+    <noContinue>Hayır, devam et</noContinue>
+    <yesQuitKodu>Evet, Kodu'dan çık</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
@@ -448,10 +497,10 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
   </gameOver>
 
   <textDialog>
-    <saveChangesPrompt>Değişiklikleri Kaydet?</saveChangesPrompt>
-    <deletePrompt>Bu dünyayı sil?</deletePrompt>
-    <deleteLinkedPrompt>Bu dünya diğer seviyelere bağlıdır. Bu dünyayı silmek bağlantıları bozacaktır. Devam edilsin mi?</deleteLinkedPrompt>
-    <linkedLevelExport>Bu dünya diğer seviyelere bağlıdır. Bütün linkli seviyeler dışarı aktarılacaktır.</linkedLevelExport>
+    <saveChangesPrompt>Değişiklikler kaydedilsin mi?</saveChangesPrompt>
+    <deletePrompt>Bu dünya silinsin mi?</deletePrompt>
+    <deleteLinkedPrompt>Bu dünya başka seviyelere bağlı. Silersen bu bağlantılar bozulacak. Devam edilsin mi?</deleteLinkedPrompt>
+    <linkedLevelExport>Bu dünya başka seviyelere bağlı. Bağlı tüm seviyeler dışa aktarılacak.</linkedLevelExport>
     <levelExported>Seviye şuraya aktarıldı: </levelExported>
     <logonPrompt>Kullanıcı adını gir. Bu oluşturduğun seviyelerde 'Yaratıcı' ismi olarak kullanılacaktır.</logonPrompt>
     <save>Kaydet</save>
@@ -460,7 +509,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <continue>Devam Et</continue>
     <accept>Kabul Et</accept>
     <cancel>İptal</cancel>
-    <discard>İptal</discard>
+    <discard>Vazgeç</discard>
     <delete>Sil</delete>
     <signOut>Oturumu Kapat</signOut>
     <yes>Evet</yes>
@@ -469,140 +518,195 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
 
   <buttonAliasStrings>
     <aButton>
-      <alias>bir</alias>
+      <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
       <alias>a düğmesi</alias>
-      <alias>düğmea</alias>
       <alias>düğme a</alias>
-      <alias>b</alias>
     </aButton>
     <bButton>
-      <alias>bdüğmesi</alias>
-      <alias>bdüğmesi</alias>
+      <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
       <alias>b düğmesi</alias>
-      <alias>düğme b</alias>
       <alias>düğme b</alias>
     </bButton>
     <xButton>
       <alias>x</alias>
-      <alias>xdüğmesi</alias>
-      <alias>x düğme</alias>
-      <alias>düğmex</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
+      <alias>x düğmesi</alias>
       <alias>düğme x</alias>
     </xButton>
     <yButton>
       <alias>y</alias>
-      <alias>ydüğmesi</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
       <alias>y düğmesi</alias>
-      <alias>düğmey</alias>
       <alias>düğme y</alias>
     </yButton>
     <leftStick>
-      <alias>sol ç</alias>
-      <alias>sol çubuk</alias>
-      <alias>solçubuk</alias>
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
       <alias>sol çubuk</alias>
       <alias>solçubuk</alias>
     </leftStick>
     <rightStick>
-      <alias>sağ ç</alias>
-      <alias>sağ çubuk</alias>
-      <alias>sağçubuk</alias>
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
       <alias>sağ çubuk</alias>
       <alias>sağçubuk</alias>
     </rightStick>
     <leftShoulder>
-      <alias>solt</alias>
+      <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
       <alias>sol omuz</alias>
       <alias>solomuz</alias>
-      <alias>sol omuz</alias>
-      <alias>solomuz</alias>
-      <alias>sol tampon</alias>
-      <alias>soltampon</alias>
       <alias>sol tampon</alias>
       <alias>soltampon</alias>
     </leftShoulder>
     <rightShoulder>
-      <alias>sağt</alias>
+      <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
       <alias>sağ omuz</alias>
       <alias>sağomuz</alias>
-      <alias>sağ omuz</alias>
-      <alias>sağomuz</alias>
-      <alias>sağ tampon</alias>
-      <alias>sağtampon</alias>
       <alias>sağ tampon</alias>
       <alias>sağtampon</alias>
     </rightShoulder>
     <leftTrigger>
-      <alias>solt</alias>
-      <alias>Sol tetik</alias>
-      <alias>soltetik</alias>
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
       <alias>sol tetik</alias>
       <alias>soltetik</alias>
     </leftTrigger>
     <rightTrigger>
-      <alias>sağt</alias>
-      <alias>sağ tetik</alias>
-      <alias>sağtetik</alias>
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
       <alias>sağ tetik</alias>
       <alias>sağtetik</alias>
     </rightTrigger>
     <dpadUpDown>
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
       <alias>dpadyukarıaşağı</alias>
       <alias>dpad yukarı aşağı</alias>
       <alias>dpaddikey</alias>
       <alias>dpad dikey</alias>
     </dpadUpDown>
     <dpadUp>
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
       <alias>dpadyukarı</alias>
       <alias>dpad yukarı</alias>
     </dpadUp>
     <dpadDown>
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
       <alias>dpadaşağı</alias>
       <alias>dpad aşağı</alias>
     </dpadDown>
     <dpadRightLeft>
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
       <alias>dpadsağsol</alias>
       <alias>dpad sağ sol</alias>
       <alias>dpadyatay</alias>
       <alias>dpad yatay</alias>
     </dpadRightLeft>
     <dpadRight>
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
       <alias>dpadsağ</alias>
       <alias>dpad sağ</alias>
     </dpadRight>
     <dpadLeft>
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
       <alias>dpadsol</alias>
       <alias>dpad sol</alias>
     </dpadLeft>
     <start>
+      <alias>start</alias>
+      <alias>start button</alias>
       <alias>başlat</alias>
       <alias>başlat düğmesi</alias>
     </start>
     <back>
+      <alias>back</alias>
+      <alias>back button</alias>
       <alias>geri</alias>
       <alias>geri düğmesi</alias>
     </back>
     <gamepad>
+      <alias>gamepad</alias>
       <alias>oyunkolu</alias>
     </gamepad>
 
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
       <alias>elma</alias>
       <alias>meyve</alias>
     </apple>
     <ball>
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
       <alias>top</alias>
       <alias>futbol topu</alias>
     </ball>
     <balloon>
+      <alias>balloon</alias>
       <alias>balon</alias>
     </balloon>
     <blimp>
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
       <alias>zeplin</alias>
       <alias>rüzgarzeplini</alias>
     </blimp>
     <boat>
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
       <alias>tekne</alias>
       <alias>gemi</alias>
       <alias>yüzenrobot</alias>
@@ -611,49 +715,68 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
       <alias>kodu</alias>
     </boku>
     <bullet>
+      <alias>bullet</alias>
       <alias>mermi</alias>
     </bullet>
     <castle>
+      <alias>castle</alias>
       <alias>kale</alias>
     </castle>
     <clam>
+      <alias>clam</alias>
+      <alias>istiridye</alias>
       <alias>istridye</alias>
     </clam>
     <cloud>
+      <alias>cloud</alias>
       <alias>bulut</alias>
     </cloud>
     <coin>
+      <alias>coin</alias>
       <alias>bozuk para</alias>
     </coin>
     <cursor>
+      <alias>cursor</alias>
       <alias>imleç</alias>
     </cursor>
     <drum>
+      <alias>drum</alias>
       <alias>davul</alias>
     </drum>
     <factory>
+      <alias>factory</alias>
       <alias>fabrika</alias>
     </factory>
     <fan>
+      <alias>fan</alias>
       <alias>pervane</alias>
     </fan>
     <fastbot>
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
       <alias>hızlırobot</alias>
       <alias>robosiklet</alias>
     </fastbot>
     <flyfish>
+      <alias>flyfish</alias>
       <alias>uçanbalık</alias>
+      <alias>uçan balık</alias>
     </flyfish>
     <heart>
+      <alias>heart</alias>
       <alias>kalp</alias>
     </heart>
     <hut>
+      <alias>hut</alias>
       <alias>kulübe</alias>
     </hut>
     <iceBerg>
+      <alias>iceBerg</alias>
       <alias>aysBerg</alias>
     </iceBerg>
     <inkjet>
+      <alias>ink</alias>
+      <alias>inkjet</alias>
       <alias>mürekkep</alias>
       <alias>mürekkep püskürtmeli</alias>
     </inkjet>
@@ -661,271 +784,372 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
       <alias>jet</alias>
     </jet>
     <light>
+      <alias>light</alias>
       <alias>ışık</alias>
     </light>
     <lilypad>
+      <alias>lilypad</alias>
       <alias>zambakyaprağı</alias>
+      <alias>zambak yaprağı</alias>
     </lilypad>
     <mine>
+      <alias>mine</alias>
       <alias>mayın</alias>
     </mine>
     <missile>
+      <alias>ammo</alias>
+      <alias>missile</alias>
       <alias>cephane</alias>
       <alias>füze</alias>
     </missile>
     <octopus>
+      <alias>octo</alias>
+      <alias>octopus</alias>
       <alias>Octo</alias>
       <alias>ahtapot</alias>
     </octopus>
     <pad>
-      <alias>böcek</alias>
+      <alias>pad</alias>
+      <alias>pushpad</alias>
       <alias>böcek</alias>
     </pad>
     <pipe>
+      <alias>pipe</alias>
       <alias>boru</alias>
     </pipe>
     <puck>
+      <alias>puck</alias>
       <alias>disk</alias>
     </puck>
     <rock>
+      <alias>rock</alias>
       <alias>kaya</alias>
     </rock>
     <rockLowValue>
+      <alias>rockLowValue</alias>
       <alias>kayaDüşükDeğer</alias>
     </rockLowValue>
     <rockHighValue>
+      <alias>rockHighValue</alias>
       <alias>kayaYüksekDeğer</alias>
     </rockHighValue>
     <rockLowValueUnknown>
+      <alias>rockLowValueUnknown</alias>
       <alias>kayaDüşükDeğerBilinmeyen</alias>
     </rockLowValueUnknown>
     <rockHighValueUnknown>
+      <alias>rockHighValueUnknown</alias>
       <alias>kayaYüksekDeğerBilinmeyen</alias>
     </rockHighValueUnknown>
     <rockUnknown>
+      <alias>rockUnknown</alias>
       <alias>kayaBilinmeyen</alias>
     </rockUnknown>
     <satellite>
-      <alias>uydu</alias>
+      <alias>satellite</alias>
       <alias>sputnik</alias>
+      <alias>uydu</alias>
     </satellite>
     <saucer>
+      <alias>saucer</alias>
       <alias>ufo</alias>
     </saucer>
     <seagrass>
+      <alias>seagrass</alias>
       <alias>yosun</alias>
     </seagrass>
     <star>
+      <alias>star</alias>
       <alias>yıldız</alias>
     </star>
     <starfish>
+      <alias>starfish</alias>
       <alias>denizyıldızı</alias>
     </starfish>
     <stick>
-      <alias>sopa</alias>
+      <alias>stick</alias>
+      <alias>stickboy</alias>
       <alias>sopa</alias>
     </stick>
     <sub>
+      <alias>sub</alias>
+      <alias>subbot</alias>
       <alias>denizaltı</alias>
       <alias>denizaltı robot</alias>
     </sub>
     <swimfish>
-      <alias>balık</alias>
+      <alias>fish</alias>
+      <alias>swimfish</alias>
       <alias>balık</alias>
     </swimfish>
     <terracannon>
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
       <alias>savaş topu</alias>
-      <alias>savaş topu</alias>
+      <alias>savaştopu</alias>
     </terracannon>
     <tree>
+      <alias>tree</alias>
       <alias>ağaç</alias>
     </tree>
     <turtle>
+      <alias>turtle</alias>
       <alias>tosbağa</alias>
     </turtle>
     <rover>
       <alias>rover</alias>
     </rover>
     <wisp>
+      <alias>wisp</alias>
       <alias>ufaklık</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
+      <alias>play</alias>
       <alias>oyna</alias>
     </play>
     <homeMenu>
+      <alias>homeMenu</alias>
       <alias>anaMenü</alias>
     </homeMenu>
     <cameraMove>
       <alias>cameraMove</alias>
+      <alias>kameraHareketi</alias>
     </cameraMove>
     <objectEdit>
+      <alias>objectEdit</alias>
       <alias>nesneDüzenle</alias>
     </objectEdit>
     <objectSettings>
+      <alias>objectSettings</alias>
       <alias>nesneAyarları</alias>
     </objectSettings>
     <paths>
+      <alias>paths</alias>
       <alias>patikalar</alias>
     </paths>
     <terrainPaint>
+      <alias>terrainPaint</alias>
       <alias>araziBoyası</alias>
     </terrainPaint>
     <terrainUpDown>
+      <alias>terrainUpDown</alias>
       <alias>araziAşağıYukarı</alias>
     </terrainUpDown>
     <terrainSmoothLevel>
+      <alias>terrainSmoothLevel</alias>
       <alias>araziDüzeltDümdüzyap</alias>
     </terrainSmoothLevel>
     <terrainSpikeyHilly>
+      <alias>terrainSpikeyHilly</alias>
       <alias>araziSivriTepeli</alias>
     </terrainSpikeyHilly>
     <deleteObjects>
+      <alias>deleteObjects</alias>
       <alias>nesneleriSil</alias>
     </deleteObjects>
     <water>
+      <alias>water</alias>
       <alias>su</alias>
     </water>
     <worldSettings>
+      <alias>worldSettings</alias>
       <alias>dünyaAyarları</alias>
     </worldSettings>
     <waterType>
+      <alias>waterType</alias>
       <alias>suTipi</alias>
     </waterType>
     <materialType>
+      <alias>materialType</alias>
       <alias>malzemeTipi</alias>
     </materialType>
     <brushType>
+      <alias>brushType</alias>
       <alias>fırçaTipi</alias>
     </brushType>
 
     <heartIcon>
+      <alias>heartIcon</alias>
       <alias>kalpİkonu</alias>
     </heartIcon>
     <brokenHeartIcon>
+      <alias>brokenHeartIcon</alias>
       <alias>kırıkKalpİkonu</alias>
     </brokenHeartIcon>
     <reportAbuseIcon>
+      <alias>reportAbuseIcon</alias>
       <alias>kötüyeKullanımŞikayetİkonu</alias>
     </reportAbuseIcon>
     <reportAbuseGreyIcon>
+      <alias>reportAbuseGreyIcon</alias>
       <alias>kötüyeKullanımGriİkonu</alias>
     </reportAbuseGreyIcon>
 
     <scoreblack>
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
       <alias>skor siyah</alias>
-      <alias>skor siyah</alias>
+      <alias>skorsiyah</alias>
     </scoreblack>
     <scorewhite>
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
       <alias>skor beyaz</alias>
       <alias>skorbeyaz</alias>
     </scorewhite>
     <scoregrey>
-      <alias>skor gri</alias>
-      <alias>skorgri</alias>
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
       <alias>skor gri</alias>
       <alias>skorgri</alias>
     </scoregrey>
     <scorered>
+      <alias>score red</alias>
+      <alias>scorered</alias>
       <alias>skor kırmızı</alias>
       <alias>skorkırmızı</alias>
     </scorered>
     <scoregreen>
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
       <alias>skor yeşil</alias>
-      <alias>skor yeşil</alias>
+      <alias>skoryeşil</alias>
     </scoregreen>
     <scoreblue>
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
       <alias>skor mavi</alias>
       <alias>skormavi</alias>
     </scoreblue>
     <scoreorange>
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
       <alias>skor turuncu</alias>
       <alias>skorturuncu</alias>
     </scoreorange>
     <scorepurple>
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
       <alias>skor mor</alias>
       <alias>skormor</alias>
     </scorepurple>
     <scoreyellow>
-      <alias>skorsarı</alias>
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
+      <alias>skor sarı</alias>
       <alias>skorsarı</alias>
     </scoreyellow>
     <scorebrown>
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
       <alias>skor kahverengi</alias>
       <alias>skorkahverengi</alias>
     </scorebrown>
     <scorepink>
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
       <alias>skor pembe</alias>
       <alias>skorpembe</alias>
     </scorepink>
 
     <arrowleft>
+      <alias>leftarrow</alias>
+      <alias>left</alias>
       <alias>solok</alias>
       <alias>sol</alias>
     </arrowleft>
     <arrowright>
+      <alias>rightarrow</alias>
+      <alias>right</alias>
       <alias>sağok</alias>
       <alias>sağ</alias>
     </arrowright>
     <arrowup>
+      <alias>uparrow</alias>
+      <alias>up</alias>
       <alias>yukarıok</alias>
       <alias>yukarı</alias>
     </arrowup>
     <arrowdown>
+      <alias>downarrow</alias>
+      <alias>down</alias>
       <alias>aşağıok</alias>
       <alias>aşağı</alias>
     </arrowdown>
 
     <keyboard>
+      <alias>keyboard</alias>
       <alias>klavye</alias>
     </keyboard>
     <mouse>
+      <alias>mouse</alias>
       <alias>fare</alias>
     </mouse>
     <leftmouse>
+      <alias>leftmouse</alias>
       <alias>solfare</alias>
     </leftmouse>
     <middlemouse>
+      <alias>middlemouse</alias>
       <alias>ortafare</alias>
     </middlemouse>
     <rightmouse>
+      <alias>rightmouse</alias>
       <alias>sağfare</alias>
     </rightmouse>
 
     <drag>
+      <alias>drag</alias>
       <alias>taşı</alias>
     </drag>
     <doubleDrag>
+      <alias>doubleDrag</alias>
       <alias>çifteTaşı</alias>
     </doubleDrag>
     <rotate>
+      <alias>rotate</alias>
       <alias>döndür</alias>
     </rotate>
     <pinch>
+      <alias>pinch</alias>
       <alias>çimdik</alias>
     </pinch>
     <tap>
+      <alias>tap</alias>
       <alias>dokun</alias>
     </tap>
     <doubleTap>
+      <alias>doubleTap</alias>
       <alias>çiftDokun</alias>
     </doubleTap>
     <touchHold>
+      <alias>touchHold</alias>
       <alias>dokunTut</alias>
     </touchHold>
 
     <brushBigger>
+      <alias>brushBigger</alias>
       <alias>fırçaDahaBüyük</alias>
     </brushBigger>
     <brushSmaller>
+      <alias>brushSmaller</alias>
       <alias>fırçaDahaKüçük</alias>
     </brushSmaller>
 
     <undo>
+      <alias>undo</alias>
       <alias>geri al</alias>
     </undo>
     <redo>
+      <alias>redo</alias>
       <alias>yinele</alias>
     </redo>
   </buttonAliasStrings>
@@ -934,7 +1158,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <back>Geri</back>
     <examples>Örnekler</examples>
     <insert>Örnek Ekle</insert>
-    <noDescription><![CDATA[Başlık eklemek için <a> tuşuna bas.]]></noDescription>
+    <noDescription>Karo eklemek için &lt;a&gt; düğmesine bas.</noDescription>
     <noLabel>Boş</noLabel>
     <create>Örnek bir Karakter Yarat</create>
     <choose>Seç</choose>
@@ -945,10 +1169,10 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <change>Değiştir</change>
     <add>Ekle</add>
     <group>Grup</group>
-    <groupDesc><![CDATA[Daha fazlası için <a> tuşuna bas...]]></groupDesc>
+    <groupDesc>Daha fazlası için &lt;a&gt; düğmesine bas...</groupDesc>
 
     <pageHandleLabel>sayfa kontrolü</pageHandleLabel>
-    <pageHandleDesc><![CDATA[Programın 12 ye kadar sayfa bulundurabilir.Sayfa değiştirmek için GEÇ eylemini kullan.]]></pageHandleDesc>
+    <pageHandleDesc>Programında en fazla on iki sayfa olabilir. Sayfa değiştirmek için GEÇ eylemini kullan.</pageHandleDesc>
     <rowHandleLabel>satır kontrolü</rowHandleLabel>
     <rowHandleDesc><![CDATA[Satırları kesmek için <lt>, yapıştırmak için <rt> tuşlarını kullan. Numaralandırma kuralların önceliğini gösterir.]]></rowHandleDesc>
   </toolTips>
@@ -963,20 +1187,21 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <tags>Etiketler :</tags>
     <noTags>Hiçbiri</noTags>
 
-    <overwriteWarning>Uyarı: Varolan dosyanın üzerine yazmak üzeresin.</overwriteWarning>
+    <overwriteWarning>Uyarı: Var olan bir dosyanın üzerine yazmak üzeresin.</overwriteWarning>
     <overwrite>Kaydet</overwrite>
     <back>Geri</back>
-    <incrementVersion>Artırım &amp; Kaydet</incrementVersion>
+    <incrementVersion>Sürümü Artır ve Kaydet</incrementVersion>
+    <safetyWarning>İnternette güvende kalmak için dünyanın adında ya da açıklamasında adını, e-posta adresini ya da internet adresi kullanma.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>Bir oyun kolunun fişi çekildi. Hazır olunca A düğmesine bas.</unPluggedMoron>
+    <unPluggedMoron>Bir oyun kolunun bağlantısı kesildi. Devam etmeye hazır olunca A düğmesine bas.</unPluggedMoron>
     <unPluggedAction> Devam Et</unPluggedAction>
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>Buraya aktardığın bir veya daha fazla seviye Kodu'nun daha yeni bir sürümü ile oluşturulmuştur. Kodu'yu yükseltene kadar bu seviyeleri görme imkanın olmayacak.</text>
+    <text>Aldığın seviyelerden biri ya da birkaçı Kodu'nun daha yeni bir sürümüyle yapılmış. Kodu'yu güncelleyene kadar bu seviyeleri göremezsin.</text>
     <action> Devam Et</action>
   </newerVersionDialog>
 
@@ -998,36 +1223,37 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
 
     <resourceMeterToast>Çok fazla şey!</resourceMeterToast>
     <resourceMeterModal>
-      Ekranın sağındaki termometre dünyanın kaynaklarını neredeyse tamamen kullandığını gösteriyor.  Bu, düşük kare hızına sebep olarak animasyonun kesik kesik görünmesine neden olur.
-      Dünyandaki hem arazi hem de karakterler kaynakların azalmasına sebep olur. Onları azaltmak oyunun performansının artmasına yardımcı olur.
+      Ekranın sağındaki termometre, dünyanın kaynaklarını neredeyse tamamen kullandığını gösteriyor. Bu, kare hızını düşürüp animasyonun kesik kesik görünmesine yol açabilir.
+      Dünyandaki hem arazi hem de karakterler kaynak kullanır; bunlardan birini azaltmak oyunun performansını artırır.
     </resourceMeterModal>
 
     <fullResourceToast>Maksimum kaynak limitine ulaşıldı.</fullResourceToast>
     <fullResourceModal>
-      Uğultu sesi ve ekranın sağındaki termometre dünya için kullanılabilen tüm kaynakların kullanıldığını gösteriyor.
-      Bu noktada oyuna daha fazla arazi ve karakter eklemene müsaade edilmemektedir.
-      Dünyandaki hem arazi hem de karakterler kaynakların azalmasına sebep olur. Onları azaltmak oyunun performansının artmasına yardımcı olur.
+      Rahatsız edici vızıltı sesi ve ekranın sağındaki termometre, dünyanın tüm kaynaklarını kullandığını gösteriyor.
+      Artık oyununa daha fazla arazi ya da karakter ekleyemezsin.
+      Dünyandaki hem arazi hem de karakterler kaynak kullanır; bunlardan birini azaltmak oyunun performansını artırır.
     </fullResourceModal>
 
-    <noControllerToast>Bu seviyeyi oynamak için bir oyun kolu gerektirmektedir.</noControllerToast>
+    <noControllerToast>Bu seviyeyi oynamak için bir oyun kolu gerekir.</noControllerToast>
     <noControllerModal>
-      Bu seviyeyi oynamak için oyun kolu gerektirmektedir.
-      Bu sistem içinde tespit edemedik.
-      Oyunu oynayabilirsin fakat klavye kontrolüne izin vermek için programlamayı değiştirmek zorunda kalacaksın.
+      Bu seviyeyi oynamak için bir oyun kolu gerekiyor gibi görünüyor.
+      Sisteminde bir oyun kolu bulamadık.
+      Yine de oynayabilirsin ama klavyeyle kontrol edebilmek için büyük ihtimalle programı değiştirmen gerekecek.
     </noControllerModal>
 
-    <quietMainMenuToast>'Dünyayı Yükle'yi seçmeyi dene</quietMainMenuToast>
+    <quietMainMenuToast>'Dünya Yükle'yi seçmeyi dene</quietMainMenuToast>
     <quietMainMenuModal>
-      Merhaba. Yeni bir kullanıcıysan 'Dünyayı Yükle' yi seçerek başlayabilirsin. Bu mevcut bir seviyeyi yükleyip oynamanı sağlayacaktır.
+      Hoş geldin. Yeni bir kullanıcıysan 'Dünya Yükle'yi seçerek başlayabilirsin.
+      Böylece hazır bir seviyeyi yükleyip oynayabilirsin.
     </quietMainMenuModal>
 
     <waterTerrainToast>Su akar.</waterTerrainToast>
     <waterTerrainModal>
-      Dünyaya su eklediğinde mevcut boşluğu doldurmaya yettiği kadar akacaktır.
-      Suyu çevrelemek istiyorsan arazi düzenleme araçlarıyla suyu çevreleyeceğin araziyi yükseltmen gerekir.
+      Dünyana su eklediğinde su, doldurabildiği kadar yeri doldurmak için yayılır.
+      Suyu bir yerde tutmak istiyorsan arazi düzenleme araçlarıyla, suyla dolmasını istediğin yerin çevresini yükseltmelisin.
 
-      "Zihnini boşalt, biçimsiz, şekilsiz - su gibi. Bir kap içine su koy, su kap olur. Şişe içine su koy, su şişe olur. Çaydanlığın içine koy, su çaydanlık olur. Şimdi su akabilir ya da çarpabilir. "Su ol arkadaşım."
-Bruce Lee
+      "Zihnini boşalt; su gibi biçimsiz, şekilsiz ol. Suyu bir fincana koyarsan fincan olur, şişeye koyarsan şişe olur, çaydanlığa koyarsan çaydanlık olur. Su akabilir de, çarpabilir de. Su ol, dostum."
+      Bruce Lee
     </waterTerrainModal>
 
     <waterNoTerrainToast>Su arazi üzerinde olmalıdır.</waterNoTerrainToast>
@@ -1038,12 +1264,15 @@ Bruce Lee
       Tepeleri yükseltmeden önce Zemin Fırçasıyla arazi eklemelisin &lt;terrainpaint&gt;.
     </noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>Herhangi bir düğme ya da çubuk belirtmeden bir oyun kolu kullanarak programladın.</gamepadNoFilterToast>
+    <gamepadNoFilterToast>Oyun kolunu programladın ama hangi düğme ya da çubuğa bakılacağını belirtmedin.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      <![CDATA[<gamepad><leftstick>]]>
+      Karakterini oyun koluna tepki verecek şekilde programlarken hangi çubuğa ya da düğmeye bakılacağını da belirtmelisin.
+      Örneğin:
+      EĞER &lt;gamepad&gt;&lt;leftstick&gt; YAP Hareket Et
+      EĞER &lt;gamepad&gt;&lt;abutton&gt; YAP Ateş Et
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>Hangi sayfaya geçeceğini belirtmeden bir "geçme" programladın.</switchNoTargetToast>
+    <switchNoTargetToast>Hangi sayfaya geçileceğini belirtmeden bir "geç" karosu kullandın.</switchNoTargetToast>
     <switchNoTargetModal>
       Geç &lt;actuator.switchtask&gt; karosunu kullanırken sisteme hangi sayfaya geçeceğini de belirtmen gerekir.
 
@@ -1066,7 +1295,7 @@ Cihazın dokunmatik komutlara doğru yanıt vermiyorsa Lütfen uyumlu bir aygıt
     <puzzle>Bulmaca</puzzle>
     <racing>Yarış</racing>
     <rpg>RPG</rpg>
-    <shooter>Atıcı</shooter>
+    <shooter>Nişancı</shooter>
     <sports>Spor</sports>
     <strategy>Strateji</strategy>
     <multiplayer>Çok oyunculu</multiplayer>

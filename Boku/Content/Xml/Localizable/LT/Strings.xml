@@ -11,7 +11,7 @@
     <cloud>Debesis</cloud>
     <castle>Pilis</castle>
     <coin>Moneta</coin>
-    <cycle>Cyclius</cycle>
+    <cycle>Cyklius</cycle>
     <soccerBall>Kamuolys</soccerBall>
     <daisy>Ramunė</daisy>
     <drum>Būgnas</drum>
@@ -28,7 +28,7 @@
     <mine>Mina</mine>
     <popsy>Gražuolė</popsy>
     <puck>Ritulys</puck>
-    <pushPad>Jungiklis</pushPad>
+    <pushPad>Stūmiklis</pushPad>
     <rock>Uola</rock>
     <rockLowValue>Magminė</rockLowValue>
     <rockHighValue>Nuosėdinė</rockHighValue>
@@ -44,11 +44,11 @@
     <turtle>Vėžlys</turtle>
     <terraCannon>Patranka</terraCannon>
     <wayPoint>Takas</wayPoint>
-    <windBlimp>Cyplis</windBlimp>
+    <windBlimp>Ceplis</windBlimp>
     <wisp>Žaltvykslė</wisp>
     <pipestraight>Tiesus vamzdis</pipestraight>
-    <pipecross>Kryžius</pipecross>
-    <pipecorner>Kampas</pipecorner>
+    <pipecross>Vamzdžių kryžmė</pipecross>
+    <pipecorner>Kampinis vamzdis</pipecorner>
     <yucca1>Medis</yucca1>
     <yucca2>Medis</yucca2>
     <yucca3>Medis</yucca3>
@@ -85,15 +85,49 @@
     <back>Atgal</back>
     <exitTutorial>Baigti mokymus</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Prisijungimas</signInTitle>
+    <signOutTitle>Atsijungimas</signOutTitle>
+    <newUserTitle>Naujas kūrėjas</newUserTitle>
+    
+    <creator>Kūrėjas</creator>
+    <currentlySignedInAs>Dabar prisijungta kaip:</currentlySignedInAs>
+    <pin>PIN kodas</pin>
+    <pinError>Neteisingas PIN</pinError>
+    <pinTooShort>Per trumpas, reikia 4 skaitmenų.</pinTooShort>
+    <pinTooSimple>Per paprastas.</pinTooSimple>
+
+    <keepSignedIn>Likti prisijungus išjungus Kodu.</keepSignedIn>
+
+    <ok>Gerai</ok>
+    <cancel>Atšaukti</cancel>
+    <signOut>Atsijungti</signOut>
+
+    <helpText>Sveiki atvykę į Kodu prisijungimo langą. Čia gali sukurti naują paskyrą arba prisijungti prie esamos.
+
+Norėdamas sukurti naują paskyrą, sugalvok kūrėjo vardą ir PIN kodą. Kūrėjo vardas bus rodomas prie tavo sukurtų pasaulių. Taip rasi savo pasaulius ir Kodu, ir Kodu bendruomenės svetainėje. Saugumo dėlei naudok tik savo vardą arba, dar geriau, slapyvardį. Nenaudok pavardės, el. pašto adreso ar kitos informacijos, pagal kurią tave būtų galima atpažinti internete, nes šis vardas bus matomas, jei įkelsi pasaulius į Kodu bendruomenės svetainę.
+
+PIN kodą turi sudaryti 4 skaitmenys. Tai tavo slaptažodis. Paprasti deriniai, tokie kaip 1111 ar 1234, netinka.
+
+Sukūręs paskyrą, gali prisijungti tuo pačiu kūrėjo vardu ir PIN kodu.
+
+Paskyros gali ir nekurti. Tada tiesiog spausk „Gerai“ ir būsi prisijungęs prie svečio paskyros.
+
+Naują paskyrą gali sukurti bet kada, pasirinkęs naują kūrėjo vardą ir PIN kodą.</helpText>
+
+    <helpTextShort>Saugumo dėlei naudok tik savo vardą arba, dar geriau, slapyvardį. Nenaudok pavardės, el. pašto adreso ar kitos informacijos, pagal kurią tave būtų galima atpažinti internete.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>TĘSTI</resume>
     <new>NAUJAS PASAULIS</new>
     <play>ĮKELTI PASAULĮ</play>
+    <import>ĮKELTI IŠ DARBALAUKIO</import>
     <options>NUSTATYMAI</options>
     <help>PAGALBA</help>
     <exit>IŠJUNGTI KODU</exit>
+    <paused>Kodu sustabdytas. Atkurk visą plotį, kad tęstum.</paused>
   </mainMenu>
 
   <programming>
@@ -140,9 +174,9 @@
     <cameraMove>Nustatyti kameros vietą ir kampą</cameraMove>
     <objectEdit>Pridėti, keisti ar programuoti objektą</objectEdit>
     <paths>Pridėti ar keisti takus</paths>
-    <terrainPaint>Nuspalvinti žemės medžiagą</terrainPaint>
+    <terrainPaint>Dažyti žemę</terrainPaint>
     <terrainRaiseLower>Iškelti ar nuleisti žemę</terrainRaiseLower>
-    <terrainSmoothLevel>Palyginti žemės paviršių</terrainSmoothLevel>
+    <terrainSmoothLevel>Nuglotninti ir išlyginti žemę</terrainSmoothLevel>
     <terrainSpikeyHilly>Sukurti kalnus ar kalvas</terrainSpikeyHilly>
     <waterRaiseLower>Pridėti, pakelti ar nuleisti vandenį</waterRaiseLower>
     <deleteObjects>Pašalinti objektą</deleteObjects>
@@ -154,6 +188,7 @@
     <worldTweak>Keisti pasaulio nustatymus</worldTweak>
     <paste>Įterpti</paste>
     <empty>tuščia</empty>
+    <rename>Pervadinti</rename>
 
     <program>Programuoti</program>
     <objectTweak>Keisti nustatymus</objectTweak>
@@ -190,7 +225,7 @@
     <noMatch>Nėra tokių pasaulių, kokių ieškai</noMatch>
     <noLevels>Pasaulių nerasta</noLevels>
     <searching>Ieškome...</searching>
-    <date>datą</date>
+    <date>Data</date>
 
     <title>ANTRAŠTĖ</title>
     <tags>Žymos</tags>
@@ -218,20 +253,21 @@
     <sortDate>Data</sortDate>
     <sortCreator>Kūrėjas</sortCreator>
     <sortTitle>Antraštė</sortTitle>
+    <sortRank>Įvertinimas</sortRank>
 
     <loadingLevelMessage>Įkeliame pasaulį - prašome palaukti...</loadingLevelMessage>
     <deletingLevelMessage>Šaliname pasaulį - prašome palaukti...</deletingLevelMessage>
 
-    <levelNotFirstMessage>Šis lygis turi kitus lygius su nuorodomis į jį. Ar norėtum įkelti pirmajį lygį visoje sekoje?</levelNotFirstMessage>
+    <levelNotFirstMessage>Į šį lygį veda nuorodos iš kitų lygių. Ar nori įkelti pirmąjį sekos lygį?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Šis lygis yra sekoje, kurioje yra neteisingų nuorodų - kai kurių lygių gali nepavykti įkelti.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>Lygiai negali sudaryti uždaro rato. Junk šį lygį prie kito, kuris nėra šioje sekoje.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Šis lygis jau turi nuorodą į kitą lygį. Jei tęsi, ankstesnė nuoroda bus panaikinta.</targetAlreadyLinkedMessage>
+    <levelChainHasCycleMessage>Lygiai negali sudaryti uždaro rato. Susiek su lygiu, kurio dar nėra šioje sekoje.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Į šį lygį jau veda nuoroda. Jei tęsi, ankstesnė nuoroda bus panaikinta.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Rastas naujas pavadinimas ar nauja versija.
       Ar nori išlaikyti nuorodas į kitus lygius?
       Pasirinkus 'Ne', visos nuorodos į kitus lygius ir į šį lygį bus pašalintos.</preserveLinksMessage>
     <brokenLevelExportMessage>Šiame lygyje yra neteisingų nuorodų. Prašome sutvarkyti lygį ir atnaujinti ar pašalinti nuorodas prieš eksportuojant duomenis.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Šiame lygyje yra neteisingų nuorodų. Prašome sutvarkyti lygį ir atnaujinti ar pašalinti nuorodas prieš dalinimąsi.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>Šis lygis turi nuorodų į prikabintus lygius. Visi prikabinti lygiai buvo atsiųsti.</confirmLinkedDownloadMessage>
+    <confirmLinkedDownloadMessage>Prie šio lygio buvo prikabinta susietų lygių. Visi prikabinti lygiai atsiųsti.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
@@ -247,7 +283,7 @@
     <addTool>Medžiaga</addTool>
     <waterAdd>Vanduo</waterAdd>
     <delObjTool>Pašalinti daiktus</delObjTool>
-    <tooManyLights>Deja, negalima pridėti dar vienos blyksės. Daugiausia galima turėti 8 blykstes viename pasaulyje.</tooManyLights>
+    <tooManyLights>Deja, negalima pridėti dar vienos blyksės. Viename pasaulyje gali būti tik 8 blyksės.</tooManyLights>
     <balloonText>
 &lt;y&gt; Programuoti
 &lt;a&gt; Paimti</balloonText>
@@ -293,6 +329,7 @@
     <debugPathFollow>Rodyti keliavimą takais</debugPathFollow>
     <debugDisplayCollisions>Rodyti susidūrimų duomenis</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Rodyti matymo ir girdėjimo linijas</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Rodyti dabartinį programos lapą</debugDisplayCurrentPage>
     <foleyVolume>Efektų garsas</foleyVolume>
     <musicVolume>Muzikos garsas</musicVolume>
 
@@ -356,6 +393,8 @@
     <back>Atgal</back>
     <pushRange>Stūmimo atstumas</pushRange>
     <pushStrength>Stūmimo jėga</pushStrength>
+    <renameTitle>Pervadinti veikėją</renameTitle>
+    <rename>Pervadinti</rename>
     <lightrange>Šviesos atstumas</lightrange>
     <immobile>Nejudantis</immobile>
     <invulnerable>Nepažeidžiamas</invulnerable>
@@ -370,14 +409,16 @@
     <showHitPoints>Rodyti sveikatą</showHitPoints>
     <maxHitPoints>Sveikatos maksimumas</maxHitPoints>
     <camouflaged>Maskuotė</camouflaged>
-    <kickStrength>Smūgio stiprumas</kickStrength>
-    <kickRate>Smūgių dažnumas</kickRate>
+    <kickStrength>Spyrio stiprumas</kickStrength>
+    <kickRate>Spyrių dažnumas</kickRate>
     <reScale>Dydžio daugiklis</reScale>
+    <holdDistance>Nešimo atstumas</holdDistance>
     <movementSpeedMultiplier>Judėjimo primyn daugiklis</movementSpeedMultiplier>
     <turningSpeedMultiplier>Pasisukimo greičio daugiklis</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Įsibėgėjimo pirmyn daugiklis</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Pasisukimo įsibėgėjimo daugiklis</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Vertikalaus greičio daugiklis</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Vertikalaus įsibėgėjimo daugiklis</verticalAccelerationMultiplier>
     <bounciness>Atšokimo stiprumas</bounciness>
     <friction>Trintis</friction>
 
@@ -403,6 +444,7 @@
     <glowEmission>Švytėjimo savęs apšvietimas</glowEmission>
     <displayLOS>Rodyti linijas link kliūčių</displayLOS>
     <displayLOP>Rodyti matymo ir girdėjimo linijas</displayLOP>
+    <displayCurrentPage>Rodyti dabartinį programos lapą.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -410,11 +452,17 @@
     <showToolTips>Rodyti įrankių aprašymus</showToolTips>
     <showHints>Rodyti patarimus</showHints>
     <restoreDisabledHints>Atkurti išjungtus patarimus</restoreDisabledHints>
+    <showFramerate>Rodyti kadrų dažnį</showFramerate>
     <modalToolMenu>Aktyvus žaidimo pulto meniu</modalToolMenu>
-    <helpLevel>Vartotojo įvesčių priminimai</helpLevel>
+    <buttonIcons>Pultelio mygtukų paveikslėliai</buttonIcons>
+    <buttonIconsAuto>Pagal pultelį</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Pagalbos užrašų kiekis</helpLevel>
     <lowHelp>Nerodyti</lowHelp>
     <midHelp>Rodyti tik svarbiausius</midHelp>
     <highHelp>Rodyti visus</highHelp>
+    <language>Kalba</language>
     <invertYAxis>Apkeisti viršun/apačion valdymą:</invertYAxis>
     <invertXAxis>Apkeisti sukimosi valdymą:</invertXAxis>
     <invertCamY>Apkeisti kameros kampo valdymą:</invertCamY>
@@ -424,10 +472,13 @@
     <foleyVolume>Efektų garsas</foleyVolume>
     <musicVolume>Muzikos garsas</musicVolume>
     <viewCodeOfConduct>Elgesio kodeksas</viewCodeOfConduct>
-    <viewPrivacyStatement>Privatumo taisyklės</viewPrivacyStatement>
+    <viewPrivacyStatement>Privatumas ir slapukai</viewPrivacyStatement>
     <viewEULA>Vartotojo licencijos sutartis</viewEULA>
     <viewButtonLabel>Skaityti</viewButtonLabel>
     <showTutorialDebug>Rodyti pamokų derinamąją informaciją</showTutorialDebug>
+    <changeLanguageMessage>Norint pakeisti kalbą, reikia išjungti Kodu ir paleisti iš naujo. Ar nori išjungti Kodu?</changeLanguageMessage>
+    <noContinue>Ne, tęsti</noContinue>
+    <yesQuitKodu>Taip, išjungti Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
@@ -574,90 +625,150 @@
     </back>
     <gamepad>
       <alias>gamepad</alias>
+      <alias>pultelis</alias>
     </gamepad>
 
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
       <alias>apple</alias>
       <alias>fruit</alias>
+      <alias>obuolys</alias>
     </apple>
     <ball>
       <alias>ball</alias>
       <alias>soccer ball</alias>
+      <alias>kamuolys</alias>
     </ball>
     <balloon>
       <alias>balloon</alias>
+      <alias>balionas</alias>
     </balloon>
     <blimp>
       <alias>blimp</alias>
       <alias>windblimp</alias>
+      <alias>ceplis</alias>
     </blimp>
     <boat>
       <alias>boat</alias>
       <alias>ship</alias>
       <alias>floatbot</alias>
+      <alias>laivas</alias>
     </boat>
     <boku>
       <alias>kodu</alias>
     </boku>
     <bullet>
       <alias>bullet</alias>
+      <alias>amunicija</alias>
     </bullet>
     <castle>
       <alias>castle</alias>
+      <alias>pilis</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>moliuskas</alias>
+    </clam>
     <cloud>
       <alias>cloud</alias>
+      <alias>debesis</alias>
     </cloud>
     <coin>
       <alias>coin</alias>
+      <alias>moneta</alias>
     </coin>
     <cursor>
       <alias>cursor</alias>
+      <alias>žymeklis</alias>
     </cursor>
     <drum>
       <alias>drum</alias>
+      <alias>būgnas</alias>
     </drum>
     <factory>
       <alias>factory</alias>
+      <alias>fabrikas</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>ventiliatorius</alias>
+    </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
+      <alias>cyklius</alias>
     </fastbot>
     <flyfish>
       <alias>flyfish</alias>
+      <alias>skraiduolė</alias>
     </flyfish>
     <heart>
       <alias>heart</alias>
+      <alias>širdelė</alias>
     </heart>
     <hut>
       <alias>hut</alias>
+      <alias>namukas</alias>
     </hut>
     <iceBerg>
       <alias>iceBerg</alias>
+      <alias>ledkalnis</alias>
     </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>dūmai</alias>
+    </inkjet>
     <jet>
       <alias>jet</alias>
+      <alias>turbo</alias>
     </jet>
     <light>
       <alias>light</alias>
+      <alias>blyksė</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>lelija</alias>
+    </lilypad>
     <mine>
       <alias>mine</alias>
+      <alias>mina</alias>
     </mine>
     <missile>
       <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>raketa</alias>
     </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>aštuonkojis</alias>
+    </octopus>
     <pad>
       <alias>pad</alias>
       <alias>pushpad</alias>
+      <alias>stūmiklis</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>vamzdis</alias>
+    </pipe>
     <puck>
       <alias>puck</alias>
+      <alias>ritulys</alias>
     </puck>
     <rock>
       <alias>rock</alias>
+      <alias>uola</alias>
     </rock>
     <rockLowValue>
       <alias>rockLowValue</alias>
@@ -677,41 +788,66 @@
     <satellite>
       <alias>satellite</alias>
       <alias>sputnik</alias>
+      <alias>palydovas</alias>
     </satellite>
     <saucer>
       <alias>saucer</alias>
+      <alias>lėkštė</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>jūržolė</alias>
+    </seagrass>
     <star>
       <alias>star</alias>
+      <alias>žvaigždė</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>jūros žvaigždė</alias>
+    </starfish>
     <stick>
       <alias>stick</alias>
       <alias>stickboy</alias>
+      <alias>grybukas</alias>
     </stick>
     <sub>
       <alias>sub</alias>
       <alias>subbot</alias>
+      <alias>subas</alias>
     </sub>
     <swimfish>
       <alias>fish</alias>
       <alias>swimfish</alias>
+      <alias>žuvis</alias>
     </swimfish>
     <terracannon>
       <alias>cannon</alias>
       <alias>terracannon</alias>
+      <alias>patranka</alias>
     </terracannon>
     <tree>
       <alias>tree</alias>
+      <alias>medis</alias>
     </tree>
     <turtle>
       <alias>turtle</alias>
+      <alias>vėžlys</alias>
     </turtle>
     <rover>
       <alias>rover</alias>
+      <alias>marsaeigis</alias>
     </rover>
     <wisp>
       <alias>wisp</alias>
+      <alias>žaltvykslė</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -749,6 +885,7 @@
     </deleteObjects>
     <water>
       <alias>water</alias>
+      <alias>vanduo</alias>
     </water>
     <worldSettings>
       <alias>worldSettings</alias>
@@ -842,9 +979,11 @@
 
     <keyboard>
       <alias>keyboard</alias>
+      <alias>klaviatūra</alias>
     </keyboard>
     <mouse>
       <alias>mouse</alias>
+      <alias>pelė</alias>
     </mouse>
     <leftmouse>
       <alias>leftmouse</alias>
@@ -897,7 +1036,7 @@
     <back>Atgal</back>
     <examples>Pavyzdžiai</examples>
     <insert>Įterpti pavyzdį</insert>
-    <noDescription><![CDATA[Paspaudęs <a> pridėsi kortelę.]]></noDescription>
+    <noDescription>Spausk &lt;a&gt; ir pridėsi kortelę.</noDescription>
     <noLabel>Tuščia</noLabel>
     <create>Sukurti pavyzdinį veikėją</create>
     <choose>Pasirinkti</choose>
@@ -908,12 +1047,12 @@
     <change>Keisti</change>
     <add>Pridėti</add>
     <group>grupė</group>
-    <groupDesc><![CDATA[Paspaudęs <a> matysi daugiau...]]></groupDesc>
+    <groupDesc>Spausk &lt;a&gt; ir matysi daugiau...</groupDesc>
 
     <pageHandleLabel>lapas</pageHandleLabel>
     <pageHandleDesc><![CDATA[Tavo programoje gali būti iki 12 lapų. Tarp lapų pereinama naudojant komandą PEREIK.]]></pageHandleDesc>
     <rowHandleLabel>eilutė</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Paspaudęs <lt> iškirpsi, o <rt> įterpsi eilutę. Skaičiai rodo taisyklių vykdymo eiliškumą.]]></rowHandleDesc>
+    <rowHandleDesc>Spausk &lt;lt&gt;, kad iškirptum, ir &lt;rt&gt;, kad įterptum eilutę. Skaičiai rodo taisyklių vykdymo eiliškumą.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
@@ -930,6 +1069,7 @@
     <overwrite>Išsaugoti</overwrite>
     <back>Atgal</back>
     <incrementVersion>Išsaugoti naują versiją</incrementVersion>
+    <safetyWarning>Saugumo dėlei nerašyk pasaulio pavadinime ar aprašyme savo vardo, el. pašto ar interneto adresų.</safetyWarning>
 
   </saveLevelDialog>
 
@@ -944,7 +1084,7 @@
   </newerVersionDialog>
 
   <undoStack>
-    <undo> Atstatyti</undo>
+    <undo> Anuliuoti</undo>
     <redo> Pakartoti</redo>
   </undoStack>
 
@@ -971,9 +1111,9 @@ Tiek pasaulio aplinka, tiek ir veikėjai naudoja kompiuterio išteklius. Paprast
     </fullResourceModal>
 
     <noControllerToast>Šiam lygiui reikalingas valdymo pultelis.</noControllerToast>
-    <noControllerModal>Šial lygiui žaisti yra reikalingas valdymo pultelis.
+    <noControllerModal>Šiam lygiui žaisti reikia valdymo pultelio.
 Atrodo, kad tavo sistemoje jo nėra.
-Gali bandyti žaisti šį žaidimą, bet turbūt reikės pakeisti programą taip, kad galėtum valdyti veikėjus klaviatūra.
+Gali bandyti žaisti, bet turbūt reikės pakeisti programą taip, kad veikėjus galėtum valdyti klaviatūra.
     </noControllerModal>
 
     <quietMainMenuToast>Pamėgink pasirinkti 'Įkelti pasaulį'</quietMainMenuToast>
@@ -982,18 +1122,18 @@ Tai leis tau įkelti jau sukurtą pasaulį ir jį išmėginti.
     </quietMainMenuModal>
 
     <waterTerrainToast>Vandens tėkmė.</waterTerrainToast>
-    <waterTerrainModal>Jei savo pasaulyje prileidi vandens, jis teka į kraštus, stengdamasis užimti kuo daugiau vietos.
-Norėdamas sukurti ežerus ar jūras, turi naudoti žemės formavimo įrankius ir pakelti žemės paviršių aplink tą vietą, kur turi būti vanduo.
+    <waterTerrainModal>Kai į pasaulį įpili vandens, jis teka į šalis, stengdamasis užimti kuo daugiau vietos.
+Norėdamas sukurti ežerus ar jūras, žemės formavimo įrankiais pakelk žemę aplink tą vietą, kur turi būti vanduo.
 
-      "Išlaisvink savo protą, būk beformis, beribis - kaip vanduo. Kai pripili vandens į puodelį, jis tampa puodeliu, kai pripili vandens į butelį, jis tampa buteliu, kai pripilo jo į arbatinuką, jis tampa arbatinuku. Vanduo gali būti ir mikštas, ir tvirtas. Būk vanduo, mano drauge."
+      "Išlaisvink savo protą, būk beformis, beribis - kaip vanduo. Kai pripili vandens į puodelį, jis tampa puodeliu, kai pripili vandens į butelį, jis tampa buteliu, kai pripili jo į arbatinuką, jis tampa arbatinuku. Vanduo gali būti ir minkštas, ir tvirtas. Būk vanduo, mano drauge."
       Bruce Lee
     </waterTerrainModal>
 
     <waterNoTerrainToast>Vanduo turi būti virš žemės.</waterNoTerrainToast>
     <waterNoTerrainModal>Vanduo gali būti tik virš žemės. Pridėk kažkiek žemės, arba pridėk vandenį virš jau esančios žemės.</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>Pirmiausia pridėk žemės, naudodamas &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
-    <noTerrainToRaiseModal>Prieš formuodamas kalvas, turi sukurti žemę, naudodamas žemės kūrimo įrankį  &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
+    <noTerrainToRaiseToast>Pirmiausia pridėk žemės Žemės teptuku &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseModal>Prieš formuodamas kalvas, turi pridėti žemės Žemės teptuku &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
     
     <gamepadNoFilterToast>Tavo programoje naudojamas valdymo pultelis, bet nenurodoma, kokias svirteles ar mygtukus naudoti.</gamepadNoFilterToast>
     <gamepadNoFilterModal>Kai veikėjai turi būti valdomi pulteliu, būtina nurodyti, kurias svirteles ar mygtukus tam naudoti.
@@ -1012,9 +1152,9 @@ Pavyzdžiui: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
 
   <warning>
     <noncomplianttouch_title>Suderinamumas su Windows 8</noncomplianttouch_title>
-    <noncomplianttouch>Jūsų jutiklinis įrenginys nėra suderinamas su Windows 8, todėl Kodu gali neteisingai atpažinti kai kuriuos veiksmus.
+    <noncomplianttouch>Tavo jutiklinis įrenginys nėra suderinamas su Windows 8, todėl Kodu gali netiksliai atpažinti kai kuriuos lietimo gestus.
 
-Jei Kodu neatpažįsta kai kurių lietimų, prašome naudoti suderinamą įrenginį arba valdyti žaidimą kitomis priemonėmis.</noncomplianttouch>
+Jei įrenginys į gestus reaguoja neteisingai, naudok suderinamą įrenginį arba valdyk kitaip.</noncomplianttouch>
   </warning>
 
   <genres>

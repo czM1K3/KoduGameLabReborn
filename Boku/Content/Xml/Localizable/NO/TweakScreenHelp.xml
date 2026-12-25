@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Help for Object Edit Tweak Screen-->
+
+  <helpText id="PushRange">
+    <desc>Bestemmer grunnavstanden der objekter blir dyttet vekk. Størrelsen på objektet påvirker også.</desc>
+  </helpText>
+
+  <helpText id="PushStrength">
+    <desc>Bestemmer hvor hardt objekter dyttes. Styrkebrikker endrer dette.</desc>
+  </helpText>
+
+  <helpText id="Rename">
+    <desc>Gi denne karakteren et nytt navn.</desc>
+  </helpText>
+
+  <helpText id="LightRange">
+    <desc>Bestemmer hvor langt lyset når (bare for lys).</desc>
+  </helpText>
+  <helpText id="SpeedMultiplier">
+    <desc>Finjuster farten til denne roboten.
+1,0 er vanlig fart.</desc>
+  </helpText>
+  <helpText id="AccelerationMultiplier">
+    <desc>Finjuster akselerasjonen til denne roboten.
+1,0 er vanlig akselerasjon.</desc>
+  </helpText>
+  <helpText id="Immobile">
+    <desc>Lås roboten fast så den ikke kan flytte seg. Den kan fortsatt snu seg.</desc>
+  </helpText>
+  <helpText id="Invulnerable">
+    <desc>Gjør at roboten ikke kan ødelegges.</desc>
+  </helpText>
+  <helpText id="ShowHitPoints">
+    <desc>Når dette er på, vises en liten strek over hodet til roboten som viser hvor mye helse den har igjen.</desc>
+  </helpText>
+  <helpText id="MaxHitPoints">
+    <desc>Bestemmer hvor mange treffpoeng roboten har fra start. De går ned når roboten skades, og opp når den helbredes.</desc>
+  </helpText>
+  <helpText id="Creatable">
+    <desc>Når en robot er merket "Kan opprettes", blir den spesiell på to måter.
+For det første: Kloner du roboten, deler alle klonene samme hjerne – endrer du én, endres alle. Stiplede linjer viser forbindelsen mellom dem (når du redigerer).
+For det andre: Nå kan du programmere andre roboter til å lage denne roboten, med programmeringen. Det er flott i arkadespill der det stadig skal komme nye fiender.
+Det kan fort bli for mye i verdenen, og da slutter Lag å virke.</desc>
+  </helpText>
+  <helpText id="MaxCreated">
+    <desc>For roboter som kan opprettes, begrenser dette hvor mange som kan lages mens du spiller. Kloner du setter ut mens du redigerer, teller ikke. Det gjelder bare dem andre roboter lager med Lag.</desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>Bestemmer hvor langt unna et objekt du holder, bæres.</desc>
+  </helpText>
+  <helpText id="Bounciness">
+    <desc>Bestemmer hvor mye en robot spretter når den treffer terrenget, vegger eller andre roboter.</desc>
+  </helpText>
+  <helpText id="Friction">
+    <desc>Bestemmer hvor mye en robot sklir når den treffer terrenget, vegger eller andre roboter.</desc>
+  </helpText>
+
+  <helpText id="BlipDamage">
+    <desc>Bestemmer hvor mye skade et blip fra denne roboten gjør.</desc>
+  </helpText>
+  <helpText id="BlipReloadTime">
+    <desc>Ladetiden for blip bestemmer hvor lenge roboten må vente etter et blip før den kan skyte igjen.
+Tiden måles i sekunder.</desc>
+  </helpText>
+  <helpText id="BlipRange">
+    <desc>Bestemmer hvor langt et blip kan fly før det forsvinner.</desc>
+  </helpText>
+  <helpText id="BlipSpeed">
+    <desc>Bestemmer hvor fort blip fra denne roboten flyr.</desc>
+  </helpText>
+  <helpText id="BlipsInAir">
+    <desc>Bestemmer hvor mange blip roboten kan ha i lufta samtidig.
+Når den har skutt så mange, må den vente til noen har truffet noe eller nådd lengste rekkevidde.</desc>
+  </helpText>
+
+  <helpText id="MissileDamage">
+    <desc>Bestemmer hvor mange treffpoeng et missil fra denne roboten tar fra målet.</desc>
+  </helpText>
+  <helpText id="MissileReloadTime">
+    <desc>Bestemmer hvor lenge en robot må vente mellom hvert missil.
+Tiden måles i sekunder.</desc>
+  </helpText>
+  <helpText id="MissileRange">
+    <desc>Bestemmer hvor langt missiler kan fly før de forsvinner.</desc>
+  </helpText>
+  <helpText id="MissileSpeed">
+    <desc>Bestemmer hvor fort missiler fra denne roboten flyr.</desc>
+  </helpText>
+  <helpText id="MissilesInAir">
+    <desc>Bestemmer hvor mange missiler roboten kan ha i lufta samtidig.
+Når den har skutt så mange, må den vente til noen har truffet noe eller nådd lengste rekkevidde.</desc>
+  </helpText>
+  <helpText id="MissileSmoke">
+    <desc>Bestemmer om missiler fra denne roboten lager røyk. Missiler uten røyk tegnes raskere.</desc>
+  </helpText>
+
+  <helpText id="ShieldEffects">
+    <desc>Bestemmer om skjoldeffekten vises når roboten treffer noe eller blir skadet.</desc>
+  </helpText>
+
+  <helpText id="Invisible">
+    <desc>Bestemmer om roboten vises i det hele tatt. Andre roboter kan fortsatt se og høre den.</desc>
+  </helpText>
+
+  <helpText id="Ignored">
+    <desc>Bestemmer om andre roboter kan se, høre og støte borti denne roboten. Spøkelsesroboter kan se og høre andre, men kan ikke støte borti dem.</desc>
+  </helpText>
+
+  <helpText id="Mute">
+    <desc>Slå av alle innebygde lyder fra denne karakteren. Programmerte lyder spilles fortsatt. Andre karakterer kan fortsatt høre den.</desc>
+  </helpText>
+
+  <helpText id="StayAboveWater">
+    <desc>Gli oppå vannet. Slå av dette for at karakterer skal kunne fly ned i vannet.</desc>
+  </helpText>
+
+  <helpText id="Hearing">
+    <desc>Bestemmer hvor langt unna denne karakteren kan høre andre. Lyden spilleren hører, blir ikke endret.</desc>
+  </helpText>
+
+  <helpText id="Camouflaged">
+    <desc>Andre roboter kan ikke se eller høre denne roboten, men den kan fortsatt støte borti ting.</desc>
+  </helpText>
+  
+  <helpText id="KickStrength">
+    <desc>Bestemmer hvor hardt roboten sparker. Et hardere spark sender objektet lenger.</desc>
+  </helpText>
+  <helpText id="KickRate">
+    <desc>Bestemmer hvor fort roboten kan sparke et objekt til etter det første.</desc>
+  </helpText>
+  <helpText id="ReScale">
+    <desc>Gjør roboten større eller mindre. 1,0 er vanlig størrelse.</desc>
+  </helpText>
+  <helpText id="GlowStrength">
+    <desc>Bestemmer hvor sterkt karakteren gløder. Glødende karakterer lyser vanligvis ikke opp andre.</desc>
+  </helpText>
+  <helpText id="GlowLightStrength">
+    <desc>La objektet faktisk lyse opp andre når det gløder, og bestem hvor sterkt.</desc>
+  </helpText>
+  <helpText id="GlowEmission">
+    <desc>Bestem hvor mye gløden fra roboten lyser opp den selv.</desc>
+  </helpText>
+
+  <helpText id="Debug:DisplayLineOfSight">
+    <desc>Når karakterer er programmert til å vandre, gå i ring eller gå vekk fra noe, viser dette hindringene i veien for dem.</desc>
+  </helpText>
+  <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
+    <desc>Hvis roboten ser eller hører, vises hvilke roboter den kan se og høre.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Viser programmeringssiden som er i bruk, over roboten.</desc>
+  </helpText>
+  <helpText id="ShowSensors">
+    <desc>Ikke laget ennå.</desc>
+  </helpText>
+
+  <!-- Help for World Edit Tweak Screen-->
+
+  <helpText id="GlassWalls">
+    <desc>Lager en usynlig vegg rundt kanten av verdenen, så robotene ikke faller utfor.
+    
+Ballong, sky, jetfly, lys, UFO, luftskip, Wisp og missil kan gå gjennom glassveggen.</desc>
+  </helpText>
+  <helpText id="ChangeHistory">
+    <desc>Viser en logg over dem som har endret denne verdenen.</desc>
+  </helpText>
+  <helpText id="CameraMode">
+    <desc>Bestem hvordan kameraet beveger seg mens spillet går.
+    
+Fast posisjon: Kameraet står helt stille. Fint for arkadespill sett ovenfra. Utsnittet blir annerledes på bredskjerm.
+
+Fast avstand: Kameraet holder samme avstand og retning til det det følger, enten markøren eller en robot. Fint for spill som ruller sidelengs.
+
+Fritt er standard. Kameraet beveger seg fritt, med mindre en robot er programmert til å bruke førsteperson eller å få kameraet til å følge seg. Med fast posisjon eller fast avstand kan du trykke &lt;X&gt; for å plassere kameraet.</desc>
+  </helpText>
+  <helpText id="StartingCameraPosition">
+    <desc>Bestemmer hvor kameraet står når spillet starter. Flytt kameraet dit du vil ha det ved start, åpne verdensinnstillingene og kryss av i boksen.
+Vil du endre det senere, kan du trykke &lt;x&gt;. Da kan du stille kameraet fritt akkurat slik du vil.</desc>
+  </helpText>
+  <helpText id="CameraSpringStrength">
+    <desc>Bestemmer hvor raskt kameraet svinger inn bak en karakter som spilleren styrer.</desc>
+  </helpText>
+  <helpText id="ShowCompass">
+    <desc>Lar deg skjule kompasset nede til høyre. Kompasset vises alltid når du redigerer, og skjules bare mens spillet går.</desc>
+  </helpText>
+  <helpText id="ShowResourceMeter">
+    <desc>Lar deg skjule ressursmåleren (termometeret) til høyre på skjermen. Den vises alltid når du redigerer, og skjules bare mens spillet går.</desc>
+  </helpText>
+  <helpText id="EnableResourceLimiting">
+    <desc>Lar deg slå av ressursgrensen som vises på ressursmåleren (termometeret) til høyre. Da kan du legge til så mye terreng og så mange objekter du vil.  
+ADVARSEL: Uten grensen kan Kodu bli veldig treg. Du kan også bruke opp minnet på maskinen så Kodu krasjer.</desc>
+  </helpText>
+  <helpText id="WaveHeight">
+    <desc>Bestemmer hvor høye bølgene er når verdenen har vann.</desc>
+  </helpText>
+  <helpText id="WaterStrength">
+    <desc>Bestemmer hvor mye vannet forvrenger bildet.</desc>
+  </helpText>
+  <helpText id="Sky">
+    <desc>Velg bakgrunnsfarger for verdenen.
+Bruk Himmel og Belysning sammen for å skape en stemning i spillet.</desc>
+  </helpText>
+  <helpText id="Lighting">
+    <desc>Velg lys for verdenen. Velger du mørk belysning, blir det bare mørkt mens spillet går. Når du redigerer, brukes et lysere oppsett så du ser verdenen tydelig.
+Bruk Himmel og Belysning sammen for å skape en stemning i spillet.</desc>
+  </helpText>
+  <helpText id="MinBreeze">
+    <desc>Bestemmer den svakeste vinden i trærne i spillet.</desc>
+  </helpText>
+  <helpText id="MaxBreeze">
+    <desc>Bestemmer den sterkeste vinden i trærne i spillet.</desc>
+  </helpText>
+  <helpText id="PreGame">
+    <desc>Bestemmer hvordan spillet starter:
+"Ingenting" starter spillet som vanlig.
+"Verdenens navn" viser navnet i 3 sekunder før spillet starter.
+"Verdenens beskrivelse" viser navnet og ber spilleren trykke &lt;a&gt; for å starte. Her brukes beskrivelsen du skrev da du lagret spillet.
+"Nedtelling" teller 3-2-1 før spillet starter. Perfekt for kappløp.
+"Beskrivelse med nedtelling" viser beskrivelsen og teller så ned.</desc>
+  </helpText>
+  <helpText id="Debug:PathFollowing">
+    <desc>Når karakterer følger stier, viser dette hvilket punkt hver av dem er på vei mot. Målene vises som trådmodeller med samme farge som karakteren.</desc>
+  </helpText>
+  <helpText id="Debug:DisplayCollisions">
+    <desc>Viser formene roboter og andre objekter bruker når de støter borti hverandre og bakken.</desc>
+  </helpText>
+  <helpText id="Debug:ShowLinesOfPerception">
+    <desc>Hvis en robot ser eller hører, vises hvilke roboter den kan se og høre.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Viser programmeringssiden som er i bruk hos programmerte roboter.</desc>
+  </helpText>
+  <helpText id="TerrainSpeed">
+    <desc>Hvor fort terrenget endres når du redigerer. Lavere tall er saktere, høyere er raskere.</desc>
+  </helpText>
+  <helpText id="UIVolume">
+    <desc>Bestemmer lydstyrken på lyder i menyer og knapper.</desc>
+  </helpText>
+  <helpText id="EffectsVolume">
+    <desc>Bestemmer lydstyrken på effektene i spillet, som eksplosjoner, kollisjoner og robotlyder.</desc>
+  </helpText>
+  <helpText id="MusicVolume">
+    <desc>Bestemmer lydstyrken på bakgrunnsmusikken du velger til spillet.</desc>
+  </helpText>
+  <helpText id="ScoreVisibility">
+    <desc>Bestemmer hvor tydelig poeng i denne fargen vises.
+Av: poengsummen vises ikke.
+Stille: poengsummen vises i hjørnet, uten effekter.
+Høy: poengene flyr fra stedet i spillet til poengtavla.</desc>
+  </helpText>
+
+  <helpText id="ScorePersistence">
+    <desc>Bestemmer om en poengsum beholdes når du går til neste eller forrige brett.
+På: poengsummen er den samme når det nye brettet lastes
+Av: poengsummen nullstilles når det nye brettet lastes</desc>
+  </helpText>
+
+  <helpText id="ShowVirtualController">
+    <desc>Viser/skjuler den virtuelle håndkontrollen på skjermen.</desc>
+  </helpText>
+
+  <helpText id="GuiButtonVisibility">
+    <desc>Bestemmer hvordan skjermknappene vises.
+      Av: knappen vises ikke.
+      Ikke merket: knappen vises uten tekst.
+      Merket: knappen vises med en tekst som forklarer den.</desc>
+  </helpText>
+
+  <helpText id="NextLevel">
+    <desc>Velg brettet som lastes av brikken "Neste brett". Da kan også brikken "Forrige brett" på det brettet sende spilleren tilbake hit.</desc>
+  </helpText>
+
+  <helpText id="WaterRaise">
+    <desc>Hever vannet under dette objektet.</desc>
+  </helpText>
+
+  <helpText id="WaterLower">
+    <desc>Senker vannet under dette objektet.</desc>
+  </helpText>
+  
+  
+  <helpText id="SetWater">
+    <desc>Bestemmer vanntypen under dette objektet.</desc>
+  </helpText>
+
+  <!-- Help for User Options Tweak Screen-->
+
+  <helpText id="ShowToolTips">
+    <desc>Lar deg slå av verktøytips.</desc>
+  </helpText>
+
+  <helpText id="ShowHints">
+    <desc>Lar deg slå av tips. Tips vises når systemet oppdager noe som kan være et problem.
+Når et tips vises, kan du velge å slå det av.</desc>
+  </helpText>
+
+  <helpText id="ModalToolMenu">
+    <desc>Vanligvis blir bakgrunnen uskarp og kameraet står stille når verktøymenyen for håndkontroll er åpen. Slår du av dette, er kameraet fortsatt "levende", men du må velge et verktøy før du kan gjøre noe i verdenen.
+Da styrer venstre spak også kameraet, så du må bruke retningsknappene eller avtrekkerne til å velge verktøy.</desc>
+  </helpText>
+
+  <helpText id="ButtonIcons">
+    <desc>Velger hvilke knappebilder som vises i hjelp og tips på skjermen.
+Følg kontrolleren viser knappene på kontrolleren du brukte sist, så de endres når du bytter. Xbox viser alltid A, B, X og Y. PlayStation viser alltid kryss, sirkel, firkant og trekant.
+Knappene virker likt uansett: kryss er A, sirkel er B, firkant er X og trekant er Y.</desc>
+  </helpText>
+
+  <helpText id="RestoreDisabledHints">
+    <desc>Slår på igjen alle tips du har slått av, så de vises på nytt.</desc>
+  </helpText>
+
+  <helpText id="ShowFramerate">
+    <desc>Når dette er på, vises bilder per sekund (FPS) nede til venstre på skjermen.</desc>
+  </helpText>
+
+  <helpText id="HelpOverlayAmount">
+    <desc>Bestemmer hvor mye hjelpetekst som vises oppe til venstre på skjermen.</desc>
+  </helpText>
+
+  <helpText id="Language">
+    <desc>Bestemmer hvilket språk som brukes. Kodu oversettes av brukerne våre. Vil du hjelpe til med å oversette Kodu til ditt språk, send e-post til KoduSupport@microsoft.com.</desc>
+  </helpText>
+
+  <helpText id="InvertYAxis">
+    <desc>Når du skyver spaken opp, går roboten ned.</desc>
+  </helpText>
+
+  <helpText id="InvertXAxis">
+    <desc>Når du skyver spaken til venstre, svinger roboten til høyre.</desc>
+  </helpText>
+
+  <helpText id="InvertCamY">
+    <desc>Når du skyver spaken fremover, vippes kameraet opp.</desc>
+  </helpText>
+
+  <helpText id="InvertCamX">
+    <desc>Når du skyver spaken til venstre, dreies kameraet til høyre.</desc>
+  </helpText>
+
+  <helpText id="NearByDistance">
+    <desc>Avstanden brikken "i nærheten" bruker for syn og hørsel. Måles i meter. Til sammenligning: En terrengrute er en halv meter bred.</desc>
+  </helpText>
+
+  <helpText id="FarAwayDistance">
+    <desc>Avstanden brikken "på avstand" bruker for syn og hørsel. Måles i meter. Til sammenligning: En terrengrute er en halv meter bred.</desc>
+  </helpText>
+
+  <helpText id="ShowTutorialDebug">
+    <desc>Et hjelpemiddel for dem som lager egne veiledninger. Når det er på og du spiller et veiledningsbrett, vises feilsøkingsinfo på skjermen.</desc>
+  </helpText>
+
+</XmlHelpTextData>
+
+

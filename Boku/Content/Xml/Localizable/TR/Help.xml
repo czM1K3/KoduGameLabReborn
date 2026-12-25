@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Bir Kodunun sesini duyunca ona doğru ilerle.</description>
+      <description>Bir Kodu duyduğumda ona doğru git.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Zeplin tarafından tutulunca, rengimi kırmızı yap.</description>
+      <description>Bir Zeplin beni tutunca rengimi kırmızı yap.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Oyuncu 1 A düğmesine başınca yukarı doğru bir pembe bir füze ateşle.</description>
+      <description>Oyuncu 1 A düğmesine basınca dosdoğru yukarı pembe bir füze ateşle.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>0 ile 5 saniye zaman aralığında bir Taş oluştur.</description>
+      <description>0 ile 5 saniye arasında bir zamanda bir Kaya fırlat.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>5 ile 10 saniye zaman aralığında, bir Bozuk para oluştur.</description>
+      <description>5 ile 10 saniye arasında bir zamanda bir Bozuk Para fırlat.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Skorum 20 puan ve üzerindeyse, oyunu kazan.</description>
+      <description>Skorum 20 puandan fazlaysa oyunu kazan.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Her 10 saniyede bir Taş oluştur.</description>
+      <description>Her 10 saniyede bir Kaya yarat.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Atışım bir Ufaklığı vurunca onu sersemlet.</description>
+      <description>Atışım bir Ufaklığa isabet edince onu nakavt et.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Atışım bir Mayına çarptığında mayını patlat.</description>
+      <description>Atışım bir Mayına isabet edince onu patlat.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Atışım bir Mayına çarptığında mayının kaybolmasını sağla.</description>
+      <description>Atışım bir Sputnik'e isabet edince onu yok et.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Arena sesini duyunca havaya doğru bir kalp oluştur.</description>
+      <description>Arena sesini duyunca havaya güçlü bir şekilde bir kalp fırlat.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Bir füze ateşle.</description>
+      <description>Bir kez füze ateşle.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -944,7 +944,7 @@
 
             <ExampleProgram>
               <description>
-                Kırmızı yolları takip eden bir Kodu yarat.
+                Kırmızı patikaları takip eden bir Kodu yarat.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -967,7 +967,7 @@
 
             <ExampleProgram>
               <description>
-                İki farklı davranış için sayfaları kullanan bir kodu oluştur. Kırmızı renkte parıldama ve mavi renkte parıldama arasında geçiş yapmak için A düğmesine bas.
+                İki farklı davranış arasında geçmek için sayfaları kullanan bir Kodu yarat. Kırmızı ve mavi parıldama arasında geçiş yapmak için A düğmesine bas.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1226,14 +1226,14 @@
       <value>
         <ActorHelp>
           <description>
-            Savaştopu büyük ve yavaştır ama çok güçlüdür.
+            Savaş topu büyük ve yavaştır ama çok güçlüdür.
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Elmaları bulup yiyebilen bir Savaştopu yarat.
+                Elmaları bulup yiyen bir Savaş Topu yarat.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1270,7 +1270,7 @@
 
             <ExampleProgram>
               <description>
-                Kumanda edebileceğin bir Savaştopu yarat. Sol çubuk hareketi kontrol eder. A düğmesi Savaştopu'nun zıplamasını sağlar.
+                Kumanda edebileceğin bir Savaş Topu yarat. Sol çubuk hareketi kontrol eder. A düğmesi Savaş Topu'nu zıplatır.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1300,7 +1300,7 @@
 
             <ExampleProgram>
               <description>
-                Kırmızı yolları takip eden bir Savaştopu yarat.
+                Kırmızı patikaları takip eden bir Savaş Topu yarat.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1323,7 +1323,7 @@
 
             <ExampleProgram>
               <description>
-                İki farklı davranış biçimi arasında Sayfa Değiştirme özelliğini kullanan bir Savaştopu yarat. Kırmızı renkte parıldama ve mavi renkte parıldama arasında geçiş yapmak için A düğmesine bas.
+                İki farklı davranış arasında geçmek için sayfaları kullanan bir Savaş Topu yarat. Kırmızı ve mavi parıldama arasında geçiş yapmak için A düğmesine bas.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1381,14 +1381,14 @@
       <value>
         <ActorHelp>
           <description>
-            UçanBalık alçaktan uçar ve hızla dönebilir-atik hareketler yapmak için çok faydalıdır.
+            Uçan Balık havada süzülür ve çabuk döner; atik hareketler için harikadır.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Elmaları bulup yiyebilen bir UçanBalık yarat.
+                Elmaları bulup yiyen bir Uçan Balık yarat.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1425,7 +1425,7 @@
 
             <ExampleProgram>
               <description>
-                Kumanda edebileceğin bir UçanBalık yarat. Sol çubuk hareketleri kontrol eder.
+                Kumanda edebileceğin bir Uçan Balık yarat. Sol çubuk hareketi kontrol eder.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1448,7 +1448,7 @@
 
             <ExampleProgram>
               <description>
-                Kırmızı yolları takip eden bir UçanBalık yarat.
+                Kırmızı patikaları takip eden bir Uçan Balık yarat.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1471,7 +1471,7 @@
 
             <ExampleProgram>
               <description>
-                İki farklı davranış için sayfaları kullanan bir UçanBalık oluştur. Kırmızı renkte parıldama ve mavi renkte parıldama arasında geçiş yapmak için A düğmesine bas.
+                İki farklı davranış arasında geçmek için sayfaları kullanan bir Uçan Balık yarat. Kırmızı ve mavi parıldama arasında geçiş yapmak için A düğmesine bas.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1529,14 +1529,14 @@
       <value>
         <ActorHelp>
           <description>
-            Jet normalde yere yakın uçar. Aşağı ve Yukarı doğru uçabilecek şekilde de programlayabilirsin.
+            Jet normalde yere yakın uçar ama onu Yukarı ve Aşağı hareket edecek şekilde de programlayabilirsin.
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Elmaları bulup yiyebilen bir jet yarat.
+                Elmaları bulup yiyen bir Jet yarat.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1596,7 +1596,7 @@
 
             <ExampleProgram>
               <description>
-                Yeşil yolları takip eden bir Jet yarat.
+                Yeşil patikaları takip eden bir Jet yarat.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1619,7 +1619,7 @@
 
             <ExampleProgram>
               <description>
-                İki farklı davranış için sayfaları kullanan bir Jet oluştur. Kırmızı renkte parıldama ve mavi renkte parıldama arasında geçiş yapmak için A düğmesine bas.
+                İki farklı davranış arasında geçmek için sayfaları kullanan bir Jet yarat. Kırmızı ve mavi parıldama arasında geçiş yapmak için A düğmesine bas.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1707,7 +1707,7 @@
 
             <ExampleProgram>
               <description>
-                Ortalıkta gezinip her 10 saniyede bir, bir adet elma yaratan bir Gemi yarat.
+                Ortalıkta gezinip her 10 saniyede bir elma yaratan bir Gemi yarat.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
@@ -1754,14 +1754,14 @@
       <value>
         <ActorHelp>
           <description>
-            RoboSiklet hızlıdır, tepelere çabucak tırmanabilir  ve aynı zamanda da zıplayabilir.
+            Robosiklet hızlıdır, dik tepelere tırmanabilir ve zıplayabilir.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Kullanıcı tarafında kumanda edilen bir RoboSiklet yarat.  A düğmesi Mobiko'yu zıplatır.
+                Kullanıcının kumanda ettiği bir Robosiklet yarat. Sol çubuk hareketi kontrol eder. A düğmesi Robosiklet'i zıplatır.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1801,14 +1801,14 @@
       <value>
         <ActorHelp>
           <description>
-            Durgun hareket etmez ama kapanarak yeraltında gizlenebilir. Kapandığında zarar verilemez.
+            Sopa hareket etmez ama kapanarak yerin altına gizlenebilir. Kapalıyken ona zarar verilemez.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Kullanıcı tarafından kumanda edilen bir Durgun yarat. Y ve A düğmeleri Durgunu açıp kapatır. B düğmesi bir füze ateşler.
+                Kullanıcının kumanda ettiği bir Sopa yarat. Y ve A düğmeleri Sopa'yı açıp kapatır. B düğmesi füze ateşler.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1855,14 +1855,14 @@
       <value>
         <ActorHelp>
           <description>
-            DenizAltı en iyi su altında çalışır.
+            Denizaltı en iyi su altında çalışır.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Kullanıcı tarafından kumanda edilen bir DenizAltı oluştur. Çubuk hareketi kontrol eder. Y ve A düğmeleri yüzeye çıkartır ve daldırır.
+                Kullanıcının kumanda ettiği bir Denizaltı yarat. Sol çubuk hareketi kontrol eder. Y ve A düğmeleri yüzeye çıkarır ve daldırır.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1915,7 +1915,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Ufoları arayıp takip eden bir Işık yarat.
+                Ufoları arayıp takip eden bir Pervane yarat.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -1954,18 +1954,18 @@
       <value>
         <ActorHelp>
           <description>
-            Octo denizi çok seven kaygan bir karakterdir.
+            Ahtapot, denizi çok seven kaygan bir karakterdir.
           </description>
           <upid>filter.octopus</upid>
           <programs>
             
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Sayfa 1</description>
+              <description>Kendini kamufle edip sonra yine normale dönebilen bir ahtapot yarat.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Sayfa1</description>
+                  <description>Sayfa 1</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1987,11 +1987,11 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Mürekkep püskürten bir ahtapot oluştur.</description>
+              <description>Mürekkep püskürten bir ahtapot yarat.</description>
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>MürekkepOluştur.</description>
+                  <description>Mürekkep Yarat</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2114,7 +2114,7 @@
       <value>
         <ActorHelp>
           <description>
-            UFOlar en hızlı ve çevik karakterlerdir. Hemen yön değiştirebilirler.
+            UFO en hızlı ve en çevik karakterdir. Anında yön değiştirebilir.
           </description>
           <upid>filter.saucer</upid>
           <programs>
@@ -2298,14 +2298,14 @@
       <value>
         <ActorHelp>
           <description>
-            Balon yavaşça herşeyi izleyerek havada süzülür. Bu da onu oyunlar için iyi bir hakem adayı yapar.
+            Balon havada yavaşça süzülür ve her şeyi izler. Bu yüzden oyunlarda iyi bir hakem olur.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Kullanıcı tarafından kontol edilen bir Balon yarat. Sol çubuk hareketleri kontrol eder. Y ve A düğmeleri aşağı ve yukarı hareket ettirir.
+                Kullanıcının kumanda ettiği bir Balon yarat. Sol çubuk hareketi kontrol eder. Y ve A düğmeleri yukarı ve aşağı hareket ettirir.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2384,7 +2384,7 @@
       <value>
         <ActorHelp>
           <description>
-            Tosbağa uçabilir, Aç ve Kapa hareketleriyle kabuğuna saklanabilir. Saklandığında saldırılardan zarar görmez.
+            Tosbağa havada uçabilir ve Aç ile Kapat eylemleriyle kabuğuna saklanabilir. Tosbağa kapalıyken saldırılardan zarar görmez.
           </description>
           <upid>filter.turtle</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            Elma'nın tadı çok güzeldir ve oluşturmak da çok eğlencelidir.
+            Elmaların tadı harikadır ve onları fırlatmak eğlencelidir.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            Volkanik kayalar sadece Rover'in gerçekleştirebildiği eylemlere programlanabilir.
+            Volkanik kayalar, yalnızca Rover'ın yapabildiği eylemlere tepki verecek şekilde programlanabilir.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Tortul kayalar sadece Rover'in gerçekleştirebildiği eylemlere programlanabilir.
+            Tortul kayalar, yalnızca Rover'ın yapabildiği eylemlere tepki verecek şekilde programlanabilir.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2662,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rover tarafından taranan bilinmeyen bir kayanın Volkanik olduğu tespit edildi.  
+            Rover taradığında Volkanik olduğu anlaşılan bilinmeyen bir kaya.  
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rover tarafından taranan bilinmeyen bir kayanın Tortul olduğu tespit edildi.  
+            Rover taradığında Tortul olduğu anlaşılan bilinmeyen bir kaya.  
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            Fabrika her oyun için çok uygun bir dekordur.
+            ACME fabrikası her oyun için harika bir simge yapıdır.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2829,7 @@
       <value>
         <ActorHelp>
           <description>
-            Kulübe her oyun için çok uygun bir dekordur.
+            Kulübe her oyun için harika bir simge yapıdır.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Patikalar çok esnektir.  Onları bir robotun izleyeceği yolu tanımlamak için kullanabilirsin.  Normalde patikalar görünmezdir ama Patika Tipini değiştirerek yol ya da duvara dönüştürülebilirler.  Bir robotu bir patikayı takip etmesi için programlarken isteğe bağlı olarak hangi renkte patikayı izlemesi  gerektiğini belirtebilirsin.  Bir Patikanın rengi aynı robotların renginin değiştirildiği gibi değiştirilebilir.  Dünya Seçeneklerinde "Patikayı Onar"'ı seçerek normalde program çalışırken görünmeyen patikaları görünür hale getirebilirsin.
+            Patikalar çok esnektir. Bir robotun izleyeceği yolu belirlemek için kullanabilirsin. Patikalar normalde görünmezdir ama Patika Türü değiştirilerek yola ya da duvara dönüştürülebilir. Bir robotu patika takip etmesi için programlarken istersen hangi renk patikayı izleyeceğini de söyleyebilirsin. Patikanın rengi, robotların rengi gibi değiştirilebilir. Dünya Ayarları'nda "Hata Ayıklama: Patika Takibi" seçeneğini işaretlersen normalde görünmeyen patikalar dünya çalışırken görünür.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Patikalar çok esnektir.  Onları bir robotun izleyeceği yolu tanımlamak için kullanabilirsin.  Normalde Patikalar oyun çalışırken görünmez.  Bir robotu bir patikayı takip etmesi için programlarken isteğe bağlı olarak hangi renkte patika kullanması gerektiğini belirtebilirsin.  Bir Patikanın rengi aynı robotların renginin değiştirildiği şekilde değiştirilebilir.  Dünya Seçeneklerinde Patikayı Onar seçeneğini seçerek normalde program çalışırken görünmeyen patikaları görünür hale getirebilirsin.
+            Patikalar çok esnektir. Bir robotun izleyeceği yolu belirlemek için kullanabilirsin. Patikalar oyun çalışırken normalde görünmez. Bir robotu patika takip etmesi için programlarken istersen hangi renk patikayı izleyeceğini de söyleyebilirsin. Patikanın rengi, robotların rengi gibi değiştirilebilir. Dünya Ayarları'nda "Hata Ayıklama: Patika Takibi" seçeneğini işaretlersen normalde görünmeyen patikalar dünya çalışırken görünür.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2930,14 +2930,14 @@
       <value>
         <ActorHelp>
           <description>
-            Mars kayalarına özel işlemler yapabilen(Işınlama, Tarama, İnceleme, Fotoğraf çekme) bir araç.
+            Mars kayaları üzerinde özel eylemler (Işın, Tarama, İnceleme, Resim) yapabilen bir Mars Rover'ı.
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Tam fonksiyonel bir Rover için temel hareket kontrolleri ve düğme planlaması.
+                Tam donanımlı bir Rover için temel hareket kontrolleri ve düğme atamaları.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>

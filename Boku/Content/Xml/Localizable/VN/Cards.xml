@@ -1,15 +1,15 @@
 <Tiles>
   <sensor>
     
-    <gamepad label="tay cầm">Cho phép người chơi điều khiển một nhân vật. Chỉ định nút bấm, cần điều khiển, hoặc người chơi nếu cần.</gamepad>
+    <gamepad label="tay cầm">Cho phép người chơi điều khiển một nhân vật. Chọn nút, phím lưng hoặc cần điều khiển, và người chơi nếu muốn.</gamepad>
     
-    <keyboard label="bàn phím">Cho phép người chơi điều khiển một nhân vật. Chỉ định một nút bấm.</keyboard>
+    <keyboard label="bàn phím">Cho phép người chơi điều khiển một nhân vật. Chọn phím cần dùng.</keyboard>
     
-    <mouse label="chuột">Phản hồi với bấm chuột.</mouse>
+    <mouse label="chuột">Phản ứng khi dùng chuột.</mouse>
     
-    <touch label="cảm ứng">Phản hồi với màn hình cảm ứng.</touch>
+    <touch label="cảm ứng">Phản ứng khi chạm màn hình.</touch>
     
-    <eyes label="nhìn">Phản ứng khi bạn nhìn thấy một vật thể tùy vào loại hoặc màu. Đồi nút hoặc tường có thể chặn tầm nhìn nếu bạn cho bộ lọc tầm nhìn (LOS).</eyes>
+    <eyes label="nhìn">Phản ứng khi bạn nhìn thấy một vật thể tùy theo loại hoặc màu. Đồi và tường có thể chặn tầm nhìn nếu bạn dùng bộ lọc tầm nhìn (LOS).</eyes>
     
     <ears label="nghe">Phản ứng khi bạn nghe thấy một vật thể, tùy vào loại vật thể đó hay loại âm thanh. Âm thanh truyền qua tường.</ears>
     
@@ -25,32 +25,34 @@
     
     <missilehit label="bắn trúng">Phản ứng khi viên đạn của bạn bắn trúng một vật thể khác. Hữu dụng để tính điếm, nhưng bạn có thể làm bất cứ điều gì bạn thích - như đổi màu nhân vật thành màu hồng khi bắn trúng nó.</missilehit>
     
-    <held label="bị nhặt">Phản ứng khi bị một nhân vật khác nhặt lên.</held>
+    <held label="bị giữ bởi">Phản ứng khi bị một vật thể khác nhặt lên.</held>
     
-    <terrain label="trên bờ">Phản ứng khi đứng trên một loại nền đất nào đó.</terrain>
+    <terrain label="trên đất">Phản ứng với các loại nền đất khác nhau.</terrain>
     
-    <water label="dưới nước">Phản ứng khi ở dưới một loại nước nào đó.</water>
+    <water label="trên nước">Phản ứng với các loại nước khác nhau.</water>
+    <path label="trên đường">Phản ứng khi đang ở trên đường hoặc hàng rào.</path>
     
     <beamed label="chiếu tia">Phản ứng khi một loại đá Sao Hỏa nào đó đã được chiếu tia.</beamed>
     
     <inspected label="kiểm tra">Phản ứng khi một loại đá Sao Hỏa nào đó đã được kiểm tra.</inspected>
     
-    <scanned label="quét">Phản ứng khi một loại đá không xác định nào đó đã được quét để xuất hiện.</scanned>
+    <scanned label="quét">Phản ứng khi một viên đá bí ẩn được quét để lộ diện.</scanned>
     
-    <endofpath label="kết thúc đoạn đường">Phản ứng khi bạn đã đi đến kết thúc của một đoạn đường</endofpath>
+    <endofpath label="cuối đường">Phản ứng khi bạn đã đi đến cuối đường.</endofpath>
     
-    <endofpathnonmover label="kết thúc đoạn đường">Phản ứng khi bạn đã đi đến kết thúc của một đoạn đường</endofpathnonmover>
+    <endofpathnonmover label="cuối đường">Phản ứng khi một nhân vật khác đi đến cuối đường.</endofpathnonmover>
     
-    <always label="luôn làm">Thực hiện một việc gì đó không ngừng nghỉ. Có thể không cần thiết</always>
+    <always label="luôn làm">Làm việc gì đó mọi lúc. Không bắt buộc.</always>
   </sensor>
   <filter>
     <nothing></nothing>
+    <named label="">Phản ứng với nhân vật có tên</named>
     
     <boku label="kodu">Kodu là một nhân vật bạn có thể đưa vào trong game và có thể lập trình được hành vi.</boku>
     
-    <bokubot label="kodu">Kodu là một nhân vật bạn có thể đưa vào trong game và có thể lập trình được hành vi</bokubot>
+    <bokubot label="kodu">Kodu là một nhân vật bạn có thể đưa vào trong game và có thể lập trình được hành vi.</bokubot>
     
-    <anything label="bất kể cái gì"></anything>
+    <anything label="bất cứ gì"></anything>
     
     <dead label="ngất">Phản ứng với nhân vật đã bị ngất.</dead>
     
@@ -60,7 +62,7 @@
     
     <said label="nghe nói">Nghe một nhân vật khác nói. Viết vào điều mà bạn muốn nghe được</said>
     
-    <countnone label="không vật gì">Phản ứng khi không nhìn thấy bất kì điều gì giống mô tả. Ví dụ: (thấy - xanh nước biển - không vật gì) thì sẽ phản ứng khi không thấy bất kì vật gì màu xanh nước biển trong tầm nhìn.</countnone>
+    <countnone label="không có">Phản ứng khi không thấy gì khớp với mô tả. Ví dụ: thấy - xanh lam - không có sẽ phản ứng khi không thấy vật gì màu xanh lam.</countnone>
     
     <starfish label="sao biển">Phản ứng với một con sao biển.</starfish> 
     
@@ -74,11 +76,11 @@
     
     <lilypadsingle label="lá hoa súng">Phản ứng với lá hoa súng.</lilypadsingle>
     
-    <flyfish label="cá bay">Cá bay là một nhân vật mà bạn có thêm vào trò chơi của mình và có thể lập trình hành vi của nó.</flyfish> 
+    <flyfish label="cá bay">Cá bay là một nhân vật mà bạn có thể thêm vào trò chơi của mình và có thể lập trình hành vi của nó.</flyfish> 
     
-    <jet label="máy bay">Máy bay là một nhân vật mà bạn có thêm vào trò chơi của mình và có thể lập trình hành vi của nó.</jet>
+    <jet label="máy bay">Máy bay là một nhân vật mà bạn có thể thêm vào trò chơi của mình và có thể lập trình hành vi của nó.</jet>
     
-    <light label="nguồn phát sáng">Nguồn phát sáng là một nhân vật mà bạn có thêm vào trò chơi của mình và có thể lập trình hành vi của nó. Nó sẽ làm sáng lên mọi thứ. Nhưng bạn chỉ có thể thêm vào tối đa 4 cái.</light>
+    <light label="nguồn phát sáng">Nguồn phát sáng là một nhân vật mà bạn có thể thêm vào trò chơi và lập trình hành vi của nó. Nó cũng làm sáng mọi thứ. Nhưng bạn chỉ có thể thêm tối đa 8 cái.</light>
     
     <fan label="quạt">Phản ứng với quạt.</fan>
     
@@ -114,9 +116,9 @@
     
     <stickboy label="gậy">Phản ứng với gậy.</stickboy>
     
-    <drum label="tàu không gian">Phản ứng với tàu không gian.</drum>
+    <drum label="trống">Phản ứng với trống.</drum>
     
-    <mine label="mine">React to a mine.</mine>
+    <mine label="mìn">Phản ứng với mìn.</mine>
     
     <missile label="tên lửa">Phản ứng với tên lửa.</missile>
     
@@ -134,7 +136,7 @@
     
     <fruit label="táo">Phản ứng với quả táo.</fruit>
     
-    <inkjet label="đám khói">Phản ứng với đám khói.</inkjet>
+    <inkjet label="mây mực">Phản ứng với đám mây mực.</inkjet>
     
     <iceberg label="tảng băng">Phản ứng với tảng băng.</iceberg>
     
@@ -142,11 +144,11 @@
     
     <rockLowValue label="đá núi lửa">Phản ứng với đá núi lửa.</rockLowValue>
     
-    <rockHighValue label="đá lâu năm">Phản ứng với đá lâu năm.</rockHighValue>
+    <rockHighValue label="đá trầm tích">Phản ứng với đá trầm tích.</rockHighValue>
     
-    <rockLowValueUnknown label="đá bí ẩn">Một tảng đá lửa xuất hiện không xác định cho đến khi được quét, chiếu hoặc kiểm tra.</rockLowValueUnknown>
+    <rockLowValueUnknown label="đá bí ẩn">Đá núi lửa trông như đá bí ẩn cho đến khi được quét, chiếu tia hoặc kiểm tra.</rockLowValueUnknown>
     
-    <rockHighValueUnknown label="đá bí ẩn">Một đá trầm tích xuất hiện không xác định cho đến khi được quét, chiếu hoặc kiểm tra.</rockHighValueUnknown>
+    <rockHighValueUnknown label="đá bí ẩn">Đá trầm tích trông như đá bí ẩn cho đến khi được quét, chiếu tia hoặc kiểm tra.</rockHighValueUnknown>
     
     <rockUnknown label="đá bí ẩn">Phản ứng với đá bí ẩn.</rockUnknown>
     
@@ -158,7 +160,7 @@
     
     <pipeCross label="ống dấu cộng">Phản ứng với ống dấu cộng.</pipeCross>
     
-    <pipeCorner label="ống rẽ">Phản ứng với ống rẻ.</pipeCorner>
+    <pipeCorner label="ống rẽ">Phản ứng với ống rẽ.</pipeCorner>
     
     <underwater label="dưới nước">Phản ứng với các đối tượng dưới nước.</underwater>
     
@@ -172,7 +174,7 @@
     
     <star label="ngôi sao">Phản ứng với ngôi sao.</star>
     
-    <coin label="đồng tiền">Phản ứng với đồng tiền.</coin>
+    <coin label="đồng xu">Phản ứng với đồng xu.</coin>
     
     <soccerball label="quả bóng">Phản ứng với quả bóng.</soccerball>
     
@@ -188,13 +190,13 @@
     
     <red label="đỏ">Phản ứng với bất cứ thứ gì màu đỏ.</red>
     
-    <orange label="cam">Phản ứng bất cứ thứ gì màu cam.</orange>
+    <orange label="cam">Phản ứng với bất cứ thứ gì màu cam.</orange>
     
     <yellow label="vàng">Phản ứng với bất cứ thứ gì màu vàng.</yellow>
     
     <green label="xanh lá">Phản ứng với bất cứ thứ gì màu xanh lá.</green>
     
-    <blue label="xanh nước biển">Phản ứng với bất cứ thứ gì màu xanh nước biển.</blue>
+    <blue label="xanh lam">Phản ứng với bất cứ thứ gì màu xanh lam.</blue>
     
     <purple label="tím">Phản ứng với bất cứ thứ gì màu tím.</purple>
     
@@ -216,7 +218,7 @@
     
     <PathGreen label="đường xanh lá">Phản ứng với đường xanh lá.</PathGreen>
     
-    <PathBlue label="đường xanh nước biển">Phản ứng với đường xanh nước biển.</PathBlue>
+    <PathBlue label="đường xanh lam">Phản ứng với đường xanh lam.</PathBlue>
     
     <PathPurple label="đường tím">Phản ứng với đường tím</PathPurple>
     
@@ -240,45 +242,46 @@
     
     <bigyucca1 label="cây"></bigyucca1>
     
-    <expresshappy label="hạnh phúc">Phản ứng với đối tượng hạnh phúc.</expresshappy>
+    <expresshappy label="vui vẻ">Phản ứng với nhân vật đang vui.</expresshappy>
     
-    <expresssad label="buồn">Phản ứng với đối tượng buồn.</expresssad>
+    <expresssad label="buồn">Phản ứng với nhân vật đang buồn.</expresssad>
     
-    <expressangry label="tức giận">Phản ứng với đối tượng tức giận</expressangry>
+    <expressangry label="tức giận">Phản ứng với nhân vật đang tức giận.</expressangry>
     
-    <expresscrazy label="điên">Phản ứng với đối tượng điên.</expresscrazy>
+    <expresscrazy label="điên">Phản ứng với nhân vật đang điên.</expresscrazy>
     
-    <expresshearts label="trái tim">Phản ứng với đối tượng bộc lộ trái tim.</expresshearts>
+    <expresshearts label="trái tim">Phản ứng với nhân vật đang hiện trái tim.</expresshearts>
     
-    <expressflowers label="hoa">Phản ứng với đối tượng bộc lộ bông hoa.</expressflowers>
+    <expressflowers label="hoa">Phản ứng với nhân vật đang hiện hoa.</expressflowers>
     
-    <expressstars label="sao">Phản ứng với đối tượng bộc lộ những ngôi sao.</expressstars>
+    <expressstars label="sao">Phản ứng với nhân vật đang hiện ngôi sao.</expressstars>
     
-    <expressswear label="chửi thề">Phản ứng với đối tượng chửi thề.</expressswear>
+    <expressswear label="chửi thề">Phản ứng với nhân vật đang chửi thề.</expressswear>
     
-    <expressnormal label="bình thường">Phản ứng với đối tượng hoạt động bình thường</expressnormal>
+    <expressnormal label="bình thường">Phản ứng với nhân vật đang hoạt động bình thường.</expressnormal>
     
-    <expressnone label="trống">Phản ứng với đối tượng hoạt động bình thường.</expressnone>
+    <expressnone label="trống">Phản ứng với nhân vật đang hoạt động bình thường.</expressnone>
     
-    <moving label="di chuyển">Phản ứng với đối tượng nếu nó chỉ di chuyển</moving>
+    <moving label="di chuyển">Chỉ phản ứng với nhân vật đang di chuyển.</moving>
     
-    <camouflage label="ngụy trang">Phản ứng với đối tượng nếu nó đang ngụy trang.</camouflage>
+    <camouflage label="ngụy trang">Chỉ phản ứng với nhân vật đang ngụy trang.</camouflage>
     
-    <closeby label="đến gần">Đến gần làm cho các nhận vật chú ý đến đối tượng đến gần đó. Đối tượng ở xa bị bỏ qua</closeby>
+    <closeby label="ở gần">"Ở gần" khiến nhân vật chỉ chú ý đến những vật ở gần mình. Những vật ở xa bị bỏ qua.</closeby>
     
     <faraway label="xa">Chỉ phản ứng với những thứ ở xa.</faraway>
     
-    <infront label="phía trước">Chỉ phản ứng với đối tượng phía trước.</infront>
+    <infront label="phía trước">Chỉ phản ứng với những thứ ở phía trước nhân vật.</infront>
     
-    <behind label="phía sau">chỉ phản ứng với những đối tượng phía sau.</behind>
+    <behind label="phía sau">Chỉ phản ứng với những thứ ở phía sau nhân vật.</behind>
     
-    <toleft label="bên trái">chỉ phản ứng với những đối tượng bên trái</toleft>
+    <toleft label="bên trái">Chỉ phản ứng với những thứ ở bên trái nhân vật.</toleft>
     
-    <toright label="bên phải">Chỉ phản ứng với những đối tượng bên phải.</toright>
+    <toright label="bên phải">Chỉ phản ứng với những thứ ở bên phải nhân vật.</toright>
     
-    <over label="ở trên">Chỉ phản ứng với những thứ ở vị trí cao hơn đối tượng.</over>
+    <over label="ở trên">Chỉ phản ứng với những thứ ở cao hơn nhân vật.</over>
     
-    <under label="ở dưới">Chỉ phản ứng với những thứ thấp hơn đối tượng.</under>    
+    <under label="ở dưới">Chỉ phản ứng với những thứ ở thấp hơn nhân vật.</under>
+    <lineofsight label="tầm nhìn">Địa hình và tường chặn cảm biến.</lineofsight>    
     
     <countfew label="ít">Phản ứng khi bạn chỉ nhìn thấy một vài thứ.</countfew>
     
@@ -288,9 +291,9 @@
     
     <countany label="bất kì"></countany>
     
-    <leftstick label="thanh L">Phản ứng với thanh bên trái trên bộ điều khiển. Tốt cho việc di chuyển.</leftstick>
+    <leftstick label="cần L">Phản ứng với cần điều khiển trái. Hợp để di chuyển.</leftstick>
     
-    <rightstick label="thanh R">Phản ứng với thanh bên phải trên bộ điều khiển. Tốt cho bắn.</rightstick>
+    <rightstick label="cần R">Phản ứng với cần điều khiển phải. Hợp để bắn.</rightstick>
     
     <abutton label="nút A">Phản ứng với nút A trên bộ điều khiển.</abutton>
     
@@ -300,13 +303,13 @@
     
     <ybutton label="nút Y">Phản ứng với nút Y trên bộ điều khiển.</ybutton>
     
-    <lefttrigger label="bấm nút trái">Phản ứng với kích hoạt bên trái trên bộ điều khiển.</lefttrigger>
+    <lefttrigger label="lưng trái">Phản ứng với phím lưng trái trên tay cầm.</lefttrigger>
     
-    <righttrigger label="bấm nút phải">Phản ứng với kích hoạt bên phải trên một bộ điều khiển.</righttrigger>
+    <righttrigger label="lưng phải">Phản ứng với phím lưng phải trên tay cầm.</righttrigger>
     
-    <lefttrigger_analog label="bấm nút trái">Phản ứng với kích hoạt bên trái trên bộ điều khiển.</lefttrigger_analog>
+    <lefttrigger_analog label="lưng trái">Phản ứng với phím lưng trái trên tay cầm.</lefttrigger_analog>
     
-    <righttrigger_analog label="bấm nút phải">Phản ứng với kích hoạt bên phải trên một bộ điều khiển.</righttrigger_analog>
+    <righttrigger_analog label="lưng phải">Phản ứng với phím lưng phải trên tay cầm.</righttrigger_analog>
     
     <strongly label="mạnh"> Phát hiện tín hiệu hoặc giá trị mạnh.</strongly>
     
@@ -319,16 +322,16 @@
         <right label="phải">Phản ứng với nút chuột phải.</right>
       </button>
       
-      <hover label="tổng thể">Phản ứng với chuột di chuột qua một vật thể hoặc địa hình.</hover>
+      <hover label="rê qua">Phản ứng khi rê chuột qua một vật thể hoặc địa hình.</hover>
       
-      <move label="di chuyển">Phản ứng với chuột di chuyển.</move>
+      <move label="di chuyển">Phản ứng khi chuột di chuyển.</move>
     </mouse>
     <touch>
       <gesture>
         
-        <touching label="cảm ứng">Phản ứng với một cảm ứng hoạt động (màn hình cảm ứng).</touching>
+        <touching label="đang chạm">Phản ứng khi đang chạm (màn hình cảm ứng).</touching>
         
-        <tap label="nhấn">Phản ứng với một lần nhấn (màn hình cảm ứng).</tap>
+        <tap label="chạm">Phản ứng với một lần chạm (màn hình cảm ứng).</tap>
         
         <rotate label="xoay">Phản ứng với cử chỉ xoay (màn hình cảm ứng).</rotate>
         
@@ -343,23 +346,23 @@
         
         <Black label="đen"> Phản ứng với nút ĐEN trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Black>
         
-        <Grey label="Xám"> Phản ứng với nút XÁM trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Grey>
+        <Grey label="xám"> Phản ứng với nút XÁM trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Grey>
         
         <Red label="đỏ"> Phản ứng với nút ĐỎ trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Red>
         
-        <Green label="xanh"> Phản ứng với nút XANH trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Green>
+        <Green label="xanh lá"> Phản ứng với nút XANH LÁ trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Green>
         
-        <Blue label="màu xanh"> Phản ứng với nút XANH LÁ trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Blue>
+        <Blue label="xanh lam"> Phản ứng với nút XANH LAM trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Blue>
         
         <Orange label="cam"> Phản ứng với nút CAM trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Orange>
         
-        <Yellow label="màu vàng"> Phản ứng với nút VÀNG trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Yellow>
+        <Yellow label="vàng"> Phản ứng với nút VÀNG trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Yellow>
         
         <Purple label="tím"> Phản ứng với nút TÍM trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Purple>
         
-        <Pink label="màu hồng "> Phản ứng với nút HỒNG trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Pink>
+        <Pink label="hồng"> Phản ứng với nút HỒNG trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Pink>
         
-        <Brown label="màu nâu "> Phản ứng với nút NÂU trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Brown>
+        <Brown label="nâu"> Phản ứng với nút NÂU trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Brown>
       </guiButton>
 
     </touch>
@@ -443,7 +446,7 @@
     
     <Spacekey label="Space"> Phản ứng với phím Cách trên bàn phím.</Spacekey>
     
-    <PageUpkey label="PageUp"> Phản ứng với phím PageUp trên bàn phím ..</PageUpkey>
+    <PageUpkey label="PageUp"> Phản ứng với phím PageUp trên bàn phím.</PageUpkey>
     
     <PageDownkey label="PageDown"> Phản ứng với phím PageDown trên bàn phím.</PageDownkey>
     
@@ -483,7 +486,7 @@
     
     <RightControlkey label="Control Phải">Phản ứng với phím Control phải trên bàn phím.</RightControlkey>
     
-    <LeftAltkey label="Alt Trái">Phản ứng với phím Atl trái trên bàn phím.</LeftAltkey>
+    <LeftAltkey label="Alt Trái">Phản ứng với phím Alt trái trên bàn phím.</LeftAltkey>
     
     <RightAltkey label="Alt Phải">Phản ứng với phím Alt phải trên bàn phím.</RightAltkey>
     
@@ -493,22 +496,22 @@
     
     <OemCommakey label=",">Phản ứng với phím Dấu phẩy trên bàn phím.</OemCommakey>
     
-    <OemMinuskey label="-">Phản ứng với phím Ngạch ngang trên bàn phím.</OemMinuskey>
+    <OemMinuskey label="-">Phản ứng với phím Gạch ngang trên bàn phím.</OemMinuskey>
     
     <OemPeriodkey label=".">Phản ứng với phím Dấu chấm trên bàn phím.</OemPeriodkey>
     
-    <OemQuestionkey label="?">Phản ứng với phím Dấu hỏi chấm trên bàn phím..</OemQuestionkey>
+    <OemQuestionkey label="?">Phản ứng với phím Dấu chấm hỏi trên bàn phím.</OemQuestionkey>
     
-    <OemTildekey label="~">Phản ứng với dấu ngã trên bàn phím</OemTildekey>
+    <OemTildekey label="~">Phản ứng với phím Dấu ngã trên bàn phím.</OemTildekey>
     
-    <OemOpenBracketskey label="[">Phản ứng với phím Dấu mở ngoặc vuông trên bàn phím</OemOpenBracketskey>
-    <OemPipekey label="|">Phản ứng với phím Dấu ngạch dọc trên bàn phím.</OemPipekey>
+    <OemOpenBracketskey label="[">Phản ứng với phím Dấu mở ngoặc vuông trên bàn phím.</OemOpenBracketskey>
+    <OemPipekey label="|">Phản ứng với phím Dấu gạch dọc trên bàn phím.</OemPipekey>
     
     <OemCloseBracketskey label="]">Phản ứng với phím Dấu đóng ngoặc vuông trên bàn phím.</OemCloseBracketskey>
     
     <OemQuoteskey label="&quot;">Phản ứng với phím ngoặc kép trên bàn phím.</OemQuoteskey>
     
-    <OemBackslashkey label="\">Phản ứng với phím Dấu ngạch chéo ngược trên bàn phím.</OemBackslashkey>
+    <OemBackslashkey label="\">Phản ứng với phím Dấu gạch chéo ngược trên bàn phím.</OemBackslashkey>
     
     <F1key label="F1">Phản ứng với phím F1 trên bàn phím.</F1key>
     
@@ -539,14 +542,15 @@
     <Controlkey label="Control">Phản ứng với bất kỳ phím Control nào trên bàn phím.</Controlkey>
     
     <Altkey label="Alt">Phản ứng với bất kỳ phím Alt nào trên bàn phím.</Altkey>
+    <Windowskey label="Windows">Phản ứng với phím Windows bất kỳ trên bàn phím.</Windowskey>
     
-    <player1 label="người chơi 1">Chỉ phản ứng với bộ điều khiển của Người chơi 1. Mặc định là để phản ứng với bất kỳ.</player1>
+    <player1 label="người chơi 1">Chỉ phản ứng với tay cầm của Người chơi 1. Mặc định phản ứng với mọi người chơi.</player1>
     
-    <player2 label="người chơi 2">Chỉ phản ứng với bộ điều khiển của Người chơi 2. Mặc định là để phản ứng với bất kỳ.</player2>
+    <player2 label="người chơi 2">Chỉ phản ứng với tay cầm của Người chơi 2. Mặc định phản ứng với mọi người chơi.</player2>
     
-    <player3 label="người chơi 3">Chỉ phản ứng với bộ điều khiển của Người chơi 3. Mặc định là để phản ứng với bất kỳ.</player3>
+    <player3 label="người chơi 3">Chỉ phản ứng với tay cầm của Người chơi 3. Mặc định phản ứng với mọi người chơi.</player3>
     
-    <player4 label="người chơi 4">Chỉ phản ứng với bộ điều khiển của Người chơi 4. Mặc định là để phản ứng với bất kỳ.</player4>
+    <player4 label="người chơi 4">Chỉ phản ứng với tay cầm của Người chơi 4. Mặc định phản ứng với mọi người chơi.</player4>
     
     <terrain label="loại"> Phản ứng với một loại địa hình cụ thể.</terrain>
     
@@ -594,7 +598,8 @@
     
     <_100points label="điểm"> 100 điểm. Kết hợp với những con số khác để tạo thành lượng số điểm lớn hơn.</_100points>
     
-    <random label="ngẫu nhiên"> Tạo một số ngẫu nhiên bằng cách sử dụng số gạch. Ví dụ: Random - 5 tạo một số ngẫu nhiên trong khoảng từ 0 đến 5.</random>
+    <random label="ngẫu nhiên"> Tạo số ngẫu nhiên bằng các ô số. Ví dụ: ngẫu nhiên - 5 tạo một số ngẫu nhiên từ 0 đến 5.</random>
+    <percent label="phần trăm">Lấy phần trăm của một số khác. Ví dụ: 50 % Đỏ cho bạn một nửa điểm Đỏ.</percent>
     <scorebucket>
       <color>
         
@@ -610,7 +615,7 @@
         
         <blue label="xanh lam"> Kiểm tra điểm màu xanh lam, được hiển thị trên bảng điểm theo mặc định. (Truy cập cài đặt thế giới để thay đổi.)</blue>
         
-        <orange label="da cam"> Kiểm tra điểm số màu cam, được hiển thị trên bảng điểm theo mặc định. (Truy cập cài đặt thế giới để thay đổi.)</orange>
+        <orange label="cam"> Kiểm tra điểm số màu cam, được hiển thị trên bảng điểm theo mặc định. (Truy cập cài đặt thế giới để thay đổi.)</orange>
         
         <yellow label="vàng"> Kiểm tra điểm vàng, được hiển thị trên bảng điểm theo mặc định. (Truy cập cài đặt thế giới để thay đổi.)</yellow>
         
@@ -738,23 +743,29 @@
     
     <scoreequals label="bằng"> Phản ứng khi điểm bằng một số nhất định.</scoreequals>
     
-    <scorenotequals label="không bằng"> Phản ứng khi điểm không bằng một số nhất định.</scorenotequals>
+    <scorenotequals label="khác"> Phản ứng khi điểm không bằng một số nhất định.</scorenotequals>
     
-    <scoreabove label="ở trên"> Phản ứng khi điểm vượt quá một số nhất định.</scoreabove>
+    <scoreabove label="trên"> Phản ứng khi điểm vượt quá một số nhất định.</scoreabove>
     
-    <scorebelow label="bên dưới"> Phản ứng khi điểm dưới một số nhất định.</scorebelow>
+    <scorebelow label="dưới"> Phản ứng khi điểm dưới một số nhất định.</scorebelow>
     
     <scoregteq label="&gt;=">Phản ứng khi điểm bằng hoặc vượt quá một số nhất định.</scoregteq>
     
     <scorelteq label="&lt;=">Phản ứng khi điểm bằng hoặc đi dưới một số nhất định.</scorelteq>
     
-    <health label="điểm máu"> Số điểm điểm máu mà các nhân vật có.</health>
+    <health label="điểm máu"> Số điểm máu mà nhân vật có.</health>
     
-    <healthis label="is"></healthis>
+    <healthis label="là"></healthis>
     
     <healthabove label="trên">Phản ứng khi điểm máu vượt quá một số nhất định.</healthabove>
     
-    <healthbelow label="bên dưới">Phản ứng khi điểm máu xuống dưới một số nhất định.</healthbelow>
+    <healthbelow label="dưới">Phản ứng khi điểm máu xuống dưới một số nhất định.</healthbelow>
+    <maxhealth label="máu tối đa">Số điểm máu tối đa mà nhân vật có thể có.</maxhealth>
+    <settings>
+      <maxhealth label="máu tối đa">Số điểm máu tối đa mà nhân vật có thể có.</maxhealth>
+      <blipdamage label="lực đạn">Sát thương do đạn gây ra.</blipdamage>
+      <missiledamage label="lực tên lửa">Sát thương do tên lửa gây ra.</missiledamage>
+    </settings>
     <direction>
       
       <up label="lên"> Phản ứng với một cần điều khiển được đẩy lên.</up>
@@ -770,23 +781,23 @@
       <counterclockwise label="trái">Phản ứng với cử chỉ xoay ngược chiều kim đồng hồ.</counterclockwise>
     </direction>
     
-    <not label="không">Phản ứng khi điều kiện khi không khớp.</not>
+    <not label="không">Phản ứng khi điều kiện KHI không khớp.</not>
   </filter>
   <selector>
     
     <closest label="gần nhất"></closest>
     
-    <objectrelative label="quan hệ"></objectrelative>
+    <objectrelative label="tương đối"></objectrelative>
     
     <towardclosest label="hướng tới">Di chuyển về phía bất cứ điều gì bạn đang phản ứng.</towardclosest>
     
-    <awayfromall label="đi">Tránh xa mọi thứ bạn đang phản ứng.</awayfromall>
+    <awayfromall label="tránh xa">Tránh xa mọi thứ bạn đang phản ứng.</awayfromall>
     
     <avoidall label="tránh">Tránh bất cứ thứ gì bạn đang phản ứng bằng cách giữ một khoảng cách nhất định.</avoidall>
     
-    <wander label="đi lang thang">Đi lang thang bằng cách chọn một hướng ngẫu nhiên. Hữu ích như một dòng cuối cùng trong chương trình để nhân vật của bạn di chuyển khi anh ấy không chủ động theo đuổi bất cứ điều gì.</wander>
+    <wander label="đi lang thang">Đi lang thang theo một hướng ngẫu nhiên. Hữu ích làm dòng cuối của chương trình để nhân vật vẫn di chuyển khi không đuổi theo gì cả.</wander>
     
-    <cruise label="thẳng"> Di chuyển theo bất kỳ hướng nào bạn đang đối mặt.</cruise>
+    <cruise label="thẳng"> Di chuyển theo hướng đang quay mặt.</cruise>
     
     <circle label="vòng tròn"></circle>
     
@@ -798,7 +809,7 @@
     
     <escape label="quay đi"></escape>
     
-    <followwaypoints label="trên đường dẫn"> Di chuyển trên một đường dẫn có màu nhất định. Mặc định là để di chuyển trên bất kỳ con đường nào.</followwaypoints>
+    <followwaypoints label="theo đường"> Di chuyển theo đường có một màu nhất định. Mặc định là đi theo bất kỳ đường nào.</followwaypoints>
     
     <moveupdown label="lên/xuống">Di chuyển lên và xuống.</moveupdown>
     
@@ -806,7 +817,7 @@
     
     <movedown label="xuống">Di chuyển xuống dưới.</movedown>
     
-    <moveleftright label="quay">Di chuyển sang trái hoặc phải.</moveleftright>
+    <moveleftright label="rẽ">Di chuyển sang trái hoặc phải.</moveleftright>
   </selector>
   <modifier>
     <player>
@@ -821,15 +832,15 @@
     </player>
     <reset>
       
-      <world label="Thế giới">Đặt lại trò chơi, ngoại trừ bảng điểm.</world>
+      <world label="thế giới">Đặt lại trò chơi, ngoại trừ bảng điểm.</world>
       
-      <score label="điểm">Đặt lại bảng điểm hoặc điểm số riêng của bạn cung cấp màu.</score>
+      <score label="điểm">Đặt lại bảng điểm, hoặc một loại điểm nếu bạn chọn màu.</score>
       
-      <expression label="bày tỏ">Đặt lại cảm xúc của nhân vật.</expression>
+      <expression label="cảm xúc">Đặt lại cảm xúc của nhân vật.</expression>
       
       <glow label="phát sáng">Đặt lại ánh sáng của nhân vật.</glow>
       
-      <health label="sức khỏe">Đặt lại sức khỏe của nhân vật.</health>
+      <health label="điểm máu">Đặt lại điểm máu của nhân vật.</health>
     </reset>
     <projectile>
       
@@ -840,7 +851,7 @@
     
     <slowly label="chậm">Di chuyển chậm hơn. Sử dụng nhiều lần để di chuyển thậm chí chậm hơn.</slowly>
     
-    <quickly label="nhanh chóng">Di chuyển nhanh hơn. Sử dụng nhiều lần để di chuyển thậm chí nhanh hơn.</quickly>
+    <quickly label="nhanh">Di chuyển nhanh hơn. Sử dụng nhiều lần để di chuyển thậm chí nhanh hơn.</quickly>
     
     <speednormally label="bình thường">Chỉ cần di chuyển bình thường. Không bắt buộc.</speednormally>
     
@@ -868,7 +879,7 @@
     
     <pitchdown label="xuống"></pitchdown>
     
-    <forward label="chuyển tiếp"> Hướng mà nhân vật đang đối mặt.</forward>
+    <forward label="phía trước"> Hướng mà nhân vật đang quay mặt.</forward>
     
     <north label="hướng bắc"></north>
     
@@ -883,28 +894,35 @@
     <down label="xuống"></down>
     <distance>
       
-      <near label="gần"> Làm cho nhân vật khoanh tròn mục tiêu chặt chẽ hơn.</near>
+      <near label="gần"> Cho nhân vật đi vòng quanh mục tiêu sát hơn.</near>
       
-      <far label="Xa"> Làm cho nhân vật khoanh tròn mục tiêu theo vòng tròn lớn hơn.</far>
+      <far label="xa"> Cho nhân vật đi vòng quanh mục tiêu theo vòng rộng hơn.</far>
     </distance>
     
-    <objecticeberg label="tảng băng trôi">Tạo một tảng băng.</objecticeberg>
+    <objecticeberg label="tảng băng">Tạo một tảng băng.</objecticeberg>
     
     <objectrock label="đá">Tạo đá.</objectrock>
     
-    <objectrockLowValue label="rock"> Tạo đá núi lửa.</objectrockLowValue>
+    <objectrockLowValue label="đá"> Tạo đá núi lửa.</objectrockLowValue>
     
     <objectrockHighValue label="đá">Tạo đá trầm tích.</objectrockHighValue>
     
     <objectfruit label="quả táo">Tạo một quả táo.</objectfruit>
     
-    <objectinkjet label="đám mây đen">Tạo một đám mây đen.</objectinkjet>
+    <objectinkjet label="mây mực">Tạo một đám mây mực.</objectinkjet>
     
     <objectstar label="sao">Tạo một ngôi sao.</objectstar>
     
-    <objectcoin label="đống tiền">Tạo một đồng tiền.</objectcoin>
+    <objectcoin label="đồng xu">Tạo một đồng xu.</objectcoin>
     
     <objectheart label="trái tim">Tạo trái tim.</objectheart>
+    <percent label="phần trăm">Lấy phần trăm của một số khác. Ví dụ: 50 % Đỏ cho bạn một nửa điểm Đỏ.</percent>
+    <maxhealth label="máu tối đa">Số điểm máu tối đa mà nhân vật có thể có.</maxhealth>
+    <settings>
+      <maxhealth label="máu tối đa">Số điểm máu tối đa mà nhân vật có thể có.</maxhealth>
+      <blipdamage label="lực đạn">Sát thương do đạn gây ra.</blipdamage>
+      <missiledamage label="lực tên lửa">Sát thương do tên lửa gây ra.</missiledamage>
+    </settings>
   </modifier>
   <modifer>
     
@@ -938,7 +956,7 @@
     
     <taskl label="trang 12"> Chuyển sang hoặc chạy ngay trang 12.</taskl>
     
-    <expresshappy label="happy">Thể hiện sự vui vẻ.</expresshappy>
+    <expresshappy label="vui vẻ">Thể hiện sự vui vẻ.</expresshappy>
     
     <expresssad label="buồn">Thể hiện sự buồn.</expresssad>
     
@@ -952,9 +970,9 @@
     
     <expressstars label="sao">Hiện sao.</expressstars>
     
-    <expressswear label="thề">Hiển thị lời chửi thề kiểu hoạt hình.</expressswear>
+    <expressswear label="chửi thề">Hiển thị lời chửi thề kiểu hoạt hình.</expressswear>
     
-    <expressnone label="none">Hành động bình thường và ngừng hiển thị bất cứ điều gì.</expressnone>
+    <expressnone label="không gì">Hành động bình thường và ngừng hiển thị bất cứ điều gì.</expressnone>
     
     <_000point label="điểm"> 0 điểm. Bạn cũng có thể chỉ định một màu.</_000point>
     
@@ -976,9 +994,9 @@
     
     <_100points label="điểm"> 100 điểm. Sử dụng nhiều ô để cộng thành các số điểm khác nhau. Bạn cũng có thể chỉ định một màu..</_100points>
     
-    <random label="ngẫu nhiên"> Tạo một số ngẫu nhiên bằng cách sử dụng số gạch. Ví dụ: Random - 5 tạo một số ngẫu nhiên trong khoảng từ 0 đến 5.</random>
+    <random label="ngẫu nhiên"> Tạo số ngẫu nhiên bằng các ô số. Ví dụ: ngẫu nhiên - 5 tạo một số ngẫu nhiên từ 0 đến 5.</random>
     
-    <health label="điểm máu"> Số lượng điểm nhấn mà nhân vật có.</health>
+    <health label="điểm máu"> Số điểm máu mà nhân vật có.</health>
     
     <teama label="đội A"></teama>
     
@@ -1016,9 +1034,9 @@
     
     <brown label="nâu"></brown>
     
-    <glowoff label="tắt">Tắt bất kỳ ánh sáng.</glowoff>
+    <glowoff label="tắt">Tắt mọi ánh sáng phát ra.</glowoff>
     
-    <colorrandom label="ngẫu nhiên">chọn màu ngẫu nhiên.</colorrandom>
+    <colorrandom label="ngẫu nhiên">Chọn một màu ngẫu nhiên.</colorrandom>
     <path>
       
       <black label="đường đen"></black>
@@ -1072,7 +1090,7 @@
         
         <a label="điểm A"> Sửa đổi điểm 'A', được chia sẻ bởi tất cả các nhân vật trên thế giới.</a>
         
-        <b label="điểm B"> Sửa đổi điểm 'A', được chia sẻ bởi tất cả các nhân vật trên thế giới.</b>
+        <b label="điểm B"> Sửa đổi điểm 'B', được chia sẻ bởi tất cả các nhân vật trên thế giới.</b>
         
         <c label="điểm C"> Sửa đổi điểm 'C', được chia sẻ bởi tất cả các nhân vật trên thế giới.</c>
         
@@ -1178,25 +1196,25 @@
       </local>
     </scorebucket>
     
-    <me label="tôi"> Áp dụng hành động cho đối tượng chạy chương trình.</me>
+    <me label="tôi"> Áp dụng hành động cho nhân vật đang chạy chương trình.</me>
     
     <it label="nó"> Áp dụng hành động cho đối tượng mục tiêu.</it>
     
-    <any label="bất kỳ"> Bất kỳ âm thanh.</any>
+    <any label="bất kỳ"> Âm thanh bất kỳ.</any>
     <event>
       
-      <any label="sự kiện"> Bất kỳ âm thanh.</any>
+      <any label="sự kiện"> Âm thanh bất kỳ.</any>
       <silly>
         
-        <any label="ngớ ngẩn"> Bất kỳ âm thanh ngớ ngẩn.</any>
+        <any label="ngớ ngẩn"> Âm thanh ngớ ngẩn bất kỳ.</any>
         
-        <bang label="bang "> Một âm thanh 'bang' hoạt hình.</bang>
+        <bang label="đoàng"> Tiếng 'đoàng' kiểu hoạt hình.</bang>
         
-        <pow label="pow"> Một phim hoạt hình 'pow' âm thanh.</pow>
+        <pow label="bốp"> Tiếng 'bốp' kiểu hoạt hình.</pow>
       </silly>
       <explode>
         
-        <any label="phát nổ"> Bất kỳ âm thanh nổ.</any>
+        <any label="phát nổ"> Âm thanh nổ bất kỳ.</any>
         
         <A label="tiếng nổ A"> Một tiếng nổ.</A>
         
@@ -1210,10 +1228,10 @@
       </explode>
       <musical>
           
-          <any label="chuông">Bất kỳ âm thanh Đàn chuông.</any>
+          <any label="nhạc cụ">Âm thanh nhạc cụ bất kỳ.</any>
         <glock>
           
-          <any label="chuông">Bất kỳ âm thanh Đàn chuông.</any>
+          <any label="chuông">Âm thanh đàn chuông bất kỳ.</any>
         </glock>
         
         <glock01 label="Đô chuông">Một âm thanh đàn Chuông.</glock01>
@@ -1230,7 +1248,7 @@
         
         <glock07 label="Pha# chuông">Một âm thanh đàn Chuông.</glock07>
         
-        <glock08 label="Son# chuông">Một âm thanh đàn Chuông.</glock08>
+        <glock08 label="Son chuông">Một âm thanh đàn Chuông.</glock08>
         
         <glock09 label="Son# chuông">Một âm thanh đàn Chuông.</glock09>
         
@@ -1241,7 +1259,7 @@
         <glock12 label="Si chuông">Một âm thanh đàn Chuông.</glock12>
         <gong>
           
-          <any label="cồng">Bất kỳ âm thanh cồng.</any>
+          <any label="cồng">Tiếng cồng bất kỳ.</any>
         </gong>
         
         <gong01 label="Đô cồng "> Một tiếng cồng.</gong01>
@@ -1269,63 +1287,63 @@
         <gong12 label="Si cồng "> Một tiếng cồng.</gong12>
         <saw>
           
-          <any label="sóng răng cưa">bất kì giai điệu răng cưa</any>
+          <any label="sóng răng cưa">Âm sóng răng cưa bất kỳ.</any>
         </saw>
         
-        <saw01 label="Đô răng cưa">một giai điệu răng cưa.</saw01>
+        <saw01 label="Đô răng cưa">Một âm sóng răng cưa.</saw01>
         
-        <saw02 label="Đô# răng cưa">một giai điệu răng cưa</saw02>
+        <saw02 label="Đô# răng cưa">Một âm sóng răng cưa.</saw02>
         
-        <saw03 label="Rê răng cưa">một giai điệu răng cưa</saw03>
+        <saw03 label="Rê răng cưa">Một âm sóng răng cưa.</saw03>
         
-        <saw04 label="Rê# răng cưa">một giai điệu răng cưa</saw04>
+        <saw04 label="Rê# răng cưa">Một âm sóng răng cưa.</saw04>
         
-        <saw05 label="Mi răng cưa">một giai điệu răng cưa</saw05>
+        <saw05 label="Mi răng cưa">Một âm sóng răng cưa.</saw05>
         
-        <saw06 label="Pha răng cưa">một giai điệu răng cưa</saw06>
+        <saw06 label="Pha răng cưa">Một âm sóng răng cưa.</saw06>
         
-        <saw07 label="Pha# răng cưa">một giai điệu răng cưa</saw07>
+        <saw07 label="Pha# răng cưa">Một âm sóng răng cưa.</saw07>
         
-        <saw08 label="Son răng cưa">một giai điệu răng cưa</saw08>
+        <saw08 label="Son răng cưa">Một âm sóng răng cưa.</saw08>
         
-        <saw09 label="Son# răng cưa">một giai điệu răng cưa</saw09>
+        <saw09 label="Son# răng cưa">Một âm sóng răng cưa.</saw09>
         
-        <saw10 label="La răng cưa">một giai điệu răng cưa</saw10>
+        <saw10 label="La răng cưa">Một âm sóng răng cưa.</saw10>
         
-        <saw11 label="La# răng cưa">một giai điệu răng cưa</saw11>
+        <saw11 label="La# răng cưa">Một âm sóng răng cưa.</saw11>
         
-        <saw12 label="Si răng cưa">một giai điệu răng cưa</saw12>
+        <saw12 label="Si răng cưa">Một âm sóng răng cưa.</saw12>
         <sine>
           
-          <any label="sin">Bất kỳ âm thanh sóng hình sin.</any>
+          <any label="sin">Âm sóng hình sin bất kỳ.</any>
         </sine>
         
-        <sine01 label="Đô sin">Một giai điệu sóng hình sin.</sine01>
+        <sine01 label="Đô sin">Một âm sóng hình sin.</sine01>
         
-        <sine02 label="Đô# sin">Một giai điệu sóng hình sin.</sine02>
+        <sine02 label="Đô# sin">Một âm sóng hình sin.</sine02>
         
-        <sine03 label="Rê sin">Một giai điệu sóng hình sin.</sine03>
+        <sine03 label="Rê sin">Một âm sóng hình sin.</sine03>
         
-        <sine04 label="Rê# sin">Một giai điệu sóng hình sin.</sine04>
+        <sine04 label="Rê# sin">Một âm sóng hình sin.</sine04>
         
-        <sine05 label="Mi sin">Một giai điệu sóng hình sin.</sine05>
+        <sine05 label="Mi sin">Một âm sóng hình sin.</sine05>
         
-        <sine06 label="Pha sin">Một giai điệu sóng hình sin.</sine06>
+        <sine06 label="Pha sin">Một âm sóng hình sin.</sine06>
         
-        <sine07 label="Pha# sin">Một giai điệu sóng hình sin.</sine07>
+        <sine07 label="Pha# sin">Một âm sóng hình sin.</sine07>
         
-        <sine08 label="Son sin">Một giai điệu sóng hình sin.</sine08>
+        <sine08 label="Son sin">Một âm sóng hình sin.</sine08>
         
-        <sine09 label="Son# sin">Một giai điệu sóng hình sin.</sine09>
+        <sine09 label="Son# sin">Một âm sóng hình sin.</sine09>
         
-        <sine10 label="La sin">Một giai điệu sóng hình sin.</sine10>
+        <sine10 label="La sin">Một âm sóng hình sin.</sine10>
         
-        <sine11 label="La# sin">Một giai điệu sóng hình sin.</sine11>
+        <sine11 label="La# sin">Một âm sóng hình sin.</sine11>
         
-        <sine12 label="Si sin">Một giai điệu sóng hình sin.</sine12>
+        <sine12 label="Si sin">Một âm sóng hình sin.</sine12>
         <square>
           
-          <any label="Vuông">Bất kỳ âm thanh sóng vuông.</any>
+          <any label="vuông">Âm sóng vuông bất kỳ.</any>
         </square>
         
         <square01 label="Đô vuông">Một âm sóng vuông.</square01>
@@ -1353,12 +1371,12 @@
         <square12 label="Si vuông">Một âm sóng vuông.</square12>
         <drums>
           
-          <any label="trống">Bất kỳ âm thanh trống.</any>
+          <any label="trống">Tiếng trống bất kỳ.</any>
         </drums>
         
         <bassdrum label="trầm">Trống trầm.</bassdrum>
         
-        <hhclosed label="hh đóng">Hi-hat đóng</hhclosed>
+        <hhclosed label="hh đóng">Hi-hat đóng.</hhclosed>
         
         <hhopen label="hh mở">Hi-hat mở.</hhopen>
         
@@ -1374,7 +1392,7 @@
       </musical>
       <arcade>
         
-        <any label="giải trí">Bất kỳ âm thanh giải trí.</any>
+        <any label="giải trí">Âm thanh giải trí bất kỳ.</any>
         
         <roboton label="robot bật">Robot đang hoạt động.</roboton>
         
@@ -1386,7 +1404,7 @@
         
         <losehealth label="mất máu">Âm thanh mất đi điểm máu.</losehealth>
         
-        <shoot label="súng">Tiếng súng.</shoot>
+        <shoot label="bắn">Tiếng bắn.</shoot>
         
         <timer label="hẹn giờ">Âm thanh hẹn giờ.</timer>
         
@@ -1400,11 +1418,11 @@
       </arcade>
       <misc>
         
-        <any label="misc">Bất kỳ âm thanh linh tinh.</any>
+        <any label="linh tinh">Âm thanh linh tinh bất kỳ.</any>
         
         <countdown_beep label="đếm ngược"> Một âm thanh đếm ngược tiếng bíp.</countdown_beep>
         
-        <countdown_alarm label="đếm ngược báo thức"> đếm ngược tiếng bíp khẩn cấp.</countdown_alarm>
+        <countdown_alarm label="đếm ngược báo thức"> Tiếng bíp đếm ngược khẩn cấp.</countdown_alarm>
         
         <epic_stinger_a label="giới thiệu a">Một âm thanh giới thiệu ngầu.</epic_stinger_a>
         
@@ -1426,21 +1444,21 @@
         
         <negativecondition label="xấu">Âm thanh của một chuyện gì xấu vừa xảy ra.</negativecondition>
         
-        <points label="điểm ">Âm thanh điểm thưởng</points>
+        <points label="điểm ">Âm thanh điểm thưởng.</points>
         
-        <pop label="pop">Tiếng nổ nhẹ.</pop>
+        <pop label="bụp">Tiếng nổ nhẹ.</pop>
         
-        <popout label="pop out">Tiếng vỡ tung.</popout>
+        <popout label="bật ra">Tiếng bật ra.</popout>
         
-        <powerup label="tăng sức mạnh">Âm thanh nhận sức mạnh</powerup>
+        <powerup label="tăng sức mạnh">Âm thanh nhận sức mạnh.</powerup>
         
-        <servo label="servo">Âm thanh khớp máy</servo>
+        <servo label="khớp máy">Âm thanh khớp máy.</servo>
         
-        <watersplash label="vũng nước">Âm thanh nước bắn tung toé.</watersplash>
+        <watersplash label="nước bắn">Âm thanh nước bắn tung toé.</watersplash>
         
         <waterdrop label="rơi">Âm thanh nước rơi.</waterdrop>
         
-        <tagbase label="cơ sở">Âm thanh cơ sở.</tagbase>
+        <tagbase label="chạm căn cứ">Âm thanh chạm căn cứ.</tagbase>
         
         <whistlehuman label="huýt sáo">Tiếng huýt sáo của con người.</whistlehuman>
         
@@ -1452,17 +1470,17 @@
         
         <bomb_fall label="bom rơi"> Một tiếng bom rơi.</bomb_fall>
         
-        <stun_fire label="pháo choáng">âm thanh pháo gây choáng .</stun_fire>
+        <stun_fire label="pháo choáng">Tiếng tháp pháo bắn đạn choáng.</stun_fire>
         
-        <zapper_fire label="pháo lửa">âm thanh pháo lửa.</zapper_fire>
+        <zapper_fire label="pháo điện">Tiếng tháp pháo phóng điện.</zapper_fire>
         
-        <missile_fire label="lửa tên lửa"> Tiếng pháo của tên lửa.</missile_fire>
+        <missile_fire label="bắn tên lửa"> Tiếng tháp pháo bắn tên lửa.</missile_fire>
         
-        <shrinker_fire label="lửa co rút"> Âm thanh lửa co rút hiện tại.</shrinker_fire>
+        <shrinker_fire label="pháo thu nhỏ"> Tiếng tháp pháo bắn tia thu nhỏ.</shrinker_fire>
         
         <clam_coin_spit label="nhả đồng xu">Âm thanh hấp dẫn của một con sò nhả ra một đồng xu.</clam_coin_spit>
         
-        <enemy_converted label="kẻ địch đã chuyển đổi">Âm thanh khi kẻ địch được chuyển đổi.</enemy_converted>
+        <enemy_converted label="địch đổi phe">Âm thanh khi kẻ địch được chuyển đổi.</enemy_converted>
         
         <enemy_escape label="kẻ địch trốn thoát">Âm thanh khi kẻ địch trốn thoát.</enemy_escape>
         
@@ -1484,13 +1502,13 @@
     
     <mu_action label="hành động">Hành động</mu_action>
     
-    <mu_ambientlight label="ánh sáng">Nhạc xung quanh ánh sáng.</mu_ambientlight>
+    <mu_ambientlight label="ánh sáng">Nhạc nền nhẹ nhàng.</mu_ambientlight>
     
     <mu_ambinetmodd label="tâm trạng">Nhạc tâm trạng</mu_ambinetmodd>
     
-    <mu_brightdowntempo label="slo-mo">Nhạc nhịp chậm tươi sáng.</mu_brightdowntempo>
+    <mu_brightdowntempo label="chậm rãi">Nhạc nhịp chậm tươi sáng.</mu_brightdowntempo>
     
-    <mu_brightfunk label="vui">Vui nhộn</mu_brightfunk>
+    <mu_brightfunk label="vui">Vui nhộn hết cỡ!</mu_brightfunk>
     
     <mu_brightguitar label="guitar">Nhạc guitar tươi sáng.</mu_brightguitar>
     
@@ -1498,19 +1516,19 @@
     <music>
       <mystery>
         
-        <any label="mystery">Bất kỳ nhạc nào trong nhóm này.</any>
+        <any label="bí ẩn">Bất kỳ nhạc nào trong nhóm này.</any>
       </mystery>
     </music>
     
-    <mysterya label="myst A">Âm nhạc bí ẩn.</mysterya>
+    <mysterya label="bí ẩn A">Âm nhạc bí ẩn.</mysterya>
     
-    <mysteryb label="myst B">Âm nhạc bí ẩn.</mysteryb>
+    <mysteryb label="bí ẩn B">Âm nhạc bí ẩn.</mysteryb>
     
-    <mysteryc label="myst C">Âm nhạc bí ẩn.</mysteryc>
+    <mysteryc label="bí ẩn C">Âm nhạc bí ẩn.</mysteryc>
     <music>
       <driving>
         
-        <any label="Driving"> Bất kỳ nhạc nào trong nhóm này.</any>
+        <any label="sôi động"> Bất kỳ nhạc nào trong nhóm này.</any>
       </driving>
     </music>
     
@@ -1522,18 +1540,18 @@
     <music>
       <drama>
         
-        <any label="drama">Bất kỳ âm nhạc nào từ nhóm này.</any>
+        <any label="kịch tính">Bất kỳ âm nhạc nào từ nhóm này.</any>
       </drama>
     </music>
     
-    <dramaa label="kịch A">Nhạc kịch.</dramaa>
+    <dramaa label="kịch tính A">Nhạc kịch tính.</dramaa>
     
-    <dramab label="kịch B">Nhạc kịch.</dramab>
+    <dramab label="kịch tính B">Nhạc kịch tính.</dramab>
     <environ>
       
       <any label="môi trường">Bất kỳ âm thanh nào từ nhóm này.</any>
       
-      <ambocean label="đại dương">âm thanh đại dương.</ambocean>
+      <ambocean label="đại dương">Âm thanh đại dương.</ambocean>
       
       <ambforest label="rừng">Âm thanh rừng.</ambforest>
       
@@ -1562,25 +1580,26 @@
       </arena>
     </environ>
     
-    <trackingnone label="thẳng">tên lửa sẽ bay thẳng và sẽ không di chuyển lên hoặc xuống</trackingnone>
+    <trackingnone label="bay ngang">Tên lửa sẽ bay thẳng và không di chuyển lên hoặc xuống.</trackingnone>
     
-    <trackinghoming label="bay thông minh"> Tên lửa sẽ theo mặt đất và cố gắng bay qua những ngọn đồi và bức tường.</trackinghoming>
+    <trackinghoming label="bám đất"> Tên lửa sẽ bám theo mặt đất và cố bay qua đồi và tường.</trackinghoming>
     <constraint>
       
       <leftright label="trái / phải"> Chỉ di chuyển sang trái và phải.</leftright>
       
       <fwdback label="tiến/lùi"> Chỉ di chuyển tiến và lùi.</fwdback>
+      <updown label="lên/xuống" />
       
-      <updown label="lên/xuống">Chỉ di chuyển lên và xuống</updown>
+      
       
       <northsouth label="bắc/nam"> Chỉ di chuyển về phía bắc và phía nam.</northsouth>
       
       <eastwest label="đông/tây"> Chỉ di chuyển về phía đông và phía tây.</eastwest>
       
-      <immobile label="đóng băng"> Không cho phép di chuyển, ngay cả khi bị va đập.</immobile>
+      <immobile label="đứng yên"> Không cho phép di chuyển, ngay cả khi bị va đập.</immobile>
     </constraint>
     
-    <once label="một lần"> Mã sau DO sẽ chỉ được chạy một lần mỗi khi điều kiện WHEN được kích hoạt.</once>
+    <once label="một lần"> Lệnh sau LÀM chỉ chạy một lần mỗi khi điều kiện KHI được kích hoạt.</once>
     
     <watertype label="loại nước"> Đặt loại nước.</watertype>
     
@@ -1594,13 +1613,13 @@
   </modifier>
   <actuator>
     
-    <nothing label="không thứ gì cả"></nothing>
+    <nothing label="không gì"></nothing>
     
-    <movement label="di chuyển">Du lịch vòng quanh thế giới. Khám phá các tùy chọn. Các nhân vật khác nhau có khả năng di chuyển khác nhau.</movement>
+    <movement label="di chuyển">Đi khắp thế giới. Hãy khám phá các tùy chọn. Mỗi nhân vật có khả năng di chuyển khác nhau.</movement>
     
-    <turn label="xoay">Thay đổi hướng đối mặt của bạn.</turn>
+    <turn label="xoay">Đổi hướng quay mặt của bạn.</turn>
     
-    <eat label="ăn ">Tiêu thụ đối tượng được nhắm mục tiêu khi đứng gần sát.</eat>
+    <eat label="ăn ">Ăn vật thể mục tiêu, phải ở sát bên.</eat>
     
     <say label="nói"> Hiển thị tin nhắn văn bản, trong ô ghi lời nói hoặc trong hộp thoại. Sử dụng &lt;cr&gt; để chia thành các dòng.</say>
     
@@ -1608,27 +1627,27 @@
     
     <close label="đóng">Hoạt động khác nhau cho các nhân vật khác nhau. Thử xem!</close>
     
-    <kick label="đá">Đá vào mục tiêu, nếu nó đủ gần. Có thể thay đổi sức mạnh.</kick>
+    <kick label="đá">Đá mục tiêu nếu nó đủ gần. Có thể thay đổi lực đá.</kick>
     
-    <make label="tạo ">Tạo một đối tượng khác. Có thể tạo các đối tượng cơ bản hoặc bất kỳ thứ gì được đánh dấu Tạo được.</make>
+    <make label="tạo ">Tạo một vật thể khác. Có thể tạo vật thể cơ bản hoặc bất cứ thứ gì được đánh dấu Có thể tạo.</make>
     
-    <launch label="ném">Đá vào mục tiêu, nếu nó đủ gần. Có thể thay đổi sức mạnh.</launch>
+    <launch label="phóng">Phóng một vật lên không trung. Có thể phóng vật thể cơ bản hoặc bất cứ thứ gì được đánh dấu Có thể tạo. Có thể thay đổi lực.</launch>
     
-    <push label="đẩy">Đẩy mục tiêu theo một hướng nhất định nếu nó đủ gần. Có thể khác nhau về sức mạnh.</push>
+    <push label="đẩy">Đẩy mục tiêu theo một hướng nhất định nếu nó đủ gần. Có thể thay đổi lực.</push>
     
-    <pull label="kéo">Kéo mục tiêu theo một hướng nhất định nếu nó đủ gần. Có thể khác nhau về sức mạnh.</pull>
+    <pull label="kéo">Kéo mục tiêu theo một hướng nhất định nếu nó đủ gần. Có thể thay đổi lực.</pull>
     
     <camouflage label="ngụy trang">Ngụy trang mục tiêu, khiến nó khó nhìn.</camouflage>
     
-    <uncamouflage label="dừng ngụy trang">dừng ngụy trang mục tiêu, làm cho nó hiển thị.</uncamouflage>
+    <uncamouflage label="dừng ngụy trang">Dừng ngụy trang mục tiêu để nó hiện ra.</uncamouflage>
     
-    <express label="biểu lộ"> Thể hiện cảm xúc hoặc thể hiện hiệu ứng đặc biệt. Một số biểu thức thay đổi khuôn mặt của nhân vật trong khi các biểu thức khác được hiển thị phía trên nhân vật.</express>
+    <express label="biểu lộ"> Thể hiện cảm xúc hoặc hiệu ứng đặc biệt. Một số làm đổi khuôn mặt nhân vật, số khác hiện phía trên nhân vật.</express>
     
     <color label="màu sắc"> Thay đổi màu của chính bạn hoặc đối tượng đích.</color>
     
     <glow label="phát sáng"> Phát ra ánh sáng phóng xạ. Có thể thay đổi màu sắc.</glow>
     
-    <sound label="chơi âm thanh">Tạo âm thanh! Rất nhiều để lựa chọn.</sound>
+    <sound label="phát">Tạo âm thanh! Rất nhiều để lựa chọn.</sound>
     
     <stopsound label="yên lặng">Dừng phát âm thanh.</stopsound>
     
@@ -1642,15 +1661,15 @@
     
     <airdrop label="đi xuống">Hành động Đi xuống làm cho các nhân vật bay sát xuống mặt đất.</airdrop>
     
-    <switchtask label="chuyển">Thay đổi sang một trang khác. Chỉ các quy tắc trên trang hiện tại được áp dụng. Các trang thực sự tiện dụng để thay đổi hành vi.</switchtask>
+    <switchtask label="chuyển">Chuyển sang trang khác. Chỉ các quy tắc trên trang hiện tại được áp dụng. Các trang rất tiện để thay đổi hành vi.</switchtask>
     
-    <inlinetask label="trên dòng">Khi chạy, phần mềm sẽ bao gồm tất cả các câu lệnh từ một trang khác ở đây. Điều này rất hữu ích cho những câu lệnh mà bạn muốn sử dụng lại nhiều lần vì bạn có thể nhập nó một lần, và sau đó sử dụng lại nó bất cứ nơi nào bạn cần.</inlinetask>
+    <inlinetask label="chèn trang">Khi chạy, phần mềm sẽ bao gồm tất cả các câu lệnh từ một trang khác ở đây. Điều này rất hữu ích cho những câu lệnh mà bạn muốn sử dụng lại nhiều lần vì bạn có thể nhập nó một lần, và sau đó sử dụng lại nó bất cứ nơi nào bạn cần.</inlinetask>
     
-    <nextlevel label="cấp độ tiếp theo">Tải cấp độ tiếp theo. Hữu ích cho các trò chơi đa cấp!</nextlevel>
+    <nextlevel label="màn tiếp theo">Tải màn chơi tiếp theo. Hữu ích cho trò chơi nhiều màn!</nextlevel>
     
     <waterraise label="tăng nước">Tăng mực nước dưới vật này.</waterraise>
     
-    <waterlower label="hạ nước">Hạ thấp mực nước dưới vật này..</waterlower>
+    <waterlower label="hạ nước">Hạ mực nước dưới vật này.</waterlower>
     
     <setwater label="đặt nước">Đặt loại nước ở dưới chân đối tượng này.</setwater>
     
@@ -1661,6 +1680,7 @@
     <holddistance label="giữ khoảng cách"> Thay đổi khoảng cách cho các đối tượng "được giữ" một cách từ từ.</holddistance>
     
     <holddistanceinstant label="khoảng cách giữ (tức thời)"> Thay đổi khoảng cách cho các đối tượng "bị giữ" ngay lập tức.</holddistanceinstant>
+    <maxhitpoints label="máu tối đa">Thay đổi điểm máu tối đa của nhân vật.</maxhitpoints>
     
     <movementspeedmodify label="tốc độ di chuyển"> Đặt hệ số nhân tốc độ chuyển động cho nhân vật này.</movementspeedmodify>
     
@@ -1673,16 +1693,25 @@
     <worldskychange label="bầu trời">Từ từ đặt màu bầu trời trong thế giới.</worldskychange>
     
     <worldskychangeinstant label="bầu trời (tức thời)">Ngay lập tức đặt màu bầu trời trong thế giới.</worldskychangeinstant>
+    <blipdamage label="lực đạn">Đặt sát thương của đạn.</blipdamage>
+    <missiledamage label="lực tên lửa">Đặt sát thương của tên lửa.</missiledamage>
+    <blipreloadtime label="nạp đạn">Đặt thời gian giữa các viên đạn khi bắn.</blipreloadtime>
+    <bliprange label="tầm đạn">Đặt tầm bắn của đạn.</bliprange>
+    <missilereloadtime label="nạp tên lửa">Đặt thời gian giữa các tên lửa khi bắn.</missilereloadtime>
+    <missilerange label="tầm tên lửa">Đặt tầm bắn của tên lửa.</missilerange>
+    <closebyrange label="ở gần">Đặt khoảng cách "ở gần".</closebyrange>
+    <farawayrange label="ở xa">Đặt khoảng cách "ở xa".</farawayrange>
+    <hearingrange label="thính giác">Đặt tầm nghe của vật thể.</hearingrange>
     
-    <shoot label="súng"></shoot>
+    <shoot label="bắn"></shoot>
     
-    <shoot2 label="súng">súng đạn hoặc tên lửa.</shoot2>
+    <shoot2 label="bắn">Bắn đạn hoặc tên lửa.</shoot2>
     
     <beam label="chùm"> Bắn chùm tia laser vào loại đá trên sao Hỏa để xác định các đặc điểm cơ bản của đá.</beam>
     
     <inspect label="kiểm tra "> Khoan vào loại đá trên sao Hỏa, thu hoạch mẫu để nghiên cứu thêm.</inspect>
     
-    <scan label="quét"> Hiển thị loại đá của các loại đá không xác định trong một khu vực xung quanh Xe tự hành.</scan>
+    <scan label="quét"> Cho biết loại của những viên đá bí ẩn trong khu vực quanh Xe tự hành.</scan>
     
     <picture label="hình ảnh"> Chụp ảnh ở góc nhìn thứ nhất.</picture>
     
@@ -1692,9 +1721,9 @@
     
     <zap label="choáng"> Làm choáng bản thân hoặc nhân vật mục tiêu trong vài giây.</zap>
     
-    <pop label="loại trực tiếp"> Làm cho đối tượng hoặc bản thân tôi bị vô hiệu hóa hoàn toàn cho đến khi điểm máu được thiết lập lại bởi người khác.</pop>
+    <pop label="hạ gục"> Làm cho nhân vật hoặc bản thân bị vô hiệu hóa hoàn toàn cho đến khi người khác đặt lại điểm máu.</pop>
     
-    <squash label="squash"> Làm cho đối tượng hoặc bản thân tôi bị nghiền nát.</squash>
+    <squash label="đè bẹp"> Làm cho nhân vật hoặc bản thân bị đè bẹp.</squash>
     
     <boom label="bùng nổ"> Làm cho bản thân hoặc mục tiêu biến mất với một vụ nổ.</boom>
     
@@ -1702,13 +1731,13 @@
     
     <grab label="lấy"> Nhặt mục tiêu nếu nó đủ gần. Bạn chỉ có thể giữ một thứ tại một thời điểm.</grab>
     
-    <drop label="bỏ"> bỏ bất cứ thứ gì bạn đang mang.</drop>
+    <drop label="bỏ"> Bỏ bất cứ thứ gì bạn đang mang.</drop>
     
     <give label="cho"> Đưa bất cứ thứ gì bạn mang theo cho nhân vật mục tiêu. Nếu mục tiêu không thể giữ nó, nó sẽ bỏ xuống.</give>
     
     <reset label="thiết lập lại"> Đặt lại một khía cạnh của trò chơi hoặc một nhân vật.</reset>
     
-    <restart label="restart"> Đặt lại một khía cạnh của trò chơi hoặc một nhân vật.</restart>
+    <restart label="chơi lại"> Đặt lại một khía cạnh của trò chơi hoặc một nhân vật.</restart>
     
     <gameover label="kết thúc"> Kết thúc trò chơi.</gameover>
     
@@ -1745,7 +1774,7 @@
     
     <actions label="hành động"></actions>
     
-    <settings label="cài đăt"></settings>
+    <settings label="cài đặt"></settings>
     
     <combat label="tấn công"></combat>
     
@@ -1794,14 +1823,14 @@
       
       <omni label="mới"></omni>
       
-      <mystery label="mystery"></mystery>
+      <mystery label="bí ẩn"></mystery>
       
       <driving label="lái xe"></driving>
       
       <drama label="kịch"></drama>
     </music>
     
-    <constraints label="có hạn"></constraints>
+    <constraints label="giới hạn"></constraints>
     
     <directions label="phương hướng"></directions>
     <filters>
@@ -1817,7 +1846,7 @@
     
     <projectiles label="đạn"></projectiles>
     
-    <camera label="xem"></camera>
+    <camera label="góc nhìn"></camera>
     
     <reset label="thiết lập lại"></reset>
     
@@ -1833,7 +1862,7 @@
     
     <strength label="sức mạnh"></strength>
     
-    <angle label="góc"></angle>
+    <angle label="góc bắn"></angle>
     
     <tracking label="theo dõi"></tracking>
     
@@ -1843,7 +1872,7 @@
     
     <objects label="vật thể"></objects>
     
-    <tasks label="bài tập"></tasks>
+    <tasks label="trang"></tasks>
     
     <terrains label="loại"></terrains>
     
@@ -1852,9 +1881,10 @@
     <setwater label="loại nước"></setwater>
     
     <creatables label="tạo vật"></creatables>
+    <named label="tên riêng" />
     <keyboard>
       
-      <letters label="kí tự"></letters>
+      <letters label="chữ cái"></letters>
       
       <numbers label="con số"></numbers>
       
@@ -1863,12 +1893,14 @@
       <misc label="linh tinh"></misc>
     </keyboard> 
     
-    <scorebucketmodifiers label="điểm chính"></scorebucketmodifiers>
+    <scorebucketmodifiers label="điểm chung"></scorebucketmodifiers>
     
-    <scorebucketmodifiers.local label="điểm cá nhân"></scorebucketmodifiers.local>
+    <scorebucketmodifiers.local label="điểm riêng"></scorebucketmodifiers.local>
     
-    <scorebucketfilters label="điểm chính"></scorebucketfilters>
+    <scorebucketfilters label="điểm chung"></scorebucketfilters>
     
-    <scorebucketfilters.local label="điểm cá nhân"></scorebucketfilters.local>
+    <scorebucketfilters.local label="điểm riêng"></scorebucketfilters.local>
+    <settingsfilters label="cài đặt" />
+    <settingsmodifiers label="cài đặt" />
   </group>
 </Tiles>

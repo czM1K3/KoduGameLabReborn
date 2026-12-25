@@ -67,7 +67,7 @@
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Keitimas pele</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
@@ -92,8 +92,9 @@
     <keyMouse>
       &lt;leftmouse&gt; Perkelti žemę
       &lt;rightmouse&gt; Sukti kamerą
-      &lt;middlemouse&gt; Didinti vaizdą
+      &lt;middlemouse&gt; Artinti ratuku
       [Tab] Rasti kitą veikėją
+      [F4] Centruoti kamerą
 
     </keyMouse>
     <keyMouseBottom>Perkelti kamerą</keyMouseBottom>
@@ -151,8 +152,9 @@
       &lt;rightmouse&gt; Nustatymai
 
       HelpLevelMid
-      [F3] Laikytis tinklelio
       [Tab] Surasti kitą veikėją
+      [F3] Laikytis tinklelio
+      [F4] Centruoti kamerą
       [Space] Perkelti kamerą
       [Home] Pagrindinis meniu
       [Esc] Žaisti
@@ -174,10 +176,12 @@
       &lt;leftmouse&gt; Perkelti objektą
       &lt;rightmouse&gt; Nustatymai
       [leftarrow][rightarrow] Keisti spalvą
+      [uparrow][downarrow] Lygiuoti ŠPRV
 
       HelpLevelMid
-      [F3] Laikytis tinklelio
       [Tab] Surasti kitą veikėją
+      [F3] Laikytis tinklelio
+      [F4] Centruoti kamerą
       [Space] Perkelti kamerą
       [Home] Pagrindinis meniu
       [Esc] Žaisti
@@ -475,7 +479,7 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Iškelti žemę
-      &lt;middlemouse&gt; Palyginti žemę
+      &lt;middlemouse&gt; Nuglotninti žemę
       &lt;rightmouse&gt; Nuleisti žemę
 
       [leftarrow][rightarrow] Keisti teptuko dydį
@@ -521,7 +525,7 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Išlyginti žemę
-      &lt;middlemouse&gt; Palyginti žemę
+      &lt;middlemouse&gt; Nuglotninti žemę
       &lt;rightmouse&gt; Padaryti plokščią
 
       [leftarrow][rightarrow] Keisti teptuko dydį
@@ -559,7 +563,7 @@
     <touch>
       &lt;brushBigger&gt; Padidinti teptuką
       &lt;brushSmaller&gt; Sumažinti teptuką
-      &lt;drag&gt; Palyginti žemę
+      &lt;drag&gt; Nuglotninti žemę
     </touch>
     <touchBottom>Lygumos: Sukurti mažai kalvotą ar lygią žemę</touchBottom>
   </overlay>
@@ -569,7 +573,7 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Sukurti kalnus
-      &lt;middlemouse&gt; Palyginti žemę
+      &lt;middlemouse&gt; Nuglotninti žemę
       &lt;rightmouse&gt; Sukurti kalvas
 
       [leftarrow][rightarrow] Keisti teptuko dydį
@@ -596,7 +600,7 @@
     <touch>
       &lt;brushBigger&gt; Padidinti teptuką
       &lt;brushSmaller&gt; Sumažinti teptuką
-      &lt;tap&gt; Palyginti žemę
+      &lt;tap&gt; Nuglotninti žemę
     </touch>
     <touchBottom>Kalnai: Sukurti kalnuotą arba kalvotą žemę</touchBottom>
   </overlay>
@@ -1444,11 +1448,11 @@
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
     <b>Atšaukti</b>
-    <leftStick>Pasirinkti antraštę</leftStick>
+    <leftStick>Pasirinkti kortelę</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
-    <a>Pridėti antraštę</a>
+    <a>Pridėti kortelę</a>
     <b>Atšaukti</b>
     <y>Pagalba</y>
     <leftStick>Pasirinkti elementą</leftStick>
@@ -1550,7 +1554,7 @@
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Pasirinkti medžiagą po botu</y>
+    <y>Pasirinkti medžiagą po veikėju</y>
     <x></x>
     <b>Atšaukti</b>
     <a>Patvirtinti</a>
@@ -1585,7 +1589,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Nuleisti</leftTrigger>
     <rightTrigger>Pakelti</rightTrigger>
     <dpadVertical></dpadVertical>
@@ -1601,7 +1605,7 @@
       [leftarrow][rightarrow] Teptuko dydis
 
       [Ctrl]+&lt;leftmouse&gt; Nuleisti
-      [Alt]+&lt;leftmouse&gt; Lygus
+      [Alt]+&lt;leftmouse&gt; Glotninti
       [Space]+&lt;leftmouse&gt; Pakelti
 
       &lt;leftmouse&gt; Perkelti kamerą
@@ -1616,7 +1620,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Praleisti</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Nuleisti žemę</leftTrigger>
     <rightTrigger>Pakelti žemę</rightTrigger>
 
@@ -1633,7 +1637,7 @@
       [leftarrow][rightarrow] Teptuko dydis
 
       [Ctrl]+&lt;leftmouse&gt; Nuleisti
-      [Alt]+&lt;leftmouse&gt; Lygus
+      [Alt]+&lt;leftmouse&gt; Glotninti
       [Space]+&lt;leftmouse&gt; Pakelti
 
       &lt;leftmouse&gt; Perkelti kamerą
@@ -1648,7 +1652,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Nuleisti žemę</leftTrigger>
     <rightTrigger>Pakelti žemę</rightTrigger>
 
@@ -1665,7 +1669,7 @@
       [leftarrow][rightarrow] Teptuko dydis
 
       [Ctrl]+&lt;leftmouse&gt; Nuleisti
-      [Alt]+&lt;leftmouse&gt; Lygus
+      [Alt]+&lt;leftmouse&gt; Glotninti
       [Space]+&lt;leftmouse&gt; Pakelti
 
       &lt;leftmouse&gt; Perkelti kamerą
@@ -1694,7 +1698,7 @@
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Medžiados
+      [Y] Medžiagos
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
@@ -1711,7 +1715,7 @@
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
-    <y>Medžiados</y>
+    <y>Medžiagos</y>
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
     <a>Keisti žemės spalvą</a>
@@ -1728,7 +1732,7 @@
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Medžiados
+      [Y] Medžiagos
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
       [uparrow] Stilius: Kubas
@@ -1747,7 +1751,7 @@
   </overlay>
   <overlay>
     <id>AddToolStart</id>
-    <y>Medžiados</y>
+    <y>Medžiagos</y>
     <x>Teptukai</x>
     <b>Praleisti</b>
     <a>Keisti medžiagą</a>
@@ -1763,7 +1767,7 @@
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Medžiados
+      [Y] Medžiagos
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
@@ -1816,7 +1820,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Kalnuotas</leftTrigger>
     <rightTrigger>Kalvotas</rightTrigger>
     <dpadVertical></dpadVertical>
@@ -1831,11 +1835,8 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Ctrl]+&lt;leftmouse&gt; Kalvotas
-      [Alt]+&lt;leftmouse&gt; Lygus
-      [Space]+&lt;leftmouse&gt; Kalnuotas
-
-      &lt;leftmouse&gt; Perkelti kamerą
+      [Ctrl]+&lt;leftmouse&gt; Kalnuotas      [Alt]+&lt;leftmouse&gt; Glotninti
+      [Space]+&lt;leftmouse&gt; Kalvotas      &lt;leftmouse&gt; Perkelti kamerą
       &lt;rightmouse&gt; Sukti kamerą
       [PgUp][PgDn] Priartinti/atitolinti
 
@@ -1847,7 +1848,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Praleisti</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Kalnuotas</leftTrigger>
     <rightTrigger>Kalvotas</rightTrigger>
     <dpadVertical></dpadVertical>
@@ -1862,11 +1863,8 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Ctrl]+&lt;leftmouse&gt; Kalvotas
-      [Alt]+&lt;leftmouse&gt; Lygus
-      [Space]+&lt;leftmouse&gt; Kalnuotas
-
-      &lt;leftmouse&gt; Perkelti kamerą
+      [Ctrl]+&lt;leftmouse&gt; Kalnuotas      [Alt]+&lt;leftmouse&gt; Glotninti
+      [Space]+&lt;leftmouse&gt; Kalvotas      &lt;leftmouse&gt; Perkelti kamerą
       &lt;rightmouse&gt; Sukti kamerą
       [PgUp][PgDn] Priartinti/atitolinti
 
@@ -1878,7 +1876,7 @@
     <y></y>
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
-    <a>Lygus</a>
+    <a>Glotninti</a>
     <leftTrigger>Kalnuotas</leftTrigger>
     <rightTrigger>Kalvotas</rightTrigger>
     <dpadVertical></dpadVertical>
@@ -1893,11 +1891,8 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Ctrl]+&lt;leftmouse&gt; Kalvotas
-      [Alt]+&lt;leftmouse&gt; Lygus
-      [Space]+&lt;leftmouse&gt; Kalnuotas
-
-      &lt;leftmouse&gt; Perkelti kamerą
+      [Ctrl]+&lt;leftmouse&gt; Kalnuotas      [Alt]+&lt;leftmouse&gt; Glotninti
+      [Space]+&lt;leftmouse&gt; Kalvotas      &lt;leftmouse&gt; Perkelti kamerą
       &lt;rightmouse&gt; Sukti kamerą
       [PgUp][PgDn] Priartinti/atitolinti
 
@@ -1911,8 +1906,8 @@
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
     <a></a>
-    <leftTrigger>Lygus</leftTrigger>
-    <rightTrigger>Plokščias</rightTrigger>
+    <leftTrigger>Glotninti</leftTrigger>
+    <rightTrigger>Lyginti</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Teptuko dydis</dpadHorizontal>
     <leftStick>Perkelti teptuką</leftStick>
@@ -1924,8 +1919,8 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Alt]+&lt;leftmouse&gt; Lygus
-      [Space]+&lt;leftmouse&gt; Plokščias
+      [Alt]+&lt;leftmouse&gt; Glotninti
+      [Space]+&lt;leftmouse&gt; Lyginti
 
       &lt;leftmouse&gt; Perkelti kamerą
       &lt;rightmouse&gt; Sukti kamerą
@@ -1941,7 +1936,7 @@
     <x>Teptukai</x>
     <b>Įrankių meniu</b>
     <a>Pakloti iškart</a>
-    <leftTrigger>Lygus</leftTrigger>
+    <leftTrigger>Glotninti</leftTrigger>
     <rightTrigger>Kloti lėtai</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Teptuko dydis</dpadHorizontal>
@@ -1955,7 +1950,7 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Ctrl]+&lt;leftmouse&gt; Lygus
+      [Ctrl]+&lt;leftmouse&gt; Glotninti
       [Alt]+&lt;leftmouse&gt; Pakloti iškart
       [Space]+&lt;leftmouse&gt; Kloti lėtai
 
@@ -1972,7 +1967,7 @@
     <x>Teptukai</x>
     <b>Baigta</b>
     <a>Pakloti iškart</a>
-    <leftTrigger>Lygus</leftTrigger>
+    <leftTrigger>Glotninti</leftTrigger>
     <rightTrigger>Kloti lėtai</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Teptuko dydis</dpadHorizontal>
@@ -1986,7 +1981,7 @@
       [X] Teptukai
       [leftarrow][rightarrow] Teptuko dydis
 
-      [Ctrl]+&lt;leftmouse&gt; Lygus
+      [Ctrl]+&lt;leftmouse&gt; Glotninti
       [Alt]+&lt;leftmouse&gt; Pakloti iškart
       [Space]+&lt;leftmouse&gt; Kloti lėtai
 
@@ -2022,7 +2017,6 @@
       [Alt]+&lt;leftmouse&gt; Nustatyti vandens tipą
       [Space]+&lt;leftmouse&gt; Pakelti vandenį
 
-      &lt;leftmouse&gt; Perkelti žymeklį
       &lt;leftmouse&gt; Perkelti kamerą
       &lt;rightmouse&gt; Sukti kamerą
       [PgUp][PgDn] Priartinti/atitolinti
@@ -2114,7 +2108,7 @@
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Pakelti visą taką</x>
+    <x>Paimti visą taką</x>
     <b>Baigta</b>
     <a>Padėti</a>
     <dpadVertical>Keisti aukštį</dpadVertical>
@@ -2293,7 +2287,7 @@
     <bottom mid="false">Spausk <![CDATA[<back>]]>, jei nori keisti.</bottom>
 
     <keyMouseBottom>Spausk [Esc], jei nori keisti.</keyMouseBottom>
-    <touchBottom>Perbrauk aukštyn, jei nori keisti.</touchBottom>
+    <touchBottom>Bakstelk čia, jei nori keisti.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2317,10 +2311,10 @@
     <bottom>Žaidimas sustabdytas, spausk <![CDATA[<a>]]>, jei nori tęsti.</bottom>
 
     <keyMouse>
-      [pause] Tęsti
+      [Pause] Tęsti
     </keyMouse>
 
-    <keyMouseBottom>Žaidimas sustabdytas, spausk [pause], jei nori tęsti.</keyMouseBottom>
+    <keyMouseBottom>Žaidimas sustabdytas, spausk [Pause], jei nori tęsti.</keyMouseBottom>
     <touchBottom>Žaidimas sustabdytas, bakstelk čia, jei nori tęsti.</touchBottom>
   </overlay>
 
@@ -2348,7 +2342,7 @@
       [Delete] Iškirpti lapą
       [Insert] Įterpti lapą
       [Esc] Atgal
-      [Ctrl-P] Spausdinti lapą
+      [Ctrl-P] Spausdinti kodą
     </keyMouse>
     
     <touch>
@@ -2608,7 +2602,7 @@
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
-    <a>Atgal</a>
+    <a>Keisti</a>
     <keyMouse>
       [Enter] Keisti pasirinkimą
       [Esc] Atgal
@@ -2626,10 +2620,10 @@
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Peržiūrėki pakeitimų istoriją</a>
+    <a>Peržiūrėti pakeitimų istoriją</a>
     <x>Pašalinti pakeitimų istoriją</x>
     <keyMouse>
-      [A] Peržiūrėki pakeitimų istoriją
+      [A] Peržiūrėti pakeitimų istoriją
       [X] Pašalinti pakeitimų istoriją
       [Esc] Atgal
     </keyMouse>

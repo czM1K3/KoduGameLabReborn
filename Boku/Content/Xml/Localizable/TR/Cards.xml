@@ -1,32 +1,37 @@
 ﻿<Tiles>
   <sensor>
-    <gamepad label="oyunkolu">Oyuncuya karakteri kontrol ettir. Düğme, tetik, ya da çubuk, ve isteğe bağlı olarak da oyuncu belirt.</gamepad>
+    <gamepad label="oyun kolu">Oyuncuya karakteri kontrol ettir. Düğme, tetik, ya da çubuk, ve isteğe bağlı olarak da oyuncu belirt.</gamepad>
     <keyboard label="klavye">Bir oyuncunun bir karakteri kontrol etmesini sağla.  Hangi tuşa basması gerektiğini belirt.</keyboard>
     <mouse label="fare">Fare hareketlerine tepki ver.</mouse>
     <touch label="dokun">Dokunmaya tepki ver.</touch>
-    <eyes label="gör">Bir nesneyi gördüğünde tür ya da rengine göre tepki ver. Tepe ve duvarlar görüşü engelleyebilir.</eyes>
+    <eyes label="gör">Bir nesneyi gördüğünde türüne ya da rengine göre tepki ver. Görüş hattı (LOS) filtresini kullanırsan tepeler ve duvarlar görüşü engelleyebilir.</eyes>
     <ears label="duy">Bir nesneyi duyduğunda tür ya da sesine göre tepki ver. Duvarların arkasından da duyulabilir.</ears>
-    <bumpers label="çarp">Bir nesneye çarptığında türü, rengi gibi özelliklere bağlı olarak tepki ver</bumpers>
-    <timer label="kronometre">Geçen belli bir saniye süresine göre tepki ver. Daha uzun süre eklemek için rakam ekle.</timer>
-    <got label="topladı">Bir nesneyi aldığında türü, rengi gibi özelliklere bağlı olarak tepki ver</got>
+    <bumpers label="çarp">Bir nesneye çarptığında türüne, rengine vb. göre tepki ver.</bumpers>
+    <timer label="kronometre">Geçen saniye sayısına tepki ver. Daha uzun süreler için sayı ekle.</timer>
+    <got label="topladı">Bir nesneyi aldığında türüne, rengine vb. göre tepki ver.</got>
     <scored label="skor yaptı">Skordaki değişikliklere tepki ver.</scored>
     <health label="sağlık">Sağlıktaki değişikliklere tepki ver.</health>
-    <missilehit label="vuruş gerçekleşti">Atışının bir nesneyi vurmasına tepki ver. Skor tutmak için iyidir, fakat başka bir sürü şey de yapabilirsin-örneğin vurduğun pembe yapmak gibi.</missilehit>
-    <held label="toplayan">Başka bir nesne tarafından toplanmaya tepki ver.</held>
+    <missilehit label="atış vurdu">Atışın başka bir nesneyi vurduğunda tepki ver. Skor tutmak için iyidir ama ne istersen yapabilirsin; örneğin robotları vurup pembe yapabilirsin.</missilehit>
+    <held label="tutan">Başka bir nesne tarafından tutulduğunda tepki ver.</held>
     <terrain label="karada">Değişik zemin türlerine tepki ver.</terrain>
     <water label="su üstünde">Değişik su türlerine tepki ver.</water>
-    <beamed label="ışınlandı">Bir Mars kayasına ışın sıkıldığında tepki ver.</beamed>
+    <path label="patikada">Bir yolun ya da çitin üzerindeyken tepki ver.</path>
+    <beamed label="ışınlandı">Bir Mars kayası ışınlandığında tepki ver.</beamed>
     <inspected label="incelendi">Bir Mars kayası incelendiğinde tepki ver.</inspected>
-    <scanned label="tarandı">Bilinmeyen bir kayanın türünü anlamak için tarama yapıldığında tepki ver.</scanned>
-    <endofpath label="patikanın sonu">Bir patikanın sonuna ulaştığında tepki ver</endofpath>
+    <scanned label="tarandı">Bilinmeyen bir kaya, ne olduğu anlaşılsın diye tarandığında tepki ver.</scanned>
+    <endofpath label="patikanın sonu">Bir patikanın sonuna ulaştığında tepki ver.</endofpath>
+    <endofpathnonmover label="patika sonu">Başka bir karakter patikanın sonuna ulaştığında tepki ver.</endofpathnonmover>
     <always label="hep">Bir şeyi hep yap. İsteğe bağlı.</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">Şu adlı karaktere tepki ver:</named>
     <boku label="kodu">Kodu oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</boku>
     <bokubot label="kodu">Kodu oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</bokubot>
-    <anything label="herhangi birşey" />
-    <me label="ben">Sadece bu programla çalışan robotu kontrol et.</me>
+    <anything label="herhangi bir şey" />
+    <dead label="nakavt olan">Nakavt olmuş karakterlere tepki ver.</dead>
+    <squashed label="ezilen">Ezilmiş karakterlere tepki ver.</squashed>
+    <me label="ben">Yalnızca bu programı çalıştıran robotu kontrol et.</me>
     <said label="dedi">Başka bir karakterin söylediğini dinle. Neyi dinlemek istediğini yaz.</said>
     <countnone label="hiçbiri">Tarife uyan bir şey göremediğinde tepki ver. Örneğin, gör-mavi-hiçbiri görünürde mavi bir şey olmadığında tepki verir.</countnone>
     <starfish label="deniz yıldızı">Bir deniz yıldızına tepki ver.</starfish>
@@ -35,28 +40,29 @@
     <seagrasssingle label="yosun">Yosuna tepki ver.</seagrasssingle>
     <lilypad label="zambak yaprakları">Zambak yapraklarına tepki ver.</lilypad>
     <lilypadsingle label="Zambak yaprağı">Bir zambak yaprağına tepki ver.</lilypadsingle>
-    <flyfish label="uçan balık">Uçan balık oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</flyfish>
+    <flyfish label="uçan balık">Uçan balık, oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</flyfish>
     <jet label="jet">Jet oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</jet>
-    <light label="ışık">Işık oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir. Aynı zamanda nesneleri aydınlatır. Ama en fazla dört tane kullanabilirsin.</light>
+    <light label="ışık">Işık, oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir. Aynı zamanda etrafı aydınlatır. Ama en fazla sekiz tane kullanabilirsin.</light>
     <fan label="pervane">Pervaneye tepki ver.</fan>
     <octopus label="ahtapot">Ahtapota tepki ver.</octopus>
     <fastbot label="robosiklet">Robosiklet oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</fastbot>
     <saucer label="ufo">Maalesef daha fazla konuşamayacağım. Ufo hakkında bilgi gizlidir.</saucer>
     <windblimp label="zeplin">Zeplin oyununa ekleyebileceğin ve davranışları programlanabilen uçan bir karakterdir.</windblimp>
-    <balloonbot label="balon">Balon oyununa ekleyebileceğin ve davranışları programlanabilen suda yüzen bir  karakterdir.</balloonbot>
+    <balloonbot label="balon">Balon, oyununa ekleyebileceğin ve davranışları programlanabilen, havada süzülen bir karakterdir.</balloonbot>
     <subbot label="denizaltı">Denizaltı oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</subbot>
-    <terracannon label="savaştopu">Savaştopu oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</terracannon>
+    <terracannon label="savaş topu">Savaş topu, oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</terracannon>
     <puck label="disk">Disk oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</puck>
     <wisp label="ufaklık">Ufaklık oyununa ekleyebileceğin ve davranışları programlanabilen bir karakterdir.</wisp>
     <anybot label="robot">Herhangi bir çeşit robot ara.</anybot>
     <turtle label="tosbağa">Tosbağaya tepki ver.</turtle>
-    <rover label="Gezgin">Gezgine tepki ver.</rover>
+    <rover label="rover">Bir Rover'a tepki ver.</rover>
     <pushpad label="böcek">Böceğe tepki ver.</pushpad>
-    <sputnik label="sputnik">Sputnik'e tepki ver</sputnik>
-    <stick label="durgun">Durguna tepki ver.</stick>
-    <stickboy label="durgun">Durguna tepki ver.</stickboy>
+    <sputnik label="sputnik">Sputnik'e tepki ver.</sputnik>
+    <stick label="sopa">Bir sopaya tepki ver.</stick>
+    <stickboy label="sopa">Bir sopaya tepki ver.</stickboy>
     <drum label="davul">Davula tepki ver.</drum>
     <mine label="mayın">Mayına tepki ver.</mine>
+    <missile label="füze">Bir füzeye tepki ver.</missile>
     <cloud label="bulut">Buluta tepki ver.</cloud>
     <swimfish label="balık">Balığa tepki ver.</swimfish>
     <floatbot label="gemi">Bir gemiye tepki ver.</floatbot>
@@ -69,12 +75,12 @@
     <rock label="kaya">Bir kayaya tepki ver.</rock>
     <rockLowValue label="Volkanik">Bir volkanik kayaya tepki ver.</rockLowValue>
     <rockHighValue label="Tortul">Bir tortul kayaya tepki ver.</rockHighValue>
-    <rockLowValueUnknown label="Bilinmeyen Kaya">Taranıp, ışınlanıp ya da incelenene kadar bilinmeyen olarak görünen bir volkanik kaya.</rockLowValueUnknown>
-    <rockHighValueUnknown label="Bilinmeyen Kaya">Taranıp, ışınlanıp ya da incelenene kadar bilinmeyen olarak görünen bir tortul kaya.</rockHighValueUnknown>
+    <rockLowValueUnknown label="Bilinmeyen Kaya">Taranana, ışınlanana ya da incelenene kadar bilinmeyen görünen volkanik bir kaya.</rockLowValueUnknown>
+    <rockHighValueUnknown label="Bilinmeyen Kaya">Taranana, ışınlanana ya da incelenene kadar bilinmeyen görünen tortul bir kaya.</rockHighValueUnknown>
     <rockUnknown label="Bilinmeyen Kaya">Bilinmeyen bir kayaya tepki ver.</rockUnknown>
     <tree label="ağaç">Bir ağaca tepki ver.</tree>
     <pipe label="boru">Bir boruya tepki ver.</pipe>
-    <pipeStraight label="düz boru">Bir düz boruya tepki  ver.</pipeStraight>
+    <pipeStraight label="düz boru">Bir düz boruya tepki ver.</pipeStraight>
     <pipeCross label="kesişen boru">Bir kesişen boruya tepki ver.</pipeCross>
     <pipeCorner label="dirsek boru">Bir dirsek boruya tepki ver.</pipeCorner>
     <underwater label="sualtı">Sualtı nesnelerine tepki ver.</underwater>
@@ -92,12 +98,12 @@
     <white label="beyaz">Beyaz renkli herhangi bir şeye tepki ver.</white>
     <red label="kırmızı">Kırmızı renkli herhangi bir şeye tepki ver.</red>
     <orange label="turuncu">Turuncu renkli herhangi bir şeye tepki ver.</orange>
-    <yellow label="sarı">Sarı renkli bir herhangi bir şeye tepki ver.</yellow>
+    <yellow label="sarı">Sarı renkli herhangi bir şeye tepki ver.</yellow>
     <green label="yeşil">Yeşil renkli herhangi bir şeye tepki ver.</green>
     <blue label="mavi">Mavi renkli herhangi bir şeye tepki ver.</blue>
     <purple label="mor">Mor renkli herhangi bir şeye tepki ver.</purple>
     <pink label="pembe">Pembe renkli herhangi bir şeye tepki ver.</pink>
-    <brown label="kahverengi">Kahverengi herhangi bir şeye tepki ver.</brown>
+    <brown label="kahverengi">Kahverengi renkli herhangi bir şeye tepki ver.</brown>
     <PathBlack label="siyah patika">Siyah renkli bir patikaya tepki ver.</PathBlack>
     <PathGrey label="gri patika">Gri renkli bir patikaya tepki ver.</PathGrey>
     <PathWhite label="beyaz patika">Beyaz renkli bir patikaya tepki ver.</PathWhite>
@@ -119,11 +125,11 @@
     <bigyucca1 label="ağaç" />
     <expresshappy label="mutlu">Mutlu bir robota tepki ver.</expresshappy>
     <expresssad label="üzgün">Üzgün bir robota tepki ver.</expresssad>
-    <expressangry label="ÖFKELİ">Öfkeli bir robota tepki ver</expressangry>
+    <expressangry label="ÖFKELİ">Öfkeli bir robota tepki ver.</expressangry>
     <expresscrazy label="çıLgıN">Çılgın bir robota tepki ver.</expresscrazy>
-    <expresshearts label="kalpler">Kalpler gösteren bir robota tepki ver.</expresshearts>
-    <expressflowers label="çiçekler">Çiçekler gösteren bir robota tepki göster.</expressflowers>
-    <expressstars label="yıldızlar">Yıldızlar gösteren bir robota tepki ver.</expressstars>
+    <expresshearts label="kalpler">Kalp gösteren bir robota tepki ver.</expresshearts>
+    <expressflowers label="çiçekler">Çiçek gösteren bir robota tepki ver.</expressflowers>
+    <expressstars label="yıldızlar">Yıldız gösteren bir robota tepki ver.</expressstars>
     <expressswear label="küfürbaz">Küfür eden bir robota tepki ver.</expressswear>
     <expressnormal label="normal">Sadece normal davranan bir robota tepki ver.</expressnormal>
     <expressnone label="boş">Sadece normal davranan bir robota tepki ver.</expressnone>
@@ -139,14 +145,14 @@
     <over label="üstünde">Sadece robottan daha yüksek nesnelere tepki ver.</over>
     <under label="altında">Sadece robottan daha alçak nesnelere tepki ver.</under>
 
-    <lineofsight label="GH">Arazi ve duvarlar sensörü engelliyor.</lineofsight>
+    <lineofsight label="görüş hattı">Arazi ve duvarlar sensörü engeller.</lineofsight>
     
-    <countfew label="az">Bir şeyden sadece az görünce tepki ver.</countfew>
-    <countmany label="çok">Bir şeyden sadece çok fazla görünce tepki ver.</countmany>
-    <clustermany label="küme">Bir şeyden çok fazlası bir yerde kümelenmişse tepki ver.</clustermany>
+    <countfew label="az">Bir şeyden yalnızca birkaç tane gördüğünde tepki ver.</countfew>
+    <countmany label="çok">Yalnızca bir şeyden çok sayıda gördüğünde tepki ver.</countmany>
+    <clustermany label="küme">Yalnızca bir şeyden çok sayıda, birbirine yakın toplanmış halde gördüğünde tepki ver.</clustermany>
     <countany label="herhangi" />
-    <leftstick label="L düğmesi">Oyun kolundaki sol düğmesine tepki ver. Harekete geçirmek için iyidir.</leftstick>
-    <rightstick label="R düğmesi">Oyun kolundaki sağ düğmesine tepki ver. Ateş etmek için tavsiye edilir.</rightstick>
+    <leftstick label="sol çubuk">Oyun kolundaki sol çubuğa tepki ver. Hareket ettirmek için iyidir.</leftstick>
+    <rightstick label="sağ çubuk">Oyun kolundaki sağ çubuğa tepki ver. Ateş etmek için iyidir.</rightstick>
     <abutton label="A düğmesi">Oyun kolundaki A düğmesine tepki ver.</abutton>
     <bbutton label="B düğmesi">Oyun kolundaki B düğmesine tepki ver.</bbutton>
     <xbutton label="X düğmesi">Oyun kolundaki X düğmesine tepki ver.</xbutton>
@@ -155,6 +161,8 @@
     <righttrigger label="sağ tetik">Oyun kolundaki sağ tetiğe tepki ver.</righttrigger>
     <lefttrigger_analog label="sol tetik">Oyun kolundaki sol tetiğe tepki ver.</lefttrigger_analog>
     <righttrigger_analog label="sağ tetik">Oyun kolundaki sağ tetiğe tepki ver.</righttrigger_analog>
+    <strongly label="güçlü">Güçlü bir sinyali ya da değeri algıla.</strongly>
+    <weakly label="zayıf">Zayıf bir sinyali ya da değeri algıla.</weakly>
     <mouse>
       <button>
         <left label="sol">Farenin sol düğmesine tepki ver.</left>
@@ -165,8 +173,8 @@
     </mouse>
     <touch>
       <gesture>
-        <touching label="dokun">Aktif dokunmaya tepki ver (dokunmatik ekran).</touching>
-        <tap label="tıklat">Tıklatmaya tepki ver (dokunmatik ekran).</tap>
+        <touching label="dokunuyor">Aktif dokunmaya tepki ver (dokunmatik ekran).</touching>
+        <tap label="dokun">Dokunmaya tepki ver (dokunmatik ekran).</tap>
         <rotate label="döndür">Döndürme hareketine tepki ver (dokunmatik ekran).</rotate>
         <swipe label="hızlı kaydır">Hızlı kaydırma hareketine tepki ver (dokunmatik ekran).</swipe>
         <slide label="kaydır">Kaydırma hareketine tepki ver (dokunmatik ekran).</slide>
@@ -232,37 +240,37 @@
     <PageUpkey label="PageUp">Klavyede PageUp tuşuna tepki ver.</PageUpkey>
     <PageDownkey label="PageDown">Klavyede PageDown tuşuna tepki ver.</PageDownkey>
     <Endkey label="End">Klavyede End tuşuna tepki ver.</Endkey>
-    <Leftkey label="Sol">Klavyede Sol tuşuna tepki ver.</Leftkey>
-    <Upkey label="Yukarı">Klavyede Yukarı tuşuna tepki ver.</Upkey>
-    <Rightkey label="Sağ">Klavyede Sağ tuşuna tepki ver.</Rightkey>
-    <Downkey label="Aşağı">Klavyede Aşağı tuşuna tepki ver.</Downkey>
+    <Leftkey label="Sol">Klavyede sol ok tuşuna tepki ver.</Leftkey>
+    <Upkey label="Yukarı">Klavyede yukarı ok tuşuna tepki ver.</Upkey>
+    <Rightkey label="Sağ">Klavyede sağ ok tuşuna tepki ver.</Rightkey>
+    <Downkey label="Aşağı">Klavyede aşağı ok tuşuna tepki ver.</Downkey>
     <Insertkey label="Insert">Klavyede Insert tuşuna tepki ver.</Insertkey>
     <Deletekey label="Delete">Klavyede Delete tuşuna tepki ver.</Deletekey>
-    <LeftWindowskey label="SolWindows">Klavyede SolWindows tuşuna tepki ver.</LeftWindowskey>
-    <RightWindowskey label="SağWindows">Klavyede SağWindows tuşuna tepki ver.</RightWindowskey>
+    <LeftWindowskey label="Sol Windows">Klavyede sol Windows tuşuna tepki ver.</LeftWindowskey>
+    <RightWindowskey label="Sağ Windows">Klavyede sağ Windows tuşuna tepki ver.</RightWindowskey>
     <Multiplykey label="*">Klavyede * tuşuna tepki ver.</Multiplykey>
     <Addkey label="+">Klavyede + tuşuna tepki ver.</Addkey>
     <Subtractkey label="-">Klavyede - tuşuna tepki ver.</Subtractkey>
-    <Decimalkey label=".">Klavyede Nokta tuşuna tepki ver.</Decimalkey>
+    <Decimalkey label=".">Klavyede ondalık nokta tuşuna tepki ver.</Decimalkey>
     <Dividekey label="/">Klavyede / tuşuna tepki ver.</Dividekey>
-    <LeftShiftkey label="SolShift">Klavyede Sol Shift tuşuna tepki ver.</LeftShiftkey>
-    <RightShiftkey label="SağShift">Klavyede Sağ Shift tuşuna tepki ver.</RightShiftkey>
-    <LeftControlkey label="SolCtrl">Klavyede Sol Ctrl tuşuna tepki ver.</LeftControlkey>
-    <RightControlkey label="SağCtrl">Klavyede Sağ Ctrl tuşuna tepki ver.</RightControlkey>
-    <LeftAltkey label="SolAlt">Klavyede Sol Alt tuşuna tepki ver.</LeftAltkey>
-    <RightAltkey label="SağAlt">Klavyede Sağ Alt tuşuna tepki ver.</RightAltkey>
-    <OemSemicolonkey label=";">Klavyede NoktalıVirgül tuşuna tepki ver.</OemSemicolonkey>
+    <LeftShiftkey label="Sol Shift">Klavyede Sol Shift tuşuna tepki ver.</LeftShiftkey>
+    <RightShiftkey label="Sağ Shift">Klavyede Sağ Shift tuşuna tepki ver.</RightShiftkey>
+    <LeftControlkey label="Sol Ctrl">Klavyede Sol Ctrl tuşuna tepki ver.</LeftControlkey>
+    <RightControlkey label="Sağ Ctrl">Klavyede Sağ Ctrl tuşuna tepki ver.</RightControlkey>
+    <LeftAltkey label="Sol Alt">Klavyede Sol Alt tuşuna tepki ver.</LeftAltkey>
+    <RightAltkey label="Sağ Alt">Klavyede Sağ Alt tuşuna tepki ver.</RightAltkey>
+    <OemSemicolonkey label=";">Klavyede noktalı virgül tuşuna tepki ver.</OemSemicolonkey>
     <OemPluskey label="+">Klavyede + tuşuna tepki ver.</OemPluskey>
-    <OemCommakey label=",">Klavyede Virgül tuşuna tepki ver.</OemCommakey>
+    <OemCommakey label=",">Klavyede virgül tuşuna tepki ver.</OemCommakey>
     <OemMinuskey label="-">Klavyede - tuşuna tepki ver.</OemMinuskey>
-    <OemPeriodkey label=".">Klavyede Nokta tuşuna tepki ver.</OemPeriodkey>
-    <OemQuestionkey label="?">Klavyede Soru İşareti tuşuna tepki ver.</OemQuestionkey>
+    <OemPeriodkey label=".">Klavyede nokta tuşuna tepki ver.</OemPeriodkey>
+    <OemQuestionkey label="?">Klavyede soru işareti tuşuna tepki ver.</OemQuestionkey>
     <OemTildekey label="~">Klavyede Tilde tuşuna tepki ver.</OemTildekey>
-    <OemOpenBracketskey label="[">Klavyede [  tuşuna tepki ver.</OemOpenBracketskey>
+    <OemOpenBracketskey label="[">Klavyede [ tuşuna tepki ver.</OemOpenBracketskey>
     <OemPipekey label="|">Klavyede | tuşuna tepki ver.</OemPipekey>
     <OemCloseBracketskey label="]">Klavyede ] tuşuna tepki ver.</OemCloseBracketskey>
-    <OemQuoteskey label="&quot;">Klavyede Tırnak İşareti tuşuna tepki ver.</OemQuoteskey>
-    <OemBackslashkey label="\">Klavyede bölme işareti tuşuna tepki ver.</OemBackslashkey>
+    <OemQuoteskey label="&quot;">Klavyede tırnak işareti tuşuna tepki ver.</OemQuoteskey>
+    <OemBackslashkey label="\">Klavyede ters eğik çizgi tuşuna tepki ver.</OemBackslashkey>
     <F1key label="F1">Klavyede F1 tuşuna tepki ver.</F1key>
     <F2key label="F2">Klavyede F2 tuşuna tepki ver.</F2key>
     <F3key label="F3">Klavyede F3 tuşuna tepki ver.</F3key>
@@ -278,14 +286,15 @@
     <Shiftkey label="Shift">Klavyede herhangi bir SHIFT tuşuna tepki ver.</Shiftkey>
     <Controlkey label="Ctrl">Klavyede herhangi bir CTRL tuşuna tepki ver.</Controlkey>
     <Altkey label="Alt">Klavyede herhangi bir Alt tuşuna tepki ver.</Altkey>
-    <Windowskey label="Windows">Klavyedeki herhangi bir Windows tuşuna tepki  ver.</Windowskey>
+    <Windowskey label="Windows">Klavyedeki herhangi bir Windows tuşuna tepki ver.</Windowskey>
     <player1 label="oyuncu 1">Oyuncu 1'in oyun koluna tepki ver. Varsayılan durum herhangi bir oyun koluna tepki vermektir.</player1>
     <player2 label="oyuncu 2">Oyuncu 2'nin oyun koluna tepki ver. Varsayılan durum herhangi bir oyun koluna tepki vermektir.</player2>
     <player3 label="oyuncu 3">Oyuncu 3'ün oyun koluna tepki ver. Varsayılan durum herhangi bir oyun koluna tepki vermektir.</player3>
     <player4 label="oyuncu 4">Oyuncu 4'ün oyun koluna tepki ver. Varsayılan durum herhangi bir oyun koluna tepki vermektir.</player4>
     <terrain label="tür">Belli bir tür araziye tepki ver.</terrain>
     <water label="tür">Belli bir tür suya tepki ver.</water>
-    <quartersecond label="saniye">Saniyenin 1/4 ü. Daha uzun süreler için diğerleri ile birleştir.</quartersecond>
+    <eighthsecond label="saniye">Saniyenin 1/8'i. Daha uzun süreler için diğerleriyle birleştir.</eighthsecond>
+    <quartersecond label="saniye">Saniyenin 1/4'ü. Daha uzun süreler için diğerleriyle birleştir.</quartersecond>
     <_01second label="saniye">1 saniye. Daha uzun süre için diğerleri ile birleştir.</_01second>
     <_02seconds label="saniye">2 saniye. Daha uzun süre için diğerleri ile birleştir.</_02seconds>
     <_03seconds label="saniye">3 saniye. Daha uzun süre için diğerleri ile birleştir.</_03seconds>
@@ -294,7 +303,7 @@
     <_10seconds label="saniye">10 saniye. Daha uzun süre için diğerleri ile birleştir.</_10seconds>
     <_20seconds label="saniye">20 saniye. Daha uzun süre için diğerleri ile birleştir.</_20seconds>
     <_30seconds label="saniye">30 saniye. Daha uzun süre için diğerleri ile birleştir.</_30seconds>
-    <_60seconds label="saniye">60 saniye  Daha uzun süre için diğerleri ile birleştir.</_60seconds>
+    <_60seconds label="saniye">60 saniye. Daha uzun süre için diğerleri ile birleştir.</_60seconds>
     <_000point label="puan">0 puan.</_000point>
     <_001point label="puan">1 puan. Daha yüksek puan için diğerleri ile birleştir. </_001point>
     <_002points label="puan">2 puan. Daha yüksek puan için diğerleri ile birleştir.</_002points>
@@ -305,7 +314,8 @@
     <_020points label="puan">20 puan.  Daha yüksek puan için diğerleri ile birleştir.</_020points>
     <_050points label="puan">50 puan. Daha yüksek puan için diğerleri ile birleştir.</_050points>
     <_100points label="puan">100 puan. Daha yüksek puan için diğerleri ile birleştir.</_100points>
-    <random label="rasgele">Rakam karolarını kullanarak rasgele bir sayı oluştur. Örneğin, Rasgele - 5 karoları 0 ile 5 arası rasgele bir sayı oluşturur.</random>
+    <random label="rastgele">Sayı karolarını kullanarak rastgele bir sayı oluştur. Örneğin, Rastgele - 5, 0 ile 5 arasında rastgele bir sayı oluşturur.</random>
+    <percent label="yüzde">Başka bir sayının yüzdesini al. Örneğin %50 Kırmızı, Kırmızı skorun yarısını verir.</percent>
     <scorebucket>
       <color>
         <white label="beyaz">Beyaz skoru test eder. Bu, skorbordda varsayılan olarak gösterilir. (Değiştirmek için dünya ayarlarına git.)</white>
@@ -321,74 +331,81 @@
         <brown label="kahverengi">Kahverengi skoru test eder. Bu, skorbordda varsayılan olarak gösterilir. (Değiştirmek için dünya ayarlarına git.)</brown>
       </color>
       <letter>
-        <a label="skor A">'A' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</a>
-        <b label="skor B">'B' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</b>
-        <c label="skor C">'C' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</c>
-        <d label="skor D">'D' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</d>
-        <e label="skor E">'E' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</e>
-        <f label="skor F">'F' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</f>
-        <g label="skor G">'G' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</g>
-        <h label="skor H">'H' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</h>
-        <i label="skor I">'I' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</i>
-        <j label="skor J">'J' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</j>
-        <k label="skor K">'K' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</k>
-        <l label="skor L">'L' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</l>
-        <m label="skor M">'M' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</m>
-        <n label="skor N">'N' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</n>
-        <o label="skor O">'O' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</o>
-        <p label="skor P">'P' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</p>
-        <q label="skor Q">'Q' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</q>
-        <r label="skor R">'R' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</r>
-        <s label="skor S">'S' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</s>
-        <t label="skor T">'T' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</t>
-        <u label="skor U">'U' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</u>
-        <v label="skor V">'V' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</v>
-        <w label="skor W">'W' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</w>
-        <x label="skor X">'X' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</x>
-        <y label="skor Y">'Y' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</y>
-        <z label="skor Z">'Z' skorunu test eder. Bu, skorbordda hiçbir durumda gösterilmez.</z>
+        <a label="skor A">'A' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</a>
+        <b label="skor B">'B' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</b>
+        <c label="skor C">'C' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</c>
+        <d label="skor D">'D' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</d>
+        <e label="skor E">'E' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</e>
+        <f label="skor F">'F' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</f>
+        <g label="skor G">'G' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</g>
+        <h label="skor H">'H' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</h>
+        <i label="skor I">'I' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</i>
+        <j label="skor J">'J' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</j>
+        <k label="skor K">'K' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</k>
+        <l label="skor L">'L' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</l>
+        <m label="skor M">'M' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</m>
+        <n label="skor N">'N' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</n>
+        <o label="skor O">'O' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</o>
+        <p label="skor P">'P' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</p>
+        <q label="skor Q">'Q' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</q>
+        <r label="skor R">'R' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</r>
+        <s label="skor S">'S' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</s>
+        <t label="skor T">'T' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</t>
+        <u label="skor U">'U' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</u>
+        <v label="skor V">'V' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</v>
+        <w label="skor W">'W' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</w>
+        <x label="skor X">'X' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</x>
+        <y label="skor Y">'Y' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</y>
+        <z label="skor Z">'Z' skoru. Dünyadaki tüm karakterler bu skoru paylaşır.</z>
       </letter>
       <local>
-        <a label="skor a">The 'a' score, which is private to this character.</a>
-        <b label="skor b">The 'b' score, which is private to this character.</b>
-        <c label="skor c">The 'c' score, which is private to this character.</c>
-        <d label="skor d">The 'd' score, which is private to this character.</d>
-        <e label="skor e">The 'e' score, which is private to this character.</e>
-        <f label="skor f">The 'f' score, which is private to this character.</f>
-        <g label="skor g">The 'g' score, which is private to this character.</g>
-        <h label="skor h">The 'h' score, which is private to this character.</h>
-        <i label="skor i">The 'i' score, which is private to this character.</i>
-        <j label="skor j">The 'j' score, which is private to this character.</j>
-        <k label="skor k">The 'k' score, which is private to this character.</k>
-        <l label="skor l">The 'l' score, which is private to this character.</l>
-        <m label="skor m">The 'm' score, which is private to this character.</m>
-        <n label="skor n">The 'n' score, which is private to this character.</n>
-        <o label="skor o">The 'o' score, which is private to this character.</o>
-        <p label="skor p">The 'p' score, which is private to this character.</p>
-        <q label="skor q">The 'q' score, which is private to this character.</q>
-        <r label="skor r">The 'r' score, which is private to this character.</r>
-        <s label="skor s">The 's' score, which is private to this character.</s>
-        <t label="skor t">The 't' score, which is private to this character.</t>
-        <u label="skor u">The 'u' score, which is private to this character.</u>
-        <v label="skor v">The 'v' score, which is private to this character.</v>
-        <w label="skor w">The 'w' score, which is private to this character.</w>
-        <x label="skor x">The 'x' score, which is private to this character.</x>
-        <y label="skor y">The 'y' score, which is private to this character.</y>
-        <z label="skor z">The 'z' score, which is private to this character.</z>
+        <a label="skor a">Yalnızca bu karaktere ait 'a' skoru.</a>
+        <b label="skor b">Yalnızca bu karaktere ait 'b' skoru.</b>
+        <c label="skor c">Yalnızca bu karaktere ait 'c' skoru.</c>
+        <d label="skor d">Yalnızca bu karaktere ait 'd' skoru.</d>
+        <e label="skor e">Yalnızca bu karaktere ait 'e' skoru.</e>
+        <f label="skor f">Yalnızca bu karaktere ait 'f' skoru.</f>
+        <g label="skor g">Yalnızca bu karaktere ait 'g' skoru.</g>
+        <h label="skor h">Yalnızca bu karaktere ait 'h' skoru.</h>
+        <i label="skor i">Yalnızca bu karaktere ait 'i' skoru.</i>
+        <j label="skor j">Yalnızca bu karaktere ait 'j' skoru.</j>
+        <k label="skor k">Yalnızca bu karaktere ait 'k' skoru.</k>
+        <l label="skor l">Yalnızca bu karaktere ait 'l' skoru.</l>
+        <m label="skor m">Yalnızca bu karaktere ait 'm' skoru.</m>
+        <n label="skor n">Yalnızca bu karaktere ait 'n' skoru.</n>
+        <o label="skor o">Yalnızca bu karaktere ait 'o' skoru.</o>
+        <p label="skor p">Yalnızca bu karaktere ait 'p' skoru.</p>
+        <q label="skor q">Yalnızca bu karaktere ait 'q' skoru.</q>
+        <r label="skor r">Yalnızca bu karaktere ait 'r' skoru.</r>
+        <s label="skor s">Yalnızca bu karaktere ait 's' skoru.</s>
+        <t label="skor t">Yalnızca bu karaktere ait 't' skoru.</t>
+        <u label="skor u">Yalnızca bu karaktere ait 'u' skoru.</u>
+        <v label="skor v">Yalnızca bu karaktere ait 'v' skoru.</v>
+        <w label="skor w">Yalnızca bu karaktere ait 'w' skoru.</w>
+        <x label="skor x">Yalnızca bu karaktere ait 'x' skoru.</x>
+        <y label="skor y">Yalnızca bu karaktere ait 'y' skoru.</y>
+        <z label="skor z">Yalnızca bu karaktere ait 'z' skoru.</z>
       </local>
     </scorebucket>
     <scoretrigger label="tetik" />
     <timertrigger label="tetik" />
-    <scoreis label="_" />
+    <scoreis label="ise" />
     <scoreequals label="eşit">Skor belirli bir sayıya eşit olduğunda tepki ver.</scoreequals>
     <scorenotequals label="eşit değil">Skor belirli bir sayıya eşit olmayınca tepki ver.</scorenotequals>
     <scoreabove label="üstünde">Skor belirli bir sayının üstüne çıkınca tepki ver.</scoreabove>
     <scorebelow label="altında">Skor belirli bir sayının altına inince tepki ver.</scorebelow>
     <scoregteq label="&gt;=">Skor belirli bir sayıya eşit olduğunda ya da o sayının üstüne çıkınca tepki ver.</scoregteq>
     <scorelteq label="&lt;=">Skor belirli bir sayıya eşit ya da o sayının altına inince tepki ver.</scorelteq>
-    <healthis label="_" />
+    <health label="sağlık">Karakterin sağlık puanı sayısı.</health>
+    <healthis label="ise" />
     <healthabove label="üstünde">Sağlık belirli bir sayının üstüne çıkınca tepki ver.</healthabove>
-    <healthbelow label="altında">Sağlık değeri belirli bir sayının altına inince tepki ver.</healthbelow>
+    <healthbelow label="altında">Sağlık belirli bir sayının altına inince tepki ver.</healthbelow>
+    <maxhealth label="en fazla sağlık">Karakterin sahip olabileceği en fazla sağlık puanı.</maxhealth>
+    <settings>
+      <maxhealth label="en fazla sağlık">Karakterin sahip olabileceği en fazla sağlık puanı.</maxhealth>
+      <blipdamage label="fişek hasarı">Fişeklerin verdiği hasar.</blipdamage>
+      <missiledamage label="füze hasarı">Füzelerin verdiği hasar.</missiledamage>
+    </settings>
     <direction>
       <up label="yukarı">Oyun çubuğunun yukarı doğru itilmesine tepki ver.</up>
       <right label="sağ">Oyun çubuğunun sağa doğru itilmesine tepki ver.</right>
@@ -397,16 +414,16 @@
       <clockwise label="sağ">Saat yönünde döndürme hareketine tepki ver.</clockwise>
       <counterclockwise label="sol">Saatin tersi yönünde döndürme hareketine tepki ver.</counterclockwise>
     </direction>
-    <not label="değil">Koşullar eşleşmediğinde tepki ver.</not>
+    <not label="değil">EĞER koşulu sağlanmadığında tepki ver.</not>
   </filter>
   <selector>
     <closest label="en yakın" />
     <objectrelative label="göreceli" />
-    <towardclosest label="-e doğru">Tepki verdiğin nesneye doğru hareket et.</towardclosest>
+    <towardclosest label="ona doğru">Tepki verdiğin nesneye doğru hareket et.</towardclosest>
     <awayfromall label="uzaklaş">Tepki verdiğin nesneden uzaklaş.</awayfromall>
     <avoidall label="uzak dur">Tepki verdiğin nesneden belirli bir mesafede kalarak uzak dur.</avoidall>
-    <wander label="gezin">Belirli bir yön seçerek ortalıkta gezin. Programında son satır olarak çok işe yarar, böylece karakterin başka bir şeyi takip etmiyorken hareketliliğini devam ettirir.</wander>
-    <cruise label="düz">Yüzün ne tarafa dönükse oraya doğru hareketlen.</cruise>
+    <wander label="gezin">Rastgele bir yön seçip ortalıkta gezin. Programın son satırında çok işe yarar; böylece karakterin bir şeyin peşinde değilken de hareket eder.</wander>
+    <cruise label="düz">Şu an yüzün nereye dönükse o yöne ilerle.</cruise>
     <circle label="daire" />
     <spin label="dön">Olduğun yerde dön.</spin>
     <forward label="ileri" />
@@ -427,19 +444,19 @@
     </player>
     <reset>
       <world label="dünya">Skorbord haricinde oyunu sıfırlar.</world>
-      <score label="skor">Skorbordu sıfırlar, ya da senin söylediğin bir rengin skorunu sıfırlar.</score>
+      <score label="skor">Skor tablosunu ya da bir renk belirtirsen yalnızca o skoru sıfırlar.</score>
       <expression label="ifade">Bir karakterin ifadesini sıfırlar.</expression>
       <glow label="parıltı">Bir karakterin parıltısını sıfırlar.</glow>
       <health label="sağlık">Bir karakterin sağlığını sıfırlar.</health>
     </reset>
     <projectile>
-      <blip label="fişek">Fişekler seri ateşlenen füzelerden daha hafif mermilerdir.</blip>
+      <blip label="fişek">Fişekler hızlı hızlı ateşlenen mermilerdir; füzelerden daha hafiftir.</blip>
       <missile label="füze">Füzeler büyüktür ve pek hızlı değildirler, ancak hedeflerini takip edecek kadar akıllıdırlar!</missile>
     </projectile>
-    <slowly label="yavaşça">Yavaşça hareket et. Daha da yavaş hareket etmek için bir kaç tane kullan. </slowly>
-    <quickly label="çabuk">Çabuk hareket et. Daha da çabuk hareket etmek için bir kaç tane kullan.</quickly>
+    <slowly label="yavaşça">Daha yavaş hareket et. Daha da yavaşlamak için birkaç kez kullan. </slowly>
+    <quickly label="hızlı">Daha hızlı hareket et. Daha da hızlanmak için birkaç kez kullan.</quickly>
     <speednormally label="olağan">Olağan bir şekilde hareket et. İsteğe bağlı.</speednormally>
-    <weakly label="normal">Bunu her zamankinden daha zayıf bir şekilde yap.</weakly>
+    <weakly label="zayıf">Bunu her zamankinden daha zayıf bir şekilde yap.</weakly>
     <strongly label="güçlü">Bunu her zamankinden daha güçlüce yap.</strongly>
     <strengthnormally label="normal">Bunu normal güçte yap. İsteğe bağlı.</strengthnormally>
     <angle>
@@ -448,8 +465,8 @@
     </angle>
     <turnleft label="sol" />
     <turnright label="sağ" />
-    <turntoward label="-e doğru" />
-    <turnforward label="ileri">Hareketin bakılan yön tarafından tespit edilmemesini belirtir.</turnforward>
+    <turntoward label="ona doğru" />
+    <turnforward label="ileri">Hareketin, bakılan yönü belirlememesini sağlar.</turnforward>
     <pitchup label="yukarı" />
     <pitchdown label="aşağı" />
     <forward label="ileri">Karakterin yüzünün dönük olduğu yön.</forward>
@@ -465,31 +482,45 @@
     </distance>
     <objecticeberg label="aysberg">Aysberg yarat.</objecticeberg>
     <objectrock label="kaya">Bir kaya yarat.</objectrock>
-    <objectrockLowValue label="kaya">Volkanik bir taş yarat.</objectrockLowValue>
-    <objectrockHighValue label="kaya">Tortul bir taş yarat.</objectrockHighValue>
+    <objectrockLowValue label="kaya">Volkanik bir kaya yarat.</objectrockLowValue>
+    <objectrockHighValue label="kaya">Tortul bir kaya yarat.</objectrockHighValue>
     <objectfruit label="elma">Bir elma yarat.</objectfruit>
     <objectinkjet label="kara bulut">Bir kara bulut yarat.</objectinkjet>
     <objectstar label="yıldız">Bir yıldız yarat.</objectstar>
     <objectcoin label="bozuk para">Bir bozuk para yarat.</objectcoin>
     <objectheart label="kalp">Bir kalp yarat.</objectheart>
+    <percent label="yüzde">Başka bir sayının yüzdesini al. Örneğin %50 Kırmızı, Kırmızı skorun yarısını verir.</percent>
+    <health label="sağlık">Karakterin sağlık puanı sayısı.</health>
+    <maxhealth label="en fazla sağlık">Karakterin sahip olabileceği en fazla sağlık puanı.</maxhealth>
+    <payloadsquash label="ez">Hedefi ez.</payloadsquash>
+    <settings>
+      <maxhealth label="en fazla sağlık">Karakterin sahip olabileceği en fazla sağlık puanı.</maxhealth>
+      <blipdamage label="fişek hasarı">Fişeklerin verdiği hasar.</blipdamage>
+      <missiledamage label="füze hasarı">Füzelerin verdiği hasar.</missiledamage>
+    </settings>
+    <on label="açık">Durumu 'açık' yap.</on>
+    <off label="kapalı">Durumu 'kapalı' yap.</off>
+    <frequencyunits>
+      <khz label="kHz">Değer, kilohertz cinsinden bir frekanstır.</khz>
+    </frequencyunits>
   </modifier>
   <modifer>
     <objectsoccerball label="top">Bir futbol topu yarat.</objectsoccerball>
-    <objectbullet label="cephane">Ammo yarat.</objectbullet>
+    <objectbullet label="cephane">Cephane yarat.</objectbullet>
   </modifer>
   <modifier>
-    <taska label="sayfa 1">Sayfa 1'e geç ya da satır içi yap.</taska>
-    <taskb label="sayfa 2">Sayfa 2'ye geç ya da satır içi yap.</taskb>
-    <taskc label="sayfa 3">Sayfa 3'e geç ya da satır içi yap.</taskc>
-    <taskd label="sayfa 4">Sayfa 4'e geç ya da satır içi yap.</taskd>
-    <taske label="sayfa 5">Sayfa 5'e geç ya da satır içi yap.</taske>
-    <taskf label="sayfa 6">Sayfa 6'ya geç ya da satır içi yap.</taskf>
-    <taskg label="sayfa 7">Sayfa 7'ye geç ya da satır içi yap.</taskg>
-    <taskh label="sayfa 8">Sayfa 8'e geç ya da satır içi yap.</taskh>
-    <taski label="sayfa 9">Sayfa 9'a geç ya da satır içi yap.</taski>
-    <taskj label="sayfa 10">Sayfa 10'a geç ya da satır içi yap.</taskj>
-    <taskk label="sayfa 11">Sayfa 11'e geç ya da satır içi yap.</taskk>
-    <taskl label="sayfa 12">Sayfa 12'ye geç ya da satır içi yap.</taskl>
+    <taska label="sayfa 1">Sayfa 1'e geç ya da onu buraya dahil et.</taska>
+    <taskb label="sayfa 2">Sayfa 2'ye geç ya da onu buraya dahil et.</taskb>
+    <taskc label="sayfa 3">Sayfa 3'e geç ya da onu buraya dahil et.</taskc>
+    <taskd label="sayfa 4">Sayfa 4'e geç ya da onu buraya dahil et.</taskd>
+    <taske label="sayfa 5">Sayfa 5'e geç ya da onu buraya dahil et.</taske>
+    <taskf label="sayfa 6">Sayfa 6'ya geç ya da onu buraya dahil et.</taskf>
+    <taskg label="sayfa 7">Sayfa 7'ye geç ya da onu buraya dahil et.</taskg>
+    <taskh label="sayfa 8">Sayfa 8'e geç ya da onu buraya dahil et.</taskh>
+    <taski label="sayfa 9">Sayfa 9'a geç ya da onu buraya dahil et.</taski>
+    <taskj label="sayfa 10">Sayfa 10'a geç ya da onu buraya dahil et.</taskj>
+    <taskk label="sayfa 11">Sayfa 11'e geç ya da onu buraya dahil et.</taskk>
+    <taskl label="sayfa 12">Sayfa 12'ye geç ya da onu buraya dahil et.</taskl>
     <expresshappy label="mutlu">Mutlu davran.</expresshappy>
     <expresssad label="üzgün">Üzgün davran.</expresssad>
     <expressangry label="ÖFKELİ">Öfkeli davran.</expressangry>
@@ -498,7 +529,7 @@
     <expressflowers label="çiçekler">Çiçekler göster.</expressflowers>
     <expressstars label="yıldızlar">Yıldızlar göster.</expressstars>
     <expressswear label="küfürler">Çizgi film küfürleri göster.</expressswear>
-    <expressnone label="hiçbiri">Normal davran ve hiç bir şey gösterme.</expressnone>
+    <expressnone label="hiçbiri">Normal davran ve hiçbir şey gösterme.</expressnone>
     <_000point label="puan">0 puan. Bir renk de belirtebilirsin.</_000point>
     <_001point label="puan">1 puan. İstediğin değeri elde etmek için rakamları toplayabilirsin. Bir renk de belirleyebilirsin.</_001point>
     <_002points label="puan">2 puan. İstediğin değeri elde etmek için rakamları toplayabilirsin. Bir renk de belirleyebilirsin.</_002points>
@@ -509,13 +540,13 @@
     <_020points label="puan">20 puan. İstediğin değeri elde etmek için rakamları toplayabilirsin. Bir renk de belirleyebilirsin.</_020points>
     <_050points label="puan">50 puan. İstediğin değeri elde etmek için rakamları toplayabilirsin. Bir renk de belirleyebilirsin.</_050points>
     <_100points label="puan">100 puan. İstediğin değeri elde etmek için rakamları toplayabilirsin. Bir renk de belirleyebilirsin.</_100points>
-    <random label="rasgele">Sayı karolarını kullanarak rasgele bir rakam oluştur. Örneğin, Rasgele - 5 karoları, 0 ile 5 arasında bir sayı oluşturur.</random>
+    <random label="rastgele">Sayı karolarını kullanarak rastgele bir sayı oluştur. Örneğin, Rastgele - 5, 0 ile 5 arasında rastgele bir sayı oluşturur.</random>
     <teama label="takım A" />
     <teamb label="takım B" />
     <payloadzap label="sersemlet">Hedefi birkaç saniye için sersemletir.</payloadzap>
-    <payloadpop label="nakavt">Başka birisi sağlığını ilk haline döndürene kadar hedefi baygın tut.</payloadpop>
+    <payloadpop label="nakavt">Başka biri sağlığını sıfırlayana kadar hedefi baygın bırak.</payloadpop>
     <payloadboom label="bom">Hedefi bir patlamayla birlikte yok et.</payloadboom>
-    <payloadvanish label="yokol">Hedefin sessizce yok olmasını sağla.</payloadvanish>
+    <payloadvanish label="yok et">Hedefin sessizce yok olmasını sağla.</payloadvanish>
     <black label="siyah" />
     <grey label="gri" />
     <white label="beyaz" />
@@ -528,7 +559,7 @@
     <pink label="pembe" />
     <brown label="kahverengi" />
     <glowoff label="kapat">Herhangi bir parıldamayı kaldır.</glowoff>
-    <colorrandom label="rasgele">Rasgele bir renk seç.</colorrandom>
+    <colorrandom label="rastgele">Rastgele bir renk seç.</colorrandom>
     <path>
       <black label="siyah" />
       <grey label="gri" />
@@ -557,60 +588,60 @@
         <brown label="kahverengi">Kahverengi skoru değiştirir. Bu, skorbordda varsayılan olarak gösterilir. (Değiştirmek için dünya ayarlarına git.)</brown>
       </color>
       <letter>
-        <a label="skor A">'A' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</a>
-        <b label="skor B">'B' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</b>
-        <c label="skor C">'C' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</c>
-        <d label="skor D">'D' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</d>
-        <e label="skor E">'E' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</e>
-        <f label="skor F">'F' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</f>
-        <g label="skor G">'G' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</g>
-        <h label="skor H">'H' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</h>
-        <i label="skor I">'I' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</i>
-        <j label="skor J">'J' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</j>
-        <k label="skor K">'K' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</k>
-        <l label="skor L">'L' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</l>
-        <m label="skor M">'M' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</m>
-        <n label="skor N">'N' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</n>
-        <o label="skor O">'O' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</o>
-        <p label="skor P">'P' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</p>
-        <q label="skor Q">'Q' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</q>
-        <r label="skor R">'R' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</r>
-        <s label="skor S">'S' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</s>
-        <t label="skor T">'T' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</t>
-        <u label="skor U">'U' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</u>
-        <v label="skor V">'V' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</v>
-        <w label="skor W">'W' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</w>
-        <x label="skor X">'X' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</x>
-        <y label="skor Y">'Y' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</y>
-        <z label="skor Z">'Z' skorunda değişiklik yapar. Bu, skorbordda hiçbir durumda gösterilmez.</z>
+        <a label="skor A">Dünyadaki tüm karakterlerin paylaştığı 'A' skorunu değiştirir.</a>
+        <b label="skor B">Dünyadaki tüm karakterlerin paylaştığı 'B' skorunu değiştirir.</b>
+        <c label="skor C">Dünyadaki tüm karakterlerin paylaştığı 'C' skorunu değiştirir.</c>
+        <d label="skor D">Dünyadaki tüm karakterlerin paylaştığı 'D' skorunu değiştirir.</d>
+        <e label="skor E">Dünyadaki tüm karakterlerin paylaştığı 'E' skorunu değiştirir.</e>
+        <f label="skor F">Dünyadaki tüm karakterlerin paylaştığı 'F' skorunu değiştirir.</f>
+        <g label="skor G">Dünyadaki tüm karakterlerin paylaştığı 'G' skorunu değiştirir.</g>
+        <h label="skor H">Dünyadaki tüm karakterlerin paylaştığı 'H' skorunu değiştirir.</h>
+        <i label="skor I">Dünyadaki tüm karakterlerin paylaştığı 'I' skorunu değiştirir.</i>
+        <j label="skor J">Dünyadaki tüm karakterlerin paylaştığı 'J' skorunu değiştirir.</j>
+        <k label="skor K">Dünyadaki tüm karakterlerin paylaştığı 'K' skorunu değiştirir.</k>
+        <l label="skor L">Dünyadaki tüm karakterlerin paylaştığı 'L' skorunu değiştirir.</l>
+        <m label="skor M">Dünyadaki tüm karakterlerin paylaştığı 'M' skorunu değiştirir.</m>
+        <n label="skor N">Dünyadaki tüm karakterlerin paylaştığı 'N' skorunu değiştirir.</n>
+        <o label="skor O">Dünyadaki tüm karakterlerin paylaştığı 'O' skorunu değiştirir.</o>
+        <p label="skor P">Dünyadaki tüm karakterlerin paylaştığı 'P' skorunu değiştirir.</p>
+        <q label="skor Q">Dünyadaki tüm karakterlerin paylaştığı 'Q' skorunu değiştirir.</q>
+        <r label="skor R">Dünyadaki tüm karakterlerin paylaştığı 'R' skorunu değiştirir.</r>
+        <s label="skor S">Dünyadaki tüm karakterlerin paylaştığı 'S' skorunu değiştirir.</s>
+        <t label="skor T">Dünyadaki tüm karakterlerin paylaştığı 'T' skorunu değiştirir.</t>
+        <u label="skor U">Dünyadaki tüm karakterlerin paylaştığı 'U' skorunu değiştirir.</u>
+        <v label="skor V">Dünyadaki tüm karakterlerin paylaştığı 'V' skorunu değiştirir.</v>
+        <w label="skor W">Dünyadaki tüm karakterlerin paylaştığı 'W' skorunu değiştirir.</w>
+        <x label="skor X">Dünyadaki tüm karakterlerin paylaştığı 'X' skorunu değiştirir.</x>
+        <y label="skor Y">Dünyadaki tüm karakterlerin paylaştığı 'Y' skorunu değiştirir.</y>
+        <z label="skor Z">Dünyadaki tüm karakterlerin paylaştığı 'Z' skorunu değiştirir.</z>
       </letter>
       <local>
-        <a label="skor a">The 'a' score, which is private to this character.</a>
-        <b label="skor b">The 'b' score, which is private to this character.</b>
-        <c label="skor c">The 'c' score, which is private to this character.</c>
-        <d label="skor d">The 'd' score, which is private to this character.</d>
-        <e label="skor e">The 'e' score, which is private to this character.</e>
-        <f label="skor f">The 'f' score, which is private to this character.</f>
-        <g label="skor g">The 'g' score, which is private to this character.</g>
-        <h label="skor h">The 'h' score, which is private to this character.</h>
-        <i label="skor i">The 'i' score, which is private to this character.</i>
-        <j label="skor j">The 'j' score, which is private to this character.</j>
-        <k label="skor k">The 'k' score, which is private to this character.</k>
-        <l label="skor l">The 'l' score, which is private to this character.</l>
-        <m label="skor m">The 'm' score, which is private to this character.</m>
-        <n label="skor n">The 'n' score, which is private to this character.</n>
-        <o label="skor o">The 'o' score, which is private to this character.</o>
-        <p label="skor p">The 'p' score, which is private to this character.</p>
-        <q label="skor q">The 'q' score, which is private to this character.</q>
-        <r label="skor r">The 'r' score, which is private to this character.</r>
-        <s label="skor s">The 's' score, which is private to this character.</s>
-        <t label="skor t">The 't' score, which is private to this character.</t>
-        <u label="skor u">The 'u' score, which is private to this character.</u>
-        <v label="skor v">The 'v' score, which is private to this character.</v>
-        <w label="skor w">The 'w' score, which is private to this character.</w>
-        <x label="skor x">The 'x' score, which is private to this character.</x>
-        <y label="skor y">The 'y' score, which is private to this character.</y>
-        <z label="skor z">The 'z' score, which is private to this character.</z>
+        <a label="skor a">Yalnızca bu karaktere ait 'a' skoru.</a>
+        <b label="skor b">Yalnızca bu karaktere ait 'b' skoru.</b>
+        <c label="skor c">Yalnızca bu karaktere ait 'c' skoru.</c>
+        <d label="skor d">Yalnızca bu karaktere ait 'd' skoru.</d>
+        <e label="skor e">Yalnızca bu karaktere ait 'e' skoru.</e>
+        <f label="skor f">Yalnızca bu karaktere ait 'f' skoru.</f>
+        <g label="skor g">Yalnızca bu karaktere ait 'g' skoru.</g>
+        <h label="skor h">Yalnızca bu karaktere ait 'h' skoru.</h>
+        <i label="skor i">Yalnızca bu karaktere ait 'i' skoru.</i>
+        <j label="skor j">Yalnızca bu karaktere ait 'j' skoru.</j>
+        <k label="skor k">Yalnızca bu karaktere ait 'k' skoru.</k>
+        <l label="skor l">Yalnızca bu karaktere ait 'l' skoru.</l>
+        <m label="skor m">Yalnızca bu karaktere ait 'm' skoru.</m>
+        <n label="skor n">Yalnızca bu karaktere ait 'n' skoru.</n>
+        <o label="skor o">Yalnızca bu karaktere ait 'o' skoru.</o>
+        <p label="skor p">Yalnızca bu karaktere ait 'p' skoru.</p>
+        <q label="skor q">Yalnızca bu karaktere ait 'q' skoru.</q>
+        <r label="skor r">Yalnızca bu karaktere ait 'r' skoru.</r>
+        <s label="skor s">Yalnızca bu karaktere ait 's' skoru.</s>
+        <t label="skor t">Yalnızca bu karaktere ait 't' skoru.</t>
+        <u label="skor u">Yalnızca bu karaktere ait 'u' skoru.</u>
+        <v label="skor v">Yalnızca bu karaktere ait 'v' skoru.</v>
+        <w label="skor w">Yalnızca bu karaktere ait 'w' skoru.</w>
+        <x label="skor x">Yalnızca bu karaktere ait 'x' skoru.</x>
+        <y label="skor y">Yalnızca bu karaktere ait 'y' skoru.</y>
+        <z label="skor z">Yalnızca bu karaktere ait 'z' skoru.</z>
       </local>
     </scorebucket>
     <me label="ben">Eylemi program çalıştıran robota uygula.</me>
@@ -656,28 +687,28 @@
         <gong03 label="Re gong">Bir gong notası.</gong03>
         <gong04 label="Re diyez gong">Bir gong notası.</gong04>
         <gong05 label="Mi gong">Bir gong notası.</gong05>
-        <gong06 label="Fa gong">Bir gong sesi.</gong06>
-        <gong07 label="Fa diyez gong">Bir gong sesi.</gong07>
+        <gong06 label="Fa gong">Bir gong notası.</gong06>
+        <gong07 label="Fa diyez gong">Bir gong notası.</gong07>
         <gong08 label="Sol gong">Bir gong notası.</gong08>
         <gong09 label="Sol diyez gong">Bir gong notası.</gong09>
         <gong10 label="La gong">Bir gong notası.</gong10>
         <gong11 label="La diyez gong">Bir gong notası.</gong11>
         <gong12 label="Si gong">Bir gong notası.</gong12>
         <saw>
-          <any label="testere">Herhangi bir testere dalgalanma sesi.</any>
+          <any label="testere">Herhangi bir testere dişi dalgası sesi.</any>
         </saw>
-        <saw01 label="Do testere">Bir testere dalgalanma notası.</saw01>
-        <saw02 label="Do diyez testere">Bir testere dalgalanma notası.</saw02>
-        <saw03 label="Re testere">Bir testere dalgalanma notası.</saw03>
-        <saw04 label="Re diyez testere">Bir testere dalgalanma notası.</saw04>
-        <saw05 label="Mi testere">Bir testere dalgalanma notası.</saw05>
-        <saw06 label="Fa testere">Bir testere dalgalanma notası.</saw06>
-        <saw07 label="Fa diyez testere">Bir testere dalgalanma notası.</saw07>
-        <saw08 label="Sol testere">Bir testere dalgalanma notası.</saw08>
-        <saw09 label="Sol diyez testere">Bir testere dalgalanma notası.</saw09>
-        <saw10 label="La testere">Bir testere dalgalanma notası.</saw10>
-        <saw11 label="La diyez testere">Bir testere dalgalanma notası.</saw11>
-        <saw12 label="Si testere">Bir testere dalgalanma notası.</saw12>
+        <saw01 label="Do testere">Bir testere dişi dalgası notası.</saw01>
+        <saw02 label="Do diyez testere">Bir testere dişi dalgası notası.</saw02>
+        <saw03 label="Re testere">Bir testere dişi dalgası notası.</saw03>
+        <saw04 label="Re diyez testere">Bir testere dişi dalgası notası.</saw04>
+        <saw05 label="Mi testere">Bir testere dişi dalgası notası.</saw05>
+        <saw06 label="Fa testere">Bir testere dişi dalgası notası.</saw06>
+        <saw07 label="Fa diyez testere">Bir testere dişi dalgası notası.</saw07>
+        <saw08 label="Sol testere">Bir testere dişi dalgası notası.</saw08>
+        <saw09 label="Sol diyez testere">Bir testere dişi dalgası notası.</saw09>
+        <saw10 label="La testere">Bir testere dişi dalgası notası.</saw10>
+        <saw11 label="La diyez testere">Bir testere dişi dalgası notası.</saw11>
+        <saw12 label="Si testere">Bir testere dişi dalgası notası.</saw12>
         <sine>
           <any label="sinüs">Herhangi bir sinüs dalgası sesi.</any>
         </sine>
@@ -712,13 +743,13 @@
           <any label="davullar">Herhangi bir davul sesi.</any>
         </drums>
         <bassdrum label="bas">Bas davul.</bassdrum>
-        <hhclosed label="hh kapalı">Hi-hat simbal kapalı.</hhclosed>
-        <hhopen label="hh açık">Hi-hat simbal açık.</hhopen>
-        <shaker label="Shaker">Shaker.</shaker>
-        <snare label="snare">Snare davul.</snare>
-        <tomlow label="alçak alto">Alçak alto.</tomlow>
-        <tommed label="orta alto">Orta alto.</tommed>
-        <tomhi label="yüksek alto">Yüksek alto.</tomhi>
+        <hhclosed label="zil kapalı">Kapalı hi-hat zili.</hhclosed>
+        <hhopen label="zil açık">Açık hi-hat zili.</hhopen>
+        <shaker label="marakas">Marakas.</shaker>
+        <snare label="trampet">Trampet.</snare>
+        <tomlow label="pes tom">Pes sesli tom davulu.</tomlow>
+        <tommed label="orta tom">Orta sesli tom davulu.</tommed>
+        <tomhi label="tiz tom">Tiz sesli tom davulu.</tomhi>
       </musical>
       <arcade>
         <any label="oyun">Herhangi bir oyun sesi.</any>
@@ -727,7 +758,7 @@
         <coinsound label="bozuk para">Bozuk para sesi.</coinsound>
         <gethealth label="sağlık+">Sağlık kazanma sesi.</gethealth>
         <losehealth label="sağlık-">Sağlık kaybetme sesi.</losehealth>
-        <shoot label="ateşEt">Ateş etme sesi.</shoot>
+        <shoot label="ateş et">Ateş etme sesi.</shoot>
         <timer label="kronometre">Kronometre sesi.</timer>
         <win label="kazan">Kazanma sesi.</win>
         <lose label="kaybet">Kaybetme sesi.</lose>
@@ -738,20 +769,20 @@
         <any label="çeşitli">Çeşitli seslerden bir tanesi.</any>
         <countdown_beep label="geri sayım">Bir bipli geri sayım sesi.</countdown_beep>
         <countdown_alarm label="alarm geri sayım">Acil bir bip sesli geri sayım sesi.</countdown_alarm>
-        <epic_stinger_a label="epik stinger">Bir epik stinger sesi.</epic_stinger_a>
-        <epic_stinger_b label="epik stinger">Bir epik stinger sesi.</epic_stinger_b>
+        <epic_stinger_a label="epik efekt A">Destansı bir vurgu sesi.</epic_stinger_a>
+        <epic_stinger_b label="epik efekt B">Destansı bir vurgu sesi.</epic_stinger_b>
         <firepoof label="ateş puf">Ateş yakma sesi.</firepoof>
         <forcefieldup label="kalkan +">Güç kalkanı açma sesi.</forcefieldup>
         <forcefielddown label="kalkan -">Güç kalkanını kapatma sesi.</forcefielddown>
         <hide label="gizlen">Gizlenme sesi.</hide>
         <lockontarget label="kilitlen">Hedefe kilitlenme sesi.</lockontarget>
-        <losetarget label="kaybet">Hedefi kaybetme sesi.</losetarget>
+        <losetarget label="kilit kaybı">Hedefi kaybetme sesi.</losetarget>
         <positivecondition label="iyi">İyi bir şey olma sesi.</positivecondition>
         <negativecondition label="kötü">Kötü bir şey olma sesi.</negativecondition>
         <points label="puan">Puan kazanma sesi.</points>
         <pop label="pop">Pop sesi.</pop>
         <popout label="fırla">Yuvadan fırlama sesi.</popout>
-        <powerup label="başla">Çalışmaya başlama sesi.</powerup>
+        <powerup label="güçlenme">Güçlendirici alma sesi.</powerup>
         <servo label="servo">Servo motor sesi.</servo>
         <watersplash label="şapırtı">Su şapırtısı sesi.</watersplash>
         <waterdrop label="damla">Su damlası sesi.</waterdrop>
@@ -763,10 +794,10 @@
         <air_raid_siren label="hava saldırısı sireni">Hava saldırısı siren sesi.</air_raid_siren>
         <bomb_fall label="bomba düşüşü">Bir bomba düşüş sesi.</bomb_fall>
         <stun_fire label="sersemletme atışı">Taret sersemletme atış sesi.</stun_fire>
-        <zapper_fire label="elektronik ateş">Elektronik taret atış sesi.</zapper_fire>
-        <missile_fire label="füze atışı">Füze taret ateş sesi.</missile_fire>
-        <shrinker_fire label="küçültme atışı">Küçültme atış sesi.</shrinker_fire>
-        <clam_coin_spit label="bozuk para yumurtlama">Bir istridyenin bozuk para yumurtalamasının soylu sesi.</clam_coin_spit>
+        <zapper_fire label="elektronik ateş">Taret elektrikli atış sesi.</zapper_fire>
+        <missile_fire label="füze atışı">Taret füze atışı sesi.</missile_fire>
+        <shrinker_fire label="küçültme atışı">Taret küçültme atışı sesi.</shrinker_fire>
+        <clam_coin_spit label="para tükürme">Bir istiridyenin bozuk para tükürürken çıkardığı muhteşem ses.</clam_coin_spit>
         <enemy_converted label="düşman dönüştürme">Bir düşman taraf değiştirdiğinde oluşan ses.</enemy_converted>
         <enemy_escape label="düşman firarda">Bir düşman firar ettiğinde çıkan ses.</enemy_escape>
         <place_tower label="kule yerleştir">Bir kule yerine yerleştirildiğinde çıkan ses.</place_tower>
@@ -797,7 +828,7 @@
     <mysteryc label="gizem C">Gizemli bir müzik.</mysteryc>
     <music>
       <driving>
-        <any label="Hareketli müziği.">Bu gruptan herhangi bir müzik.</any>
+        <any label="hareketli">Bu gruptan herhangi bir müzik.</any>
       </driving>
     </music>
     <drivinga label="hızlı A">Hareketli müzik.</drivinga>
@@ -815,7 +846,7 @@
       <ambocean label="okyanus">Okyanus sesleri.</ambocean>
       <ambforest label="orman">Orman sesleri.</ambforest>
       <ambcity label="şehir">Şehir sesleri.</ambcity>
-      <ambmeadow label="çayır">çayır sesleri.</ambmeadow>
+      <ambmeadow label="çayır">Çayır sesleri.</ambmeadow>
       <ambmars label="mars">Mars sesleri.</ambmars>
       <arena>
         <any label="arena">Arena seslerinden herhangi biri.</any>
@@ -832,74 +863,87 @@
     <trackinghoming label="seyir">Füze yeri izleyip duvarlar ve tepelerin üstünden uçmaya çalışır.</trackinghoming>
     <constraint>
       <leftright label="sol/sağ">Sadece sola ve sağa hareket et.</leftright>
-      <fwdback label="ileri/geri">Sadece ileri ver geri hareket et.</fwdback>
+      <fwdback label="ileri/geri">Sadece ileri ve geri hareket et.</fwdback>
       <updown label="yukarı/aşağı" />
       <northsouth label="K/G">Sadece kuzey ve güneye hareket et.</northsouth>
       <eastwest label="D/B">Sadece doğu ve batıya hareket et.</eastwest>
-      <immobile label="don">Çarpsalar bile harekete izin verme.</immobile>
+      <immobile label="don">Çarpılsa bile hareket etmeye izin verme.</immobile>
     </constraint>
-    <once label="birkez">YAP kısmından sonraki kod EĞER kısmında yazılı olan durum gerçekleştikten sonra bir kez çalışacaktır.</once>
+    <once label="bir kez">YAP'tan sonraki komut, EĞER koşulu her gerçekleştiğinde yalnızca bir kez çalışır.</once>
     <watertype label="su çeşidi">Su çeşidini belirle.</watertype>
   </modifier>
   <actuator>
     <nothing label="hiçbir şey" />
     <movement label="hareket et">Dünyada gezin. Farklı seçenekleri keşfet. Farklı karakterler farklı hareket özelliklerine sahiptir.</movement>
     <turn label="dön">Yüzünün dönük olduğu yönü değiştir.</turn>
-    <eat label="ye">Büyük ihtimalle yakınında bulunan hedeflenen nesneyi ye.</eat>
-    <say label="söyle">Balon ya da dialog içinde yazılı bir mesaj göster. Satırlara ayırmak için &lt;cr&gt; kullan.</say>
+    <eat label="ye">Hedef nesneyi ye. Nesnenin yakında olması gerekir.</eat>
+    <say label="söyle">Balonda ya da pencerede yazılı bir mesaj göster. Satırlara ayırmak için &lt;cr&gt; kullan.</say>
     <open label="aç">Farklı karakterler için farklı çalışır. Dene!</open>
     <close label="kapat">Farklı karakterler için farklı çalışır. Dene!</close>
     <kick label="tekme at">Yeterince yakınsa hedefe tekme at. Farklı güç seviyeleri kullanılabilir.</kick>
-    <make label="yarat">Başka bir nesne yarat. Temel nesneleri yada "Yaratılabilir" olarak işaretlenmiş her şey yaratılabilir.</make>
-    <launch label="fırlat">Yeterince yakınsa hedefe tekme at. Farklı güç seviyeleri kullanılabilir.</launch>
+    <make label="yarat">Başka bir nesne yarat. Temel nesneler ya da "Yaratılabilir" olarak işaretlenen her şey yaratılabilir.</make>
+    <launch label="fırlat">Bir nesneyi havaya fırlat. Temel nesneler ya da "Yaratılabilir" olarak işaretlenen her şey fırlatılabilir. Gücü değiştirilebilir.</launch>
     <push label="it">Yeterince yakındaysa hedefi belli bir istikamete doğru it. Farklı güç seviyeleri kullanılabilir.</push>
     <pull label="çek">Yeterince yakındaysa hedefi belli bir istikamete doğru çek. Farklı güç seviyeleri kullanılabilir.</pull>
     <camouflage label="kamuflaj">Hedefi kamufle ederek görülmesini zorlaştır.</camouflage>
     <uncamouflage label="kamuflajı kaldır">Kamuflajı kaldırarak hedefi görünür kıl.</uncamouflage>
-    <express label="ifade et">Bir duygu ya da özel bir etki ifade et. Bazı ifadeler karakterin yüzüne değiştirirken bazıları da karakterin tepesinde görünür.</express>
+    <express label="ifade et">Bir duygu ifade et ya da özel bir efekt göster. Bazı ifadeler karakterin yüzünü değiştirir, bazıları ise karakterin tepesinde görünür.</express>
     <color label="renk">Kendi rengini ya da hedef nesnenin rengini değiştir.</color>
-    <glow label="parla">Radyoaktif bir parlama yay. Renk değişikliğine sebep olabilir.</glow>
+    <glow label="parla">Radyoaktif bir parıltı yay. Rengi değiştirilebilir.</glow>
     <sound label="çal">Bir sürü seçenek arasından seçerek bir ses yap.</sound>
     <stopsound label="sus">Ses çalmayı bırak.</stopsound>
     <jump label="zıpla">Farklı karakterler farklı yüksekliklere zıplayabilirler.</jump>
     <watersurface label="yüzey">Yüzey eylemi su altı karakterlerinin suyun yüzeyine yükselmesini sağlar.</watersurface>
-    <waterdive label="dal">Dal eylemi su altı karakterlerinin duyun dibine dalmasını sağlar.</waterdive>
+    <waterdive label="dal">Dal eylemi, su altı karakterlerinin suyun dibine dalmasını sağlar.</waterdive>
     <airrise label="yukarı çık">Yukarı Çık eylemi uçan karakterlerin gökyüzüne yükselmesini sağlar.</airrise>
-    <airdrop label="aşağı in">Aşağı in eylemi uçan karakterlerin yere doğru uçmasını sağlar.</airdrop>
-    <switchtask label="değiştir">Başka bir sayfaya geç. Sadece şimdiki sayfanın kuralları geçerlidir. Sayfalar eylem değiştirmek için çok faydalıdır.</switchtask>
-    <inlinetask label="hizada">Program çalıştığında burası bir başka sayfadaki bütün programlamayı buraya dahil edecektir. Bu bir kaç sayfada bulundurmak istediğiniz bir kod olduğunda işinize yarar. Bir kere yazarsınız sonrada nereye koymak isterseniz orada hizalarsınız.</inlinetask>
-    <nextlevel label="sonraki seviye">Sonraki seviyeyi yükle. Çok seviyeli oyunlar içindir!</nextlevel>
+    <airdrop label="aşağı in">Aşağı İn eylemi uçan karakterlerin yere doğru uçmasını sağlar.</airdrop>
+    <switchtask label="geç">Başka bir sayfaya geç. Yalnızca geçerli sayfadaki kurallar uygulanır. Sayfalar davranış değiştirmek için çok kullanışlıdır.</switchtask>
+    <inlinetask label="dahil et">Oyun çalışırken başka bir sayfadaki tüm programı buraya dahil eder. Birkaç sayfada kullanmak istediğin kodu bir kez yazıp gereken her yerde dahil edebilirsin.</inlinetask>
+    <nextlevel label="sonraki seviye">Sonraki seviyeyi yükle. Çok seviyeli oyunlar için kullanışlıdır!</nextlevel>
     <waterraise label="su yükselt">Bu nesnenin altındaki suyu yükselt.</waterraise>
     <waterlower label="suyu alçalt">Bu nesnenin altındaki su seviyesini alçalt.</waterlower>
     <setwater label="su ayarı">Bu nesnenin altındaki su türünü ayarlar.</setwater>
     <rescale label="ölçek">Nesnenin boyut ölçeğini yavaşça değiştirir.</rescale>
-    <rescaleinstant label="ölçek(hemen)">Nesnenin boyut ölçeğini hemen değiştirir.</rescaleinstant>
+    <rescaleinstant label="ölçek (hemen)">Nesnenin boyut ölçeğini hemen değiştirir.</rescaleinstant>
+    <holddistance label="tutma mesafesi">"Tutulan" nesnelerin mesafesini yavaşça değiştirir.</holddistance>
+    <holddistanceinstant label="tutma mesafesi (hemen)">"Tutulan" nesnelerin mesafesini hemen değiştirir.</holddistanceinstant>
+    <maxhitpoints label="en fazla sağlık">Karakterin en fazla sağlık puanını değiştirir.</maxhitpoints>
     <movementspeedmodify label="hareket hızı">Bu karakter için ileri hareket hız çarpanını ayarlar.</movementspeedmodify>
     <turningspeedmodify label="dönme hızı">Bu karakter için dönme hızı çarpanını ayarlar.</turningspeedmodify>
     <worldlightingchange label="ışıklandırma">Dünya ışıklandırmasını yavaşça ayarlar.</worldlightingchange>
-    <worldlightingchangeinstant label="ışıklandırma(hemen)">Dünya ışıklandırmasını anında ayarlar.</worldlightingchangeinstant>
+    <worldlightingchangeinstant label="ışıklandırma (hemen)">Dünya ışıklandırmasını anında ayarlar.</worldlightingchangeinstant>
     <worldskychange label="gökyüzü">Gökyüzünü yavaşça ayarlar.</worldskychange>
     <worldskychangeinstant label="gökyüzü (hemen)">Gökyüzünü anında ayarlar.</worldskychangeinstant>
+    <blipdamage label="fişek hasarı">Fişeklerin verdiği hasarı ayarla.</blipdamage>
+    <missiledamage label="füze hasarı">Füzelerin verdiği hasarı ayarla.</missiledamage>
+    <blipreloadtime label="fişek yükleme süresi">Ateş ederken iki fişek arasındaki süreyi ayarla.</blipreloadtime>
+    <bliprange label="fişek menzili">Fişeklerin menzilini ayarla.</bliprange>
+    <missilereloadtime label="füze yükleme süresi">Ateş ederken iki füze arasındaki süreyi ayarla.</missilereloadtime>
+    <missilerange label="füze menzili">Füzelerin menzilini ayarla.</missilerange>
+    <closebyrange label="yakın mesafesi">"Yakın" mesafesini ayarla.</closebyrange>
+    <farawayrange label="uzak mesafesi">"Uzak" mesafesini ayarla.</farawayrange>
+    <hearingrange label="işitme">Nesnenin işitme menzilini ayarla.</hearingrange>
     <shoot label="ateş et" />
     <shoot2 label="ateş et">Fişek veya füze ateşle.</shoot2>
-    <beam label="ışın">Bir Mars taş tipinin temel özelliklerini belirlemek için ışın sıkar.</beam>
-    <inspect label="incele">Bir Mars taş tipine delik açıp, daha fazla inceleme için numuneler alır.</inspect>
-    <scan label="tara">Rover çevresindeki bilinmeyen taşların türünü açığa çıkarır.</scan>
-    <picture label="resim">Birincil kişi görüntüsünden bir fotoğraf çeker.</picture>
+    <beam label="ışın">Bir Mars kayasının temel özelliklerini belirlemek için lazer ışını gönderir.</beam>
+    <inspect label="incele">Bir Mars kayasını delip daha sonra incelemek için örnek alır.</inspect>
+    <scan label="tara">Rover'ın çevresindeki bilinmeyen kayaların türünü ortaya çıkarır.</scan>
+    <picture label="resim">Birinci kişi görünümünden fotoğraf çeker.</picture>
     <damage label="hasar">Benden ya da hedef karakterden sağlık puanı düş.</damage>
-    <heal label="iyileş">Bana ya da hedef karaktere sağlık puanı ekle.
-        İyileşme eylemi karakter ya da hedef nesnenin hasardan sonra iyileşmesini sağlar. Varsayılan hedef nesnenin iyileşmesidir; karakter "ben" niteleyicisi eklenerek iyileştirilebilir. Niteliyiciler aynı zamanda iyileşme puanlarının tür ve miktarını belirlemek için de kullanılabilir.</heal>
+    <heal label="iyileştir">Bana ya da hedef karaktere sağlık puanı ekle.
+        İyileştir eylemi, karakterin ya da hedef nesnenin hasardan sonra toparlanmasını sağlar. Normalde hedef nesne iyileşir; "ben" niteleyicisi eklenirse karakterin kendisi iyileşir. Niteleyiciler, iyileşme puanlarının türünü ve miktarını belirlemek için de kullanılabilir.</heal>
     <zap label="sersemlet">Kendimi ya da hedef karakteri birkaç saniyeliğine sersemlet.</zap>
-    <pop label="nakavt">Başka birisi sağlığını ilk haline döndürene kadar bir robotu ya da beni  devre dışı bırak.</pop>
+    <pop label="nakavt">Başka biri sağlığını sıfırlayana kadar bir robotu ya da beni tamamen devre dışı bırak.</pop>
+    <squash label="ez">Bir robotun ya da benim ezilmeme yol açar.</squash>
     <boom label="bom">Beni ya da hedefi bir patlamayla yok et.</boom>
-    <vanish label="yokol">Ben ya da hedefin sessizce yok olmasını sağla.</vanish>
+    <vanish label="yok ol">Beni ya da hedefi sessizce yok et.</vanish>
     <grab label="kap">Yeterince yakındaysa hedefi topla. Tek seferde en fazla tek nesne tutabilirsin.</grab>
     <drop label="bırak">Taşıdığın şeyi bırak.</drop>
     <give label="ver">Taşıdığın şeyi hedef karaktere ver. Eğer hedef o şeyi tutamazsa düşecektir.</give>
     <reset label="sıfırla">Oyunun ya da bir karakterin bir özelliğini sıfırla.</reset>
     <restart label="yeniden başlat">Oyunun ya da bir karakterin bir özelliğini sıfırla.</restart>
     <gameover label="bitir">Oyunu bitir.</gameover>
-    <victory label="kazan">Oyunu  bitir ve bir kazanma mesajı göster. Eğer bir renk belirtirsen göstereceğiz.</victory>
+    <victory label="kazan">Oyunu bitir ve kazanma mesajı göster. Bir renk belirtirsen o renk gösterilir.</victory>
     <score label="skor">Bir skora puan ekle.</score>
     <unscore label="çıkar">Bir skordan puanlar çıkar.</unscore>
     <scoreset label="skoru ayarla">Skoru belli bir değere ayarla.</scoreset>
@@ -920,7 +964,7 @@
     <actions label="eylemler" />
     <settings label="ayarlar" />
     <combat label="savaş" />
-    <rover label="avare" />
+    <rover label="rover" />
     <holding label="tuttuğum" />
     <sounds label="sesler" />
     <event label="olay">
@@ -965,7 +1009,7 @@
     <time label="zaman" />
     <speed label="hız" />
     <strength label="kuvvet" />
-    <angle label="çatı katı" />
+    <angle label="açı" />
     <tracking label="izleme" />
     <bots label="robotlar I" />
     <bots2 label="robotlar II" />
@@ -975,6 +1019,7 @@
     <waters label="türler" />
     <setwater label="su türü" />
     <creatables label="yaratılabilenler" />
+    <named label="adlandırılmış" />
     <keyboard>
       <letters label="harfler" />
       <numbers label="rakamlar" />
@@ -982,10 +1027,12 @@
       <misc label="çeşitli" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="dünya skorları" />
+    <scorebucketmodifiers.local label="özel skorlar" />
+    <scorebucketfilters label="dünya skorları" />
+    <scorebucketfilters.local label="özel skorlar" />
+    <settingsfilters label="ayarlar" />
+    <settingsmodifiers label="ayarlar" />
 
   </group>
 </Tiles>

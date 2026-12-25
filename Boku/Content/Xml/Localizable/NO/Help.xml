@@ -1,9 +1,9 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
     <ExamplePage>
-      <description>Når jeg ser ett eple så gå mot det.</description>
+      <description>Når jeg ser et eple, gå mot det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -17,7 +17,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når jeg kommer borti ett eple, så spis det.</description>
+      <description>Når jeg støter borti et eple, spis det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -30,7 +30,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Unngå lilla epler.</description>
+      <description>Når jeg ser et lilla eple, unngå det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Beveg meg mot Kodu når jeg hører en</description>
+      <description>Når jeg hører en Kodu, gå mot den.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -59,7 +59,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Spis ett eple når jeg har ett.</description>
+      <description>Når jeg har et eple, spis det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -72,7 +72,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Spis røde epler når jeg kommer borti dem</description>
+      <description>Når jeg støter borti et rødt eple, spis det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vinn spillet når jeg når 100 poeng.</description>
+      <description>Når jeg får 100 poeng, vinn spillet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -99,7 +99,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Avslutt spillet når jeg har 0 helsepoeng.</description>
+      <description>Når jeg har 0 helsepoeng, avslutt spillet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Farg meg selv rød når jeg blir siktet på</description>
+      <description>Når et luftskip holder meg, farg meg selv rød.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Når spiller en trykker på A knappen, skytes en rosa pil rett opp.</description>
+      <description>Når spiller 1 trykker på A-knappen, skyt et rosa missil rett opp.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når jeg går over ett bestemt terreng så helbred meg selv med 10 poeng.</description>
+      <description>Når jeg er på et bestemt terreng, gi meg selv 10 helsepoeng.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Avslutt spillet når jeg ikke ser flere Koduer.</description>
+      <description>Når jeg ikke ser noen Koduer, avslutt spillet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Prøv å unngå alt jeg ser.</description>
+      <description>Når jeg ser noe, unngå det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når karakterer, som kan hoppe, ser en bestempt type vann, så hopp.</description>
+      <description>Når jeg er på en bestemt type vann, hopp én gang. Bare noen karakterer kan hoppe.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Unngå siten PushPad's.</description>
+      <description>Når jeg ser en sint krabberobot, unngå den.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når det er ett eple i nærheten, så beveg deg mot det.</description>
+      <description>Når et eple er i nærheten, gå mot det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når jeg ser miner, beveger jeg meg vekk.</description>
+      <description>Når jeg ser mange miner, gå vekk!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kast en stein en eller annen gang mellom 0 og 5 sekunder.</description>
+      <description>En gang mellom 0 og 5 sekunder, skyt ut en stein.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kast en mynt en eller annen gang mellom 0 og 5 sekunder.</description>
+      <description>En gang mellom 5 og 10 sekunder, skyt ut en mynt.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vinn spillet dersom poengusmmen er over 20 poeng.</description>
+      <description>Hvis jeg har mer enn 20 poeng, vinn spillet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Si noe når det er en Kodu i nærheten.</description>
+      <description>Når jeg ser en Kodu i nærheten, si noe.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -303,7 +303,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Jeg blir trist når ikke ser noen.</description>
+      <description>Når jeg ikke ser noe, vær trist.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -317,7 +317,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Jeg blir glad når jeg ser en Kodu.</description>
+      <description>Når jeg ser en Kodu, vær glad.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Fly raskt i ring rundt en sky når jeg ser en.</description>
+      <description>Når jeg ser en sky, gå raskt i ring rundt den.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -347,7 +347,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Jeg gløder rødt når jeg ikke ser noen Kodu.</description>
+      <description>Når jeg ikke ser en Kodu, glød rødt.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lag en ny stein hvert 10 sekund.</description>
+      <description>Lag en stein hvert 10. sekund.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Spill en lyd hele tiden.</description>
+      <description>Spill alltid en lyd.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Hold deg i nærheten hele tiden.  Fungerer kun for noen karakterer.</description>
+      <description>Vær alltid lukket. Virker bare for noen karakterer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vær alltid åpen.  Fungerer kun for noen karakterer..</description>
+      <description>Vær alltid åpen. Virker bare for noen karakterer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Slutt å spille lyd når jeg ser en sint Kodu.</description>
+      <description>Når jeg ser en sint Kodu, slutt å spille lyder.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når jeg fanger en stjerne så bytt til side 2.</description>
+      <description>Når jeg tar en stjerne, bytt til side 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når mitt missilskudd treffer noen, så blir de lammet/bedøvet.</description>
+      <description>Når skuddet mitt treffer en robot, lam den.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når mitt missilskudd treffer en Wisp, så slås den ut.</description>
+      <description>Når skuddet mitt treffer en Wisp, slå den ut.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når mitt skudd treffer en mine så eksploderer den.</description>
+      <description>Når skuddet mitt treffer en mine, få den til å eksplodere.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når mitt skudd treffer en mine så blir den borte.</description>
+      <description>Når skuddet mitt treffer en Sputnik, få den til å forsvinne.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -497,7 +497,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Plukk opp elper jeg kommer borti.</description>
+      <description>Når jeg støter borti et eple, ta det.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -510,7 +510,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Slipp alt jeg bærer når jeg går over ett bestemt terrent.</description>
+      <description>Når jeg er på en bestemt type terreng, slipp det jeg bærer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -523,7 +523,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Gi bort alt jeg bærer når jeg kommer borti noen.</description>
+      <description>Når jeg støter borti noe, gi det jeg bærer til den.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -536,7 +536,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Nullstill spillet når jeg har 0 helsepoeng.</description>
+      <description>Når helsen min er 0, nullstill spillet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Trekk fra ett poeng når mine skudd treffer ett skip.</description>
+      <description>Når skuddet mitt treffer et skip, trekk fra ett poeng.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>La kamera følge meg når A knappen presses.</description>
+      <description>Når A-knappen trykkes, la kameraet følge meg.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kameratet ignorer meg når B knappen trykkes</description>
+      <description>Når B-knappen trykkes, la kameraet slutte å følge meg.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -589,7 +589,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Nå inn i sysnsfeltet til den nærmeste personen når x knappen trykkes.</description>
+      <description>Når X-knappen trykkes, bytt til førsteperson.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når venstre spak beveges, så fly opp og ned.</description>
+      <description>Når venstre spak beveges, fly opp eller ned.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når venstre spak beveges, beveger jeg meg til høyre eller venstre.</description>
+      <description>Når venstre spak beveges, sving til høyre.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når mine missiler treffer en gul Kodu, så skades den med 5 helsepoeng.</description>
+      <description>Når missilet mitt treffer en gul Kodu, skad den med 5 helsepoeng.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når høyde spak beveges, så beveg meg langs sør/nord aksen.</description>
+      <description>Når høyre spak beveges, gå langs en linje fra nord til sør.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Når høyde spak beveges, så beveg meg langs øst/vest aksen.</description>
+      <description>Når høyre spak beveges, gå langs en linje fra øst til vest.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Beveg deg nordover når y knappen trykkes.</description>
+      <description>Når Y-knappen trykkes, gå nordover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the B button is pressed, move East.</description>
+      <description>Når B-knappen trykkes, gå østover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the A button is pressed, move South.</description>
+      <description>Når A-knappen trykkes, gå sørover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the X button is pressed, move West.</description>
+      <description>Når X-knappen trykkes, gå vestover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the Left Trigger is pressed, move forward slowly.</description>
+      <description>Når venstre avtrekker trykkes, gå sakte fremover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the Right Trigger is pressed, move forward quickly.</description>
+      <description>Når høyre avtrekker trykkes, gå fort fremover.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When I hear the Arena sound, launch a heart strongly through the air.</description>
+      <description>Når jeg hører arenalyden, skyt et hjerte kraftig opp i lufta.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When my missile hits a green Kodu, add 5 points to the red score.</description>
+      <description>Når missilet mitt treffer en grønn Kodu, legg 5 poeng til den røde poengsummen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Shoot a missile once.</description>
+      <description>Skyt et missil én gang.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quickly wander around the world.</description>
+      <description>Vandre raskt rundt i verdenen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When I bump into a Rock, score 1 point for the blue team.</description>
+      <description>Når jeg støter borti en stein, gi 1 poeng til det blå laget.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the Left Stick moves, move my character.</description>
+      <description>Når venstre spak beveges, flytt karakteren min.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -846,7 +846,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wander around the world.</description>
+      <description>Vandre rundt i verdenen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,20 +870,20 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu is a little slow and has trouble getting up steep slopes.
+            Kodu er litt treg og sliter med bratte bakker.
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Kodu that finds and eats apples.
+                Lag en Kodu som finner og spiser epler.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that you can drive.  The left stick controls the movement.  The A button causes Kodu to jump.
+                Lag en Kodu du kan styre. Venstre spak styrer bevegelsen. A-knappen får Kodu til å hoppe.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that follows red paths.
+                Lag en Kodu som følger røde stier.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                Lag en Kodu som bruker sider til å bytte mellom to måter å oppføre seg på. Trykk A-knappen for å bytte mellom rød og blå glød.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Glød rødt.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Glød blått.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1027,18 +1027,18 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            The Clam is a character that can open and close.
+            Muslingen er en karakter som kan åpne og lukke seg.
           </description>
 
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Create a clam that opens and closes.</description>
+              <description>Lag en musling som åpner og lukker seg.</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
 
                 <ExamplePage>
-                  <description>Open and Close</description>
+                  <description>Åpne og lukk</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Starfish live on land or in water.</description>
+          <description>Sjøstjerner lever på land eller i vann.</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Lily Pads are fun to hop on.</description>
+          <description>Vannliljer er gøy å hoppe på.</description>
 
           <programs>
           </programs>
@@ -1111,7 +1111,7 @@
         <ActorHelp>
 
           <upid>filter.lilypad</upid>
-          <description>A group of Lily Pads.</description>
+          <description>En klynge med vannliljer.</description>
           <programs>
           </programs>
 
@@ -1127,7 +1127,7 @@
       <value>
         <ActorHelp>
           <upid>filter.seagrasssingle</upid>
-          <description>Seagrass sways in wind or water currents.</description>
+          <description>Sjøgress svaier i vind og vannstrømmer.</description>
 
           <programs>
           </programs>
@@ -1144,7 +1144,7 @@
         <ActorHelp>
 
           <upid>filter.seagrass</upid>
-          <description>A clump of seagrass.</description>
+          <description>En dusk med sjøgress.</description>
 
           <programs>
           </programs>
@@ -1161,7 +1161,7 @@
         <ActorHelp>
 
           <upid>filter.pipeStraight</upid>
-          <description>A straight section of pipe that can link to other pipes.</description>
+          <description>Et rett rørstykke som kan kobles til andre rør.</description>
 
           <programs>
           </programs>
@@ -1177,7 +1177,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCorner</upid>
-          <description>An “L” shaped section of pipe that can be linked to other pipes.</description>
+          <description>Et L-formet rørstykke som kan kobles til andre rør.</description>
 
           <programs>
           </programs>
@@ -1193,7 +1193,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCross</upid>
-          <description>A cross section of pipe that can be linked to other pipes.</description>
+          <description>Et rørkryss som kan kobles til andre rør.</description>
 
           <programs>
           </programs>
@@ -1210,7 +1210,7 @@
         <ActorHelp>
 
           <upid>filter.inkjet</upid>
-          <description>An inky black cloud you can use to obscure things.</description>
+          <description>En blekksvart sky du kan bruke til å skjule ting.</description>
 
           <programs>
           </programs>
@@ -1226,20 +1226,20 @@
       <value>
         <ActorHelp>
           <description>
-            Cannon is big and slow but very powerful.
+            Kanonen er stor og treg, men veldig kraftig.
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Cannon that finds and eats apples.
+                Lag en kanon som finner og spiser epler.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1270,13 +1270,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that you can drive.  Left stick controls the movement.  A button causes Cannon to jump.
+                Lag en kanon du kan styre. Venstre spak styrer bevegelsen. A-knappen får kanonen til å hoppe.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1300,13 +1300,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that follows red paths.
+                Lag en kanon som følger røde stier.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1323,12 +1323,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that uses Page Switching to alternate between two different behaviours.  Press the A button to switch between glowing red and glowing blue.
+                Lag en kanon som bytter side for å veksle mellom to måter å oppføre seg på. Trykk A-knappen for å bytte mellom rød og blå glød.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Glød rødt.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1348,7 +1348,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Glød blått.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1381,20 +1381,20 @@
       <value>
         <ActorHelp>
           <description>
-            Flyfish hovers and turns quickly - great for snappy action.
+            Flyvefisken svever og svinger raskt – flott til fartsfylt moro.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that finds and eats apples.
+                Lag en flyvefisk som finner og spiser epler.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1425,13 +1425,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that you can drive.  The left stick controls movement.
+                Lag en flyvefisk du kan styre. Venstre spak styrer bevegelsen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1448,13 +1448,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that follows red paths.
+                Lag en flyvefisk som følger røde stier.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1471,12 +1471,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                Lag en flyvefisk som bruker sider til å bytte mellom to måter å oppføre seg på. Trykk A-knappen for å bytte mellom rød og blå glød.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Glød rødt.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1496,7 +1496,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Glød blått.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1529,20 +1529,20 @@
       <value>
         <ActorHelp>
           <description>
-            Jet normally cruises along close to the ground, but you can program it to Move Up and Down.
+            Jetflyet flyr vanligvis lavt over bakken, men du kan programmere det til å bevege seg opp og ned.
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Jet that finds and eats apples.
+                Lag et jetfly som finner og spiser epler.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1573,13 +1573,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that you can drive.  The left stick controls movement.
+                Lag et jetfly du kan styre. Venstre spak styrer bevegelsen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1596,13 +1596,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that follows green paths.
+                Lag et jetfly som følger grønne stier.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1619,12 +1619,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                Lag et jetfly som bruker sider til å bytte mellom to måter å oppføre seg på. Trykk A-knappen for å bytte mellom rød og blå glød.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Glød rødt.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1644,7 +1644,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Glød blått.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1677,20 +1677,20 @@
       <value>
         <ActorHelp>
           <description>
-            Ship is a boat that can float on top of water, but can't move on land.
+            Skipet er en båt som flyter på vann, men ikke kan bevege seg på land.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Ship that you can drive.  The left stick controls the movement.
+                Lag et skip du kan styre. Venstre spak styrer bevegelsen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1707,13 +1707,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Ship that wanders around creating apples every 10 seconds.
+                Lag et skip som vandrer rundt og lager epler hvert 10. sekund.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1754,20 +1754,20 @@
       <value>
         <ActorHelp>
           <description>
-            Cycle is quick, can climb steep hills, and can jump.
+            Sykkelen er rask, klarer bratte bakker og kan hoppe.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Cycle that is user controlled.  The left stick controls the movement.  The A button causes Mobiko to jump.
+                Lag en sykkel du kan styre. Venstre spak styrer bevegelsen. A-knappen får sykkelen til å hoppe.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1801,20 +1801,20 @@
       <value>
         <ActorHelp>
           <description>
-            Stick doesn't move but can hide underground by closing.  Invulnerable when closed.
+            Pinnen flytter seg ikke, men kan gjemme seg under bakken ved å lukke seg. Kan ikke skades når den er lukket.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Stick that is user controlled.  The Y and A buttons open and close the Stick.  The B button fires a missile.
+                Lag en pinne du kan styre. Y- og A-knappen åpner og lukker pinnen. B-knappen skyter et missil.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1855,20 +1855,20 @@
       <value>
         <ActorHelp>
           <description>
-            Sub works best under water.
+            Ubåten virker best under vann.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Sub that is user controlled.  The left stick controls movement.  The Y and A buttons surface and dive.
+                Lag en ubåt du kan styre. Venstre spak styrer bevegelsen. Y- og A-knappen får den til å stige og dykke.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1909,19 +1909,19 @@
       <value>
         <ActorHelp>
           <description>
-            Fans can be programmed to push objects away or pull them in.
+            Vifter kan programmeres til å blåse ting vekk eller suge dem til seg.
           </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Create a Light that looks for and follows saucers.
+                Lag en vifte som ser etter og følger UFOer.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1954,18 +1954,18 @@
       <value>
         <ActorHelp>
           <description>
-            Octo is a slippery character who loves the sea.
+            Blekkspruten er en glatt karakter som elsker havet.
           </description>
           <upid>filter.octopus</upid>
           <programs>
             
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Create an octopus that can camouflage itself and turn back to normal again.</description>
+              <description>Lag en blekksprut som kan kamuflere seg og bli vanlig igjen.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Page1</description>
+                  <description>Side1</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1987,11 +1987,11 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Create an octopus that shoots ink.</description>
+              <description>Lag en blekksprut som skyter blekk.</description>
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>CreateInk</description>
+                  <description>LagBlekk</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2020,20 +2020,20 @@
       <value>
         <ActorHelp>
           <description>
-            The Light moves fast and can light up the world.
+            Lyset beveger seg fort og kan lyse opp verdenen.
           </description>
           <upid>filter.light</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Light that looks for and follows saucers.
+                Lag et lys som ser etter og følger UFOer.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2067,20 +2067,20 @@
       <value>
         <ActorHelp>
           <description>
-            The Wisp moves fast leaving glowing trails behind.
+            Wisp beveger seg fort og etterlater glødende spor.
           </description>
           <upid>filter.wisp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Wisp that looks for and follows other wisps.
+                Lag en Wisp som ser etter og følger andre Wisper.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2114,20 +2114,20 @@
       <value>
         <ActorHelp>
           <description>
-            Saucer is the fastest and most nimble character. They can change direction instantly.
+            UFOen er den raskeste og kvikkeste karakteren. Den kan skifte retning på et øyeblikk.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Saucer that grabs and moves apples.  This examples uses multiple pages.
+                Lag en UFO som plukker opp og flytter epler. Dette eksemplet bruker flere sider.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2163,7 +2163,7 @@
 
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2192,7 +2192,7 @@
 
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2217,13 +2217,13 @@
 
             <ExampleProgram>
               <description>
-                Create a Saucer that you can drive.  The left stick controls movement and the right stick shoots.
+                Lag en UFO du kan styre. Venstre spak styrer bevegelsen, og høyre spak skyter.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2258,20 +2258,20 @@
       <value>
         <ActorHelp>
           <description>
-            The Blimp flies around slowly.
+            Luftskipet flyr sakte rundt.
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Blimp that is user controlled.  The left stick controls movement.
+                Lag et luftskip du kan styre. Venstre spak styrer bevegelsen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2298,20 +2298,20 @@
       <value>
         <ActorHelp>
           <description>
-            The Balloon floats slowly in the air watching over everything.  This makes it a good referee for games.
+            Ballongen svever sakte i lufta og holder øye med alt. Derfor er den en god dommer i spill.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Balloon that is user controlled.  The left stick controls movement.  The Y and A buttons go up and down.
+                Lag en ballong du kan styre. Venstre spak styrer bevegelsen. Y- og A-knappen får den til å gå opp og ned.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2352,7 +2352,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Puck is great for fast games since it flies around with no friction and can bounce without losing speed.
+            Pucken er flott i raske spill siden den suser uten motstand og kan sprette uten å miste fart.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2368,7 +2368,7 @@
       <value>
         <ActorHelp>
           <description>
-            The PushPad is big and strong.
+            Krabberoboten er stor og sterk.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2384,20 +2384,20 @@
       <value>
         <ActorHelp>
           <description>
-            The Turtle can fly through the air and can hide in its shell using the Open and Close actions.  When the Turtle is closed it is invulnerable to attack.
+            Skilpadden kan fly og kan gjemme seg i skallet med handlingene Åpne og Lukk. Når den er lukket, kan den ikke skades.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Turtle that you can drive.  The left stick controls movement.  The A button causes the Turtle to hide in its shell, while the Y button opens it.
+                Lag en skilpadde du kan styre. Venstre spak styrer bevegelsen. A-knappen får den til å gjemme seg i skallet, og Y-knappen åpner det.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2438,7 +2438,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Fish does best in water.  On land its just stranded.
+            Fisken trives best i vann. På land blir den bare liggende.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2454,7 +2454,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Cloud is in honor of our Redmond weather.
+            Skyen er en hyllest til været i Redmond.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2470,7 +2470,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Mine has spikes which can be exposed or withdrawn.  Use the Open action to show the spikes and the Close action to hide them.
+            Minen har pigger som kan stikke ut eller trekkes inn. Bruk Åpne for å vise piggene og Lukk for å skjule dem.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2486,7 +2486,7 @@
       <value>
         <ActorHelp>
           <description>
-            When other characters jump on the drum they get launched into the air.
+            Når andre karakterer hopper på trommen, blir de slengt opp i lufta.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2502,7 +2502,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Sputnik makes a great companion to the Saucer.
+            Sputnik er en fin følgesvenn til UFOen.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2518,7 +2518,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            Trær kan også programmeres.
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2534,7 +2534,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            Trær kan også programmeres.
           </description>
           <upid>filter.yucca1</upid>
           <programs>
@@ -2550,7 +2550,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            Trær kan også programmeres.
           </description>
           <upid>filter.yucca3</upid>
           <programs>
@@ -2566,7 +2566,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            Trær kan også programmeres.
           </description>
           <upid>filter.yucca2</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Apple tastes great and they're fun to launch.
+            Epler smaker godt, og det er gøy å skyte dem ut.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ice Bergs float in any water.
+            Isfjell flyter i alle slags vann.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2614,7 +2614,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rocks can be programmed just like everything else.
+            Steiner kan programmeres akkurat som alt annet.
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            Igneous rocks can be programmed to respond to actions only the Rover can perform.
+            Lavasteiner kan programmeres til å reagere på ting bare marsbilen kan gjøre.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Sedimentary rocks can be programmed to respond to actions only the Rover can perform.
+            Sandsteiner kan programmeres til å reagere på ting bare marsbilen kan gjøre.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2662,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            An unknown rock that when Scanned by a Rover is revealed to be an Igneous rock.  
+            En ukjent stein som viser seg å være lavastein når marsbilen skanner den.  
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            An unknown rock that when Scanned by a Rover is revealed to be a Sedimentary rock.  
+            En ukjent stein som viser seg å være sandstein når marsbilen skanner den.  
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2694,7 +2694,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stars can be programmed just like everything else.
+            Stjerner kan programmeres akkurat som alt annet.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2710,7 +2710,7 @@
       <value>
         <ActorHelp>
           <description>
-            Coins are a "must have" for every classic arcade game.
+            Mynter er noe alle klassiske arkadespill må ha.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2726,7 +2726,7 @@
       <value>
         <ActorHelp>
           <description>
-            Program it or just kick it around. Either way, it's a ball.
+            Programmer den, eller bare spark den rundt. Uansett er det en ball.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2742,19 +2742,19 @@
       <value>
         <ActorHelp>
           <description>
-            The Castle doesn't move much.
+            Slottet rører seg ikke mye.
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Create a Castle that blows up when something bumps into it.
+                Lag et slott som sprenges når noe støter borti det.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2781,7 +2781,7 @@
       <value>
         <ActorHelp>
           <description>
-            These work great for health packs.
+            Disse passer fint som helsepakker.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2797,7 +2797,7 @@
       <value>
         <ActorHelp>
           <description>
-            These work great as ammo packs.
+            Disse passer fint som ammunisjonspakker.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            The ACME factory makes a great landmark for any game.
+            ACME-fabrikken er et fint landemerke i alle spill.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2829,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Hut makes a great landmark for any game.
+            Hytta er et fint landemerke i alle spill.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible but they can be changed into roads or walls by changing the Path Type.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Stier kan brukes til mye. Du kan lage en sti som en robot følger. Vanligvis er stier usynlige, men de kan bli veier eller vegger hvis du bytter stitype. Når du programmerer en robot til å følge en sti, kan du velge hvilken farge stien skal ha. Du bytter farge på en sti på samme måte som på en robot. I verdensinnstillingene kan du slå på Feilsøk følging av sti for å se de usynlige stiene mens verdenen kjører.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible when the game is running.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Stier kan brukes til mye. Du kan lage en sti som en robot følger. Vanligvis er stier usynlige mens spillet går. Når du programmerer en robot til å følge en sti, kan du velge hvilken farge stien skal ha. Du bytter farge på en sti på samme måte som på en robot. I verdensinnstillingene kan du slå på Feilsøk følging av sti for å se de usynlige stiene mens verdenen kjører.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2879,7 +2879,7 @@
       <value>
         <ActorHelp>
           <description>
-            Flora paths allow you to lay out patterns of flowers in your world.
+            Med vegetasjonsstier kan du lage blomstermønstre i verdenen.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2896,7 +2896,7 @@
       <value>
         <ActorHelp>
           <description>
-            These paths allow you to create roads in your game world.
+            Med disse stiene kan du lage veier i spillverdenen.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2913,7 +2913,7 @@
       <value>
         <ActorHelp>
           <description>
-            These paths allow you to create walls in your game world.  By raising and lowering the node you can control how high the walls are.
+            Med disse stiene kan du lage vegger i spillverdenen. Hev eller senk nodene for å bestemme hvor høye veggene skal være.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2930,20 +2930,20 @@
       <value>
         <ActorHelp>
           <description>
-            A Mars Rover that can perform special actions (Beam, Scan, Inspect, Photo) on Mars rock types.
+            En marsbil som kan gjøre spesielle ting (stråle, skanne, undersøke, ta bilde) med steiner på Mars.
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Basic movement controls and button mappings for a fully-functional Rover.
+                Grunnleggende styring og knappevalg for en marsbil som virker fullt ut.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2988,13 +2988,13 @@
 			
 			<ExampleProgram>
               <description>
-                Create a Rover that finds and scans unknown rocks.
+                Lag en marsbil som finner og skanner ukjente steiner.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Dette er sidebeskrivelsen. Den brukes ikke i ActorHelp, men i programmeringshjelpen.
                   </description>
                   <reflexes>
                     <reflex>
