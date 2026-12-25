@@ -163,14 +163,14 @@ namespace Boku.Common
                 };
                 while (len > 2)
                 {
-                    hash1 = ((hash1 << 5) + hash1 + (int)((uint)hash1 >> 27)) ^ pair(i);
-                    hash2 = ((hash2 << 5) + hash2 + (int)((uint)hash2 >> 27)) ^ pair(i + 2);
+                    hash1 = ((hash1 << 5) + hash1 + (hash1 >> 27)) ^ pair(i);
+                    hash2 = ((hash2 << 5) + hash2 + (hash2 >> 27)) ^ pair(i + 2);
                     i += 4;
                     len -= 4;
                 }
                 if (len > 0)
                 {
-                    hash1 = ((hash1 << 5) + hash1 + (int)((uint)hash1 >> 27)) ^ pair(i);
+                    hash1 = ((hash1 << 5) + hash1 + (hash1 >> 27)) ^ pair(i);
                 }
                 return hash1 + (hash2 * 1566083941);
             }
