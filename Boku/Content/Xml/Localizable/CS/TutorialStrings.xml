@@ -1,265 +1,258 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Stiskněte &lt;start&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu.</mouseText>
+      <gamepadText>Stiskni &lt;start&gt; a otevře se domovské menu.</gamepadText>
+      <mouseText>Stiskni [esc] a otevře se domovské menu.</mouseText>
+      <touchText>Domovské menu otevřeš ťuknutím dole na obrazovce.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Stiskněte &lt;back&gt; pro přechod do režimu úprav.</gamepadText>
-      <mouseText>Stiskněte [esc] pro přechod do režimu úprav.</mouseText>
-	  <touchText>Klikněte [sem] pro přechod do režimu úprav.</touchText>
+      <gamepadText>Stiskni &lt;back&gt; pro přechod do režimu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro přechod do režimu úprav.</mouseText>
+	  <touchText>Do režimu úprav přejdeš ťuknutím dole na obrazovce.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Stiskni &lt;back&gt; pro přechod do režimu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro přechod do režimu úprav.</mouseText>
+      <touchText>Do režimu úprav přejdeš ťuknutím dole na obrazovce.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Stiskněte &lt;back&gt; pro přechod do režimu úprav.</gamepadText>
-      <mouseText>Stiskněte [esc] pro přechod do režimu úprav.</mouseText>
-	  <touchText>Klikněte [sem] pro přechod do režimu úprav.</touchText>
+      <gamepadText>Stiskni &lt;back&gt; pro přechod do režimu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro přechod do režimu úprav.</mouseText>
+	  <touchText>Do režimu úprav přejdeš ťuknutím dole na obrazovce.</touchText>
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>Vyberte POKRAČOVAT a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Klikněte na POKRAČOVAT.</mouseText>
+      <gamepadText>Vyber POKRAČOVAT a stiskni &lt;a&gt;.</gamepadText>
+      <mouseText>Klikni na POKRAČOVAT.</mouseText>
+      <touchText>Ťukni na POKRAČOVAT.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>Vyberte NAČÍST SVĚT a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Klikněte na NAČÍST SVĚT.</mouseText>
+      <gamepadText>Vyber NAČÍST SVĚT a stiskni &lt;a&gt;.</gamepadText>
+      <mouseText>Klikni na NAČÍST SVĚT.</mouseText>
+      <touchText>Ťukni na NAČÍST SVĚT.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Vyberte MOŽNOSTI a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Klikněte na MOŽNOSTI.</mouseText>
+      <gamepadText>Vyber NASTAVENÍ a stiskni &lt;a&gt;.</gamepadText>
+      <mouseText>Klikni na NASTAVENÍ.</mouseText>
+      <touchText>Ťukni na NASTAVENÍ.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Vyberte NÁPOVĚDA a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Klikněte na HELP.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Vyberte SDÍLET a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Klikněte na SDÍLET.</mouseText>
+      <gamepadText>Vyber NÁPOVĚDA a stiskni &lt;a&gt;.</gamepadText>
+      <mouseText>Klikni na NÁPOVĚDA.</mouseText>
+      <touchText>Ťukni na NÁPOVĚDA.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Stiskněte &lt;start&gt; pro vstoupení do sdílené relace.</gamepadText>
-      <mouseText>Stiskněte &lt;enter&gt; nebo klikněte na otevřít dveře pro vstoupení do sdílené relace.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte &lt;esc&gt; pro návrat do menu.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Stiskněte &lt;back&gt; pro opuštění sdílené relace.</gamepadText>
-      <mouseText>Stiskněte &lt;esc&gt; pro opuštění sdílené relace.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] nebo klikněte na položku menu pro návrat do menu.</mouseText>
+      <gamepadText>Stiskni &lt;b&gt; pro návrat do hlavního menu.</gamepadText>
+      <mouseText>Do hlavního menu se vrátíš klávesou [esc] nebo kliknutím mimo položky menu.</mouseText>
+      <touchText>Do hlavního menu se vrátíš klávesou [esc] nebo ťuknutím mimo položky menu.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu.</mouseText>
+      <gamepadText>Stiskni &lt;b&gt; pro návrat do hlavního menu.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do hlavního menu.</mouseText>
+      <tapText>Ťukni vlevo dole pro návrat do hlavního menu.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
+      <gamepadText>Stiskni &lt;b&gt; pro návrat do hlavního menu.</gamepadText>
       <mouseText>
-        Klikněte zelené šipky pro rolování, klikněte na název hry pro výběr hry.
-        Použijte [levá šipka][pravá šipka] pro rolování, stiskněte [enter] pro výběr hry.
+        Zelenými šipkami se posouváš, hru vybereš kliknutím na její obrázek.
+        Posouvej se klávesami [leftarrow][rightarrow], hru vyber klávesou [enter].
       </mouseText>
+      <touchText>Posouvej se zelenými šipkami nebo tažením, hru vybereš ťuknutím na její obrázek.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu.</mouseText>
+      <gamepadText>Stiskni &lt;b&gt; pro návrat do hlavního menu.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do hlavního menu.</mouseText>
+      <touchText>Stiskni [esc] pro návrat do hlavního menu.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Stiskněte &lt;b&gt; pro návrat do menu.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu.</mouseText>
+      <gamepadText>Stiskni &lt;b&gt; pro návrat do domovského menu.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do domovského menu.</mouseText>
+      <touchText>Stiskni [esc] pro návrat do domovského menu.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Použijte analogové páčky pro výběr přehrání &lt;play&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber Spustit &lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Použijte analogové páčky pro výběr úpravy objektu &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber Úpravu objektů &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Stiskněte &lt;a&gt; pro programování objektů.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a programuj objekty.</gamepadText>
       <mouseText></mouseText>
+      <touchText>Ťukni na &lt;Kodu&gt; a programuj objekty.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Použijte analogové páčky pro výběr úpravy objektu &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber Úpravu objektů &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje terénu &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber nástroj Vyhladit/Srovnat &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje palety terénu &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber Štětec terénu &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje kopcovitosti terénu &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber nástroj Špičky/Kopce &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje pro úpravu terénu &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber nástroj Zvýšit/Snížit terén &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje vody &lt;water&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber nástroj Voda &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Použijte analogové páčky pro výběr nástroje vymazání objektů &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber nástroj Mazání objektů &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Použijte analogové páčky pro výběr nastavení světa &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>Spouštěmi vyber Nastavení světa &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje.</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; a otevře se menu nástrojů.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Stiskněte &lt;back&gt; pro ukončení.</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro ukončení.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Stiskněte &lt;a&gt; pro spuštění hry.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a spusť svou hru.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Stiskněte &lt;a&gt; pro přidání, programování nebo úpravu objektů.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; pro přidání, programování nebo úpravu objektů.</gamepadText>
       <mouseText></mouseText>
-	  <touchText>Klikněte na &lt;Kodu&gt; pro přidání, programování nebo úpravu objektů.</touchText>
+	  
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Stiskněte &lt;a&gt; pro změnu terénu.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a změň terén.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Stiskněte &lt;a&gt; pro přidání nebo malování terénu.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; pro přidání nebo obarvení terénu.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Stiskněte &lt;a&gt; pro změnu terénu.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a změň terén.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Stiskněte &lt;a&gt; pro přidání, programování nebo úpravu objektů.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; pro přidání, programování nebo úpravu objektů.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Stiskněte &lt;a&gt; pro zvýšení nebo snížení terénu.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; pro zvýšení nebo snížení terénu.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Stiskněte &lt;a&gt; pro přidání nebo změnu vody.</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; pro přidání nebo změnu vody.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Stiskněte &lt;a&gt; pro použití nástroje na mazání objektů &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a použij nástroj Mazání objektů &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Stiskněte &lt;a&gt; pro změnu nastavení světa &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>Stiskni &lt;a&gt; a změň nastavení světa &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Stiskněte &lt;back&gt; pro návrat do menu nástroje</gamepadText>
+      <gamepadText>Stiskni &lt;back&gt; pro návrat do menu nástrojů</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -267,215 +260,349 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na Spustit &lt;play&gt; pro spuštění hry.</mouseText>
-	  <touchText>Klikněte na Spustit &lt;play&gt; pro spuštění hry.</touchText>
+      <mouseText>Klikni na Spustit &lt;play&gt; a spusť svou hru.</mouseText>
+	  <touchText>Ťukni na Spustit &lt;play&gt; a spusť svou hru.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na Spustit &lt;play&gt; pro spuštění hry.</mouseText>
-	  <touchText>Klikněte na Spustit &lt;play&gt; pro spuštění hry.</touchText>
+      <mouseText>Klikni na Spustit &lt;play&gt; a spusť svou hru.</mouseText>
+	  <touchText>Ťukni na Spustit &lt;play&gt; a spusť svou hru.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na menu &lt;homemenu&gt;</mouseText>
-	  <touchText>Klikněte na menu &lt;homemenu&gt;</touchText>
+      <mouseText>Klikni na Domovské menu &lt;homemenu&gt;</mouseText>
+	  <touchText>Ťukni na Domovské menu &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na menu &lt;homemenu&gt;</mouseText>
-	  <touchText>Klikněte na menu &lt;homemenu&gt;</touchText>
+      <mouseText>Klikni na Domovské menu &lt;homemenu&gt;</mouseText>
+	  <touchText>Ťukni na Domovské menu &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na pohyb kamery &lt;cameramove&gt;</mouseText>
-	  <touchText>Klikněte na pohyb kamery &lt;cameramove&gt;</touchText>
+      <mouseText>Klikni na Pohyb kamery &lt;cameramove&gt;</mouseText>
+	  <touchText>Ťukni na Pohyb kamery &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na Objektový nástroj &lt;ObjectEdit&gt; v menu níže pro přidání nebo programování objektů.</mouseText>
-	  <touchText>Klikněte na Objektový nástroj &lt;ObjectEdit&gt; v menu níže pro přidání nebo programování objektů.</touchText>
+      <mouseText>Klikni dole v menu na Objekty &lt;ObjectEdit&gt; a přidávej nebo programuj.</mouseText>
+	  <touchText>Ťukni dole v menu na Objekty &lt;ObjectEdit&gt; a přidávej nebo programuj.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni mimo menu nebo stiskni [Esc] a vrátíš se k Objektům &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Ťukni mimo menu a vrátíš se k Objektům &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj cesty &lt;paths&gt; v menu níže pro přidání nebo úpravu cest.</mouseText>
-	  <touchText>Klikněte na nástroj cesty &lt;paths&gt; v menu níže pro přidání nebo úpravu cest.</touchText>
+      <mouseText>Klikni dole v menu na Cesty &lt;paths&gt; a přidávej nebo upravuj cesty.</mouseText>
+	  <touchText>Ťukni dole v menu na Cesty &lt;paths&gt; a přidávej nebo upravuj cesty.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj terénu &lt;terrainpaint&gt; v menu níže pro přidání nebo namalování terénu.</mouseText>
-	  <touchText>Klikněte na nástroj terénu &lt;terrainpaint&gt; v menu níže pro přidání nebo namalování terénu.</touchText>
+      <mouseText>Klikni dole v menu na Štětec terénu &lt;terrainpaint&gt; a přidávej nebo barvi terén.</mouseText>
+	  <touchText>Ťukni dole v menu na Štětec terénu &lt;terrainpaint&gt; a přidávej nebo barvi terén.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj TerrainUpDown &lt;terrainUpDown&gt; v menu níže pro úpravu terénu.</mouseText>
-	  <touchText>Klikněte na nástroj TerrainUpDown &lt;terrainUpDown&gt; v menu níže pro úpravu terénu.</touchText>
+      <mouseText>Klikni dole v menu na Zvýšit/Snížit terén &lt;terrainUpDown&gt; a uprav terén.</mouseText>
+	  <touchText>Ťukni dole v menu na Zvýšit/Snížit terén &lt;terrainUpDown&gt; a uprav terén.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj úpravy terénu &lt;terrainsmoothlevel&gt; v menu níže pro úpravu terénu.</mouseText>
-	  <touchText>Klikněte na nástroj úpravy terénu &lt;terrainsmoothlevel&gt; v menu níže pro úpravu terénu.</touchText>
+      <mouseText>Klikni dole v menu na Vyhladit/Srovnat &lt;terrainsmoothlevel&gt; a uprav terén.</mouseText>
+	  <touchText>Ťukni dole v menu na Vyhladit/Srovnat &lt;terrainsmoothlevel&gt; a uprav terén.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj kopcovitosti terénu Spikey/Hilly &lt;terrainspikeyhilly&gt; v menu níže pro úpravu terénu.</mouseText>
-	  <touchText>Klikněte na nástroj kopcovitosti terénu Spikey/Hilly &lt;terrainspikeyhilly&gt; v menu níže pro úpravu terénu.</touchText>
+      <mouseText>Klikni dole v menu na Špičky/Kopce &lt;terrainspikeyhilly&gt; a uprav terén.</mouseText>
+	  <touchText>Ťukni dole v menu na Špičky/Kopce &lt;terrainspikeyhilly&gt; a uprav terén.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj vody &lt;water&gt; v menu níže pro přidání nebo úpravu vody.</mouseText>
-	  <touchText>Klikněte na nástroj vody &lt;water&gt; v menu níže pro přidání nebo úpravu vody.</touchText>
+      <mouseText>Klikni dole v menu na Vodu &lt;water&gt; a přidej nebo změň vodu.</mouseText>
+	  <touchText>Ťukni dole v menu na Vodu &lt;water&gt; a přidej nebo změň vodu.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na nástroj vymazání objektů &lt;deleteobjects&gt; v menu níže pro rychlé odebrání objektů ze světa.</mouseText>
-	  <touchText>Klikněte na nástroj vymazání objektů &lt;deleteobjects&gt; v menu níže pro rychlé odebrání objektů ze světa.</touchText>
+      <mouseText>Klikni dole v menu na Mazání objektů &lt;deleteobjects&gt; a rychle odstraníš objekty ze světa.</mouseText>
+	  <touchText>Ťukni dole v menu na Mazání objektů &lt;deleteobjects&gt; a rychle odstraníš objekty ze světa.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Klikněte na Nastavení světa &lt;worldsettings&gt; v menu níže.</mouseText>
-	  <touchText>Klikněte na Nastavení světa &lt;worldsettings&gt; v menu níže.</touchText>
+      <mouseText>Klikni dole v menu na Nastavení světa &lt;worldsettings&gt;.</mouseText>
+	  <touchText>Ťukni dole v menu na Nastavení světa &lt;worldsettings&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni na Spustit &lt;play&gt; a spusť svou hru.</mouseText>
+      <touchText>Ťukni na Spustit &lt;play&gt; a spusť svou hru.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni na Spustit &lt;play&gt; a spusť svou hru.</mouseText>
+      <touchText>Ťukni na Spustit &lt;play&gt; a spusť svou hru.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni na Domovské menu &lt;homemenu&gt;</mouseText>
+      <touchText>Ťukni na Domovské menu &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni na Domovské menu &lt;homemenu&gt;</mouseText>
+      <touchText>Ťukni na Domovské menu &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni na Pohyb kamery &lt;cameramove&gt;</mouseText>
+      <touchText>Ťukni na Pohyb kamery &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Objekty &lt;ObjectEdit&gt; a přidávej nebo programuj.</mouseText>
+      <touchText>Ťukni dole v menu na Objekty &lt;ObjectEdit&gt; a přidávej nebo programuj.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni mimo menu nebo stiskni [Esc] a vrátíš se k Objektům &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Ťukni mimo menu a vrátíš se k Objektům &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Cesty &lt;paths&gt; a přidávej nebo upravuj cesty.</mouseText>
+      <touchText>Ťukni dole v menu na Cesty &lt;paths&gt; a přidávej nebo upravuj cesty.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Štětec terénu &lt;terrainpaint&gt; a přidávej nebo barvi terén.</mouseText>
+      <touchText>Ťukni dole v menu na Štětec terénu &lt;terrainpaint&gt; a přidávej nebo barvi terén.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Zvýšit/Snížit terén &lt;terrainUpDown&gt; a uprav terén.</mouseText>
+      <touchText>Ťukni dole v menu na Zvýšit/Snížit terén &lt;terrainUpDown&gt; a uprav terén.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Vyhladit/Srovnat &lt;terrainsmoothlevel&gt; a uprav terén.</mouseText>
+      <touchText>Ťukni dole v menu na Vyhladit/Srovnat &lt;terrainsmoothlevel&gt; a uprav terén.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Špičky/Kopce &lt;terrainspikeyhilly&gt; a uprav terén.</mouseText>
+      <touchText>Ťukni dole v menu na Špičky/Kopce &lt;terrainspikeyhilly&gt; a uprav terén.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Vodu &lt;water&gt; a přidej nebo změň vodu.</mouseText>
+      <touchText>Ťukni dole v menu na Vodu &lt;water&gt; a přidej nebo změň vodu.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Mazání objektů &lt;deleteobjects&gt; a rychle odstraníš objekty ze světa.</mouseText>
+      <touchText>Ťukni dole v menu na Mazání objektů &lt;deleteobjects&gt; a rychle odstraníš objekty ze světa.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Klikni dole v menu na Nastavení světa &lt;worldsettings&gt;.</mouseText>
+      <touchText>Ťukni dole v menu na Nastavení světa &lt;worldsettings&gt;.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Stiskněte &lt;y&gt; pro výběr nového materiálu.</gamepadText>
-      <mouseText>Klikněte na ikonku výběru materiálu &lt;materialtype&gt; nad ikonkou nástroje pro výběr nového materiálu.</mouseText>
+      <gamepadText>Stiskni &lt;y&gt; a vyber nový materiál.</gamepadText>
+      <mouseText>Klikni na ikonu materiálu &lt;materialtype&gt; nad ikonou nástroje a vyber nový materiál.</mouseText>
+      <touchText>Ťukni na ikonu materiálu &lt;materialtype&gt; nad ikonou nástroje a vyber nový materiál.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Stiskněte &lt;x&gt; pro výběr nového štětce.</gamepadText>
-      <mouseText>Klikněte na ikonku výběru štětce &lt;brushtype&gt; nad ikonkou nástroje pro výběr nového štětce.</mouseText>
+      <gamepadText>Stiskni &lt;x&gt; a vyber nový štětec.</gamepadText>
+      <mouseText>Klikni na ikonu štětce &lt;brushtype&gt; nad ikonou nástroje a vyber nový štětec.</mouseText>
+      <touchText>Ťukni na ikonu štětce &lt;brushtype&gt; nad ikonou nástroje a vyber nový štětec.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Stiskněte &lt;y&gt; pro výběr nové barvy vody.</gamepadText>
-      <mouseText>Klikněte ikonku výběru vody &lt;watertype&gt; nad ikonkou nástroje pro výběr nové barvy vody.</mouseText>
+      <gamepadText>Stiskni &lt;y&gt; a vyber novou barvu vody.</gamepadText>
+      <mouseText>Klikni na ikonu vody &lt;watertype&gt; nad ikonou nástroje a vyber novou barvu vody.</mouseText>
+      <touchText>Ťukni na ikonu vody &lt;watertype&gt; nad ikonou nástroje a vyber novou barvu vody.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Použijte analogové páčky pro výběr materiálu a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr materiálu, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber materiál a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Materiál vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber materiál a potvrď ťuknutím.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Použijte analogové páčky pro výběr vody a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr vody, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber vodu a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Vodu vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber vodu a potvrď ťuknutím.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Použijte analogové páčky pro výběr štětce a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr štětce, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber štětec a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Štětec vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber štětec a potvrď ťuknutím.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Spouštěmi vyber materiál a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Materiál vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber materiál a potvrď ťuknutím.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Spouštěmi vyber vodu a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Vodu vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber vodu a potvrď ťuknutím.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Spouštěmi vyber štětec a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Štětec vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber štětec a potvrď ťuknutím.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Použijte analogové páčky pro výběr materiálu a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr materiálu, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber materiál a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Materiál vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber materiál a potvrď ťuknutím.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Použijte analogové páčky pro výběr vody a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr vody, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber vodu a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Vodu vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber vodu a potvrď ťuknutím.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Použijte analogové páčky pro výběr štětce a stiskněte &lt;a&gt; pro potvrzení.</gamepadText>
-      <mouseText>Použijte [leftarrow][rightarrow] pro výběr štětce, stiskněte [enter] nebo klikněte pro potvrzení.</mouseText>
+      <gamepadText>Spouštěmi vyber štětec a potvrď tlačítkem &lt;a&gt;.</gamepadText>
+      <mouseText>Štětec vyber klávesami [leftarrow][rightarrow] a potvrď [enter] nebo kliknutím.</mouseText>
+      <touchText>Tažením vyber štětec a potvrď ťuknutím.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Stiskněte &lt;b&gt; pro ukončení.</gamepadText>
-      <mouseText>Stiskněte [esc] nebo klikněte mimo menu.</mouseText>
+      <gamepadText>Stiskni &lt;b&gt; pro ukončení.</gamepadText>
+      <mouseText>Stiskni [esc] nebo klikni mimo menu.</mouseText>
+      <touchText>Stiskni [esc] nebo ťukni mimo menu.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Vyberte menu.</gamepadText>
-      <mouseText>Klikněte na menu.</mouseText>
+      <gamepadText>Vyber Hlavní menu.</gamepadText>
+      <mouseText>Klikni na Hlavní menu.</mouseText>
+      <touchText>Ťukni na Hlavní menu.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Vyberte možnost restartovat svět.</gamepadText>
-      <mouseText>Klikněte na restartovat svět.</mouseText>
+      <gamepadText>Vyber Restartovat svět.</gamepadText>
+      <mouseText>Klikni na Restartovat svět.</mouseText>
+      <touchText>Ťukni na Restartovat svět.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Vyberte možnost upravit svět.</gamepadText>
-      <mouseText>Klikněte na upravit svět.</mouseText>
+      <gamepadText>Vyber Upravit svět.</gamepadText>
+      <mouseText>Klikni na Upravit svět.</mouseText>
+      <touchText>Ťukni na Upravit svět.</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Vyberte možnost upravit svět.</gamepadText>
-      <mouseText>Klikněte na upravit svět.</mouseText>
+      <gamepadText>Vyber Upravit svět.</gamepadText>
+      <mouseText>Klikni na Upravit svět.</mouseText>
+      <touchText>Ťukni na Upravit svět.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Vyber Upravit svět.</gamepadText>
+      <mouseText>Klikni na Upravit svět.</mouseText>
+      <touchText>Ťukni na Upravit svět.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Vyberte možnost načíst svět.</gamepadText>
-      <mouseText>Klikněte načíst svět.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Vyberte možnost sdílet s přáteli.</gamepadText>
-      <mouseText>Klikněte na sdílet s přáteli.</mouseText>
+      <gamepadText>Vyber Načíst svět.</gamepadText>
+      <mouseText>Klikni na Načíst svět.</mouseText>
+      <touchText>Ťukni na Načíst svět.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Přesuňte kurzor na místo, kam chcete přidat nový objekt a stiskněte &lt;a&gt;.</gamepadText>
-      <mouseText>Levý klik &lt;leftmouse&gt; kdekoli na zem pro přidání nového objektu.</mouseText>
+      <gamepadText>Přesuň kurzor tam, kam chceš přidat nový objekt, a stiskni &lt;a&gt;.</gamepadText>
+      <mouseText>Klikni levým tlačítkem &lt;leftmouse&gt; kamkoli na zem a přidáš nový objekt.</mouseText>
+      <touchText>Dvakrát ťukni kamkoli na zem a přidáš nový objekt.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu nástroje.</mouseText>
+      <mouseText>Stiskni [esc] pro návrat do menu nástrojů.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Do menu nástrojů se vrátíš klávesou [esc] nebo ťuknutím mimo menu.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
-      <gamepadText>Stiskněte &lt;B&gt; pro návrat zpět.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat zpět.</mouseText>
+      <gamepadText>Stiskni &lt;B&gt; pro návrat zpět.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat zpět.</mouseText>
+      <touchText>Ťukni na pozadí nebo stiskni [esc] pro návrat zpět.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>Přesuňte kurzor na postavu.</gamepadText>
+      <gamepadText>Přesuň kurzor na postavu.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Přesuňte kurzor na prázdné místo.</gamepadText>
+      <gamepadText>Přesuň kurzor na prázdné místo.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Stiskněte &lt;Y&gt; pro naprogramování.</gamepadText>
-      <mouseText>Pravý klik na postavu a vyberte Naprogramovat.</mouseText>
-	  <touchText>Dvakrát klikněte na postavu a vyberte Naprogramovat.</touchText>
+      <gamepadText>Stiskni &lt;Y&gt; a začni programovat.</gamepadText>
+      <mouseText>Klikni na postavu pravým tlačítkem a vyber Naprogramovat.</mouseText>
+	  <touchText>Dvakrát ťukni na objekt a vyber Naprogramovat.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Stiskni &lt;Y&gt; a začni programovat.</gamepadText>
+      <mouseText>Klikni na postavu pravým tlačítkem a vyber Naprogramovat.</mouseText>
+      <touchText>Dvakrát ťukni na objekt a vyber Naprogramovat.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Ťukni na Naprogramovat.</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Stiskněte &lt;B&gt; pro zavření a návrat zpět do menu úprav.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat zpět do menu úprav.</mouseText>
+      <gamepadText>Stiskni &lt;B&gt; pro zavření a návrat do menu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do menu úprav.</mouseText>
+      <touchText>Stiskni [esc] pro návrat do menu úprav.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Stiskni &lt;B&gt; pro zavření a návrat do menu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do menu úprav.</mouseText>
+      <touchText>Ťukni na pozadí nebo stiskni [esc] pro návrat do menu úprav.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Stiskněte &lt;B&gt; pro zavření a návrat zpět do menu úprav.</gamepadText>
-      <mouseText>Stiskněte [esc] pro návrat do menu úprav.</mouseText>
+      <gamepadText>Stiskni &lt;B&gt; pro zavření a návrat do menu úprav.</gamepadText>
+      <mouseText>Stiskni [esc] pro návrat do menu úprav.</mouseText>
+      <touchText>Stiskni [esc] pro návrat do menu úprav.</touchText>
     </Crumb>
 
 
@@ -492,4 +619,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

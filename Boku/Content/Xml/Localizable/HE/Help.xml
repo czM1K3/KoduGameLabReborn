@@ -103,7 +103,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר אני מוחזק בידי ספינת אוויר, צבע עצמי אדום</description>
+      <description>כאשר ספינת אוויר מחזיקה אותי, לצבוע את עצמי באדום.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -132,7 +132,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר על שטח מסוים, ריפוי עצמי 10 נקודות.</description>
+      <description>כאשר אני על שטח מסוים, לרפא את עצמי ב-10 נקודות בריאות.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -145,7 +145,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר אני לא רואה כל קודו, לסיים את המשחק.</description>
+      <description>כאשר אני לא רואה אף קודו, לסיים את המשחק.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -255,7 +255,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>אם הציון שלי הוא מעל 20 נקודות, לנצח במשחק.</description>
+      <description>אם התוצאה שלי מעל 20 נקודות, לנצח במשחק.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -294,7 +294,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר אני רואה קודו להראות שמחה.</description>
+      <description>כאשר אני רואה קודו, להראות שמחה.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -322,7 +322,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר אני רואה קודו, לזהור באדום.</description>
+      <description>כאשר אני לא רואה קודו, לזהור באדום.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -448,7 +448,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר ירייה שלי פוגעת במוקש, להעלים אותו.</description>
+      <description>כאשר ירייה שלי פוגעת בספוטניק, להעלים אותו.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -706,7 +706,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כשאני שומע את צליל ארנה, שגר לב בחזקה דרך האוויר.</description>
+      <description>כאשר אני שומע את צליל הזירה, לשגר לב בחוזקה באוויר.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -721,7 +721,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר הטיל שלי פוגע בקודו ירוק, להוסיף 5 נקודות לציון אדום.</description>
+      <description>כאשר הטיל שלי פוגע בקודו ירוק, להוסיף 5 נקודות לתוצאה האדומה.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -759,7 +759,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>כאשר אני נתקל בסלע, הוסף נקודה אחת לצוות הכחול.</description>
+      <description>כאשר אני נתקל בסלע, להוסיף נקודה אחת לקבוצה הכחולה.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -840,7 +840,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור קודו שניתן להזיז. ידית היגוי שמאלית שולטת בתנועה. לחצן a גורם קודו לקפוץ.</description>
+              <description>צור קודו שאפשר לנהוג בו. הסטיק השמאלי שולט בתנועה. לחצן A גורם לקודו לקפוץ.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -865,7 +865,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור קודו שעוקב אחרי מסלול אדום.</description>
+              <description>צור קודו שעוקב אחרי מסלולים אדומים.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
@@ -883,7 +883,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור קודו המשתמש בדפים כדי לעבור בין שני אופני פעולה שונים. לחץ על לחצן A כדי להחליף בין זוהר אדום לזוהר כחול.</description>
+              <description>צור קודו שמשתמש בעמודים כדי לעבור בין שתי התנהגויות שונות. לחץ על לחצן A כדי לעבור בין זוהר אדום לזוהר כחול.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -938,7 +938,7 @@
       <value>
         <ActorHelp>
           <upid>filter.clam</upid>
-          <description>הצדפה היא דמות שיכולה להפתח ולהסגר.</description>
+          <description>הצדפה היא דמות שיכולה להיפתח ולהיסגר.</description>
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
@@ -978,7 +978,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>כוכב ים חי ביבשה אם במים.</description>
+          <description>כוכב ים חי ביבשה או במים.</description>
           <programs></programs>
         </ActorHelp>
       </value>
@@ -991,7 +991,7 @@
       <value>
         <ActorHelp>
           <upid>filter.lilypadsingle</upid>
-          <description>כיף לקפץ על חבצלות ים.</description>
+          <description>כיף לקפץ על חבצלות מים.</description>
           <programs></programs>
         </ActorHelp>
       </value>
@@ -1004,7 +1004,7 @@
       <value>
         <ActorHelp>
           <upid>filter.lilypad</upid>
-          <description>קבוצה של חבצלות ים.</description>
+          <description>קבוצה של חבצלות מים.</description>
           <programs></programs>
         </ActorHelp>
       </value>
@@ -1127,7 +1127,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור תותח שניתן להזיז. ידית היגוי שמאלית שולטת בתנועה. לחצן A גורם לתותח לקפוץ.</description>
+              <description>צור תותח שאפשר לנהוג בו. הסטיק השמאלי שולט בתנועה. לחצן A גורם לתותח לקפוץ.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1152,7 +1152,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור תותח שעוקב אחרי מסלול אדום.</description>
+              <description>צור תותח שעוקב אחרי מסלולים אדומים.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1170,7 +1170,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור תותח המשתמש בדפים כדי לעבור בין שני אופני פעולה שונים. לחץ על לחצן A כדי להחליף בין זוהר אדום לזוהר כחול.</description>
+              <description>צור תותח שמשתמש בעמודים כדי לעבור בין שתי התנהגויות שונות. לחץ על לחצן A כדי לעבור בין זוהר אדום לזוהר כחול.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1259,7 +1259,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור דג מעופף שניתן להזיז. ידית היגוי שמאלית שולטת בתנועה. לחצן A גורם לדג מעופף לקפוץ.</description>
+              <description>צור דג מעופף שאפשר לנהוג בו. הסטיק השמאלי שולט בתנועה.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1277,7 +1277,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור לתותח שעוקב אחרי מסלול אדום.</description>
+              <description>צור דג מעופף שעוקב אחרי מסלולים אדומים.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1295,7 +1295,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור לתותח המשתמש בדפים כדי לעבור בין שני אופני פעולה שונים. לחץ על לחצן A כדי להחליף בין זוהר אדום לזוהר כחול.</description>
+              <description>צור דג מעופף שמשתמש בעמודים כדי לעבור בין שתי התנהגויות שונות. לחץ על לחצן A כדי לעבור בין זוהר אדום לזוהר כחול.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1384,7 +1384,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור סילון שניתן להזיז. ידית היגוי שמאלית שולטת בתנועה. לחצן A גורם לסילון לקפוץ.</description>
+              <description>צור סילון שאפשר לנהוג בו. הסטיק השמאלי שולט בתנועה.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1402,7 +1402,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור סילון שעוקב אחרי מסלול אדום.</description>
+              <description>צור סילון שעוקב אחרי מסלולים ירוקים.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1420,7 +1420,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור סילון המשתמש בדפים כדי לעבור בין שני אופני פעולה שונים. לחץ על לחצן A כדי להחליף בין זוהר אדום לזוהר כחול.</description>
+              <description>צור סילון שמשתמש בעמודים כדי לעבור בין שתי התנהגויות שונות. לחץ על לחצן A כדי לעבור בין זוהר אדום לזוהר כחול.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1473,7 +1473,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>האונייה הוא ספינה היכולה לצוף על המים אך לא לעבור ביבשה.</description>
+          <description>האונייה היא כלי שיט שיכול לצוף על המים, אבל לא יכול לזוז ביבשה.</description>
           <upid>filter.floatbot</upid>
           <programs>
             <ExampleProgram>
@@ -1495,7 +1495,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור ספינה שמטיילת ויוצרת תפוחים בכל 10 שניות.</description>
+              <description>צור אונייה שמטיילת ויוצרת תפוחים בכל 10 שניות.</description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1536,11 +1536,11 @@
       </key>
       <value>
         <ActorHelp>
-          <description>אופנוע הוא מהיר, יכול לטפס גבעות תלולות ולדלג.</description>
+          <description>האופנוע מהיר, יכול לטפס על גבעות תלולות ולקפוץ.</description>
           <upid>filter.fastbot</upid>
           <programs>
             <ExampleProgram>
-              <description>צור אופנוע ניתן לשליטה. ידית היגוי שמאלית שולטת בתנועה. לחצן A גורם לסילון לקפוץ.</description>
+              <description>צור אופנוע שהשחקן שולט בו. הסטיק השמאלי שולט בתנועה. לחצן A גורם לאופנוע לקפוץ.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1578,7 +1578,7 @@
           <upid>filter.stick</upid>
           <programs>
             <ExampleProgram>
-              <description>ליצור במקל ניתן לשליטה. לחצנים Y ו- A פותחים וסוגרים את המקל. לחצן B יורה טיל.</description>
+              <description>צור מקל שהשחקן שולט בו. לחצנים Y ו-A פותחים וסוגרים את המקל. לחצן B יורה טיל.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1664,11 +1664,11 @@
       </key>
       <value>
         <ActorHelp>
-          <description>המאוורר מעיף עצמים הרחק ממנו בעולם.</description>
+          <description>אפשר לתכנת מאווררים לדחוף עצמים הרחק או למשוך אותם פנימה.</description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
-              <description>צור אור שמחפש ועוקב אחר צלחות מעופפות.</description>
+              <description>צור מאוורר שמחפש צלחות מעופפות ועוקב אחריהן.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1926,7 +1926,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור צלחת מעופפת שניתן להזיז. ידית היגוי שמאלית שולטת בתנועה שמאלה וימינה וידית היגוי ימנית יורה.</description>
+              <description>צור צלחת מעופפת שאפשר לנהוג בה. הסטיק השמאלי שולט בתנועה והסטיק הימני יורה.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1991,7 +1991,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>הבלון צף לאט באוויר ומשגיח מעל לכל. פעולה זו הופכת אותו שופט טוב למשחקים.</description>
+          <description>הבלון צף לאט באוויר ומשגיח על הכול מלמעלה. לכן הוא שופט טוב למשחקים.</description>
           <upid>filter.balloonbot</upid>
           <programs>
             <ExampleProgram>
@@ -2036,7 +2036,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>דיסקית מצוינת עבור משחקים מהירים כי היא טסה סביב ללא חיכוך ויכולה לדלג מבלי לאבד מהירות.</description>
+          <description>הדיסקית מצוינת למשחקים מהירים, כי היא טסה בלי חיכוך ויכולה לקפץ בלי לאבד מהירות.</description>
           <upid>filter.puck</upid>
           <programs></programs>
         </ActorHelp>
@@ -2064,7 +2064,7 @@
           <upid>filter.turtle</upid>
           <programs>
             <ExampleProgram>
-              <description>צור צב ניתן לנהיגה. ידית היגוי שמאלית שולטת בתנועה. לחצן A גורם לצב להתחבא בתוך שיריונו, בעוד לחצן Y גורם לו לצאת החוצה.</description>
+              <description>צור צב שאפשר לנהוג בו. הסטיק השמאלי שולט בתנועה. לחצן A גורם לצב להתחבא בתוך השריון, ולחצן Y פותח אותו.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2105,7 +2105,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>הדג מסתדר בצורה הטובה ביותר במים. ביבשה הוא פשוט נטוש.</description>
+          <description>הדג מסתדר הכי טוב במים. ביבשה הוא פשוט תקוע.</description>
           <upid>filter.swimfish</upid>
           <programs></programs>
         </ActorHelp>
@@ -2129,7 +2129,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>למוקש יש קוצים אשר יכולים להיחשף או להימשך. השתמש בפעולה פתח כדי להציג הדוקרנים ובפעולה סגור כדי להסתיר אותם.</description>
+          <description>למוקש יש קוצים שאפשר להוציא או להכניס. השתמש בפעולה פתח כדי להציג את הקוצים ובפעולה סגור כדי להסתיר אותם.</description>
           <upid>filter.mine</upid>
           <programs></programs>
         </ActorHelp>
@@ -2141,7 +2141,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>כאשר דמויות אחרות קופצות על התוף הם משוגרות לאוויר.</description>
+          <description>כאשר דמויות אחרות קופצות על התוף, הן משוגרות לאוויר.</description>
           <upid>filter.drum</upid>
           <programs></programs>
         </ActorHelp>
@@ -2213,7 +2213,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>התפוח טעים מאד וכיף להשליכו.</description>
+          <description>תפוחים טעימים מאוד וכיף לשגר אותם.</description>
           <upid>filter.fruit</upid>
           <programs></programs>
         </ActorHelp>
@@ -2225,7 +2225,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>ניתן לתכנת את הקרחונים בדיוק כמו כל דבר אחר.</description>
+          <description>קרחונים צפים בכל סוג של מים.</description>
           <upid>filter.iceBerg</upid>
           <programs></programs>
         </ActorHelp>
@@ -2297,7 +2297,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>ניתן לתכנת את כוכבים בדיוק כמו כל דבר אחר.</description>
+          <description>אפשר לתכנת את הכוכבים בדיוק כמו כל דבר אחר.</description>
           <upid>filter.star</upid>
           <programs></programs>
         </ActorHelp>
@@ -2413,7 +2413,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>מסלולים הם גמישים מאוד. באפשרותך להשתמש בהם כדי להגדיר מסלול עבור רובוט ללכת בו. בדרך כלל מסלולים בלתי נראים, אך הם יכולים להשתנות לכבישים או לקירות על-ידי שינוי סוג הנתיב. בעת תיכנות רובוט באפשרותך לומר באיזה צבע של מסלול ללכת. ניתן לשנות את הצבע של מסלול באותו אופן שבו שניתן לשנות את הצבע של רובוטים. באפשרויות העולם ניתן להפעיל איתור באגים במסלולים כדי להציג את המסלולים שאינם נראים בדרך כלל בעת הפעלת העולם שלך.</description>
+          <description>מסלולים הם גמישים מאוד. באפשרותך להשתמש בהם כדי להגדיר מסלול עבור רובוט ללכת בו. בדרך כלל מסלולים בלתי נראים, אך הם יכולים להשתנות לכבישים או לקירות על-ידי שינוי סוג המסלול. בעת תיכנות רובוט באפשרותך לומר באיזה צבע של מסלול ללכת. ניתן לשנות את הצבע של מסלול באותו אופן שבו ניתן לשנות את הצבע של רובוטים. בהגדרות העולם ניתן להפעיל איתור באגים במסלולים כדי להציג את המסלולים שאינם נראים בדרך כלל בעת הפעלת העולם שלך.</description>
           <upid>selector.followwaypoints</upid>
           <programs></programs>
         </ActorHelp>
@@ -2425,7 +2425,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>מסלולים הם גמישים מאוד. באפשרותך להשתמש בהם כדי להגדיר מסלול עבור רובוט ללכת בו. בדרך כלל מסלולים בלתי נראים בזמן ריצה. בעת תיכנות רובוט באפשרותך לומר באיזה צבע של מסלול ללכת. ניתן לשנות את הצבע של מסלול באותו אופן שבו שניתן לשנות את הצבע של רובוטים. באפשרויות העולם ניתן להפעיל איתור באגים במסלולים כדי להציג את המסלולים שאינם נראים בדרך כלל בעת הפעלת העולם שלך.</description>
+          <description>מסלולים הם גמישים מאוד. באפשרותך להשתמש בהם כדי להגדיר מסלול עבור רובוט ללכת בו. בדרך כלל מסלולים בלתי נראים בזמן ריצה. בעת תיכנות רובוט באפשרותך לומר באיזה צבע של מסלול ללכת. ניתן לשנות את הצבע של מסלול באותו אופן שבו ניתן לשנות את הצבע של רובוטים. בהגדרות העולם ניתן להפעיל איתור באגים במסלולים כדי להציג את המסלולים שאינם נראים בדרך כלל בעת הפעלת העולם שלך.</description>
           <upid>filter.pathplain</upid>
           <programs></programs>
         </ActorHelp>
@@ -2461,7 +2461,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>מסלולים אלה מאפשרות לך ליצור קירות בעולם המשחק שלך. על-ידי העלאת והורדת הצומת תוכל לשלוט בגובה הקירות.</description>
+          <description>מסלולים אלה מאפשרים לך ליצור קירות בעולם המשחק שלך. העלאה והורדה של הצומת קובעות את גובה הקירות.</description>
           <upid>filter.pathwall</upid>
           <programs></programs>
         </ActorHelp>
@@ -2523,7 +2523,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>צור משוטט מאדים שמוצא וסורק אבנים שאינן ידועות.</description>
+              <description>צור משוטט מאדים שמוצא וסורק סלעים לא מוכרים.</description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>

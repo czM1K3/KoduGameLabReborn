@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Loftbelgur</balloon>
     <bigYucca1>Tré</bigYucca1>
-    <bigYucca2>Tré</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Skeyti</bullet>
     <cloud>Ský</cloud>
@@ -47,7 +46,6 @@
     <wayPoint>Slóð</wayPoint>
     <windBlimp>Vindbelgur</windBlimp>
     <wisp>Hnoðri</wisp>
-    <pipe>Rör</pipe>
     <pipestraight>Beint rör</pipestraight>
     <pipecross>Krossrör</pipecross>
     <pipecorner>Hornrör</pipecorner>
@@ -87,48 +85,61 @@
     <back>Til baka</back>
     <exitTutorial>Hætta leiðsögn</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Skrá inn</signInTitle>
+    <signOutTitle>Skrá út</signOutTitle>
+    <newUserTitle>Bæta við nýjum höfundi</newUserTitle>
+    
+    <creator>Höfundur</creator>
+    <currentlySignedInAs>Nú skráð inn sem :</currentlySignedInAs>
+    <pin>PIN-númer</pin>
+    <pinError>Rangt PIN-númer</pinError>
+    <pinTooShort>Of stutt, þarf 4 tölustafi.</pinTooShort>
+    <pinTooSimple>Of einfalt.</pinTooSimple>
+
+    <keepSignedIn>Halda mér innskráðum þegar Kodu lokar.</keepSignedIn>
+
+    <ok>Í lagi</ok>
+    <cancel>Hætta við</cancel>
+    <signOut>Skrá út</signOut>
+
+    <helpText>Velkomin á innskráningarsíðu Kodu.  Hér getur þú búið til nýjan aðgang eða skráð þig inn á aðgang sem er til.
+
+Til að búa til nýjan aðgang velur þú höfundarnafn og PIN-númer.  Höfundarnafnið birtist á heimunum sem þú býrð til.  Þannig finnur þú heimana þína bæði í Kodu og á vefsvæði Kodu-samfélagsins.  Til öryggis á netinu skaltu velja höfundarnafn sem er bara fornafnið þitt eða, enn betra, gælunafn.  Ekki nota eftirnafnið þitt, netfangið þitt eða aðrar upplýsingar sem gætu sýnt hver þú ert á netinu, því nafnið sést ef þú setur heima á vefsvæði Kodu-samfélagsins.
+
+PIN-númerið á að vera 4 tölustafir.  Það er leyniorðið þitt.  Einföld mynstur eins og 1111 eða 1234 eru ekki leyfð.
+
+Þegar þú hefur búið til aðgang getur þú notað sama höfundarnafn og PIN-númer til að skrá þig inn.
+
+Þú þarft ekki að búa til aðgang.  Þá smellir þú bara á 'Í lagi' og ert skráður inn á gestaaðganginn.
+
+Þú getur hvenær sem er búið til nýjan aðgang með því að velja nýtt höfundarnafn og PIN-númer.</helpText>
+
+    <helpTextShort>Til öryggis á netinu skaltu velja höfundarnafn sem er bara fornafnið þitt eða, enn betra, gælunafn.  Ekki nota eftirnafnið þitt, netfangið þitt eða aðrar upplýsingar sem gætu sýnt hver þú ert á netinu.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>TAKA UPP ÞRÁÐINN</resume>
     <new>NÝR HEIMUR</new>
     <play>HLAÐA HEIMI</play>
-    <learning>LÆRA</learning>
-    <share>DEILA</share>
+    <import>FLYTJA INN AF SKJÁBORÐI</import>
     <options>VALKOSTIR</options>
     <help>HJÁLP</help>
     <exit>HÆTTA Í KODU</exit>
-    <storageWarn>Vinsamlegast settu minniseininguna aftur í.  Ýttu svo á A.</storageWarn>
-    <storageAction> Áfram</storageAction>
-    <storageFailed>
-      Það hefur komið upp villa í undirliggjandi minnisgeymslu.
-      Engin gögn hafa tapast.
-      Vinsamlegast endurræsa Kodu.
-    </storageFailed>
-    <storageFailedAction>Hætta í Kodu</storageFailedAction>
-    <corruptStorageMessage>Annaðhvort er geymslutækið sem þú valdir bilað eða gögnin skemmd.  Vinsamlegast veldu annað tæki.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu þarf geymslutæki til að geta keyrt.  Vinsamlegast veldu tæki.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Svo virðist sem Kodu hafi frosið síðast.  Viltu reyna að endurheimta heiminn þinn?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Þú ert skráð(ur) inn sem </webSignOutMessage0>
-    <webSignOutMessage1>.  Viltu skrá þig út?</webSignOutMessage1>
-    <newWebSite>Hæ! Við erum með vefsetur þar sem þú getur deilt heimum þínum með öðrum. Smelltu til að skoða það.</newWebSite>
-    <continueToMain>Smelltu á einhvern annan stað til að fara í aðalvalmyndina.</continueToMain>
+    <paused>Kodu er í bið.  Stækkaðu gluggann í fulla breidd til að halda áfram.</paused>
   </mainMenu>
 
   <programming>
     <page>Blað</page>
-    <defaultSayString></defaultSayString>
     <back>Til baka</back>
     <save>Vista</save>
-    <fullScreen>Sýna textann eins og hann birtist hér</fullScreen>
+    <fullScreen>Allur skjárinn</fullScreen>
     <thoughtBalloonSequential>Sýna í talblöðru, birta línur í röð</thoughtBalloonSequential>
     <thoughtBalloonRandom>Sýna í talblöðru, velja línur af handahófi</thoughtBalloonRandom>
 
     <triggerAtBeginning>Túlka um leið og ég heyri.</triggerAtBeginning>
     <triggerAtEnd>Túlka eftir að ég heyri.</triggerAtEnd>
-
-    <titleXbox>Forritun</titleXbox>
-    <sayStringPromptXbox>Færðu inn texta</sayStringPromptXbox>
 
     <when>Þegar</when>
     <do>Þá</do>
@@ -148,24 +159,12 @@
   <miniHub>
     <minihub>Heimavalmynd</minihub>
     <emptyLevel>Nýr tómur heimur</emptyLevel>
-    <unlock>Aflæsa heilum leik</unlock>
     <reset>Spila heim</reset>
     <edit>Breyta heimi</edit>
     <save>Vista heiminn</save>
     <load>Hlaða heimi</load>
-    <sharing>Deila með vinum</sharing>
-    <publish>Deila með samfélaginu</publish>
     <print>Prenta kóða fyrir borðið</print>
-    <options>Valkostir</options>
     <quit>Til baka í aðalvalmynd</quit>
-
-    <shareSuccessMessage>Heimurinn þinn hefur verið afritaður yfir á Community svæðið.  Takk fyrir að deila.</shareSuccessMessage>
-    <noSharingMessage>Það er ekki hægt að deila þessa stundina.</noSharingMessage>
-    <oldBuildMessage>Það er komin ný útgáfa af Kodu.  Vinsamlegast uppfærðu í hana áður en þú tengist Community svæðinu.</oldBuildMessage>
-    <newBuildMessage>Það er komin ný útgáfa af Kodu.  Vinsamlegast lokaðu forritinu og uppfærðu í nýju útgáfuna.</newBuildMessage>
-
-    <signedInMessage>Þú ert skráð(ur) inn sem: </signedInMessage>
-    <signedOutMessage>Þú ert ekki skráð(ur) inn.  Viltu skrá þig inn áður en þú hleður upp?</signedOutMessage>
 
   </miniHub>
 
@@ -189,6 +188,7 @@
     <worldTweak>Breyta stillingum heims</worldTweak>
     <paste>Líma</paste>
     <empty>tómt</empty>
+    <rename>Endurnefna</rename>
 
     <program>Forrita</program>
     <objectTweak>Breyta stillingum</objectTweak>
@@ -217,98 +217,32 @@
 
   <shareHub>
     <appName>Kodu leikjaverkstæði</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>INN Í DEILIHERBERGIÐ</startSharing>
-    <withYourHomies>(Senda vinum boð fyrst)</withYourHomies>
-    <cmdInvite>BOÐ</cmdInvite>
-    <cmdJoin>TENGJAST</cmdJoin>
-    <cmdStart>BYRJA</cmdStart>
-    <statusJoined>TENGT</statusJoined>
-    <statusJoining>TENGIST</statusJoining>
-    <statusJoinable>TENGJAST!</statusJoinable>
-    <statusInvited>BOÐIÐ</statusInvited>
-    <statusSharing>DEILT</statusSharing>
-    <statusOffline>ótengt</statusOffline>
-    <presenceSharing>Deilt</presenceSharing>
-    <presenceInvitedYou>Bauð þér</presenceInvitedYou>
-    <presenceAtShareHub>Í deilimiðstöð</presenceAtShareHub>
-    <presenceConnectedToYou>Tengt þér</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Tengist deiliherbergi, vinsamlegast bíða...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Er að opna skjámynd boðs, vinsamlegast bíða...</messageOpeningInviteGuide>
-
-    <invite>Bjóða vinum að deila með þér (eða tengjast deilifundi sem er í gangi)</invite>
-    <friend>vinur</friend>
-    <friends>vinir</friends>
-    <invited>boð</invited>
-    <start>Ýttu á Byrja &lt;start&gt; þegar þú vilt til að byrja að deila.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>HJÁ MÉR</localTitle>
-    <sharingTitle>Í DEILINGU</sharingTitle>
 
     <noMatch>Engir heimar uppfylla valið</noMatch>
     <noLevels>Engir heimar fundust</noLevels>
     <searching>Er að leita...</searching>
-    <waitingForOthers>Bíð eftir öðrum...</waitingForOthers>
-    <yourHost>Gestgjafi þinn:</yourHost>
-    <gamerCountFmt>Deilt með {0} spilurum</gamerCountFmt>
-
-    <myWorldsTab>Mín verk</myWorldsTab>
-    <starterWorldsTab>Byrjendaheimar</starterWorldsTab>
-    <downloadsTab>Niðurhöl</downloadsTab>
-    <missionsTab>Leiðangrar</missionsTab>
-
-    <deleteWorld>Eyða heimi</deleteWorld>
-    <oldSortBy>Raða eftir </oldSortBy>
-    <world>Heimur</world>
-    <oldCreator>Höfundur</oldCreator>
     <date>Dagsetning</date>
-    <worldCount> Heimur</worldCount>
-    <worldsCount> Heimar</worldsCount>
-    <separator>|</separator>
 
     <title>TITILL</title>
     <tags>Merki</tags>
     <creator>HÖFUNDUR</creator>
     <description>LÝSING</description>
-    <rating>EINKUNN</rating>
-    <vote>ATKVÆÐI</vote>
-    <share>Deila</share>
-    <unshare>Deila ekki</unshare>
     <editTags>Breyta merkjum</editTags>
-    <sendTo>Senda til &gt;</sendTo>
     <delete>Eyða</delete>
     <sortBy>Röðun:</sortBy>
-    <showOnly>Sýna:</showOnly>
     <authoredBy>eftir</authoredBy>
-    <actions>Aðgerðir</actions>
     <playLevel>Spila</playLevel>
     <editLevel>Breyta</editLevel>
     <export>Flytja út</export>
     <exportDialogTitle>Hvert viltu flytja skrána?</exportDialogTitle>
     <exportMultiDialogTitle>Hvert viltu flytja skrána (ásamt öllum áföstum borðum)?</exportMultiDialogTitle>
-    <exportPackageString>[Pakki]</exportPackageString>
     <videoOut>Myndband út</videoOut>
-    <download>Niðurhal</download>
-    <downloads>Niðurhöl</downloads>
     <attach>Festa við</attach>
     <back>Til baka</back>
-    <scroll>FLETTA V/H</scroll>
-    <moreLikeThis>MEIRA LÍKT ÞESSU</moreLikeThis>
-    <previousPage><![CDATA[< Blað]]></previousPage>
-    <nextPage><![CDATA[Blað >]]></nextPage>
-    <thumbsUp>Hrós &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Líkar ekki &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Flagga misnotkun&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Flagg af &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-
-    <tag>Merki</tag>
-    <puzzle>Þraut</puzzle>
-    <adventure>Ævintýri</adventure>
-    <other>Annað</other>
-
-    <showSharing>Vinir</showSharing>
     <showMyWorlds>Mínir heimar</showMyWorlds>
     <showDownloads>Niðurhöl</showDownloads>
     <showLessons>Kennsla</showLessons>
@@ -319,19 +253,13 @@
     <sortDate>Dagsetning</sortDate>
     <sortCreator>Höfundur</sortCreator>
     <sortTitle>Titill</sortTitle>
-    <sortRating>Einkunn</sortRating>
+    <sortRank>Einkunn</sortRank>
 
-    <sharingCloseSessionConfirmMessage>Loka deiliherbergi? Allir notendur verða að hætta.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Yfirgefa deiliherbergi? Það verður hætt við öll niðurhöl.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Deiliherbergi lokað. {0}.</sharingSessionEndedMessageFmt>
-
-    <loadingLevelMessage>Hleð heimi, vinsamlegast bíða...</loadingLevelMessage>
-    <deletingLevelMessage>Eyði heimi, vinsamlegast bíða...</deletingLevelMessage>
-    <exportingLevelMessage>Flyt heim út, vinsamlegast bíða...</exportingLevelMessage>
+    <loadingLevelMessage>Hleð heimi, vinsamlegast bíddu...</loadingLevelMessage>
+    <deletingLevelMessage>Eyði heimi, vinsamlegast bíddu...</deletingLevelMessage>
 
     <levelNotFirstMessage>Þetta borð hefur önnur borð sem tengjast því. Viltu hlaða inn fyrsta borðinu í keðjunni?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Þetta borð er hluti af keðju með slitnar tengingar - sum borðin munu ekki tengjast rétt.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Þetta borð er nú þegar hluti af of langri keðju af tengdum borðum. Þú getur ekki bætt við tengingum án þess að fjarlægja einhver borð fyrst.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Það er ekki hægt að tengja borð í hring. Vinsamlegast tengdu við borð sem er ekki nú þegar í þessari keðju.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Það er búið að tengja við þetta borð. Ef þú heldur áfram verður fyrri tengingin fjarlægð.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Heiti eða útgáfa virðist hafa breyst.
@@ -340,11 +268,6 @@
     <brokenLevelExportMessage>Þetta borð er með slitnar tengingar. Lagaðu borðið með því að uppfæra eða fjarlægja tengingarnar áður en flutt er út.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Þetta borð er með slitnar tengingar. Lagaðu borðið með því að uppfæra eða fjarlægja tengingarnar áður en því er deilt.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Þetta borð var með áföst tengd borð.  Öllum áföstum borðum hefur verið halað niður.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Þetta borð er með áföst tengd borð.  Ef því er deilt mun það einnig deila öllum áföstum borðum. Halda áfram?</confirmLinkedShareMessage>
-
-    <sendToAll>Senda öllum</sendToAll>
-
-    <updateAvailableMessageFmt>Ný uppfærsla á Kodu Game Lab er tiltæk! Til að geta deilt með {0}, verður þú að hætta og hala Kodu niður aftur.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -353,30 +276,12 @@
     <previousLevelNotFound>Aðgerðin "Fyrra borð" fannst, en annað hvort er þetta borð ekki með tengingu frá öðru borði eða hún er ógild.  Vinsamlegast uppfærðu tenginguna eða reyndu aftur að hala borðinu niður.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Velja heim</title>
-    <attach>Festa við</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Þú skráðir þig út</clientSignedOut>
-    <hostEndedSession>Gestgjafi sleit deilifundinum</hostEndedSession>
-    <removedByHost>Gestgjafi fjarlægði þig</removedByHost>
-    <disconnected>Aftengt</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Sýnishorn</sampleTool>
-    <paintMaterialTool>Skipta um efni</paintMaterialTool>
     <heightMapTool>Hækka/Lækka</heightMapTool>
-    <deleteTool>Eyða efni</deleteTool>
     <noiseTool>Ójafnt/Jafnt</noiseTool>
-    <hillTool>Hæð</hillTool>
-    <minMaxTool>Fletja</minMaxTool>
     <levelTool>Fletja</levelTool>
     <addTool>Efni</addTool>
     <waterAdd>Vatn</waterAdd>
-    <roadTool>Fletja slóð</roadTool>
     <delObjTool>Eyða</delObjTool>
     <tooManyLights>Því miður getur þú ekki bætt við enn einu ljósi.  Það má aðeins hafa 8 ljós í hverjum heimi.</tooManyLights>
     <balloonText>
@@ -424,6 +329,7 @@
     <debugPathFollow>Villuleit: notkun slóða</debugPathFollow>
     <debugDisplayCollisions>Villuleit: sýna upplýsingar um árekstra</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Villuleit: sýna línur fyrir sjón og heyrn</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Villuleit: sýna virkt forritunarblað</debugDisplayCurrentPage>
     <foleyVolume>Styrkur hljóða</foleyVolume>
     <musicVolume>Styrkur tónlistar</musicVolume>
 
@@ -484,11 +390,11 @@
 
   <editObjectParams>
     <help>Hjálp</help>
-    <ok>Í lagi</ok>
     <back>Til baka</back>
-    <moreInfo>Ýttu á &lt;y&gt; til að fá meiri upplýsingar.</moreInfo>
     <pushRange>Áhrifasvið þegar ýtt er</pushRange>
     <pushStrength>Afl þegar ýtt er</pushStrength>
+    <renameTitle>Endurnefna þennan hlut</renameTitle>
+    <rename>Endurnefna</rename>
     <lightrange>Áhrifasvið ljóss</lightrange>
     <immobile>Kyrrstæður</immobile>
     <invulnerable>Óvinnandi</invulnerable>
@@ -496,25 +402,25 @@
     <maxCreated>Mesti fjöldi</maxCreated>
     <mute>Þögull</mute>
     <stayAboveWater>Haldast ofan vatns</stayAboveWater>
-    <loudness>Hávaði</loudness>
     <hearing>Heyrn</hearing>
     <nearByDistance>Nálægð</nearByDistance>
     <farAwayDistance>Fjarlægð</farAwayDistance>
     <showSensors>Sýna nema</showSensors>
     <showHitPoints>Sýna heilsu</showHitPoints>
-    <maxHitPoints>Heilsa í byrjun</maxHitPoints>
+    <maxHitPoints>Mesta heilsa</maxHitPoints>
     <camouflaged>Felulitaður</camouflaged>
     <kickStrength>Afl sparks</kickStrength>
     <kickRate>Tími milli sparka</kickRate>
     <reScale>Stærðarhlutfall</reScale>
+    <holdDistance>Haldfjarlægð</holdDistance>
     <movementSpeedMultiplier>Stuðull fyrir hraða áfram</movementSpeedMultiplier>
     <turningSpeedMultiplier>Stuðull fyrir snúningshraða</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Stuðull fyrir hröðun áfram</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Stuðull fyrir hröðun snúnings</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Stuðull fyrir lóðréttan hraða</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Stuðull fyrir lóðrétta hröðun</verticalAccelerationMultiplier>
     <bounciness>Fjaðurmagn</bounciness>
     <friction>Viðnám</friction>
-    <memoryLifetime>Líftími minnis</memoryLifetime>
 
     <blipDamage>Skaðsemi kúluskots</blipDamage>
     <blipReloadTime>Hleðslutími kúluskots</blipReloadTime>
@@ -535,14 +441,10 @@
 
     <glowAmt>Styrkleiki glóðar</glowAmt>
     <glowLights>Ljósstyrkleiki glóðar</glowLights>
-    <glowEmission>Glóð lýsir sjálfan</glowEmission>
+    <glowEmission>Sjálfslýsing glóðar</glowEmission>
     <displayLOS>Villuleit: Línur að hindrunum</displayLOS>
     <displayLOP>Villuleit: Línur fyrir sjón og heyrn</displayLOP>
-
-    <cameraFollow>Myndavél eltir</cameraFollow>
-    <cameraFollowUserControlled>Aðeins ef stýrt af notanda</cameraFollowUserControlled>
-    <cameraFollowAlways>Alltaf</cameraFollowAlways>
-    <cameraFollowNever>Aldrei</cameraFollowNever>
+    <displayCurrentPage>Sýna virkt forritunarblað.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -550,45 +452,42 @@
     <showToolTips>Sýna tækjalýsingar</showToolTips>
     <showHints>Sýna vísbendingar</showHints>
     <restoreDisabledHints>Endurheimta óvirkar vísbendingar</restoreDisabledHints>
+    <showFramerate>Sýna rammatíðni</showFramerate>
     <modalToolMenu>Opinni tækjavalmynd stýris verður að loka</modalToolMenu>
+    <buttonIcons>Hnappamyndir stýris</buttonIcons>
+    <buttonIconsAuto>Eftir stýri</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Magn hjálpar í mynd</helpLevel>
     <lowHelp>Engin</lowHelp>
     <midHelp>Einhver</midHelp>
     <highHelp>Öll</highHelp>
+    <language>Tungumál</language>
     <invertYAxis>
-      Pinni f. bóta upp/niður:
+      Víxla pinna, bóti upp/niður:
     </invertYAxis>
     <invertXAxis>
-      Pinni f. snúning bóta:
+      Víxla pinna, snúningur bóta:
     </invertXAxis>
     <invertCamY>
-      Pinni f. horn myndavélar:
+      Víxla pinna, halli myndavélar:
     </invertCamY>
     <invertCamX>
-      Pinni f. snún. myndavélar:
+      Víxla pinna, snún. myndavélar:
     </invertCamX>
-    <overscan>% yfirskönnunar</overscan>
     <terrainSpeed>Hraði breytinga á landi</terrainSpeed>
-    <uiVolume>Hljóðstyrkur almennt</uiVolume>
+    <uiVolume>Hljóðstyrkur viðmóts</uiVolume>
     <foleyVolume>Styrkur hrifhljóða</foleyVolume>
     <musicVolume>Styrkur tónlistar</musicVolume>
-    <acceptSentLevels>Deiling: Samþykkja sendan heim</acceptSentLevels>
-    <autoReshareLevels>Deiling: Sjálfkrafa endurdeila heimi</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Deiling: Sjálfkrafa niðurhala eftirlæti</autoDownloadFavoriteLevels>
-    <checkForUpdates>Athuga með uppfærslur við ræsingu</checkForUpdates>
-    <sendInstrumentation>Safna notkunarupplýsingum</sendInstrumentation>
     <viewCodeOfConduct>Hegðunarreglur</viewCodeOfConduct>
-    <viewPrivacyStatement>Persónuvernd</viewPrivacyStatement>
+    <viewPrivacyStatement>Persónuvernd og vafrakökur</viewPrivacyStatement>
     <viewEULA>Leyfissamningur notanda</viewEULA>
     <viewButtonLabel>Lesa</viewButtonLabel>
-    <showIntroVideo>Sýna myndband við næstu ræsingu</showIntroVideo>
-    <persistWebLogin>Muna innskráningu á vefsetrið</persistWebLogin>
     <showTutorialDebug>Sýna upplýsingar um villur í kennslu.</showTutorialDebug>
+    <changeLanguageMessage>Til að skipta um tungumál þarf að loka Kodu og ræsa aftur.  Viltu loka Kodu?</changeLanguageMessage>
+    <noContinue>Nei, halda áfram</noContinue>
+    <yesQuitKodu>Já, loka Kodu</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Ný viðfangsefni hafa verið sett í niðurhalsmöppuna þína.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Breyta þessum heimi</edit>
@@ -598,14 +497,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Færðu inn nýtt heiti fyrir heiminn:</newNamePrompt>
     <saveChangesPrompt>Vista breytingar?</saveChangesPrompt>
     <deletePrompt>Eyða þessum heimi?</deletePrompt>
     <deleteLinkedPrompt>Þessi heimur er tengdur öðrum heimum.  Sé honum eytt slitna tengingarnar.  Halda áfram?</deleteLinkedPrompt>
     <linkedLevelExport>Þessi heimur er tengdur öðrum heimum.  Öll tengd borð verða flutt út.</linkedLevelExport>
     <levelExported>Borðið flutt út til : </levelExported>
     <logonPrompt>Færðu inn notandanafnið þitt.  Það verður notað sem nafn höfundar fyrir borðin sem þú býrð til.</logonPrompt>
-    <reportAbusePrompt>Viltu tilkynna þetta borð sem óviðeigandi?</reportAbusePrompt>
     <save>Vista</save>
     <back>Til baka</back>
     <ok>Í lagi</ok>
@@ -614,13 +511,7 @@
     <cancel>Hætta við</cancel>
     <discard>Fleygja</discard>
     <delete>Eyða</delete>
-    <quitKodu>Hætta í Kodu</quitKodu>
-    <resume>Halda áfram</resume>
-    <upload>Hlaða upp</upload>
-    <uploadAnonymous>Nafnlaus</uploadAnonymous>
-    <signIn>Skrá inn</signIn>
     <signOut>Skrá út</signOut>
-    <changeUser>Skipta um notanda</changeUser>
     <yes>Já</yes>
     <no>Nei</no>
   </textDialog>
@@ -860,6 +751,11 @@
       <alias>castle</alias>
       <alias>kastali</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>skel</alias>
+    </clam>
     <cloud>
       <alias>cloud</alias>
       <alias>ský</alias>
@@ -881,6 +777,11 @@
       <alias>smiðja</alias>
       <alias>verksmiðja</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>vifta</alias>
+    </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
@@ -904,6 +805,14 @@
       <alias>ísjaki</alias>
       <alias>jaki</alias>
     </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>blek</alias>
+      <alias>blekský</alias>
+    </inkjet>
     <jet>
       <alias>jet</alias>
       <alias>þota</alias>
@@ -912,8 +821,13 @@
       <alias>light</alias>
       <alias>ljós</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>vatnalilja</alias>
+    </lilypad>
     <mine>
-      <alias>light</alias>
+      <alias>mine</alias>
       <alias>sprengja</alias>
     </mine>
     <missile>
@@ -926,6 +840,11 @@
       <alias>pushpad</alias>
       <alias>hnappur</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>rör</alias>
+    </pipe>
     <puck>
       <alias>puck</alias>
       <alias>pukkur</alias>
@@ -963,10 +882,20 @@
       <alias>saucer</alias>
       <alias>diskur</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>sægras</alias>
+    </seagrass>
     <star>
       <alias>star</alias>
       <alias>stjarna</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>krossfiskur</alias>
+    </starfish>
     <stick>
       <alias>stick</alias>
       <alias>stickboy</alias>
@@ -998,6 +927,7 @@
       <alias>skjaldbaka</alias>
     </turtle>
     <octopus>
+      <alias>octo</alias>
       <alias>octopus</alias>
       <alias>kolkrabbi</alias>
     </octopus>
@@ -1009,6 +939,10 @@
       <alias>wisp</alias>
       <alias>hnoðri</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -1260,31 +1194,26 @@
     <noLabel>Autt</noLabel>
     <create>Búa til hlut sem dæmi</create>
     <choose>Velja</choose>
-    <noExamples>Það eru engin dæmi fyrir þennan hlut.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Setja inn</insert>
     <examples>Dæmi</examples>
     <change>Breyta</change>
     <add>Bæta við</add>
-    <remove>Fjarlægja</remove>
     <group>hópur</group>
     <groupDesc><![CDATA[Ýttu á <a> til að fá meira...]]></groupDesc>
 
     <pageHandleLabel>Blaðahaldari</pageHandleLabel>
     <pageHandleDesc><![CDATA[Forritið þitt getur haft allt að tólf blöð.  Notaðu aðgerðina Fara á til að fara á annað blað.]]></pageHandleDesc>
     <rowHandleLabel>Handfang raðar</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Notaðu <vg> til að klippa og <hg> til að líma raðir.  Tölurnar gefa til kynna í hvaða röð reglurnar eru túlkaðar.]]></rowHandleDesc>
+    <rowHandleDesc>Notaðu &lt;lt&gt; til að klippa og &lt;rt&gt; til að líma raðir.  Tölurnar gefa til kynna í hvaða röð reglurnar eru túlkaðar.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
     <change>Breyta</change>
     <save>Vista</save>
     <cancel>Hætta við</cancel>
-    <quickSave>Vista</quickSave>
     <name>Heiti : </name>
-    <creator>Höfundur : </creator>
     <description>Lýsing : </description>
     <version>útg.</version>
     <tags>Merki :</tags>
@@ -1294,18 +1223,11 @@
     <overwrite>Vista</overwrite>
     <back>Til baka</back>
     <incrementVersion>Vista nýja útgáfu</incrementVersion>
-
-    <titleXbox>Vista heiminn</titleXbox>
-    <namePromptXbox>Færðu inn nýtt heiti fyrir heiminn.</namePromptXbox>
-    <creatorPromptXbox>Færðu inn nafn höfundar fyrir heiminn.</creatorPromptXbox>
-    <descriptionPromptXbox>Færðu inn lýsingu á heiminum.</descriptionPromptXbox>
-    <descriptionPromptPC>Smelltu hér og færðu inn lýsingu á heiminum með lyklaborðinu</descriptionPromptPC>
+    <safetyWarning>Til öryggis á netinu skaltu ekki setja nafnið þitt, netfang eða veffang í heiti eða lýsingu heimsins.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Þú verður að hafa að minnsta kosti eitt leikjastýri tengt til að geta spilað Kodu. Vinsamlegast tengdu stýri.</noControllerMoron>
-    <noControllerAction> Áfram</noControllerAction>
     <unPluggedMoron>Stýri hefur aftengst. Ýttu á A hnappinn þegar þú vilt halda áfram.</unPluggedMoron>
     <unPluggedAction> Áfram</unPluggedAction>
   </gamePadInputDialog>
@@ -1333,13 +1255,13 @@
 
     <resourceMeterToast>Of mikið efni!</resourceMeterToast>
     <resourceMeterModal>
-      Nýtingarmælirinn hægra megin á skjánum sýnir að þú ert að nota næstum alla vinnslugetu tækisins. Þetta getur leitt til hægvirkni og slitrótta hreyfinga.
+      Nýtingarmælirinn hægra megin á skjánum sýnir að þú ert að nota næstum alla vinnslugetu tækisins. Þetta getur leitt til hægvirkni og slitróttra hreyfinga.
       Bæði landslag og hlutir auka nýtingu þannig að fækkun annars hvors getur bætt hraða leiksins.
     </resourceMeterModal>
 
     <fullResourceToast>Hámarksnýtingu náð.</fullResourceToast>
     <fullResourceModal>
-      Hljóðið sem heyrist og nýtingarmælirinn hægra megin á skjánum gefa bæði til kynna að þú ert að nýta alla þá vinnslugetu tækisins sem heimurinn hefur aðgang að.
+      Hljóðið sem heyrist og nýtingarmælirinn hægra megin á skjánum gefa bæði til kynna að þú sért að nýta alla þá vinnslugetu tækisins sem heimurinn hefur aðgang að.
       Þegar svo er getur þú ekki bætt meira landslagi eða hlutum við leikinn.
       Bæði landslag og hlutir auka nýtingu þannig að fækkun annars hvors getur bætt hraða leiksins.
     </fullResourceModal>
@@ -1378,8 +1300,8 @@
     <gamepadNoFilterModal>
       Þegar hlutur er forritaður fyrir stýri verður líka að taka fram hvaða hnappa eða pinna á að nota.
       Til dæmis:
-      Þegar <![CDATA[<stýri><vinstripinni>]]> Þá Hreyfast
-      Þegar <![CDATA[<stýri><ahnappur>]]> Þá Skjóta
+      Þegar &lt;gamepad&gt;&lt;leftstick&gt; Þá Hreyfast
+      Þegar &lt;gamepad&gt;&lt;abutton&gt; Þá Skjóta
     </gamepadNoFilterModal>
 
     <switchNoTargetToast>Þú forritaðir að fara á blað en gleymdir að taka fram hvaða blað.</switchNoTargetToast>
@@ -1391,11 +1313,6 @@
     
   </toast>
 
-  <error>
-    <xna2required>Kodu þarf XNA útgáfu 3.0 til að geta keyrt.  Vinsamlegast settu það upp og reyndu svo aftur.</xna2required>
-    <outOfDiskSpace>Tókst ekki að vista. Það getur verið að diskurinn sé fullur.  Vinsamlegast athugaðu með diskplássið áður en þú endurræsir Kodu.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 samhæfni</noncomplianttouch_title>
     <noncomplianttouch>Snertitækið sem fannst er ekki Windows 8 samhæft svo ekki er víst að það skynji rétt allar snertibendingar í Kodu.
@@ -1403,19 +1320,13 @@
 Vinsamlegast notaðu samhæft tæki eða notaðu aðrar inntaksaðferðir ef tækið þitt bregst ekki rétt við snertibendingum.</noncomplianttouch>
   </warning>
 
-
-  <terrainProcess>
-    <pack>Fínstilli gögn - Vinsamlegast bíða</pack>
-    <unpack>Afpakka gögnum - Vinsamlegast bíða</unpack>
-  </terrainProcess>
-
   <genres>
     <all>Allt</all>
     <action>Hasar</action>
     <adventure>Ævintýri</adventure>
     <puzzle>Þraut</puzzle>
-    <racing>Kapp</racing>
-    <rpg>Hlutverk</rpg>
+    <racing>Kappakstur</racing>
+    <rpg>Hlutverkaleikur</rpg>
     <shooter>Skotleikur</shooter>
     <sports>Íþróttir</sports>
     <strategy>Kænska</strategy>
@@ -1435,23 +1346,5 @@ Vinsamlegast notaðu samhæft tæki eða notaðu aðrar inntaksaðferðir ef tæ
     <downloads>Niðurhöl</downloads>
   </genres>
 
-  <shareFeedEvent>
-    <isJoiningFmt>{0} er að tengjast.</isJoiningFmt>
-    <hasJoinedFmt>{0} hefur tengst.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} hefur tengst með eldri útgáfu af Kodu og getur því ekki deilt með þér.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} hefur aftengst.</hasLeftFmt>
-    <isDownloadingFmt>{0} er að hala niður '{1}' frá {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} hefur lokið við að hala niður '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} hefur fengið boð.</invitedFmt>
-    <noOneInvited>Engum vinum hefur verið boðið. Ýttu á &lt;B&gt; til að bjóða vinum.</noOneInvited>
-    <startedSharingFmt>{0} hefur byrjað að deila '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} hefur hætt að deila '{1}'.</stoppedSharingFmt>
-    <hostEntered>Gestgjafi hefur tengst.</hostEntered>
-    <waitingForHost>Bíð eftir að gestgjafi tengist.</waitingForHost>
-    <levelSentToMeFmt>{0} sendi þér '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>'{0}' er í biðröð sem {1} er að niðurhala.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} á nú þegar '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Ný uppfærsla af Kodu er til! Settu hana upp ef þú vilt geta deilt með {0}.</updateAvailableFmt>
-  </shareFeedEvent>
-
 </Strings>
+

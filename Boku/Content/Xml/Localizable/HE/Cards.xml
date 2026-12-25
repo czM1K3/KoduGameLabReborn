@@ -5,9 +5,9 @@
     <keyboard label="מקלדת">אפשר לשחקן לשלוט בדמות. ציין איזה מקש.</keyboard>
     <mouse label="עכבר">הגב לקלט עכבר</mouse>
     <touch label="מגע">הגב לקלט מגע</touch>
-    <eyes label="לראות">הגב כאשר אתה רואה עצם בתלות בסוג או צבע. גבעות וקירות  יכולים לחסום ראייה אם אתה משתמש במסנן קו-ראייה</eyes>
-    <ears label="לשמוע">הגב כאשר אתה שומע עצם בתלות בסוג או בקול. שמיעה עובדת דרך קירות.</ears>
-    <bumpers label="להתנגש">הגב כאשר אתה מתנגש בעצם בתלות בסוג, צבע וכו'.</bumpers>
+    <eyes label="רואה">הגב כאשר אתה רואה עצם לפי סוג או צבע. גבעות וקירות יכולים לחסום את הראייה אם אתה משתמש במסנן קו ראייה (LOS).</eyes>
+    <ears label="שומע">הגב כאשר אתה שומע עצם לפי סוג או קול. שמיעה עובדת גם דרך קירות.</ears>
+    <bumpers label="מתנגש">הגב כאשר אתה מתנגש בעצם בתלות בסוג, צבע וכו'.</bumpers>
     <timer label="שעון">הגב למספר השניות שעוברות. הוסף מספרים כדי להאריך זמנים.</timer>
     <got label="קיבל">הגב כאשר אתה מרים משהו בתלות בסוג, צבע וכו'.</got>
     <scored label="תוצאה">הגב לשינויים בתוצאות.</scored>
@@ -16,31 +16,36 @@
     <held label="מוחזק">הגב להרמה ע"י עצם אחר.</held>
     <terrain label="ביבשה">הגב לסוגים שונים של קרקע.</terrain>
     <water label="במים">הגב לסוגים שונים של מים.</water>
+    <path label="על מסלול">הגב כאשר אתה על דרך או גדר.</path>
     <beamed label="משוגר">הגב לשיגור של סלע מאדים.</beamed>
     <inspected label="נבדק">הגב לבדיקה של סלע מאדים.</inspected>
     <scanned label="נסרק">הגב כאשר סלע לא מוכר נסרק לצורך חשיפתו.</scanned>
     <endofpath label="סוף מסלול">הגב בהגעה לסוף מסלול.</endofpath>
+    <endofpathnonmover label="סוף מסלול">הגב כאשר דמות אחרת מגיעה לסוף מסלול.</endofpathnonmover>
     <always label="תמיד">עשה משהו כל הזמן. לא חובה.</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">הגב לכל דמות בשם</named>
     <boku label="קודו">קודו הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</boku>
     <bokubot label="קודו">קודו הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</bokubot>
     <anything label="דבר כלשהו" />
+    <dead label="מעולף">הגב לדמויות מעולפות.</dead>
+    <squashed label="מעוך">הגב לדמויות מעוכות.</squashed>
     <me label="אני">בדוק רק את הרובוט המריץ תוכנית זו</me>
     <said label="אמר">הקשב לדמות אחרת והמתן שתאמר משהו. הקלד למה אתה רוצה להקשיב.</said>
-    <countnone label="כלום">הגב כאשר אתה לא רואה דבר שמתאים לתיאור. לדוגמה, לראות - כחול - כלום יגיב כאשר לא נראה דבר כחול.</countnone>
-    <starfish label="כוכב ים">כוכב הים הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</starfish>
-    <clam label="צדפה">צדפה היא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותה ניתן לתכנת.</clam>
-    <seagrass label="עשבי ים">עשבי ים הם דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותם ניתן לתכנת.</seagrass>
-    <seagrasssingle label="עשב ים">עשב ים הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</seagrasssingle>
-    <lilypad label="חבצלות מים">חבצלות המים הן דמויות אותן אתה יכול להוסיף למשחקך שאת התנהגותן ניתן לתכנת.</lilypad>
-    <lilypadsingle label="חבצלת מים">חבצלת המים היא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותה ניתן לתכנת.</lilypadsingle>
+    <countnone label="כלום">הגב כאשר אתה לא רואה שום דבר שמתאים לתיאור. לדוגמה, רואה - כחול - כלום יגיב כאשר לא רואים שום דבר כחול.</countnone>
+    <starfish label="כוכב ים">הגב לכוכב ים.</starfish>
+    <clam label="צדפה">הגב לצדפה.</clam>
+    <seagrass label="עשבי ים">הגב לעשבי ים.</seagrass>
+    <seagrasssingle label="עשב ים">הגב לעשב ים.</seagrasssingle>
+    <lilypad label="חבצלות מים">הגב לחבצלות מים.</lilypad>
+    <lilypadsingle label="חבצלת מים">הגב לחבצלת מים.</lilypadsingle>
     <flyfish label="דג מעופף">דג מעופף הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</flyfish>
     <jet label="סילון">סילון הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</jet>
-    <light label="אור">האור הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת. הוא מאיר דברים. אבל יכולים להיות רק ארבעה.</light>
-    <fan label="מאוורר">המאוורר הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</fan>
-    <octopus label="תמנון">התמנון הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</octopus>
+    <light label="אור">האור הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת. הוא גם מאיר דברים. אבל יכולים להיות רק שמונה.</light>
+    <fan label="מאוורר">הגב למאוורר.</fan>
+    <octopus label="תמנון">הגב לתמנון.</octopus>
     <fastbot label="אופנוע">אופנוע הוא דמות אותה אתה יכול להוסיף למשחקך שאת התנהגותו ניתן לתכנת.</fastbot>
     <saucer label="צלחת">מצטער, אני לא יכול לספר יותר.  המידע על צלחת מעופפת מסווג.</saucer>
     <windblimp label="ספינת אוויר">ספינת אוויר היא דמות מעופפת אותה אתה יכול להוסיף למשחקך שאת התנהגותה ניתן לתכנת.</windblimp>
@@ -58,6 +63,7 @@
     <stickboy label="מקל">הגב למקל.</stickboy>
     <drum label="תוף">הגב לתוף.</drum>
     <mine label="מוקש">הגב למוקש.</mine>
+    <missile label="טיל">הגב לטיל.</missile>
     <cloud label="ענן">הגב לענן.</cloud>
     <swimfish label="דג">הגב לדג.</swimfish>
     <floatbot label="אונייה">הגב לאונייה.</floatbot>
@@ -85,7 +91,7 @@
     <cursor label="סמן">הגב לסמן.</cursor>
     <star label="כוכב">הגב לכוכב.</star>
     <coin label="מטבע">הגב למטבע.</coin>
-    <soccerball label="כדורגל">הגב לכדורגל.</soccerball>
+    <soccerball label="כדור">הגב לכדור.</soccerball>
     <heart label="לב">הגב ללב.</heart>
     <bullet label="תחמושת">הגב לתחמושת.</bullet>
     <Black label="שחור">הגב למשהו שחור.</Black>
@@ -143,8 +149,8 @@
     <countmany label="הרבה">הגב רק כאשר אתה רואה הרבה ממשהו.</countmany>
     <clustermany label="מקבץ">הגב רק כשאתה רואה מקבץ של דברים.</clustermany>
     <countany label="כלשהו" />
-    <leftstick label="L ג'ויסטיק">הגב לג'ויסטיק שמאל בשלט. טוב לתזוזה.</leftstick>
-    <rightstick label="R ג'ויסטיק">הגב לג'ויסטיק ימין בשלט. טוב לירי.</rightstick>
+    <leftstick label="סטיק שמאל">הגב לסטיק השמאלי בשלט. טוב לתזוזה.</leftstick>
+    <rightstick label="סטיק ימין">הגב לסטיק הימני בשלט. טוב לירי.</rightstick>
     <abutton label="כפתור A">הגב לכפתור A בשלט</abutton>
     <bbutton label="כפתור B">הגב לכפתור B בשלט</bbutton>
     <xbutton label="כפתור X">הגב לכפתור X בשלט</xbutton>
@@ -153,13 +159,15 @@
     <righttrigger label="הדק ימין">הגב להדק ימין בשלט.</righttrigger>
     <lefttrigger_analog label="הדק שמאל">הגב להדק שמאל בשלט.</lefttrigger_analog>
     <righttrigger_analog label="הדק ימין">הגב להדק ימין בשלט.</righttrigger_analog>
+    <strongly label="בחוזקה">זהה אות או ערך חזק.</strongly>
+    <weakly label="בחולשה">זהה אות או ערך חלש.</weakly>
     <mouse>
       <button>
         <left label="שמאל">הגב לכפתור השמאלי של העכבר.</left>
         <right label="ימין">הגב לכפתור הימני של העכבר.</right>
       </button>
-      <hover label="מעל">הגב לריחוף של העכבר מעל עצן או שטח.</hover>
-      <move label="זוז">הגב לתזוזה של העכבר.</move>
+      <hover label="מעל">הגב לריחוף של העכבר מעל עצם או שטח.</hover>
+      <move label="זז">הגב לתזוזה של העכבר.</move>
     </mouse>
     <touch>
       <gesture>
@@ -170,23 +178,19 @@
         <slide label="החלק (ארוך)">הגב למחוות החלקה ארוכה (מסך מגע).</slide>
       </gesture>
       <guiButton>
-        <White label="לבן">בודק כפתור פנל לבן, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</White>
-        <Black label="שחור">בודק כפתור פנל שחור, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Black>
-        <Grey label="אפור">בודק כפתור פנל אפור, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Grey>
-        <Red label="אדום">בודק כפתור פנל אדום, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Red>
-        <Green label="ירוק">בודק כפתור פנל ירוק, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Green>
-        <Blue label="כחול">בודק כפתור פנל כחול, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Blue>
-        <Orange label="כתום">בודק כפתור פנל כתום, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Orange>
-        <Yellow label="צהוב">בודק כפתור פנל צהוב, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Yellow>
-        <Purple label="סגול">בודק כפתור פנל סגול, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Purple>
-        <Pink label="ורוד">בודק כפתור פנל ורוד, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Pink>
-        <Brown label="חום">בודק כפתור פנל חום, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Brown>
+        <White label="לבן">הגב לכפתור הלבן שעל המסך. (אפשר לשנות בהגדרות העולם).</White>
+        <Black label="שחור">הגב לכפתור השחור שעל המסך. (אפשר לשנות בהגדרות העולם).</Black>
+        <Grey label="אפור">הגב לכפתור האפור שעל המסך. (אפשר לשנות בהגדרות העולם).</Grey>
+        <Red label="אדום">הגב לכפתור האדום שעל המסך. (אפשר לשנות בהגדרות העולם).</Red>
+        <Green label="ירוק">הגב לכפתור הירוק שעל המסך. (אפשר לשנות בהגדרות העולם).</Green>
+        <Blue label="כחול">הגב לכפתור הכחול שעל המסך. (אפשר לשנות בהגדרות העולם).</Blue>
+        <Orange label="כתום">הגב לכפתור הכתום שעל המסך. (אפשר לשנות בהגדרות העולם).</Orange>
+        <Yellow label="צהוב">הגב לכפתור הצהוב שעל המסך. (אפשר לשנות בהגדרות העולם).</Yellow>
+        <Purple label="סגול">הגב לכפתור הסגול שעל המסך. (אפשר לשנות בהגדרות העולם).</Purple>
+        <Pink label="ורוד">הגב לכפתור הורוד שעל המסך. (אפשר לשנות בהגדרות העולם).</Pink>
+        <Brown label="חום">הגב לכפתור החום שעל המסך. (אפשר לשנות בהגדרות העולם).</Brown>
       </guiButton>
       <!-- Virtual Controller -->
-      <controllerButton_X label="כפתור X">הגב למגע בכפתור X על המסך.</controllerButton_X>
-      <controllerButton_Y label="כפתור Y">הגב למגע בכפתור Y על המסך.</controllerButton_Y>
-      <controllerButton_A label="כפתור A">הגב למגע בכפתור A על המסך.</controllerButton_A>
-      <controllerButton_B label="כפתור B">הגב למגע בכפתור B על המסך.</controllerButton_B>
     </touch>
     <ArrowKeys label="חיצים">הגב למקשי החץ במקלדת</ArrowKeys>
     <WASDKeys label="WASD">הגב למקשי WASD ('שדג) במקלדת</WASDKeys>
@@ -283,8 +287,9 @@
     <player4 label="שחקן 4">הגב רק לשלט של שחקן מס' 4. ברירת המחדל היא להגיב לשלט כלשהו.</player4>
     <terrain label="סוג">הגב לסוג מסויים של שטח.</terrain>
     <water label="סוג">הגב לסוג מסויים של מים.</water>
+    <eighthsecond label="שניות">1/8 שנייה.  שלב עם אחרים לסכום לזמנים גדולים יותר.</eighthsecond>
     <quartersecond label="שנייה">1/4 שנייה.  שלב עם אחרים לסכום לזמנים גדולים יותר.</quartersecond>
-    <_01second label="שנייה">שניה אחת. שלב עם אחרים לסכום לזמנים גדולים יותר.</_01second>
+    <_01second label="שנייה">שנייה אחת. שלב עם אחרים לסכום לזמנים גדולים יותר.</_01second>
     <_02seconds label="שניות">2 שניות. שלב עם אחרים לסכום לזמנים גדולים יותר.</_02seconds>
     <_03seconds label="שניות">3 שניות. שלב עם אחרים לסכום לזמנים גדולים יותר.</_03seconds>
     <_04seconds label="שניות">4 שניות. שלב עם אחרים לסכום לזמנים גדולים יותר.</_04seconds>
@@ -303,14 +308,15 @@
     <_020points label="נקודות">20 נקודות. שלב עם אחרים לסכום לסכומים גדולים יותר.</_020points>
     <_050points label="נקודות">50 נקודות. שלב עם אחרים לסכום לסכומים גדולים יותר.</_050points>
     <_100points label="נקודות">100 נקודות. שלב עם אחרים לסכום לסכומים גדולים יותר.</_100points>
-    <random label="אקראי">צור מספר אקראי באמצעות מספר אריחים. לדוגמה, אקראי - 5 יוצר מספר אקראי בין 0 ל-5.</random>
+    <random label="אקראי">צור מספר אקראי באמצעות אריחי מספרים. לדוגמה, אקראי - 5 יוצר מספר אקראי בין 0 ל-5.</random>
+    <percent label="אחוז">קח אחוז ממספר אחר. לדוגמה, 50 % אדום ייתן לך חצי מהתוצאה האדומה.</percent>
     <scorebucket>
       <color>
         <white label="לבן">בודק תוצאות לבנות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</white>
         <black label="שחור">בודק תוצאות שחורות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</black>
-        <grey label="אפור">בודק תוצאות אפואות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</grey>
+        <grey label="אפור">בודק תוצאות אפורות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</grey>
         <red label="אדום">בודק תוצאות אדומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</red>
-        <green label="ירוק">בודק תוצאות ירודות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</green>
+        <green label="ירוק">בודק תוצאות ירוקות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</green>
         <blue label="כחול">בודק תוצאות כחולות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</blue>
         <orange label="כתום">בודק תוצאות כתומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</orange>
         <yellow label="צהוב">בודק תוצאות צהובות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</yellow>
@@ -319,60 +325,60 @@
         <brown label="חום">בודק תוצאות חומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</brown>
       </color>
       <letter>
-        <a label="תוצאה A">בודק את תוצאה A, אשר לעולם אינה מוצגת על לוח התוצאות.</a>
-        <b label="תוצאה B">בודק את תוצאה B, אשר לעולם אינה מוצגת על לוח התוצאות.</b>
-        <c label="תוצאה C">בודק את תוצאה C, אשר לעולם אינה מוצגת על לוח התוצאות.</c>
-        <d label="תוצאה D">בודק את תוצאה D, אשר לעולם אינה מוצגת על לוח התוצאות.</d>
-        <e label="תוצאה E">בודק את תוצאה E, אשר לעולם אינה מוצגת על לוח התוצאות.</e>
-        <f label="תוצאה F">בודק את תוצאה F, אשר לעולם אינה מוצגת על לוח התוצאות.</f>
-        <g label="תוצאה G">בודק את תוצאה G, אשר לעולם אינה מוצגת על לוח התוצאות.</g>
-        <h label="תוצאה H">בודק את תוצאה H, אשר לעולם אינה מוצגת על לוח התוצאות.</h>
-        <i label="תוצאה I">בודק את תוצאה I, אשר לעולם אינה מוצגת על לוח התוצאות.</i>
-        <j label="תוצאה J">בודק את תוצאה J, אשר לעולם אינה מוצגת על לוח התוצאות.</j>
-        <k label="תוצאה K">בודק את תוצאה K, אשר לעולם אינה מוצגת על לוח התוצאות.</k>
-        <l label="תוצאה L">בודק את תוצאה L, אשר לעולם אינה מוצגת על לוח התוצאות.</l>
-        <m label="תוצאה M">בודק את תוצאה M, אשר לעולם אינה מוצגת על לוח התוצאות.</m>
-        <n label="תוצאה N">בודק את תוצאה N, אשר לעולם אינה מוצגת על לוח התוצאות.</n>
-        <o label="תוצאה O">בודק את תוצאה O, אשר לעולם אינה מוצגת על לוח התוצאות.</o>
-        <p label="תוצאה P">בודק את תוצאה P, אשר לעולם אינה מוצגת על לוח התוצאות.</p>
-        <q label="תוצאה Q">בודק את תוצאה Q, אשר לעולם אינה מוצגת על לוח התוצאות.</q>
-        <r label="תוצאה R">בודק את תוצאה R, אשר לעולם אינה מוצגת על לוח התוצאות.</r>
-        <s label="תוצאה S">בודק את תוצאה S, אשר לעולם אינה מוצגת על לוח התוצאות.</s>
-        <t label="תוצאה T">בודק את תוצאה T, אשר לעולם אינה מוצגת על לוח התוצאות.</t>
-        <u label="תוצאה U">בודק את תוצאה U, אשר לעולם אינה מוצגת על לוח התוצאות.</u>
-        <v label="תוצאה V">בודק את תוצאה V, אשר לעולם אינה מוצגת על לוח התוצאות.</v>
-        <w label="תוצאה W">בודק את תוצאה W, אשר לעולם אינה מוצגת על לוח התוצאות.</w>
-        <x label="תוצאה X">בודק את תוצאה X, אשר לעולם אינה מוצגת על לוח התוצאות.</x>
-        <y label="תוצאה Y">בודק את תוצאה Y, אשר לעולם אינה מוצגת על לוח התוצאות.</y>
-        <z label="תוצאה Z">בודק את תוצאה Z, אשר לעולם אינה מוצגת על לוח התוצאות.</z>
+        <a label="תוצאה A">תוצאה 'A', שמשותפת לכל הדמויות בעולם.</a>
+        <b label="תוצאה B">תוצאה 'B', שמשותפת לכל הדמויות בעולם.</b>
+        <c label="תוצאה C">תוצאה 'C', שמשותפת לכל הדמויות בעולם.</c>
+        <d label="תוצאה D">תוצאה 'D', שמשותפת לכל הדמויות בעולם.</d>
+        <e label="תוצאה E">תוצאה 'E', שמשותפת לכל הדמויות בעולם.</e>
+        <f label="תוצאה F">תוצאה 'F', שמשותפת לכל הדמויות בעולם.</f>
+        <g label="תוצאה G">תוצאה 'G', שמשותפת לכל הדמויות בעולם.</g>
+        <h label="תוצאה H">תוצאה 'H', שמשותפת לכל הדמויות בעולם.</h>
+        <i label="תוצאה I">תוצאה 'I', שמשותפת לכל הדמויות בעולם.</i>
+        <j label="תוצאה J">תוצאה 'J', שמשותפת לכל הדמויות בעולם.</j>
+        <k label="תוצאה K">תוצאה 'K', שמשותפת לכל הדמויות בעולם.</k>
+        <l label="תוצאה L">תוצאה 'L', שמשותפת לכל הדמויות בעולם.</l>
+        <m label="תוצאה M">תוצאה 'M', שמשותפת לכל הדמויות בעולם.</m>
+        <n label="תוצאה N">תוצאה 'N', שמשותפת לכל הדמויות בעולם.</n>
+        <o label="תוצאה O">תוצאה 'O', שמשותפת לכל הדמויות בעולם.</o>
+        <p label="תוצאה P">תוצאה 'P', שמשותפת לכל הדמויות בעולם.</p>
+        <q label="תוצאה Q">תוצאה 'Q', שמשותפת לכל הדמויות בעולם.</q>
+        <r label="תוצאה R">תוצאה 'R', שמשותפת לכל הדמויות בעולם.</r>
+        <s label="תוצאה S">תוצאה 'S', שמשותפת לכל הדמויות בעולם.</s>
+        <t label="תוצאה T">תוצאה 'T', שמשותפת לכל הדמויות בעולם.</t>
+        <u label="תוצאה U">תוצאה 'U', שמשותפת לכל הדמויות בעולם.</u>
+        <v label="תוצאה V">תוצאה 'V', שמשותפת לכל הדמויות בעולם.</v>
+        <w label="תוצאה W">תוצאה 'W', שמשותפת לכל הדמויות בעולם.</w>
+        <x label="תוצאה X">תוצאה 'X', שמשותפת לכל הדמויות בעולם.</x>
+        <y label="תוצאה Y">תוצאה 'Y', שמשותפת לכל הדמויות בעולם.</y>
+        <z label="תוצאה Z">תוצאה 'Z', שמשותפת לכל הדמויות בעולם.</z>
       </letter>
       <local>
-        <a label="תוצאה a">The 'a' score, which is private to this character.</a>
-        <b label="תוצאה b">The 'b' score, which is private to this character.</b>
-        <c label="תוצאה c">The 'c' score, which is private to this character.</c>
-        <d label="תוצאה d">The 'd' score, which is private to this character.</d>
-        <e label="תוצאה e">The 'e' score, which is private to this character.</e>
-        <f label="תוצאה f">The 'f' score, which is private to this character.</f>
-        <g label="תוצאה g">The 'g' score, which is private to this character.</g>
-        <h label="תוצאה h">The 'h' score, which is private to this character.</h>
-        <i label="תוצאה i">The 'i' score, which is private to this character.</i>
-        <j label="תוצאה j">The 'j' score, which is private to this character.</j>
-        <k label="תוצאה k">The 'k' score, which is private to this character.</k>
-        <l label="תוצאה l">The 'l' score, which is private to this character.</l>
-        <m label="תוצאה m">The 'm' score, which is private to this character.</m>
-        <n label="תוצאה n">The 'n' score, which is private to this character.</n>
-        <o label="תוצאה o">The 'o' score, which is private to this character.</o>
-        <p label="תוצאה p">The 'p' score, which is private to this character.</p>
-        <q label="תוצאה q">The 'q' score, which is private to this character.</q>
-        <r label="תוצאה r">The 'r' score, which is private to this character.</r>
-        <s label="תוצאה s">The 's' score, which is private to this character.</s>
-        <t label="תוצאה t">The 't' score, which is private to this character.</t>
-        <u label="תוצאה u">The 'u' score, which is private to this character.</u>
-        <v label="תוצאה v">The 'v' score, which is private to this character.</v>
-        <w label="תוצאה w">The 'w' score, which is private to this character.</w>
-        <x label="תוצאה x">The 'x' score, which is private to this character.</x>
-        <y label="תוצאה y">The 'y' score, which is private to this character.</y>
-        <z label="תוצאה z">The 'z' score, which is private to this character.</z>
+        <a label="תוצאה a">תוצאה 'a', ששייכת רק לדמות זו.</a>
+        <b label="תוצאה b">תוצאה 'b', ששייכת רק לדמות זו.</b>
+        <c label="תוצאה c">תוצאה 'c', ששייכת רק לדמות זו.</c>
+        <d label="תוצאה d">תוצאה 'd', ששייכת רק לדמות זו.</d>
+        <e label="תוצאה e">תוצאה 'e', ששייכת רק לדמות זו.</e>
+        <f label="תוצאה f">תוצאה 'f', ששייכת רק לדמות זו.</f>
+        <g label="תוצאה g">תוצאה 'g', ששייכת רק לדמות זו.</g>
+        <h label="תוצאה h">תוצאה 'h', ששייכת רק לדמות זו.</h>
+        <i label="תוצאה i">תוצאה 'i', ששייכת רק לדמות זו.</i>
+        <j label="תוצאה j">תוצאה 'j', ששייכת רק לדמות זו.</j>
+        <k label="תוצאה k">תוצאה 'k', ששייכת רק לדמות זו.</k>
+        <l label="תוצאה l">תוצאה 'l', ששייכת רק לדמות זו.</l>
+        <m label="תוצאה m">תוצאה 'm', ששייכת רק לדמות זו.</m>
+        <n label="תוצאה n">תוצאה 'n', ששייכת רק לדמות זו.</n>
+        <o label="תוצאה o">תוצאה 'o', ששייכת רק לדמות זו.</o>
+        <p label="תוצאה p">תוצאה 'p', ששייכת רק לדמות זו.</p>
+        <q label="תוצאה q">תוצאה 'q', ששייכת רק לדמות זו.</q>
+        <r label="תוצאה r">תוצאה 'r', ששייכת רק לדמות זו.</r>
+        <s label="תוצאה s">תוצאה 's', ששייכת רק לדמות זו.</s>
+        <t label="תוצאה t">תוצאה 't', ששייכת רק לדמות זו.</t>
+        <u label="תוצאה u">תוצאה 'u', ששייכת רק לדמות זו.</u>
+        <v label="תוצאה v">תוצאה 'v', ששייכת רק לדמות זו.</v>
+        <w label="תוצאה w">תוצאה 'w', ששייכת רק לדמות זו.</w>
+        <x label="תוצאה x">תוצאה 'x', ששייכת רק לדמות זו.</x>
+        <y label="תוצאה y">תוצאה 'y', ששייכת רק לדמות זו.</y>
+        <z label="תוצאה z">תוצאה 'z', ששייכת רק לדמות זו.</z>
       </local>
     </scorebucket>
     <scoretrigger label="גורם" />
@@ -381,12 +387,19 @@
     <scoreequals label="שווה">הגב כאשר התוצאה שווה למספר מסוים.</scoreequals>
     <scorenotequals label="שונה">הגב כאשר התוצאה שונה ממספר מסוים.</scorenotequals>
     <scoreabove label="מעל">הגב כאשר התוצאה מעל מספר כלשהו.</scoreabove>
-    <scorebelow label="מתחת">הגב כאשר התוצאה מעל מספר כלשהו.</scorebelow>
+    <scorebelow label="מתחת">הגב כאשר התוצאה מתחת למספר כלשהו.</scorebelow>
     <scoregteq label="&gt;=">הגב כאשר התוצאה שווה למספר מסוים או גדולה ממנו.</scoregteq>
     <scorelteq label="&lt;=">הגב כאשר התוצאה שווה למספר מסוים או קטנה ממנו.</scorelteq>
+    <health label="בריאות">מספר נקודות הבריאות שיש לדמות.</health>
     <healthis label="שווה" />
     <healthabove label="מעל">הגב כאשר הבריאות מעל מספר כלשהו.</healthabove>
-    <healthbelow label="מתחת">הגב כאשר הבריאות מעל מספר כלשהו.</healthbelow>
+    <healthbelow label="מתחת">הגב כאשר הבריאות מתחת למספר כלשהו.</healthbelow>
+    <maxhealth label="בריאות מרבית">מספר נקודות הבריאות המרבי שיכול להיות לדמות.</maxhealth>
+    <settings>
+      <maxhealth label="בריאות מרבית">מספר נקודות הבריאות המרבי שיכול להיות לדמות.</maxhealth>
+      <blipdamage label="נזק בליפ">הנזק שגורמים בליפים.</blipdamage>
+      <missiledamage label="נזק טיל">הנזק שגורמים טילים.</missiledamage>
+    </settings>
     <direction>
       <up label="למעלה">הגב לדחיפת ג'ויסטיק למעלה.</up>
       <right label="ימינה">הגב לדחיפת ג'ויסטיק ימינה.</right>
@@ -395,22 +408,22 @@
       <clockwise label="ימינה">הגב למחוות סיבוב בכייון השעון.</clockwise>
       <counterclockwise label="שמאלה">הגב למחוות סיבוב כנגד כיוון השעון.</counterclockwise>
     </direction>
-    <not label="לא">הגב כאשר התנאי אינו מתאים.</not>
+    <not label="לא">הגב כאשר תנאי ה'כאשר' אינו מתקיים.</not>
   </filter>
   <selector>
     <closest label="קרוב ביותר" />
     <objectrelative label="יחסי" />
     <towardclosest label="לעבר">זוז לעבר מה שאתה מגיב אליו.</towardclosest>
-    <awayfromall label="הרחק מ">זוז הרחק ממה שאתה מגיב אליו.</awayfromall>
+    <awayfromall label="התרחק">זוז הרחק ממה שאתה מגיב אליו.</awayfromall>
     <avoidall label="התחמק">התחמק ממה שאתה מגיב אליו ע"י שמירת מרחק.</avoidall>
-    <wander label="טייל">טייל בכיוון אקראי. שמיש כשורה אחרונה בתוכנית כך שהדמות תזוז כאשר היא לא רודפת אחר משהו באופן פעיל.</wander>
+    <wander label="טייל">טייל בכיוון אקראי. שימושי כשורה אחרונה בתוכנית כך שהדמות תזוז כאשר היא לא רודפת אחר משהו באופן פעיל.</wander>
     <cruise label="ישר">זוז בכיוון אליו אתה מסתכל.</cruise>
-    <circle label="עיגול" />
-    <spin label="סיבוב">הסתובב במקום.</spin>
+    <circle label="הקף" />
+    <spin label="הסתובב">הסתובב במקום.</spin>
     <forward label="קדימה" />
     <hiddenturn label="פנה" />
     <escape label="ברח" />
-    <followwaypoints label="בתוואי">זוז לאורך מסלול בצבע מסויים. ברירת המחדל היא לזוז במסלול כלשהו.</followwaypoints>
+    <followwaypoints label="במסלול">זוז לאורך מסלול בצבע מסויים. ברירת המחדל היא לזוז במסלול כלשהו.</followwaypoints>
     <moveupdown label="למעלה/למטה">זוז למעלה ולמטה.</moveupdown>
     <moveup label="למעלה">זוז למעלה.</moveup>
     <movedown label="למטה">זוז למטה.</movedown>
@@ -435,7 +448,7 @@
       <missile label="טיל">טילים הם גדולים ולא מאד מהירים, אבל חכמים מספיק לעקוב אחר מטרותיהם!</missile>
     </projectile>
     <slowly label="לאט">זוז לאט יותר. השתמש מספר פעמים כדי לזוז לאט אף יותר.</slowly>
-    <quickly label="מהר">זוז מרה יותר. השתמש מספר פעמים כדי לזוז מהר אף יותר.</quickly>
+    <quickly label="מהר">זוז מהר יותר. השתמש מספר פעמים כדי לזוז מהר אף יותר.</quickly>
     <speednormally label="רגיל">זוז רגיל. לא חובה.</speednormally>
     <weakly label="חלש">עשה את זה חלש מהרגיל.</weakly>
     <strongly label="חזק">עשה את זה חזק מהרגיל.</strongly>
@@ -447,7 +460,7 @@
     <turnleft label="שמאל" />
     <turnright label="ימין" />
     <turntoward label="לעבר" />
-    <turnforward label="קדימה">מציין כי התנועה לא תקבע להיכן לפנות</turnforward>
+    <turnforward label="קדימה">מציין שהתנועה לא תקבע לאן הדמות פונה.</turnforward>
     <pitchup label="למעלה" />
     <pitchdown label="למטה" />
     <forward label="קדימה">הכיוון אליו פונה הדמות.</forward>
@@ -470,35 +483,49 @@
     <objectstar label="כוכב">צור כוכב.</objectstar>
     <objectcoin label="מטבע">צור מטבע.</objectcoin>
     <objectheart label="לב">צור לב.</objectheart>
+    <percent label="אחוז">קח אחוז ממספר אחר. לדוגמה, 50 % אדום ייתן לך חצי מהתוצאה האדומה.</percent>
+    <health label="בריאות">מספר נקודות הבריאות שיש לדמות.</health>
+    <maxhealth label="בריאות מרבית">מספר נקודות הבריאות המרבי שיכול להיות לדמות.</maxhealth>
+    <payloadsquash label="מעך">מעך את המטרה.</payloadsquash>
+    <settings>
+      <maxhealth label="בריאות מרבית">מספר נקודות הבריאות המרבי שיכול להיות לדמות.</maxhealth>
+      <blipdamage label="נזק בליפ">הנזק שגורמים בליפים.</blipdamage>
+      <missiledamage label="נזק טיל">הנזק שגורמים טילים.</missiledamage>
+    </settings>
+    <on label="פעיל">קבע את המצב הנוכחי ל'פעיל'.</on>
+    <off label="כבוי">קבע את המצב הנוכחי ל'כבוי'.</off>
+    <frequencyunits>
+      <khz label="kHz">הערך הוא תדר בקילוהרץ.</khz>
+    </frequencyunits>
   </modifier>
   <modifer>
-    <objectsoccerball label="כדור">צור כדורגל.</objectsoccerball>
+    <objectsoccerball label="כדור">צור כדור.</objectsoccerball>
     <objectbullet label="תחמושת">צור תחמושת.</objectbullet>
   </modifer>
   <modifier>
-    <taska label="עמוד 1">החלף לעמוד 1 או הכנס לתוך השורה.</taska>
-    <taskb label="עמוד 2">החלף לעמוד 2 או הכנס לתוך השורה.</taskb>
-    <taskc label="עמוד 3">החלף לעמוד 3 או הכנס לתוך השורה.</taskc>
-    <taskd label="עמוד 4">החלף לעמוד 4 או הכנס לתוך השורה.</taskd>
-    <taske label="עמוד 5">החלף לעמוד 5 או הכנס לתוך השורה.</taske>
-    <taskf label="עמוד 6">החלף לעמוד 6 או הכנס לתוך השורה.</taskf>
-    <taskg label="עמוד 7">החלף לעמוד 7 או הכנס לתוך השורה.</taskg>
-    <taskh label="עמוד 8">החלף לעמוד 8 או הכנס לתוך השורה.</taskh>
-    <taski label="עמוד 9">החלף לעמוד 9 או הכנס לתוך השורה.</taski>
-    <taskj label="עמוד 10">החלף לעמוד 10 או הכנס לתוך השורה.</taskj>
-    <taskk label="עמוד 11">החלף לעמוד 11 או הכנס לתוך השורה.</taskk>
-    <taskl label="עמוד 12">החלף לעמוד 12 או הכנס לתוך השורה.</taskl>
-    <expresshappy label="שמח">התנהג שמח.</expresshappy>
-    <expresssad label="עצוב">התנהג עצוב.</expresssad>
-    <expressangry label="כועס">התנהג כועס.</expressangry>
-    <expresscrazy label="משוגע">התנהג משוגע.</expresscrazy>
+    <taska label="עמוד 1">עבור לעמוד 1 או הכלל אותו כאן.</taska>
+    <taskb label="עמוד 2">עבור לעמוד 2 או הכלל אותו כאן.</taskb>
+    <taskc label="עמוד 3">עבור לעמוד 3 או הכלל אותו כאן.</taskc>
+    <taskd label="עמוד 4">עבור לעמוד 4 או הכלל אותו כאן.</taskd>
+    <taske label="עמוד 5">עבור לעמוד 5 או הכלל אותו כאן.</taske>
+    <taskf label="עמוד 6">עבור לעמוד 6 או הכלל אותו כאן.</taskf>
+    <taskg label="עמוד 7">עבור לעמוד 7 או הכלל אותו כאן.</taskg>
+    <taskh label="עמוד 8">עבור לעמוד 8 או הכלל אותו כאן.</taskh>
+    <taski label="עמוד 9">עבור לעמוד 9 או הכלל אותו כאן.</taski>
+    <taskj label="עמוד 10">עבור לעמוד 10 או הכלל אותו כאן.</taskj>
+    <taskk label="עמוד 11">עבור לעמוד 11 או הכלל אותו כאן.</taskk>
+    <taskl label="עמוד 12">עבור לעמוד 12 או הכלל אותו כאן.</taskl>
+    <expresshappy label="שמח">התנהג בשמחה.</expresshappy>
+    <expresssad label="עצוב">התנהג בעצב.</expresssad>
+    <expressangry label="כועס">התנהג בכעס.</expressangry>
+    <expresscrazy label="משוגע">התנהג בטירוף.</expresscrazy>
     <expresshearts label="לבבות">הראה לבבות.</expresshearts>
     <expressflowers label="פרחים">הראה פרחים.</expressflowers>
     <expressstars label="כוכבים">הראה כוכבים.</expressstars>
     <expressswear label="מקלל">הראה קללות ציוריות.</expressswear>
-    <expressnone label="ריק">התנהג רגיל והפסק להראות הכל</expressnone>
+    <expressnone label="ריק">התנהג רגיל והפסק להציג משהו.</expressnone>
     <_000point label="נקודות">0 נקודות. ניתן לציין גם צבע.</_000point>
-    <_001point label="נקודה">1 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_001point>
+    <_001point label="נקודה">נקודה אחת. השתמש במספר אריחים לסכום למספרים שונים. ניתן לציין גם צבע.</_001point>
     <_002points label="נקודות">2 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_002points>
     <_003points label="נקודות">3 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_003points>
     <_004points label="נקודות">4 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_004points>
@@ -507,7 +534,7 @@
     <_020points label="נקודות">20 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_020points>
     <_050points label="נקודות">50 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_050points>
     <_100points label="נקודות">100 נקודות. השתמש במספר נקודות לסכום למספרים שונים. ניתן לציין גם צבע.</_100points>
-    <random label="אקראי">צור מספר אקראי באמצעות מספר אריחים. לדוגמה, אקראי - 5 יוצר מספר אקראי בין 0 ל-5.</random>
+    <random label="אקראי">צור מספר אקראי באמצעות אריחי מספרים. לדוגמה, אקראי - 5 יוצר מספר אקראי בין 0 ל-5.</random>
     <teama label="קבוצה A" />
     <teamb label="קבוצה B" />
     <payloadzap label="המם">המם את המטרה למספר שניות.</payloadzap>
@@ -544,9 +571,9 @@
       <color>
         <white label="לבן">משנה תוצאות לבנות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</white>
         <black label="שחור">משנה תוצאות שחורות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</black>
-        <grey label="אפור">משנה תוצאות אפואות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</grey>
+        <grey label="אפור">משנה תוצאות אפורות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</grey>
         <red label="אדום">משנה תוצאות אדומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</red>
-        <green label="ירוק">משנה תוצאות ירודות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</green>
+        <green label="ירוק">משנה תוצאות ירוקות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</green>
         <blue label="כחול">משנה תוצאות כחולות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</blue>
         <orange label="כתום">משנה תוצאות כתומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</orange>
         <yellow label="צהוב">משנה תוצאות צהובות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</yellow>
@@ -555,64 +582,64 @@
         <brown label="חום">משנה תוצאות חומות, אשר מוצגות על לוח התוצאות בברירת המחדל. (בקר בהגדרות העולם כדי לשנות).</brown>
       </color>
       <letter>
-        <a label="תוצאה A">משנה את תוצאה A, אשר לעולם אינה מוצגת על לוח התוצאות.</a>
-        <b label="תוצאה B">משנה את תוצאה B, אשר לעולם אינה מוצגת על לוח התוצאות.</b>
-        <c label="תוצאה C">משנה את תוצאה C, אשר לעולם אינה מוצגת על לוח התוצאות.</c>
-        <d label="תוצאה D">משנה את תוצאה D, אשר לעולם אינה מוצגת על לוח התוצאות.</d>
-        <e label="תוצאה E">משנה את תוצאה E, אשר לעולם אינה מוצגת על לוח התוצאות.</e>
-        <f label="תוצאה F">משנה את תוצאה F, אשר לעולם אינה מוצגת על לוח התוצאות.</f>
-        <g label="תוצאה G">משנה את תוצאה G, אשר לעולם אינה מוצגת על לוח התוצאות.</g>
-        <h label="תוצאה H">משנה את תוצאה H, אשר לעולם אינה מוצגת על לוח התוצאות.</h>
-        <i label="תוצאה I">משנה את תוצאה I, אשר לעולם אינה מוצגת על לוח התוצאות.</i>
-        <j label="תוצאה J">משנה את תוצאה J, אשר לעולם אינה מוצגת על לוח התוצאות.</j>
-        <k label="תוצאה K">משנה את תוצאה K, אשר לעולם אינה מוצגת על לוח התוצאות.</k>
-        <l label="תוצאה L">משנה את תוצאה L, אשר לעולם אינה מוצגת על לוח התוצאות.</l>
-        <m label="תוצאה M">משנה את תוצאה M, אשר לעולם אינה מוצגת על לוח התוצאות.</m>
-        <n label="תוצאה N">משנה את תוצאה N, אשר לעולם אינה מוצגת על לוח התוצאות.</n>
-        <o label="תוצאה O">משנה את תוצאה O, אשר לעולם אינה מוצגת על לוח התוצאות.</o>
-        <p label="תוצאה P">משנה את תוצאה P, אשר לעולם אינה מוצגת על לוח התוצאות.</p>
-        <q label="תוצאה Q">משנה את תוצאה Q, אשר לעולם אינה מוצגת על לוח התוצאות.</q>
-        <r label="תוצאה R">משנה את תוצאה R, אשר לעולם אינה מוצגת על לוח התוצאות.</r>
-        <s label="תוצאה S">משנה את תוצאה S, אשר לעולם אינה מוצגת על לוח התוצאות.</s>
-        <t label="תוצאה T">משנה את תוצאה T, אשר לעולם אינה מוצגת על לוח התוצאות.</t>
-        <u label="תוצאה U">משנה את תוצאה U, אשר לעולם אינה מוצגת על לוח התוצאות.</u>
-        <v label="תוצאה V">משנה את תוצאה V, אשר לעולם אינה מוצגת על לוח התוצאות.</v>
-        <w label="תוצאה W">משנה את תוצאה W, אשר לעולם אינה מוצגת על לוח התוצאות.</w>
-        <x label="תוצאה X">משנה את תוצאה X, אשר לעולם אינה מוצגת על לוח התוצאות.</x>
-        <y label="תוצאה Y">משנה את תוצאה Y, אשר לעולם אינה מוצגת על לוח התוצאות.</y>
-        <z label="תוצאה Z">משנה את תוצאה Z, אשר לעולם אינה מוצגת על לוח התוצאות.</z>
+        <a label="תוצאה A">משנה את תוצאה 'A', שמשותפת לכל הדמויות בעולם.</a>
+        <b label="תוצאה B">משנה את תוצאה 'B', שמשותפת לכל הדמויות בעולם.</b>
+        <c label="תוצאה C">משנה את תוצאה 'C', שמשותפת לכל הדמויות בעולם.</c>
+        <d label="תוצאה D">משנה את תוצאה 'D', שמשותפת לכל הדמויות בעולם.</d>
+        <e label="תוצאה E">משנה את תוצאה 'E', שמשותפת לכל הדמויות בעולם.</e>
+        <f label="תוצאה F">משנה את תוצאה 'F', שמשותפת לכל הדמויות בעולם.</f>
+        <g label="תוצאה G">משנה את תוצאה 'G', שמשותפת לכל הדמויות בעולם.</g>
+        <h label="תוצאה H">משנה את תוצאה 'H', שמשותפת לכל הדמויות בעולם.</h>
+        <i label="תוצאה I">משנה את תוצאה 'I', שמשותפת לכל הדמויות בעולם.</i>
+        <j label="תוצאה J">משנה את תוצאה 'J', שמשותפת לכל הדמויות בעולם.</j>
+        <k label="תוצאה K">משנה את תוצאה 'K', שמשותפת לכל הדמויות בעולם.</k>
+        <l label="תוצאה L">משנה את תוצאה 'L', שמשותפת לכל הדמויות בעולם.</l>
+        <m label="תוצאה M">משנה את תוצאה 'M', שמשותפת לכל הדמויות בעולם.</m>
+        <n label="תוצאה N">משנה את תוצאה 'N', שמשותפת לכל הדמויות בעולם.</n>
+        <o label="תוצאה O">משנה את תוצאה 'O', שמשותפת לכל הדמויות בעולם.</o>
+        <p label="תוצאה P">משנה את תוצאה 'P', שמשותפת לכל הדמויות בעולם.</p>
+        <q label="תוצאה Q">משנה את תוצאה 'Q', שמשותפת לכל הדמויות בעולם.</q>
+        <r label="תוצאה R">משנה את תוצאה 'R', שמשותפת לכל הדמויות בעולם.</r>
+        <s label="תוצאה S">משנה את תוצאה 'S', שמשותפת לכל הדמויות בעולם.</s>
+        <t label="תוצאה T">משנה את תוצאה 'T', שמשותפת לכל הדמויות בעולם.</t>
+        <u label="תוצאה U">משנה את תוצאה 'U', שמשותפת לכל הדמויות בעולם.</u>
+        <v label="תוצאה V">משנה את תוצאה 'V', שמשותפת לכל הדמויות בעולם.</v>
+        <w label="תוצאה W">משנה את תוצאה 'W', שמשותפת לכל הדמויות בעולם.</w>
+        <x label="תוצאה X">משנה את תוצאה 'X', שמשותפת לכל הדמויות בעולם.</x>
+        <y label="תוצאה Y">משנה את תוצאה 'Y', שמשותפת לכל הדמויות בעולם.</y>
+        <z label="תוצאה Z">משנה את תוצאה 'Z', שמשותפת לכל הדמויות בעולם.</z>
       </letter>
       <local>
-        <a label="תוצאה a">The 'a' score, which is private to this character.</a>
-        <b label="תוצאה b">The 'b' score, which is private to this character.</b>
-        <c label="תוצאה c">The 'c' score, which is private to this character.</c>
-        <d label="תוצאה d">The 'd' score, which is private to this character.</d>
-        <e label="תוצאה e">The 'e' score, which is private to this character.</e>
-        <f label="תוצאה f">The 'f' score, which is private to this character.</f>
-        <g label="תוצאה g">The 'g' score, which is private to this character.</g>
-        <h label="תוצאה h">The 'h' score, which is private to this character.</h>
-        <i label="תוצאה i">The 'i' score, which is private to this character.</i>
-        <j label="תוצאה j">The 'j' score, which is private to this character.</j>
-        <k label="תוצאה k">The 'k' score, which is private to this character.</k>
-        <l label="תוצאה l">The 'l' score, which is private to this character.</l>
-        <m label="תוצאה m">The 'm' score, which is private to this character.</m>
-        <n label="תוצאה n">The 'n' score, which is private to this character.</n>
-        <o label="תוצאה o">The 'o' score, which is private to this character.</o>
-        <p label="תוצאה p">The 'p' score, which is private to this character.</p>
-        <q label="תוצאה q">The 'q' score, which is private to this character.</q>
-        <r label="תוצאה r">The 'r' score, which is private to this character.</r>
-        <s label="תוצאה s">The 's' score, which is private to this character.</s>
-        <t label="תוצאה t">The 't' score, which is private to this character.</t>
-        <u label="תוצאה u">The 'u' score, which is private to this character.</u>
-        <v label="תוצאה v">The 'v' score, which is private to this character.</v>
-        <w label="תוצאה w">The 'w' score, which is private to this character.</w>
-        <x label="תוצאה x">The 'x' score, which is private to this character.</x>
-        <y label="תוצאה y">The 'y' score, which is private to this character.</y>
-        <z label="תוצאה z">The 'z' score, which is private to this character.</z>
+        <a label="תוצאה a">תוצאה 'a', ששייכת רק לדמות זו.</a>
+        <b label="תוצאה b">תוצאה 'b', ששייכת רק לדמות זו.</b>
+        <c label="תוצאה c">תוצאה 'c', ששייכת רק לדמות זו.</c>
+        <d label="תוצאה d">תוצאה 'd', ששייכת רק לדמות זו.</d>
+        <e label="תוצאה e">תוצאה 'e', ששייכת רק לדמות זו.</e>
+        <f label="תוצאה f">תוצאה 'f', ששייכת רק לדמות זו.</f>
+        <g label="תוצאה g">תוצאה 'g', ששייכת רק לדמות זו.</g>
+        <h label="תוצאה h">תוצאה 'h', ששייכת רק לדמות זו.</h>
+        <i label="תוצאה i">תוצאה 'i', ששייכת רק לדמות זו.</i>
+        <j label="תוצאה j">תוצאה 'j', ששייכת רק לדמות זו.</j>
+        <k label="תוצאה k">תוצאה 'k', ששייכת רק לדמות זו.</k>
+        <l label="תוצאה l">תוצאה 'l', ששייכת רק לדמות זו.</l>
+        <m label="תוצאה m">תוצאה 'm', ששייכת רק לדמות זו.</m>
+        <n label="תוצאה n">תוצאה 'n', ששייכת רק לדמות זו.</n>
+        <o label="תוצאה o">תוצאה 'o', ששייכת רק לדמות זו.</o>
+        <p label="תוצאה p">תוצאה 'p', ששייכת רק לדמות זו.</p>
+        <q label="תוצאה q">תוצאה 'q', ששייכת רק לדמות זו.</q>
+        <r label="תוצאה r">תוצאה 'r', ששייכת רק לדמות זו.</r>
+        <s label="תוצאה s">תוצאה 's', ששייכת רק לדמות זו.</s>
+        <t label="תוצאה t">תוצאה 't', ששייכת רק לדמות זו.</t>
+        <u label="תוצאה u">תוצאה 'u', ששייכת רק לדמות זו.</u>
+        <v label="תוצאה v">תוצאה 'v', ששייכת רק לדמות זו.</v>
+        <w label="תוצאה w">תוצאה 'w', ששייכת רק לדמות זו.</w>
+        <x label="תוצאה x">תוצאה 'x', ששייכת רק לדמות זו.</x>
+        <y label="תוצאה y">תוצאה 'y', ששייכת רק לדמות זו.</y>
+        <z label="תוצאה z">תוצאה 'z', ששייכת רק לדמות זו.</z>
       </local>
     </scorebucket>
     <me label="אני">בצע את הפעולה על הרובוט המריץ את התוכנית.</me>
-    <it label="זה">בצע את התוכנית על רובוט המטרה.</it>
+    <it label="זה">בצע את הפעולה על עצם המטרה.</it>
     <any label="כלשהו">צליל כלשהו.</any>
     <event>
       <any label="אירוע">צליל כלשהו.</any>
@@ -692,26 +719,26 @@
         <sine11 label="לה דיאז גל סינוס">טון גל סינוס.</sine11>
         <sine12 label="סי גל סינוס">טון גל סינוס.</sine12>
         <square>
-          <any label="גל סינוס">צליל מרובע כלשהו.</any>
+          <any label="גל ריבועי">צליל גל ריבועי כלשהו.</any>
         </square>
-        <square01 label="דו גל סינוס">טון גל מרובע.</square01>
-        <square02 label="דו דיאז גל סינוס">טון גל מרובע.</square02>
-        <square03 label="רה גל סינוס">טון גל מרובע.</square03>
-        <square04 label="רה דיאז גל סינוס">טון גל מרובע.</square04>
-        <square05 label="מי גל סינוס">טון גל מרובע.</square05>
-        <square06 label="פה גל סינוס">טון גל מרובע.</square06>
-        <square07 label="פה דיאז גל סינוס">טון גל מרובע.</square07>
-        <square08 label="סול גל סינוס">טון גל מרובע.</square08>
-        <square09 label="סול דיאז גל סינוס">טון גל מרובע.</square09>
-        <square10 label="לה גל סינוס">טון גל מרובע.</square10>
-        <square11 label="לה דיאז גל סינוס">טון גל מרובע.</square11>
-        <square12 label="סי גל סינוס">טון גל מרובע.</square12>
+        <square01 label="דו גל ריבועי">טון של גל ריבועי.</square01>
+        <square02 label="דו דיאז גל ריבועי">טון של גל ריבועי.</square02>
+        <square03 label="רה גל ריבועי">טון של גל ריבועי.</square03>
+        <square04 label="רה דיאז גל ריבועי">טון של גל ריבועי.</square04>
+        <square05 label="מי גל ריבועי">טון של גל ריבועי.</square05>
+        <square06 label="פה גל ריבועי">טון של גל ריבועי.</square06>
+        <square07 label="פה דיאז גל ריבועי">טון של גל ריבועי.</square07>
+        <square08 label="סול גל ריבועי">טון של גל ריבועי.</square08>
+        <square09 label="סול דיאז גל ריבועי">טון של גל ריבועי.</square09>
+        <square10 label="לה גל ריבועי">טון של גל ריבועי.</square10>
+        <square11 label="לה דיאז גל ריבועי">טון של גל ריבועי.</square11>
+        <square12 label="סי גל ריבועי">טון של גל ריבועי.</square12>
         <drums>
           <any label="תופים">צליל תופים כלשהו.</any>
         </drums>
         <bassdrum label="בס">תופי בס.</bassdrum>
-        <hhclosed label="ה&quot;ה סגור">מצילת היי האט גבוהה סגורה.</hhclosed>
-        <hhopen label="ה&quot;ה פתוח">מצילת היי האט גבוהה פתוחה.</hhopen>
+        <hhclosed label="היי-האט סגור">מצילת היי-האט סגורה.</hhclosed>
+        <hhopen label="היי-האט פתוח">מצילת היי-האט פתוחה.</hhopen>
         <shaker label="שייקר">שייקר.</shaker>
         <snare label="סנר">תוף סנר.</snare>
         <tomlow label="טם טם נמוך">טם טם נמוך צליל.</tomlow>
@@ -736,9 +763,8 @@
         <any label="שונות">צליל מרשימת השונות.</any>
         <countdown_beep label="ספירה לאחור">צליל ביפ של ספירה לאחור.</countdown_beep>
         <countdown_alarm label="ספירה לאחור רועשת">צליל ביפ דחוף של ספירה לאחור.</countdown_alarm>
-        <epic_stinger label="עוקץ עלילתי">צליל עוקץ עלילתי.</epic_stinger>
-        <epic_stinger_a label="עוקץ עלילתי א'">צליל עוקץ עלילתי.</epic_stinger_a>
-        <epic_stinger_b label="עוקץ עלילתי ב'">צליל עוקץ עלילתי.</epic_stinger_b>
+        <epic_stinger_a label="אפקט דרמטי א'">צליל אפקט דרמטי.</epic_stinger_a>
+        <epic_stinger_b label="אפקט דרמטי ב'">צליל אפקט דרמטי.</epic_stinger_b>
         <firepoof label="אש">צליל של הצתת אש.</firepoof>
         <forcefieldup label="מגן +">צליל של הפעלת מגן.</forcefieldup>
         <forcefielddown label="מגן -">צליל של כיבוי מגן.</forcefielddown>
@@ -754,12 +780,11 @@
         <servo label="מנוע">צליל של מנוע.</servo>
         <watersplash label="ספלאש">צליל של מכה במים.</watersplash>
         <waterdrop label="טפטוף">צליל של טפטוף מים.</waterdrop>
-        <tagbase label="tag base">Tag base sound.</tagbase>
+        <tagbase label="תיוג בסיס">צליל של תיוג בסיס.</tagbase>
         <whistlehuman label="שריקה">צליל של שריקה אנושית.</whistlehuman>
         <whistlereferee label="שריקה">צליל של שריקת שופט.</whistlereferee>
       </misc>
       <tower>
-        <any label="מגדל">צליל של שריקת שופט.</any>
         <air_raid_siren label="אזעקה">צליל של אזעקה.</air_raid_siren>
         <bomb_fall label="נפילת פצצה">צליל של נפילת פצצה.</bomb_fall>
         <stun_fire label="יריית הלם">צליל של יריית הלם מהצריח.</stun_fire>
@@ -797,12 +822,12 @@
     <mysteryc label="מסתורית C">מוזיקה מסתורית.</mysteryc>
     <music>
       <driving>
-        <any label="מניעה">מוזיקה כלשהי מקבוצה זו.</any>
+        <any label="קצבית">מוזיקה כלשהי מקבוצה זו.</any>
       </driving>
     </music>
-    <drivinga label="מהירה A">מוזיקה מהירה, מניעה.</drivinga>
-    <drivingb label="מהירה B">מוזיקה מהירה, מניעה.</drivingb>
-    <drivingc label="מהירה C">מוזיקה מהירה, מניעה.</drivingc>
+    <drivinga label="מהירה A">מוזיקה מהירה וקצבית.</drivinga>
+    <drivingb label="מהירה B">מוזיקה מהירה וקצבית.</drivingb>
+    <drivingc label="מהירה C">מוזיקה מהירה וקצבית.</drivingc>
     <music>
       <drama>
         <any label="דרמה">מוזיקה כלשהי מקבוצה זו.</any>
@@ -838,7 +863,7 @@
       <eastwest label="מז/מע">זוז מזרחה ומערבה בלבד.</eastwest>
       <immobile label="קפוא">אל תאפשר תזוזה, אפילו אחרי התנגשות.</immobile>
     </constraint>
-    <once label="פעם אחת">הקוד אחרי DO ירוץ רק פעם אחת בכל פעם שהתנאי אחרי WHEN מופעל.</once>
+    <once label="פעם אחת">הקוד אחרי 'עשה' ירוץ רק פעם אחת בכל פעם שהתנאי אחרי 'כאשר' מתקיים.</once>
     <watertype label="סוג מים">ציין את סוג המים.</watertype>
   </modifier>
   <actuator>
@@ -846,52 +871,64 @@
     <movement label="זוז">טייל בעולם. סקור את האפשרויות. לדמויות שונות יש יכולות תזוזה שונות.</movement>
     <turn label="פנה">שנה את כיוון ההסתכלות.</turn>
     <eat label="אכול">צרוך את עצם המטרה, שחייב להיות קרוב.</eat>
-    <say label="אמור">הצג הודעת טקסט, בתוך בלון או תיבת דיאלוג. השתמש במקש אנטר כדי לפצל לשורות.</say>
+    <say label="אמור">הצג הודעת טקסט, בתוך בלון או תיבת דיאלוג. השתמש ב-&lt;cr&gt; כדי לפצל לשורות.</say>
     <open label="פתח">פועל בדרכים שונות לדמויות שונות. נסה!</open>
     <close label="סגור">פועל בדרכים שונות לדמויות שונות. נסה!</close>
     <kick label="בעט">בעט במטרה, אם היא קרובה מספיק . ניתן לשנות עוצמה.</kick>
-    <make label="צור">צור עצם אחר. ניצן ליצור עצמים בסיסיים או כל עצם המסומן בר-יצירה.</make>
-    <launch label="שגר">בעט במטרה, אם היא קרובה מספיק . ניתן לשנות עוצמה.</launch>
+    <make label="צור">צור עצם אחר. ניתן ליצור עצמים בסיסיים או כל עצם המסומן בר-יצירה.</make>
+    <launch label="שגר">שגר עצם לאוויר. ניתן לשגר עצמים בסיסיים או כל עצם המסומן בר-יצירה. ניתן לשנות עוצמה.</launch>
     <push label="דחוף">דחוף את המטרה לכיוון מסויים, אם היא קרובה מספיק . ניתן לשנות עוצמה.</push>
     <pull label="משוך">משוך את המטרה לכיווננו, אם היא קרובה מספיק . ניתן לשנות עוצמה.</pull>
-    <camouflage label="הסווה">הסווה את המטרה כך שתהפוך לרוח רפאים עם התנגשות</camouflage>
-    <uncamouflage label="גלה">גלה את המטרה כך שתהפוך לעצם רגיל, נראה</uncamouflage>
+    <camouflage label="הסווה">הסווה את המטרה כך שיהיה קשה לראות אותה.</camouflage>
+    <uncamouflage label="בטל הסוואה">בטל את ההסוואה של המטרה כך שיהיה אפשר לראות אותה.</uncamouflage>
     <express label="הבע">הבע רגש או הראה אפקט מיוחד.  חלק מההבעות משנות את פני הדמות ואחרות מוצגות מעליה.</express>
     <color label="צבע">שנה צבע שלך או של עצם המטרה.</color>
-    <glow label="האר">פלוט זוהר רדיואקטיבי. ניתן לשנות צבע.</glow>
+    <glow label="זהר">פלוט זוהר רדיואקטיבי. ניתן לשנות צבע.</glow>
     <sound label="נגן">נגן צליל! יש הרבה לבחור מביניהם.</sound>
-    <stopsound label="שתוק">הפסק לנגן.</stopsound>
+    <stopsound label="שקט">הפסק לנגן.</stopsound>
     <jump label="קפוץ">דמויות שונות יכולות לקפוץ לגבהים שונים.</jump>
     <watersurface label="צוף">פעולת הציפה גורמת לדמויות תת-מימיות לעלות לפני המים</watersurface>
     <waterdive label="צלול">פעולת הצלילה גורמת לדמויות תת-מימיות לצלול לתחתית.</waterdive>
-    <airrise label="עוף">פעולת עוף גורמת לדמויות מעופפות לעוף לכיוון השמים.</airrise>
-    <airdrop label="נחת">פעולת נחת גורמת לדמויות מעופפות לעוף לכיוון הקרקע.</airdrop>
-    <switchtask label="החלף">החלף עמוד. רק כללים בדף הנוכחי קובעים. עמודים הם שמישים מאד להחלפת התנהגות.</switchtask>
-    <inlinetask label="מוכלל">בזמן ריצה זה יכלול את כל התכנות מדף אחר. זה שמיש עבור קוד קודו שתרצה לפרט על מספר דפים כי ניתן להכניסו פעם אחת ואז להכלילו היכן שתרצו.</inlinetask>
-    <nextlevel label="השלב הבא">מפעיל את השלב הבא בחבילה זו. שמיש עבור משחקים מרובי שלבים!</nextlevel>
-    <prevlevel label="השלב הקודם">מפעיל את השלב הקודם בחבילה זו. שמיש עבור משחקים מרובי שלבים!</prevlevel>
+    <airrise label="עלה">פעולת העלייה גורמת לדמויות מעופפות לעלות אל השמיים.</airrise>
+    <airdrop label="רד">פעולת הירידה גורמת לדמויות מעופפות לרדת לעבר הקרקע.</airdrop>
+    <switchtask label="החלף">החלף עמוד. רק הכללים בעמוד הנוכחי פועלים. עמודים שימושיים מאוד להחלפת התנהגות.</switchtask>
+    <inlinetask label="הכלל">בזמן הריצה, זה יכלול כאן את כל התכנות מעמוד אחר. שימושי עבור קוד שתרצה במספר עמודים, כי אפשר להקליד אותו פעם אחת ואז להכליל אותו היכן שתרצה.</inlinetask>
+    <nextlevel label="השלב הבא">טען את השלב הבא. שימושי למשחקים עם כמה שלבים!</nextlevel>
     <waterraise label="העלה מפלס מים">העלה את מפלס המים תחת שחקן זה.</waterraise>
     <waterlower label="הורד מפלס מים">הורד את מפלס המים תחת שחקן זה.</waterlower>
     <setwater label="קבע סוג מים">קבע את סוג המים תחת שחקן זה.</setwater>
     <rescale label="שנה גודל">משנה את גודל הדמות בתנועה חלקה.</rescale>
     <rescaleinstant label="שנה גודל (מיד)">משנה את גודל הדמות באופן מיידי.</rescaleinstant>
+    <holddistance label="מרחק אחיזה">משנה בתנועה חלקה את המרחק של עצמים "מוחזקים".</holddistance>
+    <holddistanceinstant label="מרחק אחיזה (מיד)">משנה באופן מיידי את המרחק של עצמים "מוחזקים".</holddistanceinstant>
+    <maxhitpoints label="בריאות מרבית">משנה את הבריאות המרבית של הדמות.</maxhitpoints>
     <movementspeedmodify label="מהירות תזוזה">קובע את מהירות התנועה של הדמות.</movementspeedmodify>
     <turningspeedmodify label="מהירות סיבוב">קובע את מהירות הסיבוב של הדמות.</turningspeedmodify>
     <worldlightingchange label="תאורה">משנה את תאורת העולם בתנועה חלקה.</worldlightingchange>
     <worldlightingchangeinstant label="תאורה (מיד)">משנה את תאורת העולם באופן מיידי.</worldlightingchangeinstant>
     <worldskychange label="שמיים">משנה את שמי העולם בתנועה חלקה.</worldskychange>
     <worldskychangeinstant label="שמיים (מיד)">משנה את שמי העולם באופן מיידי.</worldskychangeinstant>
-    <shoot label="תירה" />
-    <shoot2 label="תירה">תירה בליפים או טילים.</shoot2>
+    <blipdamage label="נזק בליפ">קבע את הנזק שגורמים בליפים.</blipdamage>
+    <missiledamage label="נזק טיל">קבע את הנזק שגורמים טילים.</missiledamage>
+    <blipreloadtime label="זמן טעינת בליפ">קבע את הזמן בין בליפים בזמן ירי.</blipreloadtime>
+    <bliprange label="טווח בליפ">קבע את הטווח של בליפים.</bliprange>
+    <missilereloadtime label="זמן טעינת טיל">קבע את הזמן בין טילים בזמן ירי.</missilereloadtime>
+    <missilerange label="טווח טיל">קבע את הטווח של טילים.</missilerange>
+    <closebyrange label="טווח קרוב">קבע את המרחק שנחשב קרוב.</closebyrange>
+    <farawayrange label="טווח רחוק">קבע את המרחק שנחשב רחוק.</farawayrange>
+    <hearingrange label="שמיעה">קבע את טווח השמיעה של העצם.</hearingrange>
+    <shoot label="ירה" />
+    <shoot2 label="ירה">ירה בליפים או טילים.</shoot2>
     <beam label="קרן">משגר קרן לייזר לעבר סלע מאדים בכדי לזהות את תכונותיו הבסיסיות.</beam>
     <inspect label="בדוק">קודח לתוך סלע מאדים תוך לקיחת דגימות למחקר עתידי.</inspect>
-    <scan label="סרוק">מגלה את סוגו של סלע לא מוכר בתוך המשוטט ובסביבתו.</scan>
+    <scan label="סרוק">מגלה את סוג הסלע של סלעים לא מוכרים באזור שסביב המשוטט.</scan>
     <picture label="צלם">מצלם תמונה מזווית המבט של המשוטט.</picture>
-    <damage label="פגיעה">הפחת בריאות מעצמי או מדמות המטרה.</damage>
-    <heal label="הירפא">הוסף בריאות לעצמי או לדמות המטרה.
-        פעולת הרפואה גורמת לדמות או לדמות המטרה להירפא מפגיעה. ברירת המחדל היא שדמות המטרה תחלים; בדמות עצמה יכולה להחלים ע"י צרוף האריח "אני". אריחים נוספים יכולים לשמש לקבוע את סוג וכמות הריפוי.</heal>
+    <damage label="פגע">הפחת בריאות מעצמי או מדמות המטרה.</damage>
+    <heal label="רפא">הוסף בריאות לעצמי או לדמות המטרה.
+        פעולת הריפוי גורמת לדמות או לעצם המטרה להחלים מפגיעה. ברירת המחדל היא שעצם המטרה יחלים; הדמות עצמה יכולה להחלים אם מוסיפים את האריח "אני". אריחים נוספים יכולים לקבוע את סוג הריפוי ואת כמות הנקודות.</heal>
     <zap label="המם">המם אותי או את המטרה למספר שניות.</zap>
     <pop label="עלף">שתק לחלוטין אותי או את המטרה עד שמישהו אחר יאפס את בריאותה.</pop>
+    <squash label="מעך">גורם לרובוט או לי להימעך.</squash>
     <boom label="בום">העלם אותי או את המטרה בפיצוץ.</boom>
     <vanish label="העלם">העלם אותי או את המטרה בשקט.</vanish>
     <grab label="תפוס">הרם את המטרה אם אתה מספיק קרוב. ניתן להחזיק דבר אחד בלבד בכל עת.</grab>
@@ -946,14 +983,13 @@
     <music label="מוזיקה">
       <omni label="חדשה" />
       <mystery label="מסתורית" />
-      <driving label="מניעה" />
+      <driving label="קצבית" />
       <drama label="דרמה" />
     </music>
-    <constraints label="גבול" />
+    <constraints label="הגבלה" />
     <directions label="כיוון" />
     <filters>
       <directions label="כיוון" />
-      <touchbuttons label="כפתורים" />
       <touchGuiButtons label="כפתורים" />
       <gestures label="מחוות" />
     </filters>
@@ -977,6 +1013,7 @@
     <waters label="סוגים" />
     <setwater label="סוג מים" />
     <creatables label="ברי יצירה" />
+    <named label="לפי שם" />
     <keyboard>
       <letters label="אותיות" />
       <numbers label="מספרים" />
@@ -984,11 +1021,12 @@
       <misc label="שונות" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="תוצאות עולם" />
+    <scorebucketmodifiers.local label="תוצאות אישיות" />
+    <scorebucketfilters label="תוצאות עולם" />
+    <scorebucketfilters.local label="תוצאות אישיות" />
+    <settingsfilters label="הגדרות" />
+    <settingsmodifiers label="הגדרות" />
 
   </group>
 </Tiles>

@@ -1,0 +1,685 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Crumbs>
+
+    <!--  To HomeMenu, yes you can get here from anywhere -->
+    <Crumb id="HomeMenu0">
+      <gamepadText>Sakatu &lt;start&gt; Hasiera-menura joateko.</gamepadText>
+      <mouseText>Sakatu [esc] Hasiera-menura joateko.</mouseText>
+      <touchText>Ukitu pantailaren behealdea Hasiera-menura joateko.</touchText>
+    </Crumb>
+
+
+
+    <!--  From InGame  -->
+    <Crumb id="MouseCameraMove0">
+      <gamepadText>Sakatu &lt;back&gt; Edizio-modura joateko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-modura joateko.</mouseText>
+      <touchText>Ukitu pantailaren behealdea Edizio-modura joateko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Sakatu &lt;back&gt; Edizio-modura joateko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-modura joateko.</mouseText>
+      <touchText>Ukitu pantailaren behealdea Edizio-modura joateko.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject0">
+      <gamepadText>Sakatu &lt;back&gt; Edizio-modura joateko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-modura joateko.</mouseText>
+      <touchText>Ukitu pantailaren behealdea Edizio-modura joateko.</touchText>
+    </Crumb>
+
+    <!--  From MainMenu  -->
+    <Crumb id="InGame0">
+      <gamepadText>Aukeratu JARRAITU eta sakatu &lt;a&gt;.</gamepadText>
+      <mouseText>Egin klik JARRAITU aukeran.</mouseText>
+      <touchText>Ukitu JARRAITU.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu0">
+      <gamepadText>Aukeratu KARGATU MUNDUA eta sakatu &lt;a&gt;.</gamepadText>
+      <mouseText>Egin klik KARGATU MUNDUA aukeran.</mouseText>
+      <touchText>Ukitu KARGATU MUNDUA.</touchText>
+    </Crumb>
+
+    <Crumb id="OptionsMenu0">
+      <gamepadText>Aukeratu AUKERAK eta sakatu &lt;a&gt;.</gamepadText>
+      <mouseText>Egin klik AUKERAK aukeran.</mouseText>
+      <touchText>Ukitu AUKERAK.</touchText>
+    </Crumb>
+
+    <Crumb id="HelpScreens0">
+      <gamepadText>Aukeratu LAGUNTZA eta sakatu &lt;a&gt;.</gamepadText>
+      <mouseText>Egin klik LAGUNTZA aukeran.</mouseText>
+      <touchText>Ukitu LAGUNTZA.</touchText>
+    </Crumb>
+
+    <!--  From SharingHub DEPRICATED: XBOX ONLY -->
+
+    <!--  From SharingSession DEPRICATED: XBOX ONLY -->
+
+    <!--  From OptionsMenu  -->
+    <Crumb id="MainMenu1">
+      <gamepadText>Sakatu &lt;b&gt; Menu nagusira itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] edo egin klik menutik kanpo Menu nagusira itzultzeko.</mouseText>
+      <touchText>Sakatu [esc] edo ukitu menutik kanpo Menu nagusira itzultzeko.</touchText>
+    </Crumb>
+
+    <!--  From HelpScreens  -->
+    <Crumb id="MainMenu2">
+      <gamepadText>Sakatu &lt;b&gt; Menu nagusira itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Menu nagusira itzultzeko.</mouseText>
+      <tapText>Ukitu beheko ezkerreko izkina Menu nagusira itzultzeko.</tapText>
+    </Crumb>
+
+    <!--  From LoadLevelMenu  -->
+    <Crumb id="Unknown0">
+      <gamepadText>Sakatu &lt;b&gt; Menu nagusira itzultzeko.</gamepadText>
+      <mouseText>Egin klik gezi berdeetan korritzeko, eta joko-fitxan jokoa aukeratzeko.
+        Erabili [leftarrow][rightarrow] korritzeko, sakatu [enter] jokoa aukeratzeko.</mouseText>
+      <touchText>Ukitu gezi berdeak edo arrastatu korritzeko, eta ukitu joko-fitxa jokoa aukeratzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MainMenu3">
+      <gamepadText>Sakatu &lt;b&gt; Menu nagusira itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Menu nagusira itzultzeko.</mouseText>
+      <touchText>Sakatu [esc] Menu nagusira itzultzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu1">
+      <gamepadText>Sakatu &lt;b&gt; Hasiera-menura itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Hasiera-menura itzultzeko.</mouseText>
+      <touchText>Sakatu [esc] Hasiera-menura itzultzeko.</touchText>
+    </Crumb>
+
+    <!--  ToolMenu from any tool to every other. Gamepad only.  -->
+
+    <Crumb id="InGame1">
+      <gamepadText>Erabili gatiluak Jolastu aukeratzeko &lt;play&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject1">
+      <gamepadText>Erabili gatiluak Objektuen edizioa aukeratzeko &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObjectFocus to get to Programming -->
+    <Crumb id="GamepadEditObjectFocus0">
+      <gamepadText>Sakatu &lt;a&gt; objektuak programatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText>Ukitu &lt;Kodu&gt; objektuak programatzeko.</touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObject to get to Programming -->
+    <Crumb id="Programming0">
+      <gamepadText>Erabili gatiluak Objektuen edizioa aukeratzeko &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSmoothLevel0">
+      <gamepadText>Erabili gatiluak Leundu/Berdindu tresna aukeratzeko &lt;terrainsmoothlevel&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainPaint0">
+      <gamepadText>Erabili gatiluak Lurra margotzeko tresna aukeratzeko &lt;terrainpaint&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSpikeyHilly0">
+      <gamepadText>Erabili gatiluak Zorrotz/Muinotsu tresna aukeratzeko &lt;terrainspikeyhilly&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainUpDown0">
+      <gamepadText>Erabili gatiluak Lurra igo/jaisteko tresna aukeratzeko &lt;terrainUpDown&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWater0">
+      <gamepadText>Erabili gatiluak Ur-tresna aukeratzeko &lt;water&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuDeleteObjects0">
+      <gamepadText>Erabili gatiluak Objektuak ezabatzeko tresna aukeratzeko &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWorldSettings0">
+      <gamepadText>Erabili gatiluak Munduaren ezarpenak aukeratzeko &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  GamePad Tools, from any tool back to the ToolBar -->
+
+    <Crumb id="ToolMenuEditObject2">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura joateko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject3">
+      <gamepadText>Sakatu &lt;back&gt; irteteko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Gamepad tools, from toolbar to actual tool  -->
+
+    <Crumb id="InGame2">
+      <gamepadText>Sakatu &lt;a&gt; jokoa abiarazteko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject0">
+      <gamepadText>Sakatu &lt;a&gt; objektuak gehitu, programatu edo editatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSmoothLevel0">
+      <gamepadText>Sakatu &lt;a&gt; lurra aldatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint0">
+      <gamepadText>Sakatu &lt;a&gt; lurra gehitu edo margotzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSpikeyHilly0">
+      <gamepadText>Sakatu &lt;a&gt; lurra aldatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject1">
+      <gamepadText>Sakatu &lt;a&gt; objektuak gehitu, programatu edo editatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainUpDown0">
+      <gamepadText>Sakatu &lt;a&gt; lurra igo eta jaisteko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater0">
+      <gamepadText>Sakatu &lt;a&gt; ura gehitu edo aldatzeko.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadDeleteObjects0">
+      <gamepadText>Sakatu &lt;a&gt; Objektuak ezabatzeko tresna erabiltzeko &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWorldSettings0">
+      <gamepadText>Sakatu &lt;a&gt; Munduaren ezarpenak aldatzeko &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- From gamepad tools back to tool menu -->
+    <Crumb id="ToolMenuEditObject4">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainPaint1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainUpDown1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSmoothLevel1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSpikeyHilly1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuWater1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuDeleteObjects1">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="InGame3">
+      <gamepadText>Sakatu &lt;back&gt; Tresnen menura itzultzeko</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Mouse Tools, from every tool to every other tool -->
+
+    <Crumb id="MousePlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Jolastu &lt;play&gt; botoian jokoa abiarazteko.</mouseText>
+      <touchText>Ukitu Jolastu &lt;play&gt; jokoa abiarazteko.</touchText>
+    </Crumb>
+    <Crumb id="InGame4">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Jolastu &lt;play&gt; botoian jokoa abiarazteko.</mouseText>
+      <touchText>Ukitu Jolastu &lt;play&gt; jokoa abiarazteko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Hasiera-menua &lt;homemenu&gt; aukeran</mouseText>
+      <touchText>Ukitu Hasiera-menua &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu3">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Hasiera-menua &lt;homemenu&gt; aukeran</mouseText>
+      <touchText>Ukitu Hasiera-menua &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Kamera mugitu &lt;cameramove&gt; aukeran</mouseText>
+      <touchText>Ukitu Kamera mugitu &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Objektu-tresnan &lt;ObjectEdit&gt; objektuak gehitu edo programatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Objektu-tresna &lt;ObjectEdit&gt; objektuak gehitu edo programatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik menutik kanpo edo sakatu [Esc] Objektu-tresnara &lt;ObjectEdit&gt; itzultzeko.</mouseText>
+      <touchText>Ukitu menutik kanpo Objektu-tresnara &lt;ObjectEdit&gt; itzultzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MousePaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Bide-tresnan &lt;paths&gt; bideak gehitu edo editatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Bide-tresna &lt;paths&gt; bideak gehitu edo editatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Lur-tresnan &lt;terrainpaint&gt; lurra gehitu edo margotzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Lur-tresna &lt;terrainpaint&gt; lurra gehitu edo margotzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Lurra igo/jaisteko tresnan &lt;terrainUpDown&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Lurra igo/jaisteko tresna &lt;terrainUpDown&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Leundu/Berdindu tresnan &lt;terrainsmoothlevel&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Leundu/Berdindu tresna &lt;terrainsmoothlevel&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Zorrotz/Muinotsu tresnan &lt;terrainspikeyhilly&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Zorrotz/Muinotsu tresna &lt;terrainspikeyhilly&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Ur-tresnan &lt;water&gt; ura gehitu edo aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Ur-tresna &lt;water&gt; ura gehitu edo aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Objektuak ezabatzeko tresnan &lt;deleteobjects&gt; munduko objektuak azkar kentzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Objektuak ezabatzeko tresna &lt;deleteobjects&gt; munduko objektuak azkar kentzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Munduaren ezarpenak &lt;worldsettings&gt; aukeran.</mouseText>
+      <touchText>Ukitu beheko menuko Munduaren ezarpenak &lt;worldsettings&gt;.</touchText>
+    </Crumb>
+
+    <!--  Touch Tools, from every tool to every other tool -->
+
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Jolastu &lt;play&gt; botoian jokoa abiarazteko.</mouseText>
+      <touchText>Ukitu Jolastu &lt;play&gt; jokoa abiarazteko.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Jolastu &lt;play&gt; botoian jokoa abiarazteko.</mouseText>
+      <touchText>Ukitu Jolastu &lt;play&gt; jokoa abiarazteko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Hasiera-menua &lt;homemenu&gt; aukeran</mouseText>
+      <touchText>Ukitu Hasiera-menua &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Hasiera-menua &lt;homemenu&gt; aukeran</mouseText>
+      <touchText>Ukitu Hasiera-menua &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik Kamera mugitu &lt;cameramove&gt; aukeran</mouseText>
+      <touchText>Ukitu Kamera mugitu &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Objektu-tresnan &lt;ObjectEdit&gt; objektuak gehitu edo programatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Objektu-tresna &lt;ObjectEdit&gt; objektuak gehitu edo programatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik menutik kanpo edo sakatu [Esc] Objektu-tresnara &lt;ObjectEdit&gt; itzultzeko.</mouseText>
+      <touchText>Ukitu menutik kanpo Objektu-tresnara &lt;ObjectEdit&gt; itzultzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Bide-tresnan &lt;paths&gt; bideak gehitu edo editatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Bide-tresna &lt;paths&gt; bideak gehitu edo editatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Lur-tresnan &lt;terrainpaint&gt; lurra gehitu edo margotzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Lur-tresna &lt;terrainpaint&gt; lurra gehitu edo margotzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Lurra igo/jaisteko tresnan &lt;terrainUpDown&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Lurra igo/jaisteko tresna &lt;terrainUpDown&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Leundu/Berdindu tresnan &lt;terrainsmoothlevel&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Leundu/Berdindu tresna &lt;terrainsmoothlevel&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Zorrotz/Muinotsu tresnan &lt;terrainspikeyhilly&gt; lurra aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Zorrotz/Muinotsu tresna &lt;terrainspikeyhilly&gt; lurra aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Ur-tresnan &lt;water&gt; ura gehitu edo aldatzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Ur-tresna &lt;water&gt; ura gehitu edo aldatzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Objektuak ezabatzeko tresnan &lt;deleteobjects&gt; munduko objektuak azkar kentzeko.</mouseText>
+      <touchText>Ukitu beheko menuko Objektuak ezabatzeko tresna &lt;deleteobjects&gt; munduko objektuak azkar kentzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Egin klik beheko menuko Munduaren ezarpenak &lt;worldsettings&gt; aukeran.</mouseText>
+      <touchText>Ukitu beheko menuko Munduaren ezarpenak &lt;worldsettings&gt;.</touchText>
+    </Crumb>
+
+
+
+
+
+
+
+    <!--  Into pickers  -->
+
+    <Crumb id="MaterialPicker0">
+      <gamepadText>Sakatu &lt;y&gt; material berri bat aukeratzeko.</gamepadText>
+      <mouseText>Egin klik tresnaren ikonoaren gaineko material-hautatzailean &lt;materialtype&gt; material berri bat aukeratzeko.</mouseText>
+      <touchText>Ukitu tresnaren ikonoaren gaineko material-hautatzailea &lt;materialtype&gt; material berri bat aukeratzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="BrushPicker0">
+      <gamepadText>Sakatu &lt;x&gt; brotxa berri bat aukeratzeko.</gamepadText>
+      <mouseText>Egin klik tresnaren ikonoaren gaineko brotxa-hautatzailean &lt;brushtype&gt; brotxa berri bat aukeratzeko.</mouseText>
+      <touchText>Ukitu tresnaren ikonoaren gaineko brotxa-hautatzailea &lt;brushtype&gt; brotxa berri bat aukeratzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="WaterPicker0">
+      <gamepadText>Sakatu &lt;y&gt; uraren kolore berri bat aukeratzeko.</gamepadText>
+      <mouseText>Egin klik tresnaren ikonoaren gaineko ur-hautatzailean &lt;watertype&gt; uraren kolore berri bat aukeratzeko.</mouseText>
+      <touchText>Ukitu tresnaren ikonoaren gaineko ur-hautatzailea &lt;watertype&gt; uraren kolore berri bat aukeratzeko.</touchText>
+    </Crumb>
+
+    <!--  Out of pickers  -->
+
+    <Crumb id="MouseTerrainPaint1">
+      <gamepadText>Erabili gatiluak materiala aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] materiala aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu materiala aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater1">
+      <gamepadText>Erabili gatiluak ura aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] ura aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu ura aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint2">
+      <gamepadText>Erabili gatiluak brotxa aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] brotxa aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu brotxa aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Erabili gatiluak materiala aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] materiala aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu materiala aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater1">
+      <gamepadText>Erabili gatiluak ura aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] ura aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu ura aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Erabili gatiluak brotxa aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] brotxa aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu brotxa aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint1">
+      <gamepadText>Erabili gatiluak materiala aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] materiala aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu materiala aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater1">
+      <gamepadText>Erabili gatiluak ura aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] ura aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu ura aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint2">
+      <gamepadText>Erabili gatiluak brotxa aukeratzeko eta sakatu &lt;a&gt; hartzeko.</gamepadText>
+      <mouseText>Erabili [leftarrow][rightarrow] brotxa aukeratzeko, sakatu [enter] edo egin klik hartzeko.</mouseText>
+      <touchText>Arrastatu brotxa aukeratzeko, ukitu hartzeko.</touchText>
+    </Crumb>
+
+
+
+    <Crumb id="ToolMenuEditObject5">
+      <gamepadText>Sakatu &lt;b&gt; irteteko.</gamepadText>
+      <mouseText>Sakatu [esc] edo egin klik menutik kanpo.</mouseText>
+      <touchText>Sakatu [esc] edo ukitu menutik kanpo.</touchText>
+    </Crumb>
+
+    <!-- From HomeMenu -->
+
+    <Crumb id="MainMenu5">
+      <gamepadText>Aukeratu Menu nagusia.</gamepadText>
+      <mouseText>Egin klik Menu nagusia aukeran.</mouseText>
+      <touchText>Ukitu Menu nagusia.</touchText>
+    </Crumb>
+
+    <Crumb id="InGame6">
+      <gamepadText>Aukeratu Berrabiarazi mundua.</gamepadText>
+      <mouseText>Egin klik Berrabiarazi mundua aukeran.</mouseText>
+      <touchText>Ukitu Berrabiarazi mundua.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject6">
+      <gamepadText>Aukeratu Editatu mundua.</gamepadText>
+      <mouseText>Egin klik Editatu mundua aukeran.</mouseText>
+      <touchText>Ukitu Editatu mundua.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove2">
+      <gamepadText>Aukeratu Editatu mundua.</gamepadText>
+      <mouseText>Egin klik Editatu mundua aukeran.</mouseText>
+      <touchText>Ukitu Editatu mundua.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Aukeratu Editatu mundua.</gamepadText>
+      <mouseText>Egin klik Editatu mundua aukeran.</mouseText>
+      <touchText>Ukitu Editatu mundua.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu1">
+      <gamepadText>Aukeratu Kargatu mundua.</gamepadText>
+      <mouseText>Egin klik Kargatu mundua aukeran.</mouseText>
+      <touchText>Ukitu Kargatu mundua.</touchText>
+    </Crumb>
+
+    <!-- Into Add Item -->
+    <Crumb id="AddItem0">
+      <gamepadText>Eraman kurtsorea objektu berri bat gehitu nahi duzun lekura eta sakatu &lt;a&gt;.</gamepadText>
+      <mouseText>Egin klik ezkerreko botoiaz &lt;leftmouse&gt; lurreko edozein lekutan objektu berri bat gehitzeko.</mouseText>
+      <touchText>Ukitu bi aldiz lurreko edozein lekutan objektu berri bat gehitzeko.</touchText>
+    </Crumb>
+
+    <!-- From mouse world settings -->
+    <Crumb id="MouseCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText>Sakatu [esc] tresnen menura itzultzeko.</mouseText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Sakatu [esc] edo ukitu menutik kanpo tresnen menura itzultzeko.</touchText>
+    </Crumb>
+
+    <!-- To and From Programming -->
+    <Crumb id="Programming1">
+      <gamepadText>Sakatu &lt;B&gt; atzera joateko.</gamepadText>
+      <mouseText>Sakatu [esc] atzera joateko.</mouseText>
+      <touchText>Ukitu atzealdea edo sakatu [esc] atzera joateko.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObjectFocus1">
+      <gamepadText>Eraman kurtsorea pertsonaiarengana.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject2">
+      <gamepadText>Eraman kurtsorea leku huts batera.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="Programming2">
+      <gamepadText>Sakatu &lt;Y&gt; programaziora sartzeko.</gamepadText>
+      <mouseText>Egin klik eskuineko botoiaz pertsonaian eta aukeratu Programatu.</mouseText>
+      <touchText>Ukitu bi aldiz objektua eta aukeratu Programatu.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Sakatu &lt;Y&gt; programaziora sartzeko.</gamepadText>
+      <mouseText>Egin klik eskuineko botoiaz pertsonaian eta aukeratu Programatu.</mouseText>
+      <touchText>Ukitu bi aldiz objektua eta aukeratu Programatu.</touchText>
+    </Crumb>
+
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Ukitu Programatu.</touchText>
+    </Crumb>
+
+    <!-- Out of programming -->
+    <Crumb id="MouseEditObject2">
+      <gamepadText>Sakatu &lt;B&gt; ixteko eta Edizio-menura itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-menura itzultzeko.</mouseText>
+      <touchText>Sakatu [esc] Edizio-menura itzultzeko.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Sakatu &lt;B&gt; ixteko eta Edizio-menura itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-menura itzultzeko.</mouseText>
+      <touchText>Ukitu atzealdea edo sakatu [esc] Edizio-menura itzultzeko.</touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject3">
+      <gamepadText>Sakatu &lt;B&gt; ixteko eta Edizio-menura itzultzeko.</gamepadText>
+      <mouseText>Sakatu [esc] Edizio-menura itzultzeko.</mouseText>
+      <touchText>Sakatu [esc] Edizio-menura itzultzeko.</touchText>
+    </Crumb>
+
+
+    <!--  Transitions that don't make sense  -->
+    <Crumb id="HomeMenu5">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="InGame7">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+
+  </Crumbs>
+</CrumbList>
+
+

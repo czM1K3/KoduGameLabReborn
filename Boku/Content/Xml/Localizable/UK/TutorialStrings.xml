@@ -1,0 +1,685 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Crumbs>
+
+    <!--  To HomeMenu, yes you can get here from anywhere -->
+    <Crumb id="HomeMenu0">
+      <gamepadText>Натисни &lt;start&gt;, щоб відкрити домашнє меню.</gamepadText>
+      <mouseText>Натисни [esc], щоб відкрити домашнє меню.</mouseText>
+      <touchText>Торкнися низу екрана, щоб відкрити домашнє меню.</touchText>
+    </Crumb>
+
+
+
+    <!--  From InGame  -->
+    <Crumb id="MouseCameraMove0">
+      <gamepadText>Натисни &lt;back&gt;, щоб перейти до редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб перейти до редагування.</mouseText>
+      <touchText>Торкнися низу екрана, щоб перейти до редагування.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Натисни &lt;back&gt;, щоб перейти до редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб перейти до редагування.</mouseText>
+      <touchText>Торкнися низу екрана, щоб перейти до редагування.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject0">
+      <gamepadText>Натисни &lt;back&gt;, щоб перейти до редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб перейти до редагування.</mouseText>
+      <touchText>Торкнися низу екрана, щоб перейти до редагування.</touchText>
+    </Crumb>
+
+    <!--  From MainMenu  -->
+    <Crumb id="InGame0">
+      <gamepadText>Вибери ПРОДОВЖИТИ й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Клацни ПРОДОВЖИТИ.</mouseText>
+      <touchText>Торкнися ПРОДОВЖИТИ.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu0">
+      <gamepadText>Вибери ВІДКРИТИ СВІТ і натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Клацни ВІДКРИТИ СВІТ.</mouseText>
+      <touchText>Торкнися ВІДКРИТИ СВІТ.</touchText>
+    </Crumb>
+
+    <Crumb id="OptionsMenu0">
+      <gamepadText>Вибери НАЛАШТУВАННЯ й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Клацни НАЛАШТУВАННЯ.</mouseText>
+      <touchText>Торкнися НАЛАШТУВАННЯ.</touchText>
+    </Crumb>
+
+    <Crumb id="HelpScreens0">
+      <gamepadText>Вибери ДОВІДКА й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Клацни ДОВІДКА.</mouseText>
+      <touchText>Торкнися ДОВІДКА.</touchText>
+    </Crumb>
+
+    <!--  From SharingHub DEPRICATED: XBOX ONLY -->
+
+    <!--  From SharingSession DEPRICATED: XBOX ONLY -->
+
+    <!--  From OptionsMenu  -->
+    <Crumb id="MainMenu1">
+      <gamepadText>Натисни &lt;b&gt;, щоб повернутися в головне меню.</gamepadText>
+      <mouseText>Натисни [esc] або клацни повз пункти меню, щоб повернутися в головне меню.</mouseText>
+      <touchText>Натисни [esc] або торкнися повз пункти меню, щоб повернутися в головне меню.</touchText>
+    </Crumb>
+
+    <!--  From HelpScreens  -->
+    <Crumb id="MainMenu2">
+      <gamepadText>Натисни &lt;b&gt;, щоб повернутися в головне меню.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в головне меню.</mouseText>
+      <tapText>Торкнися лівого нижнього кута, щоб повернутися в головне меню.</tapText>
+    </Crumb>
+
+    <!--  From LoadLevelMenu  -->
+    <Crumb id="Unknown0">
+      <gamepadText>Натисни &lt;b&gt;, щоб повернутися в головне меню.</gamepadText>
+      <mouseText>Клацай зелені стрілки, щоб гортати, клацни плитку гри, щоб вибрати.
+        Гортай клавішами [leftarrow][rightarrow], вибирай гру клавішею [enter].</mouseText>
+      <touchText>Торкайся зелених стрілок або тягни, щоб гортати, торкнися плитки гри, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="MainMenu3">
+      <gamepadText>Натисни &lt;b&gt;, щоб повернутися в головне меню.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в головне меню.</mouseText>
+      <touchText>Натисни [esc], щоб повернутися в головне меню.</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu1">
+      <gamepadText>Натисни &lt;b&gt;, щоб повернутися в домашнє меню.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в домашнє меню.</mouseText>
+      <touchText>Натисни [esc], щоб повернутися в домашнє меню.</touchText>
+    </Crumb>
+
+    <!--  ToolMenu from any tool to every other. Gamepad only.  -->
+
+    <Crumb id="InGame1">
+      <gamepadText>Тригерами вибери «Грати» &lt;play&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject1">
+      <gamepadText>Тригерами вибери редагування предметів &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObjectFocus to get to Programming -->
+    <Crumb id="GamepadEditObjectFocus0">
+      <gamepadText>Натисни &lt;a&gt;, щоб програмувати предмети.</gamepadText>
+      <mouseText></mouseText>
+      <touchText>Торкнися &lt;Kodu&gt;, щоб програмувати предмети.</touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObject to get to Programming -->
+    <Crumb id="Programming0">
+      <gamepadText>Тригерами вибери редагування предметів &lt;ObjectEdit&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSmoothLevel0">
+      <gamepadText>Тригерами вибери інструмент згладжування й вирівнювання землі &lt;terrainsmoothlevel&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainPaint0">
+      <gamepadText>Тригерами вибери пензель землі &lt;terrainpaint&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSpikeyHilly0">
+      <gamepadText>Тригерами вибери інструмент нерівностей і пагорбів &lt;terrainspikeyhilly&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainUpDown0">
+      <gamepadText>Тригерами вибери інструмент висоти землі &lt;terrainUpDown&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWater0">
+      <gamepadText>Тригерами вибери інструмент води &lt;water&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuDeleteObjects0">
+      <gamepadText>Тригерами вибери видалення предметів &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWorldSettings0">
+      <gamepadText>Тригерами вибери налаштування світу &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  GamePad Tools, from any tool back to the ToolBar -->
+
+    <Crumb id="ToolMenuEditObject2">
+      <gamepadText>Натисни &lt;back&gt;, щоб перейти в меню інструментів.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject3">
+      <gamepadText>Натисни &lt;back&gt;, щоб вийти.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Gamepad tools, from toolbar to actual tool  -->
+
+    <Crumb id="InGame2">
+      <gamepadText>Натисни &lt;a&gt;, щоб запустити гру.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject0">
+      <gamepadText>Натисни &lt;a&gt;, щоб додавати, програмувати чи змінювати предмети.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSmoothLevel0">
+      <gamepadText>Натисни &lt;a&gt;, щоб змінювати землю.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint0">
+      <gamepadText>Натисни &lt;a&gt;, щоб додати чи розфарбувати землю.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSpikeyHilly0">
+      <gamepadText>Натисни &lt;a&gt;, щоб змінювати землю.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject1">
+      <gamepadText>Натисни &lt;a&gt;, щоб додавати, програмувати чи змінювати предмети.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainUpDown0">
+      <gamepadText>Натисни &lt;a&gt;, щоб піднімати й опускати землю.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater0">
+      <gamepadText>Натисни &lt;a&gt;, щоб додати чи змінити воду.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadDeleteObjects0">
+      <gamepadText>Натисни &lt;a&gt;, щоб видаляти предмети &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWorldSettings0">
+      <gamepadText>Натисни &lt;a&gt;, щоб змінити налаштування світу &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- From gamepad tools back to tool menu -->
+    <Crumb id="ToolMenuEditObject4">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainPaint1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainUpDown1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSmoothLevel1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSpikeyHilly1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuWater1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuDeleteObjects1">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="InGame3">
+      <gamepadText>Натисни &lt;back&gt;, щоб повернутися в меню інструментів</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Mouse Tools, from every tool to every other tool -->
+
+    <Crumb id="MousePlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Грати» &lt;play&gt;, щоб запустити гру.</mouseText>
+      <touchText>Торкнися «Грати» &lt;play&gt;, щоб запустити гру.</touchText>
+    </Crumb>
+    <Crumb id="InGame4">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Грати» &lt;play&gt;, щоб запустити гру.</mouseText>
+      <touchText>Торкнися «Грати» &lt;play&gt;, щоб запустити гру.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Домашнє меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Торкнися «Домашнє меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu3">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Домашнє меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Торкнися «Домашнє меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Камера» &lt;cameramove&gt;</mouseText>
+      <touchText>Торкнися «Камера» &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент предметів &lt;ObjectEdit&gt; у меню внизу, щоб додавати чи програмувати предмети.</mouseText>
+      <touchText>Торкнися інструмента предметів &lt;ObjectEdit&gt; у меню внизу, щоб додавати чи програмувати предмети.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни повз меню або натисни [Esc], щоб повернутися до інструмента предметів &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Торкнися повз меню, щоб повернутися до інструмента предметів &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="MousePaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент шляхів &lt;paths&gt; у меню внизу, щоб додавати чи змінювати шляхи.</mouseText>
+      <touchText>Торкнися інструмента шляхів &lt;paths&gt; у меню внизу, щоб додавати чи змінювати шляхи.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент землі &lt;terrainpaint&gt; у меню внизу, щоб додати чи розфарбувати землю.</mouseText>
+      <touchText>Торкнися інструмента землі &lt;terrainpaint&gt; у меню внизу, щоб додати чи розфарбувати землю.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент висоти землі &lt;terrainUpDown&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента висоти землі &lt;terrainUpDown&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент згладжування землі &lt;terrainsmoothlevel&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента згладжування землі &lt;terrainsmoothlevel&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент нерівностей &lt;terrainspikeyhilly&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента нерівностей &lt;terrainspikeyhilly&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент води &lt;water&gt; у меню внизу, щоб додати чи змінити воду.</mouseText>
+      <touchText>Торкнися інструмента води &lt;water&gt; у меню внизу, щоб додати чи змінити воду.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент видалення &lt;deleteobjects&gt; у меню внизу, щоб швидко прибрати предмети зі світу.</mouseText>
+      <touchText>Торкнися інструмента видалення &lt;deleteobjects&gt; у меню внизу, щоб швидко прибрати предмети зі світу.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Налаштування світу» &lt;worldsettings&gt; у меню внизу.</mouseText>
+      <touchText>Торкнися «Налаштування світу» &lt;worldsettings&gt; у меню внизу.</touchText>
+    </Crumb>
+
+    <!--  Touch Tools, from every tool to every other tool -->
+
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Грати» &lt;play&gt;, щоб запустити гру.</mouseText>
+      <touchText>Торкнися «Грати» &lt;play&gt;, щоб запустити гру.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Грати» &lt;play&gt;, щоб запустити гру.</mouseText>
+      <touchText>Торкнися «Грати» &lt;play&gt;, щоб запустити гру.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Домашнє меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Торкнися «Домашнє меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Домашнє меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Торкнися «Домашнє меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Камера» &lt;cameramove&gt;</mouseText>
+      <touchText>Торкнися «Камера» &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент предметів &lt;ObjectEdit&gt; у меню внизу, щоб додавати чи програмувати предмети.</mouseText>
+      <touchText>Торкнися інструмента предметів &lt;ObjectEdit&gt; у меню внизу, щоб додавати чи програмувати предмети.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни повз меню або натисни [Esc], щоб повернутися до інструмента предметів &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Торкнися повз меню, щоб повернутися до інструмента предметів &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент шляхів &lt;paths&gt; у меню внизу, щоб додавати чи змінювати шляхи.</mouseText>
+      <touchText>Торкнися інструмента шляхів &lt;paths&gt; у меню внизу, щоб додавати чи змінювати шляхи.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент землі &lt;terrainpaint&gt; у меню внизу, щоб додати чи розфарбувати землю.</mouseText>
+      <touchText>Торкнися інструмента землі &lt;terrainpaint&gt; у меню внизу, щоб додати чи розфарбувати землю.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент висоти землі &lt;terrainUpDown&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента висоти землі &lt;terrainUpDown&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент згладжування землі &lt;terrainsmoothlevel&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента згладжування землі &lt;terrainsmoothlevel&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент нерівностей &lt;terrainspikeyhilly&gt; у меню внизу, щоб змінити землю.</mouseText>
+      <touchText>Торкнися інструмента нерівностей &lt;terrainspikeyhilly&gt; у меню внизу, щоб змінити землю.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент води &lt;water&gt; у меню внизу, щоб додати чи змінити воду.</mouseText>
+      <touchText>Торкнися інструмента води &lt;water&gt; у меню внизу, щоб додати чи змінити воду.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни інструмент видалення &lt;deleteobjects&gt; у меню внизу, щоб швидко прибрати предмети зі світу.</mouseText>
+      <touchText>Торкнися інструмента видалення &lt;deleteobjects&gt; у меню внизу, щоб швидко прибрати предмети зі світу.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Клацни «Налаштування світу» &lt;worldsettings&gt; у меню внизу.</mouseText>
+      <touchText>Торкнися «Налаштування світу» &lt;worldsettings&gt; у меню внизу.</touchText>
+    </Crumb>
+
+
+
+
+
+
+
+    <!--  Into pickers  -->
+
+    <Crumb id="MaterialPicker0">
+      <gamepadText>Натисни &lt;y&gt;, щоб вибрати інший матеріал.</gamepadText>
+      <mouseText>Клацни значок вибору матеріалу &lt;materialtype&gt; над значком інструмента, щоб вибрати інший матеріал.</mouseText>
+      <touchText>Торкнися значка вибору матеріалу &lt;materialtype&gt; над значком інструмента, щоб вибрати інший матеріал.</touchText>
+    </Crumb>
+
+    <Crumb id="BrushPicker0">
+      <gamepadText>Натисни &lt;x&gt;, щоб вибрати інший пензель.</gamepadText>
+      <mouseText>Клацни значок вибору пензля &lt;brushtype&gt; над значком інструмента, щоб вибрати інший пензель.</mouseText>
+      <touchText>Торкнися значка вибору пензля &lt;brushtype&gt; над значком інструмента, щоб вибрати інший пензель.</touchText>
+    </Crumb>
+
+    <Crumb id="WaterPicker0">
+      <gamepadText>Натисни &lt;y&gt;, щоб вибрати інший колір води.</gamepadText>
+      <mouseText>Клацни значок вибору води &lt;watertype&gt; над значком інструмента, щоб вибрати інший колір води.</mouseText>
+      <touchText>Торкнися значка вибору води &lt;watertype&gt; над значком інструмента, щоб вибрати інший колір води.</touchText>
+    </Crumb>
+
+    <!--  Out of pickers  -->
+
+    <Crumb id="MouseTerrainPaint1">
+      <gamepadText>Вибери матеріал тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай матеріал клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти матеріал, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater1">
+      <gamepadText>Вибери воду тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай воду клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти воду, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint2">
+      <gamepadText>Вибери пензель тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай пензель клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти пензель, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Вибери матеріал тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай матеріал клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти матеріал, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater1">
+      <gamepadText>Вибери воду тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай воду клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти воду, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Вибери пензель тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай пензель клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти пензель, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint1">
+      <gamepadText>Вибери матеріал тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай матеріал клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти матеріал, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater1">
+      <gamepadText>Вибери воду тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай воду клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти воду, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint2">
+      <gamepadText>Вибери пензель тригерами й натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Вибирай пензель клавішами [leftarrow][rightarrow], потім натисни [enter] або клацни.</mouseText>
+      <touchText>Тягни, щоб знайти пензель, торкнися, щоб вибрати.</touchText>
+    </Crumb>
+
+
+
+    <Crumb id="ToolMenuEditObject5">
+      <gamepadText>Натисни &lt;b&gt;, щоб вийти.</gamepadText>
+      <mouseText>Натисни [esc] або клацни повз меню.</mouseText>
+      <touchText>Натисни [esc] або торкнися повз меню.</touchText>
+    </Crumb>
+
+    <!-- From HomeMenu -->
+
+    <Crumb id="MainMenu5">
+      <gamepadText>Вибери «Головне меню».</gamepadText>
+      <mouseText>Клацни «Головне меню».</mouseText>
+      <touchText>Торкнися «Головне меню».</touchText>
+    </Crumb>
+
+    <Crumb id="InGame6">
+      <gamepadText>Вибери «Почати світ знову».</gamepadText>
+      <mouseText>Клацни «Почати світ знову».</mouseText>
+      <touchText>Торкнися «Почати світ знову».</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject6">
+      <gamepadText>Вибери «Редагувати світ».</gamepadText>
+      <mouseText>Клацни «Редагувати світ».</mouseText>
+      <touchText>Торкнися «Редагувати світ».</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove2">
+      <gamepadText>Вибери «Редагувати світ».</gamepadText>
+      <mouseText>Клацни «Редагувати світ».</mouseText>
+      <touchText>Торкнися «Редагувати світ».</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Вибери «Редагувати світ».</gamepadText>
+      <mouseText>Клацни «Редагувати світ».</mouseText>
+      <touchText>Торкнися «Редагувати світ».</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu1">
+      <gamepadText>Вибери «Відкрити світ».</gamepadText>
+      <mouseText>Клацни «Відкрити світ».</mouseText>
+      <touchText>Торкнися «Відкрити світ».</touchText>
+    </Crumb>
+
+    <!-- Into Add Item -->
+    <Crumb id="AddItem0">
+      <gamepadText>Наведи курсор туди, де хочеш додати новий предмет, і натисни &lt;a&gt;.</gamepadText>
+      <mouseText>Клацни лівою кнопкою &lt;leftmouse&gt; будь-де на землі, щоб додати новий предмет.</mouseText>
+      <touchText>Двічі торкнися будь-де на землі, щоб додати новий предмет.</touchText>
+    </Crumb>
+
+    <!-- From mouse world settings -->
+    <Crumb id="MouseCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в меню інструментів.</mouseText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Натисни [esc] або торкнися повз меню, щоб повернутися в меню інструментів.</touchText>
+    </Crumb>
+
+    <!-- To and From Programming -->
+    <Crumb id="Programming1">
+      <gamepadText>Натисни &lt;B&gt;, щоб повернутися.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися.</mouseText>
+      <touchText>Торкнися фону або натисни [esc], щоб повернутися.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObjectFocus1">
+      <gamepadText>Наведи курсор на персонажа.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject2">
+      <gamepadText>Наведи курсор на порожнє місце.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="Programming2">
+      <gamepadText>Натисни &lt;Y&gt;, щоб програмувати.</gamepadText>
+      <mouseText>Клацни персонажа правою кнопкою й вибери «Програма».</mouseText>
+      <touchText>Двічі торкнися предмета й вибери «Програма».</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Натисни &lt;Y&gt;, щоб програмувати.</gamepadText>
+      <mouseText>Клацни персонажа правою кнопкою й вибери «Програма».</mouseText>
+      <touchText>Двічі торкнися предмета й вибери «Програма».</touchText>
+    </Crumb>
+
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Торкнися «Програма».</touchText>
+    </Crumb>
+
+    <!-- Out of programming -->
+    <Crumb id="MouseEditObject2">
+      <gamepadText>Натисни &lt;B&gt;, щоб закрити й повернутися в меню редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в меню редагування.</mouseText>
+      <touchText>Натисни [esc], щоб повернутися в меню редагування.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Натисни &lt;B&gt;, щоб закрити й повернутися в меню редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в меню редагування.</mouseText>
+      <touchText>Торкнися фону або натисни [esc], щоб повернутися в меню редагування.</touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject3">
+      <gamepadText>Натисни &lt;B&gt;, щоб закрити й повернутися в меню редагування.</gamepadText>
+      <mouseText>Натисни [esc], щоб повернутися в меню редагування.</mouseText>
+      <touchText>Натисни [esc], щоб повернутися в меню редагування.</touchText>
+    </Crumb>
+
+
+    <!--  Transitions that don't make sense  -->
+    <Crumb id="HomeMenu5">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="InGame7">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+
+  </Crumbs>
+</CrumbList>
+
+

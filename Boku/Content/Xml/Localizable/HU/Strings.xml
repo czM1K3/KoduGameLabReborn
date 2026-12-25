@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Lufi</balloon>
     <bigYucca1>Fa</bigYucca1>
-    <bigYucca2>Fa</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Lőszer</bullet>
     <cloud>Felhő</cloud>
@@ -26,8 +25,7 @@
     <iceBerg>Jéghegy</iceBerg>
     <jet>Sugárhajtású repülő</jet>
     <light>Fény</light>
-    <mine>Bánya</mine>
-    <missile>Rakéta</missile>
+    <mine>Akna</mine>
     <popsy>Popsy</popsy>
     <puck>Korong</puck>
     <pushPad>Nyomólap</pushPad>
@@ -48,7 +46,6 @@
     <wayPoint>Út</wayPoint>
     <windBlimp>Léghajó</windBlimp>
     <wisp>Lidérc</wisp>
-    <pipe>Cső</pipe>
     <pipestraight>Egyenes cső</pipestraight>
     <pipecross>Keresztcső</pipecross>
     <pipecorner>Sarokcső</pipecorner>
@@ -64,9 +61,9 @@
     <lilypad>Tündérrózsa</lilypad>
     <seagrass>Tengerifű</seagrass>
     <octopus>Polip</octopus>
-    <starfish>Tengeri csillag</starfish>
+    <starfish>Tengericsillag</starfish>
     <fan>Ventilátor</fan>
-    <inkjet>Tinta felhő</inkjet>
+    <inkjet>Tintafelhő</inkjet>
   </actorNames>
 
   <colorNames>
@@ -88,6 +85,38 @@
     <back>Vissza</back>
     <exitTutorial>Kilépés az oktatóprogramból</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Bejelentkezés</signInTitle>
+    <signOutTitle>Kijelentkezés</signOutTitle>
+    <newUserTitle>Új alkotó hozzáadása</newUserTitle>
+    
+    <creator>Alkotó</creator>
+    <currentlySignedInAs>Bejelentkezve mint:</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>Hibás PIN</pinError>
+    <pinTooShort>Túl rövid, 4 számjegy kell.</pinTooShort>
+    <pinTooSimple>Túl egyszerű.</pinTooSimple>
+
+    <keepSignedIn>Maradjak bejelentkezve kilépés után is.</keepSignedIn>
+
+    <ok>OK</ok>
+    <cancel>Mégsem</cancel>
+    <signOut>Kijelentkezés</signOut>
+
+    <helpText>Üdvözlünk a Kodu bejelentkezési oldalán.  Itt új fiókot hozhatsz létre, vagy bejelentkezhetsz egy meglévőbe.
+
+Új fiókhoz válassz egy alkotónevet és egy PIN-kódot.  Az alkotónév megjelenik az általad készített világokon.  Így megtalálhatod a világaidat a Koduban és a Kodu közösségi webhelyén is.  A biztonságod érdekében alkotónévnek csak a keresztnevedet, vagy még inkább egy becenevet válassz.  Ne használd a vezetéknevedet, az e-mail-címedet vagy más olyan adatot, amely alapján az interneten azonosíthatnak, mert ez a név látható lesz, ha világot töltesz fel a Kodu közösségi oldalára.
+
+A PIN-kód 4 számjegyű legyen.  Ez a saját titkos jelszavad.  Az egyszerű mintákat, például az 1111-et vagy az 1234-et nem fogadjuk el.
+
+Ha már van fiókod, ugyanazzal az alkotónévvel és PIN-kóddal jelentkezhetsz be.
+
+Nem kötelező fiókot létrehoznod.  Ilyenkor csak kattints az „OK” gombra, és vendégként leszel bejelentkezve.
+
+Új fiókot bármikor létrehozhatsz egy új alkotónév és PIN-kód megadásával.</helpText>
+
+    <helpTextShort>A biztonságod érdekében alkotónévnek csak a keresztnevedet, vagy még inkább egy becenevet válassz.  Ne használd a vezetéknevedet, az e-mail-címedet vagy más, rád utaló adatot.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
@@ -95,40 +124,22 @@
     <new>ÚJ VILÁG</new>
     <play>VILÁG BETÖLTÉSE</play>
     <import>IMPORTÁLÁS AZ ASZTALRÓL</import>
-    <importWorldsCommitButtonText>Világ(ok) betöltése</importWorldsCommitButtonText>
-    <learning>TANULÁS</learning>
-    <share>MEGOSZTÁS</share>
     <options>BEÁLLÍTÁSOK</options>
     <help>SÚGÓ</help>
     <exit>KILÉPÉS A KODUBÓL</exit>
-    <storageWarn>Kérjük, helyezd be újra a Memóriaegységet.  Nyomd meg az A gombot, ha a rendszer folytatásra kész.</storageWarn>
-    <storageAction> Folytatás</storageAction>
-    <storageFailed>Hiba az alap memóriatárolóban. Nem veszett el adat. Indítsd újra a Kodut.</storageFailed>
-    <storageFailedAction>Kilépés a Koduból</storageFailedAction>
-    <corruptStorageMessage>A kiválasztott tárolóeszköz töröttnek vagy sérültnek tűnik.  Kérjük, válassz másikat.</corruptStorageMessage>
-    <userChoseNoStorageMessage>A Kodunak szüksége van egy tárolóeszközre a futtatáshoz.  Kérjük, válassz egyet.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Úgy tűnik, a Kodu összeomlott.  Szeretnéd megpróbálni visszaállítani a világodat?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Jelenleg az alábbi felhasználóként vagy bejelentkezve: </webSignOutMessage0>
-    <webSignOutMessage1>.  Szeretnél kijelentkezni?</webSignOutMessage1>
-    <newWebSite>Helló!  Van egy új weboldalunk, ahol megoszthatod a világaidat.  Ha szeretnéd megnézni, kattints ide.</newWebSite>
-    <continueToMain>Kattints bárhova máshova, ha szeretnél a Főmenübe lépni.</continueToMain>
-    <paused>Kodu szünteltetve.  Állítsd vissza a teljes szélességre a folytatáshoz.</paused>
+    <paused>A Kodu szünetel.  A folytatáshoz állítsd vissza teljes szélességre.</paused>
   </mainMenu>
 
   <programming>
     <page>Oldal</page>
-    <defaultSayString></defaultSayString>
     <back>Vissza</back>
     <save>Mentés</save>
     <fullScreen>Teljes képernyő</fullScreen>
-    <thoughtBalloonSequential>Lufira gondolt, válassz vonalat egymás után</thoughtBalloonSequential>
-    <thoughtBalloonRandom>Lufira gondolt, válassz vonalat véletlenszerűen</thoughtBalloonRandom>
+    <thoughtBalloonSequential>Gondolatbuborék, sorok sorban</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Gondolatbuborék, véletlen sor</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Illesztés meghallás közben.</triggerAtBeginning>
-    <triggerAtEnd>Illesztés meghallás után.</triggerAtEnd>
-    
-    <titleXbox>Programozás</titleXbox>
-    <sayStringPromptXbox>Szöveg megadása</sayStringPromptXbox>
+    <triggerAtBeginning>Egyezzen, amint meghallom.</triggerAtBeginning>
+    <triggerAtEnd>Egyezzen, miután végighallottam.</triggerAtEnd>
 
     <when>HA</when>
     <do>CSINÁLJA</do>
@@ -146,33 +157,19 @@
   </programming>
 
   <miniHub>
-    <minihub>Főmenü</minihub>
+    <minihub>Kezdőmenü</minihub>
     <emptyLevel>Új világ</emptyLevel>
-    <unlock>Teljes játék feloldása</unlock>
     <reset>Világ indítása</reset>
     <edit>Világ szerkesztése</edit>
     <save>Világom mentése</save>
     <load>Világ betöltése</load>
-    <sharing>Megosztás barátokkal</sharing>
-    <publish>Megosztás közösséggel</publish>
     <print>Szint kódjának nyomtatása</print>
-    <options>Beállítások</options>
-    <quit>Kilépés a Főmenüből</quit>
-
-    <shareSuccessMessage>A világodat megosztottad a KoduGameLab és Socl. oldalakkal.   Lépj ezekre a weboldalakra, vagy a Közösség opciónál a „Világaim” lehetőségre a megosztott világok megtekintéséhez.</shareSuccessMessage>
-    <noSharingMessage>A megosztás jelenleg nem elérhető.</noSharingMessage>
-    <oldBuildMessage>A Kodu új verziója elérhető.  Kérjük, végezd el a frissítést, mielőtt a Közösség oldalra lépnél.</oldBuildMessage>
-    <newBuildMessage>A Kodu új verziója elérhető.  Kérjük, lépj ki és frissíts a jelenlegi verzióra.</newBuildMessage>
-
-    <signedInMessage>A megosztás a KoduGameLab és Socl. oldalon lesz közzé téve.  Az alábbi felhasználóként vagy bejelentkezve: </signedInMessage>
-    <signedOutMessage>A megosztás a KoduGameLab és Socl. oldalon lesz közzé téve.  Nem vagy bejelentkezve. Szeretnél bejelentkezni?</signedOutMessage>
-
-    <signedOutLikeCommentMessage>A kedvelések és hozzászólások a KoduGameLab és Socl. oldalon lesznek közzé téve.  Be kell jelentkezned.</signedOutLikeCommentMessage>
+    <quit>Kilépés a főmenübe</quit>
 
   </miniHub>
 
   <toolBar>
-    <home>Főmenü</home>
+    <home>Kezdőmenü</home>
     <runGame>Játék elindítása</runGame>
     <cameraMove>Kamera elhelyezése és forgatása</cameraMove>
     <objectEdit>Tárgy hozzáadása, szerkesztése és programozása</objectEdit>
@@ -183,16 +180,17 @@
     <terrainSpikeyHilly>Terep durvává tétele</terrainSpikeyHilly>
     <waterRaiseLower>Víz hozzáadása, vízszint emelése vagy csökkentése</waterRaiseLower>
     <deleteObjects>Tárgy törlése</deleteObjects>
-    <worldTweak>Világ beállítások módosítása</worldTweak>
+    <worldTweak>Világbeállítások módosítása</worldTweak>
   </toolBar>
 
   <mouseEdit>
     <addObject>Tárgy hozzáadása</addObject>
-    <worldTweak>Világ beállítások módosítása</worldTweak>
+    <worldTweak>Világbeállítások módosítása</worldTweak>
     <paste>Beillesztés</paste>
     <empty>üres</empty>
+    <rename>Átnevezés</rename>
 
-    <program>Program</program>
+    <program>Programozás</program>
     <objectTweak>Beállítások módosítása</objectTweak>
     <cut>Kivágás</cut>
     <copy>Másolás</copy>
@@ -204,7 +202,7 @@
     <rotationValue>Forgatás</rotationValue>
     <heightValue>Magasság</heightValue>
 
-    <addNodePlain>Egyenes út hozzáadása</addNodePlain>
+    <addNodePlain>Sima út hozzáadása</addNodePlain>
     <addNodeRoad>Országút hozzáadása</addNodeRoad>
     <addNodeWall>Fal hozzáadása</addNodeWall>
     <addNodeFlora>Növényvilág hozzáadása</addNodeFlora>
@@ -219,141 +217,57 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>BELÉPÉS A MEGOSZTÁSI SZOBÁBA</startSharing>
-    <withYourHomies>(először alul hívj meg barátokat)</withYourHomies>
-    <cmdInvite>MEGHÍVÁS</cmdInvite>
-    <cmdJoin>CSATLAKOZÁS</cmdJoin>
-    <cmdStart>INDÍTÁS</cmdStart>
-    <statusJoined>CSATLAKOZOTT</statusJoined>
-    <statusJoining>CSATLAKOZÁS...</statusJoining>
-    <statusJoinable>UGORJ BE!</statusJoinable>
-    <statusInvited>MEGHÍVOTT</statusInvited>
-    <statusSharing>MEGOSZTÁS</statusSharing>
-    <statusOffline>nem elérhető</statusOffline>
-    <presenceSharing>Megosztás</presenceSharing>
-    <presenceInvitedYou>Meghívott téged</presenceInvitedYou>
-    <presenceAtShareHub>A megosztási hubon</presenceAtShareHub>
-    <presenceConnectedToYou>Csatlakozott hozzád</presenceConnectedToYou>
-    <messageOpeningSharingRoom>A megosztási szobába belépés folyamatban, kérjük várj...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Meghívási képernyő megnyitása folyamatban, kérjük várj...</messageOpeningInviteGuide>
-
-    <invite>Hívd meg a barátaidat, hogy ők is osszanak meg tartalmakat veled (vagy csatlakozz egy már létező munkamenethez)</invite>
-    <friend>barát</friend>
-    <friends>barátok</friends>
-    <invited>meghívott</invited>
-    <start>Ha kész vagy kattints a &lt;start&gt; gombra a megosztási munkamenet indításához.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>HELYI</localTitle>
-    <sharingTitle>MEGOSZTÁS</sharingTitle>
 
     <noMatch>Egy világ sem felel meg a keresésednek</noMatch>
-    <noLevels>Nincs világ találat</noLevels>
+    <noLevels>Nem található világ</noLevels>
     <searching>Keresés...</searching>
-    <waitingForOthers>Várakozás a többiekre...</waitingForOthers>
-    <yourHost>A te állomásod:</yourHost>
-    <gamerCountFmt>Megosztás {0} játékossal</gamerCountFmt>
-
-    <myWorldsTab>Világaim</myWorldsTab>
-    <starterWorldsTab>Induló világok</starterWorldsTab>
-    <downloadsTab>Letöltések</downloadsTab>
-    <missionsTab>Küldetések</missionsTab>
-
-    <deleteWorld>Világ törlése</deleteWorld>
-    <oldSortBy>Rendezés </oldSortBy>
-    <world>Világ</world>
-    <oldCreator>Létrehozó</oldCreator>
     <date>Dátum</date>
-    <worldCount> Világ</worldCount>
-    <worldsCount> Világok</worldsCount>
-    <separator>|</separator>
 
     <title>CÍM</title>
     <tags>Címkék</tags>
     <creator>LÉTREHOZÓ</creator>
     <description>LEÍRÁS</description>
-    <rating>ÉRTÉKELÉS</rating>
-    <vote>SZAVAZÁS</vote>
-    <share>Megosztás</share>
-    <unshare>Megosztás megszüntetése</unshare>
     <editTags>Címkék szerkesztése</editTags>
-    <sendTo>Küldés neki &gt;</sendTo>
     <delete>Törlés</delete>
-    <like>Tetszik</like>
-    <comments>Hozzászólások</comments>
-    <signInToComment>Bejelentkezés hozzászóláshoz</signInToComment>
-    <addAComment>Hozzászólás hozzáadása</addAComment>
-    <noComments>Legyél az első hozzászóló!</noComments>
-    <commentBy>Hozzászólást írta:</commentBy>
-    <signedInAs>Bejelentkezve mint:</signedInAs>
     <sortBy>Rendezés:</sortBy>
-    <showOnly>Mutat:</showOnly>
     <authoredBy>szerző:</authoredBy>
-    <actions>Műveletek</actions>
     <playLevel>Játék</playLevel>
     <editLevel>Szerkesztés</editLevel>
     <export>Exportálás</export>
     <exportDialogTitle>Hová szeretnéd exportálni a fájlt?</exportDialogTitle>
     <exportMultiDialogTitle>Hová szeretnéd exportálni a fájlt (az összes csatolt szintet beleértve)?</exportMultiDialogTitle>
-    <exportPackageString>[Csomag]</exportPackageString>
     <videoOut>Videó kimenet</videoOut>
-    <download>Letöltés</download>
-    <downloads>Letöltések</downloads>
     <attach>Csatolás</attach>
     <back>Vissza</back>
-    <scroll>GÖRGETÉS B/J</scroll>
-    <moreLikeThis>TÖBB ILYET</moreLikeThis>
-    <previousPage><![CDATA[< Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <thumbsUp>Tetszik &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Nem tetszik &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Jelentés &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Jelölés megszüntetése &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Megtekintés Socl-on </viewOnSocl>
-    <viewOnKoduGameLab> Megtekintés KoduGameLab-on </viewOnKoduGameLab>
-
-    <tag>Címke</tag>
-    <puzzle>Kirakójáték</puzzle>
-    <adventure>Kaland</adventure>
-    <other>Egyéb</other>
-
-    <showSharing>Barátok</showSharing>
     <showMyWorlds>Világaim</showMyWorlds>
     <showDownloads>Letöltések</showDownloads>
     <showLessons>Feladatok</showLessons>
     <showSamples>Példák</showSamples>
-    <showStarterWorlds>Indulók</showStarterWorlds>
+    <showStarterWorlds>Alapvilágok</showStarterWorlds>
     <showAll>Összes</showAll>
 
     <sortDate>Dátum</sortDate>
     <sortCreator>Létrehozó</sortCreator>
     <sortTitle>Cím</sortTitle>
-    <sortRating>Értékelés</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Bezárod a megosztási szobát? Az összes felhasználó el fog indulni.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Elhagyod a megosztási szobát? A függőben lévő letöltések törlésre kerülnek.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>A megosztási szoba be van zárva. {0}.</sharingSessionEndedMessageFmt>
+    <sortRank>Rangsor</sortRank>
 
     <loadingLevelMessage>Világ betöltése folyamatban, kérjük várj...</loadingLevelMessage>
     <deletingLevelMessage>Világ törlése folyamatban, kérjük várj...</deletingLevelMessage>
-    <exportingLevelMessage>Világ exportálása folyamatban, kérjük várj...</exportingLevelMessage>
 
-    <levelNotFirstMessage>Ez a szint más hozzá kapcsolódó szinteket is tartalmaz.  Szeretnéd betölteni a lánc első szintjét?</levelNotFirstMessage>
+    <levelNotFirstMessage>Erre a szintre más szintek mutatnak.  Betöltöd a lánc első szintjét?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Ez a szint egy olyan lánc része, amely tartalmaz néhány hibás hivatkozást - néhány szintnél lehetséges, hogy a hivatkozás nem működik megfelelően.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Ez a szint már egy túl hosszú, kapcsolódó szintű lánc része.  Továbbiak nem kapcsolhatók hozzá, először el kell távolítani néhány szintet.</levelChainTooLongMessage>
-    <levelChainHasCycleMessage>Nem lehet körkörös szintű kapcsolatokat létrehozni.  Kérjük, a hivatkozást egy olyan szintre add meg, amely még nincs ebben a láncban.</levelChainHasCycleMessage>
+    <levelChainHasCycleMessage>Nem lehet körbeérő szintkapcsolatot létrehozni.  Olyan szintet kapcsolj, amely még nincs ebben a láncban.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Ez a szint már rendelkezik hivatkozással.  Ha folytatod, a korábbi hivatkozás törlésre kerül.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>A rendszer új nevet vagy verziót észlelt. Szeretnéd megtartani a hivatkozásokat más szintekhez? A „Nem” opció kiválasztásával törlésre kerül minden a szintre mutató és as szintről induló hivatkozás.</preserveLinksMessage>
+    <preserveLinksMessage>Új nevet vagy verziót észleltünk.
+      Megtartod a kapcsolatokat a többi szinthez?
+      A „Nem” választása töröl minden, erre a szintre mutató és innen induló kapcsolatot.</preserveLinksMessage>
     <brokenLevelExportMessage>Ez a szint hibás hivatkozásokat tartalmaz.  Kérjük, az exportálás előtt szerkeszd a szintet és frissítsd vagy távolítsd el a hivatkozásokat.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Ez a szint hibás hivatkozásokat tartalmaz.  Kérjük, megosztás előtt szerkeszd a szintet és frissítsd vagy távolítsd el a hivatkozásokat.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>Ez a szint már hozzá van kapcsolva csatolt szintekhez.  Az összes csatolt szint letöltve.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Ez a szint hozzá van kapcsolva csatolt szintekhez.  A megosztással az összes csatolt szint is megosztásra kerül. Folytatod?</confirmLinkedShareMessage>
-    
-    <sendToAll>Elküldés mindenkinek</sendToAll>
-
-    <updateAvailableMessageFmt>Kodu Game Lab frissítés elérhető! A {0}-val való megosztáshoz ki kell lépned és újra le kell töltened a Kodut.</updateAvailableMessageFmt>
+    <confirmLinkedDownloadMessage>Ehhez a szinthez kapcsolt szintek is tartoztak.  Mindet letöltöttük.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
@@ -362,39 +276,24 @@
     <previousLevelNotFound>Az „Előző szint” csempe végrehajtásra került, de a szintre nem mutat hivatkozás egy másik szintről (vagy a hivatkozás érvénytelen).  Kérjük, frissítsd a hivatkozást vagy próbáld meg újra letölteni a szintet.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Világ kiválasztása</title>
-    <attach>Csatolás</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Kijelentkeztél</clientSignedOut>
-    <hostEndedSession>Az állomás befejezte a munkamenetet</hostEndedSession>
-    <removedByHost>Az állomás eltávolított téged</removedByHost>
-    <disconnected>Leválasztva</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Példa</sampleTool>
-    <paintMaterialTool>Anyag módosítása</paintMaterialTool>
-    <heightMapTool>Emel/csökkent</heightMapTool>
-    <deleteTool>Anyag törlése</deleteTool>
+    <heightMapTool>Emel/süllyeszt</heightMapTool>
     <noiseTool>Durva/sima</noiseTool>
-    <hillTool>Domb</hillTool>
-    <minMaxTool>Vízszintes</minMaxTool>
     <levelTool>Vízszintes</levelTool>
     <addTool>Anyag</addTool>
     <waterAdd>Víz</waterAdd>
-    <roadTool>Vízszintes út</roadTool>
     <delObjTool>Dolgok törlése</delObjTool>
-    <tooManyLights>Nem adhatsz hozzá másik fényt.  Csak 8 fényed lehet világonként.</tooManyLights>
-    <balloonText>&lt;y&gt; Program &lt;a&gt; Felvétel</balloonText>
-    <balloonTextMouse>&lt;rightmouse&gt; Program &lt;leftmouse&gt; Húzás</balloonTextMouse>
-    <balloonTextTouch>&lt;rotate&gt; Forgatás &lt;pinch&gt; Méretezés</balloonTextTouch>
+    <tooManyLights>Sajnos nem adhatsz hozzá több fényt.  Egy világban csak 8 fény lehet.</tooManyLights>
+    <balloonText>&lt;y&gt; Programozás
+&lt;a&gt; Felvétel</balloonText>
+    <balloonTextMouse>&lt;rightmouse&gt; Programozás
+&lt;leftmouse&gt; Húzás</balloonTextMouse>
+    <balloonTextTouch>&lt;rotate&gt; Forgatás
+      &lt;pinch&gt; Méretezés</balloonTextTouch>
   </tools>
 
   <editWorldParams>
-    <changeHistoryTitle>Előzmények módosítása</changeHistoryTitle>
+    <changeHistoryTitle>Változások előzményei</changeHistoryTitle>
     <viewHistory>Nézet</viewHistory>
     <clearHistory>Összes törlése</clearHistory>
     <noHistory>Ennek a világnak nincsenek előzményei.</noHistory>
@@ -404,7 +303,7 @@
     <cameraModeFixedPosition>Rögzített pozíció</cameraModeFixedPosition>
     <cameraModeFixedOffset>Rögzített eltolás</cameraModeFixedOffset>
     <cameraModeFree>Szabad</cameraModeFree>
-    <startingCameraCheckbox>Kamera indítása</startingCameraCheckbox>
+    <startingCameraCheckbox>Kezdő kamera</startingCameraCheckbox>
     <setCamera>Kamera beállítása</setCamera>
     <cameraSpringStrength>Kamera rugóerőssége</cameraSpringStrength>
     <showCompassCheckbox>Iránytű mutatása</showCompassCheckbox>
@@ -425,21 +324,22 @@
     <levelDesc>Világ leírása</levelDesc>
 
     <debugPathFollow>Útkövetés hibakeresése</debugPathFollow>
-    <debugDisplayCollisions>Megjelenítés-összeütközési adatok hibakeresése</debugDisplayCollisions>
-    <debugDisplayLinesOfPerception>Kép és hang vonalak hibakeresése</debugDisplayLinesOfPerception>
+    <debugDisplayCollisions>Ütközési adatok (hibakeresés)</debugDisplayCollisions>
+    <debugDisplayLinesOfPerception>Látás- és hallásvonalak (hibakeresés)</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Aktuális programoldal (hibakeresés)</debugDisplayCurrentPage>
     <foleyVolume>Effektek hangereje</foleyVolume>
     <musicVolume>Zene hangereje</musicVolume>
 
-    <scoreVisibility>Eredmény láthatósága: </scoreVisibility>
-    <scorePersistence>Eredmény állandósága: </scorePersistence>
-    <loudLabel>Hangos címkézett</loudLabel>
+    <scoreVisibility>Pontszám láthatósága: </scoreVisibility>
+    <scorePersistence>Pontszám állandósága: </scorePersistence>
+    <loudLabel>Hangos, feliratos</loudLabel>
     <loud>Hangos</loud>
-    <quietLabel>Csendes címkézett</quietLabel>
+    <quietLabel>Csendes, feliratos</quietLabel>
     <quiet>Csendes</quiet>
     <on>Be</on>
     <off>Ki</off>
 
-    <guiButtonVisibility>Grafikus felh. felület gomb láthatósága: </guiButtonVisibility>
+    <guiButtonVisibility>Gombok láthatósága: </guiButtonVisibility>
     <labeledButton>Címkézett</labeledButton>
     <solidButton>Nincs címke</solidButton>
     
@@ -487,49 +387,48 @@
 
   <editObjectParams>
     <help>Súgó</help>
-    <ok>OK</ok>
     <back>Vissza</back>
-    <moreInfo>További információért nyomd meg az &lt;y&gt; gombot.</moreInfo>
-    <pushRange>Nyomd meg a Tartomány gombot</pushRange>
-    <pushStrength>Nyomd meg az Erősség gombot</pushStrength>
-    <lightrange>Fénytartomány</lightrange>
+    <pushRange>Tolás hatótávja</pushRange>
+    <pushStrength>Tolás erőssége</pushStrength>
+    <renameTitle>Karakter átnevezése</renameTitle>
+    <rename>Átnevezés</rename>
+    <lightrange>Fény hatótávja</lightrange>
     <immobile>Mozdulatlan</immobile>
     <invulnerable>Sebezhetetlen</invulnerable>
     <creatable>Létrehozható</creatable>
     <maxCreated>Max. létrehozott</maxCreated>
     <mute>Néma</mute>
     <stayAboveWater>Víz felett marad</stayAboveWater>
-    <loudness>Hangosság</loudness>
     <hearing>Hallás</hearing>
-    <nearByDistance>Bezárás tartományonként</nearByDistance>
-    <farAwayDistance>Messzi tartomány</farAwayDistance>
+    <nearByDistance>Közeli hatótáv</nearByDistance>
+    <farAwayDistance>Távoli hatótáv</farAwayDistance>
     <showSensors>Érzékelők mutatása</showSensors>
-    <showHitPoints>Életerő pontok mutatása</showHitPoints>
-    <maxHitPoints>Max. életerő pontok</maxHitPoints>
+    <showHitPoints>Életerőpontok mutatása</showHitPoints>
+    <maxHitPoints>Max. életerőpontok</maxHitPoints>
     <camouflaged>Álcázás</camouflaged>
     <kickStrength>Rúgás erőssége</kickStrength>
-    <kickRate>Rúgás aránya</kickRate>
-    <reScale>Méret méretezése</reScale>
-    <holdDistance>Távolság tartása</holdDistance>
+    <kickRate>Rúgás gyakorisága</kickRate>
+    <reScale>Méretarány</reScale>
+    <holdDistance>Tartási távolság</holdDistance>
     <movementSpeedMultiplier>Előrehaladó sebesség szorzója</movementSpeedMultiplier>
     <turningSpeedMultiplier>Fordulási sebesség szorzója</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Előrehaladó gyorsulás szorzója</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Fordulási gyorsulás szorzója</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Függőleges sebesség szorzója</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Függőleges gyorsulás szorzója</verticalAccelerationMultiplier>
     <bounciness>Visszapattanási képesség</bounciness>
     <friction>Súrlódás</friction>
-    <memoryLifetime>Memória élettartama</memoryLifetime>
 
-    <blipDamage>Lövedék sérülése</blipDamage>
+    <blipDamage>Lövedék sebzése</blipDamage>
     <blipReloadTime>Lövedék újratöltési ideje</blipReloadTime>
     <blipSpeed>Lövedék sebessége</blipSpeed>
-    <blipRange>Lövedék tartománya</blipRange>
+    <blipRange>Lövedék hatótávja</blipRange>
     <blipsInAir>Egyszerre kilőtt lövedékek</blipsInAir>
 
-    <missileDamage>Rakéta sérülése</missileDamage>
+    <missileDamage>Rakéta sebzése</missileDamage>
     <missileReloadTime>Rakéta újratöltési ideje</missileReloadTime>
     <missileSpeed>Rakéta sebessége</missileSpeed>
-    <missileRange>Rakéta tartomány</missileRange>
+    <missileRange>Rakéta hatótávja</missileRange>
     <missilesInAir>Egyszerre kilőtt rakéták</missilesInAir>
     <missileTrails>Rakéta füstje</missileTrails>
 
@@ -540,13 +439,9 @@
     <glowAmt>Ragyogás erőssége</glowAmt>
     <glowLights>Ragyogás fényerőssége</glowLights>
     <glowEmission>Ragyogás önálló világítása</glowEmission>
-    <displayLOS>Hibakeresés vonalaktól az akadályokig</displayLOS>
-    <displayLOP>Kép és hang vonalak hibakeresése</displayLOP>
-
-    <cameraFollow>Kamera követési mód</cameraFollow>
-    <cameraFollowUserControlled>Csak ha a felhasználó vezérli</cameraFollowUserControlled>
-    <cameraFollowAlways>Mindig</cameraFollowAlways>
-    <cameraFollowNever>Soha</cameraFollowNever>
+    <displayLOS>Vonalak az akadályokig (hibakeresés)</displayLOS>
+    <displayLOP>Látás- és hallásvonalak (hibakeresés)</displayLOP>
+    <displayCurrentPage>Az aktuális programoldal mutatása.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -556,57 +451,47 @@
     <restoreDisabledHints>Letiltott tanácsok visszaállítása</restoreDisabledHints>
     <showFramerate>Képkockasebesség mutatása</showFramerate>
     <modalToolMenu>Játékvezérlő ToolMenu modálissá tétele</modalToolMenu>
+    <buttonIcons>Játékvezérlő gombikonjai</buttonIcons>
+    <buttonIconsAuto>A vezérlő szerint</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Súgó információk mennyisége</helpLevel>
     <lowHelp>Nincs</lowHelp>
     <midHelp>Néhány</midHelp>
     <highHelp>Összes</highHelp>
     <language>Nyelv</language>
-    <invertYAxis>Kar átalakítása a robot fel/le mozgatásához:</invertYAxis>
-    <invertXAxis>Kar átakakítása a robot forgatásához:</invertXAxis>
-    <invertCamY>Kar átalakítása a kamera elforgatásához:</invertCamY>
-    <invertCamX>Kar átalakítása a kamera fordításához:</invertCamX>
-    <overscan>Túlpásztázás %</overscan>
+    <invertYAxis>Kar megfordítása a robot fel/le mozgásához:</invertYAxis>
+    <invertXAxis>Kar megfordítása a robot forgatásához:</invertXAxis>
+    <invertCamY>Kar megfordítása a kamera döntéséhez:</invertCamY>
+    <invertCamX>Kar megfordítása a kamera forgatásához:</invertCamX>
     <terrainSpeed>Terep szerkesztési sebessége</terrainSpeed>
     <uiVolume>Felhasználói felület hangereje</uiVolume>
     <foleyVolume>Effektek hangereje</foleyVolume>
     <musicVolume>Zene hangereje</musicVolume>
-    <acceptSentLevels>Megosztás: Elküldött világok elfogadása</acceptSentLevels>
-    <autoReshareLevels>Megosztás: Világok automatikus újra megosztása</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Megosztás: Kedvencek automatikus letöltése</autoDownloadFavoriteLevels>
-    <checkForUpdates>Frissítések keresése indításkor</checkForUpdates>
-    <sendInstrumentation>Felhasználói információk összegyűjtése</sendInstrumentation>
     <viewCodeOfConduct>Magatartási kódex</viewCodeOfConduct>
     <viewPrivacyStatement>Adatvédelmi nyilatkozat</viewPrivacyStatement>
     <viewEULA>Végfelhasználói licenc megállapodás</viewEULA>
     <viewButtonLabel>Nézet</viewButtonLabel>
-    <showIntroVideo>Videó megjelenítése a következő indításnál</showIntroVideo>
-    <persistWebLogin>Weboldalra való bejelentkezés megjegyzése</persistWebLogin>
     <showTutorialDebug>Oktatóprogram hibakeresési információinak mutatása</showTutorialDebug>
     <changeLanguageMessage>A nyelv módosításához ki kell lépni és a Kodut újra kell indítani.  Szeretnél kilépni a Koduból?</changeLanguageMessage>
     <noContinue>Nem, folytatom</noContinue>
     <yesQuitKodu>Igen, kilépek a Koduból</yesQuitKodu>
   </optionsParams>
 
-  <titleScreen>
-    <challengeMessage>Új kihívások kerültek hozzáadásra a Letöltések mappádhoz.</challengeMessage>
-  </titleScreen>
-
   <gameOver>
     <edit>A világ szerkesztése</edit>
-    <browse>Főmenü</browse>
+    <browse>Kezdőmenü</browse>
     <restart>Világ újraindítása</restart>
     <team>Csapat</team>
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Add meg az új világ nevét:</newNamePrompt>
     <saveChangesPrompt>Mented a módosításokat?</saveChangesPrompt>
     <deletePrompt>Törlöd a világot?</deletePrompt>
     <deleteLinkedPrompt>Ez a világ más szintekhez van kapcsolva.  A törlés megszünteti ezeket a hivatkozásokat.  Folytatod?</deleteLinkedPrompt>
     <linkedLevelExport>Ez a világ más szintekhez van kapcsolva.  Az összes kapcsolódó szint exportálásra kerül.</linkedLevelExport>
     <levelExported>Szint exportálva ide: </levelExported>
-    <logonPrompt>Add meg a felhasználóneved.  Ez mint „Létrehozó” lesz megadva a szinteken.</logonPrompt>
-    <reportAbusePrompt>Szeretnéd ezt a szintet nem kívántként jelenteni?</reportAbusePrompt>
+    <logonPrompt>Add meg a felhasználónevedet.  Ez lesz az „Alkotó” neve az általad készített szinteken.</logonPrompt>
     <save>Mentés</save>
     <back>Vissza</back>
     <ok>OK</ok>
@@ -615,13 +500,7 @@
     <cancel>Mégsem</cancel>
     <discard>Elvetés</discard>
     <delete>Törlés</delete>
-    <quitKodu>Kilépés a Koduból</quitKodu>
-    <resume>Folytatás</resume>
-    <upload>Feltöltés</upload>
-    <uploadAnonymous>Névtelen</uploadAnonymous>
-    <signIn>Bejelentkezés</signIn>
     <signOut>Kijelentkezés</signOut>
-    <changeUser>Felhasználóváltás</changeUser>
     <yes>Igen</yes>
     <no>Nem</no>
   </textDialog>
@@ -629,6 +508,10 @@
   <buttonAliasStrings>
     <aButton>
       <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
       <alias>agomb</alias>
       <alias>a gomb</alias>
       <alias>gomba</alias>
@@ -636,6 +519,10 @@
     </aButton>
     <bButton>
       <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
       <alias>bgomb</alias>
       <alias>b gomb</alias>
       <alias>gombb</alias>
@@ -643,6 +530,10 @@
     </bButton>
     <xButton>
       <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
       <alias>xgomb</alias>
       <alias>x gomb</alias>
       <alias>gombx</alias>
@@ -650,6 +541,10 @@
     </xButton>
     <yButton>
       <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
       <alias>ygomb</alias>
       <alias>y gomb</alias>
       <alias>gomby</alias>
@@ -657,13 +552,19 @@
     </yButton>
     <leftStick>
       <alias>ls</alias>
-      <alias>I kar</alias>
-      <alias>Ikar</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
       <alias>bal kar</alias>
       <alias>balkar</alias>
     </leftStick>
     <rightStick>
       <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
       <alias>r kar</alias>
       <alias>rkar</alias>
       <alias>jobb kar</alias>
@@ -671,6 +572,14 @@
     </rightStick>
     <leftShoulder>
       <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
       <alias>l váll</alias>
       <alias>lváll</alias>
       <alias>bal váll</alias>
@@ -682,6 +591,14 @@
     </leftShoulder>
     <rightShoulder>
       <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
       <alias>r váll</alias>
       <alias>rváll</alias>
       <alias>jobb váll</alias>
@@ -692,73 +609,112 @@
       <alias>jobbütköző</alias>
     </rightShoulder>
     <leftTrigger>
-      <alias>ezt</alias>
-      <alias>I ravasz</alias>
-      <alias>Iravasz</alias>
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
+      <alias>l ravasz</alias>
+      <alias>lravasz</alias>
       <alias>bal ravasz</alias>
       <alias>balravasz</alias>
     </leftTrigger>
     <rightTrigger>
       <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
       <alias>r ravasz</alias>
       <alias>rravasz</alias>
       <alias>jobb ravasz</alias>
       <alias>jobbravasz</alias>
     </rightTrigger>
     <dpadUpDown>
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
       <alias>dlapfelle</alias>
       <alias>dlap fel le</alias>
       <alias>dlapfüggőleges</alias>
       <alias>dlap függőleges</alias>
     </dpadUpDown>
     <dpadUp>
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
       <alias>dlapfel</alias>
       <alias>dlap fel</alias>
     </dpadUp>
     <dpadDown>
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
       <alias>dlaple</alias>
       <alias>dlap le</alias>
     </dpadDown>
     <dpadRightLeft>
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
       <alias>dlapjobbbal</alias>
       <alias>dlap jobb bal</alias>
       <alias>dlapvízszintes</alias>
       <alias>dlap vízszintes</alias>
     </dpadRightLeft>
     <dpadRight>
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
       <alias>dlapjobb</alias>
       <alias>dlap jobb</alias>
     </dpadRight>
     <dpadLeft>
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
       <alias>dlapbal</alias>
       <alias>dlap bal</alias>
     </dpadLeft>
     <start>
+      <alias>start</alias>
+      <alias>start button</alias>
       <alias>indítás</alias>
       <alias>indító gomb</alias>
     </start>
     <back>
+      <alias>back</alias>
+      <alias>back button</alias>
       <alias>vissza</alias>
       <alias>vissza gomb</alias>
     </back>
     <gamepad>
+      <alias>gamepad</alias>
       <alias>játékvezérlő</alias>
     </gamepad><!-- GLYPH SUBSTITUTIONS --><apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
       <alias>alma</alias>
       <alias>gyümölcs</alias>
     </apple>
     <ball>
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
       <alias>labda</alias>
       <alias>focilabda</alias>
     </ball>
     <balloon>
+      <alias>balloon</alias>
       <alias>lufi</alias>
     </balloon>
     <blimp>
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
       <alias>léghajó</alias>
       <alias>szél léghajó</alias>
     </blimp>
     <boat>
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
       <alias>csónak</alias>
       <alias>hajó</alias>
       <alias>lebegő robot</alias>
@@ -767,318 +723,463 @@
       <alias>kodu</alias>
     </boku>
     <bullet>
+      <alias>bullet</alias>
       <alias>lőszer</alias>
     </bullet>
     <castle>
+      <alias>castle</alias>
       <alias>kastély</alias>
     </castle>
     <clam>
+      <alias>clam</alias>
       <alias>kagyló</alias>
     </clam>
     <cloud>
+      <alias>cloud</alias>
       <alias>felhő</alias>
     </cloud>
     <coin>
+      <alias>coin</alias>
       <alias>érme</alias>
     </coin>
     <cursor>
+      <alias>cursor</alias>
       <alias>kurzor</alias>
     </cursor>
     <drum>
+      <alias>drum</alias>
       <alias>dob</alias>
     </drum>
     <factory>
+      <alias>factory</alias>
       <alias>gyár</alias>
     </factory>
     <fan>
+      <alias>fan</alias>
       <alias>ventilátor</alias>
     </fan>
     <fastbot>
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
       <alias>gyors robot</alias>
       <alias>biciklis</alias>
     </fastbot>
     <flyfish>
+      <alias>flyfish</alias>
       <alias>repülőhal</alias>
     </flyfish>
     <heart>
+      <alias>heart</alias>
       <alias>szív</alias>
     </heart>
     <hut>
+      <alias>hut</alias>
       <alias>kunyhó</alias>
     </hut>
     <iceBerg>
+      <alias>iceBerg</alias>
       <alias>jéghegy</alias>
     </iceBerg>
     <inkjet>
+      <alias>ink</alias>
+      <alias>inkjet</alias>
       <alias>tinta</alias>
       <alias>tintasugár</alias>
+      <alias>tintafelhő</alias>
     </inkjet>
     <jet>
+      <alias>jet</alias>
       <alias>sugárhajtású repülő</alias>
     </jet>
     <light>
+      <alias>light</alias>
       <alias>fény</alias>
     </light>
     <lilypad>
+      <alias>lilypad</alias>
       <alias>tündérrózsa</alias>
     </lilypad>
     <mine>
-      <alias>bánya</alias>
+      <alias>mine</alias>
+      <alias>akna</alias>
     </mine>
     <missile>
+      <alias>ammo</alias>
+      <alias>missile</alias>
       <alias>lőszer</alias>
       <alias>rakéta</alias>
     </missile>
     <octopus>
-      <alias>polip</alias>
+      <alias>octo</alias>
+      <alias>octopus</alias>
       <alias>polip</alias>
     </octopus>
     <pad>
+      <alias>pad</alias>
+      <alias>pushpad</alias>
       <alias>lap</alias>
       <alias>nyomólap</alias>
     </pad>
     <pipe>
+      <alias>pipe</alias>
       <alias>cső</alias>
     </pipe>
     <puck>
+      <alias>puck</alias>
       <alias>korong</alias>
     </puck>
     <rock>
+      <alias>rock</alias>
       <alias>kőzet</alias>
     </rock>
     <rockLowValue>
+      <alias>rockLowValue</alias>
       <alias>kőzetAlacsonyÉrték</alias>
     </rockLowValue>
     <rockHighValue>
+      <alias>rockHighValue</alias>
       <alias>kőzetMagasÉrték</alias>
     </rockHighValue>
     <rockLowValueUnknown>
+      <alias>rockLowValueUnknown</alias>
       <alias>kőzetAlacsonyÉrtékIsmeretlen</alias>
     </rockLowValueUnknown>
     <rockHighValueUnknown>
+      <alias>rockHighValueUnknown</alias>
       <alias>kőzetMagasÉrtékIsmeretlen</alias>
     </rockHighValueUnknown>
     <rockUnknown>
+      <alias>rockUnknown</alias>
       <alias>kőzetIsmeretlen</alias>
     </rockUnknown>
     <satellite>
-      <alias>műhold</alias>
+      <alias>satellite</alias>
+      <alias>sputnik</alias>
       <alias>műhold</alias>
     </satellite>
     <saucer>
+      <alias>saucer</alias>
       <alias>csészealj</alias>
     </saucer>
     <seagrass>
+      <alias>seagrass</alias>
       <alias>tengerifű</alias>
     </seagrass>
     <star>
+      <alias>star</alias>
       <alias>csillag</alias>
     </star>
     <starfish>
+      <alias>starfish</alias>
+      <alias>tengericsillag</alias>
       <alias>tengeri csillag</alias>
     </starfish>
     <stick>
-      <alias>kar</alias>
+      <alias>stick</alias>
+      <alias>stickboy</alias>
+      <alias>bot</alias>
       <alias>botfiú</alias>
     </stick>
     <sub>
+      <alias>sub</alias>
+      <alias>subbot</alias>
       <alias>tengeralattjáró</alias>
       <alias>tengeralattjárórobot</alias>
     </sub>
     <swimfish>
+      <alias>fish</alias>
+      <alias>swimfish</alias>
       <alias>hal</alias>
       <alias>úszóhal</alias>
     </swimfish>
     <terracannon>
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
       <alias>ágyú</alias>
       <alias>földiágyú</alias>
     </terracannon>
     <tree>
+      <alias>tree</alias>
       <alias>fa</alias>
     </tree>
     <turtle>
+      <alias>turtle</alias>
       <alias>teknőc</alias>
     </turtle>
     <rover>
+      <alias>rover</alias>
       <alias>felderítő</alias>
     </rover>
     <wisp>
+      <alias>wisp</alias>
       <alias>lidérc</alias>
-    </wisp><!-- Tools --><play>
+    </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster><!-- Tools --><play>
+      <alias>play</alias>
       <alias>játék</alias>
     </play>
     <homeMenu>
+      <alias>homeMenu</alias>
       <alias>főmenü</alias>
     </homeMenu>
     <cameraMove>
+      <alias>cameraMove</alias>
       <alias>kameraMozgatás</alias>
     </cameraMove>
     <objectEdit>
+      <alias>objectEdit</alias>
       <alias>tárgySzerkesztés</alias>
     </objectEdit>
     <objectSettings>
+      <alias>objectSettings</alias>
       <alias>tárgybeállítások</alias>
     </objectSettings>
     <paths>
+      <alias>paths</alias>
       <alias>utak</alias>
     </paths>
     <terrainPaint>
+      <alias>terrainPaint</alias>
       <alias>terepSzínezés</alias>
     </terrainPaint>
     <terrainUpDown>
+      <alias>terrainUpDown</alias>
       <alias>terepFelLe</alias>
     </terrainUpDown>
     <terrainSmoothLevel>
+      <alias>terrainSmoothLevel</alias>
       <alias>terepSimaSzint</alias>
     </terrainSmoothLevel>
     <terrainSpikeyHilly>
+      <alias>terrainSpikeyHilly</alias>
       <alias>terepTüskésDombos</alias>
     </terrainSpikeyHilly>
     <deleteObjects>
+      <alias>deleteObjects</alias>
       <alias>tárgyakTörlése</alias>
     </deleteObjects>
     <water>
+      <alias>water</alias>
       <alias>víz</alias>
     </water>
     <worldSettings>
+      <alias>worldSettings</alias>
       <alias>világBeállítások</alias>
     </worldSettings>
     <waterType>
+      <alias>waterType</alias>
       <alias>vízTípus</alias>
     </waterType>
     <materialType>
+      <alias>materialType</alias>
       <alias>anyagTípus</alias>
     </materialType>
     <brushType>
+      <alias>brushType</alias>
       <alias>ecsetTípus</alias>
     </brushType>
 
     <heartIcon>
+      <alias>heartIcon</alias>
       <alias>szívIkon</alias>
     </heartIcon>
     <brokenHeartIcon>
+      <alias>brokenHeartIcon</alias>
       <alias>töröttSzívIkon</alias>
     </brokenHeartIcon>
     <reportAbuseIcon>
+      <alias>reportAbuseIcon</alias>
       <alias>jelentésVisszaélésIkon</alias>
     </reportAbuseIcon>
     <reportAbuseGreyIcon>
+      <alias>reportAbuseGreyIcon</alias>
       <alias>jelentésVisszaélésSzürkeIkon</alias>
     </reportAbuseGreyIcon>
 
     <scoreblack>
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
       <alias>eredmény fekete</alias>
       <alias>eredményfekete</alias>
+      <alias>pontszám fekete</alias>
+      <alias>pontszámfekete</alias>
     </scoreblack>
     <scorewhite>
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
       <alias>eredmény fehér</alias>
       <alias>eredményfehér</alias>
+      <alias>pontszám fehér</alias>
+      <alias>pontszámfehér</alias>
     </scorewhite>
     <scoregrey>
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
       <alias>eredmény szürke</alias>
       <alias>eredményszürke</alias>
-      <alias>eredmény szürke</alias>
-      <alias>eredményszürke</alias>
+      <alias>pontszám szürke</alias>
+      <alias>pontszámszürke</alias>
     </scoregrey>
     <scorered>
+      <alias>score red</alias>
+      <alias>scorered</alias>
       <alias>eredmény piros</alias>
       <alias>eredménypiros</alias>
+      <alias>pontszám piros</alias>
+      <alias>pontszámpiros</alias>
     </scorered>
     <scoregreen>
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
       <alias>eredmény zöld</alias>
       <alias>eredményzöld</alias>
+      <alias>pontszám zöld</alias>
+      <alias>pontszámzöld</alias>
     </scoregreen>
     <scoreblue>
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
       <alias>eredmény kék</alias>
       <alias>eredménykék</alias>
+      <alias>pontszám kék</alias>
+      <alias>pontszámkék</alias>
     </scoreblue>
     <scoreorange>
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
       <alias>eredmény narancssárga</alias>
       <alias>eredménynarancssárga</alias>
+      <alias>pontszám narancssárga</alias>
+      <alias>pontszámnarancssárga</alias>
     </scoreorange>
     <scorepurple>
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
       <alias>eredmény lila</alias>
       <alias>eredménylila</alias>
+      <alias>pontszám lila</alias>
+      <alias>pontszámlila</alias>
     </scorepurple>
     <scoreyellow>
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
       <alias>eredmény sárga</alias>
       <alias>eredménysárga</alias>
+      <alias>pontszám sárga</alias>
+      <alias>pontszámsárga</alias>
     </scoreyellow>
     <scorebrown>
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
       <alias>eredmény barna</alias>
       <alias>eredménybarna</alias>
+      <alias>pontszám barna</alias>
+      <alias>pontszámbarna</alias>
     </scorebrown>
     <scorepink>
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
       <alias>eredmény rózsaszín</alias>
       <alias>eredményrózsaszín</alias>
+      <alias>pontszám rózsaszín</alias>
+      <alias>pontszámrózsaszín</alias>
     </scorepink>
 
     <arrowleft>
+      <alias>leftarrow</alias>
+      <alias>left</alias>
       <alias>balnyíl</alias>
       <alias>bal</alias>
     </arrowleft>
     <arrowright>
+      <alias>rightarrow</alias>
+      <alias>right</alias>
       <alias>jobbnyíl</alias>
       <alias>jobb</alias>
     </arrowright>
     <arrowup>
+      <alias>uparrow</alias>
+      <alias>up</alias>
       <alias>felnyíl</alias>
       <alias>fel</alias>
     </arrowup>
     <arrowdown>
+      <alias>downarrow</alias>
+      <alias>down</alias>
       <alias>lenyíl</alias>
       <alias>le</alias>
     </arrowdown>
 
     <keyboard>
+      <alias>keyboard</alias>
       <alias>billentyűzet</alias>
     </keyboard>
     <mouse>
+      <alias>mouse</alias>
       <alias>egér</alias>
     </mouse>
     <leftmouse>
+      <alias>leftmouse</alias>
       <alias>balegérgomb</alias>
     </leftmouse>
     <middlemouse>
+      <alias>middlemouse</alias>
       <alias>középsőegérgörgő</alias>
     </middlemouse>
     <rightmouse>
+      <alias>rightmouse</alias>
       <alias>jobbegérgomb</alias>
     </rightmouse>
 
     <drag>
+      <alias>drag</alias>
       <alias>húzás</alias>
     </drag>
     <doubleDrag>
+      <alias>doubleDrag</alias>
       <alias>duplaHúzás</alias>
     </doubleDrag>
     <rotate>
+      <alias>rotate</alias>
       <alias>forgatás</alias>
     </rotate>
     <pinch>
+      <alias>pinch</alias>
       <alias>csippentés</alias>
     </pinch>
     <tap>
+      <alias>tap</alias>
       <alias>koppintás</alias>
     </tap>
     <doubleTap>
+      <alias>doubleTap</alias>
       <alias>duplaKoppintás</alias>
     </doubleTap>
     <touchHold>
+      <alias>touchHold</alias>
       <alias>érintésTartás</alias>
     </touchHold>
 
     <brushBigger>
+      <alias>brushBigger</alias>
       <alias>ecsetNagyobb</alias>
     </brushBigger>
     <brushSmaller>
+      <alias>brushSmaller</alias>
       <alias>ecsetKisebb</alias>
     </brushSmaller>
 
     <undo>
+      <alias>undo</alias>
       <alias>visszavonás</alias>
     </undo>
     <redo>
+      <alias>redo</alias>
       <alias>újra</alias>
     </redo>
   </buttonAliasStrings>
@@ -1089,33 +1190,28 @@
     <insert>Példa beszúrása</insert>
     <noDescription><![CDATA[Nyomd meg az <a> gombot a csempe hozzáadásához.]]></noDescription>
     <noLabel>Üres</noLabel>
-    <create>Példa karakter létre létrehozása</create>
+    <create>Példakarakter létrehozása</create>
     <choose>Választás</choose>
-    <noExamples>Nincs példa ehhez a tárgyhoz.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Beillesztés</insert>
     <examples>Példák</examples>
     <change>Módosítás</change>
     <add>Hozzáadás</add>
-    <remove>Eltávolítás</remove>
     <group>csoport</group>
-    <groupDesc><![CDATA[Nyomd meg az <a> gombot további...]]></groupDesc>
+    <groupDesc>Nyomd meg az &lt;a&gt; gombot a többihez...</groupDesc>
 
-    <pageHandleLabel>oldal kezelése</pageHandleLabel>
+    <pageHandleLabel>oldalfogantyú</pageHandleLabel>
     <pageHandleDesc><![CDATA[A programod legfeljebb tizenkét oldalas lehet.  Használd az ÁTVÁLTÁS műveletet az oldalak váltásához.]]></pageHandleDesc>
-    <rowHandleLabel>sor kezelése</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Használd az <lt> parancsot a kivágásához és az <rt> parancsot a sorok beillesztéséhez.  A számozás mutatja a szabályok prioritását.]]></rowHandleDesc>
+    <rowHandleLabel>sorfogantyú</rowHandleLabel>
+    <rowHandleDesc>A sorokat az &lt;lt&gt; gombbal vághatod ki, az &lt;rt&gt; gombbal illesztheted be.  A számozás a szabályok fontossági sorrendjét mutatja.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
     <change>Módosítás</change>
     <save>Mentés</save>
     <cancel>Mégsem</cancel>
-    <quickSave>Mentés</quickSave>
     <name>Név: </name>
-    <creator>Létrehozó: </creator>
     <description>Leírás: </description>
     <version>v</version>
     <tags>Címkék:</tags>
@@ -1125,18 +1221,11 @@
     <overwrite>Mentés</overwrite>
     <back>Vissza</back>
     <incrementVersion>Növelés és mentés</incrementVersion>
-
-    <titleXbox>Világ mentése</titleXbox>
-    <namePromptXbox>Adj új nevet a világodnak.</namePromptXbox>
-    <creatorPromptXbox>Add meg a világod létrehozójának nevét.</creatorPromptXbox>
-    <descriptionPromptXbox>Adj meg leírást a világodhoz.</descriptionPromptXbox>
-    <descriptionPromptPC>Kattints ide és a billentyűzet segítségével írj leírást a világodhoz.</descriptionPromptPC>
+    <safetyWarning>A biztonságod érdekében ne írd a világ nevébe vagy leírásába a nevedet, e-mail-címedet vagy webcímet.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>A Kodu játék indításához legalább egy vezérlőt csatlakoztatni kell. Kérjük, csatlakoztass egy vezérlőt.</noControllerMoron>
-    <noControllerAction> Folytatás</noControllerAction>
     <unPluggedMoron>A vezérlő kihúzódott. A folytatáshoz nyomd meg az A gombot.</unPluggedMoron>
     <unPluggedAction> Folytatás</unPluggedAction>
   </gamePadInputDialog>
@@ -1159,53 +1248,59 @@
       The *Toast strings are the short version which is displayed in the toast pop-up.
       The *Modal strings are the longer strings displayed in the modal help dialog.
     --><resourceMeterToast>Túl sok dolog!</resourceMeterToast>
-    <resourceMeterModal>A képernyő jobb oldalán látható hőmérő mutatja, hogy a világ erőforrásaiból majdnem mindent felhasználtál.  Ez alacsony képkockasebességet okoz, így az animáció darabosnak tűnik. A világban lévő terep és karakterek is használják az erőforrásokat, így valamelyik csökkentésével javíthatod a játék teljesítményét.</resourceMeterModal>
+    <resourceMeterModal>A képernyő jobb oldalán látható hőmérő azt mutatja, hogy a világ erőforrásait majdnem teljesen elhasználtad.  Ettől lecsökkenhet a képkockasebesség, és az animáció darabossá válhat.
+      A terep és a karakterek is erőforrást használnak, így ha bármelyikből kevesebb van, a játékod jobban fut.</resourceMeterModal>
 
     <fullResourceToast>Elérted a maximális erőforráskorlátot.</fullResourceToast>
-    <fullResourceModal>Egy nyers berregő hang és a képernyő jobb oldalán látható hőmérő mutatja, hogy a világban elérhető összes erőforrást felhasználtad. Itt már nem adhatsz hozzá több terepet vagy karaktert a játékhoz. A világban lévő terep és karakterek is használják az erőforrásokat, így valamelyik csökkentésével javíthatod a játék teljesítményét.</fullResourceModal>
+    <fullResourceModal>A csúnya berregő hang és a képernyő jobb oldalán látható hőmérő azt mutatja, hogy a világ összes erőforrását elhasználtad.
+      Most már nem adhatsz hozzá több terepet vagy karaktert a játékodhoz.
+      A terep és a karakterek is erőforrást használnak, így ha bármelyikből kevesebb van, a játékod jobban fut.</fullResourceModal>
 
     <noControllerToast>Ezen a szinten szükség van egy vezérlőre a játékhoz.</noControllerToast>
-    <noControllerModal>Ezen a szinten úgy tűnik szükség van egy játékvezérlőre a játékhoz. A rendszeredben úgy érzékeltünk, hogy nincs ilyen. Tovább játszhatsz a játékkal, de valószínűleg módosítanod kell a programozást és engedélyezned kell a billentyűzetes vezérlést.</noControllerModal>
+    <noControllerModal>Úgy tűnik, ehhez a szinthez játékvezérlő kell.
+      Nem érzékelünk ilyet a gépeden.
+      Így is játszhatsz, de valószínűleg át kell írnod a programozást, hogy billentyűzettel is irányítható legyen.</noControllerModal>
 
     <quietMainMenuToast>Válaszd a „Világ betöltése” opciót</quietMainMenuToast>
-    <quietMainMenuModal>Üdvözlet.  Ha új felhasználó vagy, az indításhoz először ki kell választanod a „Világ betöltése” opciót. Ezzel betöltheted és játszatsz egy már kész szinten.</quietMainMenuModal>
+    <quietMainMenuModal>Üdvözlünk!  Ha még új vagy, kezdd a „Világ betöltése” választásával.
+      Így betölthetsz és játszhatsz egy már elkészült szintet.</quietMainMenuModal>
 
     <waterTerrainToast>A víz folyik.</waterTerrainToast>
-    <waterTerrainModal>Ha vizet adsz hozzá a világhoz, az a lehető legtöbb teret kitöltve szétfolyik. Ha szeretnéd valahol megtartani a vizet, terepszerkesztő eszközökkel meg kell emelned a víz körüli területet. „Ürítsd ki az elméd, és legyél alaktalan, mint a víz. Ha vizet teszel egy pohárba, felveszi a pohár formáját. Ha vizet teszel egy üvegbe, felveszi annak a formáját. Ha teás kannába teszed a vizet, teás kanna formája lesz. Azaz a víz képes folyni, vagy valaminek nekiütközni. Légy Te is víz, barátom.” Bruce Lee</waterTerrainModal>
+    <waterTerrainModal>Ha vizet teszel a világba, az szétfolyik, hogy minél több helyet kitöltsön.
+      Ha egy helyen akarod tartani, a terepszerkesztő eszközökkel emeld meg a körülötte lévő talajt.
 
-    <waterNoTerrainToast>A víznek át kell mennie a terep felett.</waterNoTerrainToast>
+      „Ürítsd ki az elméd, légy formátlan, alaktalan, mint a víz. Ha a vizet pohárba öntöd, pohárrá válik, ha palackba öntöd, palackká válik, ha teáskannába öntöd, teáskanna lesz belőle. A víz tud folyni, és tud lesújtani. Légy víz, barátom.”
+      Bruce Lee</waterTerrainModal>
+
+    <waterNoTerrainToast>Víz csak terep fölé tehető.</waterNoTerrainToast>
     <waterNoTerrainModal>Vizet csak a terep tetejére lehet tenni.  Adj még hozzá földet vagy a víz hozzáadása előtt mozgasd a kurzort a már meglévő talaj fölé.</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>Először adj hozzá talajt a Talaj ecset &lt;terrainpaint&gt; segítségével.</noTerrainToRaiseToast>
-    <noTerrainToRaiseModal>Dombok emelése előtt talajt kell hozzáadnod a Talaj ecset &lt;terrainpaint&gt; segítségével.</noTerrainToRaiseModal>
+    <noTerrainToRaiseToast>Először adj hozzá talajt a Talajecset &lt;terrainpaint&gt; segítségével.</noTerrainToRaiseToast>
+    <noTerrainToRaiseModal>Dombok emelése előtt talajt kell hozzáadnod a Talajecset &lt;terrainpaint&gt; segítségével.</noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>A játékvezérlő használatával programoztál ellenőrzésre való gombok vagy karok meghatározása nélkül.</gamepadNoFilterToast>
-    <gamepadNoFilterModal>Ha a karakter játékvezérlőre való reakcióját programozod, kart vagy gombot is meg kell határoznod a teszteléshez. Például: Ha <![CDATA[<gamepad><leftstick>]]> Csinálja a mozgást Ha <![CDATA[<gamepad><abutton>]]> Csinálja a lövést</gamepadNoFilterModal>
+    <gamepadNoFilterToast>Játékvezérlőt programoztál be, de nem adtad meg, melyik gombot vagy kart figyelje.</gamepadNoFilterToast>
+    <gamepadNoFilterModal>Ha azt programozod, hogy a karaktered reagáljon a játékvezérlőre, azt is meg kell adnod, melyik kart vagy gombot figyelje.
+      Például:
+      HA &lt;gamepad&gt;&lt;leftstick&gt; CSINÁLJA mozog
+      HA &lt;gamepad&gt;&lt;abutton&gt; CSINÁLJA lő</gamepadNoFilterModal>
 
     <switchNoTargetToast>Beprogramoztál egy átváltást anélkül, hogy meghatároztad volna melyik oldalra váltson át.</switchNoTargetToast>
-    <switchNoTargetModal>Ha az Átváltás &lt;actuator.switchtask&gt; csempét használod, meg kell adnod a rendszernek, hogy melyik oldalra váltson át.  Például: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
+    <switchNoTargetModal>Az Átváltás &lt;actuator.switchtask&gt; csempénél azt is meg kell adnod, melyik oldalra váltson.
+      
+      Például: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
     
   </toast>
 
-  <error>
-    <xna2required>Az XNA 3.0 verziójú Kodu szükséges a futtatáshoz.  Kérjük, telepítsd a frissítést és próbáld újra.</xna2required>
-    <outOfDiskSpace>Hiba a mentéskor, lehetséges, hogy kevés hely van a lemezen.  A Kodu újraindítása előtt törléssel szabadíts fel helyet a lemezen.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 megfelelőség</noncomplianttouch_title>
-    <noncomplianttouch>Az észlelt érintőképernyős eszköz nem kompatibilis a Windows 8 rendszerrel, ezért lehetséges, hogy nem pontosan fogja felismerni a Kodu érintéses kézmozdulatait. Kérjük, kompatibilis eszközt használj, vagy térj vissza más beviteli módszerre, ha az eszköz nem megfelelően reagál az érintéses kézmozdulatokra.</noncomplianttouch>
-  </warning>
-  
+    <noncomplianttouch>Az érzékelt érintőképernyős eszköz nem felel meg a Windows 8 követelményeinek, ezért lehet, hogy nem ismeri fel pontosan a Kodu érintéses mozdulatait.
 
-  <terrainProcess>
-    <pack>Adatok optimalizálása - Kérjük várj</pack>
-    <unpack>Adatok kicsomagolása - Kérjük várj</unpack>
-  </terrainProcess>
+Ha az eszköz nem reagál megfelelően, használj kompatibilis eszközt vagy más beviteli módot.</noncomplianttouch>
+  </warning>
 
   <genres>
     <all>Összes</all>
-    <action>Művelet</action>
+    <action>Akció</action>
     <adventure>Kaland</adventure>
     <puzzle>Kirakójáték</puzzle>
     <racing>Versenyzés</racing>
@@ -1220,32 +1315,13 @@
     <touch>Érintés</touch>
 
     <lessons>Feladatok</lessons>
-    <sampleWorlds>Példa szavak</sampleWorlds>
+    <sampleWorlds>Példavilágok</sampleWorlds>
     <starterWorlds>Induló világok</starterWorlds>
     <finishedWorlds>Befejezve</finishedWorlds>
 
-    <builtInWorlds>Beépített szavak</builtInWorlds>
+    <builtInWorlds>Beépített világok</builtInWorlds>
     <myWorlds>Világaim</myWorlds>
     <downloads>Letöltések</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} csatlakozása folyamatban.</isJoiningFmt>
-    <hasJoinedFmt>{0} csatlakozott.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} csatlakozott, de a Kodu régebbi verzióját használja, nem tud semmit megosztani veled.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} elhagyta a csoportot.</hasLeftFmt>
-    <isDownloadingFmt>{0} az alábbit tölti le &apos;{1}&apos; innen {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} befejezte a(z) &apos;{1}&apos; letöltését.</finishedDownloadingFmt>
-    <invitedFmt>{0} meghívót kapott.</invitedFmt>
-    <noOneInvited>Nem hívtál meg barátokat. Barátok meghívásához nyomd meg a &lt;B&gt; gombot.</noOneInvited>
-    <startedSharingFmt>{0} elkezdte a(z) &apos;{1}&apos; megosztását.</startedSharingFmt>
-    <stoppedSharingFmt>{0} leállította a(z) &apos;{1}&apos; megosztását.</stoppedSharingFmt>
-    <hostEntered>Az állomás csatlakozott.</hostEntered>
-    <waitingForHost>Várakozás az állomás csatlakozására.</waitingForHost>
-    <levelSentToMeFmt>{0} ezt küldte neked: &apos;{1}&apos;.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>A(z) &apos;{0}&apos; sorba állítottad az {1} általi letöltésre.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} már rendelkezik ezzel: &apos;{0}&apos;.</levelSendRejectedFmt>
-    <updateAvailableFmt>Kodu frissítés elérhető! Töltsd le újra a Kodut, hogy megosztasd vele: {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

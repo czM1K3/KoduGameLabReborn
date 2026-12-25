@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando segurado por um Blimp, fico vermelho</description>
+      <description>Quando um Dirigível me segura, fico vermelho.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Quando o jogador 1 pressiona o botão A, dispara um míssil rosa para cima.</description>
+      <description>Quando o jogador 1 prime o botão A, disparo um míssil rosa a direito para cima.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando vejo uma Cloud, orbito rapidamente em volta dela.</description>
+      <description>Quando vejo uma Nuvem, ando depressa em círculo à volta dela.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o me tiro atinge uma mina, fá-la desaparecer.</description>
+      <description>Quando o meu tiro atinge um Sputnik, faço-o desaparecer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o meu tiro atinge um barco, subtrai 1 ponto.</description>
+      <description>Quando o meu tiro atinge um Barco, tiro um ponto.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão A é pressionado, uma câmara segue-me.</description>
+      <description>Quando o botão A é premido, a câmara segue-me.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão B é pressionado, a câmara ignora-me.</description>
+      <description>Quando o botão B é premido, a câmara ignora-me.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -589,7 +589,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o X é pressionado, passa para vista de primeira pessoa.</description>
+      <description>Quando o botão X é premido, passo para a vista na 1.ª pessoa.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o comando da esquerda é acionado, voa para cima e para baixo.</description>
+      <description>Quando mexo o manípulo esquerdo, voo para cima ou para baixo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o comando da esquerda é acionado, move para a direita.</description>
+      <description>Quando mexo o manípulo esquerdo, viro para a direita.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o comando da direita é acionado, move num eixo Norte e Sul.</description>
+      <description>Quando mexo o manípulo direito, movo-me numa linha norte-sul.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o comando da direita é acionado, move no eixo Este e Oeste.</description>
+      <description>Quando mexo o manípulo direito, movo-me numa linha este-oeste.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão Y é pressionado, move para Norte.</description>
+      <description>Quando o botão Y é premido, movo-me para norte.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão B é pressionado, move para Este.</description>
+      <description>Quando o botão B é premido, movo-me para este.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão B é pressionado, move para Sul.</description>
+      <description>Quando o botão A é premido, movo-me para sul.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o botão X é pressionado, move para Oeste.</description>
+      <description>Quando o botão X é premido, movo-me para oeste.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o disparador esquerdo é pressionado, move lentamente.</description>
+      <description>Quando o gatilho esquerdo é premido, avanço devagar.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o disparador direito é pressionado, move em frente rapidamente.</description>
+      <description>Quando o gatilho direito é premido, avanço depressa.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando o comando esquerdo se move, a minha personagem move-se.</description>
+      <description>Quando o manípulo esquerdo se mexe, movo a minha personagem.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,7 +870,7 @@
       <value>
         <ActorHelp>
           <description>
-            O Kodu está um bocadinho lento e tem dificuldade em subir encostas.
+            O Kodu é um bocadinho lento e tem dificuldade em subir encostas íngremes.
           </description>
           <upid>filter.boku</upid>
           <programs>
@@ -883,7 +883,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Kodu que podes conduzir. O comando da esquerda controla o movimento. O botão A faz com que o Kodu salte.
+                Cria um Kodu que podes conduzir.  O manípulo esquerdo controla o movimento.  O botão A faz o Kodu saltar.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Kodu que segue caminhos vermelhos.
+                Cria um Kodu que segue trajetos vermelhos.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                Cria um Kodu que usa páginas para alternar entre dois comportamentos diferentes.  Pressiona o botão A para alternar entre o vermelho brilhante e azul brilhante.
+                Cria um Kodu que usa páginas para alternar entre dois comportamentos.  Prime o botão A para alternar entre brilho vermelho e azul.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Brilho vermelho.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Brilho azul.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1017,6 +1017,184 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>A Amêijoa é uma personagem que abre e fecha.</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Cria uma amêijoa que abre e fecha.</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>Abrir e fechar</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>As estrelas-do-mar vivem em terra ou na água.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>LilypadSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          <description>É divertido saltar em cima de nenúfares.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Um grupo de nenúfares.</description>
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>SeagrassSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          <description>As algas balançam com o vento ou as correntes.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Seagrass</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          <description>Um tufo de algas.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeStraight</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          <description>Um troço de tubo reto que se liga a outros tubos.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCorner</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          <description>Um troço de tubo em “L” que se liga a outros tubos.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCross</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          <description>Um tubo em cruz que se liga a outros tubos.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>InkJet</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          <description>Uma nuvem de tinta preta para esconder coisas.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 
     <item>
       <key>
@@ -1025,20 +1203,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Cannon é grande e lento, mas muito poderoso.
+            O Canhão é grande e lento, mas muito poderoso.
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Cannon que encontra e come maçãs.
+                Cria um Canhão que procura e come maçãs.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1069,13 +1247,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Cannon que podes conduzir. O comando esquerdo controla o movimento. Um botão faz com que o Cannon salte.
+                Cria um Canhão que podes conduzir.  O manípulo esquerdo controla o movimento.  O botão A faz o Canhão saltar.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página. Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1099,13 +1277,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Cannon que segue caminhos vermelhos.
+                Cria um Canhão que segue trajetos vermelhos.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página. Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1122,12 +1300,12 @@
 
             <ExampleProgram>
               <description>
-                Cria um Cannon que usa páginas para alternar entre dois comportamentos diferentes. Pressiona o botão A para alternar entre o vermelho brilhante e azul brilhante.
+                Cria um Canhão que usa páginas para alternar entre dois comportamentos.  Prime o botão A para alternar entre brilho vermelho e azul.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Brilho vermelho.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1147,7 +1325,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Brilho azul.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1180,20 +1358,20 @@
       <value>
         <ActorHelp>
           <description>
-            Fly Fish paira e volta rapidamente - ótimo para realizar ações bruscas.
+            O Peixe-voador paira e vira depressa: ótimo para muita ação.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Fly Fish que encontra e come maçãs.
+                Cria um Peixe-voador que procura e come maçãs.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1224,13 +1402,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Fly Fish que podes conduzir. O comando da esquerda controla o movimento.
+                Cria um Peixe-voador que podes conduzir.  O manípulo esquerdo controla o movimento.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1247,13 +1425,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Fly Fish que segue caminhos vermelhos.
+                Cria um Peixe-voador que segue trajetos vermelhos.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1270,12 +1448,12 @@
 
             <ExampleProgram>
               <description>
-                 Cria um Fly Fish que usa páginas para alternar entre dois comportamentos diferentes.  Pressiona o botão A para alternar entre o vermelho brilhante e azul brilhante.
+                 Cria um Peixe-voador que usa páginas para alternar entre dois comportamentos.  Prime o botão A para alternar entre brilho vermelho e azul.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Brilho vermelho.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1295,7 +1473,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>Brilho azul.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1328,20 +1506,20 @@
       <value>
         <ActorHelp>
           <description>
-            Jet normalmente voa desloca-se junto ao solo, mas podes programá-lo para se mover para cima e para baixo.
+            O Jato voa normalmente junto ao chão, mas podes programá-lo para se mover para cima e para baixo.
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Jet que encontra e come maçãs.
+                Cria um Jato que procura e come maçãs.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1372,13 +1550,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Jet que possas conduzir. O comando da esquerda controla o movimento.
+                Cria um Jato que podes conduzir.  O manípulo esquerdo controla o movimento.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1395,13 +1573,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Jet que segue caminhos verdes.
+                Cria um Jato que segue trajetos verdes.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1418,12 +1596,12 @@
 
             <ExampleProgram>
               <description>
-                Cria um Jet que usa páginas para alternar entre dois comportamentos diferentes.  Pressiona o botão A para alternar entre o vermelho brilhante e azul brilhante.
+                Cria um Jato que usa páginas para alternar entre dois comportamentos.  Prime o botão A para alternar entre brilho vermelho e azul.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>Brilho vermelho.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1476,20 +1654,20 @@
       <value>
         <ActorHelp>
           <description>
-            Ship é um barco que pode flutuar na água, mas não se pode deslocar em terra.
+            O Barco flutua na água, mas não se move em terra.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Ship que possas conduzir. O comando da esquerda controla o movimento.
+                Cria um Barco que podes conduzir.  O manípulo esquerdo controla o movimento.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1506,13 +1684,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Ship que vagueia, criando maçãs a cada 10 segundos.
+                Cria um Barco que passeia e cria maçãs a cada 10 segundos.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1553,20 +1731,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Cycle é rápido, pode subir encostas e saltar.
+            A Mota é rápida, sobe encostas íngremes e salta.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Cycle que é controlado pelo utilizador.  O comando da esquerda controla o movimento.  O botão A faz com que o Mobiko salte.
+                Cria uma Mota controlada pelo jogador.  O manípulo esquerdo controla o movimento.  O botão A faz a Mota saltar.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1600,20 +1778,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Atirador não se move, mas pode-se esconder debaixo do chão, fechando-se.  Invulnerável quando fechado.
+            O Pau não se move, mas pode esconder-se debaixo do chão, fechando-se.  Fechado, é invulnerável.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Atirador que é controlado pelo utilizador.  Os botões Y e A abrem e fecham o Atirador. O botão B dispara mísseis.
+                Cria um Pau controlado pelo jogador.  Os botões Y e A abrem e fecham o Pau.  O botão B dispara um míssil.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1654,20 +1832,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Sub funciona melhor debaixo de água.
+            O Submarino funciona melhor debaixo de água.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Sub que é comandado pelo utilizador.  O comando da esquerda controla o movimento.  Os botões Y e A fazem com que venha à superfície ou que mergulhe.
+                Cria um Submarino controlado pelo jogador.  O manípulo esquerdo controla o movimento.  Os botões Y e A fazem-no emergir e mergulhar.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1700,6 +1878,147 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>Fan</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>As ventoinhas podem ser programadas para empurrar ou puxar objetos.</description>
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              <description>Cria uma Ventoinha que procura e segue discos voadores.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Octopus</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>O Polvo é uma personagem escorregadia que adora o mar.</description>
+          <upid>filter.octopus</upid>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Cria um polvo que se camufla e volta ao normal.</description>
+              <tileUpid>actuator.camouflage</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Página 1</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              <description>Cria um polvo que dispara tinta.</description>
+              <tileUpid>filter.inkjet</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Criar tinta</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Light</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>A Luz move-se depressa e pode iluminar o mundo.</description>
+          <upid>filter.light</upid>
+          <programs>
+
+            <ExampleProgram>
+              <description>Cria uma Luz que procura e segue discos voadores.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 
     <item>
       <key>
@@ -1707,22 +2026,16 @@
       </key>
       <value>
         <ActorHelp>
-          <description>
-            A Light move-se rapidamente e pode iluminar mundo.
-          </description>
+          
           <upid>filter.light</upid>
           <programs>
 
             <ExampleProgram>
-              <description>
-                Cria uma Light que busca e segue discos voadores.
-              </description>
-              <tileUpid>selector.towardclosest</tileUpid>
+              
+              
               <pages>
                 <ExamplePage>
-                  <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
-                  </description>
+                  
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1755,20 +2068,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Wisp move-se rapidamente, deixando rastos de brilho atrás.
+            O Wisp move-se depressa e deixa rastos brilhantes.
           </description>
           <upid>filter.wisp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Wisps que procura e segue outros wisps.
+                Cria um Wisp que procura e segue outros wisps.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página. Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1802,20 +2115,20 @@
       <value>
         <ActorHelp>
           <description>
-            Saucer é a personagem mais rápida e ágil. Podem mudar de direção instantaneamente.
+            O Disco Voador é a personagem mais rápida e ágil.  Muda de direção num instante.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Saucer que apanha e move maçãs. Isto usa múltiplas páginas.
+                Cria um Disco Voador que agarra e transporta maçãs.  Este exemplo usa várias páginas.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1851,7 +2164,7 @@
 
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1880,7 +2193,7 @@
 
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1905,13 +2218,13 @@
 
             <ExampleProgram>
               <description>
-                Cria um Saucer que podes conduzir. O comando esquerdo controla movimentos e o comando direito dispara.
+                Cria um Disco Voador que podes conduzir.  O manípulo esquerdo controla o movimento e o direito dispara.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1946,20 +2259,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Blimp sobrevoa devagar.
+            O Dirigível voa devagar.
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Blimp que é controlado pelo utilizador. O controlador esquerdo comanda o movimento.
+                Cria um Dirigível controlado pelo jogador.  O manípulo esquerdo controla o movimento.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1986,20 +2299,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Balloon flutua no ar, observando tudo.  É um bom árbitro para jogos.
+            O Balão flutua devagar no ar, a observar tudo.  Por isso é um bom árbitro de jogos.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria um Balloon que é controlado pelo utilizador.  O comando da esquerda controla o movimento.  Os botões Y e A fazem o Balloon subir e descer.
+                Cria um Balão controlado pelo jogador.  O manípulo esquerdo controla o movimento.  Os botões Y e A fazem-no subir e descer.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2040,7 +2353,7 @@
       <value>
         <ActorHelp>
           <description>
-            O Puck é ótimo para jogos rápidos, porque sobrevoa sem fricção e pode vacilar sem perder velocidade.
+            O Puck é ótimo para jogos rápidos, porque desliza sem atrito e ressalta sem perder velocidade.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2072,20 +2385,20 @@
       <value>
         <ActorHelp>
           <description>
-            A Turtle pode voar pelo ar e pode esconder-se na sua carapaça, usando as ações Open e Close.  Quando a Turtle está fechada é invulnerável ao ataque.
+            A Tartaruga pode voar e esconder-se na carapaça com as ações Abrir e Fechar.  Fechada, é invulnerável a ataques.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Cria uma Turtle que podes conduzir. O comando da esquerda controla o moviumento. O botão A faz com que a Turtle se esconda na sua carapaça, enquanto o Y a abre.
+                Cria uma Tartaruga que podes conduzir.  O manípulo esquerdo controla o movimento.  O botão A esconde a Tartaruga na carapaça e o botão Y abre-a.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2126,7 +2439,7 @@
       <value>
         <ActorHelp>
           <description>
-            O Fish dá-se melhor na água.  Em terra fica encalhado.
+            O Peixe dá-se melhor na água.  Em terra fica encalhado.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2142,7 +2455,7 @@
       <value>
         <ActorHelp>
           <description>
-            A Cloud existe em honra do nosso tempo em Redmond.
+            A Nuvem é uma homenagem ao tempo que faz em Redmond.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2158,7 +2471,7 @@
       <value>
         <ActorHelp>
           <description>
-            A Mine tem espigões que podem ser expostos ou recolhidos. Usa a ação Open para os expores e a ação Close para os recolheres.
+            A Mina tem espigões que se podem mostrar ou recolher.  Usa a ação Abrir para os mostrar e a ação Fechar para os esconder.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2174,7 +2487,7 @@
       <value>
         <ActorHelp>
           <description>
-            Quando as outras personagens pulam em cima do tambor, são lançadas no ar.
+            Quando outras personagens saltam para cima do tambor, são lançadas no ar.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2190,7 +2503,7 @@
       <value>
         <ActorHelp>
           <description>
-            O Sputnik faz muito boa companhia ao Saucer.
+            O Sputnik é uma ótima companhia para o Disco Voador.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2270,9 +2583,22 @@
       <value>
         <ActorHelp>
           <description>
-            A Maçã sabe muito bem e é divertido atirá-las.
+            As maçãs são deliciosas e é divertido lançá-las.
           </description>
           <upid>filter.fruit</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>IceBerg</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Os icebergues flutuam em qualquer água.</description>
+          <upid>filter.iceBerg</upid>
           <programs>
           </programs>
         </ActorHelp>
@@ -2366,7 +2692,7 @@
       <value>
         <ActorHelp>
           <description>
-            As Stars podem ser programadas como tudo o resto.
+            As estrelas podem ser programadas como tudo o resto.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2382,7 +2708,7 @@
       <value>
         <ActorHelp>
           <description>
-            As Coins são necessárias para todos os jogos arcade.
+            As moedas são indispensáveis em qualquer jogo arcade clássico.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2398,7 +2724,7 @@
       <value>
         <ActorHelp>
           <description>
-            Programa-a ou pontapeia-a. Seja como for é apenas uma bola.
+            Programa-a ou dá-lhe pontapés. De qualquer forma, é uma bola.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2414,19 +2740,19 @@
       <value>
         <ActorHelp>
           <description>
-            O Castle não se move muito.
+            O Castelo não se mexe muito.
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Cria um Castle que explode quando algo embate contra ele.
+                Cria um Castelo que explode quando algo bate nele.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2453,7 +2779,7 @@
       <value>
         <ActorHelp>
           <description>
-            Isto funciona muito bem com pacotes de saúde.
+            São ótimos como pacotes de saúde.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2469,7 +2795,7 @@
       <value>
         <ActorHelp>
           <description>
-            Isto funciona bem com pacotes de munições.
+            São ótimas como pacotes de munições.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2485,7 +2811,7 @@
       <value>
         <ActorHelp>
           <description>
-            A fábrica ACME faz bons pontos de referência para qualquer jogo.
+            A fábrica ACME é um ótimo ponto de referência em qualquer jogo.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2501,7 +2827,7 @@
       <value>
         <ActorHelp>
           <description>
-            A Hut é uma bom ponto de referência para qualquer jogo.
+            A Cabana é um ótimo ponto de referência em qualquer jogo.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2517,7 +2843,7 @@
       <value>
         <ActorHelp>
           <description>
-            Os Trajetos são muito flexíveis. Podes usá-las para definir um Trajeto para um robô seguir. Normalmente os Trajetos são invisíveis, mas podem ser transformadas em estradas ou barreiras, mudando o Tipo de Passagem. Quando estás a programar um robô para seguir uma passagem, podes, opcionalmente, dizer-lhe que cor de passagem deve seguir. A cor de uma passagem pode ser alterada do mesmo modo que as cores dos robôs. No World of Options (Mundos das Opções), podes selecionar Debug Path Following para mostrar as, normalmente, invisíveis passagens, enquanto percorres o teu mundo.
+            Os trajetos são muito flexíveis.  Podes usá-los para definir um caminho para um robô seguir.  Normalmente são invisíveis, mas podes transformá-los em estradas ou paredes mudando o Tipo de Trajeto.  Ao programar um robô para seguir um trajeto, podes dizer-lhe a cor do trajeto.  A cor de um trajeto muda-se da mesma forma que a dos robôs.  Nas Definições do Mundo podes marcar Depurar Seguimento de Trajetos para ver os trajetos, normalmente invisíveis, enquanto o mundo corre.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2534,7 +2860,7 @@
       <value>
         <ActorHelp>
           <description>
-            Os Trajetos são muito flexíveis. Podes usá-las para definir um Trajeto para um robô seguir. Normalmente os Trajetos são invisíveis, mas podem ser transformadas em estradas ou barreiras, mudando o Tipo de Passagem. Quando estás a programar um robô para seguir uma passagem, podes, opcionalmente, dizer-lhe que cor de passagem deve seguir. A cor de uma passagem pode ser alterada do mesmo modo que as cores dos robôs. No World of Options (Mundos das Opções), podes selecionar Debug Path Following para mostrar as, normalmente, invisíveis passagens, enquanto percorres o teu mundo.
+            Os trajetos são muito flexíveis.  Podes usá-los para definir um caminho para um robô seguir.  Normalmente são invisíveis durante o jogo.  Ao programar um robô para seguir um trajeto, podes dizer-lhe a cor do trajeto.  A cor de um trajeto muda-se da mesma forma que a dos robôs.  Nas Definições do Mundo podes marcar Depurar Seguimento de Trajetos para ver os trajetos, normalmente invisíveis, enquanto o mundo corre.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2551,7 +2877,7 @@
       <value>
         <ActorHelp>
           <description>
-            Os Trajetos Flora permitem que faças o esboço do padrão de flores do teu mundo.
+            Os trajetos de flora permitem desenhar padrões de flores no teu mundo.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2568,7 +2894,7 @@
       <value>
         <ActorHelp>
           <description>
-            Estes Trajetos permitem-te criar estradas no teu mundo.
+            Estes trajetos permitem criar estradas no mundo do teu jogo.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2585,7 +2911,7 @@
       <value>
         <ActorHelp>
           <description>
-            Estes Trajetos permitem-te criar barreiras no teu mundo.  Levantando ou baixando o nodo podes controlar a altura das barreiras/paredes.
+            Estes trajetos permitem criar paredes no mundo do teu jogo.  Elevando ou baixando o nodo controlas a altura das paredes.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2602,20 +2928,20 @@
       <value>
         <ActorHelp>
           <description>
-            O Rover de Marte pode realizar ações especiais (Lança raios, Scan, Inspeciona, Tira fotos) nos tipos de rochas de Marte.
+            Um rover de Marte que faz ações especiais (Laser, Detetar, Analisar, Fotografar) nas rochas de Marte.
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Controlos básicos de movimento e mapeamento de botões para um Rover completamente funcional.
+                Controlos de movimento e botões básicos para um Rover totalmente funcional.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página. Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2660,13 +2986,13 @@
 			
 			<ExampleProgram>
               <description>
-                Cria um Rover que encontra e faz o scan de rochas desconhecidas.
+                Cria um Rover que procura e deteta rochas desconhecidas.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Isto é uma descrição de página. Não é usada em ActorHelp, mas usada em programação.
+                    Isto é uma descrição de página.  Não é usada em ActorHelp, mas é usada na ajuda de programação.
                   </description>
                   <reflexes>
                     <reflex>

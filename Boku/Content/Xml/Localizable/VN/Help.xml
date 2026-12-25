@@ -16,7 +16,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi nhặt được trái táo, hãy ăn nó.</description>
+      <description>Khi đụng vào quả táo, hãy ăn nó.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -71,7 +71,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi nhặt được quả táo màu đỏ, hãy ăn chúng</description>
+      <description>Khi đụng vào quả táo đỏ, hãy ăn nó.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -142,7 +142,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi đứng ở một địa hình đặc biệt, hồi 10 điểm máu</description>
+      <description>Khi ở trên một loại địa hình nhất định, hồi 10 điểm máu cho mình.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -184,7 +184,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi ở trên mặt nước, nhảy 1 lần. Chỉ có 1 số nhân vật có thể nhảy.</description>
+      <description>Khi ở trên một loại nước nhất định, nhảy một lần. Chỉ một số nhân vật biết nhảy.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -198,7 +198,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi thấy 1 Đệm Nảy giận dữ, hãy tránh xa nó</description>
+      <description>Khi thấy một đệm đẩy đang giận, hãy tránh xa nó.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -412,7 +412,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi tôi thấy một Kodu giận dữ, dừng chạy tiếng.</description>
+      <description>Khi tôi thấy một Kodu giận dữ, ngừng phát âm thanh.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -440,7 +440,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi phát bắn của tôi trúng bất kỳ bot nào, làm choáng nó.</description>
+      <description>Khi phát bắn của tôi trúng một nhân vật bất kỳ, làm choáng nó.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -482,7 +482,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi phát bắn của tôi trúng Mìn, hãy làm cho nó phát biến mất.</description>
+      <description>Khi phát bắn của tôi trúng Vệ tinh, làm cho nó biến mất.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -535,7 +535,7 @@
     </ExamplePage>
     <ExamplePage>
       
-      <description>Khi máu cuả tôi là 0, khởi động lại trò chơi.</description>
+      <description>Khi máu của tôi là 0, khởi động lại trò chơi.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -938,7 +938,7 @@
             <ExampleProgram>
               
               <description>
-                Tạo một Kodu theo các đường dẫn màu đỏ.
+                Tạo một Kodu theo các đường đi màu đỏ.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1080,10 +1080,25 @@
       <value>
         <ActorHelp>
           <upid>filter.lilypadsingle</upid>
-          <description>Nhảy vào Lá Sen rất vui.</description>
+          <description>Nhảy lên lá súng rất vui.</description>
           
           <programs>
           </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Một đám lá súng.</description>
+          <programs>
+          </programs>
+
         </ActorHelp>
       </value>
     </item>
@@ -1096,7 +1111,7 @@
         <ActorHelp>
           <upid>filter.lilypad</upid>
           
-          <description>Một vài chiếc lá sen.</description>
+          
           <programs>
           </programs>
         </ActorHelp>
@@ -1296,7 +1311,7 @@
             <ExampleProgram>
               
               <description>
-                Tạo ra một Đại Bác sử dụng lệnh Chuyển Trang Lập Trình để biển đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
+                Tạo ra một Đại Bác sử dụng lệnh Chuyển Trang Lập Trình để biến đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1354,7 +1369,7 @@
         <ActorHelp>
           
           <description>
-            Cá bay có thể lượn và quay nhanh - thiéch hợp cho các hành động cần tính linh hoạt
+            Cá bay có thể lượn và quay nhanh - hợp cho những pha hành động lanh lẹ.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
@@ -1447,7 +1462,7 @@
             <ExampleProgram>
               
               <description>
-                Tạo ra một Cá Bay sử dụng lệnh Chuyển Trang Lập Trình để biển đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
+                Tạo ra một Cá Bay sử dụng lệnh Chuyển Trang Lập Trình để biến đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1598,7 +1613,7 @@
             <ExampleProgram>
               
               <description>
-                Tạo ra một Máy bay Phản lực sử dụng lệnh Chuyển Trang Lập Trình để biển đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
+                Tạo ra một Máy bay Phản lực sử dụng lệnh Chuyển Trang Lập Trình để biến đổi giữa hai hành vi. Bấm phím A để biến đổi giữa việc phát sáng màu đỏ và màu xanh dương.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1734,14 +1749,14 @@
         <ActorHelp>
           
           <description>
-            Xe đua chạy nhanh, có thể leo đồi dốc, và có thể nhảy
+            Xe máy chạy nhanh, leo được đồi dốc và biết nhảy.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
             <ExampleProgram>
               
               <description>
-                Tạo một chiếc Xe đua để người chơi điều khiển. Sử dụng cần điều khiển bên trái để di chuyển. Bấm nút A để Xe nhảy.
+                Tạo một Xe máy để người chơi điều khiển. Cần điều khiển bên trái dùng để di chuyển. Nút A làm Xe máy nhảy.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1781,14 +1796,14 @@
         <ActorHelp>
           
           <description>
-            Gậy không thể di chuyển nhưng có thể ẩn mình dưới lòng đất bằng cách đóng cửa. Không thể bị tấn công khi đang đóng.
+            Gậy không di chuyển nhưng có thể trốn xuống đất bằng cách đóng lại. Khi đóng thì không thể bị tấn công.
           </description>
           <upid>filter.stick</upid>
           <programs>
             <ExampleProgram>
               
               <description>
-                Tạo ra một nhân vật Gậy để người chơi điều khiển.  Bấm các nút Y và A để mở và đóng cửa của Gậy. Nút B bắn một tên lửa.
+                Tạo một Gậy để người chơi điều khiển. Nút Y và A dùng để mở và đóng Gậy. Nút B bắn một tên lửa.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1895,7 +1910,7 @@
           <programs>
             <ExampleProgram>
               
-              <description>Tạo một Nguồn sáng tìm kiếm và đi theo sau đĩa bay</description>
+              <description>Tạo một Quạt tìm và đi theo đĩa bay.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2088,7 +2103,7 @@
         <ActorHelp>
           
           <description>
-            Đĩa bay là nhân vật nhanh nhất. Nó có thể thay đổi hướng ngay lập tức.
+            Đĩa bay là nhân vật nhanh và linh hoạt nhất. Nó có thể đổi hướng ngay lập tức.
           </description>
           <upid>filter.saucer</upid>
           <programs>
@@ -2191,7 +2206,7 @@
             <ExampleProgram>
               
               <description>
-                Tạo một chiếc đĩa mà bạn có thể lái. Thanh bên trái di chuyển và cần điều khiển bên phải bắn.
+                Tạo một đĩa bay mà bạn có thể lái. Cần trái để di chuyển và cần phải để bắn.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2335,7 +2350,7 @@
       <value>
         <ActorHelp>
           
-          <description>Đệm Nảy rất to lớn và khỏe mạnh</description>
+          <description>Đệm đẩy to và khỏe.</description>
           <upid>filter.pushpad</upid>
           <programs>
             </programs>
@@ -2356,9 +2371,7 @@
           <programs>
             <ExampleProgram>
               
-              <descript>
-                Tạo 1 chú rùa mà bạn có thể điểu khiển. Sử dụng cần điều khiển bên trái để di chuyển. Bấm nút A để rùa trốn trong mai và bấm Y để ra ngoài.
-              </descript>
+              
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2391,6 +2404,7 @@
                   </reflexes>
                 </ExamplePage>
               </pages>
+              <description>Tạo một chú rùa mà bạn có thể điều khiển. Cần điều khiển bên trái dùng để di chuyển. Nút A làm rùa trốn vào mai, còn nút Y mở mai ra.</description>
             </ExampleProgram>
           </programs>
         </ActorHelp>
@@ -2420,7 +2434,7 @@
         <ActorHelp>
           
           <description>
-            Đám mây đang tôn vinh thời tiết ở Redmond của chúng tôi
+            Đám mây là để tôn vinh thời tiết ở Redmond của chúng tôi.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2541,7 +2555,7 @@
       <value>
         <ActorHelp>
           
-          <description>Táo có hương vị rất là tuyệt vời và bắn nó lung tung rất là vui</description>
+          <description>Táo ăn rất ngon và phóng đi rất vui.</description>
           <upid>filter.fruit</upid>
           <programs>
             </programs>
@@ -2555,7 +2569,7 @@
       <value>
         <ActorHelp>
           
-          <description>Tảng băng có thể nổi trong nước</description>
+          <description>Tảng băng nổi được trên mọi loại nước.</description>
           <upid>filter.iceBerg</upid>
           <programs>
             </programs>
@@ -2726,7 +2740,7 @@
       <value>
         <ActorHelp>
           
-          <description>Nó là thứ tuyệt vời để hồi lại sức khỏe của bạn</description>
+          <description>Dùng làm hộp hồi máu rất tốt.</description>
           <upid>filter.heart</upid>
           <programs>
             </programs>
@@ -2740,7 +2754,7 @@
       <value>
         <ActorHelp>
           <description>
-            Nó là thứ để hồi lại băng đạn của bạn
+            Dùng làm hộp tiếp đạn rất tốt.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2755,7 +2769,7 @@
       <value>
         <ActorHelp>
           <description>
-            Nhà máy ACME tạo ra một mốc tuyệt vời cho bất kỳ trò chơi nào.
+            Nhà máy ACME là một cột mốc tuyệt vời cho mọi trò chơi.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2765,13 +2779,24 @@
     </item>
     <item>
       <key>
+        <string>Hut</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Trạm nghỉ chân là một cột mốc tuyệt vời cho mọi trò chơi.</description>
+          <upid>filter.hut</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
         <string>Trạm nghỉ chân</string>
       </key>
       <value>
         <ActorHelp>
-          <description>
-            Trạm nghỉ chân để tạo ra cột mốc trong mọi trò chơi.
-          </description>
+          
           <upid>filter.hut</upid>
           <programs>
             </programs>
@@ -2786,7 +2811,7 @@
         <ActorHelp>
           
           <description>
-            Đường dẫn rất linh hoạt. Bạn có thể sử dụng chúng để xác định Đường dẫn cho nhân vật đi theo. Thông thường Đường dẫn vô hình nhưng chúng có thể được thay đổi thành đường bộ hoặc tường bằng cách thay đổi Loại đường. Khi lập trình một nhân vật để theo một Đường dẫn, bạn có thể tùy ý cho nó biết màu của Đường dẫn cần phải đi theo. Màu của đường có thể được thay đổi giống như cách thay đổi màu của nhân vật. Trong Tùy chọn thế giới, bạn có thể chọn mục Gỡ lỗi Đường dẫn để hiển thị các Đường dẫn thường không nhìn thấy được trong khi chạy thế giới của bạn.
+            Đường đi rất linh hoạt. Bạn có thể sử dụng chúng để xác định Đường đi cho nhân vật đi theo. Thông thường Đường đi vô hình nhưng chúng có thể được thay đổi thành đường bộ hoặc tường bằng cách thay đổi Loại đường. Khi lập trình một nhân vật để theo một Đường đi, bạn có thể tùy ý cho nó biết màu của Đường đi cần phải đi theo. Màu của đường có thể được thay đổi giống như cách thay đổi màu của nhân vật. Trong Cài đặt thế giới, bạn có thể chọn mục Gỡ lỗi tìm đường để hiển thị các Đường đi thường không nhìn thấy được trong khi chạy thế giới của bạn.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2803,7 +2828,7 @@
         <ActorHelp>
           
           <description>
-            Đường dẫn rất linh hoạt. Bạn có thể sử dụng chúng để xác định Đường dẫn cho nhân vật đi theo. Thông thường Đường dẫn vô hình. Khi lập trình một nhân vật để theo một Đường dẫn, bạn có thể tùy ý cho nó biết màu của Đường dẫn cần phải đi theo. Màu của đường có thể được thay đổi giống như cách thay đổi màu của nhân vật. Trong Tùy chọn thế giới, bạn có thể chọn mục Gỡ lỗi Đường dẫn để hiển thị các Đường dẫn thường không nhìn thấy được trong khi chạy thế giới của bạn.
+            Đường đi rất linh hoạt. Bạn có thể sử dụng chúng để xác định Đường đi cho nhân vật đi theo. Thông thường Đường đi vô hình. Khi lập trình một nhân vật để theo một Đường đi, bạn có thể tùy ý cho nó biết màu của Đường đi cần phải đi theo. Màu của đường có thể được thay đổi giống như cách thay đổi màu của nhân vật. Trong Cài đặt thế giới, bạn có thể chọn mục Gỡ lỗi tìm đường để hiển thị các Đường đi thường không nhìn thấy được trong khi chạy thế giới của bạn.
           </description>
           <upid>filter.pathplain</upid>
           <programs>

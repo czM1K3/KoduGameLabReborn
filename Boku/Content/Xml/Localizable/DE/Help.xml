@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -17,7 +17,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich an einen Apfel stosse, esse ich ihn.</description>
+      <description>Wenn ich an einen Apfel stoße, esse ich ihn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -72,7 +72,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich an einen roten Apfel stosse, esse ich ihn.</description>
+      <description>Wenn ich an einen roten Apfel stoße, esse ich ihn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich von einem Zeppelin gehalten werde, färbe ich mich rot.</description>
+      <description>Wenn mich ein Luftschiff hält, färbe ich mich rot.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Wenn Spieler 1 den A-Knopf drückt, schiesse ich eine rosa Rakete ab.</description>
+      <description>Wenn Spieler 1 die A-Taste drückt, schieße ich eine pinke Rakete gerade nach oben.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich irgend welche Dinge sehe, meide ich sie.</description>
+      <description>Wenn ich irgendwelche Dinge sehe, meide ich sie.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -186,7 +186,7 @@
 
     <ExamplePage>
       <!-- description>When on a certain type of water, jump once.  Only certain characters can jump.</description -->
-      <description>Wenn ich mich auf einer bestimmten Wasserart befinde, hüpfe ich ein Mal.  Nur manche Spielfiguren können hüpfen.</description>
+      <description>Wenn ich mich auf einer bestimmten Wasserart befinde, hüpfe ich einmal.  Nur manche Spielfiguren können hüpfen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -200,7 +200,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich ein verärgertes Trampolin sehe, meide ich es.</description>
+      <description>Wenn ich einen verärgerten Schieber sehe, meide ich ihn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -245,7 +245,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Nach 0 bis 5 Sekunden erzeuge ich einen Felsen.</description>
+      <description>Irgendwann zwischen 0 und 5 Sekunden schleudere ich einen Stein.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -260,7 +260,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Nach 5 bis 10 Sekunden erzeuge ich eine Münze.</description>
+      <description>Irgendwann zwischen 5 und 10 Sekunden schleudere ich eine Münze.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -363,7 +363,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Erzeuge alle 10 Sekunden einen Felsen.</description>
+      <description>Erzeuge alle 10 Sekunden einen Stein.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -377,7 +377,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Spiele immer eine Melodie./Mache immer Geräusche.</description>
+      <description>Spiele immer einen Klang.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -390,7 +390,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Bleibe immer nah dran.  Funktioniert nur bei manchen Spielfiguren.</description>
+      <description>Bleibe immer geschlossen.  Geht nur bei manchen Figuren.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -414,7 +414,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich einen verärgerten Kodu sehe, dann spiele keine Melodie.</description>
+      <description>Wenn ich einen ärgerlichen Kodu sehe, höre ich auf, Klänge zu spielen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -498,7 +498,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich an einen Apfel stosse, dann sammle ich ihn ein.</description>
+      <description>Wenn ich an einen Apfel stoße, dann sammle ich ihn ein.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -524,7 +524,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich an jemanden stosse, dann gebe ich ihm alles was ich gesammelt habe.</description>
+      <description>Wenn ich an jemanden stoße, dann gebe ich ihm alles was ich gesammelt habe.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -564,7 +564,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der A-Knopf gedrückt wird, dann soll mir die Kamera folgen.</description>
+      <description>Wenn die A-Taste gedrückt wird, dann soll mir die Kamera folgen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -577,7 +577,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der B-Knopf gedrückt wird, dann soll mich die Kamera ignorieren.</description>
+      <description>Wenn die B-Taste gedrückt wird, dann soll mich die Kamera ignorieren.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -590,7 +590,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der X-Knopf gedrückt wird, dann wechsle in die Ich-Ansicht.</description>
+      <description>Wenn die X-Taste gedrückt wird, dann wechsle in die Ich-Ansicht.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -603,7 +603,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der linke Steuerknüppel bewegt wird, dann fliege hoch und runter.</description>
+      <description>Wenn der linke Stick bewegt wird, dann fliege hoch und runter.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -617,7 +617,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der linke Steuerknüppel nach rechts bewegt wird, dann drehe nach rechts.</description>
+      <description>Wenn der linke Stick nach rechts bewegt wird, dann drehe nach rechts.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -648,7 +648,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der rechte Steuerknüppel vor oder zurück bewegt wird, dann bewege dich auf der Nord/Süd-Achse.</description>
+      <description>Wenn der rechte Stick bewegt wird, bewege dich auf der Nord-Süd-Linie.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -662,7 +662,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der rechte Steuerknüppel nach links oder rechts bewegt wird, dann bewege dich auf der West/Ost-Achse.</description>
+      <description>Wenn der rechte Stick bewegt wird, bewege dich auf der Ost-West-Linie.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -676,7 +676,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der Y-Knopf gedrückt wird, dann bewege dich nach Norden.</description>
+      <description>Wenn die Y-Taste gedrückt wird, dann bewege dich nach Norden.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -690,7 +690,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der B-Knopf gedrückt wird, dann bewege dich nach Osten.</description>
+      <description>Wenn die B-Taste gedrückt wird, dann bewege dich nach Osten.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -704,7 +704,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der A-Knopf gedrückt wird, dann bewege dich nach Süden.</description>
+      <description>Wenn die A-Taste gedrückt wird, dann bewege dich nach Süden.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -718,7 +718,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der X-Knopf gedrückt wird, dann bewege dich nach Westen.</description>
+      <description>Wenn die X-Taste gedrückt wird, dann bewege dich nach Westen.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -762,7 +762,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich einen der Arena-Klänge höre, dann schicke ein Herz hoch in die Luft.</description>
+      <description>Wenn ich den Arena-Klang höre, schleudere ich ein Herz kräftig hoch durch die Luft.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -794,7 +794,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Schieße ein Mal.</description>
+      <description>Schieße einmal eine Rakete ab.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -819,7 +819,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn ich an einen Felsen stoße, dann erhöhe den blauen Punktestand um einen Punkt.</description>
+      <description>Wenn ich an einen Stein stoße, dann erhöhe den blauen Punktestand um einen Punkt.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -834,7 +834,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Wenn der linke Steuerknüppel bewegt wird, dann bewege meine Figur.</description>
+      <description>Wenn der linke Stick bewegt wird, dann bewege meine Figur.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -885,8 +885,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich einen Apfel sehe, bewege ich mich auf den nähesten zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen Apfel sehe, bewege ich mich auf den nächsten zu.
 					Wenn ich an einen Apfel stoße, esse ich ihn.
 					Ich wandere in der Welt umher.
                   </description>
@@ -919,16 +919,16 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen Kodu, der fahren kann.  Der linke Steuerknüppel bestimmt die Bewegung.  Der A-Knopf lässt ihn hüpfen.
+                Erstelle einen Kodu, der fahren kann.  Der linke Stick bestimmt die Bewegung.  Die A-Taste lässt ihn hüpfen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der linke Steuerknüppel bewegt wird, bewege ich mich.
-					Wenn der A-Knopf gedrückt wird, hüpfe ich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der linke Stick bewegt wird, bewege ich mich.
+					Wenn die A-Taste gedrückt wird, hüpfe ich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -959,7 +959,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Ich bewege mich entlang des roten Pfades.
                   </description>
                   <reflexes>
@@ -977,16 +977,14 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen Kodu, der Seiten benutzt um zwischen Verhaltensweisen zu wechseln.  Drücke den A-Knopf um zwischen rot und blau leuchtend zu wechseln.
+                Erstelle einen Kodu, der Seiten benutzt um zwischen Verhaltensweisen zu wechseln.  Drücke die A-Taste um zwischen rot und blau leuchtend zu wechseln.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Glühe rot.
-				    Wenn der A-Knopf gedrückt wird, dann wechsle zu Seite 2.
+                    Leuchte rot.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1009,9 +1007,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Glühe blau.
-				    Wenn der A-Knopf gedrückt wird, dann wechsle zu Seite 1.
+                    Leuchte blau.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1033,6 +1029,184 @@
               </pages>
             </ExampleProgram>
 
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>Die Muschel ist eine Figur, die sich öffnen und schließen kann.</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Erstelle eine Muschel, die sich öffnet und schließt.</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>Öffnen und schließen</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>Seesterne leben an Land oder im Wasser.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>LilypadSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          <description>Auf Seerosenblättern kann man toll herumhüpfen.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Eine Gruppe Seerosenblätter.</description>
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>SeagrassSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          <description>Seegras wiegt sich im Wind oder in der Strömung.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Seagrass</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          <description>Ein Büschel Seegras.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeStraight</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          <description>Ein gerades Rohrstück, das man mit anderen Rohren verbinden kann.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCorner</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          <description>Ein L-förmiges Rohrstück, das man mit anderen Rohren verbinden kann.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCross</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          <description>Ein Kreuzstück, das man mit anderen Rohren verbinden kann.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>InkJet</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          <description>Eine tintenschwarze Wolke, mit der du Dinge verstecken kannst.</description>
+
+          <programs>
           </programs>
         </ActorHelp>
       </value>
@@ -1059,8 +1233,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nähesten zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nächsten zu.
 					Wenn ich an einen Apfel stoße, dann esse ich ihn.
 					Ich wandere in der Welt umher.
                   </description>
@@ -1093,16 +1267,16 @@
 
             <ExampleProgram>
               <description>
-                Erstelle eine Kanone, mit der du fahren kannst. Der linke Steuerknüppel kontrolliert die Bewegungen. Mit dem A-Knopf kann sie hüpfen.
+                Erstelle eine Kanone, mit der du fahren kannst. Der linke Stick kontrolliert die Bewegungen. Mit der A-Taste kann sie hüpfen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
-					Wenn der A-Knopf gedrückt wird, dann hüpfe ich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
+					Wenn die A-Taste gedrückt wird, dann hüpfe ich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1133,7 +1307,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Ich bewege mich entlang des roten Pfades.
                   </description>
                   <reflexes>
@@ -1151,16 +1325,14 @@
 
             <ExampleProgram>
               <description>
-                Erstelle eine Kanone, die über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke den A-Knopf um zwischen rot und blau leuchtend zu wechseln.
+                Erstelle eine Kanone, die über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke die A-Taste um zwischen rot und blau leuchtend zu wechseln.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe rot.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 2.
+                    Leuchte rot.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1183,9 +1355,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe blau.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 1.
+                    Leuchte blau.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1233,8 +1403,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich einen Apfel sehe, bewege ich mich auf den nähesten zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen Apfel sehe, bewege ich mich auf den nächsten zu.
 					Wenn ich an einen Apfel stoße, esse ich ihn.
 					Ich wandere in der Welt herum.
                   </description>
@@ -1267,15 +1437,15 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen fliegenden Fisch, den du bewegen kannst. Der linke Steuerknüppel kontrolliert die Bewegungen.
+                Erstelle einen fliegenden Fisch, den du bewegen kannst. Der linke Stick kontrolliert die Bewegungen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1299,7 +1469,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Ich bewege mich entlang des roten Pfades.
                   </description>
                   <reflexes>
@@ -1317,16 +1487,14 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen fliegenden Fisch, der über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke den A-Knopf, um zwischen rot und blau leuchtend zu wechseln.
+                Erstelle einen fliegenden Fisch, der über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke die A-Taste, um zwischen rot und blau leuchtend zu wechseln.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe rot.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 2.
+                    Leuchte rot.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1349,9 +1517,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe blau.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 1.
+                    Leuchte blau.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1399,8 +1565,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nähesten zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nächsten zu.
 					Wenn ich an einen Apfel stoße, dann esse ich ihn.
 					Ich wandere in der Welt herum.
                   </description>
@@ -1433,15 +1599,15 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen Jet, mit dem du umher fliegen kannst. Der linke Steuerknüppel kontrolliert die Bewegungen.
+                Erstelle einen Jet, mit dem du umher fliegen kannst. Der linke Stick kontrolliert die Bewegungen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1465,7 +1631,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Ich bewege mich entlang des grünen Pfades.
                   </description>
                   <reflexes>
@@ -1483,16 +1649,14 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen Jet, der über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke den A-Knopf, um zwischen rot und blau leuchtend zu wechseln.
+                Erstelle einen Jet, der über Seitenwechsel zwischen Verhaltensweisen wechselt.  Drücke die A-Taste, um zwischen rot und blau leuchtend zu wechseln.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe rot.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 2.
+                    Leuchte rot.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1515,9 +1679,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-				    Ich glühe blau.
-					Wenn der A-Knopf gedrückt wird, dann wechsle ich zu Seite 1.
+                    Leuchte blau.
 				  </description>
                   <reflexes>
                     <reflex>
@@ -1558,15 +1720,15 @@
 
             <ExampleProgram>
               <description>
-                Erstelle ein Schiff, mit dem du umher fahren kannst. Der linke Steuerknüppel kontrolliert die Bewegungen.
+                Erstelle ein Schiff, mit dem du umher fahren kannst. Der linke Stick kontrolliert die Bewegungen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Steuerknüppel bewegt wird, bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der Stick bewegt wird, bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1590,7 +1752,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					  Ich wandere in der Welt umher.
 					Ich wandere in der Welt umher.
 					Nach 10 Sekunden erzeuge ich einen roten Apfel.
@@ -1641,16 +1803,16 @@
 
             <ExampleProgram>
               <description>
-                Erstelle ein Motorrad, das du lenken kannst. Der linke Steuerknüppel kontrolliert die Bewegungen, der A-Knopf lässt es hüpfen.
+                Erstelle ein Motorrad, das du lenken kannst. Der linke Stick kontrolliert die Bewegungen, die A-Taste lässt es hüpfen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Steuerknüppel bewegt wird, dann bewege ich mich.
-					Wenn der A-Knopf gedrückt wird, dann hüpfe ich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der Stick bewegt wird, dann bewege ich mich.
+					Wenn die A-Taste gedrückt wird, dann hüpfe ich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1684,24 +1846,24 @@
       <value>
         <ActorHelp>
           <description>
-            Der Stock kann sich nicht bewegen, durch "schließen" versteckt er sich unter der Erde und ist dann unverwundbar.
+            Der Stock bewegt sich nicht, kann sich aber durch "schließen" unter der Erde verstecken.  Geschlossen ist er unverwundbar.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Erstelle einen von dir gesteuerten Stock. Die Knöpfe Y und A öffnen und schließen den Stock. Der B-Knopf schiesst eine Rakete ab.
+                Erstelle einen von dir gesteuerten Stock. Die Tasten Y und A öffnen und schließen den Stock. Die B-Taste schießt eine Rakete ab.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Y-Knopf gedrückt wird, dann öffne ich mich.
-					Wenn der A-Knopf gedrückt wird, dann schließe ich mich.
-					Wenn der B-Knopf gedrückt wird, dann schieße ich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn die Y-Taste gedrückt wird, dann öffne ich mich.
+					Wenn die A-Taste gedrückt wird, dann schließe ich mich.
+					Wenn die B-Taste gedrückt wird, dann schieße ich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1749,17 +1911,17 @@
 
             <ExampleProgram>
               <description>
-                Erstelle ein selbst gesteuertes U-Boot. Der linke Steuerknüppel kontrolliert die Bewegungen. Die Knöpfe Y und A lassen es aufsteigen und tauchen.
+                Erstelle ein selbst gesteuertes U-Boot. Der linke Stick kontrolliert die Bewegungen. Die Tasten Y und A lassen es aufsteigen und tauchen.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Y-Knopf gedrückt wird, dann steige ich an die Oberfläche.
-					Wenn der A-Knopf gedrückt wird, dann tauche ich ab.
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn die Y-Taste gedrückt wird, dann steige ich an die Oberfläche.
+					Wenn die A-Taste gedrückt wird, dann tauche ich ab.
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1781,6 +1943,109 @@
                         <upid>sensor.gamepad</upid>
                         <upid>filter.leftstick</upid>
                         <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Fan</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ventilatoren kann man so programmieren, dass sie Objekte wegschieben oder ansaugen.</description>
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              <description>Erstelle einen Ventilator, der UFOs sucht und ihnen folgt.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>(Dies ist die Seitenbeschreibung. Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich ein UFO sehe, bewege ich mich auf das nächste zu.
+					Ich laufe in der Welt umher.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Octopus</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Die Krake ist eine glitschige Figur, die das Meer liebt.</description>
+          <upid>filter.octopus</upid>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Erstelle eine Krake, die sich tarnen und wieder sichtbar machen kann.</description>
+              <tileUpid>actuator.camouflage</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Seite 1</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              <description>Erstelle eine Krake, die Tinte verschießt.</description>
+              <tileUpid>filter.inkjet</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Tinte erzeugen</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
                       </upids>
                     </reflex>
                   </reflexes>
@@ -1814,8 +2079,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich ein UFO sehe, dann bewege ich mich auf das näheste zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich ein UFO sehe, dann bewege ich mich auf das nächste zu.
 					Ich wandere in der Welt umher.
                   </description>
                   <reflexes>
@@ -1857,15 +2122,15 @@
 
             <ExampleProgram>
               <description>
-                Erstelle eine Irrlicht, das nach anderen Irrlichtern ausschau hält und ihnen folgt.
+                Erstelle ein Irrlicht, das nach anderen Irrlichtern Ausschau hält und ihnen folgt.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich ein anderes Irrlicht sehe, dann bewege ich mich auf das näheste zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich ein anderes Irrlicht sehe, dann bewege ich mich auf das nächste zu.
 					Ich wandere in der Welt umher.
                   </description>
                   <reflexes>
@@ -1900,7 +2165,7 @@
       <value>
         <ActorHelp>
           <description>
-            Das UFO ist die schnellste und geschickteste Figur. Es kann schnell die Richtung wechseln.
+            Das UFO ist die schnellste und wendigste Figur. Es kann sofort die Richtung wechseln.
           </description>
           <upid>filter.saucer</upid>
           <programs>
@@ -1914,8 +2179,8 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nähesten zu.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen Apfel sehe, dann bewege ich mich auf den nächsten zu.
 					Wenn ich einen Apfel scanne, dann nehme ich ihn.
 					Wenn ich einen Apfel habe, dann wechsle ich zu Seite 2.
 					Ich wandere in der Welt umher.
@@ -1955,7 +2220,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Nach 5 Sekunden lege ich ab, was immer ich halte.
 					Ich wandere in der Welt umher.
 					Wenn ich nichts halte, dann wechsle ich zu Seite 3.
@@ -1988,7 +2253,7 @@
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Nach 5 Sekunden wechsle ich zu Seite 1.
 					Ich wandere in der Welt umher.
                   </description>
@@ -2015,16 +2280,16 @@
 
             <ExampleProgram>
               <description>
-                Erstelle ein UFO, mit dem du umher fliegen kannst. Der linke Steuerknüppel kontrolliert die Bewegung, der rechte schiesst. 
+                Erstelle ein UFO, mit dem du umher fliegen kannst. Der linke Stick kontrolliert die Bewegung, der rechte schießt. 
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
-					Wenn der rechte Steuerknüppel bewegt wird, dann schieße ich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
+					Wenn der rechte Stick bewegt wird, dann schieße ich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2059,22 +2324,22 @@
       <value>
         <ActorHelp>
           <description>
-            Der Zeppelin fliegt langsam.
+            Das Luftschiff fliegt langsam.
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Erstelle einen Zeppelin, den du steuern kannst. Der linke Steuerknüppel kontrolliert die Bewegung.
+                Erstelle ein Luftschiff, das du steuern kannst. Der linke Stick kontrolliert die Bewegung.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2108,17 +2373,17 @@
 
             <ExampleProgram>
               <description>
-                Erstelle einen Ballon, den du steuern kannst. Der linke Steuerknüppel kontrolliert die Bewegung. Die Knöpfe Y und A lassen ihn steigen und sinken.
+                Erstelle einen Ballon, den du steuern kannst. Der linke Stick kontrolliert die Bewegung. Die Tasten Y und A lassen ihn steigen und sinken.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Y-Knopf gedrückt wird, dann steige ich nach oben.
-					Wenn der A-Knopf gedrückt wird, dann sinke ich nach unten.
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn die Y-Taste gedrückt wird, dann steige ich nach oben.
+					Wenn die A-Taste gedrückt wird, dann sinke ich nach unten.
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2159,7 +2424,7 @@
       <value>
         <ActorHelp>
           <description>
-            Der Puck ist gut für schnelle Spiele, er fliegt ohne Wiederstand umher und verliert keine Geschwindigkeit bei Zusammenstößen.
+            Der Puck ist toll für schnelle Spiele: Er fliegt ohne Reibung umher und prallt ab, ohne langsamer zu werden.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2175,7 +2440,7 @@
       <value>
         <ActorHelp>
           <description>
-            Das Trampolin ist groß und stark.
+            Der Schieber ist groß und stark.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2191,24 +2456,24 @@
       <value>
         <ActorHelp>
           <description>
-            Die Schildkröte kann fliegen und sich mit Öffnen und Schließen Aktionen in seinem Panzer verstecken.  In geschlossenem Zustand ist die Schildkröte unverwundbar.
+            Die Schildkröte kann fliegen und sich mit "öffnen" und "schließen" in ihrem Panzer verstecken.  Ist sie geschlossen, ist sie unverwundbar.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Erstelle eine Schildkröte, die du steuern kannst.  Der linke Steuerknüppel kontrolliert die Bewegung.  Der A Knopf lässt die Schildkröte sich im Gehäuse verstecken, der Y Knopf lässt sie wieder heraus.
+                Erstelle eine Schildkröte, die du steuern kannst.  Der linke Stick kontrolliert die Bewegung.  Die A-Taste lässt die Schildkröte sich im Gehäuse verstecken, die Y-Taste lässt sie wieder heraus.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
-					Wenn der Y-Knopf gedrückt wird, dann öffne ich mich.
-					Wenn der A-Knopf gedrückt wird, dann schließe ich mich.
-					Wenn der linke Steuerknüppel bewegt wird, dann bewege ich mich.
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn die Y-Taste gedrückt wird, dann öffne ich mich.
+					Wenn die A-Taste gedrückt wird, dann schließe ich mich.
+					Wenn der linke Stick bewegt wird, dann bewege ich mich.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2249,7 +2514,7 @@
       <value>
         <ActorHelp>
           <description>
-            Der Fisch fühlt sich im Wasser am wohlsten.  An Land ist er bloß ein Fisch auf dme Trockenen.
+            Der Fisch fühlt sich im Wasser am wohlsten.  An Land ist er bloß ein Fisch auf dem Trockenen.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2281,9 +2546,22 @@
       <value>
         <ActorHelp>
           <description>
-            Die Mine hat Stacheln, die ausgefahren oder eingezogen werden können.  Verwende die Öffnen Aktion, um die Stacheln auszufahren, und die schließen Aktion, um sie einzuziehen.
+            Die Mine hat Stacheln, die man aus- und einfahren kann.  Mit "öffnen" kommen die Stacheln heraus, mit "schließen" verschwinden sie.
           </description>
           <upid>filter.mine</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Drum</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Wenn andere Figuren auf die Trommel springen, werden sie in die Luft geschleudert.</description>
+          <upid>filter.drum</upid>
           <programs>
           </programs>
         </ActorHelp>
@@ -2296,9 +2574,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>
-            Wenn andere Spielfiguren auf die Trommel springen, werden sie in die Luft geschleudert.
-          </description>
+          
           <upid>filter.drum</upid>
           <programs>
           </programs>
@@ -2313,7 +2589,7 @@
       <value>
         <ActorHelp>
           <description>
-            Der Sputnik gibt einen tollen Begleiter für die Untertasse ab.
+            Der Sputnik ist ein toller Begleiter für das UFO.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2329,7 +2605,7 @@
       <value>
         <ActorHelp>
           <description>
-            Bäume können auch programmiert werden..
+            Bäume können auch programmiert werden.
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2401,6 +2677,19 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>IceBerg</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Eisberge schwimmen in jedem Wasser.</description>
+          <upid>filter.iceBerg</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 
     <item>
       <key>
@@ -2412,6 +2701,58 @@
             Steine können programmiert werden, genau wie alles andere.
           </description>
           <upid>filter.rock</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Magmagestein kann auf Aktionen reagieren, die nur der Rover ausführen kann.</description>
+          <upid>filter.rockLowValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Sedimentgestein kann auf Aktionen reagieren, die nur der Rover ausführen kann.</description>
+          <upid>filter.rockHighValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ein unbekannter Stein. Scannt ihn ein Rover, zeigt er sich als Magmagestein.</description>
+          <upid>filter.rockLowValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ein unbekannter Stein. Scannt ihn ein Rover, zeigt er sich als Sedimentgestein.</description>
+          <upid>filter.rockHighValueUnknown</upid>
           <programs>
           </programs>
         </ActorHelp>
@@ -2473,20 +2814,20 @@
       <value>
         <ActorHelp>
           <description>
-            Der Turm ist ein Bewegungsmuffel.
+            Die Burg ist ein Bewegungsmuffel.
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Erstelle einen Turm, der explodiert, wenn etwas mit ihm zusammenstößt.
+                Erstelle eine Burg, die explodiert, wenn etwas mit ihr zusammenstößt.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
 				  <!-- description>This is the page description.  Not used in ActorHelp but used in programming help.</description -->
                   <description>
-                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Spielerhilfe, aber in der Programmierhilfe verwendet.)
+                    (Dies ist die Seitenbeschreibung.  Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
 					Wenn ich an irgendwas stoße, dann explodiere ich.
                   </description>
                   <reflexes>
@@ -2514,7 +2855,7 @@
       <value>
         <ActorHelp>
           <description>
-            Die sind toll als Erste-Hilfe Kästen.
+            Die sind toll als Erste-Hilfe-Kästen.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2546,7 +2887,7 @@
       <value>
         <ActorHelp>
           <description>
-            Die ACME Fabrik eignet sich toll als Hingucker in jedem Spiel.
+            Die ACME-Fabrik eignet sich toll als Hingucker in jedem Spiel.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2578,7 +2919,7 @@
       <value>
         <ActorHelp>
           <description>
-            Pfade sind extrem vielseitig.  Du kannst sie verwenden, um den Laufweg für einen Bot vorzugeben.  Normalerweise sind Pfade unsichtbar, aber sie können zu Straßen oder Mauern umgewandelt werden, indem der Typ geändert wird.  Wenn ein Bot darauf programmiert wird, einem Pfad zu folgen, kann ein Pfad einer bestimmten Farbe gewählt werden.  Die Farbe eines Pfades kann auf die selbe Weise geändert werden, wie die Farbe eines Bots.  In den Welt Einstellungen kannst du Debug Path Following einschalten, damit die normalerweise unsichtbaren Pfade sichtbar werden, während die Welt gespielt wird.
+            Pfade sind extrem vielseitig.  Du kannst sie verwenden, um den Laufweg für einen Bot vorzugeben.  Normalerweise sind Pfade unsichtbar, aber sie können zu Straßen oder Mauern umgewandelt werden, indem der Typ geändert wird.  Wenn ein Bot darauf programmiert wird, einem Pfad zu folgen, kann ein Pfad einer bestimmten Farbe gewählt werden.  Die Farbe eines Pfades kann auf dieselbe Weise geändert werden, wie die Farbe eines Bots.  In den Welt Einstellungen kannst du Debug Path Following einschalten, damit die normalerweise unsichtbaren Pfade sichtbar werden, während die Welt gespielt wird.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2595,7 +2936,7 @@
       <value>
         <ActorHelp>
           <description>
-            Pfade sind extrem vielseitig.  Du kannst sie verwenden, um den Laufweg für einen Bot vorzugeben.  Normalerweise sind Pfade unsichtbar, aber sie können zu Straßen oder Mauern umgewandelt werden, indem der Typ geändert wird.  Wenn ein Bot darauf programmiert wird, einem Pfad zu folgen, kann ein Pfad einer bestimmten Farbe gewählt werden.  Die Farbe eines Pfades kann auf die selbe Weise geändert werden, wie die Farbe eines Bots.  In den Welt Einstellungen kannst du Debug Path Following einschalten, damit die normalerweise unsichtbaren Pfade sichtbar werden, während die Welt gespielt wird.
+            Pfade sind extrem vielseitig.  Du kannst sie verwenden, um den Laufweg für einen Bot vorzugeben.  Normalerweise sind Pfade unsichtbar, aber sie können zu Straßen oder Mauern umgewandelt werden, indem der Typ geändert wird.  Wenn ein Bot darauf programmiert wird, einem Pfad zu folgen, kann ein Pfad einer bestimmten Farbe gewählt werden.  Die Farbe eines Pfades kann auf dieselbe Weise geändert werden, wie die Farbe eines Bots.  In den Welt Einstellungen kannst du Debug Path Following einschalten, damit die normalerweise unsichtbaren Pfade sichtbar werden, während die Welt gespielt wird.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2650,6 +2991,105 @@
           </description>
           <upid>filter.pathwall</upid>
           <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Rover</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ein Mars-Rover, der besondere Aktionen mit Marsgestein ausführen kann (lasern, scannen, untersuchen, fotografieren).</description>
+          <upid>filter.rover</upid>
+          <programs>
+
+            <ExampleProgram>
+              <description>Grundsteuerung und Tastenbelegung für einen voll funktionsfähigen Rover.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>(Dies ist die Seitenbeschreibung. Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Y-Taste: Foto. B-Taste: lasern. X-Taste: untersuchen. A-Taste: scannen.
+					Mit dem linken Stick bewege ich mich.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.picture</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.beam</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.inspect</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+			
+			<ExampleProgram>
+              <description>Erstelle einen Rover, der unbekannte Steine sucht und scannt.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>(Dies ist die Seitenbeschreibung. Sie wird nicht in der Figurenhilfe, aber in der Programmierhilfe verwendet.)
+					Wenn ich einen unbekannten Stein sehe, bewege ich mich auf den nächsten zu.
+					Wenn ich an einen unbekannten Stein stoße, scanne ich ihn.
+					Ich laufe in der Welt umher.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.rockUnknown</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+						<upid>filter.rockUnknown</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
 
           </programs>
         </ActorHelp>

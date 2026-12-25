@@ -100,6 +100,7 @@ namespace Boku.Common.Localization
                         locs.Add(new Locale("PT", "Portuguese", "Português", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("RU", "Russian", "ру́сский язы́к", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("TR", "Turkish", "Türkçe", new DateTime(2017, 2, 22)));
+                        locs.Add(new Locale("UK", "Ukrainian", "Українська", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("VN", "Vietnamese", "Tiếng Việt", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("ZH-TW", "Chinese (trad)", "繁體中文", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("ZH-CN", "Chinese (simp)", "简体中文", new DateTime(2017, 2, 22)));
@@ -504,7 +505,6 @@ namespace Boku.Common.Localization
         public static readonly Resource HelpResource = new Resource("Help.xml");
         public static readonly Resource HelpOverlaysResource = new Resource("HelpOverlays.xml");
         public static readonly Resource StringsResource = new Resource("Strings.xml");
-        public static readonly Resource TutorialCrumbsResource = new Resource("TutorialCrumbs.xml");
         public static readonly Resource TutorialStringsResource = new Resource("TutorialStrings.xml");
         public static readonly Resource TweakScreenHelpResource = new Resource("TweakScreenHelp.xml");
 
@@ -514,7 +514,6 @@ namespace Boku.Common.Localization
             HelpResource,
             HelpOverlaysResource,
             StringsResource,
-            TutorialCrumbsResource, 
             TutorialStringsResource, 
             TweakScreenHelpResource
         };

@@ -1,18 +1,18 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
     <id>MiniHub</id>
     <a>Vybrat</a>
     <back>Pokračovat</back>
-    <bottom>Kdykoli stiskněte &lt;start&gt; pro návrat na tuto obrazovku.</bottom>
+    <bottom>Sem se kdykoli vrátíš tlačítkem &lt;start&gt;.</bottom>
 
     <keyMouse>
       [Enter] Vybrat
     </keyMouse>
-    <keyMouseBottom>Kdykoli stiskněte [home] pro návrat na tuto obrazovku.</keyMouseBottom>
+    <keyMouseBottom>Sem se kdykoli vrátíš klávesou [home].</keyMouseBottom>
 	    <touch></touch>
-    <touchBottom>Kdykoli klikněte na [home] pro návrat na tuto obrazovku.</touchBottom>
+    <touchBottom>Sem se kdykoli vrátíš ťuknutím na [home].</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
+    <bottom mid="false">Zpět do předchozího menu: &lt;back&gt;.</bottom>
 
-    <keyMouseBottom>Stiskněte [Esc] pro návrat na předchozí nabídku.</keyMouseBottom>
-    <touchBottom>Klikněte sem pro návrat na předchozí nabídku.</touchBottom>
+    <keyMouseBottom>Zpět do předchozího menu: [Esc].</keyMouseBottom>
+    <touchBottom>Ťukni sem pro návrat do předchozího menu.</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,25 +57,25 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
+    <bottom mid="false">Zpět do předchozího menu: &lt;back&gt;.</bottom>
 
-    <keyMouseBottom>Stiskněte [Esc] pro návrat na předchozí nabídku.</keyMouseBottom>
-    <touchBottom>Klikněte sem pro návrat na předchozí nabídku.</touchBottom>
+    <keyMouseBottom>Zpět do předchozího menu: [Esc].</keyMouseBottom>
+    <touchBottom>Ťukni sem pro návrat do předchozího menu.</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Úpravy myší</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Hlavní menu</keyMouseBottom>
+    <keyMouseBottom>Domovské menu</keyMouseBottom>
 	<touch></touch>
-    <touchBottom>Hlavní menu</touchBottom>
+    <touchBottom>Domovské menu</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
@@ -90,16 +90,17 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Posunout terén
-      &lt;rightmouse&gt; Změnit pohled kamery
-      &lt;middlemouse&gt; Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      &lt;middlemouse&gt; Kolečkem přiblížit
       [Tab] Najít další postavu
+      [F4] Vycentrovat kameru
 
     </keyMouse>
     <keyMouseBottom>Posunout kameru</keyMouseBottom>
 	<touch>
-      &lt;doubleDrag&gt; Přesunout terén
-      &lt;drag&gt; Pevná kamera
-      &lt;rotate&gt; Orbitální kamera
+      &lt;doubleDrag&gt; Posunout terén
+      &lt;drag&gt; Naklonit kameru
+      &lt;rotate&gt; Otáčet kameru
       &lt;pinch&gt; Přiblížit
     </touch>
     <touchBottom>Posunout kameru</touchBottom>
@@ -145,42 +146,45 @@
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Přidat/Vybrat objekt
+      &lt;leftmouse&gt; Přidat/vybrat objekt
       &lt;rightmouse&gt; Možnosti
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
       [Tab] Najít další postavu
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [F4] Vycentrovat kameru
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</keyMouseBottom>
+    <keyMouseBottom>Objekty: přidat nebo upravit postavy a věci</keyMouseBottom>
 	
 	<touch>
-      &lt;doubleTap&gt; Přidat objekt     
+      &lt;doubleTap&gt; Přidat objekt      
       &lt;tap&gt; Vybrat objekt
       &lt;drag&gt; Přesunout objekt
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</touchBottom>
+    <touchBottom>Objekty: přidat nebo upravit postavy a věci</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Posunout objekt
+      &lt;leftmouse&gt; Přesunout objekt
       &lt;rightmouse&gt; Možnosti
       [leftarrow][rightarrow] Změnit barvu
+      [uparrow][downarrow] Natočit S/J/V/Z
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
       [Tab] Najít další postavu
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [F4] Vycentrovat kameru
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</keyMouseBottom>
+    <keyMouseBottom>Objekty: přidat nebo upravit postavy a věci</keyMouseBottom>
 	
 	<touch>
       &lt;doubleTap&gt; Přidat objekt
@@ -188,26 +192,26 @@
       &lt;drag&gt; Přesunout objekt
       &lt;touchHold&gt; Možnosti
       &lt;rotate&gt; Otočit objekt
-      &lt;pinch&gt; Měřítko objektu
+      &lt;pinch&gt; Změnit velikost objektu
     </touch>
-    <touchBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</touchBottom>  
+    <touchBottom>Objekty: přidat nebo upravit postavy a věci</touchBottom>  
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Posunout objekt
+      &lt;leftmouse&gt; Přesunout objekt
       &lt;rightmouse&gt; Možnosti
       [leftarrow][rightarrow] Změnit barvu
       [uparrow][downarrow] Změnit typ stromu
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</keyMouseBottom>
+    <keyMouseBottom>Objekty: přidat nebo upravit postavy a věci</keyMouseBottom>
 	
 	<touch>
       &lt;doubleTap&gt; Přidat objekt
@@ -215,9 +219,9 @@
       &lt;drag&gt; Přesunout objekt
       &lt;touchHold&gt; Možnosti
       &lt;rotate&gt; Otočit objekt
-      &lt;pinch&gt; Měřítko objektu
+      &lt;pinch&gt; Změnit velikost objektu
     </touch>
-    <touchBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</touchBottom>
+    <touchBottom>Objekty: přidat nebo upravit postavy a věci</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
@@ -225,65 +229,65 @@
     <keyMouse>
       &lt;leftmouse&gt; Posunout uzel nebo hranu
       &lt;rightmouse&gt; Možnosti
-      [shift] Vybrat celou cestu
+      [Shift] Upravit celou cestu
 
       HelpLevelMid
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 	
 	<touch>
-      &lt;tap&gt; Vybrat uzel nebo roh
-      &lt;drag&gt; Přesunout uzel nebo roh
+      &lt;tap&gt; Vybrat uzel nebo hranu
+      &lt;drag&gt; Posunout uzel nebo hranu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat nebo odebrat cesty</touchBottom>
+    <touchBottom>Cesty: přidat nebo upravit</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Vybrat uzel nebo roh
+      &lt;leftmouse&gt; Posunout uzel nebo hranu
       &lt;rightmouse&gt; Možnosti
-      [Shift] Objekty na celé cestě
+      [Shift] Upravit celou cestu
 
       HelpLevelMid
-      [Space] Přesunout kameru
-      [Home] Hlavní menu
+      [Space] Posunout kameru
+      [Home] Domovské menu
       [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Vybrat cestu
-      &lt;drag&gt; Přesunout cestu
+      &lt;drag&gt; Posunout cestu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat nebo odebrat cesty</touchBottom>
+    <touchBottom>Cesty: přidat nebo upravit (celá cesta)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-      &lt;leftmouse&gt; Přesunout uzel nebo roh
+      &lt;leftmouse&gt; Posunout uzel nebo hranu
       &lt;rightmouse&gt; Možnosti
-      [Shift] Objekty na celé cestě
+      [Shift] Upravit celou cestu
 
       HelpLevelMid
-      [Space] Přesunout kameru
-      [Home] Hlavní menu
+      [Space] Posunout kameru
+      [Home] Domovské menu
       [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Přidat uzel nebo připojit k uzlu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat cesty</touchBottom>
+    <touchBottom>Cesty: přidat</touchBottom>
   </overlay>
 
   <overlay>
@@ -292,7 +296,7 @@
       &lt;tap&gt; Vymazat celou cestu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Odebrat cesty</touchBottom>
+    <touchBottom>Cesty: mazat</touchBottom>
   </overlay>
 
   <overlay>
@@ -301,7 +305,7 @@
       &lt;tap&gt; Vymazat uzel
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Odebrat uzly</touchBottom>
+    <touchBottom>Cesty: mazat uzly</touchBottom>
   </overlay>
   
   <overlay>
@@ -310,23 +314,23 @@
     <keyMouse>
       &lt;leftmouse&gt; Posunout uzel
       &lt;rightmouse&gt; Možnosti
-      [shift] Vybrat celou cestu
+      [Shift] Upravit celou cestu
       [leftarrow][rightarrow] Změnit barvu
       [uparrow][downarrow] Změnit styl cesty
 
       HelpLevelMid
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 	
 	<touch>
       &lt;tap&gt; Vybrat uzel
-      &lt;drag&gt; Přesunout uzel
+      &lt;drag&gt; Posunout uzel
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat nebo odebrat cesty</touchBottom>
+    <touchBottom>Cesty: přidat nebo upravit</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
@@ -334,22 +338,22 @@
     <keyMouse>
       &lt;leftmouse&gt; Posunout hranu
       &lt;rightmouse&gt; Možnosti
-      [shift] Vybrat celou cestu
+      [Shift] Upravit celou cestu
       [leftarrow][rightarrow] Změnit barvu
 
       HelpLevelMid
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 	
 	<touch>
-      &lt;tap&gt; Vybrat roh
-      &lt;drag&gt; Přesunout roh
+      &lt;tap&gt; Vybrat hranu
+      &lt;drag&gt; Posunout hranu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat nebo odebrat cesty</touchBottom>    
+    <touchBottom>Cesty: přidat nebo upravit</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
@@ -357,22 +361,22 @@
     <keyMouse>
       &lt;leftmouse&gt; Posunout cestu
       &lt;rightmouse&gt; Možnosti
-      [shift] Vybrat celou cestu
+      [Shift] Upravit celou cestu
       [leftarrow][rightarrow] Změnit barvu
 
       HelpLevelMid
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj cesty: Přidat nebo odebrat cesty</keyMouseBottom>
+    <keyMouseBottom>Cesty: přidat nebo upravit</keyMouseBottom>
 	
 	<touch>
-      &lt;tap&gt; Vyberte cestu
-      &lt;drag&gt; Přesunout cestu
+      &lt;tap&gt; Vybrat cestu
+      &lt;drag&gt; Posunout cestu
       &lt;touchHold&gt; Možnosti
     </touch>
-    <touchBottom>Nástroj cesty: Přidat nebo odebrat cesty</touchBottom>  
+    <touchBottom>Cesty: přidat nebo upravit</touchBottom>  
   </overlay>
 
 
@@ -380,92 +384,92 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Obarvit nebo přidat terén
-      [shift] +&lt;leftmouse&gt; Obarvit terén
-      [ctrl] +&lt;leftmouse&gt; Přidat terén
+      &lt;leftmouse&gt; Obarvit a přidat terén
+      [Shift] +&lt;leftmouse&gt; Obarvit terén
+      [Ctrl] +&lt;leftmouse&gt; Přidat terén
       &lt;rightmouse&gt; Vymazat
 
       [leftarrow][rightarrow] Změnit velikost štětce
 
       HelpLevelMid
-      [alt] Vybrat barvu z terénu
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Alt] Vzít materiál z terénu
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</keyMouseBottom>
+    <keyMouseBottom>Štětec terénu: obarvit, přidat, vymazat</keyMouseBottom>
 	
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;drag&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;drag&gt; Posunout štětec
     </touch>
-    <touchBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</touchBottom>
+    <touchBottom>Štětec terénu: obarvit, přidat, vymazat</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;drag&gt; Přidat a obarvit materiál (hladce)
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;drag&gt; Přidat a obarvit (hladce)
     </touch>
-    <touchBottom>Štětec terénu: Obarvit a přidat terén (hladce)</touchBottom>
+    <touchBottom>Štětec terénu: přidat a obarvit (hladce)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;drag&gt; Přidat a obarvit materiál (kubicky)
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;drag&gt; Přidat a obarvit (kostky)
     </touch>
-    <touchBottom>Štětec terénu: Obarvit a přidat terén (kubicky)</touchBottom>
+    <touchBottom>Štětec terénu: přidat a obarvit (kostky)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
       &lt;drag&gt; Odebrat terén
     </touch>
-    <touchBottom>Štětec terénu: Odebrat terén</touchBottom>
+    <touchBottom>Štětec terénu: odebrat terén</touchBottom>
   </overlay>
     
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Obarvit nebo přidat terén
-      [shift] +&lt;leftmouse&gt; Obarvit terén
-      [ctrl] +&lt;leftmouse&gt; Přidat terén
+      &lt;leftmouse&gt; Obarvit a přidat terén
+      [Shift] +&lt;leftmouse&gt; Obarvit terén
+      [Ctrl] +&lt;leftmouse&gt; Přidat terén
       &lt;rightmouse&gt; Vymazat
 
       [leftarrow][rightarrow] Změnit velikost štětce
-      [uparrow] Styl: krychle
+      [uparrow] Styl: kostky
       [downarrow] Styl: hladký
 
       HelpLevelMid
-      [alt] Vybrat barvu z terénu
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [Alt] Vzít materiál z terénu
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</keyMouseBottom>
+    <keyMouseBottom>Štětec terénu: obarvit, přidat, vymazat</keyMouseBottom>
 	
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
-      &lt;drag&gt; Obarvit a přidat materiál
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
+      &lt;drag&gt; Obarvit a přidat terén
     </touch>
-    <touchBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</touchBottom>
+    <touchBottom>Štětec terénu: obarvit, přidat, vymazat</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
@@ -478,39 +482,39 @@
       [leftarrow][rightarrow] Změnit velikost štětce
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nahoru/Dolů: Vytvořit kopce a údolí</keyMouseBottom>
+    <keyMouseBottom>Nahoru/Dolů: kopce a údolí</keyMouseBottom>
 	
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
     </touch>
-    <touchBottom>Nahoru/Dolů: Vytvořit kopce a údolí</touchBottom>
+    <touchBottom>Nahoru/Dolů: kopce a údolí</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
       &lt;drag&gt; Zvýšit terén
     </touch>
-    <touchBottom>Nahoru/Dolů: Vytvořit kopce a údolí</touchBottom>
+    <touchBottom>Nahoru/Dolů: kopce a údolí</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
       &lt;drag&gt; Snížit terén
     </touch>
-    <touchBottom>Nahoru/Dolů: Vytvořit kopce a údolí</touchBottom>
+    <touchBottom>Nahoru/Dolů: kopce a údolí</touchBottom>
   </overlay>
   
   <overlay>
@@ -519,143 +523,143 @@
     <keyMouse>
       &lt;leftmouse&gt; Vyhladit
       &lt;middlemouse&gt; Vyhladit terén
-      &lt;rightmouse&gt; Srovnat terén
+      &lt;rightmouse&gt; Srovnat
 
       [leftarrow][rightarrow] Změnit velikost štětce
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Srovnat: Vyhladit nebo srovnat terén</keyMouseBottom>
+    <keyMouseBottom>Srovnat: vyhladit nebo srovnat terén</keyMouseBottom>
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Srovnat: vyhladit nebo srovnat terén</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;drag&gt; Zdrsnit terén
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;drag&gt; Srovnat terén
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Srovnat: vyhladit nebo srovnat terén</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;drag&gt; Zjemnit terén
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;drag&gt; Vyhladit terén
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Srovnat: vyhladit nebo srovnat terén</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zubatý terén
+      &lt;leftmouse&gt; Udělat špičky
       &lt;middlemouse&gt; Vyhladit terén
-      &lt;rightmouse&gt; Kopcovitý terén
+      &lt;rightmouse&gt; Udělat kopce
 
       [leftarrow][rightarrow] Změnit velikost štětce
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</keyMouseBottom>
+    <keyMouseBottom>Zdrsnit: špičatý nebo kopcovitý terén</keyMouseBottom>
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Zdrsnit: špičatý nebo kopcovitý terén</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Zjemnit terén
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Vyhladit terén
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Zdrsnit: špičatý nebo kopcovitý terén</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Vytvořit koce
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Udělat kopce
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Zdrsnit: špičatý nebo kopcovitý terén</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Vytvořit údolí
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Udělat špičky
     </touch>
-    <touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <touchBottom>Zdrsnit: špičatý nebo kopcovitý terén</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zvýšit hladinu vody
+      &lt;leftmouse&gt; Zvýšit hladinu
       &lt;middlemouse&gt; Změnit barvu vody
-      &lt;rightmouse&gt; Snížit hladinu vody
+      &lt;rightmouse&gt; Snížit hladinu
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</keyMouseBottom>
+    <keyMouseBottom>Voda: přidat, odebrat nebo obarvit</keyMouseBottom>
 		<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
     </touch>
-    <touchBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</touchBottom>
+    <touchBottom>Voda: přidat, odebrat nebo obarvit</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Zvýšit úroveň vody
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Zvýšit hladinu
     </touch>
-    <touchBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</touchBottom>
+    <touchBottom>Voda: přidat, odebrat nebo obarvit</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Snížit úroveň vody
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Snížit hladinu
     </touch>
-    <touchBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</touchBottom>
+    <touchBottom>Voda: přidat, odebrat nebo obarvit</touchBottom>
   </overlay>
   
   <overlay>
@@ -663,34 +667,34 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Vymazat
-      &lt;rightmouse&gt; Nic, pokračovat dál
+      &lt;rightmouse&gt; Tady nic není.
 
       [leftarrow][rightarrow] Změnit velikost štětce
 
       HelpLevelMid
-      [F3] Přichytit k mřížce
-      [space] Posunout kameru
-      [home] Hlavní menu
-      [esc] Spustit
+      [F3] Přichytávat k mřížce
+      [Space] Posunout kameru
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
-    <keyMouseBottom>Vymazat objekty</keyMouseBottom>
+    <keyMouseBottom>Mazání: smaž objekty štětcem</keyMouseBottom>
 
 	<touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
-      &lt;tap&gt; Přesunout štětec
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
+      &lt;tap&gt; Posunout štětec
     </touch>
-    <touchBottom>Vymazat: Použijte objekty pro vymazání objektů</touchBottom>
+    <touchBottom>Mazání: smaž objekty štětcem</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Zvětšit velikost štětce
-      &lt;brushSmaller&gt; Zmenšit velikost štětce
+      &lt;brushBigger&gt; Zvětšit štětec
+      &lt;brushSmaller&gt; Zmenšit štětec
       &lt;tap&gt; Vymazat objekty
     </touch>
-    <touchBottom>Vymazat: Použijte objekty pro vymazání objektů</touchBottom>
+    <touchBottom>Mazání: smaž objekty štětcem</touchBottom>
   </overlay>
   
   <overlay>
@@ -700,8 +704,8 @@
       Nastavení světa
 
       HelpLevelMid
-      [home] Hlavní menu
-      [esc] Spustit
+      [Home] Domovské menu
+      [Esc] Spustit
     </keyMouse>
     <keyMouseBottom>Nastavení světa</keyMouseBottom>
 	<touchBottom>Nastavení světa</touchBottom>
@@ -712,7 +716,7 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit hodnotu
-      [esc] Potvrdit
+      [Esc] Potvrdit
     </keyMouse>
   </overlay>
 
@@ -723,9 +727,9 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
+    <a>Vybrat nástroj</a>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
@@ -735,50 +739,51 @@
   <overlay>
     <id>ToolMenuRunSim</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Spustit hru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
 
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Spustit hru</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       HelpLevelMid
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
     <keyMouseBottom>Spustit hru</keyMouseBottom>
+    <touchBottom>Spustit hru</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Hlavní menu</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Domovské menu</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
 
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Hlavní menu</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Domovské menu</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       HelpLevelMid
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
     <keyMouseBottom>Spustit hru</keyMouseBottom>
 	<touchBottom>Spustit hru</touchBottom>
@@ -786,191 +791,191 @@
   <overlay>
     <id>ToolMenuObjectEdit</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Objekty: přidat nebo upravit postavy a věci</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</keyMouseBottom>
-	<touchBottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</touchBottom>
+    <keyMouseBottom>Objekty: přidat nebo upravit postavy a věci</keyMouseBottom>
+	<touchBottom>Objekty: přidat nebo upravit postavy a věci</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Vymazat objekty</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Mazání: smaž objekty štětcem</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Vymazat objekty: Použít štětec pro vymazání objektů</keyMouseBottom>
-	<touchBottom>Vymazat objekty: Použít štětec pro vymazání objektů</touchBottom>
+    <keyMouseBottom>Mazání: smaž objekty štětcem</keyMouseBottom>
+	<touchBottom>Mazání: smaž objekty štětcem</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Srovnat: Vyhladit nebo srovnat terén</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Srovnat: vyhladit nebo srovnat terén</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Srovnat: Vyhladit nebo srovnat terén</keyMouseBottom>
-	<touchBottom>Srovnat: Vyhladit nebo srovnat terén</touchBottom>
+    <keyMouseBottom>Srovnat: vyhladit nebo srovnat terén</keyMouseBottom>
+	<touchBottom>Srovnat: vyhladit nebo srovnat terén</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Štětec terénu: Přidat nebo vymazat terén</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Štětec terénu: přidat a odebrat terén</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</keyMouseBottom>
-	<touchBottom>Štětec terénu: Obarvit, přidat nebo vymazat terén</touchBottom>
+    <keyMouseBottom>Štětec terénu: obarvit, přidat, vymazat</keyMouseBottom>
+	<touchBottom>Štětec terénu: obarvit, přidat, vymazat</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Zdrsnit: špičatý nebo kopcovitý terén</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</keyMouseBottom>
-	<touchBottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</touchBottom>
+    <keyMouseBottom>Zdrsnit: špičatý nebo kopcovitý terén</keyMouseBottom>
+	<touchBottom>Zdrsnit: špičatý nebo kopcovitý terén</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Nahoru/Dolů: Vytvořit kopce a údolí</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Nahoru/Dolů: kopce a údolí</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Nahoru/Dolů: Vytvořit kopce a údolí</keyMouseBottom>
-	<touchBottom>Nahoru/Dolů: Vytvořit kopce a údolí</touchBottom>
+    <keyMouseBottom>Nahoru/Dolů: kopce a údolí</keyMouseBottom>
+	<touchBottom>Nahoru/Dolů: kopce a údolí</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
-    <bottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</bottom>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
+    <bottom>Voda: přidat, odebrat nebo obarvit</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
-    <keyMouseBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</keyMouseBottom>
-	<touchBottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</touchBottom>
+    <keyMouseBottom>Voda: přidat, odebrat nebo obarvit</keyMouseBottom>
+	<touchBottom>Voda: přidat, odebrat nebo obarvit</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
     <back>Spustit hru</back>
-    <start>Hlavní menu</start>
+    <start>Domovské menu</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <a>Vybrat nástroj</a>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Otáčet kameru</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Nastavení světa</bottom>
 
     <keyMouse>
-      [esc] Spustit hru
-      [home] Hlavní menu
+      [Esc] Spustit
+      [Home] Domovské menu
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
+      &lt;rightmouse&gt; Otáčet kameru
     </keyMouse>
     <keyMouseBottom>Nastavení světa</keyMouseBottom>
 	<touchBottom>Nastavení světa</touchBottom>
@@ -978,7 +983,7 @@
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -986,33 +991,33 @@
     <bottom>Čtvercový štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Čtvercový štětec</keyMouseBottom>
 	<touchBottom>Čtvercový štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
     <rightTrigger>Další štětec</rightTrigger>
-    <bottom>Rovný čtvercový štětec</bottom>
+    <bottom>Lineární čtvercový štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
-    <keyMouseBottom>Rovný čtvercový štětec</keyMouseBottom>
-	<touchBottom>Rovný čtvercový štětec</touchBottom>
+    <keyMouseBottom>Lineární čtvercový štětec</keyMouseBottom>
+	<touchBottom>Lineární čtvercový štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1020,16 +1025,16 @@
     <bottom>Tvrdý kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Tvrdý kulatý štětec</keyMouseBottom>
 	<touchBottom>Tvrdý kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1037,16 +1042,16 @@
     <bottom>Střední kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Střední kulatý štětec</keyMouseBottom>
 	<touchBottom>Střední kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1054,16 +1059,16 @@
     <bottom>Měkký kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Měkký kulatý štětec</keyMouseBottom>
 	<touchBottom>Měkký kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1071,16 +1076,16 @@
     <bottom>Lineární tvrdý kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Lineární tvrdý kulatý štětec</keyMouseBottom>
 	<touchBottom>Lineární tvrdý kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1088,16 +1093,16 @@
     <bottom>Lineární střední kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Lineární střední kulatý štětec</keyMouseBottom>
 	<touchBottom>Lineární střední kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1105,16 +1110,16 @@
     <bottom>Lineární měkký kulatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Lineární měkký kulatý štětec</keyMouseBottom>
 	<touchBottom>Lineární měkký kulatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1122,16 +1127,16 @@
     <bottom>Strakatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Strakatý štětec</keyMouseBottom>
 	<touchBottom>Strakatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1139,16 +1144,16 @@
     <bottom>Lineární strakatý štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Lineární strakatý štětec</keyMouseBottom>
 	<touchBottom>Lineární strakatý štětec</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <b>Zrušit</b>
     <a>Vybrat štětec</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
@@ -1156,9 +1161,9 @@
     <bottom>Kouzelný štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
     <keyMouseBottom>Kouzelný štětec</keyMouseBottom>
 	<touchBottom>Kouzelný štětec</touchBottom>
@@ -1167,23 +1172,23 @@
   <overlay>
     <id>CameraSetMode</id>
     <a>Potvrdit</a>
-    <bottom>Přesuňte kameru do požadované pozice a poté stiskněte &lt;A&gt;</bottom>
+    <bottom>Nastav kameru, jak chceš, a stiskni &lt;A&gt;</bottom>
 
     <keyMouse>
-      [enter] Potvrdit
+      [Enter] Potvrdit
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
     </keyMouse>
-    <keyMouseBottom>Přesuňte kameru do požadované pozice a poté stiskněte [enter]</keyMouseBottom>
+    <keyMouseBottom>Nastav kameru, jak chceš, a stiskni [Enter]</keyMouseBottom>
 	<touch>
-      &lt;doubleDrag&gt; Přesunout terén
-      &lt;drag&gt; Pevná kamera
-      &lt;rotate&gt; Orbitální kamera
+      &lt;doubleDrag&gt; Posunout terén
+      &lt;drag&gt; Naklonit kameru
+      &lt;rotate&gt; Otáčet kameru
       &lt;pinch&gt; Přiblížit
     </touch>
 
-    <touchBottom>Přesuňte kameru do požadované pozice a poté klikněte sem</touchBottom>
+    <touchBottom>Nastav kameru, jak chceš, a ťukni sem.</touchBottom>
   </overlay>
 
   <!--Object edit permutations-->
@@ -1195,24 +1200,24 @@
     <b>Menu nástrojů</b>
     <a>Přidat</a>
 
-    <leftTrigger ghosted = "true">Vyjmout</leftTrigger>
-    <rightTrigger ghosted = "false">Vložit</rightTrigger>
+    <leftTrigger ghosted="true">Vyjmout</leftTrigger>
+    <rightTrigger ghosted="false">Vložit</rightTrigger>
 
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [alt]+&lt;leftmouse&gt; Vložit
-      [space]+&lt;leftmouse&gt; Přidat
+      [Alt]+&lt;leftmouse&gt; Vložit
+      [Space]+&lt;leftmouse&gt; Přidat
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
@@ -1224,79 +1229,38 @@
     <b>Menu nástrojů</b>
     <a>Přidat</a>
 
-    <leftTrigger ghosted = "true">Vyjmout</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit</rightTrigger>
+    <leftTrigger ghosted="true">Vyjmout</leftTrigger>
+    <rightTrigger ghosted="true">Vložit</rightTrigger>
 
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [space]+&lt;leftmouse&gt; Přidat
+      [Space]+&lt;leftmouse&gt; Přidat
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
-  </overlay>
-
-  <overlay>
-    <!-- Something Selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Nastavení</x>
-    <a>Vložit sem</a>
-    <leftTrigger>Vyjmout</leftTrigger>
-    <rightTrigger>Klonovat</rightTrigger>
-    <dpadHorizontal>Změnit barvu</dpadHorizontal>
-    <dpadVertical>Posunout nahoru/dolů</dpadVertical>
-    <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
-    <leftShoulder>Oddálit</leftShoulder>
-    <rightShoulder>Přiblížit</rightShoulder>
-    <bottom></bottom>
   </overlay>
 
   <overlay>
     <!-- Something Selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
-    <y>Naprogramovat</y>
+    <y>Programovat</y>
     <x>Nastavení</x>
-    <a>Vložit sem</a>
+    <a>Položit sem</a>
     <leftTrigger>Vyjmout</leftTrigger>
     <rightTrigger>Klonovat</rightTrigger>
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
-    <dpadVertical>Posunout nahoru/dolů</dpadVertical>
+    <dpadVertical>Nahoru/dolů</dpadVertical>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
-    <leftShoulder>Oddálit</leftShoulder>
-    <rightShoulder>Přiblížit</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Nastavení</x>
-    <b>Menu nástrojů</b>
-    <a>Zvednout</a>
-    <leftTrigger>Vyjmout</leftTrigger>
-    <rightTrigger>Klonovat</rightTrigger>
-    <dpadHorizontal>Změnit barvu</dpadHorizontal>
-    <dpadVertical>Změnit velikost</dpadVertical>
-    <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -1304,7 +1268,7 @@
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Naprogramovat</y>
+    <y>Programovat</y>
     <x>Nastavení</x>
     <b>Menu nástrojů</b>
     <a>Zvednout</a>
@@ -1313,7 +1277,7 @@
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <dpadVertical>Změnit velikost</dpadVertical>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -1323,7 +1287,7 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Naprogramovat</y>
+    <y>Programovat</y>
     <x>Nastavení</x>
     <b>Menu nástrojů</b>
     <a>Zvednout</a>
@@ -1332,7 +1296,7 @@
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <dpadVertical>Změnit typ</dpadVertical>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -1341,47 +1305,47 @@
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-      [Y] Naprogramovat
+      [Y] Programovat
       [X] Nastavení
       [leftarrow][rightarrow] Změnit barvu
       [uparrow][downarrow] Změnit velikost
 
-      &lt;leftmouse&gt; Posunout
-      [shift]+&lt;leftmouse&gt; Zvýšit/Snížit
-      [shift]+&lt;rightmouse&gt; Otočit
+      &lt;leftmouse&gt; Přetáhnout
+      [Shift]+&lt;leftmouse&gt; Zvýšit/snížit
+      [Shift]+&lt;rightmouse&gt; Otočit
 
-      [space]+&lt;leftmouse&gt; Přidat
-      [alt]+&lt;leftmouse&gt; Klonovat
-      [ctrl]+&lt;leftmouse&gt; Vyjmout
+      [Space]+&lt;leftmouse&gt; Přidat
+      [Alt]+&lt;leftmouse&gt; Klonovat
+      [Ctrl]+&lt;leftmouse&gt; Vyjmout
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-      [Y] Naprogramovat
+      [Y] Programovat
       [X] Nastavení
       [leftarrow][rightarrow] Změnit barvu
       [uparrow][downarrow] Změnit velikost
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
-      &lt;leftmouse&gt; Posunout
-      [shift]+&lt;leftmouse&gt; Zvýšit/Snížit
-      [shift]+&lt;rightmouse&gt; Otočit
+      &lt;leftmouse&gt; Přetáhnout
+      [Shift]+&lt;leftmouse&gt; Zvýšit/snížit
+      [Shift]+&lt;rightmouse&gt; Otočit
 
-      [space]+&lt;leftmouse&gt; Přidat
-      [alt]+&lt;leftmouse&gt; Klonovat
-      [ctrl]+&lt;leftmouse&gt; Vyjmout
+      [Space]+&lt;leftmouse&gt; Přidat
+      [Alt]+&lt;leftmouse&gt; Klonovat
+      [Ctrl]+&lt;leftmouse&gt; Vyjmout
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <!--End of the Object edit permutations-->
@@ -1393,7 +1357,7 @@
     <b>Menu nástrojů</b>
     <a></a>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -1403,23 +1367,23 @@
     <y></y>
     <x></x>
     <b>Menu nástrojů</b>
-    <a>Změnit nastavení</a>
+    <a>Upravit nastavení</a>
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>Naprogramovat</y>
+    <y>Programovat</y>
     <x></x>
     <b>Menu nástrojů</b>
-    <a>Změnit nastavení</a>
+    <a>Upravit nastavení</a>
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -1433,7 +1397,7 @@
   <overlay>
     <id>ScrollableTextDisplay</id>
     <a>Pokračovat</a>
-    <leftStick>Posunout text</leftStick>
+    <leftStick>Posouvat text</leftStick>
   </overlay>
 
   <overlay>
@@ -1455,7 +1419,7 @@
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Přidat výběr</a>
+    <a>Přidat vybrané</a>
     <b>Zrušit</b>
     <y>Nápověda</y>
     <leftStick>Vybrat položku</leftStick>
@@ -1495,18 +1459,18 @@
     <a>Potvrdit</a>
     <leftTrigger>Předchozí štětec</leftTrigger>
     <rightTrigger>Další štětec</rightTrigger>
-    <bottom>Vybrat štětec</bottom>
+    <bottom>Vyber štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Potvrdit a přejít na výběr materiálu</y>
+    <y>Potvrdit a vybrat materiál</y>
     <x></x>
 
     <b>Zrušit</b>
@@ -1516,36 +1480,37 @@
     <bottom>Vyber štětec</bottom>
 
     <keyMouse>
-      [Y] Potvrdit a přejít na výběr materiálu
+      [Y] Potvrdit a vybrat materiál
       [leftarrow][rightarrow] Změnit štětec
-      [enter] Vybrat štětec
+      [Enter] Vybrat štětec
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Vybrat materiál pod kurzorem</y>
-    <x>Potvrdit a přejít na výběr štětce</x>
+    <y>Vzít materiál pod kurzorem</y>
+    <x>Potvrdit a vybrat štětec</x>
     <b>Zrušit</b>
     <a>Potvrdit</a>
-    <dpadVertical>Styl: krychle</dpadVertical>
+    <dpadUp>Styl: kostky</dpadUp>
+    
     <dpadDown>Styl: hladký</dpadDown>
     <leftTrigger>Předchozí materiál</leftTrigger>
     <rightTrigger>Další materiál</rightTrigger>
-    <bottom>Vybrat materiál</bottom>
+    <bottom>Vyber materiál</bottom>
 
     <keyMouse>
-      [X] Potvrdit a přejít na výběr štětců
+      [X] Potvrdit a vybrat štětec
       [leftarrow][rightarrow] Změnit materiál
-      [uparrow] Styl: Krychle
-      [downarrow] Styl: Hladký
-      [enter] Vybrat materiál
-      &lt;leftmouse&gt; Vybrat materiál pod kurzorem
-      [Alt] + &lt;leftmouse&gt;  Vybrat materiál ze světa
+      [uparrow] Styl: kostky
+      [downarrow] Styl: hladký
+      [Enter] Vybrat materiál
+      &lt;leftmouse&gt; Vzít materiál pod kurzorem
+      [Alt] + &lt;leftmouse&gt;  Vzít materiál ze světa
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Vybrat materiál pod robotem</y>
+    <y>Vzít materiál pod postavou</y>
     <x></x>
     <b>Zrušit</b>
     <a>Potvrdit</a>
@@ -1555,30 +1520,30 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit materiál
-      [enter] Vybrat materiál
+      [Enter] Vybrat materiál
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Vybrat vodu pod kurzorem</y>
+    <y>Vzít vodu pod kurzorem</y>
     <x></x>
     <leftTrigger>Předchozí voda</leftTrigger>
     <rightTrigger>Další voda</rightTrigger>
 
     <b>Zrušit</b>
     <a>Potvrdit</a>
-    <bottom>Vybrat typ vody</bottom>
+    <bottom>Vyber typ vody</bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit typ vody
-      [enter] Vybrat typ vody
+      [Enter] Vybrat typ vody
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Vyhladit</a>
     <leftTrigger>Snížit</leftTrigger>
@@ -1586,30 +1551,30 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Snížit
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Zvýšit
+      [Ctrl]+&lt;leftmouse&gt; Snížit
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Zvýšit
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Přeskočit</b>
     <a>Vyhladit</a>
     <leftTrigger>Snížit terén</leftTrigger>
@@ -1618,30 +1583,30 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Snížit
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Zvýšit
+      [Ctrl]+&lt;leftmouse&gt; Snížit
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Zvýšit
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Přeskočit řádek
+      [Esc] Přeskočit řádek
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Vyhladit</a>
     <leftTrigger>Snížit terén</leftTrigger>
@@ -1650,31 +1615,31 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Snížit
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Zvýšit
+      [Ctrl]+&lt;leftmouse&gt; Snížit
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Zvýšit
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>AddTool</id>
     <y>Výběr materiálu</y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Změnit barvu terénu</a>
     <leftTrigger>Vymazat terén</leftTrigger>
@@ -1683,67 +1648,68 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
       [Y] Výběr materiálu
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vymazat terén
-      [alt]+&lt;leftmouse&gt; Změnit barvu terénu
-      [space]+&lt;leftmouse&gt; Přidat terén
+      [Ctrl]+&lt;leftmouse&gt; Vymazat terén
+      [Alt]+&lt;leftmouse&gt; Změnit barvu terénu
+      [Space]+&lt;leftmouse&gt; Přidat terén
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
-    <y>Vybrat materiál</y>
-    <x>Vybrat štětec</x>
+    <y>Výběr materiálu</y>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Změnit barvu terénu</a>
     <leftTrigger>Vymazat terén</leftTrigger>
-    <rightTrigger ghosted = "true">Přidat terén</rightTrigger>
+    <rightTrigger ghosted="true">Přidat terén</rightTrigger>
 
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
-    <dpadVertical>Styl: rychle</dpadVertical>
+    <dpadUp>Styl: kostky</dpadUp>
+    
     <dpadDown>Styl: hladký</dpadDown>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Vybrat materiál
-      [X] Vybrat štětec
+      [Y] Výběr materiálu
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
-      [uparrow] Styl: Krychle
-      [downarrow] Styl: Hladký
+      [uparrow] Styl: kostky
+      [downarrow] Styl: hladký
 
-      [ctrl]+&lt;leftmouse&gt; Vymazat terén
-      [alt]+&lt;leftmouse&gt; Změnit barvu terénu
+      [Ctrl]+&lt;leftmouse&gt; Vymazat terén
+      [Alt]+&lt;leftmouse&gt; Změnit barvu terénu
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
 
   </overlay>
   <overlay>
     <id>AddToolStart</id>
-    <y>Vybrat materiál</y>
-    <x>Vybrat štětec</x>
+    <y>Výběr materiálu</y>
+    <x>Výběr štětce</x>
     <b>Přeskočit</b>
     <a>Změnit materiál</a>
     <leftTrigger>Vymazat</leftTrigger>
@@ -1752,31 +1718,31 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Vybrat materiál
-      [X] Vybrat štětec
+      [Y] Výběr materiálu
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vymazat terén
-      [alt]+&lt;leftmouse&gt; Změnit barvu terénu
-      [space]+&lt;leftmouse&gt; Přidat terén
+      [Ctrl]+&lt;leftmouse&gt; Vymazat terén
+      [Alt]+&lt;leftmouse&gt; Změnit barvu terénu
+      [Space]+&lt;leftmouse&gt; Přidat terén
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Přeskočit řádek
+      [Esc] Přeskočit řádek
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolGoing</id>
-    <y>Vybrat materiál</y>
-    <x>Vybrat štětec</x>
+    <y>Výběr materiálu</y>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Změnit materiál</a>
     <leftTrigger>Vymazat</leftTrigger>
@@ -1784,126 +1750,126 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Vybrat materiál
-      [X] Vybrat štětec
+      [Y] Výběr materiálu
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vymazat terén
-      [alt]+&lt;leftmouse&gt; Změnit barvu terénu
-      [space]+&lt;leftmouse&gt; Přidat terén
+      [Ctrl]+&lt;leftmouse&gt; Vymazat terén
+      [Alt]+&lt;leftmouse&gt; Změnit barvu terénu
+      [Space]+&lt;leftmouse&gt; Přidat terén
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>NoiseTool</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Vyhladit</a>
-    <leftTrigger>Špičatý</leftTrigger>
-    <rightTrigger>Kopcovitý</rightTrigger>
+    <leftTrigger>Špičky</leftTrigger>
+    <rightTrigger>Kopce</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Kopcovitý
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Špičatý
+      [Ctrl]+&lt;leftmouse&gt; Špičky
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Kopce
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Přeskočit</b>
     <a>Vyhladit</a>
-    <leftTrigger>Špičatý</leftTrigger>
-    <rightTrigger>Kopcovitý</rightTrigger>
+    <leftTrigger>Špičky</leftTrigger>
+    <rightTrigger>Kopce</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Kopcovitý
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Špičatý
+      [Ctrl]+&lt;leftmouse&gt; Špičky
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Kopce
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Přeskočit řádek
+      [Esc] Přeskočit řádek
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolGoing</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a>Vyhladit</a>
-    <leftTrigger>Špičatý</leftTrigger>
-    <rightTrigger>Kopcovitý</rightTrigger>
+    <leftTrigger>Špičky</leftTrigger>
+    <rightTrigger>Kopce</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Kopcovitý
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Špičatý
+      [Ctrl]+&lt;leftmouse&gt; Špičky
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Kopce
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>LevelTool</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <a></a>
     <leftTrigger>Vyhladit</leftTrigger>
@@ -1911,85 +1877,85 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [alt]+&lt;leftmouse&gt; Vyhladit
-      [space]+&lt;leftmouse&gt; Srovnat
+      [Alt]+&lt;leftmouse&gt; Vyhladit
+      [Space]+&lt;leftmouse&gt; Srovnat
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>LevelToolStart</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
-    <a>Vydláždit okamžitě</a>
+    <a>Vydláždit hned</a>
     <leftTrigger>Vyhladit</leftTrigger>
-    <rightTrigger>Vydláždit pozvolna</rightTrigger>
+    <rightTrigger>Dláždit pomalu</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vyhladit
-      [alt]+&lt;leftmouse&gt; Vydláždit okamžitě
-      [space]+&lt;leftmouse&gt; Vydláždit pozvolna
+      [Ctrl]+&lt;leftmouse&gt; Vyhladit
+      [Alt]+&lt;leftmouse&gt; Vydláždit hned
+      [Space]+&lt;leftmouse&gt; Dláždit pomalu
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Přeskočit řádek
+      [Esc] Přeskočit řádek
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Hotovo</b>
-    <a>Vydláždit okamžitě</a>
+    <a>Vydláždit hned</a>
     <leftTrigger>Vyhladit</leftTrigger>
-    <rightTrigger>Vydláždit pozvolna</rightTrigger>
+    <rightTrigger>Dláždit pomalu</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vyhladit
-      [alt]+&lt;leftmouse&gt; Vydláždit okamžitě
-      [space]+&lt;leftmouse&gt; Vydláždit pozvolna
+      [Ctrl]+&lt;leftmouse&gt; Vyhladit
+      [Alt]+&lt;leftmouse&gt; Vydláždit hned
+      [Space]+&lt;leftmouse&gt; Dláždit pomalu
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
@@ -1999,13 +1965,13 @@
     <x></x>
     <b>Menu nástrojů</b>
     <a>Nastavit typ vody</a>
-    <leftTrigger>Snížit hladinu vody</leftTrigger>
-    <rightTrigger>Zvýšit hladinu vody</rightTrigger>
+    <leftTrigger>Snížit hladinu</leftTrigger>
+    <rightTrigger>Zvýšit hladinu</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2013,23 +1979,22 @@
     <keyMouse>
       [Y] Vybrat typ vody
 
-      [ctrl]+&lt;leftmouse&gt; Snížit hladinu vody
-      [alt]+&lt;leftmouse&gt; Nastavit typ vody
-      [space]+&lt;leftmouse&gt; Zvýšit hladinu vody
+      [Ctrl]+&lt;leftmouse&gt; Snížit hladinu
+      [Alt]+&lt;leftmouse&gt; Nastavit typ vody
+      [Space]+&lt;leftmouse&gt; Zvýšit hladinu
 
-      &lt;leftmouse&gt; Posunout kurzor
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>DelObjTool</id>
     <y></y>
-    <x>Vybrat štětec</x>
+    <x>Výběr štětce</x>
     <b>Menu nástrojů</b>
     <leftTrigger>Vymazat objekty</leftTrigger>
     <rightTrigger>Vymazat objekty</rightTrigger>
@@ -2038,29 +2003,29 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <leftStick>Posunout štětec</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Vybrat štětec
+      [X] Výběr štětce
       [leftarrow][rightarrow] Velikost štětce
 
-      [ctrl]+&lt;leftmouse&gt; Vymazat
-      [space]+&lt;leftmouse&gt; Vymazat
+      [Ctrl]+&lt;leftmouse&gt; Vymazat
+      [Space]+&lt;leftmouse&gt; Vymazat
 
       &lt;leftmouse&gt; Posunout kameru
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Přidat více uzlů</y>
+    <y>Přidat další uzly</y>
     <x>Vybrat celou cestu</x>
     <b>Hotovo</b>
     <a>Zvednout</a>
@@ -2069,7 +2034,7 @@
     <leftTrigger>Vymazat uzel</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2085,7 +2050,7 @@
     <leftTrigger>Vymazat hranu</leftTrigger>
     <rightTrigger>Rozdělit hranu</rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2101,7 +2066,7 @@
     <leftTrigger>Vymazat cestu</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2109,7 +2074,7 @@
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Zachytit celou cestu</x>
+    <x>Zvednout celou cestu</x>
     <b>Hotovo</b>
     <a>Položit</a>
     <dpadVertical>Změnit výšku</dpadVertical>
@@ -2117,7 +2082,7 @@
     <leftTrigger>Vymazat uzel</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2125,7 +2090,7 @@
   <overlay>
     <id>EditWayPointMoveEdge</id>
     <y>Změnit směr</y>
-    <x>Zachytit celou cestu</x>
+    <x>Zvednout celou cestu</x>
     <b>Hotovo</b>
     <a>Položit</a>
     <dpadVertical>Změnit výšku</dpadVertical>
@@ -2133,7 +2098,7 @@
     <leftTrigger>Vymazat hranu</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2149,23 +2114,23 @@
     <leftTrigger>Vymazat cestu</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Položit uzel a dokončit</y>
+    <y>Položit uzel a hotovo</y>
     <x></x>
     <b>Hotovo</b>
-    <a>Postavit uzel</a>
+    <a>Položit uzel</a>
     <dpadVertical>Změnit typ</dpadVertical>
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2181,7 +2146,7 @@
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Nová pozice</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
+    <rightStick>Otáčet kameru</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
     <rightShoulder>Přiblížit</rightShoulder>
     <bottom></bottom>
@@ -2191,19 +2156,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit barvu
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
       &lt;leftmouse&gt; Posunout uzel
-      [shift]+&lt;leftmouse&gt; Zvýšit/Snížit uzel
+      [Shift]+&lt;leftmouse&gt; Zvýšit/snížit uzel
       [X] Režim celé cesty
 
-      [space]+&lt;leftmouse&gt; Přidat více uzlů
-      [ctrl]+&lt;leftmouse&gt; Vymazat uzel
+      [Space]+&lt;leftmouse&gt; Přidat další uzly
+      [Ctrl]+&lt;leftmouse&gt; Vymazat uzel
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
@@ -2211,19 +2176,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit barvu
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
       &lt;leftmouse&gt; Posunout hranu
-      [shift]+&lt;leftmouse&gt; Zvýšit/Snížit hranu
+      [Shift]+&lt;leftmouse&gt; Zvýšit/snížit hranu
       [X] Režim celé cesty
 
-      [space]+&lt;leftmouse&gt; Rozdělit hranu
-      [ctrl]+&lt;leftmouse&gt; Vymazat hranu
+      [Space]+&lt;leftmouse&gt; Rozdělit hranu
+      [Ctrl]+&lt;leftmouse&gt; Vymazat hranu
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
   <overlay>
@@ -2231,19 +2196,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit barvu
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
       &lt;leftmouse&gt; Posunout cestu
-      [shift]+&lt;leftmouse&gt; Zvýšit/Snížit cestu
+      [Shift]+&lt;leftmouse&gt; Zvýšit/snížit cestu
       [X] Režim uzlu/hrany
 
-      [space]+&lt;leftmouse&gt; Přidat více uzlů
-      [ctrl]+&lt;leftmouse&gt; Vymazat cestu
+      [Space]+&lt;leftmouse&gt; Přidat další uzly
+      [Ctrl]+&lt;leftmouse&gt; Vymazat cestu
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Menu nástrojů
+      [Esc] Menu nástrojů
     </keyMouse>
   </overlay>
 
@@ -2252,15 +2217,15 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit barvu
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
       &lt;leftmouse&gt; Přidat uzel a pokračovat
-      [alt]+&lt;leftmouse&gt; Přidat uzel a dokončit
+      [Alt]+&lt;leftmouse&gt; Přidat uzel a hotovo
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Dokončit přidávání
+      [Esc] Dokončit přidávání
     </keyMouse>
   </overlay>
   <overlay>
@@ -2268,14 +2233,14 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit barvu
-      [tab] Změnit typ
+      [Tab] Změnit typ
 
       &lt;leftmouse&gt; Dokončit přidávání
 
-      &lt;rightmouse&gt; Změnit pohled kamery
-      [pgup][pgdn] Přiblížit/Oddálit
+      &lt;rightmouse&gt; Otáčet kameru
+      [PgUp][PgDn] Přiblížit/oddálit
 
-      [esc] Dokončit přidávání
+      [Esc] Dokončit přidávání
     </keyMouse>
   </overlay>
 
@@ -2285,10 +2250,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro úpravu.</bottom>
+    <bottom mid="false">Stiskni &lt;back&gt; pro úpravy.</bottom>
 
-    <keyMouseBottom>Stiskněte [esc] pro úpravu.</keyMouseBottom>
-	<touchBottom>Přejeďte prstem nahoru pro úpravu.</touchBottom>
+    <keyMouseBottom>Stiskni [Esc] pro úpravy.</keyMouseBottom>
+	<touchBottom>Ťukni sem pro úpravy.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2297,10 +2262,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<a>]]> pro pokračování.</bottom>
+    <bottom mid="false">Stiskni &lt;a&gt; pro pokračování.</bottom>
 
-    <keyMouseBottom>Stiskněte [enter] pro pokračování.</keyMouseBottom>
-	<touchBottom>Klikněte sem pro pokračování.</touchBottom>
+    <keyMouseBottom>Stiskni [Enter] pro pokračování.</keyMouseBottom>
+	<touchBottom>Ťukni sem pro pokračování.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2309,14 +2274,14 @@
     <x></x>
     <b></b>
     <a>Pokračovat</a>
-    <bottom>Hra pozastavena, stiskněte <![CDATA[<a>]]> pro pokračování.</bottom>
+    <bottom>Hra je pozastavená, pokračuj tlačítkem &lt;a&gt;.</bottom>
 
     <keyMouse>
-      [pause] Pokračovat
+      [Pause] Pokračovat
     </keyMouse>
 
-    <keyMouseBottom>Hra pozastavena, stiskněte [pause] pro pokračování.</keyMouseBottom>
-	<touchBottom>Hra pozastavena, klikněte sem pro pokračování.</touchBottom>
+    <keyMouseBottom>Hra je pozastavená, pokračuj klávesou [Pause].</keyMouseBottom>
+	<touchBottom>Hra je pozastavená, pokračuj ťuknutím sem.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2330,8 +2295,8 @@
 
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
-    <y>Vytisknout</y>
-    <x>Zkopírovat stránku</x>
+    <y>Vytisknout kód</y>
+    <x>Kopírovat stránku</x>
     <b>Zavřít</b>
     <a></a>
     <leftTrigger>Vyjmout stránku</leftTrigger>
@@ -2340,10 +2305,10 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Přepnout stránku
-      [delete] Vyjmout stránku
-      [insert] Vložit stránku
-      [esc] Zpět
-      [ctrl-P] Vytisknout
+      [Delete] Vyjmout stránku
+      [Insert] Vložit stránku
+      [Esc] Zpět
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
       &lt;tap&gt; Přepnout stránku
@@ -2352,19 +2317,19 @@
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
-    <y>Vytisknout</y>
-    <x>Zkopírovat stránku</x>
+    <y>Vytisknout kód</y>
+    <x>Kopírovat stránku</x>
     <b>Zavřít</b>
     <a></a>
     <leftTrigger>Vyjmout stránku</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit stránku</rightTrigger>
+    <rightTrigger ghosted="true">Vložit stránku</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] Přepnout stránku
-      [delete] Vyjmout stránku
-      [esc] Zpět
-      [ctrl-P] Vytisknout
+      [Delete] Vyjmout stránku
+      [Esc] Zpět
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
       &lt;tap&gt; Přepnout stránku
@@ -2374,8 +2339,8 @@
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
-    <y>Vytisknout</y>
-    <x>Zkopírovat řádek</x>
+    <y>Vytisknout kód</y>
+    <x>Kopírovat řádek</x>
     <b>Zavřít</b>
     <a>Přesunout řádek</a>
     <leftTrigger>Vyjmout řádek</leftTrigger>
@@ -2383,15 +2348,15 @@
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zahodit řádek
+      &lt;leftmouse&gt; Zvednout řádek
       &lt;rightmouse&gt; Vyjmout řádek
-      [enter] Zahodit řádek
-      [tab] Další stránka
-      [shift][tab] Předchozí stránka
-      [delete] Vyjmout řádek
-      [insert] Vložit řádek
-      [esc] Zpět
-      [ctrl-P] Vytisknout
+      [Enter] Zvednout řádek
+      [Tab] Další stránka
+      [Shift][Tab] Předchozí stránka
+      [Delete] Vyjmout řádek
+      [Insert] Vložit řádek
+      [Esc] Zpět
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
       &lt;tap&gt; Vybrat řádek
@@ -2401,23 +2366,23 @@
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
-    <y>Vytisknout</y>
-    <x>Zkopírovat řádek</x>
+    <y>Vytisknout kód</y>
+    <x>Kopírovat řádek</x>
     <b>Zavřít</b>
     <a>Přesunout řádek</a>
     <leftTrigger>Vyjmout řádek</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit řádek</rightTrigger>
+    <rightTrigger ghosted="true">Vložit řádek</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zahodit řádek
+      &lt;leftmouse&gt; Zvednout řádek
       &lt;rightmouse&gt; Vyjmout řádek
-      [enter] Zahodit řádek
-      [tab] Další stránka
-      [shift][tab] Předchozí stránka
-      [delete] Vyjmout řádek
-      [esc] Zpět
-      [ctrl-P] Vytisknout
+      [Enter] Zvednout řádek
+      [Tab] Další stránka
+      [Shift][Tab] Předchozí stránka
+      [Delete] Vyjmout řádek
+      [Esc] Zpět
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
       &lt;tap&gt; Vybrat řádek
@@ -2427,20 +2392,20 @@
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Nápověda</y>
+    <y>Vytisknout kód</y>
     <x></x>
     <b>Zavřít</b>
-    <leftStick>Změnit prioritu řádku</leftStick>
-    <a>Sem vložit řádek</a>
+    <leftStick>Změnit pořadí řádku</leftStick>
+    <a>Položit řádek sem</a>
     <bottom></bottom>
 
     <keyMouse>
       [uparrow] Posunout nahoru
       [downarrow] Posunout dolů
       [rightarrow] Odsadit blok
-      [leftarrow] Zrušit odsazení bloku
-      [enter] Vložit zde
-      [ctrl-P] Vytisknout
+      [leftarrow] Zrušit odsazení
+      [Enter] Položit sem
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
       &lt;tap&gt; Vybrat řádek
@@ -2451,43 +2416,26 @@
   <overlay>
     <id>Tile</id>
     <y>Nápověda</y>
-    <x>Odstranit dlaždice</x>
+    <x>Odstranit dlaždici</x>
     <b>Zavřít</b>
-    <a>Změnit dlaždice</a>
-    <leftTrigger>Odstranit dlaždice</leftTrigger>
+    <a>Změnit dlaždici</a>
+    <leftTrigger>Odstranit dlaždici</leftTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Přidat/Změnit dlaždice
-      &lt;rightmouse&gt; Odstranit dlaždice
-      [enter] Přidat/změnit dlaždice
-      [tab] Další stránka
-      [shift][tab] Předchozí stránka
-      [del] Odstranit dlaždice
-      [esc] Zpět
-      [ctrl-P] Vytisknout
+      &lt;leftmouse&gt; Přidat/změnit dlaždici
+      &lt;rightmouse&gt; Odstranit dlaždici
+      [Enter] Přidat/změnit dlaždici
+      [Tab] Další stránka
+      [Shift][Tab] Předchozí stránka
+      [Delete] Odstranit dlaždici
+      [Esc] Zpět
+      [Ctrl-P] Vytisknout kód
     </keyMouse>
 	<touch>
-      &lt;tap&gt; Přidat/Změnit dlaždici
+      &lt;tap&gt; Přidat/změnit dlaždici
       &lt;touchHold&gt; Možnosti
     </touch>
-  </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Nastavení světa</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Změnit nastavení objektu</bottom>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2503,7 +2451,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>Nastavení postav</bottom>
+    <bottom>Nastavení postavy</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
@@ -2511,17 +2459,7 @@
     <x></x>
     <b>Konec</b>
     <a>Změnit</a>
-    <dpadVertical>Přepnout vlastnictví</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Konec</b>
-    <a></a>
-    <dpadHorizontal>Levá/Pravá pro změnu</dpadHorizontal>
-    <dpadVertical>Přepnout vlastnictví</dpadVertical>
+    <dpadVertical>Jiná vlastnost</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2530,8 +2468,8 @@
     <x></x>
     <b>Konec</b>
     <a></a>
-    <dpadHorizontal>Levá/Pravá pro změnu</dpadHorizontal>
-    <dpadVertical>Přepnout vlastnictví</dpadVertical>
+    <dpadHorizontal>Změna vlevo/vpravo</dpadHorizontal>
+    <dpadVertical>Jiná vlastnost</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2539,8 +2477,8 @@
     <y></y>
     <x></x>
     <b>Konec</b>
-    <a>Vybrat další možnost</a>
-    <dpadVertical>Přepnout vlastnictví</dpadVertical>
+    <a>Další možnost</a>
+    <dpadVertical>Jiná vlastnost</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2561,13 +2499,13 @@
     <a>Spustit hru</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Stiskněte &lt;a&gt; pro spuštění hry</bottom>
+    <bottom>Hru spustíš tlačítkem &lt;a&gt;</bottom>
 
     <keyMouse>
-      [enter] Spustit hru
+      [Enter] Spustit hru
     </keyMouse>
-    <keyMouseBottom>Stiskněte [enter] pro spuštění hry</keyMouseBottom>
-	<touchBottom>Klikněte sem pro spuštění hry</touchBottom>
+    <keyMouseBottom>Hru spustíš klávesou [Enter]</keyMouseBottom>
+	<touchBottom>Ťukni sem a spusť hru</touchBottom>
   </overlay>
 
   <overlay>
@@ -2581,7 +2519,7 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Změnit nastavení
-      [esc] Zpět
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
@@ -2591,7 +2529,7 @@
     <keyMouse>
       [leftarrow][rightarrow] Změnit kameru
       [X] Nastavit kameru
-      [esc] Zpět
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
@@ -2606,8 +2544,8 @@
     <id>ModularNextLevel</id>
     <a>Změnit</a>
     <keyMouse>
-      [enter] Změnit
-      [esc] Zpět
+      [Enter] Změnit
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
@@ -2615,15 +2553,15 @@
     <dpadHorizontal>Změnit hodnotu</dpadHorizontal>
     <keyMouse>
       [leftarrow][rightarrow] Změnit hodnotu
-      [esc] Zpět
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
     <a>Změnit</a>
     <keyMouse>
-      [enter] Změnit výběr
-      [esc] Zpět
+      [Enter] Změnit výběr
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
@@ -2632,17 +2570,17 @@
     <b>Hotovo</b>
     <keyMouse>
       [uparrow][downarrow] Vybrat štítek
-      [enter] Změnit štítek
-      [esc] Zpět
+      [Enter] Zaškrtnout štítek
+      [Esc] Zpět
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Zobrazit historii změn</a>
-    <x>Vymazat historii změn</x>
+    <a>Historie změn</a>
+    <x>Smazat historii změn</x>
     <keyMouse>
-      [A] Zobrazit historii změn
-      [X] Vymazat historii změn
+      [A] Historie změn
+      [X] Smazat historii změn
       [Esc] Zpět
     </keyMouse>
   </overlay>

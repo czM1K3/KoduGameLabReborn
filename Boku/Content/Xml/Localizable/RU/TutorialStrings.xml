@@ -1,169 +1,164 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Нажмите &lt;start&gt; для перехода в Основное меню.</gamepadText>
-      <mouseText>Выберите [esc] для перехода в Главное меню .</mouseText>
+      <gamepadText>Нажмите &lt;start&gt;, чтобы открыть Главное меню.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы открыть Главное меню.</mouseText>
+      <touchText>Коснитесь низа экрана, чтобы открыть Главное меню.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Нажмите &lt;back&gt; для перехода в режим редактирования</gamepadText>
-      <mouseText>Нажмите  [esc] для перехода в режим редактирования.</mouseText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы перейти в режим редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы перейти в режим редактирования.</mouseText>
+      <touchText>Коснитесь низа экрана, чтобы перейти в режим редактирования.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Нажмите &lt;back&gt;, чтобы перейти в режим редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы перейти в режим редактирования.</mouseText>
+      <touchText>Коснитесь низа экрана, чтобы перейти в режим редактирования.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Нажмите &lt;back&gt; для перехода в режим редактирования</gamepadText>
-      <mouseText>Нажмите  [esc] для перехода в режим редактирования.</mouseText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы перейти в режим редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы перейти в режим редактирования.</mouseText>
+      <touchText>Коснитесь низа экрана, чтобы перейти в режим редактирования.</touchText>
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
       <gamepadText>Выберите ВОЗОБНОВИТЬ и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на ВОЗОБНОВИТЬ.</mouseText>
+      <mouseText>Щелкните ВОЗОБНОВИТЬ.</mouseText>
+      <touchText>Коснитесь ВОЗОБНОВИТЬ.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
       <gamepadText>Выберите ЗАГРУЗИТЬ МИР и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на ЗАГРУЗИТЬ МИР.</mouseText>
+      <mouseText>Щелкните ЗАГРУЗИТЬ МИР.</mouseText>
+      <touchText>Коснитесь ЗАГРУЗИТЬ МИР.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Выберите ПАРАМЕТРЫ  и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на ПАРАМЕТРЫ.</mouseText>
+      <gamepadText>Выберите ПАРАМЕТРЫ и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Щелкните ПАРАМЕТРЫ.</mouseText>
+      <touchText>Коснитесь ПАРАМЕТРЫ.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Выберите СПРАВКА и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на СПРАВКА.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Выберите ПОДЕЛИТЬСЯ и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на ПОДЕЛИТЬСЯ.</mouseText>
+      <gamepadText>Выберите ПОМОЩЬ и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Щелкните ПОМОЩЬ.</mouseText>
+      <touchText>Коснитесь ПОМОЩЬ.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Нажмите &lt;start&gt; для перехода в сессию совместного использования.</gamepadText>
-      <mouseText>Нажмите &lt;enter&gt; или щелкните на открытой двери для входа в сессию совместного использования.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите &lt;esc&gt; для возврата в Основное меню</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Нажмите &lt;back&gt; для выхода из сессии совместного использования.</gamepadText>
-      <mouseText>Нажмите &lt;esc&gt; для выхода из сессии совместного использования.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите [esc] или щелкните вне меню для возврата в Основное меню.</mouseText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы вернуться в Основное меню.</gamepadText>
+      <mouseText>Нажмите [esc] или щелкните вне меню, чтобы вернуться в Основное меню.</mouseText>
+      <touchText>Нажмите [esc] или коснитесь вне меню, чтобы вернуться в Основное меню.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите [esc] для возврата в Основное меню.</mouseText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы вернуться в Основное меню.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в Основное меню.</mouseText>
+      <tapText>Коснитесь левого нижнего угла, чтобы вернуться в Основное меню.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы вернуться в Основное меню.</gamepadText>
       <mouseText>
-        Click on green arrows to scroll, click on game tile to choose game.
-        Use [leftarrow][rightarrow] to scroll, press [enter] to choose game.
+        Щелкайте зеленые стрелки, чтобы листать, и щелкните карточку игры, чтобы выбрать ее.
+        [leftarrow][rightarrow] — листать, [enter] — выбрать игру.
       </mouseText>
+      <touchText>Касайтесь зеленых стрелок или листайте пальцем, коснитесь карточки игры, чтобы выбрать ее.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите [esc] для возврата в Основное меню.</mouseText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы вернуться в Основное меню.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в Основное меню.</mouseText>
+      <touchText>Нажмите [esc], чтобы вернуться в Основное меню.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Главное меню.</gamepadText>
-      <mouseText>Нажмите [esc] для возврата в Главное меню.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите [esc] для возврата в Основное меню.</mouseText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы вернуться в Главное меню.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в Главное меню.</mouseText>
+      <touchText>Нажмите [esc], чтобы вернуться в Главное меню.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Используйте эти триггеры для выбора Играть&lt;play&gt;</gamepadText>
+      <gamepadText>Триггерами выберите «Играть» &lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Используйте эти триггеры для выбора Редактировать объекты&lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Объекты» &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Нажмите &lt;a&gt; для программирования объектов.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы программировать объекты.</gamepadText>
       <mouseText></mouseText>
+      <touchText>Коснитесь &lt;Kodu&gt;, чтобы программировать объекты.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Используйте эти триггеры для выбора Редактировать объект&lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Объекты» &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Используйте эти триггеры выбора инструмента Сглаживание земли &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Сглаживание» &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Используйте эти триггеры для выбора Создание земли &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>Триггерами выберите «Кисть для земли» &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Используйте эти триггеры выбора инструмента Холмы и пики &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Неровности» &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Используйте эти триггеры выбора Холмы и неровности &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Вверх/Вниз» &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Используйте эти триггеры для выбора инструмента Вода &lt;water&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Вода» &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Используйте эти триггеры для выбора Удалить объект &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>Триггерами выберите инструмент «Удаление объектов» &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Используйте эти триггеры для выбора Параметры мира &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>Триггерами выберите «Параметры мира» &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Нажмите &lt;back&gt; для перехода в меню Инструменты.</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы открыть меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -175,88 +170,88 @@
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Нажмите &lt;a&gt; для запуска игры.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы запустить игру.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Нажмите &lt;a&gt; чтобы добавить, программировать или править объект.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы добавить, запрограммировать или изменить объект.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Нажмите &lt;a&gt; для изменения территории.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы изменить землю.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Нажмите &lt;a&gt; чтобы добавить или раскрасить территорию.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы добавить или покрасить землю.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Нажмите &lt;a&gt; для изменения территории.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы изменить землю.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Нажмите &lt;a&gt; чтобы добавить, программировать или править объект.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы добавить, запрограммировать или изменить объект.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Нажмите &lt;a&gt; чтобы поднять или опустить территорию.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы поднять или опустить землю.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Нажмите &lt;a&gt; чтобы добавить или изменить воду.</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы добавить или изменить воду.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Нажмите &lt;a&gt; для использования Удалить объект &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы удалять объекты инструментом &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Нажмите &lt;a&gt; чтобы изменить Параметры мира &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>Нажмите &lt;a&gt;, чтобы изменить Параметры мира &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Нажмите &lt;back&gt; для возврата в меню Инструменты</gamepadText>
+      <gamepadText>Нажмите &lt;back&gt;, чтобы вернуться в меню инструментов.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -264,177 +259,308 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Играть &lt;play&gt; для запуска игры.</mouseText>
+      <mouseText>Щелкните «Играть» &lt;play&gt;, чтобы запустить игру.</mouseText>
+      <touchText>Коснитесь «Играть» &lt;play&gt;, чтобы запустить игру.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Играть &lt;play&gt; для запуска игры.</mouseText>
+      <mouseText>Щелкните «Играть» &lt;play&gt;, чтобы запустить игру.</mouseText>
+      <touchText>Коснитесь «Играть» &lt;play&gt;, чтобы запустить игру.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Главном меню &lt;homemenu&gt;</mouseText>
+      <mouseText>Щелкните «Главное меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Коснитесь «Главное меню» &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Главном меню &lt;homemenu&gt;</mouseText>
+      <mouseText>Щелкните «Главное меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Коснитесь «Главное меню» &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Переместить камеру &lt;cameramove&gt;</mouseText>
+      <mouseText>Щелкните «Двигать камеру» &lt;cameramove&gt;</mouseText>
+      <touchText>Коснитесь «Двигать камеру» &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на инструменте Объект &lt;ObjectEdit&gt; в меню ниже, чтобы добавить или программировать объект.</mouseText>
+      <mouseText>Щелкните инструмент «Объекты» &lt;ObjectEdit&gt; в меню внизу, чтобы добавить или программировать объекты.</mouseText>
+      <touchText>Коснитесь инструмента «Объекты» &lt;ObjectEdit&gt; в меню внизу, чтобы добавить или программировать объекты.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните вне меню или нажмите [Esc], чтобы вернуться к инструменту «Объекты» &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Коснитесь вне меню, чтобы вернуться к инструменту «Объекты» &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на инструменте Пути  &lt;paths&gt; чтобы добавить или редактировать путь. </mouseText>
+      <mouseText>Щелкните инструмент «Пути» &lt;paths&gt; в меню внизу, чтобы добавить или изменить пути. </mouseText>
+      <touchText>Коснитесь инструмента «Пути» &lt;paths&gt; в меню внизу, чтобы добавить или изменить пути.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на инструменте Территория &lt;terrainpaint&gt; для добавления и раскраски земли.</mouseText>
+      <mouseText>Щелкните «Кисть для земли» &lt;terrainpaint&gt; в меню внизу, чтобы добавить или покрасить землю.</mouseText>
+      <touchText>Коснитесь «Кисти для земли» &lt;terrainpaint&gt; в меню внизу, чтобы добавить или покрасить землю.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на инструменте Холмы и долины &lt;terrainUpDown&gt; для изменения вашей земли.</mouseText>
+      <mouseText>Щелкните инструмент «Вверх/Вниз» &lt;terrainUpDown&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Вверх/Вниз» &lt;terrainUpDown&gt; в меню внизу, чтобы изменить землю.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Сглаживание земли&lt;terrainsmoothlevel&gt; чтобы изменить землю.</mouseText>
+      <mouseText>Щелкните инструмент «Сглаживание» &lt;terrainsmoothlevel&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Сглаживание» &lt;terrainsmoothlevel&gt; в меню внизу, чтобы изменить землю.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Пики и холмы &lt;terrainspikeyhilly&gt; чтобы изменить вашу землю.</mouseText>
+      <mouseText>Щелкните инструмент «Неровности» &lt;terrainspikeyhilly&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Неровности» &lt;terrainspikeyhilly&gt; в меню внизу, чтобы изменить землю.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Вода &lt;water&gt; чтобы добавить или изменить воду.</mouseText>
+      <mouseText>Щелкните инструмент «Вода» &lt;water&gt; в меню внизу, чтобы добавить или изменить воду.</mouseText>
+      <touchText>Коснитесь инструмента «Вода» &lt;water&gt; в меню внизу, чтобы добавить или изменить воду.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Удалить объект &lt;deleteobjects&gt; чтобы быстро удалить объекты из вашего мира.</mouseText>
+      <mouseText>Щелкните инструмент «Удаление объектов» &lt;deleteobjects&gt; в меню внизу, чтобы быстро убирать объекты из мира.</mouseText>
+      <touchText>Коснитесь инструмента «Удаление объектов» &lt;deleteobjects&gt; в меню внизу, чтобы быстро убирать объекты из мира.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Щелкните на Параметры мира&lt;worldsettings&gt;.</mouseText>
+      <mouseText>Щелкните «Параметры мира» &lt;worldsettings&gt; в меню внизу.</mouseText>
+      <touchText>Коснитесь «Параметры мира» &lt;worldsettings&gt; в меню внизу.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Играть» &lt;play&gt;, чтобы запустить игру.</mouseText>
+      <touchText>Коснитесь «Играть» &lt;play&gt;, чтобы запустить игру.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Играть» &lt;play&gt;, чтобы запустить игру.</mouseText>
+      <touchText>Коснитесь «Играть» &lt;play&gt;, чтобы запустить игру.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Главное меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Коснитесь «Главное меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Главное меню» &lt;homemenu&gt;</mouseText>
+      <touchText>Коснитесь «Главное меню» &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Двигать камеру» &lt;cameramove&gt;</mouseText>
+      <touchText>Коснитесь «Двигать камеру» &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Объекты» &lt;ObjectEdit&gt; в меню внизу, чтобы добавить или программировать объекты.</mouseText>
+      <touchText>Коснитесь инструмента «Объекты» &lt;ObjectEdit&gt; в меню внизу, чтобы добавить или программировать объекты.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните вне меню или нажмите [Esc], чтобы вернуться к инструменту «Объекты» &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Коснитесь вне меню, чтобы вернуться к инструменту «Объекты» &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Пути» &lt;paths&gt; в меню внизу, чтобы добавить или изменить пути.</mouseText>
+      <touchText>Коснитесь инструмента «Пути» &lt;paths&gt; в меню внизу, чтобы добавить или изменить пути.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Кисть для земли» &lt;terrainpaint&gt; в меню внизу, чтобы добавить или покрасить землю.</mouseText>
+      <touchText>Коснитесь «Кисти для земли» &lt;terrainpaint&gt; в меню внизу, чтобы добавить или покрасить землю.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Вверх/Вниз» &lt;terrainUpDown&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Вверх/Вниз» &lt;terrainUpDown&gt; в меню внизу, чтобы изменить землю.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Сглаживание» &lt;terrainsmoothlevel&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Сглаживание» &lt;terrainsmoothlevel&gt; в меню внизу, чтобы изменить землю.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Неровности» &lt;terrainspikeyhilly&gt; в меню внизу, чтобы изменить землю.</mouseText>
+      <touchText>Коснитесь инструмента «Неровности» &lt;terrainspikeyhilly&gt; в меню внизу, чтобы изменить землю.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Вода» &lt;water&gt; в меню внизу, чтобы добавить или изменить воду.</mouseText>
+      <touchText>Коснитесь инструмента «Вода» &lt;water&gt; в меню внизу, чтобы добавить или изменить воду.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните инструмент «Удаление объектов» &lt;deleteobjects&gt; в меню внизу, чтобы быстро убирать объекты из мира.</mouseText>
+      <touchText>Коснитесь инструмента «Удаление объектов» &lt;deleteobjects&gt; в меню внизу, чтобы быстро убирать объекты из мира.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Щелкните «Параметры мира» &lt;worldsettings&gt; в меню внизу.</mouseText>
+      <touchText>Коснитесь «Параметры мира» &lt;worldsettings&gt; в меню внизу.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Нажмите &lt;y&gt; для выбора нового материала.</gamepadText>
-      <mouseText>Щелкните на значке выбора материала &lt;materialtype&gt;, поверх значка инструмента, чтобы выбрать новый материал. </mouseText>
+      <gamepadText>Нажмите &lt;y&gt;, чтобы выбрать новый материал.</gamepadText>
+      <mouseText>Щелкните значок выбора материала &lt;materialtype&gt; над значком инструмента, чтобы выбрать новый материал. </mouseText>
+      <touchText>Коснитесь значка выбора материала &lt;materialtype&gt; над значком инструмента, чтобы выбрать новый материал.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Нажмите &lt;x&gt; для выбора новой кисти.</gamepadText>
-      <mouseText>Щелкните на значке выбора кисти&lt;brushtype&gt;, поверх значка инструмента.</mouseText>
+      <gamepadText>Нажмите &lt;x&gt;, чтобы выбрать новую кисть.</gamepadText>
+      <mouseText>Щелкните значок выбора кисти &lt;brushtype&gt; над значком инструмента, чтобы выбрать новую кисть.</mouseText>
+      <touchText>Коснитесь значка выбора кисти &lt;brushtype&gt; над значком инструмента, чтобы выбрать новую кисть.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Нажмите &lt;y&gt; чтобы выбрать новый цвет воды.</gamepadText>
-      <mouseText>Щелкните на значке выбора типа воды &lt;watertype&gt;, поверх значка Вода, чтобы выбрать цвет воды. </mouseText>
+      <gamepadText>Нажмите &lt;y&gt;, чтобы выбрать новый цвет воды.</gamepadText>
+      <mouseText>Щелкните значок выбора воды &lt;watertype&gt; над значком инструмента, чтобы выбрать новый цвет воды. </mouseText>
+      <touchText>Коснитесь значка выбора воды &lt;watertype&gt; над значком инструмента, чтобы выбрать новый цвет воды.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Используйте триггеры для выбора материала и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] для выбора материала, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите материал и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите материал клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти материал, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Используйте триггеры для выбора воды и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] для выбора воды, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите воду и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите воду клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти воду, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Используйте триггеры для выбора кисти и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] для выбора материала, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите кисть и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите кисть клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти кисть, и коснитесь, чтобы выбрать.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Триггерами выберите материал и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите материал клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти материал, и коснитесь, чтобы выбрать.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Триггерами выберите воду и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите воду клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти воду, и коснитесь, чтобы выбрать.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Триггерами выберите кисть и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите кисть клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти кисть, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Используйте триггеры для выбора материала и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] для выбора материала, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите материал и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите материал клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти материал, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Используйте триггеры для выбора воды и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] to choose water, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите воду и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите воду клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти воду, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Используйте триггеры для выбора кисти и нажмите &lt;a&gt; для подтверждения.</gamepadText>
-      <mouseText>Используйте [leftarrow][rightarrow] для выбора кисти, нажмите [enter] или щелкните для подтверждения.</mouseText>
+      <gamepadText>Триггерами выберите кисть и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Выберите кисть клавишами [leftarrow][rightarrow], затем нажмите [enter] или щелкните.</mouseText>
+      <touchText>Листайте пальцем, чтобы найти кисть, и коснитесь, чтобы выбрать.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Нажмите &lt;b&gt; чтобы выйти.</gamepadText>
+      <gamepadText>Нажмите &lt;b&gt;, чтобы выйти.</gamepadText>
       <mouseText>Нажмите [esc] или щелкните вне меню.</mouseText>
+      <touchText>Нажмите [esc] или коснитесь вне меню.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
       <gamepadText>Выберите Основное меню.</gamepadText>
-      <mouseText>Щелкните на Основном меню.</mouseText>
+      <mouseText>Щелкните «Основное меню».</mouseText>
+      <touchText>Коснитесь «Основное меню».</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Выберите Перезапустить мир.</gamepadText>
-      <mouseText>Щелкните на Перезапустить мир.</mouseText>
+      <gamepadText>Выберите «Перезапустить мир».</gamepadText>
+      <mouseText>Щелкните «Перезапустить мир».</mouseText>
+      <touchText>Коснитесь «Перезапустить мир».</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Выберите Редактировать мир.</gamepadText>
-      <mouseText>Щелкните на Редактировать мир.</mouseText>
+      <gamepadText>Выберите «Редактировать мир».</gamepadText>
+      <mouseText>Щелкните «Редактировать мир».</mouseText>
+      <touchText>Коснитесь «Редактировать мир».</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Выберите Редактировать мир.</gamepadText>
-      <mouseText>Щелкните на Редактировать мир.</mouseText>
+      <gamepadText>Выберите «Редактировать мир».</gamepadText>
+      <mouseText>Щелкните «Редактировать мир».</mouseText>
+      <touchText>Коснитесь «Редактировать мир».</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Выберите «Редактировать мир».</gamepadText>
+      <mouseText>Щелкните «Редактировать мир».</mouseText>
+      <touchText>Коснитесь «Редактировать мир».</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Выберите Загрузить мир.</gamepadText>
-      <mouseText>Щелкните на Загрузить мир.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Выберите Поделиться с друзьями.</gamepadText>
-      <mouseText>Щелкните на Поделиться с друзьями.</mouseText>
+      <gamepadText>Выберите «Загрузить мир».</gamepadText>
+      <mouseText>Щелкните «Загрузить мир».</mouseText>
+      <touchText>Коснитесь «Загрузить мир».</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Поместите курсор туда, где вы хотите добавить новый объект, и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните левой кнопкой мыши &lt;leftmouse&gt; в любом месте на территории, чтобы добавить объект.</mouseText>
+      <gamepadText>Поставьте курсор туда, куда нужно добавить объект, и нажмите &lt;a&gt;.</gamepadText>
+      <mouseText>Щелкните левой кнопкой &lt;leftmouse&gt; по земле, чтобы добавить объект.</mouseText>
+      <touchText>Дважды коснитесь земли, чтобы добавить объект.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Нажмите [esc] для возврата в меню Инструменты.</mouseText>
+      <mouseText>Нажмите [esc], чтобы вернуться в меню инструментов.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Нажмите [esc] или коснитесь вне меню, чтобы вернуться в меню инструментов.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
-      <gamepadText>Нажмите &lt;B&gt; чтобы вернуться.</gamepadText>
-      <mouseText>Нажмите [esc] чтобы вернуться.</mouseText>
+      <gamepadText>Нажмите &lt;B&gt;, чтобы вернуться.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться.</mouseText>
+      <touchText>Коснитесь фона или нажмите [esc], чтобы вернуться.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
@@ -442,22 +568,40 @@
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Поместите курсов на любое пустое место.</gamepadText>
+      <gamepadText>Переместите курсор на пустое место.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Нажмите &lt;Y&gt; чтобы начать программировать.</gamepadText>
-      <mouseText>Щелкните правой кнопкой мыши и выберите Программа.</mouseText>
+      <gamepadText>Нажмите &lt;Y&gt;, чтобы начать программировать.</gamepadText>
+      <mouseText>Щелкните персонажа правой кнопкой и выберите «Программа».</mouseText>
+      <touchText>Дважды коснитесь объекта и выберите «Программа».</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Нажмите &lt;Y&gt;, чтобы начать программировать.</gamepadText>
+      <mouseText>Щелкните персонажа правой кнопкой и выберите «Программа».</mouseText>
+      <touchText>Дважды коснитесь объекта и выберите «Программа».</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Коснитесь «Программа».</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Нажмите &lt;B&gt; чтобы вернуться в меню Редактирование.</gamepadText>
-      <mouseText>Нажмите [esc] чтобы вернуться в меню редактирования.</mouseText>
+      <gamepadText>Нажмите &lt;B&gt;, чтобы закрыть и вернуться в меню редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в меню редактирования.</mouseText>
+      <touchText>Нажмите [esc], чтобы вернуться в меню редактирования.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Нажмите &lt;B&gt;, чтобы закрыть и вернуться в меню редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в меню редактирования.</mouseText>
+      <touchText>Коснитесь фона или нажмите [esc], чтобы вернуться в меню редактирования.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Нажмите &lt;B&gt; чтобы вернуться в меню Редактирование.</gamepadText>
-      <mouseText>Нажмите [esc] чтобы вернуться в меню Редактирование.</mouseText>
+      <gamepadText>Нажмите &lt;B&gt;, чтобы закрыть и вернуться в меню редактирования.</gamepadText>
+      <mouseText>Нажмите [esc], чтобы вернуться в меню редактирования.</mouseText>
+      <touchText>Нажмите [esc], чтобы вернуться в меню редактирования.</touchText>
     </Crumb>
 
 
@@ -474,3 +618,4 @@
 
   </Crumbs>
 </CrumbList>
+

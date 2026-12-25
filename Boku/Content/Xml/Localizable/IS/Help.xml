@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Þegar ég er á vissri gerð lands, á ég lækna mig um 10 heilsustig.</description>
+      <description>Þegar ég er á vissri gerð lands, á ég að lækna mig um 10 heilsustig.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Þegar ég sé ský, á ég fara hratt í kringum það.</description>
+      <description>Þegar ég sé ský, á ég að fara hratt í kringum það.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Alltaf vera lokað.  Virkar aðeins fyrir suma  hluti.</description>
+      <description>Alltaf vera lokað.  Virkar aðeins fyrir suma hluti.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Þegar ég gríp stjörnu, á að fara á blað 2.</description>
+      <description>Þegar ég gríp stjörnu, á ég að fara á blað 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Þegar skeyti mitt hittir sprengju, á hún að eyðast.</description>
+      <description>Þegar skeyti mitt hæfir gervitungl, á það að eyðast.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Þegar flugskeyti mitt hæfir gulan kodu, á hann að missa 5 heilsustig.</description>
+      <description>Þegar flugskeyti mitt hæfir gulan Kodu, á hann að missa 5 heilsustig.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -850,7 +850,7 @@
       <reflexes>
         <reflex>
           <upids>
-            <upid>sensor.always</upid><
+            <upid>sensor.always</upid>
             <upid>actuator.movement</upid>
             <upid>selector.wander</upid>
           </upids>
@@ -1619,7 +1619,7 @@
 
             <ExampleProgram>
               <description>
-                Búa til þotu sem notar blöð til að sýna tvenns konar hegðun.  Ýta á A hnappinn til að glóa ýmis rautt eða blátt.
+                Búa til þotu sem notar blöð til að sýna tvenns konar hegðun.  Ýta á A hnappinn til að glóa ýmist rautt eða blátt.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1684,7 +1684,7 @@
 
             <ExampleProgram>
               <description>
-                Búa til skipa sem hægt er að stýra.  Vinstri pinninn stjórnar hreyfingum.
+                Búa til skip sem hægt er að stýra.  Vinstri pinninn stjórnar hreyfingum.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1761,7 +1761,7 @@
 
             <ExampleProgram>
               <description>
-                Búa til hjól sem notandi stjórnar.  Vinstri pinninn stjórnar hreyfingum.  A hnappurinn lætur hjólið stökkva..
+                Búa til hjól sem notandi stjórnar.  Vinstri pinninn stjórnar hreyfingum.  A hnappurinn lætur hjólið stökkva.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1915,7 +1915,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Búa til ljós sem leitar að og eltir diska.
+                Búa til viftu sem leitar að og eltir diska.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -1991,7 +1991,7 @@
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>CreateInk</description>
+                  <description>Búa til blek</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2265,7 +2265,7 @@
 
             <ExampleProgram>
               <description>
-                Búa til loftskip sem er stjórnað af notanda.  Vinstri pinninn stjórnar hreyfingu.
+                Búa til vindbelg sem notandi stjórnar.  Vinstri pinninn stjórnar hreyfingu.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2438,7 +2438,7 @@
       <value>
         <ActorHelp>
           <description>
-            Fiski gengur best í vatni.  Á landi er hann bara strand.
+            Fiskinum líður best í vatni.  Á landi er hann bara strandaglópur.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            Epli eru góð á bragðið og það er gaman að varap þeim upp í loftið.
+            Epli eru góð á bragðið og það er gaman að varpa þeim upp í loftið.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ísjakar fljóta á vatni.
+            Ísjakar fljóta á hvaða vatni sem er.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            Hraunsteina er hægt að forrita til að bregðast aðeins við aðgerðum jeppans.
+            Hraunsteina er hægt að forrita til að bregðast við aðgerðum sem aðeins jeppinn getur gert.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Setlagssteina er hægt að forrita til að bregðast aðeins við aðgerðum jeppans.
+            Setlagssteina er hægt að forrita til að bregðast við aðgerðum sem aðeins jeppinn getur gert.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            Smiðjan er ágæt sem kennileiti í leikjum.
+            ACME smiðjan er ágæt sem kennileiti í leikjum.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Slóðir eru brautir sem bóti getur fylgt.  Venjuleg slóð er ósýnileg en slóð getur líka verið sýnileg sem vegur eða veggur eða gróður.  Bóti getur verið forritaður til að fylgja slóð í tilteknum lit. Lit slóðar er breytt á sama hátt og lita annarra hluta.  Ef merkt er við Kemba notkun slóða í Valkostum heims verða ósýnilegar slóðir sýnilegar þegar heimurinn er í notkun.
+            Slóðir eru brautir sem bóti getur fylgt.  Venjuleg slóð er ósýnileg en slóð getur líka verið sýnileg sem vegur eða veggur eða gróður.  Bóti getur verið forritaður til að fylgja slóð í tilteknum lit. Lit slóðar er breytt á sama hátt og lita annarra hluta.  Ef merkt er við Villuleit: notkun slóða í stillingum heimsins verða ósýnilegar slóðir sýnilegar þegar heimurinn er í notkun.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Slóðir eru brautir sem bóti getur fylgt.  Venjuleg slóð er ósýnileg en slóð getur líka verið sýnileg sem vegur eða veggur eða gróður.  Bóti getur verið forritaður til að fylgja slóð í tilteknum lit. Lit slóðar er breytt á sama hátt og lita annarra hluta.  Ef merkt er við Kemba notkun slóða í Valkostum heims verða ósýnilegar slóðir sýnilegar þegar heimurinn er í notkun.
+            Slóðir bjóða upp á margt.  Þú getur notað þær til að búa til leið sem bóti fylgir.  Venjulega eru slóðir ósýnilegar þegar leikurinn er í gangi.  Þegar bóti er forritaður til að fylgja slóð getur þú líka sagt honum hvaða lit af slóð hann á að fylgja.  Lit slóðar er breytt á sama hátt og lit bóta.  Í stillingum heimsins getur þú merkt við Villuleit: notkun slóða til að sjá ósýnilegu slóðirnar þegar heimurinn er í gangi.
           </description>
           <upid>filter.pathplain</upid>
           <programs>

@@ -3,7 +3,7 @@
   <overlay>
     <id>MiniHub</id>
     <a>בחר</a>
-    <back>חזור</back>
+    <back>המשך</back>
     <bottom>לחץ &lt;start&gt; כדי לחזור לכאן בכל עת.</bottom>
     <keyMouse>[Enter] בחר</keyMouse>
     <keyMouseBottom>לחץ [home] כדי לחזור לכאן בכל עת.</keyMouseBottom>
@@ -53,14 +53,14 @@
   <overlay>
     <id>MouseEditBase</id>
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>עריכה בעכבר</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
     <keyMouse></keyMouse>
-    <keyMouseBottom>תפריט בית</keyMouseBottom>
+    <keyMouseBottom>תפריט הבית</keyMouseBottom>
     <touch></touch>
-    <touchBottom>תפריט בית</touchBottom>
+    <touchBottom>תפריט הבית</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
@@ -74,12 +74,13 @@
     <keyMouse>&lt;leftmouse&gt; גרור שטח
       &lt;rightmouse&gt; סובב מצלמה
       &lt;middlemouse&gt; גלגלת לזום
-      [Tab] מצא את הדמות הבאה</keyMouse>
+      [Tab] מצא את הדמות הבאה
+      [F4] מרכז מצלמה</keyMouse>
     <keyMouseBottom>הזז מצלמה</keyMouseBottom>
-    <touch>&lt;drag&gt; גרור שטח
-      &lt;doubleDrag&gt;  עלרד מצלמה
+    <touch>&lt;doubleDrag&gt; גרור שטח
+      &lt;drag&gt; הטה מצלמה
       &lt;rotate&gt; סובב מצלמה
-        &lt;pinch&gt; זום</touch>
+      &lt;pinch&gt; זום</touch>
     <touchBottom>הזז מצלמה</touchBottom>
   </overlay>
   <overlay>
@@ -118,13 +119,14 @@
       &lt;rightmouse&gt; אפשרויות
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Tab] מצא את הדמות הבאה 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Tab] מצא את הדמות הבאה
+      [F3] החלף מצב הצמדה לרשת
+      [F4] מרכז מצלמה
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי העצם: הוסף או ערוך דמויות ועצמים</keyMouseBottom>
-    <touch>&lt;doubleTap&gt; הוסף עצם      
+    <touch>&lt;doubleTap&gt; הוסף עצם
       &lt;tap&gt; בחר עצם
       &lt;drag&gt; גרור עצם
       &lt;touchHold&gt; אפשרויות</touch>
@@ -132,15 +134,17 @@
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
-    <keyMouse>&lt;leftmouse&gt; גרור עצם 
-      &lt;rightmouse&gt; אפשרויות 
+    <keyMouse>&lt;leftmouse&gt; גרור עצם
+      &lt;rightmouse&gt; אפשרויות
       [leftarrow][rightarrow] שנה צבע
+      [uparrow][downarrow] ישר לפי כיווני הרוחות
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Tab] מצא את הדמות הבאה 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Tab] מצא את הדמות הבאה
+      [F3] החלף מצב הצמדה לרשת
+      [F4] מרכז מצלמה
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי העצם: הוסף או ערוך דמויות ועצמים</keyMouseBottom>
     <touch>&lt;doubleTap&gt; הוסף עצם
@@ -153,18 +157,18 @@
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
-    <keyMouse>&lt;leftmouse&gt; גרור עצם 
+    <keyMouse>&lt;leftmouse&gt; גרור עצם
       &lt;rightmouse&gt; אפשרויות
       [leftarrow][rightarrow] שנה צבע
       [uparrow][downarrow] שנה סוג עץ
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת
+      [F3] החלף מצב הצמדה לרשת
       [Space] הזז מצלמה
       [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי העצם: הוסף או ערוך דמויות ועצמים</keyMouseBottom>
-    <touch>&lt;doubleTap&gt; הוסף עצם      
+    <touch>&lt;doubleTap&gt; הוסף עצם
       &lt;tap&gt; בחר עצם
       &lt;drag&gt; גרור עצם
       &lt;touchHold&gt; אפשרויות
@@ -174,51 +178,45 @@
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
-    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת 
-      &lt;rightmouse&gt; אפשרויות 
-      [Shift] פעל על מסלול שלם 
+    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת
+      &lt;rightmouse&gt; אפשרויות
+      [Shift] פעל על מסלול שלם
 
       HelpLevelMid
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
     <touch>&lt;tap&gt; בחר צומת או קשת
       &lt;drag&gt; גרור צומת או קשת
-      &lt;touchHold&gt; אפשרויות
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;touchHold&gt; אפשרויות</touch>
     <touchBottom>כלי המסלול: הוסף או ערוך מסלולים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsAllPath</id>
-    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת 
-      &lt;rightmouse&gt; אפשרויות 
-      [Shift] פעל על מסלול שלם 
+    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת
+      &lt;rightmouse&gt; אפשרויות
+      [Shift] פעל על מסלול שלם
 
       HelpLevelMid
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
     <touch>&lt;tap&gt; בחר מסלול
       &lt;drag&gt; גרור מסלול
-      &lt;touchHold&gt; אפשרויות
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;touchHold&gt; אפשרויות</touch>
     <touchBottom>כלי המסלול: הוסף או ערוך מסלולים (פעל על מסלול)</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsAddPath</id>
-    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת 
-      &lt;rightmouse&gt; אפשרויות 
-      [Shift] פעל על מסלול שלם 
+    <keyMouse>&lt;leftmouse&gt; גרור צומת או קשת
+      &lt;rightmouse&gt; אפשרויות
+      [Shift] פעל על מסלול שלם
 
       HelpLevelMid
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
     <touch>&lt;tap&gt; הוסף צומת או חבר לצומת
@@ -235,25 +233,22 @@
     <id>MouseEditPathsDeleteNode</id>
     <touch>&lt;tap&gt; מחק צומת
       &lt;touchHold&gt; אפשרויות</touch>
-    <touchBottom>כלי המסלול: הוסף או ערוך מסלולים</touchBottom>
+    <touchBottom>כלי המסלול: מחק צמתים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusNode</id>
-    <keyMouse>&lt;leftmouse&gt; גרור צומת 
+    <keyMouse>&lt;leftmouse&gt; גרור צומת
       &lt;rightmouse&gt; אפשרויות
       [Shift] פעל על מסלול שלם
       [leftarrow][rightarrow] שנה צבע
-      [downarrow][uparrow] שנה סגנון מסלול
+      [uparrow][downarrow] שנה סגנון מסלול
 
       HelpLevelMid
       [Space] הזז מצלמה
       [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
-    <touch>&lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום
-      &lt;tap&gt; בחר צומת
+    <touch>&lt;tap&gt; בחר צומת
       &lt;drag&gt; גרור צומת
       &lt;touchHold&gt; אפשרויות</touch>
     <touchBottom>כלי המסלול: הוסף או ערוך מסלולים</touchBottom>
@@ -261,19 +256,16 @@
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
     <keyMouse>&lt;leftmouse&gt; גרור קשת
-      &lt;rightmouse&gt; אפשרויות 
-      [Shift] פעל על מסלול שלם 
+      &lt;rightmouse&gt; אפשרויות
+      [Shift] פעל על מסלול שלם
       [leftarrow][rightarrow] שנה צבע
 
       HelpLevelMid
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
-    <touch>&lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום
-      &lt;tap&gt; בחר קשת
+    <touch>&lt;tap&gt; בחר קשת
       &lt;drag&gt; גרור קשת
       &lt;touchHold&gt; אפשרויות</touch>
     <touchBottom>כלי המסלול: הוסף או ערוך מסלולים</touchBottom>
@@ -281,45 +273,39 @@
   <overlay>
     <id>MouseEditPathsFocusPath</id>
     <keyMouse>&lt;leftmouse&gt; גרור מסלול
-      &lt;rightmouse&gt; אפשרויות 
-      [Shift] פעל על מסלול שלם 
+      &lt;rightmouse&gt; אפשרויות
+      [Shift] פעל על מסלול שלם
       [leftarrow][rightarrow] שנה צבע
 
       HelpLevelMid
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המסלול: הוסף או ערוך מסלולים</keyMouseBottom>
-    <touch>&lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום
-      &lt;tap&gt; בחר מסלול
+    <touch>&lt;tap&gt; בחר מסלול
       &lt;drag&gt; גרור מסלול
       &lt;touchHold&gt; אפשרויות</touch>
     <touchBottom>כלי המסלול: הוסף או ערוך מסלולים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaint</id>
-    <keyMouse>&lt;leftmouse&gt; צבע והוסף חומר 
+    <keyMouse>&lt;leftmouse&gt; צבע והוסף חומר
       [Shift] +&lt;leftmouse&gt; צבע חומר
       [Ctrl] +&lt;leftmouse&gt; הוסף חומר
-      &lt;rightmouse&gt; מחק 
+      &lt;rightmouse&gt; מחק
 
       [leftarrow][rightarrow] שנה גודל מברשת
 
       HelpLevelMid
-      [Alt] בחר חומר מפני השטח 
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Alt] בחר חומר מפני השטח
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>מברשת קרקע: צבע, הוסף ומחק קרקע</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;drag&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;drag&gt; הזז מברשת</touch>
     <touchBottom>מברשת קרקע: צבע, הוסף ומחק קרקע</touchBottom>
   </overlay>
   <overlay>
@@ -345,20 +331,20 @@
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
-    <keyMouse>&lt;leftmouse&gt; צבע והוסף חומר 
+    <keyMouse>&lt;leftmouse&gt; צבע והוסף חומר
       [Shift] +&lt;leftmouse&gt; צבע חומר
       [Ctrl] +&lt;leftmouse&gt; הוסף חומר
-      &lt;rightmouse&gt; מחק  
+      &lt;rightmouse&gt; מחק
 
       [leftarrow][rightarrow] שנה גודל מברשת
       [uparrow] סגנון: קובייתי
-      [downarrow] סגנון: חלק 
+      [downarrow] סגנון: חלק
 
       HelpLevelMid
-      [Alt] בחר חומר מפני השטח 
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [Alt] בחר חומר מפני השטח
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>מברשת קרקע: צבע, הוסף ומחק קרקע</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
@@ -369,96 +355,87 @@
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
-    <keyMouse>&lt;leftmouse&gt; הרם שטח 
-      &lt;middlemouse&gt; החלק שטח 
-      &lt;rightmouse&gt; הורד שטח 
+    <keyMouse>&lt;leftmouse&gt; הגבה שטח
+      &lt;middlemouse&gt; החלק שטח
+      &lt;rightmouse&gt; הנמך שטח
 
       [leftarrow][rightarrow] שנה גודל מברשת
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>למעלה/למטה: צור גבעות או עמקים</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;tap&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;tap&gt; הזז מברשת</touch>
     <touchBottom>למעלה/למטה: צור גבעות או עמקים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;drag&gt; הרם שטח</touch>
+      &lt;drag&gt; הגבה שטח</touch>
     <touchBottom>למעלה/למטה: צור גבעות או עמקים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;drag&gt; הורד שטח</touch>
+      &lt;drag&gt; הנמך שטח</touch>
     <touchBottom>למעלה/למטה: צור גבעות או עמקים</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
-    <keyMouse>&lt;leftmouse&gt; הפוך לשטוח
-      &lt;middlemouse&gt; החלק שטח 
-      &lt;rightmouse&gt; הפוך לישר
+    <keyMouse>&lt;leftmouse&gt; עשה חלק
+      &lt;middlemouse&gt; החלק שטח
+      &lt;rightmouse&gt; יישר
 
       [leftarrow][rightarrow] שנה גודל מברשת
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
-    <keyMouseBottom>השטח: עשה את הקרקע חלקה או ישרה</keyMouseBottom>
+    <keyMouseBottom>שיטוח: עשה את הקרקע חלקה או ישרה</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;tap&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
-    <touchBottom>השטח: עשה את הקרקע חלקה או ישרה</touchBottom>
+      &lt;tap&gt; הזז מברשת</touch>
+    <touchBottom>שיטוח: עשה את הקרקע חלקה או ישרה</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;drag&gt; השטח שטח</touch>
-    <touchBottom>השטח: עשה את הקרקע חלקה או ישרה</touchBottom>
+      &lt;drag&gt; שטח את הקרקע</touch>
+    <touchBottom>שיטוח: עשה את הקרקע חלקה או ישרה</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
       &lt;drag&gt; החלק שטח</touch>
-    <touchBottom>השטח: עשה את הקרקע חלקה או ישרה</touchBottom>
+    <touchBottom>שיטוח: עשה את הקרקע חלקה או ישרה</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
     <keyMouse>&lt;leftmouse&gt; עשה צוקים
-      &lt;middlemouse&gt; החלק שטח 
+      &lt;middlemouse&gt; החלק שטח
       &lt;rightmouse&gt; עשה גבעות
 
       [leftarrow][rightarrow] שנה גודל מברשת
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>חספס: עשה את הקרקע מרובת צוקים או גבעות</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;tap&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;tap&gt; הזז מברשת</touch>
     <touchBottom>חספס: עשה את הקרקע מרובת צוקים או גבעות</touchBottom>
   </overlay>
   <overlay>
@@ -489,17 +466,14 @@
       &lt;rightmouse&gt; הורד מפלס מים
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המים: הוסף, הסר או צבע מים</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;tap&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;tap&gt; הזז מברשת</touch>
     <touchBottom>כלי המים: הוסף, הסר או צבע מים</touchBottom>
   </overlay>
   <overlay>
@@ -519,22 +493,19 @@
   <overlay>
     <id>MouseEditDeleteObjects</id>
     <keyMouse>&lt;leftmouse&gt; מחק
-      &lt;rightmouse&gt; אין דבר, לא חשוב.
+      &lt;rightmouse&gt; אין כאן כלום, המשך הלאה.
 
       [leftarrow][rightarrow] שנה גודל מברשת
 
       HelpLevelMid
-      [F3] החלף מצב הצמד לרשת 
-      [Space] הזז מצלמה 
-      [Home] תפריט הבית 
+      [F3] החלף מצב הצמדה לרשת
+      [Space] הזז מצלמה
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>כלי המחיקה: השתמש במברשת להסיר עצמים</keyMouseBottom>
     <touch>&lt;brushBigger&gt; הגדל גודל מברשת
       &lt;brushSmaller&gt; הקטן גודל מברשת
-      &lt;tap&gt; הזז מברשת
-      &lt;doubleDrag&gt; עלרד מצלמה
-      &lt;rotate&gt; סובב מצלמה
-      &lt;pinch&gt; זום</touch>
+      &lt;tap&gt; הזז מברשת</touch>
     <touchBottom>כלי המחיקה: השתמש במברשת להסיר עצמים</touchBottom>
   </overlay>
   <overlay>
@@ -549,7 +520,7 @@
     <keyMouse>שנה הגדרות עולם
 
       HelpLevelMid
-      [Home] תפריט הבית 
+      [Home] תפריט הבית
       [Esc] הרץ</keyMouse>
     <keyMouseBottom>שנה הגדרות עולם</keyMouseBottom>
     <touchBottom>שנה הגדרות עולם</touchBottom>
@@ -588,8 +559,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>שחק משחק</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       HelpLevelMid
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
@@ -610,8 +581,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>תפריט הבית</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       HelpLevelMid
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
@@ -632,8 +603,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>כלי העצם: הוסף או ערוך דמויות ועצמים</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>כלי העצם: הוסף או ערוך דמויות ועצמים</keyMouseBottom>
@@ -653,8 +624,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>כלי המחיקה: השתמש במברשת להסיר עצמים</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>כלי המחיקה: השתמש במברשת להסיר עצמים</keyMouseBottom>
@@ -673,13 +644,13 @@
     <dpadHorizontal>שנה בחירה</dpadHorizontal>
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
-    <bottom>השטח: עשה את הקרקע חלקה או ישרה</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <bottom>שיטוח: עשה את הקרקע חלקה או ישרה</bottom>
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
-    <keyMouseBottom>השטח: עשה את הקרקע חלקה או ישרה</keyMouseBottom>
-    <touchBottom>השטח: עשה את הקרקע חלקה או ישרה</touchBottom>
+    <keyMouseBottom>שיטוח: עשה את הקרקע חלקה או ישרה</keyMouseBottom>
+    <touchBottom>שיטוח: עשה את הקרקע חלקה או ישרה</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
@@ -695,8 +666,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>מברשת קרקע: הוסף או הסר קרקע</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>מברשת קרקע: צבע, הוסף ומחק קרקע</keyMouseBottom>
@@ -716,8 +687,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>חספס: עשה את הקרקע מרובת צוקים או גבעות</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>חספס: עשה את הקרקע מרובת צוקים או גבעות</keyMouseBottom>
@@ -737,8 +708,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>למעלה/למטה: צור גבעות או עמקים</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>למעלה/למטה: צור גבעות או עמקים</keyMouseBottom>
@@ -758,8 +729,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>כלי המים: הוסף, הסר או צבע מים</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>כלי המים: הוסף, הסר או צבע מים</keyMouseBottom>
@@ -779,8 +750,8 @@
     <leftShoulder mid="false">הקטן זום</leftShoulder>
     <rightShoulder mid="false">הגדל זום</rightShoulder>
     <bottom>שנה הגדרות עולם</bottom>
-    <keyMouse>[Esc] הרץ 
-      [Home] תפריט הבית 
+    <keyMouse>[Esc] הרץ
+      [Home] תפריט הבית
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה</keyMouse>
     <keyMouseBottom>שנה הגדרות עולם</keyMouseBottom>
@@ -794,7 +765,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת ריבועית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת ריבועית</keyMouseBottom>
@@ -808,7 +779,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת ריבועית קווית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת ריבועית קווית</keyMouseBottom>
@@ -822,7 +793,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה קשה</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה קשה</keyMouseBottom>
@@ -836,7 +807,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה בינונית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה בינונית</keyMouseBottom>
@@ -850,7 +821,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה רכה</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה רכה</keyMouseBottom>
@@ -864,7 +835,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה קשה קווית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה קשה קווית</keyMouseBottom>
@@ -878,7 +849,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה בינונית קווית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה בינונית קווית</keyMouseBottom>
@@ -892,7 +863,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת עגולה רכה קווית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת עגולה רכה קווית</keyMouseBottom>
@@ -906,7 +877,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת מנומרת</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת מנומרת</keyMouseBottom>
@@ -920,7 +891,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת מנומרת קווית</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת מנומרת קווית</keyMouseBottom>
@@ -934,7 +905,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>מברשת קסם</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
     <keyMouseBottom>מברשת קסם</keyMouseBottom>
@@ -947,13 +918,13 @@
     <keyMouse>[Enter] קבל
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום</keyMouse>
+      [PgUp][PgDn] התקרב/התרחק</keyMouse>
     <keyMouseBottom>הזז את המצלמה למיקום הרצוי לך, ואז לחץ [Enter]</keyMouseBottom>
-    <touch>&lt;drag&gt; גרור שטח
-      &lt;doubleDrag&gt; עלרד מצלמה
+    <touch>&lt;doubleDrag&gt; גרור שטח
+      &lt;drag&gt; הטה מצלמה
       &lt;rotate&gt; סובב מצלמה
       &lt;pinch&gt; זום</touch>
-    <touchBottom>הזז את המצלמה למיקום הרצוי לך, ואז לחץ [Enter]</touchBottom>
+    <touchBottom>הזז את המצלמה למיקום הרצוי לך, ואז גע כאן.</touchBottom>
   </overlay>
   <!--Object edit permutations-->
   <overlay>
@@ -975,7 +946,7 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -997,28 +968,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
-  </overlay>
-  <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>הגדרות</x>
-    <a>הנח כאן</a>
-    <leftTrigger>גזור</leftTrigger>
-    <rightTrigger>שכפל</rightTrigger>
-    <dpadHorizontal>שנה צבע</dpadHorizontal>
-    <dpadVertical>הזז למעלה/למטה</dpadVertical>
-    <leftStick>הזז סמן</leftStick>
-    <rightStick>סובב מצלמה</rightStick>
-    <leftShoulder>הקטן זום</leftShoulder>
-    <rightShoulder>הגדל זום</rightShoulder>
-    <bottom></bottom>
   </overlay>
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
@@ -1030,26 +982,6 @@
     <rightTrigger>שכפל</rightTrigger>
     <dpadHorizontal>שנה צבע</dpadHorizontal>
     <dpadVertical>הזז למעלה/למטה</dpadVertical>
-    <leftStick>הזז סמן</leftStick>
-    <rightStick>סובב מצלמה</rightStick>
-    <leftShoulder>הקטן זום</leftShoulder>
-    <rightShoulder>הגדל זום</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>הגדרות</x>
-    <b>תפריט כלים</b>
-    <a>הרם</a>
-    <leftTrigger>גזור</leftTrigger>
-    <rightTrigger>שכפל</rightTrigger>
-    <dpadHorizontal>שנה צבע</dpadHorizontal>
-    <dpadVertical>שנה גודל</dpadVertical>
     <leftStick>הזז סמן</leftStick>
     <rightStick>סובב מצלמה</rightStick>
     <leftShoulder>הקטן זום</leftShoulder>
@@ -1099,7 +1031,7 @@
       [uparrow][downarrow] שנה גודל
 
       &lt;leftmouse&gt; גרור
-      [Shift]+&lt;leftmouse&gt; העלה/הורד
+      [Shift]+&lt;leftmouse&gt; הגבה/הנמך
       [Shift]+&lt;rightmouse&gt; סובב
 
       [Space]+&lt;leftmouse&gt; הוסף
@@ -1107,7 +1039,7 @@
       [Ctrl]+&lt;leftmouse&gt; גזור
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -1120,7 +1052,7 @@
       [Tab] שנה סוג
 
       &lt;leftmouse&gt; גרור
-      [Shift]+&lt;leftmouse&gt; העלה/הורד
+      [Shift]+&lt;leftmouse&gt; הגבה/הנמך
       [Shift]+&lt;rightmouse&gt; סובב
 
       [Space]+&lt;leftmouse&gt; הוסף
@@ -1128,7 +1060,7 @@
       [Ctrl]+&lt;leftmouse&gt; גזור
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -1237,7 +1169,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>בחר מברשת</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
   </overlay>
@@ -1251,7 +1183,7 @@
     <leftTrigger>מברשת קודמת</leftTrigger>
     <rightTrigger>מברשת באה</rightTrigger>
     <bottom>בחר מברשת</bottom>
-    <keyMouse>[Y] אשר והחלף לבורר חומרים
+    <keyMouse>[Y] אשר ועבור לבורר החומרים
       [leftarrow][rightarrow] החלף מברשת
       [Enter] בחר מברשת</keyMouse>
   </overlay>
@@ -1266,13 +1198,13 @@
     <leftTrigger>חומר קודם</leftTrigger>
     <rightTrigger>חומר בא</rightTrigger>
     <bottom>בחר חומר</bottom>
-    <keyMouse>[X] אשר והחלף לבורר מברשות
+    <keyMouse>[X] אשר ועבור לבורר המברשות
       [leftarrow][rightarrow] שנה חומר
       [uparrow] סגנון: קובייתי
       [downarrow] סגנון: חלק
       [Enter] בחר חומר
-      &lt;leftmouse&gt; בחר בחומר תחת הסמן
-      [Alt] + &lt;leftmouse&gt;  בחר חומר מתוך העולם</keyMouse>
+      &lt;leftmouse&gt; בחר את החומר שתחת הסמן
+      [Alt] + &lt;leftmouse&gt; בחר חומר מתוך העולם</keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
@@ -1316,15 +1248,15 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; הורד
+      [Ctrl]+&lt;leftmouse&gt; הנמך
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; העלה
+      [Space]+&lt;leftmouse&gt; הגבה
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
@@ -1344,13 +1276,13 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; הורד
+      [Ctrl]+&lt;leftmouse&gt; הנמך
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; העלה
+      [Space]+&lt;leftmouse&gt; הגבה
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] דלג על שורה</keyMouse>
   </overlay>
@@ -1372,15 +1304,15 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; הורד
+      [Ctrl]+&lt;leftmouse&gt; הנמך
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; העלה
+      [Space]+&lt;leftmouse&gt; הגבה
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>AddTool</id>
@@ -1407,9 +1339,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
@@ -1438,9 +1370,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>AddToolStart</id>
@@ -1467,7 +1399,7 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] דלג על שורה</keyMouse>
   </overlay>
@@ -1496,9 +1428,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>NoiseTool</id>
@@ -1518,15 +1450,15 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; גבעות
+      [Ctrl]+&lt;leftmouse&gt; צוקים
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; צוקים
+      [Space]+&lt;leftmouse&gt; גבעות
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
@@ -1546,13 +1478,13 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; גבעות
+      [Ctrl]+&lt;leftmouse&gt; צוקים
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; צוקים
+      [Space]+&lt;leftmouse&gt; גבעות
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] דלג על שורה</keyMouse>
   </overlay>
@@ -1574,15 +1506,15 @@
     <keyMouse>[X] בורר מברשות
       [leftarrow][rightarrow] גודל מברשת
 
-      [Ctrl]+&lt;leftmouse&gt; גבעות
+      [Ctrl]+&lt;leftmouse&gt; צוקים
       [Alt]+&lt;leftmouse&gt; החלק
-      [Space]+&lt;leftmouse&gt; צוקים
+      [Space]+&lt;leftmouse&gt; גבעות
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>LevelTool</id>
@@ -1591,7 +1523,7 @@
     <b>תפריט כלים</b>
     <a></a>
     <leftTrigger>החלק</leftTrigger>
-    <rightTrigger>מפלס</rightTrigger>
+    <rightTrigger>יישר</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>גודל מברשת</dpadHorizontal>
     <leftStick>הזז מברשת</leftStick>
@@ -1606,9 +1538,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1630,12 +1562,12 @@
       [leftarrow][rightarrow] גודל מברשת
 
       [Ctrl]+&lt;leftmouse&gt; החלק
-      [Alt]+&lt;leftmouse&gt; סלול מיידית
+      [Alt]+&lt;leftmouse&gt; סלול מיד
       [Space]+&lt;leftmouse&gt; סלול לאט
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] דלג על שורה</keyMouse>
   </overlay>
@@ -1658,14 +1590,14 @@
       [leftarrow][rightarrow] גודל מברשת
 
       [Ctrl]+&lt;leftmouse&gt; החלק
-      [Alt]+&lt;leftmouse&gt; סלול מיידית
+      [Alt]+&lt;leftmouse&gt; סלול מיד
       [Space]+&lt;leftmouse&gt; סלול לאט
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>WaterAdd</id>
@@ -1688,12 +1620,11 @@
       [Alt]+&lt;leftmouse&gt; קבע סוג מים
       [Space]+&lt;leftmouse&gt; העלה מפלס מים
 
-      &lt;leftmouse&gt; הזז סמן
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>DelObjTool</id>
@@ -1718,9 +1649,9 @@
 
       &lt;leftmouse&gt; הזז מצלמה
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
-      [Esc] תפריט הכלים</keyMouse>
+      [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointNode</id>
@@ -1855,15 +1786,15 @@
     <keyMouse>[leftarrow][rightarrow] שנה צבע
       [Tab] שנה סוג
 
-      &lt;leftmouse&gt; גרור צומת 
-      [Shift]+&lt;leftmouse&gt; העלה/הורד צומת
+      &lt;leftmouse&gt; גרור צומת
+      [Shift]+&lt;leftmouse&gt; הגבה/הנמך צומת
       [X] מצב מסלול שלם
 
       [Space]+&lt;leftmouse&gt; הוסף צמתים נוספים
       [Ctrl]+&lt;leftmouse&gt; מחק צומת
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -1873,14 +1804,14 @@
       [Tab] שנה סוג
 
       &lt;leftmouse&gt; גרור קשת
-      [Shift]+&lt;leftmouse&gt; העלה/הורד קשת
+      [Shift]+&lt;leftmouse&gt; הגבה/הנמך קשת
       [X] מצב מסלול שלם
 
       [Space]+&lt;leftmouse&gt; פצל קשת
       [Ctrl]+&lt;leftmouse&gt; מחק קשת
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -1890,14 +1821,14 @@
       [Tab] שנה סוג
 
       &lt;leftmouse&gt; גרור מסלול
-      [Shift]+&lt;leftmouse&gt; העלה/הורד מסלול
+      [Shift]+&lt;leftmouse&gt; הגבה/הנמך מסלול
       [X] מצב צומת/קשת
 
       [Space]+&lt;leftmouse&gt; הוסף צמתים נוספים
       [Ctrl]+&lt;leftmouse&gt; מחק מסלול
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] תפריט כלים</keyMouse>
   </overlay>
@@ -1910,7 +1841,7 @@
       [Alt]+&lt;leftmouse&gt; הוסף צומת וסיים
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] סיים הוספה</keyMouse>
   </overlay>
@@ -1922,7 +1853,7 @@
       &lt;leftmouse&gt; סיים הוספה
 
       &lt;rightmouse&gt; סובב מצלמה
-      [PgUp][PgDn] הגדל/הקטן זום
+      [PgUp][PgDn] התקרב/התרחק
 
       [Esc] סיים הוספה</keyMouse>
   </overlay>
@@ -1953,8 +1884,8 @@
     <b></b>
     <a>המשך</a>
     <bottom>המשחק מופסק, לחץ &lt;a&gt; כדי להמשיך.</bottom>
-    <keyMouse>[pause] המשך</keyMouse>
-    <keyMouseBottom>המשחק מופסק, לחץ [pause] כדי להמשיך.</keyMouseBottom>
+    <keyMouse>[Pause] המשך</keyMouse>
+    <keyMouseBottom>המשחק מופסק, לחץ [Pause] כדי להמשיך.</keyMouseBottom>
     <touchBottom>המשחק מופסק, גע כאן כדי להמשיך.</touchBottom>
   </overlay>
   <overlay>
@@ -1978,7 +1909,7 @@
       [Delete] גזור עמוד
       [Insert] הדבק עמוד
       [Esc] חזור
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
+      [Ctrl-P] הדפס קוד</keyMouse>
     <touch>&lt;tap&gt; החלף עמוד
       &lt;touchHold&gt; אפשרויות</touch>
   </overlay>
@@ -1994,7 +1925,7 @@
     <keyMouse>[leftarrow][rightarrow] החלף עמוד
       [Delete] גזור עמוד
       [Esc] חזור
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
+      [Ctrl-P] הדפס קוד</keyMouse>
     <touch>&lt;tap&gt; החלף עמוד
       &lt;touchHold&gt; אפשרויות</touch>
   </overlay>
@@ -2015,7 +1946,7 @@
       [Delete] גזור שורה
       [Insert] הדבק שורה
       [Esc] חזור
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
+      [Ctrl-P] הדפס קוד</keyMouse>
     <touch>&lt;tap&gt; בחר שורה
       &lt;drag&gt; הזז שורה
       &lt;touchHold&gt; אפשרויות</touch>
@@ -2036,7 +1967,7 @@
       [Shift][Tab] העמוד הקודם
       [Delete] גזור שורה
       [Esc] חזור
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
+      [Ctrl-P] הדפס קוד</keyMouse>
     <touch>&lt;tap&gt; בחר שורה
       &lt;drag&gt; הזז שורה
       &lt;touchHold&gt; אפשרויות</touch>
@@ -2051,10 +1982,10 @@
     <bottom></bottom>
     <keyMouse>[uparrow] הזז למעלה
       [downarrow] הזז למטה
-      [rightarrow] Indent Block
-      [leftarrow] Unindent Block
+      [rightarrow] הזח פנימה
+      [leftarrow] הזח החוצה
       [Enter] הנח כאן
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
+      [Ctrl-P] הדפס קוד</keyMouse>
     <touch>&lt;tap&gt; בחר שורה
       &lt;drag&gt; הזז שורה
       &lt;touchHold&gt; אפשרויות</touch>
@@ -2068,31 +1999,15 @@
     <leftTrigger>מחק אריח</leftTrigger>
     <bottom></bottom>
     <keyMouse>&lt;leftmouse&gt; הוסף/שנה אריח
-       &lt;rightmouse&gt; מחק אריח 
+      &lt;rightmouse&gt; מחק אריח
       [Enter] הוסף/שנה אריח
       [Tab] העמוד הבא
       [Shift][Tab] העמוד הקודם
       [Delete] מחק אריח
       [Esc] חזור
-      [Ctrl-P] הדפס קוד קודו</keyMouse>
-    <touch>&lt;tap&gt; Add/Change Tile
+      [Ctrl-P] הדפס קוד</keyMouse>
+    <touch>&lt;tap&gt; הוסף/שנה אריח
       &lt;touchHold&gt; אפשרויות</touch>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ערוך הגדרות עולם</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ערוך הגדרות עצמים</bottom>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2108,7 +2023,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>שנה הגדרות</bottom>
+    <bottom>הגדרות דמות</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
@@ -2116,16 +2031,6 @@
     <x></x>
     <b>יציאה</b>
     <a>שנה</a>
-    <dpadVertical>החלף תכונה</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>יציאה</b>
-    <a></a>
-    <dpadHorizontal>שמאל/ימין כדי לשנות</dpadHorizontal>
     <dpadVertical>החלף תכונה</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2144,7 +2049,7 @@
     <y></y>
     <x></x>
     <b>יציאה</b>
-    <a>בחר האפשרות הבאה</a>
+    <a>בחר באפשרות הבאה</a>
     <dpadVertical>החלף תכונה</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2217,15 +2122,15 @@
     <id>ModularCheckboxList</id>
     <a>שנה</a>
     <b>בוצע</b>
-    <keyMouse>[uparrow][downarrow] בחר תג
-      [Enter] שנה תג
+    <keyMouse>[uparrow][downarrow] בחר תגית
+      [Enter] סמן/בטל תגית
       [Esc] חזור</keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
     <a>ראה היסטוריית שינויים</a>
     <x>מחק היסטוריית שינויים</x>
-    <keyMouse>[A] ראה היסטוריית שינויים
+    <keyMouse>[A] הצג היסטוריית שינויים
       [X] מחק היסטוריית שינויים
       [Esc] חזור</keyMouse>
   </overlay>

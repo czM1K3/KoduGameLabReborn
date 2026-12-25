@@ -1,9 +1,9 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
     <ExamplePage>
-      <description>Pam rwy'n gweld Afal, symud tuag ati.</description>
+      <description>Pan fydda i'n gweld Afal, symud tuag ato.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -17,7 +17,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n gwrthdaro Afal, bwyta fe.</description>
+      <description>Pan fydda i'n taro Afal, ei fwyta.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -30,7 +30,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n gweld Afal porffor, osgoi fe.</description>
+      <description>Pan fydda i'n gweld Afal porffor, ei osgoi.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n clywed Kodu, symuda tuag ati.</description>
+      <description>Pan fydda i'n clywed Kodu, symud tuag ato.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -59,7 +59,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae gen i Afal, bwyta fe.</description>
+      <description>Pan fydd gen i Afal, ei fwyta.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -72,7 +72,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n gwrtharo Afal coch, bwyta fe.</description>
+      <description>Pan fydda i'n taro Afal coch, ei fwyta.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n sgorio 100 o pointiau, ennill y gem.</description>
+      <description>Pan fydda i'n sgorio 100 pwynt, ennill y gêm.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -99,7 +99,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae gen i 0 pwyntiau iechyd, diweddu y gem.</description>
+      <description>Pan fydd gen i 0 pwynt iechyd, gorffen y gêm.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwy'n gael fy daliad gan Blimp, lliwia fy hun yn coch</description>
+      <description>Pan fydd Blimp yn fy nal, lliwio fy hun yn goch.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae chwaraewr 1 yn gwasgu y bwtwm A, saethwch taflegryn pinc syth i fynny.</description>
+      <description>Pan fydd chwaraewr 1 yn pwyso botwm A, saethu taflegryn pinc yn syth i fyny.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan ar dir penodol, iacháu fy hun 10 pwynt iach.</description>
+      <description>Pan fydda i ar dir penodol, rhoi 10 pwynt iechyd yn ôl i fy hun.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan ydw i ddim yn gweld unrhyw Kodus, gorffen y gêm.</description>
+      <description>Pan na fydda i'n gweld unrhyw Kodu, gorffen y gêm.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan ydw i yn gweld rhywbeth, osgoi fe.</description>
+      <description>Pan fydda i'n gweld unrhyw beth, ei osgoi.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan ar dwr penodol, neidiwch unwaith. Dim ond cymeriadau penodol sydd yn  gallu neidio.</description>
+      <description>Pan fydda i ar fath penodol o ddŵr, neidio unwaith.  Dim ond rhai cymeriadau sy'n gallu neidio.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rydw i yn gweld PadGwthio grac, osgoi fe.</description>
+      <description>Pan fydda i'n gweld Pad Gwthio blin, ei osgoi.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae yna Afal yn agos, symud tuag ato.</description>
+      <description>Pan fydd Afal yn agos, symud tuag ato.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rydw i yn gweld llawer o mwynfa, symud i ffwrdd !</description>
+      <description>Pan fydda i'n gweld llawer o Ffrwydron, symud i ffwrdd!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Rhywbryd rhwng 0,a 5 eiliad, lansio carreg.</description>
+      <description>Rywbryd rhwng 0 a 5 eiliad, lansio Carreg.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Rhywbryd rhwng 5, a 10 eiliad, lansio darn arian.</description>
+      <description>Rywbryd rhwng 5 a 10 eiliad, lansio Darn Arian.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Os mae fy sgôr dros 20 o bwyntiau, ennill y gêm.</description>
+      <description>Os bydd fy sgôr dros 20 pwynt, ennill y gêm.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan rwy'n gweld bod Kodu yn agos, dweud rhywbeth.</description>
+      <description>Pan fydda i'n gweld Kodu yn agos, dweud rhywbeth.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -303,7 +303,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan nad wyf yn gweld unrhywbeth,actio'n drist.</description>
+      <description>Pan na fydda i'n gweld dim byd, ymddwyn yn drist.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -317,7 +317,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan rwy'n gweld Kodu, actio'n hapus.</description>
+      <description>Pan fydda i'n gweld Kodu, ymddwyn yn hapus.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan rwyf yn gweld cwmwl,cylchdroi o'n gyflym.</description>
+      <description>Pan fydda i'n gweld Cwmwl, ei gylchu'n gyflym.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -347,7 +347,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan nad wyf yn gweld Kodu, tywynnu'n goch.</description>
+      <description>Pan na fydda i'n gweld Kodu, tywynnu'n goch.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Creuwch carreg pob 10 eiliad.</description>
+      <description>Bob 10 eiliad, creu Carreg.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Chwarae swn ar bob adeg.</description>
+      <description>Chwarae sain drwy'r amser.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Aros ar gau ar bob adeg. Dim ond yn gweithio i rhai gymeriadau.</description>
+      <description>Aros ar gau drwy'r amser.  Dim ond yn gweithio i rai cymeriadau.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Aros ar agor ar bob adeg.Dim ond yn gweithio i rhai gymeriadau.</description>
+      <description>Aros ar agor drwy'r amser.  Dim ond yn gweithio i rai cymeriadau.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan rwy'n gweld Kodu dig,gadael chwarae synau Kodu.</description>
+      <description>Pan fydda i'n gweld Kodu blin, stopio chwarae seiniau.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd rwy'n cipio seren, newid i dudalen 2.</description>
+      <description>Pan fydda i'n cipio Seren, newid i Dudalen 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae fy ergyd yn bwrw unrhyw bot, syfrdanwch hi.</description>
+      <description>Pan fydd fy ergyd yn taro unrhyw fot, ei syfrdanu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae fy ergyd yn bwrw Wisp, tarwch hi allan.</description>
+      <description>Pan fydd fy ergyd yn taro Wisp, ei lorio.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae fy ergyd yn bwrw pwll flo, gwnech hi i ffrwydro.</description>
+      <description>Pan fydd fy ergyd yn taro Ffrwydryn, gwneud iddo ffrwydro.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae fy ergyd yn bwrw Pwll Glo, gwnewch hi diflannu</description>
+      <description>Pan fydd fy ergyd yn taro Sputnik, gwneud iddo ddiflannu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -497,7 +497,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwyf yn taro afal, dalwch ef.</description>
+      <description>Pan fydda i'n taro Afal, ei gipio.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -510,7 +510,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwyf ar rhyw fath o tir penodol, gostwng beth bynnag rwyf yn dal.</description>
+      <description>Pan fydda i ar fath penodol o dir, gollwng beth bynnag rwy'n ei gario.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -523,7 +523,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam rwyf yn taro unrhywbeth, rowch ef beth bynnag rwyn dal.</description>
+      <description>Pan fydda i'n taro unrhyw beth, rhoi iddo beth bynnag rwy'n ei gario.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -536,7 +536,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae fy iechyd yn 0, ail dechreuwch y gem.</description>
+      <description>Pan fydd fy iechyd yn 0, ailosod y gêm.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae fy saethiad yn taro cwch, tynnwch pwynt.</description>
+      <description>Pan fydd fy ergyd yn taro Llong, tynnu pwynt.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae'r bwtwm A yn cael ei gwasgu, gadael y camera fy nilyn i.</description>
+      <description>Pan bwysir botwm A, gwneud i'r camera fy nilyn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae'r bwtwm B yn cael ei gwasgu, cael y camera i fy anwybyddu i.</description>
+      <description>Pan bwysir botwm B, gwneud i'r camera fy anwybyddu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -589,7 +589,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae'r bwtwm X yn cael ei gwasgu, ewch mewn i golygfa'r person cyntaf.</description>
+      <description>Pan bwysir botwm X, newid i olwg person cyntaf.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae'r ffon chwyth yn cael ei symud, hedfanwch lan neu lawr.</description>
+      <description>Pan symudir y ffon chwith, hedfan i fyny neu i lawr.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pam mae'r ffon chwyth yn cael ei symud, troi ir dde.</description>
+      <description>Pan symudir y ffon chwith, troi i'r dde.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae fy saethyn yn bwrw Kodu melyn, niweidiwch y Kodu am 5 pwynt iechyd.</description>
+      <description>Pan fydd fy nhaflegryn yn taro Kodu melyn, tynnu 5 pwynt iechyd oddi ar y Kodu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r ffon dde yn cael symud, symudwch ar echelin Gogledd a De.</description>
+      <description>Pan symudir y ffon dde, symud ar hyd llinell gogledd-de.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r ffon dde yn cael symud, symudwch ar echelin Gorllewin a Dwyrain.</description>
+      <description>Pan symudir y ffon dde, symud ar hyd llinell dwyrain-gorllewin.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r Botwn Y yn cael ei wasgu, symudwch I'r Gogledd.</description>
+      <description>Pan bwysir botwm Y, symud i'r Gogledd.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r Botwn B yn cael ei wasgu, symudwch I'r Dwyrain.</description>
+      <description>Pan bwysir botwm B, symud i'r Dwyrain.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'n botwn A yn cael e wasgu, symudwch I'r De.</description>
+      <description>Pan bwysir botwm A, symud i'r De.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r botwn X yn cael ei wasgu, symudwch  I'r Gorllewin.</description>
+      <description>Pan bwysir botwm X, symud i'r Gorllewin.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r Clicied Chwith yn cael ei wasgu, symudwch ymlaen yn araf.</description>
+      <description>Pan bwysir y Sbardun Chwith, symud ymlaen yn araf.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pan mae clicied dde wedi bwyso, symyd ymlaen yn gyflym.</description>
+      <description>Pan bwysir y Sbardun De, symud ymlaen yn gyflym.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd rwy'n clywed y swn Ymrysonfa, lawnsiwch galon yn gryf trwy'r awyr.</description>
+      <description>Pan fydda i'n clywed sain yr Arena, lansio calon yn gryf drwy'r awyr.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae saethyn yn bwrw Kodu gwyrdd, chwanegwch 5 pwynt I'r sgor coch.</description>
+      <description>Pan fydd fy nhaflegryn yn taro Kodu gwyrdd, ychwanegu 5 pwynt at y sgôr coch.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Saethu saethyn unwaith.</description>
+      <description>Saethu taflegryn unwaith.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Crwydro o gwmpas y byd.</description>
+      <description>Crwydro'r byd yn gyflym.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd rwy'n bwrw mewn i garreg, sgoriwch 1 pwnt ar yfer y tim glas.</description>
+      <description>Pan fydda i'n taro Carreg, sgorio 1 pwynt i'r tîm glas.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pryd mae'r Ffon Chwith yn symud, symudwch fy nghymeriad.</description>
+      <description>Pan fydd y Ffon Chwith yn symud, symud fy nghymeriad.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,20 +870,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Kodu ychydig yn araf ac yn ei ffeindio hi'n anodd mynd lan llethrau serth.
+            Mae Kodu braidd yn araf ac yn cael trafferth dringo llethrau serth.
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwc kodu sy'n ffeindio ac yn bwyta afalau.
+                Creu Kodu sy'n chwilio am afalau ac yn eu bwyta.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Kodu gallec gyrru. Mae'r ffon chwith yn rheoli'r smudiadau. Mae'r botwn A yn achosi'r Kodu i neidio.
+                Creu Kodu y gallwch ei yrru.  Mae'r ffon chwith yn rheoli'r symud.  Mae botwm A yn gwneud i Kodu neidio.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Kodu sy'n diln llwybrau coch.
+                Creu Kodu sy'n dilyn llwybrau coch.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Kodu sy'n defnyddio tudalennau i newid rhwng dau ymddygiad gwahanol. Gwasgwch y botwn A i newid rhwng flachio'n goch ac yn flachio'n las.
+                Creu Kodu sy'n defnyddio tudalennau i newid rhwng dau ymddygiad gwahanol.  Pwyswch fotwm A i newid rhwng tywynnu'n goch a thywynnu'n las.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>tywynnu'n coch</description>
+                  <description>Tywynnu'n goch.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>tywynnu'n glas</description>
+                  <description>Tywynnu'n las.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1027,18 +1027,18 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            Mae'r Clam n gymeriad gall agor a chau.
+            Cymeriad sy'n gallu agor a chau yw'r Gragen.
           </description>
 
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Create a clam that opens and closes.</description>
+              <description>Creu cragen sy'n agor ac yn cau.</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
 
                 <ExamplePage>
-                  <description>agor a cau</description>
+                  <description>Agor a Chau</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Pysgodyn seren yn byw ar dir neu yn dwr.</description>
+          <description>Mae Sêr Môr yn byw ar y tir neu yn y dŵr.</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Mae deilen lili yn hawdd i neidio arno.</description>
+          <description>Mae'n hwyl neidio ar Ddail Lili.</description>
 
           <programs>
           </programs>
@@ -1111,7 +1111,7 @@
         <ActorHelp>
 
           <upid>filter.lilypad</upid>
-          <description>Grwp o dail lili.</description>
+          <description>Grŵp o Ddail Lili.</description>
           <programs>
           </programs>
 
@@ -1127,7 +1127,7 @@
       <value>
         <ActorHelp>
           <upid>filter.seagrasssingle</upid>
-          <description>Mae gwair y mor yn siglo mewn gwynt neu cerrynt ddwr.</description>
+          <description>Mae morwellt yn siglo yn y gwynt neu gyda llif y dŵr.</description>
 
           <programs>
           </programs>
@@ -1144,7 +1144,7 @@
         <ActorHelp>
 
           <upid>filter.seagrass</upid>
-          <description>Clwstwr o forwellt.</description>
+          <description>Twmpath o forwellt.</description>
 
           <programs>
           </programs>
@@ -1161,7 +1161,7 @@
         <ActorHelp>
 
           <upid>filter.pipeStraight</upid>
-          <description>Adran syth o bib all gysylltu i bipellu arall.</description>
+          <description>Darn syth o bibell sy'n gallu cysylltu â phibellau eraill.</description>
 
           <programs>
           </programs>
@@ -1177,7 +1177,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCorner</upid>
-          <description>Adran siap "L" o bip all gael ei gysylltu i bibellu arall.</description>
+          <description>Darn o bibell siâp “L” y gellir ei gysylltu â phibellau eraill.</description>
 
           <programs>
           </programs>
@@ -1193,7 +1193,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCross</upid>
-          <description>Adran croes o bib gall cael ei gysylltu i bibellu arall.</description>
+          <description>Darn o bibell siâp croes y gellir ei gysylltu â phibellau eraill.</description>
 
           <programs>
           </programs>
@@ -1210,7 +1210,7 @@
         <ActorHelp>
 
           <upid>filter.inkjet</upid>
-          <description>Cwmwl du ac inclyd gallwch ddefnyddio i dywyllu pethau.</description>
+          <description>Cwmwl du fel inc y gallwch ei ddefnyddio i guddio pethau.</description>
 
           <programs>
           </programs>
@@ -1226,20 +1226,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae canon yn fawr ac araf ond yn bwerus iawn.
+            Mae Canon yn fawr ac yn araf ond yn bwerus iawn.
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Canon sy'n ffeindio ac yn bwyta afalau.
+                Creu Canon sy'n chwilio am afalau ac yn eu bwyta.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1270,13 +1270,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Canwn rydych yn gallu gyrru. Ffon chwith yn rheoli symudiad. Mae bwtwn yn achosu i dy ganwn i neidio.
+                Creu Canon y gallwch ei yrru.  Mae'r ffon chwith yn rheoli'r symud.  Mae botwm A yn gwneud i Canon neidio.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1300,13 +1300,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Canwn sy'n dilyn y llwybr coch.
+                Creu Canon sy'n dilyn llwybrau coch.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1323,7 +1323,7 @@
 
             <ExampleProgram>
               <description>
-                Creu Canwn sy'n defnyddio Tudalenau Newid i eiledol rhwng dau ymddygiad gwahanol. Bwtwn i newid rhwng goleuo coch neu goleuo glas.
+                Creu Canon sy'n defnyddio newid tudalen i symud rhwng dau ymddygiad gwahanol.  Pwyswch fotwm A i newid rhwng tywynnu'n goch a thywynnu'n las.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1381,20 +1381,20 @@
       <value>
         <ActorHelp>
           <description>
-            Pysgodynhedfan yn hofran ac yna yn troi yn gyflym- gret am weithred cyflym.
+            Mae Pysgodyn Hedfan yn hofran ac yn troi'n gyflym - gwych ar gyfer chwarae cyflym.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creu Pysgodynhedfan sy'n darganfod a bwyta afalau.
+                Creu Pysgodyn Hedfan sy'n chwilio am afalau ac yn eu bwyta.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1425,13 +1425,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Pysgodynhedfan sy'n gallu gyrru. Mae'r ffon chwith yn rheoli symudiad.
+                Creu Pysgodyn Hedfan y gallwch ei yrru.  Mae'r ffon chwith yn rheoli'r symud.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1448,13 +1448,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Pysgodynhedfan sy'n dilyn llwybrau coch.
+                Creu Pysgodyn Hedfan sy'n dilyn llwybrau coch.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1471,7 +1471,7 @@
 
             <ExampleProgram>
               <description>
-                Creu Pysgodynhedfan sy'n defnyddio Tudalenau Newid i eiledol rhwng dau ymddygiad gwahanol. Bwtwn i newid rhwng goleuo coch neu goleuo glas.
+                Creu Pysgodyn Hedfan sy'n defnyddio tudalennau i newid rhwng dau ymddygiad gwahanol.  Pwyswch fotwm A i newid rhwng tywynnu'n goch a thywynnu'n las.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1529,20 +1529,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Jet fel arfer yn morio ar hyd ynagos I'r tir, ond rydych yn gallu ei rhaglenni i symud i Lan neu i Lawr.
+            Mae Jet fel arfer yn hedfan yn agos at y tir, ond gallwch ei raglennu i Symud i Fyny ac i Lawr.
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creu jet sy'n darganfod ac yn bwyta afalau.
+                Creu Jet sy'n chwilio am afalau ac yn eu bwyta.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1573,13 +1573,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Jet sy'n gallu gyrru. Mae'r ffon chwith yn rheoli symudiad.
+                Creu Jet y gallwch ei yrru.  Mae'r ffon chwith yn rheoli'r symud.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1596,13 +1596,13 @@
 
             <ExampleProgram>
               <description>
-                Creu Jet sy'n dilyn y llwybrau gwyrdd.
+                Creu Jet sy'n dilyn llwybrau gwyrdd.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1619,7 +1619,7 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Jet sy'n defnyddio tudalennau i newid rhwng gwahanol ymddygiadau. Gwasgwch botwm A i newid rhwng fflachio'n goch a fflachio'n las.
+                Creu Jet sy'n defnyddio tudalennau i newid rhwng dau ymddygiad gwahanol.  Pwyswch fotwm A i newid rhwng tywynnu'n goch a thywynnu'n las.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1677,20 +1677,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Llong yn gwch sy'n gallu arnofio ar ben dwr, ond methu symud ar dir.
+            Cwch yw Llong sy'n gallu arnofio ar y dŵr, ond ni all symud ar y tir.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Long gallech yrru. Mae'r ffon chwith yn rheoli symudiad.
+                Creu Llong y gallwch ei gyrru.  Mae'r ffon chwith yn rheoli'r symud.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1707,13 +1707,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Long sy'n crwydro o gwmpas yn creu afalau pob 10 eiliad.
+                Creu Llong sy'n crwydro o gwmpas gan greu afalau bob 10 eiliad.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1754,20 +1754,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Beicio yn gyflym, gall ddringo brynnau serth, ac yn gallu neidio.
+            Mae Beic yn gyflym, yn gallu dringo bryniau serth, ac yn gallu neidio.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Feic sydd wedi ei rheoli gan y defnyddiwyr. Mae'r ffon chwith yn rheoli symudiad. Mae'r botwm A yn achosi i Mobiko i neidio.
+                Creu Beic y mae'r chwaraewr yn ei reoli.  Mae'r ffon chwith yn rheoli'r symud.  Mae botwm A yn gwneud i'r Beic neidio.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1801,20 +1801,20 @@
       <value>
         <ActorHelp>
           <description>
-            Nid yw Ffon yn symud ond gall guddio o dan y ddaear trwy cau. Na ellir ei anafau pan mae ar gau.
+            Nid yw Ffon yn symud ond gall guddio dan ddaear drwy gau.  Ni ellir ei niweidio pan fydd ar gau.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Ffon sydd wedi ei rheoli gan y defnyddwyr. Mae'r botymau Y ac A  yn agor a chau y Ffon. Mae'r botwm B yn saethu taflegryn.
+                Creu Ffon y mae'r chwaraewr yn ei rheoli.  Mae botymau Y ac A yn agor a chau'r Ffon.  Mae botwm B yn tanio taflegryn.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1855,20 +1855,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Swb yn gweithio o dan y dwr.
+            Mae'r Llong Danfor yn gweithio orau dan y dŵr.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Swb sy'n cael ei rheoli gan y defnyddiwr. Mae'r ffon chwith yn rheoli symudiad. Mae'r botymau Y ac A yn arwynebedd a deifio.
+                Creu Llong Danfor y mae'r chwaraewr yn ei rheoli.  Mae'r ffon chwith yn rheoli'r symud.  Mae botymau Y ac A yn codi i'r wyneb ac yn plymio.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1909,19 +1909,19 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Ffaniau yn gallu cael eu rhaglenni i wthio gwrthrychau i fwrdd neu i dynnu tuag atyn nhw.
+            Gellir rhaglennu Ffaniau i wthio gwrthrychau i ffwrdd neu eu tynnu i mewn.
           </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Creuwch Olau sy'n edrych am ac yn dilyn soseri.
+                Creu Ffan sy'n chwilio am soseri ac yn eu dilyn.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1954,14 +1954,14 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Octo yn gymeriad llithrig sy'n caru'r mor.
+            Cymeriad llithrig sy'n caru'r môr yw Octo.
           </description>
           <upid>filter.octopus</upid>
           <programs>
 
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Creuwch octopws sy'n gallu cuddliwio a throi ei hun yn ôl I'r arfer eto.</description>
+              <description>Creu octopws sy'n gallu cuddliwio ei hun a throi'n ôl i normal eto.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1987,7 +1987,7 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Creuwch octopws sy'n saethu inc.</description>
+              <description>Creu octopws sy'n saethu inc.</description>
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2027,13 +2027,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch olau sy'n edrych am ac yn dilyn soseri.
+                Creu Golau sy'n chwilio am soseri ac yn eu dilyn.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2067,20 +2067,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r Wisp yn symud yn gyflym ac yn gadael llwybrau goleuedig tu ol iddo.
+            Mae'r Wisp yn symud yn gyflym gan adael olion disglair ar ei ôl.
           </description>
           <upid>filter.wisp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Wisp sy'n edrych am ac yn dilyn soseri.
+                Creu Wisp sy'n chwilio am wisps eraill ac yn eu dilyn.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2114,20 +2114,20 @@
       <value>
         <ActorHelp>
           <description>
-            Soser yw'r cymeriad fwyaf cyflym a sionc. Gallent newid cyfeiriad yn syth.
+            Soser yw'r cymeriad cyflymaf a mwyaf sionc. Gall newid cyfeiriad ar unwaith.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Soser sy'n dal ac yn symud afalau. Mae'r enghraifft yma yn defnyddio nifer o dudalenau.
+                Creu Soser sy'n cipio afalau ac yn eu symud.  Mae'r enghraifft hon yn defnyddio sawl tudalen.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2163,7 +2163,7 @@
 
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2192,7 +2192,7 @@
 
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2217,13 +2217,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Soser rydych yn gallu gyrru. Mae'r ffon chwith yn rheoli symudiad ac mae'r ffon dde yn saethu.
+                Creu Soser y gallwch ei gyrru.  Mae'r ffon chwith yn rheoli'r symud ac mae'r ffon dde yn saethu.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2265,13 +2265,13 @@
 
             <ExampleProgram>
               <description>
-                Creuwch Blimp sydd wedi ei rheoli gan y defnyddiwyr. Mae'r ffon chwith yn rheoli symudiad.
+                Creu Blimp y mae'r chwaraewr yn ei reoli.  Mae'r ffon chwith yn rheoli'r symud.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2298,20 +2298,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r Balwn yn arnofio yn araf yn yr aer gan edrych dros popeth. Mae hwn yn creu dyfarnwr da am gemau.
+            Mae'r Balŵn yn arnofio'n araf yn yr awyr gan wylio popeth.  Mae hyn yn ei wneud yn ddyfarnwr da mewn gemau.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creuwch Falwn sydd wedi ei rheoli gan y defnyddiwyr. Mae'r ffon chwith yn rheoli symudiad. Mae'r botymau A ac Y yn mynd i fyny ac i lawr.
+                Creu Balŵn y mae'r chwaraewr yn ei reoli.  Mae'r ffon chwith yn rheoli'r symud.  Mae botymau Y ac A yn mynd i fyny ac i lawr.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2352,7 +2352,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Pwc yn gret am gemau cyflym oherwydd mae'n gallu hedfan o gwmpas heb unrhyw ffrithiant ac yn gallu bownsio heb colli cyflymder.
+            Mae'r Pyc yn wych ar gyfer gemau cyflym gan ei fod yn hedfan o gwmpas heb ffrithiant ac yn gallu sboncio heb golli cyflymder.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2368,7 +2368,7 @@
       <value>
         <ActorHelp>
           <description>
-            The PushPad is big and strong.
+            Mae'r Pad Gwthio yn fawr ac yn gryf.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2384,20 +2384,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r Crwban yn gallu hedfan trwy'r aer ac yn gallu cuddio yn ei gragen trwy ddefnyddio gweithredau Agor a Cau. Pryd mae Crwban ar gau ni all unrhyw beth ymosod arno.
+            Mae'r Crwban yn gallu hedfan drwy'r awyr a chuddio yn ei gragen gyda'r gweithredoedd Agor a Cau.  Pan fydd y Crwban ar gau, ni ellir ymosod arno.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Creu Crwban rydych yn gallu gyrru. Mae'r ffon chwith yn rheoli symudiad. Mae'r botwn A yn achosi'r Crwban i guddio yn ei gragen, tra bod bwtwn Y yn ei agor.
+                Creu Crwban y gallwch ei yrru.  Mae'r ffon chwith yn rheoli'r symud.  Mae botwm A yn gwneud i'r Crwban guddio yn ei gragen, ac mae botwm Y yn ei hagor.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2438,7 +2438,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r pysgodyn yn well mewn dwr. Ar y ddaear mae'n sownd.
+            Mae'r Pysgodyn ar ei orau mewn dŵr.  Ar y tir mae'n sownd.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2454,7 +2454,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r Cwmwl yn barch o ein tywydd Redmond.
+            Mae'r Cwmwl er anrhydedd i'n tywydd yn Redmond.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2470,7 +2470,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae gan y Ffrwydryn sbigynnau all cael eu cadw'n agored neu eu encilgar. Defnyddio y gweithred Agor i ddangos sbigynnau ac y weithred Cau i guddio nhw.
+            Mae gan y Ffrwydryn bigau y gellir eu dangos neu eu tynnu'n ôl.  Defnyddiwch y weithred Agor i ddangos y pigau a'r weithred Cau i'w cuddio.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2486,7 +2486,7 @@
       <value>
         <ActorHelp>
           <description>
-            Pam mae cymeriadau eraill yn neidio ar y drwm maent yn cael ei lawnsio i'r awyr.
+            Pan fydd cymeriadau eraill yn neidio ar y drwm, cânt eu lansio i'r awyr.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2502,7 +2502,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r lloeren yn creu ffrind gret i'r Soser.
+            Mae'r Sputnik yn gydymaith gwych i'r Soser.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2518,7 +2518,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Coed hefyd yn callu cael eu rhaglenni.
+            Gellir rhaglennu coed hefyd.
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2534,7 +2534,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Coed hefyd yn callu cael eu rhaglenni.
+            Gellir rhaglennu coed hefyd.
           </description>
           <upid>filter.yucca1</upid>
           <programs>
@@ -2550,7 +2550,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            Gellir rhaglennu coed hefyd.
           </description>
           <upid>filter.yucca3</upid>
           <programs>
@@ -2566,7 +2566,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Coed hefyd yn callu cael eu rhaglenni.
+            Gellir rhaglennu coed hefyd.
           </description>
           <upid>filter.yucca2</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r afal yn blasu'n gret ac mae nhw'n hwyl i lawnsio.
+            Mae afalau'n blasu'n wych ac mae'n hwyl eu lansio.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Rhewfrynoedd yn arnofio mewn dwr.
+            Mae mynyddoedd iâ yn arnofio mewn unrhyw ddŵr.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2614,7 +2614,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Cerrig yn gallu cael eu rhaglenni fel popeth arall.
+            Gellir rhaglennu cerrig yn union fel popeth arall.
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            Gall Cerrig Igneaidd cael eu rhaglenni i ymateb i weithredau lle dim ond y Crwydryn all berfformio.
+            Gellir rhaglennu cerrig igneaidd i ymateb i weithredoedd na all neb ond y Crwydryn eu gwneud.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Gall Cerrig Gwaddodol cael eu rhaglenni i ymateb i weithredau lle dim ond y Crwydryn all performio.
+            Gellir rhaglennu cerrig gwaddod i ymateb i weithredoedd na all neb ond y Crwydryn eu gwneud.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2662,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae carreg anadnabyddys sydd wedi cael ei scanio gan y Crwydryn wedi cael ei darganfod i fod yn Carreg Igneaidd.
+            Carreg anhysbys sydd, ar ôl i Grwydryn ei Sganio, yn troi allan i fod yn garreg Igneaidd.
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae carreg anadnabyddys sydd wedi cael ei scanio gan y Crwydryn wedi cael ei darganfod i fod yn Carreg Igneaidd.
+            Carreg anhysbys sydd, ar ôl i Grwydryn ei Sganio, yn troi allan i fod yn garreg Waddod.
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2694,7 +2694,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Ser yn gallu cael eu rhaglenni fel popeth arall.
+            Gellir rhaglennu sêr yn union fel popeth arall.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2710,7 +2710,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae Ceiniogau yn 'anghenreidiol' am bob gem arced clasurol.
+            Mae darnau arian yn "hanfodol" ym mhob gêm arcêd glasurol.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2726,7 +2726,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rhaglennwch neu ciciwch hi o gwmpas. Yn y pen draw, mae'n pel.
+            Rhaglennwch hi neu ciciwch hi o gwmpas. Y naill ffordd neu'r llall, pêl yw hi.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2742,19 +2742,19 @@
       <value>
         <ActorHelp>
           <description>
-            The Castle doesn't move much.
+            Nid yw'r Castell yn symud llawer.
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Creuwch gastell a fydd yn chwythu i fyny pryd fydd rhywbeth yn bwmpio i fewn iddo.
+                Creu Castell sy'n ffrwydro pan fydd rhywbeth yn ei daro.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2781,7 +2781,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae rhain yn gweithio'n dda am pecynau iechyd.
+            Mae'r rhain yn gweithio'n wych fel pecynnau iechyd.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2797,7 +2797,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae rhain yn gweithio'n dda fel pecyn ammo.
+            Mae'r rhain yn gweithio'n wych fel pecynnau bwledi.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae ffattri ACME yn gwneud tirnod gwych am unrhyw gem.
+            Mae ffatri ACME yn dirnod gwych mewn unrhyw gêm.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2829,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r Hwt yn gwneud tirnod gwych am unrhyw gem.
+            Mae'r Cwt yn dirnod gwych mewn unrhyw gêm.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r llwybrau yn hyblug iawn. Gallwch defnyddio nhw i greu llwybr i bot ei ddilyn. Mae llwybrau cyffredyn yn anweladwy pan mae'r gem yn rhedeg. Pan rydych chi'n rhaglennu'r bot i dilyn llwybr gallwch dweud pa lliw llwybr i ddilyn. Gall lliw y llwybrau cael ei newid yr un ffordd mae lliw bot yn newid. yn yr opsiynnau byd gallwch gwirio debug dilyn llwybr i arddangos y llwybrau cyffredyn anweladwy pan bydd eich byd yn rhedeg.
+            Mae llwybrau'n hyblyg iawn.  Gallwch eu defnyddio i osod llwybr i fot ei ddilyn.  Fel arfer mae llwybrau'n anweledig ond gallwch eu troi'n ffyrdd neu'n waliau drwy newid Math y Llwybr.  Wrth raglennu bot i ddilyn llwybr, gallwch ddweud wrtho pa liw llwybr i'w ddilyn os hoffech.  Gallwch newid lliw llwybr yn yr un ffordd â lliw bot.  Yng Ngosodiadau'r Byd gallwch dicio Dadfygio Dilyn Llwybr i ddangos y llwybrau anweledig tra bydd eich byd yn rhedeg.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r llwybrau yn hyblug iawn. Gallwch defnyddio nhw i greu llwybr i bot ei ddilyn. Mae llwybrau cyffredyn yn anweladwy pan mae'r gem yn rhedeg. Pan rydych chi'n rhaglennu'r bot i dilyn llwybr gallwch dweud pa lliw llwybr i ddilyn. Gall lliw y llwybrau cael ei newid yr un ffordd mae lliw bot yn newid. yn yr opsiynnau byd gallwch gwirio debug dilyn llwybr i arddangos y llwybrau cyffredyn anweladwy pan bydd eich byd yn rhedeg.
+            Mae llwybrau'n hyblyg iawn.  Gallwch eu defnyddio i osod llwybr i fot ei ddilyn.  Fel arfer mae llwybrau'n anweledig pan fydd y gêm yn rhedeg.  Wrth raglennu bot i ddilyn llwybr, gallwch ddweud wrtho pa liw llwybr i'w ddilyn os hoffech.  Gallwch newid lliw llwybr yn yr un ffordd â lliw bot.  Yng Ngosodiadau'r Byd gallwch dicio Dadfygio Dilyn Llwybr i ddangos y llwybrau anweledig tra bydd eich byd yn rhedeg.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2896,7 +2896,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r llwybrau yma yn gadael i chi greu hewlydd yn eich byd gem.
+            Mae'r llwybrau hyn yn gadael i chi greu ffyrdd ym myd eich gêm.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2913,7 +2913,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mae'r llwybrau yma yn gadael i chi greu waliau yn eich byd gem. Gan godi neu gostwng y cnot gallwch rheolu faint mor dal yw'r waliau.
+            Mae'r llwybrau hyn yn gadael i chi greu waliau ym myd eich gêm.  Drwy godi a gostwng y nod gallwch reoli pa mor uchel yw'r waliau.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2930,20 +2930,20 @@
       <value>
         <ActorHelp>
           <description>
-            Mae crwydryn o mawrth yn gallu perfformio symudiad arbennig (pelydryn, sgan, archwilio, llun) ar fathau o creigiau ar fawrth.
+            Crwydryn Mawrth sy'n gallu gwneud gweithredoedd arbennig (Pelydru, Sganio, Archwilio, Llun) ar fathau o gerrig Mawrth.
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Symidiadau syml ac bwtwmau mapio ar gyfer crwydryn sy'n cyflawni swyddogaeth.
+                Rheolyddion symud sylfaenol a botymau ar gyfer Crwydryn sy'n gwbl weithredol.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2988,13 +2988,13 @@
 
             <ExampleProgram>
               <description>
-                Creu crwydryn sydd yn darganfod ac yn sganio craid anhysbys.
+                Creu Crwydryn sy'n chwilio am gerrig anhysbys ac yn eu sganio.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Hyn yw esboniad y dudalen. Nid yw'n cael ei ddefnyddio mewn HelpActor on yn cael ei ddefnyddio mewn help rhaglenni.
+                    Dyma ddisgrifiad y dudalen.  Ni chaiff ei ddefnyddio yn ActorHelp ond caiff ei ddefnyddio yn y cymorth rhaglennu.
                   </description>
                   <reflexes>
                     <reflex>

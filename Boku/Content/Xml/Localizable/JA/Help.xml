@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -17,7 +17,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>アップルにぶつかる時,それを食べる。</description>
+      <description>アップルにぶつかった時、それを食べる。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>スコアに１００ポイントある時、ゲームに勝って終わり。</description>
+      <description>スコアが１００点になった時、ゲームに勝つ。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>プレーヤー１のコントローラーのAボタンをおした時、ピングのミサイルを上へうつ。</description>
+      <description>プレーヤー１がAボタンをおした時、ピンクのミサイルを真上へうつ。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>このタイプの水の上にいる時、ジャンプを１回する。</description>
+      <description>このタイプの水の上にいる時、ジャンプを１回する。ジャンプできるキャラクターだけ。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>５秒までのランダムな時間待った時、岩をハッシャする。</description>
+      <description>０秒から５秒の間のランダムな時間がたったら、岩をハッシャする。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>５秒から１０秒の間のランダムか時間待った時、コインをハッシャする。</description>
+      <description>５秒から１０秒の間のランダムな時間がたったら、コインをハッシャする。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>スターをつかんだ時、ページ２へ　イドウする。</description>
+      <description>スターをつかんだ時、ページ２に切りかえる。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>ウイスプにたまが当たった時、それをノックアウトする。</description>
+      <description>うったたまがウィスプに当たった時、それをノックアウトする。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>マインに、たまが当たった時、それを消す。</description>
+      <description>うったたまがスプトニックに当たった時、それを消す。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>たまがシップに当たった時、ポイントをへらす。</description>
+      <description>うったたまがシップに当たった時、１点引く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーの左ステックを動かしたとき、空中で上がったり下がったりする。</description>
+      <description>コントローラーの左スティックを動かしたとき、空中で上がったり下がったりする。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーの左ステックを動かしたとき、右に回転する。</description>
+      <description>コントローラーの左スティックを動かしたとき、右に回転する。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーの右ステックを動かしたときに、南北だけに動く。</description>
+      <description>コントローラーの右スティックを動かしたときに、南北だけに動く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーの右ステックを動かしたときに、南西だけに動く。</description>
+      <description>コントローラーの右スティックを動かしたときに、東西だけに動く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーのLボタンをおしたときに、前にゆっくり動く。</description>
+      <description>コントローラーの左トリガーをおしたときに、前にゆっくり動く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーのRボタンをおしたときに、前に速く動く。</description>
+      <description>コントローラーの右トリガーをおしたときに、前に速く動く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>コントローラーの左ステックを動かしたとき、動く。</description>
+      <description>コントローラーの左スティックを動かしたとき、動く。</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,14 +870,14 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu is a little slow and has trouble getting up steep slopes.
+            Koduはちょっとゆっくりで、急な坂をのぼるのがにがて。
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Kodu that finds and eats apples.
+                アップルを見つけて食べるKoduを作る。
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -914,7 +914,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that you can drive.  The left stick controls the movement.  The A button causes Kodu to jump.
+                そうじゅうできるKoduを作る。左スティックで動かして、Aボタンでジャンプする。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -944,7 +944,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that follows red paths.
+                赤い道すじをたどるKoduを作る。
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Kodu that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                ページを使って2つの動きをきりかえるKoduを作る。Aボタンで、赤く光るのと青く光るのをきりかえる。
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>赤く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>青く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1027,18 +1027,18 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            The Clam is a character that can open and close.
+            貝は、開いたり閉じたりできるキャラクター。
           </description>
 
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Create a clam that opens and closes.</description>
+              <description>開いたり閉じたりする貝を作る。</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
 
                 <ExamplePage>
-                  <description>Open and Close</description>
+                  <description>開いたり閉じたり</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Starfish live on land or in water.</description>
+          <description>ヒトデは、りくでも水の中でも生きられる。</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Lily Pads are fun to hop on.</description>
+          <description>スイレンの葉は、とびのると楽しい。</description>
 
           <programs>
           </programs>
@@ -1111,7 +1111,7 @@
         <ActorHelp>
 
           <upid>filter.lilypad</upid>
-          <description>A group of Lily Pads.</description>
+          <description>スイレンの葉の集まり。</description>
           <programs>
           </programs>
 
@@ -1127,7 +1127,7 @@
       <value>
         <ActorHelp>
           <upid>filter.seagrasssingle</upid>
-          <description>Seagrass sways in wind or water currents.</description>
+          <description>海草は、風や水の流れでゆれる。</description>
 
           <programs>
           </programs>
@@ -1144,7 +1144,7 @@
         <ActorHelp>
 
           <upid>filter.seagrass</upid>
-          <description>A clump of seagrass.</description>
+          <description>海草のかたまり。</description>
 
           <programs>
           </programs>
@@ -1161,7 +1161,7 @@
         <ActorHelp>
 
           <upid>filter.pipeStraight</upid>
-          <description>A straight section of pipe that can link to other pipes.</description>
+          <description>ほかのパイプとつなげられる、まっすぐなパイプ。</description>
 
           <programs>
           </programs>
@@ -1177,7 +1177,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCorner</upid>
-          <description>An “L” shaped section of pipe that can be linked to other pipes.</description>
+          <description>ほかのパイプとつなげられる、「L」の形のパイプ。</description>
 
           <programs>
           </programs>
@@ -1193,7 +1193,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCross</upid>
-          <description>A cross section of pipe that can be linked to other pipes.</description>
+          <description>ほかのパイプとつなげられる、十字のパイプ。</description>
 
           <programs>
           </programs>
@@ -1210,7 +1210,7 @@
         <ActorHelp>
 
           <upid>filter.inkjet</upid>
-          <description>An inky black cloud you can use to obscure things.</description>
+          <description>物をかくすのに使える、インクのように黒い雲。</description>
 
           <programs>
           </programs>
@@ -1226,14 +1226,14 @@
       <value>
         <ActorHelp>
           <description>
-            Cannon is big and slow but very powerful.
+            キャノンは大きくておそいけど、とても力強い。
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Cannon that finds and eats apples.
+                アップルを見つけて食べるキャノンを作る。
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1270,7 +1270,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that you can drive.  Left stick controls the movement.  A button causes Cannon to jump.
+                そうじゅうできるキャノンを作る。左スティックで動かして、Aボタンでジャンプする。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1300,7 +1300,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that follows red paths.
+                赤い道すじをたどるキャノンを作る。
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1323,12 +1323,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that uses Page Switching to alternate between two different behaviours.  Press the A button to switch between glowing red and glowing blue.
+                ページを使って2つの動きをきりかえるキャノンを作る。Aボタンで、赤く光るのと青く光るのをきりかえる。
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>赤く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1348,7 +1348,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>青く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1381,14 +1381,14 @@
       <value>
         <ActorHelp>
           <description>
-            Flyfish hovers and turns quickly - great for snappy action.
+            フライフィッシュはうかんで、すばやく向きをかえる。テンポのいいアクションにぴったり。
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that finds and eats apples.
+                アップルを見つけて食べるフライフィッシュを作る。
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1425,7 +1425,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that you can drive.  The left stick controls movement.
+                そうじゅうできるフライフィッシュを作る。左スティックで動かす。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1448,7 +1448,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that follows red paths.
+                赤い道すじをたどるフライフィッシュを作る。
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1471,12 +1471,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Flyfish that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                ページを使って2つの動きをきりかえるフライフィッシュを作る。Aボタンで、赤く光るのと青く光るのをきりかえる。
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>赤く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1496,7 +1496,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>青く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1529,14 +1529,14 @@
       <value>
         <ActorHelp>
           <description>
-            Jet normally cruises along close to the ground, but you can program it to Move Up and Down.
+            ジェットはふつう地面の近くをとぶけど、上下に動くようにプログラムできる。
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Jet that finds and eats apples.
+                アップルを見つけて食べるジェットを作る。
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
@@ -1573,7 +1573,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that you can drive.  The left stick controls movement.
+                そうじゅうできるジェットを作る。左スティックで動かす。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1596,7 +1596,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that follows green paths.
+                緑の道すじをたどるジェットを作る。
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
@@ -1619,12 +1619,12 @@
 
             <ExampleProgram>
               <description>
-                Create a Jet that uses pages to switch between two different behaviors.  Press the A button to switch between glowing red and glowing blue.
+                ページを使って2つの動きをきりかえるジェットを作る。Aボタンで、赤く光るのと青く光るのをきりかえる。
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Glow red.</description>
+                  <description>赤く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1644,7 +1644,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Glow blue.</description>
+                  <description>青く光る。</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1677,14 +1677,14 @@
       <value>
         <ActorHelp>
           <description>
-            Ship is a boat that can float on top of water, but can't move on land.
+            シップは水にうかぶ船だけど、りくの上は動けない。
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Ship that you can drive.  The left stick controls the movement.
+                そうじゅうできるシップを作る。左スティックで動かす。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1707,7 +1707,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Ship that wanders around creating apples every 10 seconds.
+                歩き回りながら、10秒ごとにアップルを作るシップを作る。
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
@@ -1754,14 +1754,14 @@
       <value>
         <ActorHelp>
           <description>
-            Cycle is quick, can climb steep hills, and can jump.
+            サイクルは速くて、急な山ものぼれて、ジャンプもできる。
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Cycle that is user controlled.  The left stick controls the movement.  The A button causes Mobiko to jump.
+                プレーヤーがそうじゅうするサイクルを作る。左スティックで動かして、Aボタンでジャンプする。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1801,14 +1801,14 @@
       <value>
         <ActorHelp>
           <description>
-            Stick doesn't move but can hide underground by closing.  Invulnerable when closed.
+            スティックは動かないけど、閉じると地面にかくれる。閉じている間はむてき。
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Stick that is user controlled.  The Y and A buttons open and close the Stick.  The B button fires a missile.
+                プレーヤーがそうじゅうするスティックを作る。YボタンとAボタンで開いたり閉じたりして、Bボタンでミサイルをうつ。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1855,14 +1855,14 @@
       <value>
         <ActorHelp>
           <description>
-            Sub works best under water.
+            サブマリンは水の中が一番とくい。
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Sub that is user controlled.  The left stick controls movement.  The Y and A buttons surface and dive.
+                プレーヤーがそうじゅうするサブマリンを作る。左スティックで動かして、YボタンとAボタンでうかんだりもぐったりする。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1909,13 +1909,13 @@
       <value>
         <ActorHelp>
           <description>
-            Fans can be programmed to push objects away or pull them in.
+            ファンは、物をおしのけたり、すいよせたりするようにプログラムできる。
           </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Create a Light that looks for and follows saucers.
+                UFOを探して追いかけるファンを作る。
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -1954,14 +1954,14 @@
       <value>
         <ActorHelp>
           <description>
-            Octo is a slippery character who loves the sea.
+            タコは、海が大好きなぬるぬるしたキャラクター。
           </description>
           <upid>filter.octopus</upid>
           <programs>
             
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Create an octopus that can camouflage itself and turn back to normal again.</description>
+              <description>カモフラージュして、また元にもどれるタコを作る。</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1987,7 +1987,7 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Create an octopus that shoots ink.</description>
+              <description>インクをうつタコを作る。</description>
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2020,14 +2020,14 @@
       <value>
         <ActorHelp>
           <description>
-            The Light moves fast and can light up the world.
+            ライトは速く動いて、ワールドを照らせる。
           </description>
           <upid>filter.light</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Light that looks for and follows saucers.
+                UFOを探して追いかけるライトを作る。
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -2067,14 +2067,14 @@
       <value>
         <ActorHelp>
           <description>
-            The Wisp moves fast leaving glowing trails behind.
+            ウィスプは、光るあとを残しながら速く動く。
           </description>
           <upid>filter.wisp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Wisp that looks for and follows other wisps.
+                ほかのウィスプを探して追いかけるウィスプを作る。
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -2114,14 +2114,14 @@
       <value>
         <ActorHelp>
           <description>
-            Saucer is the fastest and most nimble character. They can change direction instantly.
+            UFOは一番速くて身軽なキャラクター。いっしゅんで向きをかえられる。
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Saucer that grabs and moves apples.  This examples uses multiple pages.
+                アップルをつかんで運ぶUFOを作る。このサンプルはいくつかのページを使う。
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
@@ -2217,7 +2217,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Saucer that you can drive.  The left stick controls movement and the right stick shoots.
+                そうじゅうできるUFOを作る。左スティックで動かして、右スティックでうつ。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2258,14 +2258,14 @@
       <value>
         <ActorHelp>
           <description>
-            The Blimp flies around slowly.
+            ひこう船はゆっくりとび回る。
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Blimp that is user controlled.  The left stick controls movement.
+                プレーヤーがそうじゅうするひこう船を作る。左スティックで動かす。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2298,14 +2298,14 @@
       <value>
         <ActorHelp>
           <description>
-            The Balloon floats slowly in the air watching over everything.  This makes it a good referee for games.
+            バルーンは空をゆっくりうかんで、みんなを見守る。ゲームのしんぱんにぴったり。
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Balloon that is user controlled.  The left stick controls movement.  The Y and A buttons go up and down.
+                プレーヤーがそうじゅうするバルーンを作る。左スティックで動かして、YボタンとAボタンで上がったり下がったりする。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2352,7 +2352,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Puck is great for fast games since it flies around with no friction and can bounce without losing speed.
+            パックはまさつなしでとび回り、はねかえっても速さが落ちないので、速いゲームにぴったり。
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2368,7 +2368,7 @@
       <value>
         <ActorHelp>
           <description>
-            The PushPad is big and strong.
+            プッシュパッドは大きくて力持ち。
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2384,14 +2384,14 @@
       <value>
         <ActorHelp>
           <description>
-            The Turtle can fly through the air and can hide in its shell using the Open and Close actions.  When the Turtle is closed it is invulnerable to attack.
+            タートルは空をとべて、「開く」と「閉じる」でこうらにかくれられる。閉じている間はこうげきがきかない。
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Turtle that you can drive.  The left stick controls movement.  The A button causes the Turtle to hide in its shell, while the Y button opens it.
+                そうじゅうできるタートルを作る。左スティックで動かす。Aボタンでこうらにかくれて、Yボタンで開く。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2438,7 +2438,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Fish does best in water.  On land its just stranded.
+            フィッシュは水の中が一番とくい。りくでは動けない。
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2454,7 +2454,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Cloud is in honor of our Redmond weather.
+            クラウドは、レドモンドの天気にちなんだキャラクター。
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2470,7 +2470,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Mine has spikes which can be exposed or withdrawn.  Use the Open action to show the spikes and the Close action to hide them.
+            マインには、出したり引っこめたりできるトゲがある。「開く」でトゲを出して、「閉じる」でかくす。
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2486,7 +2486,7 @@
       <value>
         <ActorHelp>
           <description>
-            When other characters jump on the drum they get launched into the air.
+            ほかのキャラクターがドラムの上にとびのると、空中へはじきとばされる。
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2502,7 +2502,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Sputnik makes a great companion to the Saucer.
+            スプトニックは、UFOのいいなかま。
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2518,7 +2518,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            ツリーもプログラムできる。
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2534,7 +2534,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            ツリーもプログラムできる。
           </description>
           <upid>filter.yucca1</upid>
           <programs>
@@ -2550,7 +2550,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            ツリーもプログラムできる。
           </description>
           <upid>filter.yucca3</upid>
           <programs>
@@ -2566,7 +2566,7 @@
       <value>
         <ActorHelp>
           <description>
-            Trees can also be programmed.
+            ツリーもプログラムできる。
           </description>
           <upid>filter.yucca2</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Apple tastes great and they're fun to launch.
+            アップルはおいしくて、ハッシャするのも楽しい。
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ice Bergs float in any water.
+            アイスバーグは、どんな水にもうかぶ。
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2614,7 +2614,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rocks can be programmed just like everything else.
+            岩も、ほかのものと同じようにプログラムできる。
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            Igneous rocks can be programmed to respond to actions only the Rover can perform.
+            カセイ岩は、ローバーだけができるアクションにはんのうするようにプログラムできる。
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Sedimentary rocks can be programmed to respond to actions only the Rover can perform.
+            タイセキ岩は、ローバーだけができるアクションにはんのうするようにプログラムできる。
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2662,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            An unknown rock that when Scanned by a Rover is revealed to be an Igneous rock.  
+            ローバーがスキャンすると、カセイ岩だとわかる見知らぬ岩。  
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            An unknown rock that when Scanned by a Rover is revealed to be a Sedimentary rock.  
+            ローバーがスキャンすると、タイセキ岩だとわかる見知らぬ岩。  
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2694,7 +2694,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stars can be programmed just like everything else.
+            スターも、ほかのものと同じようにプログラムできる。
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2710,7 +2710,7 @@
       <value>
         <ActorHelp>
           <description>
-            Coins are a "must have" for every classic arcade game.
+            コインは、むかしながらのアーケードゲームに「かかせない」もの。
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2726,7 +2726,7 @@
       <value>
         <ActorHelp>
           <description>
-            Program it or just kick it around. Either way, it's a ball.
+            プログラムしてもいいし、けって遊んでもいい。どっちにしても、ボールだよ。
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2742,13 +2742,13 @@
       <value>
         <ActorHelp>
           <description>
-            The Castle doesn't move much.
+            キャッスルはあまり動かない。
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Create a Castle that blows up when something bumps into it.
+                何かがぶつかるとバクハツするキャッスルを作る。
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2781,7 +2781,7 @@
       <value>
         <ActorHelp>
           <description>
-            These work great for health packs.
+            体力の回復アイテムにぴったり。
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2797,7 +2797,7 @@
       <value>
         <ActorHelp>
           <description>
-            These work great as ammo packs.
+            だんやくのアイテムにぴったり。
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            The ACME factory makes a great landmark for any game.
+            ACMEのファクトリは、どんなゲームでもいい目印になる。
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2829,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Hut makes a great landmark for any game.
+            ハットは、どんなゲームでもいい目印になる。
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible but they can be changed into roads or walls by changing the Path Type.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            道すじはいろいろなことに使える。ロボットが進む道を決められる。道すじはふつう見えないけど、道すじのタイプをかえると、道路やかべにできる。ロボットに道すじをたどるようにプログラムするとき、どの色の道すじをたどるかも指定できる。道すじの色は、ロボットの色と同じようにかえられる。ワールドのせっていで「道すじの動きをデバッグ」をチェックすると、実行中も道すじが見える。
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible when the game is running.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            道すじはいろいろなことに使える。ロボットが進む道を決められる。道すじは、ゲーム中はふつう見えない。ロボットに道すじをたどるようにプログラムするとき、どの色の道すじをたどるかも指定できる。道すじの色は、ロボットの色と同じようにかえられる。ワールドのせっていで「道すじの動きをデバッグ」をチェックすると、実行中も道すじが見える。
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2879,7 +2879,7 @@
       <value>
         <ActorHelp>
           <description>
-            Flora paths allow you to lay out patterns of flowers in your world.
+            植物の道すじを使うと、ワールドに花のもようをならべられる。
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2896,7 +2896,7 @@
       <value>
         <ActorHelp>
           <description>
-            These paths allow you to create roads in your game world.
+            この道すじで、ゲームのワールドに道路を作れる。
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2913,7 +2913,7 @@
       <value>
         <ActorHelp>
           <description>
-            These paths allow you to create walls in your game world.  By raising and lowering the node you can control how high the walls are.
+            この道すじで、ゲームのワールドにかべを作れる。道すじポイントを上げ下げすると、かべの高さがかわる。
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2930,14 +2930,14 @@
       <value>
         <ActorHelp>
           <description>
-            A Mars Rover that can perform special actions (Beam, Scan, Inspect, Photo) on Mars rock types.
+            火星の岩にとくべつなアクション（ビーム、スキャン、チョウサ、写真）ができる火星ローバー。
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Basic movement controls and button mappings for a fully-functional Rover.
+                ローバーのきほんの動かし方と、ボタンのわりあて。
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
@@ -2988,7 +2988,7 @@
 			
 			<ExampleProgram>
               <description>
-                Create a Rover that finds and scans unknown rocks.
+                見知らぬ岩を見つけてスキャンするローバーを作る。
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>

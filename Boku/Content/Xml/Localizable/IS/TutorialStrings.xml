@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -7,6 +7,7 @@
     <Crumb id="HomeMenu0">
       <gamepadText>Ýttu á &lt;start&gt; til að fara í heimavalmynd.</gamepadText>
       <mouseText>Ýttu á [esc] til að fara í heimavalmynd.</mouseText>
+      <touchText>Snertu neðst á skjánum til að fara í heimavalmynd.</touchText>
     </Crumb>
 
 
@@ -15,92 +16,83 @@
     <Crumb id="MouseCameraMove0">
       <gamepadText>Ýttu á &lt;back&gt; til að geta breytt.</gamepadText>
       <mouseText>Ýttu á [esc] til að geta breytt.</mouseText>
-      <touchText>Snertu [hér] til að geta breytt.</touchText>
+      <touchText>Snertu neðst á skjánum til að geta breytt.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Ýttu á &lt;back&gt; til að geta breytt.</gamepadText>
+      <mouseText>Ýttu á [esc] til að geta breytt.</mouseText>
+      <touchText>Snertu neðst á skjánum til að geta breytt.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
       <gamepadText>Ýttu á &lt;back&gt; til að geta breytt.</gamepadText>
       <mouseText>Ýttu á [esc] til að geta breytt.</mouseText>
-      <touchText>Snertu [hér] til að geta breytt.</touchText>
+      <touchText>Snertu neðst á skjánum til að geta breytt.</touchText>
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
       <gamepadText>Veldu TAKA UPP ÞRÁÐINN og ýttu á &lt;a&gt;.</gamepadText>
       <mouseText>Smelltu á TAKA UPP ÞRÁÐINN.</mouseText>
+      <touchText>Sláðu á TAKA UPP ÞRÁÐINN.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
       <gamepadText>Veldu HLAÐA HEIMI og ýttu á &lt;a&gt;.</gamepadText>
       <mouseText>Smelltu á HLAÐA HEIMI.</mouseText>
+      <touchText>Sláðu á HLAÐA HEIMI.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
       <gamepadText>Veldu VALKOSTIR og ýttu á &lt;a&gt;.</gamepadText>
       <mouseText>Smelltu á VALKOSTIR.</mouseText>
+      <touchText>Sláðu á VALKOSTIR.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
       <gamepadText>Veldu HJÁLP og ýttu á &lt;a&gt;.</gamepadText>
       <mouseText>Smelltu á HJÁLP.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Veldu SHARE og ýttu á &lt;a&gt;.</gamepadText>
-      <mouseText>Smelltu á SHARE.</mouseText>
+      <touchText>Sláðu á HJÁLP.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Ýttu á &lt;start&gt; til að taka þátt í deilifundi.</gamepadText>
-      <mouseText>Ýttu á &lt;enter&gt; eða smelltu á opnu dyrnar til að vera með á deilifundi.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
-      <mouseText>Ýttu á &lt;esc&gt; til að snúa aftur til aðalvalmyndar.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Ýttu á &lt;back&gt; til að yfirgefa deilifund.</gamepadText>
-      <mouseText>Ýttu á &lt;esc&gt; til að yfirgefa deilifund.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
       <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
       <mouseText>Ýttu á [esc] eða smelltu utan við valmyndina til að snúa aftur til aðalvalmyndar.</mouseText>
+      <touchText>Ýttu á [esc] eða sláðu utan við valmyndina til að snúa aftur til aðalvalmyndar.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
       <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
       <mouseText>Ýttu á [esc] til að snúa aftur til aðalvalmyndar.</mouseText>
+      <tapText>Sláðu neðst í vinstra hornið til að snúa aftur til aðalvalmyndar.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
       <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
       <mouseText>
-        Smelltu á grænu örvarnar til að fletta, smelltu á flögu leiks til að velja leikinn.
-        Notaðu [leftarrow][rightarrow] til að fletta, ýttu á [enter] til velja leik.
+        Smelltu á grænu örvarnar til að fletta, smelltu á mynd leiks til að velja leikinn.
+        Notaðu [leftarrow][rightarrow] til að fletta, ýttu á [enter] til að velja leikinn.
       </mouseText>
+      <touchText>Sláðu á grænu örvarnar eða dragðu til að fletta, sláðu á mynd leiks til að velja hann.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
       <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
       <mouseText>Ýttu á [esc] til að snúa aftur til aðalvalmyndar.</mouseText>
+      <touchText>Ýttu á [esc] til að snúa aftur til aðalvalmyndar.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
       <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til heimavalmyndar.</gamepadText>
       <mouseText>Ýttu á [esc] til að snúa aftur til heimavalmyndar.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Ýttu á &lt;b&gt; til að snúa aftur til aðalvalmyndar.</gamepadText>
-      <mouseText>Ýttu á [esc] til að snúa aftur til aðalvalmyndar.</mouseText>
+      <touchText>Ýttu á [esc] til að snúa aftur til heimavalmyndar.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
@@ -291,13 +283,18 @@
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
       <mouseText>Smelltu á Færa myndavél &lt;cameramove&gt;</mouseText>
-      <touchText>Sláðu  á Færa myndavél &lt;cameramove&gt;</touchText>
+      <touchText>Sláðu á Færa myndavél &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
       <mouseText>Smelltu á Hlutatækið &lt;ObjectEdit&gt; í valmyndinni fyrir neðan til að bæta við eða forrita hluti.</mouseText>
       <touchText>Sláðu á Hlutatækið &lt;ObjectEdit&gt; í valmyndinni fyrir neðan til að bæta við eða forrita hluti.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu utan við valmyndina eða ýttu á [Esc] til að fara aftur í Hlutatækið &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Sláðu utan við valmyndina til að fara aftur í Hlutatækið &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
@@ -333,7 +330,7 @@
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
       <mouseText>Smelltu á Vatnstækið &lt;water&gt; í valmyndinni fyrir neðan til að bæta við eða breyta vatni.</mouseText>
-      <touchText>Sláðu  á Vatnstækið &lt;water&gt; í valmyndinni fyrir neðan til að bæta við eða breyta vatni.</touchText>
+      <touchText>Sláðu á Vatnstækið &lt;water&gt; í valmyndinni fyrir neðan til að bæta við eða breyta vatni.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
@@ -347,22 +344,100 @@
       <mouseText>Smelltu á tækið Breyta stillingum heims &lt;worldsettings&gt; í valmyndinni fyrir neðan.</mouseText>
       <touchText>Sláðu á tækið Breyta stillingum heims &lt;worldsettings&gt; í valmyndinni fyrir neðan.</touchText>
     </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Spila leik &lt;play&gt; til að keyra leikinn.</mouseText>
+      <touchText>Sláðu á Spila leik &lt;play&gt; til að keyra leikinn.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Spila leik &lt;play&gt; til að keyra leikinn.</mouseText>
+      <touchText>Sláðu á Spila leik &lt;play&gt; til að keyra leikinn.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Heimavalmynd &lt;homemenu&gt;</mouseText>
+      <touchText>Sláðu á Heimavalmynd &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Heimavalmynd &lt;homemenu&gt;</mouseText>
+      <touchText>Sláðu á Heimavalmynd &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Færa myndavél &lt;cameramove&gt;</mouseText>
+      <touchText>Sláðu  á Færa myndavél &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Hlutatækið &lt;ObjectEdit&gt; í valmyndinni fyrir neðan til að bæta við eða forrita hluti.</mouseText>
+      <touchText>Sláðu á Hlutatækið &lt;ObjectEdit&gt; í valmyndinni fyrir neðan til að bæta við eða forrita hluti.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu utan við valmyndina eða ýttu á [Esc] til að fara aftur í Hlutatækið &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Sláðu utan við valmyndina til að fara aftur í Hlutatækið &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Slóðartækið &lt;paths&gt; í valmyndinni fyrir neðan til að bæta við eða breyta slóðum.</mouseText>
+      <touchText>Sláðu á Slóðartækið &lt;paths&gt; í valmyndinni fyrir neðan til að bæta við eða breyta slóðum.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Landpensilinn &lt;terrainpaint&gt; í valmyndinni fyrir neðan til að bæta við eða mála land.</mouseText>
+      <touchText>Sláðu á Landpensilinn &lt;terrainpaint&gt; í valmyndinni fyrir neðan til að bæta við eða mála land.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Upp/niður tækið &lt;terrainUpDown&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</mouseText>
+      <touchText>Sláðu á Upp/niður tækið &lt;terrainUpDown&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Jafna tækið &lt;terrainsmoothlevel&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</mouseText>
+      <touchText>Sláðu á Jafna tækið &lt;terrainsmoothlevel&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Grófgera tækið &lt;terrainspikeyhilly&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</mouseText>
+      <touchText>Sláðu á Grófgera tækið &lt;terrainspikeyhilly&gt; í valmyndinni fyrir neðan til að breyta landslaginu.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Vatnstækið &lt;water&gt; í valmyndinni fyrir neðan til að bæta við eða breyta vatni.</mouseText>
+      <touchText>Sláðu  á Vatnstækið &lt;water&gt; í valmyndinni fyrir neðan til að bæta við eða breyta vatni.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á Eyðingartækið &lt;deleteobjects&gt; í valmyndinni fyrir neðan til að fjarlægja hluti úr heiminum.</mouseText>
+      <touchText>Sláðu á Eyðingartækið &lt;deleteobjects&gt; í valmyndinni fyrir neðan til að fjarlægja hluti úr heiminum.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Smelltu á tækið Breyta stillingum heims &lt;worldsettings&gt; í valmyndinni fyrir neðan.</mouseText>
+      <touchText>Sláðu á tækið Breyta stillingum heims &lt;worldsettings&gt; í valmyndinni fyrir neðan.</touchText>
+    </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
       <gamepadText>Ýttu á &lt;y&gt; til að velja nýtt efni.</gamepadText>
       <mouseText>Smelltu á tákn efnisvals &lt;materialtype&gt; fyrir ofan tákn tækisins til að velja nýtt efni.</mouseText>
+      <touchText>Sláðu á tákn efnisvals &lt;materialtype&gt; fyrir ofan tákn tækisins til að velja nýtt efni.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
       <gamepadText>Ýttu á &lt;x&gt; til að velja annan pensil.</gamepadText>
-      <mouseText>Smelltu á tákn pensilvals &lt;brushtype&gt; fyrir ofan tákn tækisins til að velja nýjan pensil.</mouseText>
+      <mouseText>Smelltu á tákn penslavals &lt;brushtype&gt; fyrir ofan tákn tækisins til að velja nýjan pensil.</mouseText>
+      <touchText>Sláðu á tákn penslavals &lt;brushtype&gt; fyrir ofan tákn tækisins til að velja nýjan pensil.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
       <gamepadText>Ýttu á &lt;y&gt; til að velja nýjan lit vatns.</gamepadText>
       <mouseText>Smelltu á tákn vatnsvals &lt;watertype&gt; fyrir ofan tákn tækisins til að velja nýjan lit á vatnið.</mouseText>
+      <touchText>Sláðu á tákn vatnsvals &lt;watertype&gt; fyrir ofan tákn tækisins til að velja nýjan lit á vatnið.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
@@ -370,31 +445,52 @@
     <Crumb id="MouseTerrainPaint1">
       <gamepadText>Notaðu gikki til að velja efni og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja efni. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða efni, sláðu til að velja.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
       <gamepadText>Notaðu gikki til að velja vatn og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja vatn. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða vatn, sláðu til að velja.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
       <gamepadText>Notaðu gikki til að velja pensil og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja pensil. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða pensla, sláðu til að velja.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Notaðu gikki til að velja efni og ýttu á &lt;a&gt; til að velja.</gamepadText>
+      <mouseText>Notaðu [leftarrow][rightarrow] til að velja efni. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða efni, sláðu til að velja.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Notaðu gikki til að velja vatn og ýttu á &lt;a&gt; til að velja.</gamepadText>
+      <mouseText>Notaðu [leftarrow][rightarrow] til að velja vatn. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða vatn, sláðu til að velja.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Notaðu gikki til að velja pensil og ýttu á &lt;a&gt; til að velja.</gamepadText>
+      <mouseText>Notaðu [leftarrow][rightarrow] til að velja pensil. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða pensla, sláðu til að velja.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
       <gamepadText>Notaðu gikki til að velja efni og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja efni. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða efni, sláðu til að velja.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
       <gamepadText>Notaðu gikki til að velja vatn og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja vatn. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða vatn, sláðu til að velja.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
       <gamepadText>Notaðu gikki til að velja pensil og ýttu á &lt;a&gt; til að velja.</gamepadText>
       <mouseText>Notaðu [leftarrow][rightarrow] til að velja pensil. Ýttu á [enter] eða smelltu til að velja.</mouseText>
+      <touchText>Dragðu til að skoða pensla, sláðu til að velja.</touchText>
     </Crumb>
 
 
@@ -402,6 +498,7 @@
     <Crumb id="ToolMenuEditObject5">
       <gamepadText>Ýttu á &lt;b&gt; til að hætta.</gamepadText>
       <mouseText>Ýttu á [esc] eða smelltu utan við valmyndina.</mouseText>
+      <touchText>Ýttu á [esc] eða sláðu utan við valmyndina.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
@@ -409,37 +506,43 @@
     <Crumb id="MainMenu5">
       <gamepadText>Veldu aðalvalmynd.</gamepadText>
       <mouseText>Smelltu á aðalvalmynd.</mouseText>
+      <touchText>Sláðu á aðalvalmynd.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
       <gamepadText>Veldu Endurræsa heim.</gamepadText>
       <mouseText>Smelltu á Endurræsa heim.</mouseText>
+      <touchText>Sláðu á Endurræsa heim.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
       <gamepadText>Veldu Breyta heimi.</gamepadText>
       <mouseText>Smelltu á Breyta heimi.</mouseText>
+      <touchText>Sláðu á Breyta heimi.</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
       <gamepadText>Veldu Breyta heimi.</gamepadText>
       <mouseText>Smelltu á Breyta heimi.</mouseText>
+      <touchText>Sláðu á Breyta heimi.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Veldu Breyta heimi.</gamepadText>
+      <mouseText>Smelltu á Breyta heimi.</mouseText>
+      <touchText>Sláðu á Breyta heimi.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
       <gamepadText>Veldu Hlaða heimi.</gamepadText>
       <mouseText>Smelltu á Hlaða heimi.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Veldu Deila með vinum.</gamepadText>
-      <mouseText>Smelltu á Deila með vinum.</mouseText>
+      <touchText>Sláðu á Hlaða heimi.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Færðu bendilinn á staðinn þar sem þú vilt setja nýja hlutinn og ýttu á &lt;a&gt;.</gamepadText>
-      <mouseText>Vinstrismelltu &lt;leftmouse&gt; einhversstaðar til að bæta nýjum hlut við.</mouseText>
+      <mouseText>Vinstrismelltu &lt;leftmouse&gt; einhvers staðar á jörðina til að bæta við nýjum hlut.</mouseText>
+      <touchText>Tvísláðu einhvers staðar á jörðina til að bæta við nýjum hlut.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
@@ -447,11 +550,17 @@
       <gamepadText></gamepadText>
       <mouseText>Ýttu á [esc] til að fara aftur í tækjavalmyndina.</mouseText>
     </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Ýttu á [esc] eða sláðu utan við valmyndina til að fara aftur í tækjavalmyndina.</touchText>
+    </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
       <gamepadText>Ýttu á &lt;B&gt; til að fara til baka.</gamepadText>
       <mouseText>Ýttu á [esc] til að fara til baka.</mouseText>
+      <touchText>Sláðu á bakgrunninn eða ýttu á [esc] til að fara til baka.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
@@ -466,16 +575,34 @@
     <Crumb id="Programming2">
       <gamepadText>Ýttu á &lt;Y&gt; til að fara í forritun.</gamepadText>
       <mouseText>Hægrismelltu á hlutinn og veldu Forrita.</mouseText>
+      <touchText>Tvísláðu á hlutinn og veldu Forrita.</touchText>
 
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Ýttu á &lt;Y&gt; til að fara í forritun.</gamepadText>
+      <mouseText>Hægrismelltu á hlutinn og veldu Forrita.</mouseText>
+      <touchText>Tvísláðu á hlutinn og veldu Forrita.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Sláðu á Forrita.</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
       <gamepadText>Ýttu á &lt;B&gt; til að fara aftur í breytingavalmyndina.</gamepadText>
       <mouseText>Ýttu á [esc] til að fara aftur í breytingavalmyndina.</mouseText>
+      <touchText>Ýttu á [esc] til að fara aftur í breytingavalmyndina.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Ýttu á &lt;B&gt; til að fara aftur í breytingavalmyndina.</gamepadText>
+      <mouseText>Ýttu á [esc] til að fara aftur í breytingavalmyndina.</mouseText>
+      <touchText>Sláðu á bakgrunninn eða ýttu á [esc] til að fara aftur í breytingavalmyndina.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
       <gamepadText>Ýttu á &lt;B&gt; til að fara aftur í breytingavalmyndina.</gamepadText>
       <mouseText>Ýttu á [esc] til að fara aftur í breytingavalmyndina.</mouseText>
+      <touchText>Ýttu á [esc] til að fara aftur í breytingavalmyndina.</touchText>
     </Crumb>
 
 
@@ -492,3 +619,4 @@
 
   </Crumbs>
 </CrumbList>
+

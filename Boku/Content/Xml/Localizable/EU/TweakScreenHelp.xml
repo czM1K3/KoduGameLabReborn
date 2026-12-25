@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Help for Object Edit Tweak Screen-->
+
+  <helpText id="PushRange">
+    <desc>Objektuak bultzatzen diren oinarrizko irismena kontrolatzen du. Objektuaren eskalak ere eragiten du.</desc>
+  </helpText>
+
+  <helpText id="PushStrength">
+    <desc>Objektuak bultzatzeko indarra kontrolatzen du. Indar-aldatzaileek aldatzen dute.</desc>
+  </helpText>
+
+  <helpText id="Rename">
+    <desc>Aldatu pertsonaia honen izena.</desc>
+  </helpText>
+
+  <helpText id="LightRange">
+    <desc>Ezarri argi honek noraino argitzen duen (argietarako bakarrik).</desc>
+  </helpText>
+  <helpText id="SpeedMultiplier">
+    <desc>Doitu robot honen abiadura.
+1.0 balioa lehenetsitako abiadura da.</desc>
+  </helpText>
+  <helpText id="AccelerationMultiplier">
+    <desc>Doitu robot honen azelerazioa.
+1.0 balioa lehenetsitako azelerazioa da.</desc>
+  </helpText>
+  <helpText id="Immobile">
+    <desc>Finkatu robotaren kokapena, ezin dadin inora mugitu.  Biratu egin daiteke.</desc>
+  </helpText>
+  <helpText id="Invulnerable">
+    <desc>Robot hau suntsiezina egiten du.</desc>
+  </helpText>
+  <helpText id="ShowHitPoints">
+    <desc>Aktibatuta badago, barra txiki bat agertuko da robotaren buruaren gainean, zenbat osasun geratzen zaion erakusteko.</desc>
+  </helpText>
+  <helpText id="MaxHitPoints">
+    <desc>Robot honek hasieran dituen osasun-puntuak kontrolatzeko.  Robota kaltetzean jaisten dira eta sendatzean igotzen.</desc>
+  </helpText>
+  <helpText id="Creatable">
+    <desc>Robot bat "Sortzeko modukoa" bada, bi modutan da berezia.
+Lehenik, robot hau klonatzen baduzu, klon guztiek garun bera partekatuko dute: batean egindako aldaketak denetan aplikatzen dira. Sortzeko modukoen eta haien klonen arteko lotura lerro eten gisa ikusten da (editatzean).
+Bigarrenik, beste robot batzuk programa ditzakezu robot hau, bere programazio eta guzti, sortzeko. Oso ona da etengabe etsaiak sortu nahi dituzun arkade-jokoetarako.
+Kontuz: erraz gainditu daiteke munduaren baliabide-muga, eta orduan Sortu ez da gehiago ibiliko.</desc>
+  </helpText>
+  <helpText id="MaxCreated">
+    <desc>Sortzeko modukoetan, jokoan zehar sor daitekeen kopurua mugatzen du. Editatzean jartzen dituzun klonak ez dira zenbatzen; beste robotek jokoan Sortu erabiliz sor ditzaketenak bakarrik mugatzen ditu.</desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>"Heldutako" objektua zein distantziatara eramaten den kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="Bounciness">
+    <desc>Robotak lurraren, hormen edo beste roboten kontra jotzean zenbat errebotatzen duen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="Friction">
+    <desc>Robotak lurraren, hormen edo beste roboten kontra jotzean zenbat irristatzen den kontrolatzen du.</desc>
+  </helpText>
+
+  <helpText id="BlipDamage">
+    <desc>Robot honek jaurtitako tirotxo batek eragiten duen kaltea kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="BlipReloadTime">
+    <desc>Birkarga-denborak kontrolatzen du tirotxo bat jaurti ondoren zenbat itxaron behar den berriro jaurtitzeko.
+Segundotan neurtzen da.</desc>
+  </helpText>
+  <helpText id="BlipRange">
+    <desc>Tirotxoak desagertu aurretik zenbat urruntzen diren kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="BlipSpeed">
+    <desc>Robot honen tirotxoak zein azkar doazen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="BlipsInAir">
+    <desc>Robot honek aldi berean airean zenbat tirotxo izan ditzakeen kontrolatzen du.
+Kopuru hori jaurti ondoren, ezin du berriro jaurti tirotxo batzuek zerbait jo edo irismen-muga gainditu arte.</desc>
+  </helpText>
+
+  <helpText id="MissileDamage">
+    <desc>Robot honen misil batek helburua jotzean zenbat osasun-puntu kentzen dituen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="MissileReloadTime">
+    <desc>Robotak misil bat jaurti eta hurrengoa jaurti arte zenbat itxaron behar duen kontrolatzen du.
+Segundotan neurtzen da.</desc>
+  </helpText>
+  <helpText id="MissileRange">
+    <desc>Misilak desagertu aurretik zenbat urruntzen diren kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="MissileSpeed">
+    <desc>Robot honen misilak zein azkar doazen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="MissilesInAir">
+    <desc>Robot honek aldi berean airean zenbat misil izan ditzakeen kontrolatzen du.
+Kopuru hori jaurti ondoren, ezin du berriro jaurti misil batzuek zerbait jo edo irismen-muga gainditu arte.</desc>
+  </helpText>
+  <helpText id="MissileSmoke">
+    <desc>Robot honen misilek kea botatzen duten kontrolatzen du. Kerik gabeko misilak azkarrago marrazten dira.</desc>
+  </helpText>
+
+  <helpText id="ShieldEffects">
+    <desc>Robot honek zerbait jotzean edo kaltea jasotzean ezkutuaren efektua erakusten den kontrolatzen du.</desc>
+  </helpText>
+
+  <helpText id="Invisible">
+    <desc>Robot hau erakusten den ala ez kontrolatzen du. Beste robotek ikusi eta entzun egin dezakete.</desc>
+  </helpText>
+
+  <helpText id="Ignored">
+    <desc>Beste robotek robot hau ikusi, entzun eta jo dezaketen kontrolatzen du. Mamu-robotek besteak ikusi eta entzun ditzakete, baina ezin dituzte jo.</desc>
+  </helpText>
+
+  <helpText id="Mute">
+    <desc>Desgaitu pertsonaia honen barneko soinu guztiak. Programatutako soinuak entzungo dira. Beste pertsonaiek entzunez hauteman dezakete oraindik.</desc>
+  </helpText>
+
+  <helpText id="StayAboveWater">
+    <desc>Irristatu uraren gainazalean. Desgaitu pertsonaiak uretara hegan jaisten uzteko.</desc>
+  </helpText>
+
+  <helpText id="Hearing">
+    <desc>Pertsonaia honek beste pertsonaiak zein distantziatik entzun ditzakeen kontrolatzen du. Ez du jokalariak entzuten duen soinua aldatzen.</desc>
+  </helpText>
+
+  <helpText id="Camouflaged">
+    <desc>Beste robotek ezin dute robot hau ikusi edo entzun, baina hala ere gauzak jo ditzake.</desc>
+  </helpText>
+  
+  <helpText id="KickStrength">
+    <desc>Robot honek zein gogor ostikatzen dituen objektuak kontrolatzen du.  Ostikada gogorragoak objektua urrunago bidaliko du.</desc>
+  </helpText>
+  <helpText id="KickRate">
+    <desc>Robot honek lehen objektua ostikatu ondoren bigarrena zein azkar ostika dezakeen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="ReScale">
+    <desc>Handitu edo txikitu robota. 1.0 eskala tamaina normala da.</desc>
+  </helpText>
+  <helpText id="GlowStrength">
+    <desc>Pertsonaia honen distira-efektuaren argitasunari eragiten dio. Distira egiten duten pertsonaiek ez dute normalean besteak argiztatzen.</desc>
+  </helpText>
+  <helpText id="GlowLightStrength">
+    <desc>Egin objektu honek besteak benetan argiztatzea distira egiten duenean, eta ezarri efektuaren indarra.</desc>
+  </helpText>
+  <helpText id="GlowEmission">
+    <desc>Ezarri robot honen distirak bere burua zenbat argitzen duen.</desc>
+  </helpText>
+
+  <helpText id="Debug:DisplayLineOfSight">
+    <desc>Pertsonaiak noraezean ibiltzeko, inguratzeko edo urruntzeko programatuta daudenean, bidea oztopatzen duten oztopoak erakusten ditu.</desc>
+  </helpText>
+  <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
+    <desc>Robot honek ikusmena edo entzumena erabiltzen badu, zein robot ikusi eta entzun ditzakeen erakusten du.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Uneko programazio-orria erakusten du robotaren gainean.</desc>
+  </helpText>
+  <helpText id="ShowSensors">
+    <desc>Oraindik ez dago inplementatuta.</desc>
+  </helpText>
+
+  <!-- Help for World Edit Tweak Screen-->
+
+  <helpText id="GlassWalls">
+    <desc>Hesi ikusezin bat sortzen du munduaren ertzetan.  Horrela robotak ez dira mundutik erortzen.
+    
+Globoa, Hodeia, Jet, Argia, Platertxoa, Zepelina, Wisp eta Misila beirazko horman zehar igaro daitezke.</desc>
+  </helpText>
+  <helpText id="ChangeHistory">
+    <desc>Mundu hau aldatu duten pertsonen historia erakusten du.</desc>
+  </helpText>
+  <helpText id="CameraMode">
+    <desc>Jokoa martxan dagoenean kamera nola mugitzen den kontrolatzeko.
+    
+Kokapen finkoa aukerak kamera ez du batere mugitzen jokoan.  Gainetik ikusi behar diren arkade-jokoetarako balio du. Pantaila zabaletan ikuspegia desberdina izango da.
+
+Distantzia finkoa aukerak kamera jarraitzen duen objektutik distantzia eta norabide finkoan mantentzen du.  Kurtsorea edo robot bat izan daiteke.  Alboko korritze-jokoetarako balio du.
+
+Askea aukera lehenetsia da eta kamera aske dabil, robot baten programazioak lehen pertsonan jartzeko edo jarraitzeko esaten ez badio. Kamera finkoa edo distantzia finkokoa erabiliz gero, &lt;X&gt; botoia sakatuta kameraren kokapena ezar dezakezu.</desc>
+  </helpText>
+  <helpText id="StartingCameraPosition">
+    <desc>Jokoa hastean kamera non dagoen kontrolatzen du.  Erabiltzeko, eraman kamera jokoa hastean egotea nahi duzun lekura, ireki Munduaren ezarpenak eta markatu laukia.
+Gero kokapena aldatu nahi baduzu, sakatu &lt;x&gt; eta kamera nahi duzun lekuan aske jar dezakezu.</desc>
+  </helpText>
+  <helpText id="CameraSpringStrength">
+    <desc>Erabiltzaileak kontrolatutako pertsonaiaren atzean jartzeko kamerak zein indarrez biratzen duen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="ShowCompass">
+    <desc>Pantailaren beheko eskuineko izkinan agertu ohi den iparrorratza ezkutatzeko.  Editatzean beti ikusten da; jokoa abiaraztean bakarrik ezkutatzen da.</desc>
+  </helpText>
+  <helpText id="ShowResourceMeter">
+    <desc>Pantailaren eskuinaldean agertu ohi den baliabide-neurgailua (termometroa) ezkutatzeko.  Editatzean beti ikusten da; jokoa abiaraztean bakarrik ezkutatzen da.</desc>
+  </helpText>
+  <helpText id="EnableResourceLimiting">
+    <desc>Pantailaren eskuinaldeko baliabide-neurgailuak (termometroak) erakusten duen baliabide-muga desgaitzeko.  Desgaituta, nahi adina lur eta objektu gehi ditzakezu.  
+KONTUZ:  Mugarik gabe Kodu oso motel ibil daiteke.  Sistemaren memoria ere gaindi dezakezu eta Kodu itxi.</desc>
+  </helpText>
+  <helpText id="WaveHeight">
+    <desc>Munduan ura dagoenean olatuen altuera kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="WaterStrength">
+    <desc>Urak ikuspegia zenbat distortsionatzen duen kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="Sky">
+    <desc>Aukeratu zure mundurako atzeko planoaren koloreak.
+Konbinatu Zerua eta Argiztapena jokoaren giroa sortzeko.</desc>
+  </helpText>
+  <helpText id="Lighting">
+    <desc>Aukeratu zure mundurako argiak.  Argiztapen iluna aukeratzen baduzu, jokoa abiaraztean bakarrik izango da iluna.  Editatzean argi biziagoa erabiltzen da, mundua ondo ikus dezazun.
+Konbinatu Zerua eta Argiztapena jokoaren giroa sortzeko.</desc>
+  </helpText>
+  <helpText id="MinBreeze">
+    <desc>Jokoan zuhaitzen artean haizeak jotzen duen indar txikiena kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="MaxBreeze">
+    <desc>Jokoan zuhaitzen artean haizeak jotzen duen indar handiena kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="PreGame">
+    <desc>Jolastean jokoa nola hasten den kontrolatzen du:
+"Ezer ez" aukerak jokoa normal hasten du, efekturik gabe.
+"Munduaren izenburua" aukerak munduaren izena 3 segundoz erakusten du eta gero hasten da.
+"Munduaren deskribapena" aukerak munduaren izena erakusten du eta &lt;a&gt; sakatzeko eskatzen du.  Jokoa gordetzean idatzitako deskribapena erabiltzen du.
+"Atzerakontua" aukerak 3-2-1 kontaketa erakusten du jokoa hasi aurretik.  Oso ona lasterketetarako.
+"Deskribapena atzerakontuarekin" aukerak deskribapena erakusten du eta gero atzerakontua egiten du.</desc>
+  </helpText>
+  <helpText id="Debug:PathFollowing">
+    <desc>Pertsonaiak bideei jarraitzen ari direnean, bakoitza zein bide-puntutara doan erakusten du. Helburuak alanbre-egitura gisa agertzen dira, haiengana doan pertsonaiaren kolorearekin</desc>
+  </helpText>
+  <helpText id="Debug:DisplayCollisions">
+    <desc>Robotek eta objektuek elkar eta lurra jotzeko erabiltzen dituzten formak erakusten ditu.</desc>
+  </helpText>
+  <helpText id="Debug:ShowLinesOfPerception">
+    <desc>Robotak ikusmena edo entzumena erabiltzen badu, zein robot ikusi eta entzun ditzaketen erakusten du.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Programatutako roboten uneko programazio-orria erakusten du.</desc>
+  </helpText>
+  <helpText id="TerrainSpeed">
+    <desc>Lurra editatzeko abiadura. Txikiagoa motelagoa da, handiagoa azkarragoa.</desc>
+  </helpText>
+  <helpText id="UIVolume">
+    <desc>Interfazearen soinu-efektuen (menuak, botoiak) bolumena kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="EffectsVolume">
+    <desc>Jokoko efektuen bolumena kontrolatzen du.  Leherketak, talkak eta robotek egiten dituzten soinuak barne.</desc>
+  </helpText>
+  <helpText id="MusicVolume">
+    <desc>Jokorako aukeratzen duzun atzeko musikaren bolumena kontrolatzen du.</desc>
+  </helpText>
+  <helpText id="ScoreVisibility">
+    <desc>Kolore honetako puntuazio-gertaerak zein nabarmen erakusten diren kontrolatzen du.
+Itzalita: puntuazioa ez da erakusten.
+Isila: puntuazioa izkinan erakusten da, efekturik gabe.
+Nabarmena: puntuazio-gertaerak jokoko lekutik markagailura mugitzen dira animazioz.</desc>
+  </helpText>
+
+  <helpText id="ScorePersistence">
+    <desc>Puntuazio bat Hurrengo maila/Aurreko maila ekintzetan mantenduko den kontrolatzen du.
+Piztuta: puntuazioa mantendu eta balio bera izango du maila berria kargatzean
+Itzalita: puntuazioa zerora itzuliko da maila berria kargatzean</desc>
+  </helpText>
+
+  <helpText id="ShowVirtualController">
+    <desc>Pantailako aginte birtuala erakusten/ezkutatzen du.</desc>
+  </helpText>
+
+  <helpText id="GuiButtonVisibility">
+    <desc>Pantailako botoiak nola erakusten diren kontrolatzen du.
+      Itzalita: botoia ez da erakusten.
+      Etiketarik gabe: botoia testurik gabe erakusten da.
+      Etiketaduna: botoia testu batekin erakusten da, hobeto identifikatzeko.</desc>
+  </helpText>
+
+  <helpText id="NextLevel">
+    <desc>"Hurrengo maila" fitxak kargatuko duen maila ezartzen du.  Maila horretako "Aurreko maila" fitxa ere gaitzen du, jokalaria uneko mailara itzultzeko.</desc>
+  </helpText>
+
+  <helpText id="WaterRaise">
+    <desc>Objektu honen azpiko ura igotzen du.</desc>
+  </helpText>
+
+  <helpText id="WaterLower">
+    <desc>Objektu honen azpiko ura jaisten du.</desc>
+  </helpText>
+  
+  
+  <helpText id="SetWater">
+    <desc>Objektu honen azpiko ur mota ezartzen du.</desc>
+  </helpText>
+
+  <!-- Help for User Options Tweak Screen-->
+
+  <helpText id="ShowToolTips">
+    <desc>Argibideak desgaitzeko.</desc>
+  </helpText>
+
+  <helpText id="ShowHints">
+    <desc>Aholkuak desgaitzeko.  Arazo bat sor dezakeen egoera antzematen denean agertzen dira.
+Aholku bat agertzean, desgaitzeko aukera ematen da.</desc>
+  </helpText>
+
+  <helpText id="ModalToolMenu">
+    <desc>Normalean aginteko tresna-menua irekita dagoenean, atzealdea lausotu egiten da eta ezin da kamera mugitu.  Aukera hau desgaituz, kamera "bizirik" egongo da.  Hala ere, tresna bat aukeratu behar duzu munduarekin elkarreragin aurretik.
+Desgaitzeak esan nahi du ezker-palanka kamera kontrolatzeko erabiltzen dela; beraz, gurutzeta edo gatiluak erabili behar dituzu tresna aukeratzeko.</desc>
+  </helpText>
+
+  <helpText id="ButtonIcons">
+    <desc>Laguntzan eta pantailako aholkuetan agertzen diren botoien irudiak aukeratzen ditu.
+Agintearen araberakoa: azken erabili duzun agintearen botoiak erakusten ditu, eta beste aginte bat hartzean aldatzen dira.  Xbox aukerak beti A, B, X eta Y erakusten ditu.  PlayStation aukerak beti Gurutzea, Zirkulua, Laukia eta Hirukia.
+Botoiek berdin funtzionatzen dute: Gurutzea A da, Zirkulua B, Laukia X eta Hirukia Y.</desc>
+  </helpText>
+
+  <helpText id="RestoreDisabledHints">
+    <desc>Lehen desgaitu dituzun aholkuen 'desgaituta' marka kentzen du, berriro ager daitezen.</desc>
+  </helpText>
+
+  <helpText id="ShowFramerate">
+    <desc>Aktibatuta, uneko fotograma-tasa (FPS) pantailaren beheko ezkerreko izkinan erakusten da.</desc>
+  </helpText>
+
+  <helpText id="HelpOverlayAmount">
+    <desc>Pantailaren goiko ezkerreko izkinan erakusten den laguntza-testuaren kopurua kontrolatzen du.</desc>
+  </helpText>
+
+  <helpText id="Language">
+    <desc>Zein hizkuntza erabiltzen den kontrolatzen du.  Kodu-ren itzulpenak gure komunitateak egiten ditu.  Kodu zure hizkuntzara itzultzen lagundu nahi baduzu, idatzi KoduSupport@microsoft.com helbidera informazio gehiago lortzeko.</desc>
+  </helpText>
+
+  <helpText id="InvertYAxis">
+    <desc>Palanka gora bultzatzean robota behera mugituko da.</desc>
+  </helpText>
+
+  <helpText id="InvertXAxis">
+    <desc>Palanka ezkerrera bultzatzean robota eskuinera biratuko da.</desc>
+  </helpText>
+
+  <helpText id="InvertCamY">
+    <desc>Palanka aurrera bultzatzean kamera gora okertuko da.</desc>
+  </helpText>
+
+  <helpText id="InvertCamX">
+    <desc>Palanka ezkerrera bultzatzean kamera eskuinera biratuko da.</desc>
+  </helpText>
+
+  <helpText id="NearByDistance">
+    <desc>Gertu iragazkiak erabiltzen duen irismena, ikusmen eta entzumen sentsoreetan. Metrotan. Erreferentziarako: lur-lauki batek metro erdiko zabalera du.</desc>
+  </helpText>
+
+  <helpText id="FarAwayDistance">
+    <desc>Urrun iragazkiak erabiltzen duen irismena, ikusmen eta entzumen sentsoreetan. Metrotan. Erreferentziarako: lur-lauki batek metro erdiko zabalera du.</desc>
+  </helpText>
+
+  <helpText id="ShowTutorialDebug">
+    <desc>Beren tutorialak sortzen dituztenentzako laguntza da.  Aktibatuta eta tutorial-maila bat abiaraztean, arazketa-informazioa erakusten du pantailaren gainean.</desc>
+  </helpText>
+
+</XmlHelpTextData>
+
+

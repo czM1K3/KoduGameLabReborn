@@ -7,106 +7,101 @@
     <Crumb id="HomeMenu0">
       <gamepadText>Druk op &lt;start&gt; om naar het Startmenu te gaan.</gamepadText>
       <mouseText>Druk op [esc] om naar het Startmenu te gaan.</mouseText>
+      <touchText>Tik onderaan het scherm om naar het Startmenu te gaan.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Druk op &lt;back&gt; om naar Bewerken te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar Bewerken te gaan.</mouseText>
+      <gamepadText>Druk op &lt;back&gt; om naar de bewerkmodus te gaan.</gamepadText>
+      <mouseText>Druk op [esc] om naar de bewerkmodus te gaan.</mouseText>
+      <touchText>Tik onderaan het scherm om naar de bewerkmodus te gaan.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Druk op &lt;back&gt; om naar de bewerkmodus te gaan.</gamepadText>
+      <mouseText>Druk op [esc] om naar de bewerkmodus te gaan.</mouseText>
+      <touchText>Tik onderaan het scherm om naar de bewerkmodus te gaan.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Druk op &lt;back&gt; om naar Bewerken te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar Bewerken te gaan.</mouseText>
+      <gamepadText>Druk op &lt;back&gt; om naar de bewerkmodus te gaan.</gamepadText>
+      <mouseText>Druk op [esc] om naar de bewerkmodus te gaan.</mouseText>
+      <touchText>Tik onderaan het scherm om naar de bewerkmodus te gaan.</touchText>
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>Selecteer Hervatten en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Hervatten.</mouseText>
+      <gamepadText>Kies DOORGAAN en druk op &lt;a&gt;.</gamepadText>
+      <mouseText>Klik op DOORGAAN.</mouseText>
+      <touchText>Tik op DOORGAAN.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>Selecteer Wereld laden en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Wereld laden.</mouseText>
+      <gamepadText>Kies WERELD LADEN en druk op &lt;a&gt;.</gamepadText>
+      <mouseText>Klik op WERELD LADEN.</mouseText>
+      <touchText>Tik op WERELD LADEN.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Selecteer Opties en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Opties.</mouseText>
+      <gamepadText>Kies OPTIES en druk op &lt;a&gt;.</gamepadText>
+      <mouseText>Klik op OPTIES.</mouseText>
+      <touchText>Tik op OPTIES.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Selecteer Help en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Help.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Selecteer Delen en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Delen.</mouseText>
+      <gamepadText>Kies HELP en druk op &lt;a&gt;.</gamepadText>
+      <mouseText>Klik op HELP.</mouseText>
+      <touchText>Tik op HELP.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Druk op &lt;start&gt; om te beginnen met delen.</gamepadText>
-      <mouseText>Druk op &lt;enter&gt; of klik op de geopende deur om te beginnen met delen.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op &lt;esc&gt; om naar het Hoofdmenu te gaan.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Druk op &lt;start&gt; om te stoppen met delen.</gamepadText>
-      <mouseText>Druk op &lt;esc&gt; om te stoppen met delen.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] of klik ergens anders dan op de menu-onderdelen om naar het Hoofdmenu te gaan.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om terug te gaan naar het Hoofdmenu.</gamepadText>
+      <mouseText>Druk op [esc] of klik naast de menuknoppen om terug te gaan naar het Hoofdmenu.</mouseText>
+      <touchText>Druk op [esc] of tik naast de menuknoppen om terug te gaan naar het Hoofdmenu.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar het Hoofdmenu te gaan.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om terug te gaan naar het Hoofdmenu.</gamepadText>
+      <mouseText>Druk op [esc] om terug te gaan naar het Hoofdmenu.</mouseText>
+      <tapText>Tik linksonder om terug te gaan naar het Hoofdmenu.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Klik op de groene pijlen om te schuiven, klik op de speltegel om een spel te kiezen. Gebruik [Pijl-links][Pijl-rechts] om te schuiven, druk op [enter] om een spel te kiezen.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om terug te gaan naar het Hoofdmenu.</gamepadText>
+      <mouseText>Klik op de groene pijlen om te bladeren en klik op een speltegel om een spel te kiezen.
+        Blader met [leftarrow][rightarrow] en druk op [enter] om een spel te kiezen.</mouseText>
+      <touchText>Tik op de groene pijlen of sleep om te bladeren, en tik op een speltegel om een spel te kiezen.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar het Hoofdmenu te gaan.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om terug te gaan naar het Hoofdmenu.</gamepadText>
+      <mouseText>Druk op [esc] om terug te gaan naar het Hoofdmenu.</mouseText>
+      <touchText>Druk op [esc] om terug te gaan naar het Hoofdmenu.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Druk op &lt;b&gt; om naar het Startmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar het Startmenu te gaan.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar het Hoofdmenu te gaan.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om terug te gaan naar het Startmenu.</gamepadText>
+      <mouseText>Druk op [esc] om terug te gaan naar het Startmenu.</mouseText>
+      <touchText>Druk op [esc] om terug te gaan naar het Startmenu.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Gebruik de trekkers om Spel starten &lt;play&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Spel starten &lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Gebruik de trekkers om Object bewerken &lt;ObjectEdit&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers het Objectgereedschap &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -114,46 +109,47 @@
     <Crumb id="GamepadEditObjectFocus0">
       <gamepadText>Druk op &lt;a&gt; om objecten te programmeren.</gamepadText>
       <mouseText></mouseText>
+      <touchText>Tik op &lt;Kodu&gt; om objecten te programmeren.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Gebruik de trekkers om Object bewerken &lt;ObjectEdit&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers het Objectgereedschap &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Terrein vloeiend of waterpas maken &lt;terrainsmoothlevel&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Terrein glad/waterpas &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Terrein schilderen &lt;terrainpaint&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Terrein schilderen &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Spits/heuvelachtig terrein &lt;terrainspikeyhilly&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Terrein spits/heuvelig &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Terrein verhogen/verlagen &lt;terrainUpDown&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Terrein verhogen/verlagen &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Water &lt;water&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers het Watergereedschap &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Gebruik de trekkers om het gereedschap Objecten verwijderen &lt;deleteobjects&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Objecten verwijderen &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Gebruik de trekkers om Wereldinstellingen &lt;worldsettings&gt; te kiezen</gamepadText>
+      <gamepadText>Kies met de trekkers Wereldinstellingen &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -165,7 +161,7 @@
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Druk op &lt;back&gt; om af te sluiten.</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om te sluiten.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -182,7 +178,7 @@
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Druk op &lt;a&gt; om het terrein te wijzigen.</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om je terrein te veranderen.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -192,7 +188,7 @@
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Druk op &lt;a&gt; om het terrein te wijzigen.</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om je terrein te veranderen.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -202,58 +198,58 @@
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Druk op &lt;a&gt; om het terrein te verhogen of te verlagen.</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om je terrein te verhogen of te verlagen.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Druk op &lt; a&gt; om water toe te voegen of te wijzigen.</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om water toe te voegen of te veranderen.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Druk op &lt;a&gt; om het gereedschap Objecten verwijderen &lt;deleteobjects&gt; te gebruiken</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om Objecten verwijderen &lt;deleteobjects&gt; te gebruiken</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Druk op &lt;a&gt; om Wereldinstellingen &lt;worldsettings&gt; te wijzigen</gamepadText>
+      <gamepadText>Druk op &lt;a&gt; om de Wereldinstellingen &lt;worldsettings&gt; te wijzigen</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Druk op &lt;back&gt; om naar het Gereedschapsmenu te gaan</gamepadText>
+      <gamepadText>Druk op &lt;back&gt; om terug te gaan naar het Gereedschapsmenu</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -261,200 +257,349 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op Spelen &lt;play&gt; om je spel te starten.</mouseText>
+      <mouseText>Klik op Spel starten &lt;play&gt; om je spel te spelen.</mouseText>
+      <touchText>Tik op Spel starten &lt;play&gt; om je spel te spelen.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Klik op Spelen &lt;play&gt; om je spel te starten.</mouseText>
+      <mouseText>Klik op Spel starten &lt;play&gt; om je spel te spelen.</mouseText>
+      <touchText>Tik op Spel starten &lt;play&gt; om je spel te spelen.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
       <mouseText>Klik op Startmenu &lt;homemenu&gt;</mouseText>
+      <touchText>Tik op Startmenu &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
       <mouseText>Klik op Startmenu &lt;homemenu&gt;</mouseText>
+      <touchText>Tik op Startmenu &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
       <mouseText>Klik op Camera verplaatsen &lt;cameramove&gt;</mouseText>
+      <touchText>Tik op Camera verplaatsen &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Object &lt;ObjectEdit&gt; in het menu hieronder om objecten toe te voegen of te bewerken.</mouseText>
+      <mouseText>Klik op het Objectgereedschap &lt;ObjectEdit&gt; in het menu hieronder om objecten toe te voegen of te programmeren.</mouseText>
+      <touchText>Tik op het Objectgereedschap &lt;ObjectEdit&gt; in het menu hieronder om objecten toe te voegen of te programmeren.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klik naast het menu of druk op [Esc] om terug te gaan naar het Objectgereedschap &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Tik naast het menu om terug te gaan naar het Objectgereedschap &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Paden &lt;paths&gt; in het menu hieronder om paden toe te voegen of te bewerken.</mouseText>
+      <mouseText>Klik op het Padgereedschap &lt;paths&gt; in het menu hieronder om paden toe te voegen of te bewerken.</mouseText>
+      <touchText>Tik op het Padgereedschap &lt;paths&gt; in het menu hieronder om paden toe te voegen of te bewerken.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Terrein &lt;terrainpaint&gt; in het menu hieronder om terrein toe te voegen of te schilderen.</mouseText>
+      <mouseText>Klik op het Terreingereedschap &lt;terrainpaint&gt; in het menu hieronder om terrein toe te voegen of te schilderen.</mouseText>
+      <touchText>Tik op het Terreingereedschap &lt;terrainpaint&gt; in het menu hieronder om terrein toe te voegen of te schilderen.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Terrein verhogen/verlagen &lt;terrainUpDown&gt; in het menu hieronder om het terrein aan te passen.</mouseText>
+      <mouseText>Klik op Terrein omhoog/omlaag &lt;terrainUpDown&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein omhoog/omlaag &lt;terrainUpDown&gt; in het menu hieronder om je terrein te veranderen.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Terrein vloeiend of waterpas maken &lt;terrainsmoothlevel&gt; in het menu hieronder om het terrein aan te passen.</mouseText>
+      <mouseText>Klik op Terrein glad/waterpas &lt;terrainsmoothlevel&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein glad/waterpas &lt;terrainsmoothlevel&gt; in het menu hieronder om je terrein te veranderen.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Terrein spits/heuvelachtig &lt;terrainspikeyhilly&gt; in het menu hieronder om het terrein aan te passen.</mouseText>
+      <mouseText>Klik op Terrein spits/heuvelig &lt;terrainspikeyhilly&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein spits/heuvelig &lt;terrainspikeyhilly&gt; in het menu hieronder om je terrein te veranderen.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Water &lt;water&gt; in het menu hieronder om water toe te voegen of te wijzigen.</mouseText>
+      <mouseText>Klik op het Watergereedschap &lt;water&gt; in het menu hieronder om water toe te voegen of te veranderen.</mouseText>
+      <touchText>Tik op het Watergereedschap &lt;water&gt; in het menu hieronder om water toe te voegen of te veranderen.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Klik op gereedschap Objecten verwijderen &lt;deleteobjects&gt; in het menu hieronder om snel objecten uit je wereld te verwijderen.</mouseText>
+      <mouseText>Klik op Objecten verwijderen &lt;deleteobjects&gt; in het menu hieronder om snel objecten uit je wereld te halen.</mouseText>
+      <touchText>Tik op Objecten verwijderen &lt;deleteobjects&gt; in het menu hieronder om snel objecten uit je wereld te halen.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
       <mouseText>Klik op Wereldinstellingen &lt;worldsettings&gt; in het menu hieronder.</mouseText>
+      <touchText>Tik op Wereldinstellingen &lt;worldsettings&gt; in het menu hieronder.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Spel starten &lt;play&gt; om je spel te spelen.</mouseText>
+      <touchText>Tik op Spel starten &lt;play&gt; om je spel te spelen.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Spel starten &lt;play&gt; om je spel te spelen.</mouseText>
+      <touchText>Tik op Spel starten &lt;play&gt; om je spel te spelen.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Startmenu &lt;homemenu&gt;</mouseText>
+      <touchText>Tik op Startmenu &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Startmenu &lt;homemenu&gt;</mouseText>
+      <touchText>Tik op Startmenu &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Camera verplaatsen &lt;cameramove&gt;</mouseText>
+      <touchText>Tik op Camera verplaatsen &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op het Objectgereedschap &lt;ObjectEdit&gt; in het menu hieronder om objecten toe te voegen of te programmeren.</mouseText>
+      <touchText>Tik op het Objectgereedschap &lt;ObjectEdit&gt; in het menu hieronder om objecten toe te voegen of te programmeren.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Klik naast het menu of druk op [Esc] om terug te gaan naar het Objectgereedschap &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Tik naast het menu om terug te gaan naar het Objectgereedschap &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op het Padgereedschap &lt;paths&gt; in het menu hieronder om paden toe te voegen of te bewerken.</mouseText>
+      <touchText>Tik op het Padgereedschap &lt;paths&gt; in het menu hieronder om paden toe te voegen of te bewerken.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op het Terreingereedschap &lt;terrainpaint&gt; in het menu hieronder om terrein toe te voegen of te schilderen.</mouseText>
+      <touchText>Tik op het Terreingereedschap &lt;terrainpaint&gt; in het menu hieronder om terrein toe te voegen of te schilderen.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Terrein omhoog/omlaag &lt;terrainUpDown&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein omhoog/omlaag &lt;terrainUpDown&gt; in het menu hieronder om je terrein te veranderen.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Terrein glad/waterpas &lt;terrainsmoothlevel&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein glad/waterpas &lt;terrainsmoothlevel&gt; in het menu hieronder om je terrein te veranderen.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Terrein spits/heuvelig &lt;terrainspikeyhilly&gt; in het menu hieronder om je terrein te veranderen.</mouseText>
+      <touchText>Tik op Terrein spits/heuvelig &lt;terrainspikeyhilly&gt; in het menu hieronder om je terrein te veranderen.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op het Watergereedschap &lt;water&gt; in het menu hieronder om water toe te voegen of te veranderen.</mouseText>
+      <touchText>Tik op het Watergereedschap &lt;water&gt; in het menu hieronder om water toe te voegen of te veranderen.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Objecten verwijderen &lt;deleteobjects&gt; in het menu hieronder om snel objecten uit je wereld te halen.</mouseText>
+      <touchText>Tik op Objecten verwijderen &lt;deleteobjects&gt; in het menu hieronder om snel objecten uit je wereld te halen.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Klik op Wereldinstellingen &lt;worldsettings&gt; in het menu hieronder.</mouseText>
+      <touchText>Tik op Wereldinstellingen &lt;worldsettings&gt; in het menu hieronder.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Druk op &lt;y&gt; om een nieuw materiaal te selecteren.</gamepadText>
-      <mouseText>Klik op pictogram Materiaalselectie &lt;materialtype&gt; boven het gereedschapspictogram om een nieuw materiaal te selecteren.</mouseText>
+      <gamepadText>Druk op &lt;y&gt; om een nieuw materiaal te kiezen.</gamepadText>
+      <mouseText>Klik op Materiaalkeuze &lt;materialtype&gt; boven het gereedschapspictogram om een nieuw materiaal te kiezen.</mouseText>
+      <touchText>Tik op Materiaalkeuze &lt;materialtype&gt; boven het gereedschapspictogram om een nieuw materiaal te kiezen.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Druk op &lt;x&gt; om een nieuw penseel te selecteren.</gamepadText>
-      <mouseText>Klik op pictogram Penseelselectie &lt;brushtype&gt; boven het gereedschapspictogram om een nieuw penseel te selecteren.</mouseText>
+      <gamepadText>Druk op &lt;x&gt; om een nieuw penseel te kiezen.</gamepadText>
+      <mouseText>Klik op Penseelkeuze &lt;brushtype&gt; boven het gereedschapspictogram om een nieuw penseel te kiezen.</mouseText>
+      <touchText>Tik op Penseelkeuze &lt;brushtype&gt; boven het gereedschapspictogram om een nieuw penseel te kiezen.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Druk op &lt;y&gt; om een nieuwe waterkleur te selecteren.</gamepadText>
-      <mouseText>Klik op pictogram Waterselectie &lt;watertype&gt; boven het gereedschapspictogram om een nieuwe waterkleur te selecteren.</mouseText>
+      <gamepadText>Druk op &lt;y&gt; om een nieuwe waterkleur te kiezen.</gamepadText>
+      <mouseText>Klik op Waterkeuze &lt;watertype&gt; boven het gereedschapspictogram om een nieuwe waterkleur te kiezen.</mouseText>
+      <touchText>Tik op Waterkeuze &lt;watertype&gt; boven het gereedschapspictogram om een nieuwe waterkleur te kiezen.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Gebruik de trekkers om materiaal te kiezen en druk op &lt;a&gt; om het materiaal te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om materiaal te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers materiaal en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies materiaal met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om materiaal te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Gebruik de trekkers om water te kiezen en druk op &lt;a&gt; om het te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om water te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers water en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies water met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om water te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Gebruik de trekkers om een penseel te kiezen en druk op &lt;a&gt; om het penseel te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om het penseel te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers een penseel en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies een penseel met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om een penseel te kiezen en tik om te selecteren.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Kies met de trekkers materiaal en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies materiaal met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om materiaal te kiezen en tik om te selecteren.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Kies met de trekkers water en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies water met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om water te kiezen en tik om te selecteren.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Kies met de trekkers een penseel en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies een penseel met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om een penseel te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Gebruik de trekkers om materiaal te kiezen en druk op &lt;a&gt; om het materiaal te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om materiaal te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers materiaal en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies materiaal met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om materiaal te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Gebruik de trekkers om water te kiezen en druk op &lt;a&gt; om het te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om water te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers water en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies water met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om water te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Gebruik de trekkers om een penseel te kiezen en druk op &lt;a&gt; om het penseel te selecteren.</gamepadText>
-      <mouseText>Gebruik [Pijl-links][Pijl-rechts] om het penseel te kiezen, en druk op [enter] of klik om het te selecteren.</mouseText>
+      <gamepadText>Kies met de trekkers een penseel en druk op &lt;a&gt; om te selecteren.</gamepadText>
+      <mouseText>Kies een penseel met [leftarrow][rightarrow] en druk op [enter] of klik om te selecteren.</mouseText>
+      <touchText>Sleep om een penseel te kiezen en tik om te selecteren.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Druk op &lt;b&gt; om af te sluiten.</gamepadText>
-      <mouseText>Druk op [esc] of klik ergens anders dan in het menu.</mouseText>
+      <gamepadText>Druk op &lt;b&gt; om te sluiten.</gamepadText>
+      <mouseText>Druk op [esc] of klik naast het menu.</mouseText>
+      <touchText>Druk op [esc] of tik naast het menu.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Hoofdmenu selecteren.</gamepadText>
+      <gamepadText>Kies Hoofdmenu.</gamepadText>
       <mouseText>Klik op Hoofdmenu.</mouseText>
+      <touchText>Tik op Hoofdmenu.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Wereld opnieuw starten selecteren.</gamepadText>
+      <gamepadText>Kies Wereld opnieuw starten.</gamepadText>
       <mouseText>Klik op Wereld opnieuw starten.</mouseText>
+      <touchText>Tik op Wereld opnieuw starten.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Wereld bewerken selecteren.</gamepadText>
+      <gamepadText>Kies Wereld bewerken.</gamepadText>
       <mouseText>Klik op Wereld bewerken.</mouseText>
+      <touchText>Tik op Wereld bewerken.</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Wereld bewerken selecteren.</gamepadText>
+      <gamepadText>Kies Wereld bewerken.</gamepadText>
       <mouseText>Klik op Wereld bewerken.</mouseText>
+      <touchText>Tik op Wereld bewerken.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Kies Wereld bewerken.</gamepadText>
+      <mouseText>Klik op Wereld bewerken.</mouseText>
+      <touchText>Tik op Wereld bewerken.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Wereld laden selecteren.</gamepadText>
+      <gamepadText>Kies Wereld laden.</gamepadText>
       <mouseText>Klik op Wereld laden.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Delen met vrienden selecteren.</gamepadText>
-      <mouseText>Klik op Delen met vrienden.</mouseText>
+      <touchText>Tik op Wereld laden.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Verplaats de cursor naar waar je een nieuw object wilt toevoegen en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik met de linkermuisknop &lt;leftmouse&gt; ergens op het terrein om een nieuw object toe te voegen.</mouseText>
+      <gamepadText>Zet de cursor waar je een nieuw object wilt en druk op &lt;a&gt;.</gamepadText>
+      <mouseText>Klik met links &lt;leftmouse&gt; ergens op de grond om een nieuw object toe te voegen.</mouseText>
+      <touchText>Tik twee keer op de grond om een nieuw object toe te voegen.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Druk op [esc] om naar het gereedschapsmenu te gaan.</mouseText>
+      <mouseText>Druk op [esc] om terug te gaan naar het Gereedschapsmenu.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Druk op [esc] of tik naast het menu om terug te gaan naar het Gereedschapsmenu.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
       <gamepadText>Druk op &lt;B&gt; om terug te gaan.</gamepadText>
       <mouseText>Druk op [esc] om terug te gaan.</mouseText>
+      <touchText>Tik op de achtergrond of druk op [esc] om terug te gaan.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>Verplaats de cursor naar het karakter.</gamepadText>
+      <gamepadText>Zet de cursor op het karakter.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Verplaats de cursor naar een lege ruimte.</gamepadText>
+      <gamepadText>Zet de cursor op een lege plek.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
       <gamepadText>Druk op &lt;Y&gt; om te programmeren.</gamepadText>
-      <mouseText>Klik met de rechtermuisknop op het karakter en selecteer Programmeren.</mouseText>
+      <mouseText>Klik met rechts op het karakter en kies Programmeren.</mouseText>
+      <touchText>Tik twee keer op het object en kies Programmeren.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Druk op &lt;Y&gt; om te programmeren.</gamepadText>
+      <mouseText>Klik met rechts op het karakter en kies Programmeren.</mouseText>
+      <touchText>Tik twee keer op het object en kies Programmeren.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Tik op Programmeren.</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
       <gamepadText>Druk op &lt;B&gt; om te sluiten en terug te gaan naar het menu Bewerken.</gamepadText>
       <mouseText>Druk op [esc] om terug te gaan naar het menu Bewerken.</mouseText>
+      <touchText>Druk op [esc] om terug te gaan naar het menu Bewerken.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Druk op &lt;B&gt; om te sluiten en terug te gaan naar het menu Bewerken.</gamepadText>
+      <mouseText>Druk op [esc] om terug te gaan naar het menu Bewerken.</mouseText>
+      <touchText>Tik op de achtergrond of druk op [esc] om terug te gaan naar het menu Bewerken.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
       <gamepadText>Druk op &lt;B&gt; om te sluiten en terug te gaan naar het menu Bewerken.</gamepadText>
       <mouseText>Druk op [esc] om terug te gaan naar het menu Bewerken.</mouseText>
+      <touchText>Druk op [esc] om terug te gaan naar het menu Bewerken.</touchText>
     </Crumb>
 
 
@@ -471,4 +616,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

@@ -3,8 +3,6 @@
 <Project>
   <ItemGroup>
     <Content Include="$(KoduSourceContent)\Xml\CardSpace.xml" Link="Content\Xml\CardSpace.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\HelpOverlays.xml" Link="Content\Xml\Localizable\EN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Strings.xml" Link="Content\Xml\Localizable\EN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\3fa877a2-83a0-4522-9ed1-9fbbca417b02.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\3fa877a2-83a0-4522-9ed1-9fbbca417b02.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\5e94695f-6331-44c4-bcc9-4b39d7adce8d.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\5e94695f-6331-44c4-bcc9-4b39d7adce8d.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\c6b148d5-bc4d-4d5d-a4ff-f224e661e3fb.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\c6b148d5-bc4d-4d5d-a4ff-f224e661e3fb.Map" CopyToOutputDirectory="PreserveNewest" />
@@ -57,7 +55,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Actors\CruiseMissile.xml" Link="Content\Xml\Actors\CruiseMissile.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\Bullet.xml" Link="Content\Xml\Actors\Bullet.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\SwimFish.xml" Link="Content\Xml\Actors\SwimFish.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Help.xml" Link="Content\Xml\Localizable\EN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\SiteOptions.xml" Link="Content\Xml\SiteOptions.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\22f3d27b-5c3c-480d-bd3f-1cd032a5dfb6.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\22f3d27b-5c3c-480d-bd3f-1cd032a5dfb6.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\ca028ba3-e1cd-430e-ada6-a8697be09652.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\ca028ba3-e1cd-430e-ada6-a8697be09652.Map" CopyToOutputDirectory="PreserveNewest" />
@@ -74,7 +71,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Actors\Wisp.xml" Link="Content\Xml\Actors\Wisp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\d82ddb6a-2e10-4420-ab45-01b2c5bb4550.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\d82ddb6a-2e10-4420-ab45-01b2c5bb4550.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\Light.xml" Link="Content\Xml\Actors\Light.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\EN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\2d9c3d5b-2614-4150-b08f-748a2d4b3dc8.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\2d9c3d5b-2614-4150-b08f-748a2d4b3dc8.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\1f492ed3-236b-43c9-aa7c-d0d95bfc67eb.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\1f492ed3-236b-43c9-aa7c-d0d95bfc67eb.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\65bfe3c7-3462-49c5-a8bc-11c492779daf.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\65bfe3c7-3462-49c5-a8bc-11c492779daf.Map" CopyToOutputDirectory="PreserveNewest" />
@@ -359,21 +355,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\b31d53dd-ac28-4573-bb21-69a7dd62ef20.Xml" Link="Content\Xml\Levels\BuiltInWorlds\b31d53dd-ac28-4573-bb21-69a7dd62ef20.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\b31d53dd-ac28-4573-bb21-69a7dd62ef20.Xml" Link="Content\Xml\Levels\Stuff\b31d53dd-ac28-4573-bb21-69a7dd62ef20.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors.xml" Link="Content\Xml\Actors.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\TutorialCrumbs.xml" Link="Content\Xml\Localizable\EN\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Cards.xml" Link="Content\Xml\Localizable\FR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Cards.xml" Link="Content\Xml\Localizable\EN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Strings.xml" Link="Content\Xml\Localizable\FR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Help.xml" Link="Content\Xml\Localizable\FR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\HelpOverlays.xml" Link="Content\Xml\Localizable\FR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\FR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\HelpOverlays.xml" Link="Content\Xml\Localizable\DE\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Strings.xml" Link="Content\Xml\Localizable\DE\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Cards.xml" Link="Content\Xml\Localizable\DE\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Cards.xml" Link="Content\Xml\Localizable\PL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Help.xml" Link="Content\Xml\Localizable\PL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\HelpOverlays.xml" Link="Content\Xml\Localizable\PL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Strings.xml" Link="Content\Xml\Localizable\PL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\PL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.dds" Link="Content\Xml\Levels\BuiltInWorlds\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.dds" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.Xml" Link="Content\Xml\Levels\BuiltInWorlds\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.Xml" Link="Content\Xml\Levels\Stuff\adaa9c09-8657-4605-9fd5-c5b6f4f72a69.Xml" CopyToOutputDirectory="PreserveNewest" />
@@ -404,58 +385,8 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\fd144670-3d81-4d42-8653-10f4a0192565.dds" Link="Content\Xml\Levels\BuiltInWorlds\fd144670-3d81-4d42-8653-10f4a0192565.dds" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\fd144670-3d81-4d42-8653-10f4a0192565.Xml" Link="Content\Xml\Levels\BuiltInWorlds\fd144670-3d81-4d42-8653-10f4a0192565.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\fd144670-3d81-4d42-8653-10f4a0192565.Xml" Link="Content\Xml\Levels\Stuff\fd144670-3d81-4d42-8653-10f4a0192565.Xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Cards.xml" Link="Content\Xml\Localizable\ES\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Help.xml" Link="Content\Xml\Localizable\ES\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\HelpOverlays.xml" Link="Content\Xml\Localizable\ES\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Strings.xml" Link="Content\Xml\Localizable\ES\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ES\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Cards.xml" Link="Content\Xml\Localizable\IT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Help.xml" Link="Content\Xml\Localizable\IT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\HelpOverlays.xml" Link="Content\Xml\Localizable\IT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Strings.xml" Link="Content\Xml\Localizable\IT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\TutorialCrumbs.xml" Link="Content\Xml\Localizable\IT\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\IT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Cards.xml" Link="Content\Xml\Localizable\IS\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Help.xml" Link="Content\Xml\Localizable\IS\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\HelpOverlays.xml" Link="Content\Xml\Localizable\IS\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Strings.xml" Link="Content\Xml\Localizable\IS\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\TutorialCrumbs.xml" Link="Content\Xml\Localizable\IS\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\TweakScreenHelp.xml" Link="Content\Xml\Localizable\IS\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Cards.xml" Link="Content\Xml\Localizable\RU\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Help.xml" Link="Content\Xml\Localizable\RU\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\HelpOverlays.xml" Link="Content\Xml\Localizable\RU\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Strings.xml" Link="Content\Xml\Localizable\RU\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\TutorialCrumbs.xml" Link="Content\Xml\Localizable\RU\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\TweakScreenHelp.xml" Link="Content\Xml\Localizable\RU\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Help.xml" Link="Content\Xml\Localizable\DE\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\TutorialCrumbs.xml" Link="Content\Xml\Localizable\DE\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\TweakScreenHelp.xml" Link="Content\Xml\Localizable\DE\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Cards.xml" Link="Content\Xml\Localizable\EL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Help.xml" Link="Content\Xml\Localizable\EL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\HelpOverlays.xml" Link="Content\Xml\Localizable\EL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Strings.xml" Link="Content\Xml\Localizable\EL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\TutorialCrumbs.xml" Link="Content\Xml\Localizable\EL\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\EL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Unicode\BidiMirroring.txt" Link="Content\Xml\Unicode\BidiMirroring.txt" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Unicode\UnicodeData.txt" Link="Content\Xml\Unicode\UnicodeData.txt" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Cards.xml" Link="Content\Xml\Localizable\AR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Help.xml" Link="Content\Xml\Localizable\AR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\HelpOverlays.xml" Link="Content\Xml\Localizable\AR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Strings.xml" Link="Content\Xml\Localizable\AR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\TutorialCrumbs.xml" Link="Content\Xml\Localizable\AR\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\AR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Cards.xml" Link="Content\Xml\Localizable\HE\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Help.xml" Link="Content\Xml\Localizable\HE\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\HelpOverlays.xml" Link="Content\Xml\Localizable\HE\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Strings.xml" Link="Content\Xml\Localizable\HE\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\TutorialCrumbs.xml" Link="Content\Xml\Localizable\HE\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\TweakScreenHelp.xml" Link="Content\Xml\Localizable\HE\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Cards.xml" Link="Content\Xml\Localizable\NL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Help.xml" Link="Content\Xml\Localizable\NL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\HelpOverlays.xml" Link="Content\Xml\Localizable\NL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Strings.xml" Link="Content\Xml\Localizable\NL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\TutorialCrumbs.xml" Link="Content\Xml\Localizable\NL\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\NL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\Rover.xml" Link="Content\Xml\Actors\Rover.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\RockIgneous.xml" Link="Content\Xml\Actors\RockIgneous.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\RockSedimentary.xml" Link="Content\Xml\Actors\RockSedimentary.xml" CopyToOutputDirectory="PreserveNewest" />
@@ -500,12 +431,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Actors\Starfish.xml" Link="Content\Xml\Actors\Starfish.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\Seagrass.xml" Link="Content\Xml\Actors\Seagrass.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\Lilypad.xml" Link="Content\Xml\Actors\Lilypad.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Cards.xml" Link="Content\Xml\Localizable\PT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Help.xml" Link="Content\Xml\Localizable\PT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\HelpOverlays.xml" Link="Content\Xml\Localizable\PT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Strings.xml" Link="Content\Xml\Localizable\PT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\TutorialCrumbs.xml" Link="Content\Xml\Localizable\PT\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\PT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\IceBerg.xml" Link="Content\Xml\Actors\IceBerg.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\PipeCorner.xml" Link="Content\Xml\Actors\PipeCorner.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\PipeCross.xml" Link="Content\Xml\Actors\PipeCross.xml" CopyToOutputDirectory="PreserveNewest" />
@@ -526,18 +451,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\1941d48a-a02f-462a-aa99-b4824d834a6e.Xml" Link="Content\Xml\Levels\BuiltInWorlds\1941d48a-a02f-462a-aa99-b4824d834a6e.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\4b490b95-e252-4c73-aa1b-3c1a5bd87a9a.Xml" Link="Content\Xml\Levels\BuiltInWorlds\4b490b95-e252-4c73-aa1b-3c1a5bd87a9a.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\d7544803-c325-4155-b67c-cd74452e8098.Xml" Link="Content\Xml\Levels\BuiltInWorlds\d7544803-c325-4155-b67c-cd74452e8098.Xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Cards.xml" Link="Content\Xml\Localizable\CS\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Help.xml" Link="Content\Xml\Localizable\CS\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\HelpOverlays.xml" Link="Content\Xml\Localizable\CS\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Strings.xml" Link="Content\Xml\Localizable\CS\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\TutorialCrumbs.xml" Link="Content\Xml\Localizable\CS\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\TweakScreenHelp.xml" Link="Content\Xml\Localizable\CS\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Cards.xml" Link="Content\Xml\Localizable\LT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Help.xml" Link="Content\Xml\Localizable\LT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\HelpOverlays.xml" Link="Content\Xml\Localizable\LT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Strings.xml" Link="Content\Xml\Localizable\LT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\TutorialCrumbs.xml" Link="Content\Xml\Localizable\LT\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\LT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\d65bc727-43ef-42d6-84aa-cd9c0d566547.Dds" Link="Content\Xml\Levels\BuiltInWorlds\d65bc727-43ef-42d6-84aa-cd9c0d566547.Dds" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\d65bc727-43ef-42d6-84aa-cd9c0d566547.Xml" Link="Content\Xml\Levels\BuiltInWorlds\d65bc727-43ef-42d6-84aa-cd9c0d566547.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\eea18a37-73c6-4338-b2d0-fd03d68f34ea.Dds" Link="Content\Xml\Levels\BuiltInWorlds\eea18a37-73c6-4338-b2d0-fd03d68f34ea.Dds" CopyToOutputDirectory="PreserveNewest" />
@@ -570,18 +483,6 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\a9b855a8-af40-4f25-8258-666a5e577e39.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\a9b855a8-af40-4f25-8258-666a5e577e39.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\de87e667-e724-4110-8de0-3e8184e3d46b.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\de87e667-e724-4110-8de0-3e8184e3d46b.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\f3cfd2e0-23e8-4fe4-9e36-6889b0ec1994.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\f3cfd2e0-23e8-4fe4-9e36-6889b0ec1994.Map" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Cards.xml" Link="Content\Xml\Localizable\CY\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Help.xml" Link="Content\Xml\Localizable\CY\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\HelpOverlays.xml" Link="Content\Xml\Localizable\CY\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Strings.xml" Link="Content\Xml\Localizable\CY\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\TutorialCrumbs.xml" Link="Content\Xml\Localizable\CY\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\TweakScreenHelp.xml" Link="Content\Xml\Localizable\CY\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Cards.xml" Link="Content\Xml\Localizable\TR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Help.xml" Link="Content\Xml\Localizable\TR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\HelpOverlays.xml" Link="Content\Xml\Localizable\TR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Strings.xml" Link="Content\Xml\Localizable\TR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\TutorialCrumbs.xml" Link="Content\Xml\Localizable\TR\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\TR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Localizable\Locales.xml" Link="Content\Xml\Localizable\Locales.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\38204a09-c979-4699-af02-eba4b66a1497.dds" Link="Content\Xml\Levels\BuiltInWorlds\38204a09-c979-4699-af02-eba4b66a1497.dds" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\38204a09-c979-4699-af02-eba4b66a1497.Xml" Link="Content\Xml\Levels\BuiltInWorlds\38204a09-c979-4699-af02-eba4b66a1497.Xml" CopyToOutputDirectory="PreserveNewest" />
@@ -595,67 +496,7 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\38204a09-c979-4699-af02-eba4b66a1497.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\38204a09-c979-4699-af02-eba4b66a1497.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\8f2571b9-bd31-4cf5-aa14-e848e88ed53b.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\8f2571b9-bd31-4cf5-aa14-e848e88ed53b.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\f62c2b14-a159-4cf4-9c02-9c5a767808a1.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\f62c2b14-a159-4cf4-9c02-9c5a767808a1.Map" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Cards.xml" Link="Content\Xml\Localizable\KO\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Help.xml" Link="Content\Xml\Localizable\KO\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\HelpOverlays.xml" Link="Content\Xml\Localizable\KO\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Strings.xml" Link="Content\Xml\Localizable\KO\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\TutorialCrumbs.xml" Link="Content\Xml\Localizable\KO\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\TweakScreenHelp.xml" Link="Content\Xml\Localizable\KO\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Cards.xml" Link="Content\Xml\Localizable\JA\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Help.xml" Link="Content\Xml\Localizable\JA\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\HelpOverlays.xml" Link="Content\Xml\Localizable\JA\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Strings.xml" Link="Content\Xml\Localizable\JA\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\TutorialCrumbs.xml" Link="Content\Xml\Localizable\JA\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\TweakScreenHelp.xml" Link="Content\Xml\Localizable\JA\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Cards.xml" Link="Content\Xml\Localizable\HU\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Help.xml" Link="Content\Xml\Localizable\HU\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\HelpOverlays.xml" Link="Content\Xml\Localizable\HU\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Strings.xml" Link="Content\Xml\Localizable\HU\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\TutorialCrumbs.xml" Link="Content\Xml\Localizable\HU\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\TweakScreenHelp.xml" Link="Content\Xml\Localizable\HU\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Cards.xml" Link="Content\Xml\Localizable\ZH-TW\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Help.xml" Link="Content\Xml\Localizable\ZH-TW\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\HelpOverlays.xml" Link="Content\Xml\Localizable\ZH-TW\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Strings.xml" Link="Content\Xml\Localizable\ZH-TW\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\TutorialCrumbs.xml" Link="Content\Xml\Localizable\ZH-TW\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ZH-TW\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Cards.xml" Link="Content\Xml\Localizable\ZH-CN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Help.xml" Link="Content\Xml\Localizable\ZH-CN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\HelpOverlays.xml" Link="Content\Xml\Localizable\ZH-CN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Strings.xml" Link="Content\Xml\Localizable\ZH-CN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\TutorialCrumbs.xml" Link="Content\Xml\Localizable\ZH-CN\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ZH-CN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Cards.xml" Link="Content\Xml\Localizable\NO\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Help.xml" Link="Content\Xml\Localizable\NO\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\HelpOverlays.xml" Link="Content\Xml\Localizable\NO\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Strings.xml" Link="Content\Xml\Localizable\NO\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\TutorialStrings.xml" Link="Content\Xml\Localizable\EN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\TutorialCrumbs.xml" Link="Content\Xml\TutorialCrumbs.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\TutorialStrings.xml" Link="Content\Xml\Localizable\AR\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\TutorialStrings.xml" Link="Content\Xml\Localizable\CS\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\TutorialStrings.xml" Link="Content\Xml\Localizable\CY\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\TutorialStrings.xml" Link="Content\Xml\Localizable\DE\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\TutorialStrings.xml" Link="Content\Xml\Localizable\EL\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\TutorialStrings.xml" Link="Content\Xml\Localizable\ES\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\TutorialStrings.xml" Link="Content\Xml\Localizable\HE\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\TutorialStrings.xml" Link="Content\Xml\Localizable\HU\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\TutorialStrings.xml" Link="Content\Xml\Localizable\IS\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\TutorialStrings.xml" Link="Content\Xml\Localizable\IT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\TutorialStrings.xml" Link="Content\Xml\Localizable\JA\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\TutorialStrings.xml" Link="Content\Xml\Localizable\KO\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\TutorialStrings.xml" Link="Content\Xml\Localizable\LT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\TutorialStrings.xml" Link="Content\Xml\Localizable\NL\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\TutorialStrings.xml" Link="Content\Xml\Localizable\PT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\TutorialStrings.xml" Link="Content\Xml\Localizable\RU\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\TutorialStrings.xml" Link="Content\Xml\Localizable\TR\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\TutorialStrings.xml" Link="Content\Xml\Localizable\ZH-CN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\TutorialStrings.xml" Link="Content\Xml\Localizable\ZH-TW\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Cards.xml" Link="Content\Xml\Localizable\VN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Help.xml" Link="Content\Xml\Localizable\VN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\HelpOverlays.xml" Link="Content\Xml\Localizable\VN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Strings.xml" Link="Content\Xml\Localizable\VN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\TutorialStrings.xml" Link="Content\Xml\Localizable\VN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
-    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\VN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\71b3660d-f472-49b2-90c3-2de1758e1f64.dds" Link="Content\Xml\Levels\BuiltInWorlds\71b3660d-f472-49b2-90c3-2de1758e1f64.dds" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\71b3660d-f472-49b2-90c3-2de1758e1f64.Xml" Link="Content\Xml\Levels\BuiltInWorlds\71b3660d-f472-49b2-90c3-2de1758e1f64.Xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\BuiltInWorlds\be4ca04b-a3cc-4f76-ba7a-84eb917bcf92.dds" Link="Content\Xml\Levels\BuiltInWorlds\be4ca04b-a3cc-4f76-ba7a-84eb917bcf92.dds" CopyToOutputDirectory="PreserveNewest" />
@@ -665,6 +506,162 @@
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\71b3660d-f472-49b2-90c3-2de1758e1f64.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\71b3660d-f472-49b2-90c3-2de1758e1f64.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Levels\Stuff\TerrainHeightMaps\be4ca04b-a3cc-4f76-ba7a-84eb917bcf92.Map" Link="Content\Xml\Levels\Stuff\TerrainHeightMaps\be4ca04b-a3cc-4f76-ba7a-84eb917bcf92.Map" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Xml\Actors\LilypadSingle.xml" Link="Content\Xml\Actors\LilypadSingle.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Cards.xml" Link="Content\Xml\Localizable\AR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Help.xml" Link="Content\Xml\Localizable\AR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\HelpOverlays.xml" Link="Content\Xml\Localizable\AR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\Strings.xml" Link="Content\Xml\Localizable\AR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\TutorialStrings.xml" Link="Content\Xml\Localizable\AR\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\AR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\AR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Cards.xml" Link="Content\Xml\Localizable\CS\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Help.xml" Link="Content\Xml\Localizable\CS\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\HelpOverlays.xml" Link="Content\Xml\Localizable\CS\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\Strings.xml" Link="Content\Xml\Localizable\CS\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\TutorialStrings.xml" Link="Content\Xml\Localizable\CS\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CS\TweakScreenHelp.xml" Link="Content\Xml\Localizable\CS\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Cards.xml" Link="Content\Xml\Localizable\CY\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Help.xml" Link="Content\Xml\Localizable\CY\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\HelpOverlays.xml" Link="Content\Xml\Localizable\CY\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\Strings.xml" Link="Content\Xml\Localizable\CY\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\TutorialStrings.xml" Link="Content\Xml\Localizable\CY\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\CY\TweakScreenHelp.xml" Link="Content\Xml\Localizable\CY\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Cards.xml" Link="Content\Xml\Localizable\DE\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Help.xml" Link="Content\Xml\Localizable\DE\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\HelpOverlays.xml" Link="Content\Xml\Localizable\DE\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\Strings.xml" Link="Content\Xml\Localizable\DE\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\TutorialStrings.xml" Link="Content\Xml\Localizable\DE\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\DE\TweakScreenHelp.xml" Link="Content\Xml\Localizable\DE\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Cards.xml" Link="Content\Xml\Localizable\EL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Help.xml" Link="Content\Xml\Localizable\EL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\HelpOverlays.xml" Link="Content\Xml\Localizable\EL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\Strings.xml" Link="Content\Xml\Localizable\EL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\TutorialStrings.xml" Link="Content\Xml\Localizable\EL\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\EL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Cards.xml" Link="Content\Xml\Localizable\EN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Help.xml" Link="Content\Xml\Localizable\EN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\HelpOverlays.xml" Link="Content\Xml\Localizable\EN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\Strings.xml" Link="Content\Xml\Localizable\EN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\TutorialStrings.xml" Link="Content\Xml\Localizable\EN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\EN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Cards.xml" Link="Content\Xml\Localizable\ES\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Help.xml" Link="Content\Xml\Localizable\ES\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\HelpOverlays.xml" Link="Content\Xml\Localizable\ES\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\Strings.xml" Link="Content\Xml\Localizable\ES\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\TutorialStrings.xml" Link="Content\Xml\Localizable\ES\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ES\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ES\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\Cards.xml" Link="Content\Xml\Localizable\EU\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\Help.xml" Link="Content\Xml\Localizable\EU\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\HelpOverlays.xml" Link="Content\Xml\Localizable\EU\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\Strings.xml" Link="Content\Xml\Localizable\EU\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\TutorialStrings.xml" Link="Content\Xml\Localizable\EU\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\EU\TweakScreenHelp.xml" Link="Content\Xml\Localizable\EU\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Cards.xml" Link="Content\Xml\Localizable\FR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Help.xml" Link="Content\Xml\Localizable\FR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\HelpOverlays.xml" Link="Content\Xml\Localizable\FR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\Strings.xml" Link="Content\Xml\Localizable\FR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\TutorialStrings.xml" Link="Content\Xml\Localizable\FR\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\FR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\FR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Cards.xml" Link="Content\Xml\Localizable\HE\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Help.xml" Link="Content\Xml\Localizable\HE\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\HelpOverlays.xml" Link="Content\Xml\Localizable\HE\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\Strings.xml" Link="Content\Xml\Localizable\HE\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\TutorialStrings.xml" Link="Content\Xml\Localizable\HE\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HE\TweakScreenHelp.xml" Link="Content\Xml\Localizable\HE\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Cards.xml" Link="Content\Xml\Localizable\HU\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Help.xml" Link="Content\Xml\Localizable\HU\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\HelpOverlays.xml" Link="Content\Xml\Localizable\HU\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\Strings.xml" Link="Content\Xml\Localizable\HU\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\TutorialStrings.xml" Link="Content\Xml\Localizable\HU\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\HU\TweakScreenHelp.xml" Link="Content\Xml\Localizable\HU\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Cards.xml" Link="Content\Xml\Localizable\IS\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Help.xml" Link="Content\Xml\Localizable\IS\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\HelpOverlays.xml" Link="Content\Xml\Localizable\IS\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\Strings.xml" Link="Content\Xml\Localizable\IS\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\TutorialStrings.xml" Link="Content\Xml\Localizable\IS\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IS\TweakScreenHelp.xml" Link="Content\Xml\Localizable\IS\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Cards.xml" Link="Content\Xml\Localizable\IT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Help.xml" Link="Content\Xml\Localizable\IT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\HelpOverlays.xml" Link="Content\Xml\Localizable\IT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\Strings.xml" Link="Content\Xml\Localizable\IT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\TutorialStrings.xml" Link="Content\Xml\Localizable\IT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\IT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\IT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Cards.xml" Link="Content\Xml\Localizable\JA\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Help.xml" Link="Content\Xml\Localizable\JA\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\HelpOverlays.xml" Link="Content\Xml\Localizable\JA\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\Strings.xml" Link="Content\Xml\Localizable\JA\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\TutorialStrings.xml" Link="Content\Xml\Localizable\JA\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\JA\TweakScreenHelp.xml" Link="Content\Xml\Localizable\JA\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Cards.xml" Link="Content\Xml\Localizable\KO\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Help.xml" Link="Content\Xml\Localizable\KO\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\HelpOverlays.xml" Link="Content\Xml\Localizable\KO\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\Strings.xml" Link="Content\Xml\Localizable\KO\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\TutorialStrings.xml" Link="Content\Xml\Localizable\KO\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\KO\TweakScreenHelp.xml" Link="Content\Xml\Localizable\KO\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Cards.xml" Link="Content\Xml\Localizable\LT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Help.xml" Link="Content\Xml\Localizable\LT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\HelpOverlays.xml" Link="Content\Xml\Localizable\LT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\Strings.xml" Link="Content\Xml\Localizable\LT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\TutorialStrings.xml" Link="Content\Xml\Localizable\LT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\LT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\LT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Cards.xml" Link="Content\Xml\Localizable\NL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Help.xml" Link="Content\Xml\Localizable\NL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\HelpOverlays.xml" Link="Content\Xml\Localizable\NL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\Strings.xml" Link="Content\Xml\Localizable\NL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\TutorialStrings.xml" Link="Content\Xml\Localizable\NL\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\NL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Cards.xml" Link="Content\Xml\Localizable\NO\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Help.xml" Link="Content\Xml\Localizable\NO\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\HelpOverlays.xml" Link="Content\Xml\Localizable\NO\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\Strings.xml" Link="Content\Xml\Localizable\NO\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\TutorialStrings.xml" Link="Content\Xml\Localizable\NO\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\NO\TweakScreenHelp.xml" Link="Content\Xml\Localizable\NO\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Cards.xml" Link="Content\Xml\Localizable\PL\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Help.xml" Link="Content\Xml\Localizable\PL\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\HelpOverlays.xml" Link="Content\Xml\Localizable\PL\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\Strings.xml" Link="Content\Xml\Localizable\PL\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\TutorialStrings.xml" Link="Content\Xml\Localizable\PL\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PL\TweakScreenHelp.xml" Link="Content\Xml\Localizable\PL\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Cards.xml" Link="Content\Xml\Localizable\PT\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Help.xml" Link="Content\Xml\Localizable\PT\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\HelpOverlays.xml" Link="Content\Xml\Localizable\PT\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\Strings.xml" Link="Content\Xml\Localizable\PT\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\TutorialStrings.xml" Link="Content\Xml\Localizable\PT\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\PT\TweakScreenHelp.xml" Link="Content\Xml\Localizable\PT\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Cards.xml" Link="Content\Xml\Localizable\RU\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Help.xml" Link="Content\Xml\Localizable\RU\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\HelpOverlays.xml" Link="Content\Xml\Localizable\RU\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\Strings.xml" Link="Content\Xml\Localizable\RU\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\TutorialStrings.xml" Link="Content\Xml\Localizable\RU\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\RU\TweakScreenHelp.xml" Link="Content\Xml\Localizable\RU\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Cards.xml" Link="Content\Xml\Localizable\TR\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Help.xml" Link="Content\Xml\Localizable\TR\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\HelpOverlays.xml" Link="Content\Xml\Localizable\TR\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\Strings.xml" Link="Content\Xml\Localizable\TR\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\TutorialStrings.xml" Link="Content\Xml\Localizable\TR\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\TR\TweakScreenHelp.xml" Link="Content\Xml\Localizable\TR\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\Cards.xml" Link="Content\Xml\Localizable\UK\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\Help.xml" Link="Content\Xml\Localizable\UK\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\HelpOverlays.xml" Link="Content\Xml\Localizable\UK\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\Strings.xml" Link="Content\Xml\Localizable\UK\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\TutorialStrings.xml" Link="Content\Xml\Localizable\UK\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\UK\TweakScreenHelp.xml" Link="Content\Xml\Localizable\UK\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Cards.xml" Link="Content\Xml\Localizable\VN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Help.xml" Link="Content\Xml\Localizable\VN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\HelpOverlays.xml" Link="Content\Xml\Localizable\VN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\Strings.xml" Link="Content\Xml\Localizable\VN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\TutorialStrings.xml" Link="Content\Xml\Localizable\VN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\VN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\VN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Cards.xml" Link="Content\Xml\Localizable\ZH-CN\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Help.xml" Link="Content\Xml\Localizable\ZH-CN\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\HelpOverlays.xml" Link="Content\Xml\Localizable\ZH-CN\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\Strings.xml" Link="Content\Xml\Localizable\ZH-CN\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\TutorialStrings.xml" Link="Content\Xml\Localizable\ZH-CN\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-CN\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ZH-CN\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Cards.xml" Link="Content\Xml\Localizable\ZH-TW\Cards.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Help.xml" Link="Content\Xml\Localizable\ZH-TW\Help.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\HelpOverlays.xml" Link="Content\Xml\Localizable\ZH-TW\HelpOverlays.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\Strings.xml" Link="Content\Xml\Localizable\ZH-TW\Strings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\TutorialStrings.xml" Link="Content\Xml\Localizable\ZH-TW\TutorialStrings.xml" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="$(KoduSourceContent)\Xml\Localizable\ZH-TW\TweakScreenHelp.xml" Link="Content\Xml\Localizable\ZH-TW\TweakScreenHelp.xml" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\In Memory Wave Bank.xwb" Link="Content\Audio\In Memory Wave Bank.xwb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\In Memory Wave Bank2.xwb" Link="Content\Audio\In Memory Wave Bank2.xwb" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(KoduSourceContent)\Audio\Win\Kodu.xgs" Link="Content\Audio\Kodu.xgs" CopyToOutputDirectory="PreserveNewest" />

@@ -1,18 +1,18 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
     <id>MiniHub</id>
     <a>Seç</a>
     <back>Devam Et</back>
-    <bottom>Buraya istediğin zaman geri dönmek için bas :&lt;start&gt; </bottom>
+    <bottom>Buraya dönmek için istediğin zaman &lt;start&gt; düğmesine bas. </bottom>
 
     <keyMouse>
       [Enter] Seç
     </keyMouse>
-    <keyMouseBottom>Buraya dönmek için [home] tuşuna bas.</keyMouseBottom>
+    <keyMouseBottom>Buraya dönmek için istediğin zaman [home] tuşuna bas.</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Buraya dönmek için [home] a dokun.</touchBottom>
+    <touchBottom>Buraya dönmek için istediğin zaman [home] simgesine dokun.</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false">Önceki menüye dönmek için &lt;back&gt; düğmesine bas.</bottom>
 
     <keyMouseBottom>Önceki menüye dönmek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Önceki menüye dönmek için buraya dokun.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false">Önceki menüye dönmek için &lt;back&gt; düğmesine bas.</bottom>
 
     <keyMouseBottom>Önceki menüye dönmek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Önceki menüye dönmek için buraya dokun.</touchBottom>
@@ -67,7 +67,7 @@
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Fareyle  Düzenleme Merkezi</keyMouseBottom>
+    <keyMouseBottom>Fareyle Düzenleme Merkezi</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
@@ -90,19 +90,20 @@
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zemini Taşı
-&lt;rightmouse&gt;  Yörünge Kamera
-&lt;middlemouse&gt; Fare Tekerleği Zoom
-[Tab] Sonraki Karakteri Bul
+      &lt;leftmouse&gt; Araziyi Taşı
+      &lt;rightmouse&gt; Kamerayı Döndür
+      &lt;middlemouse&gt; Tekerlekle Yakınlaştır
+      [Tab] Sonraki Karakteri Bul
+      [F4] Kamerayı Ortala
 
     </keyMouse>
     <keyMouseBottom>Kamerayı Hareket Ettir</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Zemini Taşı
-&lt;drag&gt; Eğimli Kamera
-&lt;rotate&gt; Yörünge Kamera
-&lt;pinch&gt; Zoom
+      &lt;doubleDrag&gt; Araziyi Taşı
+      &lt;drag&gt; Kamerayı Eğ
+      &lt;rotate&gt; Kamerayı Döndür
+      &lt;pinch&gt; Yakınlaştır
     </touch>
     <touchBottom>Kamerayı Hareket Ettir</touchBottom>
   </overlay>
@@ -148,98 +149,101 @@
 
     <keyMouse>
       &lt;leftmouse&gt; Nesne Ekle/Seç
-&lt;rightmouse&gt; Seçenekler
+      &lt;rightmouse&gt; Seçenekler
 
- _
- [F3] Karelere Yapış/Yapışma
- [Tab] Bir Sonraki Karakteri Bul
- [Space] Kamerayı Hareket Ettir
- [Home] Ana Menü
- [Esc] Çalıştır
+      HelpLevelMid
+      [Tab] Sonraki Karakteri Bul
+      [F3] Izgaraya Yapış Aç/Kapat
+      [F4] Kamerayı Ortala
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</keyMouseBottom>
+    <keyMouseBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Nesne Ekle
-&lt;tap&gt; Nesne Seç
-&lt;drag&gt; Nesneyi Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;tap&gt; Nesne Seç
+      &lt;drag&gt; Nesneyi Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
-    <touchBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</touchBottom>
+    <touchBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Nesneyi Taşı
-&lt;rightmouse&gt; Seçenekler
-[leftarrow][rightarrow] Renk Değiştir
+      &lt;rightmouse&gt; Seçenekler
+      [leftarrow][rightarrow] Renk Değiştir
+      [uparrow][downarrow] KGDB Hizala
 
-_
-[F3] Karelere Yapış/Yapışma 
-[Tab] Bir Sonraki Karakteri Bul
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Sayfa
-[Esc] Çalıştır
+      HelpLevelMid
+      [Tab] Sonraki Karakteri Bul
+      [F3] Izgaraya Yapış Aç/Kapat
+      [F4] Kamerayı Ortala
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Nesne Aracı: Karakter ve Nesneler Ekle veya Düzenle</keyMouseBottom>
+    <keyMouseBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Nesne Ekle
-&lt;tap&gt; Nesneyi Seç
-&lt;drag&gt; Nesneyi Taşı
-&lt;touchHold&gt; Seçenekler
-&lt;rotate&gt; Rotate Nesneyi Döndür
-&lt;pinch&gt; Nesneyi Oranla
+      &lt;tap&gt; Nesne Seç
+      &lt;drag&gt; Nesneyi Taşı
+      &lt;touchHold&gt; Seçenekler
+      &lt;rotate&gt; Nesneyi Döndür
+      &lt;pinch&gt; Nesneyi Boyutlandır
     </touch>
-    <touchBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</touchBottom>    
+    <touchBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Nesneyi Taşı
-&lt;rightmouse&gt; Seçenekler
-[leftarrow][rightarrow] Renk Değiştir
-[uparrow][downarrow] Ağaç Tipini Değiştir
+      &lt;rightmouse&gt; Seçenekler
+      [leftarrow][rightarrow] Renk Değiştir
+      [uparrow][downarrow] Ağaç Türünü Değiştir
 
-_
-[F3] Toggle Karelere Yapış/Yapışma
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menu
-[Esc] Çalıştır
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</keyMouseBottom>
+    <keyMouseBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Nesne Ekle
-&lt;tap&gt; Nesneyi Seç
-&lt;drag&gt; Nesneyi Taşı
-&lt;touchHold&gt; Seçenekler
-&lt;rotate&gt; Rotate Nesneyi Döndür
-&lt;pinch&gt; Nesneyi Oranla
+      &lt;tap&gt; Nesne Seç
+      &lt;drag&gt; Nesneyi Taşı
+      &lt;touchHold&gt; Seçenekler
+      &lt;rotate&gt; Nesneyi Döndür
+      &lt;pinch&gt; Nesneyi Boyutlandır
     </touch>
-    <touchBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</touchBottom>
+    <touchBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Noktaları ya da Kenarı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
+      &lt;leftmouse&gt; Uç Nokta ya da Kenar Taşı
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Uç Nokta ya da Kenar Seç
-&lt;drag&gt; Uç Nokta ya da Kenarı Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;drag&gt; Uç Nokta ya da Kenar Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle</touchBottom>
   </overlay>
@@ -248,42 +252,42 @@ _
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Noktalar ya da Kenarı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
+      &lt;leftmouse&gt; Uç Nokta ya da Kenar Taşı
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Patika Seç
-&lt;drag&gt; Patikayı Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;drag&gt; Patikayı Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
-    <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle (Patika Üzerine Uygula)</touchBottom>
+    <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle (Tüm Patika)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-      &lt;leftmouse&gt; Noktalar ya da Kenarı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
+      &lt;leftmouse&gt; Uç Nokta ya da Kenar Taşı
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Uç Nokta Ekle ya da Uç Noktaya Bağla
-&lt;touchHold&gt; Seçenekler
+      &lt;tap&gt; Uç Nokta Ekle ya da Bağla
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patika Ekle</touchBottom>
   </overlay>
@@ -292,7 +296,7 @@ _
     <id>MouseEditPathsDeletePath</id>
     <touch>
       &lt;tap&gt; Bütün Patikayı Sil
-&lt;touchHold&gt; Seçenekler
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patikaları Sil</touchBottom>
   </overlay>
@@ -300,10 +304,10 @@ _
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-      &lt;tap&gt; Uç Noktayı Kaldır
-&lt;touchHold&gt; Seçenekler
+      &lt;tap&gt; Uç Nokta Sil
+      &lt;touchHold&gt; Seçenekler
     </touch>
-    <touchBottom>Patika Aracı: Uç Noktaları Kaldır</touchBottom>
+    <touchBottom>Patika Aracı: Uç Noktaları Sil</touchBottom>
   </overlay>
 
   <overlay>
@@ -311,22 +315,22 @@ _
 
     <keyMouse>
       &lt;leftmouse&gt; Uç Noktayı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
-[leftarrow][rightarrow] Renk Değiştir
-[uparrow][downarrow] Patika Stilini Değiştir
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
+      [leftarrow][rightarrow] Renk Değiştir
+      [uparrow][downarrow] Patika Stilini Değiştir
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Patika Seç
-&lt;drag&gt; Patikayı Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;tap&gt; Uç Nokta Seç
+      &lt;drag&gt; Uç Noktayı Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle</touchBottom>
   </overlay>
@@ -334,23 +338,22 @@ _
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Uç Noktayı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
-[leftarrow][rightarrow] Renk Değiştir
-[uparrow][downarrow] Patika Stilini Değiştir
+      &lt;leftmouse&gt; Kenarı Taşı
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
+      [leftarrow][rightarrow] Renk Değiştir
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Kenar Seç
-&lt;drag&gt; Kenarı Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;drag&gt; Kenarı Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle</touchBottom>    
   </overlay>
@@ -359,21 +362,21 @@ _
 
     <keyMouse>
       &lt;leftmouse&gt; Patikayı Taşı
-&lt;rightmouse&gt; Seçenekler
-[Shift] Tüm Patika Üzerinde Uygula
-[leftarrow][rightarrow] Renk Değiştir
+      &lt;rightmouse&gt; Seçenekler
+      [Shift] Tüm Patikaya Uygula
+      [leftarrow][rightarrow] Renk Değiştir
 
-_
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Patika Aracı: Patika Ekle ya da Düzenle</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Patika Seç
-&lt;drag&gt; Patikayı Taşı
-&lt;touchHold&gt; Seçenekler
+      &lt;drag&gt; Patikayı Taşı
+      &lt;touchHold&gt; Seçenekler
     </touch>
     <touchBottom>Patika Aracı: Patika Ekle ya da Düzenle</touchBottom>    
   </overlay>
@@ -383,26 +386,26 @@ _
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Yüzey Ekle ve Boya
-[Shift] +&lt;leftmouse&gt; Yüzeyi Boya
-[Ctrl] +&lt;leftmouse&gt; Yüzey Ekle
-&lt;rightmouse&gt; Sil
+      &lt;leftmouse&gt; Malzeme Ekle ve Boya
+      [Shift] +&lt;leftmouse&gt; Malzemeyi Boya
+      [Ctrl] +&lt;leftmouse&gt; Malzeme Ekle
+      &lt;rightmouse&gt; Sil
 
-[leftarrow][rightarrow] Fırça Boyutunu Değiştir
+      [leftarrow][rightarrow] Fırça Boyunu Değiştir
 
-_
-[Alt] Zeminden Yüzey Seç
-[F3] Karelere Yapıştır
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Alt] Araziden Malzeme Seç
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Zemin Fırçası: Zemin Boya, Ekle ya da Sil</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Fırçayı Hareket Ettir
     </touch>
     <touchBottom>Zemin Fırçası: Zemin Boya, Ekle ya da Sil</touchBottom>
   </overlay>
@@ -411,62 +414,62 @@ _
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Yüzey Ekle ve Boya (Düz)
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Malzeme Ekle ve Boya (Pürüzsüz)
     </touch>
-    <touchBottom>Zemin Fırçası: Yüzey Ekle ve Boya (Düz)</touchBottom>
+    <touchBottom>Zemin Fırçası: Zemin Ekle ve Boya (Pürüzsüz)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Yüzey Ekle ve Boya (Kübik)
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Malzeme Ekle ve Boya (Kübik)
     </touch>
-    <touchBottom>Zemin Fırçası: Yüzey Ekle ve Boya (Yumuşak)</touchBottom>
+    <touchBottom>Zemin Fırçası: Zemin Ekle ve Boya (Kübik)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemin Sil
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Zemini Sil
     </touch>
-    <touchBottom>Zemin fırçası: Zemini Sil</touchBottom>
+    <touchBottom>Zemin Fırçası: Zemini Sil</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Yüzey Ekle ve Boya
-[Shift] +&lt;leftmouse&gt; Yüzeyi Boya
-[Ctrl] +&lt;leftmouse&gt; Yüzey Ekle
-&lt;rightmouse&gt; Sil
+      &lt;leftmouse&gt; Malzeme Ekle ve Boya
+      [Shift] +&lt;leftmouse&gt; Malzemeyi Boya
+      [Ctrl] +&lt;leftmouse&gt; Malzeme Ekle
+      &lt;rightmouse&gt; Sil
 
-[leftarrow][rightarrow] Fırça Boyutunu Değiştir
-[uparrow] Stil:Kübik
-[downarrow] Stil:Düz
+      [leftarrow][rightarrow] Fırça Boyunu Değiştir
+      [uparrow] Stil: Kübik
+      [downarrow] Stil: Pürüzsüz
 
-_
-[Alt] Zeminden Yüzey Seç
-[F3] Karelere Yapıştır
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [Alt] Araziden Malzeme Seç
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
     <keyMouseBottom>Zemin Fırçası: Zemin Boya, Ekle ya da Sil</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyutunu Artır
-&lt;brushSmaller&gt; Fırça Boyutunu Azalt
-&lt;tap&gt; Fırçayı Hareket Ettir
-&lt;drag&gt; Yüzey Ekle ve Boya
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
+      &lt;drag&gt; Malzeme Ekle ve Boya
     </touch>
     <touchBottom>Zemin Fırçası: Zemin Boya, Ekle ya da Sil</touchBottom>    
   </overlay>
@@ -475,94 +478,94 @@ _
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zemini Yükselt
-&lt;middlemouse&gt; Zemini Düzleştir
-&lt;rightmouse&gt; Zemini Alçalt
+      &lt;leftmouse&gt; Araziyi Yükselt
+      &lt;middlemouse&gt; Araziyi Yumuşat
+      &lt;rightmouse&gt; Araziyi Alçalt
 
-[leftarrow][rightarrow] Fırça Boyunu Değiştir.
+      [leftarrow][rightarrow] Fırça Boyunu Değiştir
 
-_
-[F3] Karelere Yapış/Yapışma
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</keyMouseBottom>
+    <keyMouseBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
     </touch>
-    <touchBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</touchBottom>    
+    <touchBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</touchBottom>    
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemini Yükselt
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Araziyi Yükselt
     </touch>
-    <touchBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</touchBottom>
+    <touchBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemini Alçalt
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Araziyi Alçalt
     </touch>
-    <touchBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</touchBottom>
+    <touchBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Zemini Yükselt
-&lt;middlemouse&gt; Zemini Yumuşat
-&lt;rightmouse&gt; Zemini Düzleştir
+      &lt;leftmouse&gt; Yumuşat
+      &lt;middlemouse&gt; Araziyi Yumuşat
+      &lt;rightmouse&gt; Dümdüz Yap
 
-[leftarrow][rightarrow] Fırça Boyunu Değiştir.
+      [leftarrow][rightarrow] Fırça Boyunu Değiştir
 
-_
-[F3] Karelere Yapış/Yapışma
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Düzleştir: Zemini Düzleştir ya da Dümdüz Hale Getir</keyMouseBottom>
+    <keyMouseBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
     </touch>
-    <touchBottom>Düzleştir: Zemini Düzleştir ya da Dümdüz Hale Getir</touchBottom>
+    <touchBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemini Düzleştir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Araziyi Düzleştir
     </touch>
-    <touchBottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</touchBottom>
+    <touchBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemini Alçalt
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;drag&gt; Araziyi Yumuşat
     </touch>
-    <touchBottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</touchBottom>
+    <touchBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</touchBottom>
   </overlay>
 
   <overlay>
@@ -570,56 +573,56 @@ _
 
     <keyMouse>
       &lt;leftmouse&gt; Sivrileştir
-&lt;middlemouse&gt; Zemini Yumuşat
-&lt;rightmouse&gt; Tepeli Yap
+      &lt;middlemouse&gt; Araziyi Yumuşat
+      &lt;rightmouse&gt; Tepeli Yap
 
-[leftarrow][rightarrow] Fırça Boyunu Değiştir.
+      [leftarrow][rightarrow] Fırça Boyunu Değiştir
 
-_
-[F3] Karelere Yapış/Yapışma
-[Space] Kamerayı Hareket Ettir
-[Home] Ana Menü
-[Esc] Çalıştır
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
+      [Space] Kamerayı Hareket Ettir
+      [Home] Ana Menü
+      [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</keyMouseBottom>
+    <keyMouseBottom>Engebelileştir: Sivri ya da Tepeli Zemin</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
     </touch>
-    <touchBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</touchBottom>
+    <touchBottom>Engebelileştir: Sivri ya da Tepeli Zemin</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Zemini Yumuşat
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Araziyi Yumuşat
     </touch>
-    <touchBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</touchBottom>
+    <touchBottom>Engebelileştir: Sivri ya da Tepeli Zemin</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Tepeli Hale Getir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Tepeli Yap
     </touch>
-    <touchBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</touchBottom>
+    <touchBottom>Engebelileştir: Sivri ya da Tepeli Zemin</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Sivrileştir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Sivrileştir
     </touch>
-    <touchBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</touchBottom>
+    <touchBottom>Engebelileştir: Sivri ya da Tepeli Zemin</touchBottom>
   </overlay>
   
 
@@ -631,40 +634,40 @@ _
       &lt;middlemouse&gt; Suyun Rengini Değiştir
       &lt;rightmouse&gt; Suyu Alçalt
 
-      _
-      [F3] Karelere Yapış/Yapışma
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
       [Space] Kamerayı Hareket Ettir
       [Home] Ana Menü
       [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</keyMouseBottom>
+    <keyMouseBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
     </touch>
-    <touchBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</touchBottom>
+    <touchBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Suyu Yükselt
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Suyu Yükselt
     </touch>
-    <touchBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</touchBottom>
+    <touchBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Suyu Alçalt
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Suyu Alçalt
     </touch>
-    <touchBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</touchBottom>
+    <touchBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</touchBottom>
   </overlay>
 
   <overlay>
@@ -676,30 +679,30 @@ _
 
       [leftarrow][rightarrow] Fırça Boyunu Değiştir
 
-     _
-      [F3] Karelere Yapış/Yapışma
+      HelpLevelMid
+      [F3] Izgaraya Yapış Aç/Kapat
       [Space] Kamerayı Hareket Ettir
       [Home] Ana Menü
       [Esc] Çalıştır
     </keyMouse>
-    <keyMouseBottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</keyMouseBottom>
+    <keyMouseBottom>Silme Aracı: Fırçayla Nesneleri Temizle</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Fırçayı Hareket Ettir
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Fırçayı Hareket Ettir
     </touch>
-    <touchBottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</touchBottom>
+    <touchBottom>Silme Aracı: Fırçayla Nesneleri Temizle</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Fırça Boyunu Büyüt
-&lt;brushSmaller&gt; Fırça Boyunu Küçült
-&lt;drag&gt; Nesneleri Sil
+      &lt;brushBigger&gt; Fırçayı Büyüt
+      &lt;brushSmaller&gt; Fırçayı Küçült
+      &lt;tap&gt; Nesneleri Sil
     </touch>
-    <touchBottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</touchBottom>
+    <touchBottom>Silme Aracı: Fırçayla Nesneleri Temizle</touchBottom>
   </overlay>
   
 
@@ -709,7 +712,7 @@ _
     <keyMouse>
       Dünya Ayarlarını Değiştir
 
-      _
+      HelpLevelMid
       [Home] Ana Menü
       [Esc] Çalıştır
     </keyMouse>
@@ -733,9 +736,9 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
+    <a>Aracı Seç</a>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
@@ -750,20 +753,20 @@ _
     <x></x>
     <b></b>
     <a>Oyunu Başlat</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
 
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Oyunu Başlat</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
-      _
+      HelpLevelMid
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
     <keyMouseBottom>Oyunu Başlat</keyMouseBottom>
     <touchBottom>Oyunu Başlat</touchBottom>
@@ -776,20 +779,20 @@ _
     <x></x>
     <b></b>
     <a>Ana Menü</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
 
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Ana Menü</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
-      _
+      HelpLevelMid
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
     <keyMouseBottom>Oyunu Başlat</keyMouseBottom>
     <touchBottom>Oyunu Başlat</touchBottom>
@@ -801,23 +804,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</keyMouseBottom>
+    <keyMouseBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</keyMouseBottom>
 
-    <touchBottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</touchBottom>
+    <touchBottom>Nesne Aracı: Karakter ve Nesne Ekle ya da Düzenle</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
@@ -826,23 +829,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Silme Aracı: Fırçayla Nesneleri Temizle</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</keyMouseBottom>
+    <keyMouseBottom>Silme Aracı: Fırçayla Nesneleri Temizle</keyMouseBottom>
 
-    <touchBottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</touchBottom>
+    <touchBottom>Silme Aracı: Fırçayla Nesneleri Temizle</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
@@ -851,23 +854,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</keyMouseBottom>
+    <keyMouseBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</keyMouseBottom>
 
-    <touchBottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</touchBottom>
+    <touchBottom>Düzleştir: Zemini Yumuşat ya da Dümdüz Yap</touchBottom>
 
   </overlay>
   <overlay>
@@ -877,19 +880,19 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Zemin Fırçası: zemin ekle ve kaldır</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Zemin Fırçası: zemin ekle ve sil</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
     <keyMouseBottom>Zemin Fırçası: Zemin Boya, Ekle ya da Sil</keyMouseBottom>
 
@@ -903,23 +906,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Engebelileştir: Sivri ya da Tepeli Zemin</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</keyMouseBottom>
+    <keyMouseBottom>Engebelileştir: Sivri ya da Tepeli Zemin</keyMouseBottom>
 
-    <touchBottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</touchBottom>
+    <touchBottom>Engebelileştir: Sivri ya da Tepeli Zemin</touchBottom>
 
   </overlay>
   <overlay>
@@ -929,23 +932,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</keyMouseBottom>
+    <keyMouseBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</keyMouseBottom>
 
-    <touchBottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</touchBottom>
+    <touchBottom>Yukarı/Aşağı: Tepe ya da Vadi Yap</touchBottom>
 
   </overlay>
   <overlay>
@@ -955,23 +958,23 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
-    <bottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</bottom>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
+    <bottom>Su Aracı: Su Ekle, Sil ya da Renklendir</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
-    <keyMouseBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</keyMouseBottom>
+    <keyMouseBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</keyMouseBottom>
 
-    <touchBottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</touchBottom>
+    <touchBottom>Su Aracı: Su Ekle, Sil ya da Renklendir</touchBottom>
 
   </overlay>
   <overlay>
@@ -981,19 +984,19 @@ _
     <y></y>
     <x></x>
     <b></b>
-    <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <a>Aracı Seç</a>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Kamerayı Döndür</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Dünya Ayarlarını Değiştir</bottom>
 
     <keyMouse>
       [Esc] Çalıştır
       [Home] Ana Menü
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
     </keyMouse>
     <keyMouseBottom>Dünya Ayarlarını Değiştir</keyMouseBottom>
 
@@ -1003,17 +1006,17 @@ _
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
-    <leftTrigger>Önceki fırça</leftTrigger>
-    <rightTrigger>Sonraki fırça</rightTrigger>
+    <a>Fırça Seç</a>
+    <leftTrigger>Önceki Fırça</leftTrigger>
+    <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Kare fırça</bottom>
 
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Kare fırça</keyMouseBottom>
 
@@ -1024,15 +1027,15 @@ _
     <id>BrushPickerSquareLinear</id>
     <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
-    <leftTrigger>Önceki fırça</leftTrigger>
-    <rightTrigger>Sonraki fırça</rightTrigger>
+    <a>Fırça Seç</a>
+    <leftTrigger>Önceki Fırça</leftTrigger>
+    <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Doğrusal kare fırça</bottom>
 
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Doğrusal kare fırça</keyMouseBottom>
 
@@ -1042,15 +1045,15 @@ _
     <id>BrushPickerHardRound</id>
     <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
-    <leftTrigger>Önceki fırça</leftTrigger>
-    <rightTrigger>Sonraki fırça</rightTrigger>
+    <a>Fırça Seç</a>
+    <leftTrigger>Önceki Fırça</leftTrigger>
+    <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Sert yuvarlak fırça</bottom>
 
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Sert yuvarlak fırça</keyMouseBottom>
 
@@ -1060,7 +1063,7 @@ _
     <id>BrushPickerMediumRound</id>
     <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Orta yuvarlak fırça</bottom>
@@ -1068,7 +1071,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Orta yuvarlak fırça</keyMouseBottom>
 
@@ -1077,17 +1080,17 @@ _
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
-    <bottom>Yumuşak ve Yuvarlak Fırça</bottom>
+    <bottom>Yumuşak yuvarlak fırça</bottom>
 
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Yumuşak yuvarlak fırça</keyMouseBottom>
 
@@ -1098,26 +1101,26 @@ _
     <id>BrushPickerHardRoundLinear</id>
     <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
-    <bottom>Doğrusal sert fırça</bottom>
+    <bottom>Doğrusal sert yuvarlak fırça</bottom>
 
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
-    <keyMouseBottom>Doğrusal sert fırça</keyMouseBottom>
+    <keyMouseBottom>Doğrusal sert yuvarlak fırça</keyMouseBottom>
 
-    <touchBottom>Doğrusal sert fırça</touchBottom>
+    <touchBottom>Doğrusal sert yuvarlak fırça</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Doğrusal orta yuvarlak fırça</bottom>
@@ -1125,7 +1128,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Doğrusal orta yuvarlak fırça</keyMouseBottom>
 
@@ -1134,9 +1137,9 @@ _
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Doğrusal yumuşak yuvarlak fırça</bottom>
@@ -1144,7 +1147,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Doğrusal yumuşak yuvarlak fırça</keyMouseBottom>
 
@@ -1153,9 +1156,9 @@ _
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Benekli fırça</bottom>
@@ -1163,7 +1166,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Benekli fırça</keyMouseBottom>
 
@@ -1172,9 +1175,9 @@ _
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Doğrusal benekli fırça</bottom>
@@ -1182,7 +1185,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Doğrusal benekli fırça</keyMouseBottom>
 
@@ -1191,9 +1194,9 @@ _
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <b>İptal</b>
-    <a>Fırça seç</a>
+    <a>Fırça Seç</a>
     <leftTrigger>Önceki Fırça</leftTrigger>
     <rightTrigger>Sonraki Fırça</rightTrigger>
     <bottom>Sihirli fırça</bottom>
@@ -1201,7 +1204,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
     <keyMouseBottom>Sihirli fırça</keyMouseBottom>
 
@@ -1212,24 +1215,24 @@ _
   <overlay>
     <id>CameraSetMode</id>
     <a>Kabul Et</a>
-    <bottom>Kamerayı istediğin konuma götür ve sonra &lt;A&gt; düğmesine bas;</bottom>
+    <bottom>Kamerayı istediğin yere götür, sonra &lt;A&gt; düğmesine bas</bottom>
 
     <keyMouse>
       [Enter] Kabul Et
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
     </keyMouse>
-    <keyMouseBottom>Kamerayı istediğin konuma götür e sonra [Enter] tuşuna bas</keyMouseBottom>
+    <keyMouseBottom>Kamerayı istediğin yere götür, sonra [Enter] tuşuna bas</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Zemini Taşı
-&lt;drag&gt; Eğimli Kamera
-&lt;rotate&gt; Yörünge Kamera
-&lt;pinch&gt; Zoom
+      &lt;doubleDrag&gt; Araziyi Taşı
+      &lt;drag&gt; Kamerayı Eğ
+      &lt;rotate&gt; Kamerayı Döndür
+      &lt;pinch&gt; Yakınlaştır
     </touch>
 
-    <touchBottom>Kamerayı istediğin konuma götür ve sonra buraya dokun.</touchBottom>
+    <touchBottom>Kamerayı istediğin yere götür, sonra buraya dokun.</touchBottom>
 
   </overlay>
 
@@ -1242,11 +1245,11 @@ _
     <b>Araç Menüsü</b>
     <a>Ekle</a>
 
-    <leftTrigger ghosted = "true">Kes</leftTrigger>
-    <rightTrigger ghosted = "false">Yapıştır</rightTrigger>
+    <leftTrigger ghosted="true">Kes</leftTrigger>
+    <rightTrigger ghosted="false">Yapıştır</rightTrigger>
 
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1256,7 +1259,7 @@ _
       [Space]+&lt;leftmouse&gt; Ekle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1271,11 +1274,11 @@ _
     <b>Araç Menüsü</b>
     <a>Ekle</a>
 
-    <leftTrigger ghosted = "true">Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Yapıştır</rightTrigger>
+    <leftTrigger ghosted="true">Kes</leftTrigger>
+    <rightTrigger ghosted="true">Yapıştır</rightTrigger>
 
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1284,31 +1287,11 @@ _
       [Space]+&lt;leftmouse&gt; Ekle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
     </keyMouse>
-  </overlay>
-
-  <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Ayarlar</x>
-    <a>Buraya Koy</a>
-    <leftTrigger>Kes</leftTrigger>
-    <rightTrigger>Klonla</rightTrigger>
-    <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Yukarı/Aşağı Hareket Et</dpadVertical>
-    <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
-    <leftShoulder>Uzaklaştır</leftShoulder>
-    <rightShoulder>Yakınlaştır</rightShoulder>
-    <bottom></bottom>
   </overlay>
 
   <overlay>
@@ -1320,30 +1303,9 @@ _
     <leftTrigger>Kes</leftTrigger>
     <rightTrigger>Klonla</rightTrigger>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Yukarı/Aşağı Hareket Et</dpadVertical>
+    <dpadVertical>Yukarı/Aşağı Taşı</dpadVertical>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
-    <leftShoulder>Uzaklaştır</leftShoulder>
-    <rightShoulder>Yakınlaştır</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Ayarlar</x>
-    <b>Araç Menüsü</b>
-    <a>Topla</a>
-    <leftTrigger>Kes</leftTrigger>
-    <rightTrigger>Klonla</rightTrigger>
-    <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Büyült/Küçült</dpadVertical>
-    <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1354,13 +1316,13 @@ _
     <y>Programla</y>
     <x>Ayarlar</x>
     <b>Araç Menüsü</b>
-    <a>Topla</a>
+    <a>Al</a>
     <leftTrigger>Kes</leftTrigger>
     <rightTrigger>Klonla</rightTrigger>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Büyült/Küçült</dpadVertical>
+    <dpadVertical>Boyutu Değiştir</dpadVertical>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1373,13 +1335,13 @@ _
     <y>Programla</y>
     <x>Ayarlar</x>
     <b>Araç Menüsü</b>
-    <a>Topla</a>
+    <a>Al</a>
     <leftTrigger>Kes</leftTrigger>
     <rightTrigger>Klonla</rightTrigger>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Değişiklik Türü</dpadVertical>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1391,17 +1353,17 @@ _
       [Y] Programla
       [X] Ayarlar
       [leftarrow][rightarrow] Renk Değiştir
-      [uparrow][downarrow] Büyült/Küçült
+      [uparrow][downarrow] Boyutu Değiştir
 
       &lt;leftmouse&gt; Taşı
-      [Shift]+&lt;leftmouse&gt; Yükselet/Alçalt
-      [Shift]+&lt;rightmouse&gt; Çevir
+      [Shift]+&lt;leftmouse&gt; Yükselt/Alçalt
+      [Shift]+&lt;rightmouse&gt; Döndür
 
       [Space]+&lt;leftmouse&gt; Ekle
       [Alt]+&lt;leftmouse&gt; Klonla
       [Ctrl]+&lt;leftmouse&gt; Kes
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1414,18 +1376,18 @@ _
       [Y] Programla
       [X] Ayarlar
       [leftarrow][rightarrow] Renk Değiştir
-      [uparrow][downarrow] Büyült/Küçült
-      [Tab] Change Type
+      [uparrow][downarrow] Boyutu Değiştir
+      [Tab] Türü Değiştir
 
       &lt;leftmouse&gt; Taşı
-      [Shift]+&lt;leftmouse&gt; Yükselet/Alçalt
-      [Shift]+&lt;rightmouse&gt; Çevir
+      [Shift]+&lt;leftmouse&gt; Yükselt/Alçalt
+      [Shift]+&lt;rightmouse&gt; Döndür
 
       [Space]+&lt;leftmouse&gt; Ekle
       [Alt]+&lt;leftmouse&gt; Klonla
       [Ctrl]+&lt;leftmouse&gt; Kes
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1440,7 +1402,7 @@ _
     <b>Araç Menüsü</b>
     <a></a>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1453,7 +1415,7 @@ _
     <a>Ayarları Değiştir</a>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1466,7 +1428,7 @@ _
     <a>Ayarları Değiştir</a>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1502,7 +1464,7 @@ _
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Seçime Ekle</a>
+    <a>Seçileni Ekle</a>
     <b>İptal</b>
     <y>Yardım</y>
     <leftStick>Öğe Seç</leftStick>
@@ -1547,13 +1509,13 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Kabul Et ve Malzeme Seçiciye Dön</y>
+    <y>Kabul Et ve Malzeme Seçiciye Geç</y>
     <x></x>
 
     <b>İptal</b>
@@ -1565,7 +1527,7 @@ _
     <keyMouse>
       [Y] Kabul Et ve Malzeme Seçiciye Geç
       [leftarrow][rightarrow] Fırça Değiştir
-      [Enter] Fırça seç
+      [Enter] Fırça Seç
     </keyMouse>
   </overlay>
   <overlay>
@@ -1581,13 +1543,13 @@ _
     <bottom>Bir Malzeme Seç</bottom>
 
     <keyMouse>
-      [X] Kabul Et ve Malzeme Seçiciye Geç
+      [X] Kabul Et ve Fırça Seçiciye Geç
       [leftarrow][rightarrow] Malzeme Değiştir
-      [uparrow] Stil:Kübik
+      [uparrow] Stil: Kübik
       [downarrow] Stil: Pürüzsüz
       [Enter] Malzeme Seç
       &lt;leftmouse&gt; İmlecin Altındaki Malzemeyi Seç
-      [Alt] + &lt;leftmouse&gt;  Dünyadan Malzeme Seç
+      [Alt] + &lt;leftmouse&gt; Dünyadan Malzeme Seç
     </keyMouse>
   </overlay>
   <overlay>
@@ -1625,15 +1587,15 @@ _
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Fırça seçici</x>
+    <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
-    <a>Düzleştir</a>
+    <a>Yumuşat</a>
     <leftTrigger>Alçalt</leftTrigger>
     <rightTrigger>Yükselt</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1643,14 +1605,14 @@ _
       [leftarrow][rightarrow] Fırça Boyu
 
       [Ctrl]+&lt;leftmouse&gt; Alçalt
-      [Alt]+&lt;leftmouse&gt; Düzleştir
+      [Alt]+&lt;leftmouse&gt; Yumuşat
       [Space]+&lt;leftmouse&gt; Yükselt
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Kamera Yörünge
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Araçlar menüsü
+      [Esc] Araç Menüsü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1658,14 +1620,14 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Atla</b>
-    <a>Düzleştir</a>
+    <a>Yumuşat</a>
     <leftTrigger>Zemini Alçalt</leftTrigger>
     <rightTrigger>Zemini Yükselt</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1675,11 +1637,11 @@ _
       [leftarrow][rightarrow] Fırça Boyu
 
       [Ctrl]+&lt;leftmouse&gt; Alçalt
-      [Alt]+&lt;leftmouse&gt; Düzleştir
+      [Alt]+&lt;leftmouse&gt; Yumuşat
       [Space]+&lt;leftmouse&gt; Yükselt
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Kamera Yörünge
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Satırı Atla
@@ -1690,14 +1652,14 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
-    <a>Düzleştir</a>
+    <a>Yumuşat</a>
     <leftTrigger>Zemini Alçalt</leftTrigger>
     <rightTrigger>Zemini Yükselt</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1707,14 +1669,14 @@ _
       [leftarrow][rightarrow] Fırça Boyu
 
       [Ctrl]+&lt;leftmouse&gt; Alçalt
-      [Alt]+&lt;leftmouse&gt; Düzleştir
+      [Alt]+&lt;leftmouse&gt; Yumuşat
       [Space]+&lt;leftmouse&gt; Yükselt
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Kamera Yörünge
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Araçlar menüsü
+      [Esc] Araç Menüsü
     </keyMouse>
   </overlay>
 
@@ -1730,7 +1692,7 @@ _
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1740,12 +1702,12 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Zemin Sil
+      [Ctrl]+&lt;leftmouse&gt; Zemini Sil
       [Alt]+&lt;leftmouse&gt; Zemin Rengini Değiştir
       [Space]+&lt;leftmouse&gt; Zemin Ekle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1758,13 +1720,13 @@ _
     <b>Araç Menüsü</b>
     <a>Zemin Rengini Değiştir</a>
     <leftTrigger>Zemini Sil</leftTrigger>
-    <rightTrigger ghosted = "true">Zemin Ekle</rightTrigger>
+    <rightTrigger ghosted="true">Zemin Ekle</rightTrigger>
 
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <dpadUp>Stil: Kübik</dpadUp>
-    <dpadDown>Stil: Düz</dpadDown>
+    <dpadDown>Stil: Pürüzsüz</dpadDown>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1774,13 +1736,13 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
       [uparrow] Stil: Kübik
-      [downarrow] Stil: Düz
+      [downarrow] Stil: Pürüzsüz
 
-      [Ctrl]+&lt;leftmouse&gt; Zemin Sil
+      [Ctrl]+&lt;leftmouse&gt; Zemini Sil
       [Alt]+&lt;leftmouse&gt; Zemin Rengini Değiştir
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1799,7 +1761,7 @@ _
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1809,15 +1771,15 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Zemin Sil
+      [Ctrl]+&lt;leftmouse&gt; Zemini Sil
       [Alt]+&lt;leftmouse&gt; Zemin Rengini Değiştir
       [Space]+&lt;leftmouse&gt; Zemin Ekle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Satır Atla
+      [Esc] Satırı Atla
     </keyMouse>
   </overlay>
   <overlay>
@@ -1831,7 +1793,7 @@ _
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1841,12 +1803,12 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Zemin Sil
+      [Ctrl]+&lt;leftmouse&gt; Zemini Sil
       [Alt]+&lt;leftmouse&gt; Zemin Rengini Değiştir
       [Space]+&lt;leftmouse&gt; Zemin Ekle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1858,13 +1820,13 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
-    <a>Düzleştir</a>
+    <a>Yumuşat</a>
     <leftTrigger>Sivri</leftTrigger>
-    <rightTrigger>Tepelik</rightTrigger>
+    <rightTrigger>Tepeli</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1873,12 +1835,12 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Tepelik
-      [Alt]+&lt;leftmouse&gt; Düz
-      [Space]+&lt;leftmouse&gt; Sivri
+      [Ctrl]+&lt;leftmouse&gt; Sivri
+      [Alt]+&lt;leftmouse&gt; Yumuşat
+      [Space]+&lt;leftmouse&gt; Tepeli
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Kamera Yörünge
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1889,13 +1851,13 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Atla</b>
-    <a>Düz</a>
+    <a>Yumuşat</a>
     <leftTrigger>Sivri</leftTrigger>
-    <rightTrigger>Tepelik</rightTrigger>
+    <rightTrigger>Tepeli</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1904,15 +1866,15 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Tepelik
-      [Alt]+&lt;leftmouse&gt; Düz
-      [Space]+&lt;leftmouse&gt; Sivri
+      [Ctrl]+&lt;leftmouse&gt; Sivri
+      [Alt]+&lt;leftmouse&gt; Yumuşat
+      [Space]+&lt;leftmouse&gt; Tepeli
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Satır Atla
+      [Esc] Satırı Atla
     </keyMouse>
   </overlay>
   <overlay>
@@ -1920,13 +1882,13 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
-    <a>Düz</a>
+    <a>Yumuşat</a>
     <leftTrigger>Sivri</leftTrigger>
-    <rightTrigger>Tepelik</rightTrigger>
+    <rightTrigger>Tepeli</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1935,12 +1897,12 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Tepelik
-      [Alt]+&lt;leftmouse&gt; Düz
-      [Space]+&lt;leftmouse&gt; Sivri
+      [Ctrl]+&lt;leftmouse&gt; Sivri
+      [Alt]+&lt;leftmouse&gt; Yumuşat
+      [Space]+&lt;leftmouse&gt; Tepeli
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1953,12 +1915,12 @@ _
     <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
     <a></a>
-    <leftTrigger>Düzleştir</leftTrigger>
-    <rightTrigger>Dümdüz Yap</rightTrigger>
+    <leftTrigger>Yumuşat</leftTrigger>
+    <rightTrigger>Düzle</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
 
@@ -1966,11 +1928,11 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Alt]+&lt;leftmouse&gt; Düzleştir
-      [Space]+&lt;leftmouse&gt; Dümdüz Yap
+      [Alt]+&lt;leftmouse&gt; Yumuşat
+      [Space]+&lt;leftmouse&gt; Düzle
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -1982,13 +1944,13 @@ _
     <y></y>
     <x>Fırça Seçici</x>
     <b>Araç Menüsü</b>
-    <a>Hızlıca Yol Döşe</a>
-    <leftTrigger>Düz</leftTrigger>
-    <rightTrigger>Yavaşça Yol Döşe</rightTrigger>
+    <a>Hemen Döşe</a>
+    <leftTrigger>Yumuşat</leftTrigger>
+    <rightTrigger>Yavaşça Döşe</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -1997,46 +1959,46 @@ _
       [X] Fırça Seçici
       [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Düzleştir
-      [Alt]+&lt;leftmouse&gt; Hızlıca Yol Döşe
-      [Space]+&lt;leftmouse&gt; Yavaşça Yol Döşe
+      [Ctrl]+&lt;leftmouse&gt; Yumuşat
+      [Alt]+&lt;leftmouse&gt; Hemen Döşe
+      [Space]+&lt;leftmouse&gt; Yavaşça Döşe
 
-      &lt;leftmouse&gt;  Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
-      [PgUp][PgDn] Yakınlaştır/Uzaklaştrı
+      &lt;leftmouse&gt; Kamerayı Hareket Ettir
+      &lt;rightmouse&gt; Kamerayı Döndür
+      [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Satır Atla
+      [Esc] Satırı Atla
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
     <x>Fırça Seçici</x>
-    <b>Yapıldı</b>
-    <a>Hızlıca Yol Döşe</a>
-    <leftTrigger>Düzleştir</leftTrigger>
-    <rightTrigger>Yavaşça Yol Döşe</rightTrigger>
+    <b>Bitti</b>
+    <a>Hemen Döşe</a>
+    <leftTrigger>Yumuşat</leftTrigger>
+    <rightTrigger>Yavaşça Döşe</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker Fırça Seçici
-      [leftarrow][rightarrow] Brush Size Fırça Boyu
+      [X] Fırça Seçici
+      [leftarrow][rightarrow] Fırça Boyu
 
-      [Ctrl]+&lt;leftmouse&gt; Düzleştir
-      [Alt]+&lt;leftmouse&gt; Hızlıca Yol Döşe
-      [Space]+&lt;leftmouse&gt; Yavaşça Yol Döşe
+      [Ctrl]+&lt;leftmouse&gt; Yumuşat
+      [Alt]+&lt;leftmouse&gt; Hemen Döşe
+      [Space]+&lt;leftmouse&gt; Yavaşça Döşe
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Araçlar Menüsü
+      [Esc] Araç Menüsü
     </keyMouse>
   </overlay>
 
@@ -2052,21 +2014,20 @@ _
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Pick Water Type Su Türü Seç
+      [Y] Su Türü Seç
 
       [Ctrl]+&lt;leftmouse&gt; Suyu Alçalt
       [Alt]+&lt;leftmouse&gt; Su Türünü Ayarla
       [Space]+&lt;leftmouse&gt; Suyu Yükselt
 
-      &lt;leftmouse&gt; İmleci Hareket Ettir
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -2085,7 +2046,7 @@ _
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <leftStick>Fırçayı Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2098,25 +2059,25 @@ _
       [Space]+&lt;leftmouse&gt; Sil
 
       &lt;leftmouse&gt; Kamerayı Hareket Ettir
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Araç menüsü
+      [Esc] Araç Menüsü
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Daha Fazla Uç Nokta Ekle</y>
-    <x>Bütün Yolu Seç</x>
-    <b>Yapıldı</b>
-    <a>Topla</a>
-    <dpadVertical>Tür Değiştir</dpadVertical>
+    <y>Uç Nokta Ekle</y>
+    <x>Bütün Patikayı Seç</x>
+    <b>Bitti</b>
+    <a>Al</a>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger>Uç Nokta Sil</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2124,15 +2085,15 @@ _
   <overlay>
     <id>EditWayPointEdge</id>
     <y>Yön Değiştir</y>
-    <x>Bütün Yolu Seç</x>
-    <b>Yapıldı</b>
-    <a>Topla</a>
-    <dpadVertical>Tür Değiştir</dpadVertical>
+    <x>Bütün Patikayı Seç</x>
+    <b>Bitti</b>
+    <a>Al</a>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger>Kenarı Sil</leftTrigger>
-    <rightTrigger>Kenarı Ayır</rightTrigger>
+    <rightTrigger>Kenarı Böl</rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2140,15 +2101,15 @@ _
   <overlay>
     <id>EditWayPointPath</id>
     <y>Yön Değiştir</y>
-    <x>Düğüm/Edge seçin</x>
-    <b>Yapıldı</b>
-    <a>Topla</a>
-    <dpadVertical>Tür Değiştir</dpadVertical>
+    <x>Uç Nokta/Kenar Seç</x>
+    <b>Bitti</b>
+    <a>Al</a>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <leftTrigger>Patika Sil</leftTrigger>
+    <leftTrigger>Patikayı Sil</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2156,15 +2117,15 @@ _
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Bütün Patikayı Kaldır</x>
-    <b>Yapıldı</b>
-    <a>İndir</a>
+    <x>Bütün Patikayı Al</x>
+    <b>Bitti</b>
+    <a>Bırak</a>
     <dpadVertical>Yükseklik Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger>Uç Nokta Sil</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2172,15 +2133,15 @@ _
   <overlay>
     <id>EditWayPointMoveEdge</id>
     <y>Yön Değiştir</y>
-    <x>Bütün Patikayı Kaldır</x>
-    <b>Yapıldı</b>
-    <a>İndir</a>
+    <x>Bütün Patikayı Al</x>
+    <b>Bitti</b>
+    <a>Bırak</a>
     <dpadVertical>Yükseklik Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger>Kenarı Sil</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2189,14 +2150,14 @@ _
     <id>EditWayPointMovePath</id>
     <y>Yön Değiştir</y>
     <x>Uç Nokta/Kenar Seç</x>
-    <b>Yapıldı</b>
-    <a>İndir</a>
+    <b>Bitti</b>
+    <a>Bırak</a>
     <dpadVertical>Yükseklik Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <leftTrigger>Patika Sil</leftTrigger>
+    <leftTrigger>Patikayı Sil</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2205,14 +2166,14 @@ _
     <id>EditWayPointAddNode</id>
     <y>Uç Nokta Koy ve Bitir</y>
     <x></x>
-    <b>Yapıldı</b>
+    <b>Bitti</b>
     <a>Uç Nokta Koy</a>
-    <dpadVertical>Tür Değiştir</dpadVertical>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2221,14 +2182,14 @@ _
     <id>EditWayPointEndAddNode</id>
     <y></y>
     <x></x>
-    <b>Yapıldı</b>
+    <b>Bitti</b>
     <a></a>
-    <dpadVertical>Tür Değiştir</dpadVertical>
+    <dpadVertical>Türü Değiştir</dpadVertical>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Yeni Pozisyon</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
+    <leftStick>Yeni Konum</leftStick>
+    <rightStick>Kamerayı Döndür</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
     <rightShoulder>Yakınlaştır</rightShoulder>
     <bottom></bottom>
@@ -2238,16 +2199,16 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Renk Değiştir
-      [Tab] Tür Değiştir
+      [Tab] Türü Değiştir
 
       &lt;leftmouse&gt; Uç Noktayı Taşı
-      [Shift]+&lt;leftmouse&gt; Uç Noktayı Alçalt/Yükselt
+      [Shift]+&lt;leftmouse&gt; Uç Noktayı Yükselt/Alçalt
       [X] Bütün Patika Modu
 
-      [Space]+&lt;leftmouse&gt; Daha Fazla Uç Nokta Ekle
+      [Space]+&lt;leftmouse&gt; Uç Nokta Ekle
       [Ctrl]+&lt;leftmouse&gt; Uç Nokta Sil
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -2258,16 +2219,16 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Renk Değiştir
-      [Tab] Tür Değiştir
+      [Tab] Türü Değiştir
 
-      &lt;leftmouse&gt; Kenar Taşı
+      &lt;leftmouse&gt; Kenarı Taşı
       [Shift]+&lt;leftmouse&gt; Kenarı Yükselt/Alçalt
       [X] Bütün Patika Modu
 
-      [Space]+&lt;leftmouse&gt; Kenarı Ayır
+      [Space]+&lt;leftmouse&gt; Kenarı Böl
       [Ctrl]+&lt;leftmouse&gt; Kenarı Sil
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -2278,16 +2239,16 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Renk Değiştir
-      [Tab] Tür Değiştir
+      [Tab] Türü Değiştir
 
-      &lt;leftmouse&gt; Uç Noktayı Taşı
-      [Shift]+&lt;leftmouse&gt; Uç Noktayı Alçalt/Yükselt
-      [X] Bütün Patika Modu
+      &lt;leftmouse&gt; Patikayı Taşı
+      [Shift]+&lt;leftmouse&gt; Patikayı Yükselt/Alçalt
+      [X] Uç Nokta/Kenar Modu
 
-      [Space]+&lt;leftmouse&gt; Daha Fazla Uç Nokta Ekle
-      [Ctrl]+&lt;leftmouse&gt; Uç Nokta Sil
+      [Space]+&lt;leftmouse&gt; Uç Nokta Ekle
+      [Ctrl]+&lt;leftmouse&gt; Patikayı Sil
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
       [Esc] Araç Menüsü
@@ -2299,15 +2260,15 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Renk Değiştir
-      [Tab] Tür Değiştir
+      [Tab] Türü Değiştir
 
       &lt;leftmouse&gt; Uç Nokta Ekle ve Devam Et
       [Alt]+&lt;leftmouse&gt; Uç Nokta Ekle ve Bitir
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Ekleme Bitti
+      [Esc] Eklemeyi Bitir
     </keyMouse>
   </overlay>
   <overlay>
@@ -2315,14 +2276,14 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Renk Değiştir
-      [Tab] Tür Değiştir
+      [Tab] Türü Değiştir
 
-      &lt;leftmouse&gt; Ekleme Bitti
+      &lt;leftmouse&gt; Eklemeyi Bitir
 
-      &lt;rightmouse&gt; Yörünge Kamera
+      &lt;rightmouse&gt; Kamerayı Döndür
       [PgUp][PgDn] Yakınlaştır/Uzaklaştır
 
-      [Esc] Ekleme Bitti
+      [Esc] Eklemeyi Bitir
     </keyMouse>
   </overlay>
 
@@ -2332,7 +2293,7 @@ _
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false">Düzenlemek için &lt;back&gt; düğmesine bas.</bottom>
 
     <keyMouseBottom>Düzenlemek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Düzenlemek için buraya dokun.</touchBottom>
@@ -2344,7 +2305,7 @@ _
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<a>]]></bottom>
+    <bottom mid="false">Devam etmek için &lt;a&gt; düğmesine bas.</bottom>
 
     <keyMouseBottom>Devam etmek için [Enter] tuşuna bas.</keyMouseBottom>
     <touchBottom>Devam etmek için buraya dokun.</touchBottom>
@@ -2356,14 +2317,14 @@ _
     <x></x>
     <b></b>
     <a>Devam Et</a>
-    <bottom><![CDATA[<a>]]></bottom>
+    <bottom>Oyun duraklatıldı, devam etmek için &lt;a&gt; düğmesine bas.</bottom>
 
     <keyMouse>
-      [pause] Devam Et
+      [Pause] Devam Et
     </keyMouse>
 
-    <keyMouseBottom>Oyun durakladı, devam etmek için [pause] tuşuna bas.</keyMouseBottom>
-    <touchBottom>Oyun durakladı, devam etmek için buraya dokun.</touchBottom>
+    <keyMouseBottom>Oyun duraklatıldı, devam etmek için [Pause] tuşuna bas.</keyMouseBottom>
+    <touchBottom>Oyun duraklatıldı, devam etmek için buraya dokun.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2386,15 +2347,15 @@ _
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Sayfa Geç
-      [Delete] Sayfa Kes
-      [Insert] Sayfa Yapıştır
-      [Esc] Geri 
+      [leftarrow][rightarrow] Sayfa Değiştir
+      [Delete] Sayfayı Kes
+      [Insert] Sayfayı Yapıştır
+      [Esc] Geri
       [Ctrl-P] Kodu Yazdır
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Sayfa Geç
+      &lt;tap&gt; Sayfa Değiştir
       &lt;touchHold&gt; Seçenekler
     </touch>    
   </overlay>
@@ -2405,18 +2366,18 @@ _
     <b>Kapat</b>
     <a></a>
     <leftTrigger>Sayfayı Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Sayfayı Yapıştır</rightTrigger>
+    <rightTrigger ghosted="true">Sayfayı Yapıştır</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Sayfa Geç
+      [leftarrow][rightarrow] Sayfa Değiştir
       [Delete] Sayfayı Kes
       [Esc] Geri
       [Ctrl-P] Kodu Yazdır
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Sayfa Geç
+      &lt;tap&gt; Sayfa Değiştir
       &lt;touchHold&gt; Seçenekler
     </touch>
     
@@ -2425,9 +2386,9 @@ _
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
     <y>Kodu Yazdır</y>
-    <x>Satır Kopyala</x>
+    <x>Satırı Kopyala</x>
     <b>Kapat</b>
-    <a>Satırı Hareket Ettir</a>
+    <a>Satırı Taşı</a>
     <leftTrigger>Satırı Kes</leftTrigger>
     <rightTrigger>Satırı Yapıştır</rightTrigger>
     <bottom></bottom>
@@ -2445,8 +2406,8 @@ _
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Satırı Seç 
-      &lt;drag&gt; Satırı Hareket Ettir
+      &lt;tap&gt; Satır Seç
+      &lt;drag&gt; Satırı Taşı
       &lt;touchHold&gt; Seçenekler
     </touch>
 
@@ -2454,11 +2415,11 @@ _
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
     <y>Kodu Yazdır</y>
-    <x>Satır Kopyala</x>
+    <x>Satırı Kopyala</x>
     <b>Kapat</b>
-    <a>Satırı Hareket Ettir</a>
+    <a>Satırı Taşı</a>
     <leftTrigger>Satırı Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Satırı Yapıştır</rightTrigger>
+    <rightTrigger ghosted="true">Satırı Yapıştır</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2468,14 +2429,13 @@ _
       [Tab] Sonraki Sayfa
       [Shift][Tab] Önceki Sayfa
       [Delete] Satırı Kes
-      [Insert] Satırı Yapıştır
       [Esc] Geri
       [Ctrl-P] Kodu Yazdır
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Satırı Seç 
-      &lt;drag&gt; Satırı Hareket Ettir
+      &lt;tap&gt; Satır Seç
+      &lt;drag&gt; Satırı Taşı
       &lt;touchHold&gt; Seçenekler      
     </touch>
     
@@ -2485,22 +2445,22 @@ _
     <y>Kodu Yazdır</y>
     <x></x>
     <b>Kapat</b>
-    <leftStick>Sıra Önceliğini Değiştir</leftStick>
+    <leftStick>Satır Sırasını Değiştir</leftStick>
     <a>Satırı Buraya Koy</a>
     <bottom></bottom>
 
     <keyMouse>
-      [uparrow] Move Up Yukarı Çık
-      [downarrow] Move Down Aşağı İn
-      [rightarrow] Bloğu İçe Kaydır
-      [leftarrow] Bloğu Dışa Kaydır
+      [uparrow] Yukarı Taşı
+      [downarrow] Aşağı Taşı
+      [rightarrow] Bloğu İçeri Al
+      [leftarrow] Bloğu Dışarı Al
       [Enter] Buraya Koy
       [Ctrl-P] Kodu Yazdır
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Satırı Seç 
-      &lt;drag&gt; Satırı Hareket Ettir
+      &lt;tap&gt; Satır Seç
+      &lt;drag&gt; Satırı Taşı
       &lt;touchHold&gt; Seçenekler
 
     </touch>
@@ -2517,35 +2477,18 @@ _
     <keyMouse>
       &lt;leftmouse&gt; Karo Ekle/Değiştir
       &lt;rightmouse&gt; Karoyu Sil
-      [Enter] Karoyu Değiştir
+      [Enter] Karo Ekle/Değiştir
       [Tab] Sonraki Sayfa
       [Shift][Tab] Önceki Sayfa
       [Delete] Karoyu Sil
       [Esc] Geri Dön
-      [Ctrl-P]Kodu Yazdır
+      [Ctrl-P] Kodu Yazdır
     </keyMouse>
 
     <touch>
       &lt;tap&gt; Karo Ekle/Değiştir
       &lt;touchHold&gt; Seçenekler
     </touch>
-  </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Dünya Ayarlarını Düzenle</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Nesne Ayarlarını Düzenle</bottom>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2569,17 +2512,7 @@ _
     <x></x>
     <b>Çıkış</b>
     <a>Değiştir</a>
-    <dpadVertical>Özelliği Değiştir</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Çıkış</b>
-    <a></a>
-    <dpadHorizontal>Değiştirmek için Sol/Sağ</dpadHorizontal>
-    <dpadVertical>Özelliği Geç</dpadVertical>
+    <dpadVertical>Özellik Değiştir</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2588,8 +2521,8 @@ _
     <x></x>
     <b>Çıkış</b>
     <a></a>
-    <dpadHorizontal>Değiştirmek için Sol/Sağ</dpadHorizontal>
-    <dpadVertical>Özelliği Geç</dpadVertical>
+    <dpadHorizontal>Sol/Sağ ile Değiştir</dpadHorizontal>
+    <dpadVertical>Özellik Değiştir</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2597,8 +2530,8 @@ _
     <y></y>
     <x></x>
     <b>Çıkış</b>
-    <a>Bir Sonraki Seçeneği Seç</a>
-    <dpadVertical>Özelliği Geç</dpadVertical>
+    <a>Sonraki Seçeneği Seç</a>
+    <dpadVertical>Özellik Değiştir</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2619,13 +2552,13 @@ _
     <a>Oyunu Başlat</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Oyunu Başlatmak için &lt;a&gt; Tuşuna Bas</bottom>
+    <bottom>Oyunu başlatmak için &lt;a&gt; düğmesine bas</bottom>
 
     <keyMouse>
       [Enter] Oyunu Başlat
     </keyMouse>
-    <keyMouseBottom>Oyunu Başlatmak için [Enter] Tuşuna Bas</keyMouseBottom>
-    <touchBottom>Oyunu Başlatmak için Buraya Dokun</touchBottom>
+    <keyMouseBottom>Oyunu başlatmak için [Enter] tuşuna bas</keyMouseBottom>
+    <touchBottom>Oyunu başlatmak için buraya dokun</touchBottom>
   </overlay>
 
   <overlay>
@@ -2648,7 +2581,7 @@ _
 
     <keyMouse>
       [leftarrow][rightarrow] Kamera Değiştir
-      [X] Kamera Ayarla
+      [X] Kamerayı Ayarla
       [Esc] Geri
     </keyMouse>
   </overlay>
@@ -2670,9 +2603,9 @@ _
   </overlay>
   <overlay>
     <id>ModularSlider</id>
-    <dpadHorizontal>Değer Değiştir</dpadHorizontal>
+    <dpadHorizontal>Değeri Değiştir</dpadHorizontal>
     <keyMouse>
-      [leftarrow][rightarrow] Değer Değiştir
+      [leftarrow][rightarrow] Değeri Değiştir
       [Esc] Geri
     </keyMouse>
   </overlay>
@@ -2687,19 +2620,19 @@ _
   <overlay>
     <id>ModularCheckboxList</id>
     <a>Değiştir</a>
-    <b>Yapıldı</b>
+    <b>Bitti</b>
     <keyMouse>
       [uparrow][downarrow] Etiket Seç
-      [Enter] Etiket Değiştir
+      [Enter] Etiketi Aç/Kapat
       [Esc] Geri
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Değişiklik Geçmişini Görüntüle</a>
+    <a>Değişiklik Geçmişini Gör</a>
     <x>Değişiklik Geçmişini Sil</x>
     <keyMouse>
-      [A] Değişiklik Geçmişini Görüntüle
+      [A] Değişiklik Geçmişini Gör
       [X] Değişiklik Geçmişini Sil
       [Esc] Geri
     </keyMouse>

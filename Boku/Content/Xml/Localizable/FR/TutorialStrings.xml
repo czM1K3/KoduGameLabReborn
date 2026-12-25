@@ -1,0 +1,685 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Crumbs>
+
+    <!--  To HomeMenu, yes you can get here from anywhere -->
+    <Crumb id="HomeMenu0">
+      <gamepadText>Appuyez sur &lt;start&gt; pour aller au Menu d'accueil.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour aller au Menu d'accueil.</mouseText>
+      <touchText>Touchez le bas de l'écran pour aller au Menu d'accueil.</touchText>
+    </Crumb>
+
+
+
+    <!--  From InGame  -->
+    <Crumb id="MouseCameraMove0">
+      <gamepadText>Appuyez sur &lt;back&gt; pour passer en mode édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour passer en mode édition.</mouseText>
+      <touchText>Touchez le bas de l'écran pour passer en mode édition.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Appuyez sur &lt;back&gt; pour passer en mode édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour passer en mode édition.</mouseText>
+      <touchText>Touchez le bas de l'écran pour passer en mode édition.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject0">
+      <gamepadText>Appuyez sur &lt;back&gt; pour passer en mode édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour passer en mode édition.</mouseText>
+      <touchText>Touchez le bas de l'écran pour passer en mode édition.</touchText>
+    </Crumb>
+
+    <!--  From MainMenu  -->
+    <Crumb id="InGame0">
+      <gamepadText>Choisissez REPRENDRE et appuyez sur &lt;a&gt;.</gamepadText>
+      <mouseText>Cliquez sur REPRENDRE.</mouseText>
+      <touchText>Touchez REPRENDRE.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu0">
+      <gamepadText>Choisissez OUVRIR UN MONDE et appuyez sur &lt;a&gt;.</gamepadText>
+      <mouseText>Cliquez sur OUVRIR UN MONDE.</mouseText>
+      <touchText>Touchez OUVRIR UN MONDE.</touchText>
+    </Crumb>
+
+    <Crumb id="OptionsMenu0">
+      <gamepadText>Choisissez OPTIONS et appuyez sur &lt;a&gt;.</gamepadText>
+      <mouseText>Cliquez sur OPTIONS.</mouseText>
+      <touchText>Touchez OPTIONS.</touchText>
+    </Crumb>
+
+    <Crumb id="HelpScreens0">
+      <gamepadText>Choisissez AIDE et appuyez sur &lt;a&gt;.</gamepadText>
+      <mouseText>Cliquez sur AIDE.</mouseText>
+      <touchText>Touchez AIDE.</touchText>
+    </Crumb>
+
+    <!--  From SharingHub DEPRICATED: XBOX ONLY -->
+
+    <!--  From SharingSession DEPRICATED: XBOX ONLY -->
+
+    <!--  From OptionsMenu  -->
+    <Crumb id="MainMenu1">
+      <gamepadText>Appuyez sur &lt;b&gt; pour revenir au Menu principal.</gamepadText>
+      <mouseText>Appuyez sur [esc] ou cliquez hors du menu pour revenir au Menu principal.</mouseText>
+      <touchText>Appuyez sur [esc] ou touchez hors du menu pour revenir au Menu principal.</touchText>
+    </Crumb>
+
+    <!--  From HelpScreens  -->
+    <Crumb id="MainMenu2">
+      <gamepadText>Appuyez sur &lt;b&gt; pour revenir au Menu principal.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au Menu principal.</mouseText>
+      <tapText>Touchez le coin en bas à gauche pour revenir au Menu principal.</tapText>
+    </Crumb>
+
+    <!--  From LoadLevelMenu  -->
+    <Crumb id="Unknown0">
+      <gamepadText>Appuyez sur &lt;b&gt; pour revenir au Menu principal.</gamepadText>
+      <mouseText>Cliquez sur les flèches vertes pour faire défiler, cliquez sur un jeu pour le choisir.
+        Faites défiler avec [leftarrow][rightarrow], appuyez sur [enter] pour choisir un jeu.</mouseText>
+      <touchText>Touchez les flèches vertes ou glissez pour faire défiler, touchez un jeu pour le choisir.</touchText>
+    </Crumb>
+
+    <Crumb id="MainMenu3">
+      <gamepadText>Appuyez sur &lt;b&gt; pour revenir au Menu principal.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au Menu principal.</mouseText>
+      <touchText>Appuyez sur [esc] pour revenir au Menu principal.</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu1">
+      <gamepadText>Appuyez sur &lt;b&gt; pour revenir au Menu d'accueil.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au Menu d'accueil.</mouseText>
+      <touchText>Appuyez sur [esc] pour revenir au Menu d'accueil.</touchText>
+    </Crumb>
+
+    <!--  ToolMenu from any tool to every other. Gamepad only.  -->
+
+    <Crumb id="InGame1">
+      <gamepadText>Choisissez Jouer &lt;play&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject1">
+      <gamepadText>Choisissez l'Outil objet &lt;ObjectEdit&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObjectFocus to get to Programming -->
+    <Crumb id="GamepadEditObjectFocus0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour programmer des objets.</gamepadText>
+      <mouseText></mouseText>
+      <touchText>Touchez &lt;Kodu&gt; pour programmer des objets.</touchText>
+    </Crumb>
+
+    <!-- Lead user through EditObject to get to Programming -->
+    <Crumb id="Programming0">
+      <gamepadText>Choisissez l'Outil objet &lt;ObjectEdit&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSmoothLevel0">
+      <gamepadText>Choisissez l'outil Lisser/niveler &lt;terrainsmoothlevel&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainPaint0">
+      <gamepadText>Choisissez l'outil Pinceau terrain &lt;terrainpaint&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainSpikeyHilly0">
+      <gamepadText>Choisissez l'outil Pics/collines &lt;terrainspikeyhilly&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuTerrainUpDown0">
+      <gamepadText>Choisissez l'outil Élever/baisser &lt;terrainUpDown&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWater0">
+      <gamepadText>Choisissez l'Outil eau &lt;water&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuDeleteObjects0">
+      <gamepadText>Choisissez l'outil Supprimer des objets &lt;deleteobjects&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuWorldSettings0">
+      <gamepadText>Choisissez les Paramètres du monde &lt;worldsettings&gt; avec les gâchettes</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  GamePad Tools, from any tool back to the ToolBar -->
+
+    <Crumb id="ToolMenuEditObject2">
+      <gamepadText>Appuyez sur &lt;back&gt; pour aller au Menu outils.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject3">
+      <gamepadText>Appuyez sur &lt;back&gt; pour quitter.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Gamepad tools, from toolbar to actual tool  -->
+
+    <Crumb id="InGame2">
+      <gamepadText>Appuyez sur &lt;a&gt; pour lancer votre jeu.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour ajouter, programmer ou modifier des objets.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSmoothLevel0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour modifier votre terrain.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour ajouter ou peindre du terrain.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainSpikeyHilly0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour modifier votre terrain.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObject1">
+      <gamepadText>Appuyez sur &lt;a&gt; pour ajouter, programmer ou modifier des objets.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainUpDown0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour élever et baisser votre terrain.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour ajouter ou changer l'eau.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadDeleteObjects0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour utiliser l'outil Supprimer des objets &lt;deleteobjects&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWorldSettings0">
+      <gamepadText>Appuyez sur &lt;a&gt; pour changer les Paramètres du monde &lt;worldsettings&gt;</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!-- From gamepad tools back to tool menu -->
+    <Crumb id="ToolMenuEditObject4">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainPaint1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainUpDown1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSmoothLevel1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuTerrainSpikeyHilly1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuWater1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="ToolMenuDeleteObjects1">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="InGame3">
+      <gamepadText>Appuyez sur &lt;back&gt; pour revenir au Menu outils</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <!--  Mouse Tools, from every tool to every other tool -->
+
+    <Crumb id="MousePlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Jouer &lt;play&gt; pour lancer votre jeu.</mouseText>
+      <touchText>Touchez Jouer &lt;play&gt; pour lancer votre jeu.</touchText>
+    </Crumb>
+    <Crumb id="InGame4">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Jouer &lt;play&gt; pour lancer votre jeu.</mouseText>
+      <touchText>Touchez Jouer &lt;play&gt; pour lancer votre jeu.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Menu d'accueil &lt;homemenu&gt;</mouseText>
+      <touchText>Touchez Menu d'accueil &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu3">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Menu d'accueil &lt;homemenu&gt;</mouseText>
+      <touchText>Touchez Menu d'accueil &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Déplacer la caméra &lt;cameramove&gt;</mouseText>
+      <touchText>Touchez Déplacer la caméra &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil objet &lt;ObjectEdit&gt; dans le menu ci-dessous pour ajouter ou programmer des objets.</mouseText>
+      <touchText>Touchez l'Outil objet &lt;ObjectEdit&gt; dans le menu ci-dessous pour ajouter ou programmer des objets.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez hors du menu ou appuyez sur [Esc] pour revenir à l'Outil objet &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Touchez hors du menu pour revenir à l'Outil objet &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="MousePaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil chemin &lt;paths&gt; dans le menu ci-dessous pour ajouter ou modifier des chemins.</mouseText>
+      <touchText>Touchez l'Outil chemin &lt;paths&gt; dans le menu ci-dessous pour ajouter ou modifier des chemins.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Terrain &lt;terrainpaint&gt; dans le menu ci-dessous pour ajouter ou peindre du terrain.</mouseText>
+      <touchText>Touchez l'outil Terrain &lt;terrainpaint&gt; dans le menu ci-dessous pour ajouter ou peindre du terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Élever/baisser &lt;terrainUpDown&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Élever/baisser &lt;terrainUpDown&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Lisser/niveler &lt;terrainsmoothlevel&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Lisser/niveler &lt;terrainsmoothlevel&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Pics/collines &lt;terrainspikeyhilly&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Pics/collines &lt;terrainspikeyhilly&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil eau &lt;water&gt; dans le menu ci-dessous pour ajouter ou changer l'eau.</mouseText>
+      <touchText>Touchez l'Outil eau &lt;water&gt; dans le menu ci-dessous pour ajouter ou changer l'eau.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Supprimer des objets &lt;deleteobjects&gt; dans le menu ci-dessous pour enlever vite des objets de votre monde.</mouseText>
+      <touchText>Touchez l'outil Supprimer des objets &lt;deleteobjects&gt; dans le menu ci-dessous pour enlever vite des objets de votre monde.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Paramètres du monde &lt;worldsettings&gt; dans le menu ci-dessous.</mouseText>
+      <touchText>Touchez Paramètres du monde &lt;worldsettings&gt; dans le menu ci-dessous.</touchText>
+    </Crumb>
+
+    <!--  Touch Tools, from every tool to every other tool -->
+
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Jouer &lt;play&gt; pour lancer votre jeu.</mouseText>
+      <touchText>Touchez Jouer &lt;play&gt; pour lancer votre jeu.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Jouer &lt;play&gt; pour lancer votre jeu.</mouseText>
+      <touchText>Touchez Jouer &lt;play&gt; pour lancer votre jeu.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Menu d'accueil &lt;homemenu&gt;</mouseText>
+      <touchText>Touchez Menu d'accueil &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Menu d'accueil &lt;homemenu&gt;</mouseText>
+      <touchText>Touchez Menu d'accueil &lt;homemenu&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Déplacer la caméra &lt;cameramove&gt;</mouseText>
+      <touchText>Touchez Déplacer la caméra &lt;cameramove&gt;</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil objet &lt;ObjectEdit&gt; dans le menu ci-dessous pour ajouter ou programmer des objets.</mouseText>
+      <touchText>Touchez l'Outil objet &lt;ObjectEdit&gt; dans le menu ci-dessous pour ajouter ou programmer des objets.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez hors du menu ou appuyez sur [Esc] pour revenir à l'Outil objet &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Touchez hors du menu pour revenir à l'Outil objet &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil chemin &lt;paths&gt; dans le menu ci-dessous pour ajouter ou modifier des chemins.</mouseText>
+      <touchText>Touchez l'Outil chemin &lt;paths&gt; dans le menu ci-dessous pour ajouter ou modifier des chemins.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Terrain &lt;terrainpaint&gt; dans le menu ci-dessous pour ajouter ou peindre du terrain.</mouseText>
+      <touchText>Touchez l'outil Terrain &lt;terrainpaint&gt; dans le menu ci-dessous pour ajouter ou peindre du terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Élever/baisser &lt;terrainUpDown&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Élever/baisser &lt;terrainUpDown&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Lisser/niveler &lt;terrainsmoothlevel&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Lisser/niveler &lt;terrainsmoothlevel&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Pics/collines &lt;terrainspikeyhilly&gt; dans le menu ci-dessous pour modifier votre terrain.</mouseText>
+      <touchText>Touchez l'outil Pics/collines &lt;terrainspikeyhilly&gt; dans le menu ci-dessous pour modifier votre terrain.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'Outil eau &lt;water&gt; dans le menu ci-dessous pour ajouter ou changer l'eau.</mouseText>
+      <touchText>Touchez l'Outil eau &lt;water&gt; dans le menu ci-dessous pour ajouter ou changer l'eau.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur l'outil Supprimer des objets &lt;deleteobjects&gt; dans le menu ci-dessous pour enlever vite des objets de votre monde.</mouseText>
+      <touchText>Touchez l'outil Supprimer des objets &lt;deleteobjects&gt; dans le menu ci-dessous pour enlever vite des objets de votre monde.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Cliquez sur Paramètres du monde &lt;worldsettings&gt; dans le menu ci-dessous.</mouseText>
+      <touchText>Touchez Paramètres du monde &lt;worldsettings&gt; dans le menu ci-dessous.</touchText>
+    </Crumb>
+
+
+
+
+
+
+
+    <!--  Into pickers  -->
+
+    <Crumb id="MaterialPicker0">
+      <gamepadText>Appuyez sur &lt;y&gt; pour choisir une nouvelle matière.</gamepadText>
+      <mouseText>Cliquez sur l'icône des matières &lt;materialtype&gt; au-dessus de l'icône de l'outil pour choisir une nouvelle matière.</mouseText>
+      <touchText>Touchez l'icône des matières &lt;materialtype&gt; au-dessus de l'icône de l'outil pour choisir une nouvelle matière.</touchText>
+    </Crumb>
+
+    <Crumb id="BrushPicker0">
+      <gamepadText>Appuyez sur &lt;x&gt; pour choisir un nouveau pinceau.</gamepadText>
+      <mouseText>Cliquez sur l'icône des pinceaux &lt;brushtype&gt; au-dessus de l'icône de l'outil pour choisir un nouveau pinceau.</mouseText>
+      <touchText>Touchez l'icône des pinceaux &lt;brushtype&gt; au-dessus de l'icône de l'outil pour choisir un nouveau pinceau.</touchText>
+    </Crumb>
+
+    <Crumb id="WaterPicker0">
+      <gamepadText>Appuyez sur &lt;y&gt; pour choisir une nouvelle couleur d'eau.</gamepadText>
+      <mouseText>Cliquez sur l'icône de l'eau &lt;watertype&gt; au-dessus de l'icône de l'outil pour choisir une nouvelle couleur d'eau.</mouseText>
+      <touchText>Touchez l'icône de l'eau &lt;watertype&gt; au-dessus de l'icône de l'outil pour choisir une nouvelle couleur d'eau.</touchText>
+    </Crumb>
+
+    <!--  Out of pickers  -->
+
+    <Crumb id="MouseTerrainPaint1">
+      <gamepadText>Choisissez la matière avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez la matière avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir la matière, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseWater1">
+      <gamepadText>Choisissez l'eau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez l'eau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir l'eau, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseTerrainPaint2">
+      <gamepadText>Choisissez le pinceau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez le pinceau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir le pinceau, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Choisissez la matière avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez la matière avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir la matière, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchWater1">
+      <gamepadText>Choisissez l'eau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez l'eau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir l'eau, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Choisissez le pinceau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez le pinceau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir le pinceau, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint1">
+      <gamepadText>Choisissez la matière avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez la matière avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir la matière, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadWater1">
+      <gamepadText>Choisissez l'eau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez l'eau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir l'eau, touchez pour valider.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadTerrainPaint2">
+      <gamepadText>Choisissez le pinceau avec les gâchettes et appuyez sur &lt;a&gt; pour valider.</gamepadText>
+      <mouseText>Choisissez le pinceau avec [leftarrow][rightarrow], appuyez sur [enter] ou cliquez pour valider.</mouseText>
+      <touchText>Glissez pour choisir le pinceau, touchez pour valider.</touchText>
+    </Crumb>
+
+
+
+    <Crumb id="ToolMenuEditObject5">
+      <gamepadText>Appuyez sur &lt;b&gt; pour quitter.</gamepadText>
+      <mouseText>Appuyez sur [esc] ou cliquez hors du menu.</mouseText>
+      <touchText>Appuyez sur [esc] ou touchez hors du menu.</touchText>
+    </Crumb>
+
+    <!-- From HomeMenu -->
+
+    <Crumb id="MainMenu5">
+      <gamepadText>Choisissez Menu principal.</gamepadText>
+      <mouseText>Cliquez sur Menu principal.</mouseText>
+      <touchText>Touchez Menu principal.</touchText>
+    </Crumb>
+
+    <Crumb id="InGame6">
+      <gamepadText>Choisissez Redémarrer le monde.</gamepadText>
+      <mouseText>Cliquez sur Redémarrer le monde.</mouseText>
+      <touchText>Touchez Redémarrer le monde.</touchText>
+    </Crumb>
+
+    <Crumb id="ToolMenuEditObject6">
+      <gamepadText>Choisissez Modifier le monde.</gamepadText>
+      <mouseText>Cliquez sur Modifier le monde.</mouseText>
+      <touchText>Touchez Modifier le monde.</touchText>
+    </Crumb>
+
+    <Crumb id="MouseCameraMove2">
+      <gamepadText>Choisissez Modifier le monde.</gamepadText>
+      <mouseText>Cliquez sur Modifier le monde.</mouseText>
+      <touchText>Touchez Modifier le monde.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Choisissez Modifier le monde.</gamepadText>
+      <mouseText>Cliquez sur Modifier le monde.</mouseText>
+      <touchText>Touchez Modifier le monde.</touchText>
+    </Crumb>
+
+    <Crumb id="LoadLevelMenu1">
+      <gamepadText>Choisissez Ouvrir un monde.</gamepadText>
+      <mouseText>Cliquez sur Ouvrir un monde.</mouseText>
+      <touchText>Touchez Ouvrir un monde.</touchText>
+    </Crumb>
+
+    <!-- Into Add Item -->
+    <Crumb id="AddItem0">
+      <gamepadText>Placez le curseur là où vous voulez ajouter un objet et appuyez sur &lt;a&gt;.</gamepadText>
+      <mouseText>Faites un clic gauche &lt;leftmouse&gt; sur le sol pour ajouter un objet.</mouseText>
+      <touchText>Touchez deux fois le sol pour ajouter un objet.</touchText>
+    </Crumb>
+
+    <!-- From mouse world settings -->
+    <Crumb id="MouseCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au menu outils.</mouseText>
+    </Crumb>
+
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Appuyez sur [esc] ou touchez hors du menu pour revenir au menu outils.</touchText>
+    </Crumb>
+
+    <!-- To and From Programming -->
+    <Crumb id="Programming1">
+      <gamepadText>Appuyez sur &lt;B&gt; pour revenir en arrière.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir en arrière.</mouseText>
+      <touchText>Touchez l'arrière-plan ou appuyez sur [esc] pour revenir en arrière.</touchText>
+    </Crumb>
+
+    <Crumb id="GamepadEditObjectFocus1">
+      <gamepadText>Placez le curseur sur le personnage.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject2">
+      <gamepadText>Placez le curseur sur un espace vide.</gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+    <Crumb id="Programming2">
+      <gamepadText>Appuyez sur &lt;Y&gt; pour aller à la programmation.</gamepadText>
+      <mouseText>Faites un clic droit sur le personnage et choisissez Programmer.</mouseText>
+      <touchText>Touchez deux fois l'objet et choisissez Programmer.</touchText>
+    </Crumb>
+
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Appuyez sur &lt;Y&gt; pour aller à la programmation.</gamepadText>
+      <mouseText>Faites un clic droit sur le personnage et choisissez Programmer.</mouseText>
+      <touchText>Touchez deux fois l'objet et choisissez Programmer.</touchText>
+    </Crumb>
+
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Touchez Programmer.</touchText>
+    </Crumb>
+
+    <!-- Out of programming -->
+    <Crumb id="MouseEditObject2">
+      <gamepadText>Appuyez sur &lt;B&gt; pour fermer et revenir au menu d'édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au menu d'édition.</mouseText>
+      <touchText>Appuyez sur [esc] pour revenir au menu d'édition.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Appuyez sur &lt;B&gt; pour fermer et revenir au menu d'édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au menu d'édition.</mouseText>
+      <touchText>Touchez l'arrière-plan ou appuyez sur [esc] pour revenir au menu d'édition.</touchText>
+    </Crumb>
+    <Crumb id="GamepadEditObject3">
+      <gamepadText>Appuyez sur &lt;B&gt; pour fermer et revenir au menu d'édition.</gamepadText>
+      <mouseText>Appuyez sur [esc] pour revenir au menu d'édition.</mouseText>
+      <touchText>Appuyez sur [esc] pour revenir au menu d'édition.</touchText>
+    </Crumb>
+
+
+    <!--  Transitions that don't make sense  -->
+    <Crumb id="HomeMenu5">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+    <Crumb id="InGame7">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText></touchText>
+    </Crumb>
+
+
+  </Crumbs>
+</CrumbList>
+
+

@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 即可回到先前的功能表。</bottom>
+    <bottom mid="false">按下&lt;back&gt; 即可回到先前的選單。</bottom>
 
-    <keyMouseBottom>按下 [Esc] 即可回到先前的功能表。</keyMouseBottom>
-    <touchBottom>點選此處即可回到先前的功能表。</touchBottom>
+    <keyMouseBottom>按下 [Esc] 即可回到先前的選單。</keyMouseBottom>
+    <touchBottom>點選此處即可回到先前的選單。</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,10 +57,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 即可回到先前的功能表。</bottom>
+    <bottom mid="false">按下&lt;back&gt; 即可回到先前的選單。</bottom>
 
-    <keyMouseBottom>按下 [Esc] 即可回到先前的功能表。</keyMouseBottom>
-    <touchBottom>點選此處即可回到先前的功能表。</touchBottom>
+    <keyMouseBottom>按下 [Esc] 即可回到先前的選單。</keyMouseBottom>
+    <touchBottom>點選此處即可回到先前的選單。</touchBottom>
   </overlay>
 
   <overlay>
@@ -73,9 +73,9 @@
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>首頁功能表</keyMouseBottom>
+    <keyMouseBottom>首頁選單</keyMouseBottom>
     <touch></touch>
-    <touchBottom>首頁功能表</touchBottom>
+    <touchBottom>首頁選單</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
@@ -90,19 +90,20 @@
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;Leftmouse&gt; 拖曳地域
-      &lt;rightmouse&gt; 追蹤攝影機
-      &lt;middlemouse&gt; 捲動滾輪放大縮小
+      &lt;leftmouse&gt; 拖曳地形
+      &lt;rightmouse&gt; 環繞視角
+      &lt;middlemouse&gt; 滾輪縮放
       [Tab] 尋找下一個角色
+      [F4] 鏡頭置中
 
 	</keyMouse>
     <keyMouseBottom>移動攝影機</keyMouseBottom>
 
     <touch>
-	  &lt;doubleDrag&gt; 拖曳地域
-	  &lt;drag&gt; 上下視角攝影機
-	  &lt;rotate&gt; 軌道攝影機
-	  &lt;pinch&gt; 放大縮小
+	  &lt;doubleDrag&gt; 拖曳地形
+      &lt;drag&gt; 俯仰視角
+      &lt;rotate&gt; 環繞視角
+      &lt;pinch&gt; 放大縮小
 	</touch>
     <touchBottom>移動攝影機</touchBottom>
   </overlay>
@@ -147,15 +148,16 @@
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 新增/選取物件
-	  &lt;rightmouse&gt; 選項
+	  &lt;leftmouse&gt; 新增/選取物件
+      &lt;rightmouse&gt; 選項
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Tab] 尋找下一個角色
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Tab] 尋找下一個角色
+      [F3] 切換對齊網格
+      [F4] 鏡頭置中
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>物件工具：新增或編輯角色和物件</keyMouseBottom>
 
@@ -171,16 +173,18 @@
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳物件
-	  &lt;rightmouse&gt; 選項
-	  [leftarrow][rightarrow] 變更顏色
+	  &lt;leftmouse&gt; 拖曳物件
+      &lt;rightmouse&gt; 選項
+      [leftarrow][rightarrow] 變更顏色
+      [uparrow][downarrow] 對齊東西南北
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Tab] 尋找下一個角色
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Tab] 尋找下一個角色
+      [F3] 切換對齊網格
+      [F4] 鏡頭置中
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>物件工具：新增或編輯角色和物件</keyMouseBottom>
 
@@ -199,15 +203,15 @@
 
     <keyMouse>
 	  &lt;leftmouse&gt; 拖曳物件
-	  &lt;rightmouse&gt; 選項
-	  [leftarrow][rightarrow] 變更顏色
-	  [uparrow][downarrow] 變更樹的類型
+      &lt;rightmouse&gt; 選項
+      [leftarrow][rightarrow] 變更顏色
+      [uparrow][downarrow] 變更樹的類型
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>物件工具：新增或編輯角色和物件</keyMouseBottom>
 
@@ -225,21 +229,21 @@
     <id>MouseEditPaths</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳節點或邊緣
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑上
+	  &lt;leftmouse&gt; 拖曳節點或線段
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑上
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 選取節點或邊緣
-	  &lt;drag&gt; 拖曳節點或邊緣
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取節點或線段
+      &lt;drag&gt; 拖曳節點或線段
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增或編輯路徑</touchBottom>
   </overlay>
@@ -248,21 +252,21 @@
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳節點或邊緣
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑上
+	  &lt;leftmouse&gt; 拖曳節點或線段
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑上
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 選取路徑
-	  &lt;drag&gt; 拖曳路徑
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取路徑
+      &lt;drag&gt; 拖曳路徑
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增或編輯路徑 (作用於路徑)</touchBottom>
   </overlay>
@@ -270,20 +274,20 @@
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳節點或邊緣
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑上
+	  &lt;leftmouse&gt; 拖曳節點或線段
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑上
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 新增節點或連結節點
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 新增節點或連結節點
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增路徑</touchBottom>
   </overlay>
@@ -291,8 +295,8 @@
   <overlay>
     <id>MouseEditPathsDeletePath</id>
     <touch>
-	  &lt;Tap&gt; 刪除完整路徑
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 刪除完整路徑
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：刪除路徑</touchBottom>
   </overlay>
@@ -300,8 +304,8 @@
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-	  &lt;Tap&gt; 刪除節點
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 刪除節點
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：刪除節點</touchBottom>
   </overlay>
@@ -310,23 +314,23 @@
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳節點
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑
-	  [leftarrow][rightarrow] 變更色彩
-	  [uparrow][downarrow] 變更路徑樣式
+	  &lt;leftmouse&gt; 拖曳節點
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑
+      [leftarrow][rightarrow] 變更顏色
+      [uparrow][downarrow] 變更路徑樣式
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 選取節點
-	  &lt;drag&gt; 拖曳節點
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取節點
+      &lt;drag&gt; 拖曳節點
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增或編輯路徑</touchBottom>
   </overlay>
@@ -334,22 +338,22 @@
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳邊緣
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑
-	  [leftarrow][rightarrow] 變更色彩
+	  &lt;leftmouse&gt; 拖曳線段
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑
+      [leftarrow][rightarrow] 變更顏色
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 選取邊緣
-	  &lt;drag&gt; 拖曳邊緣
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取線段
+      &lt;drag&gt; 拖曳線段
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增或編輯路徑</touchBottom>
   </overlay>
@@ -357,22 +361,22 @@
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 拖曳路徑
-	  &lt;rightmouse&gt; 選項
-	  [Shift] 作用於整條路徑
-	  [leftarrow][rightarrow] 變更色彩
+	  &lt;leftmouse&gt; 拖曳路徑
+      &lt;rightmouse&gt; 選項
+      [Shift] 作用於整條路徑
+      [leftarrow][rightarrow] 變更顏色
 
-	  HelpLevelMid
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>路徑工具：新增或編輯路徑</keyMouseBottom>
 
     <touch>
-	  &lt;Tap&gt; 選取路徑
-	  &lt;drag&gt; 拖曳路徑
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取路徑
+      &lt;drag&gt; 拖曳路徑
+      &lt;touchHold&gt; 選項
 	</touch>
     <touchBottom>路徑工具：新增或編輯路徑</touchBottom>
   </overlay>
@@ -382,26 +386,26 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 刷色及增加材質紋理
-	  [Shift] +&lt;leftmouse&gt; 刷上材質紋理
-	  [Ctrl] +&lt;leftmouse&gt; 增加材質紋理
-	  &lt;rightmouse&gt; 刪除
+	  &lt;leftmouse&gt; 刷色及增加材質紋理
+      [Shift] +&lt;leftmouse&gt; 刷上材質紋理
+      [Ctrl] +&lt;leftmouse&gt; 增加材質紋理
+      &lt;rightmouse&gt; 刪除
 
-	  [leftarrow][rightarrow] 變更刷頭大小
+      [leftarrow][rightarrow] 變更刷具大小
 
-	  HelpLevelMid
-	  [Alt] 從地域中挑選材質紋理
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Alt] 從地形中挑選材質紋理
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>地面刷具：刷色、增加，或刪除地面</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 移動刷具
 	</touch>
     <touchBottom>地面刷具：刷色、增加，或刪除地面</touchBottom>
   </overlay>
@@ -410,9 +414,9 @@
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 增加和刷上材質紋理 (平滑)
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 增加和刷上材質紋理 (平滑)
 	</touch>
     <touchBottom>地面刷具：增加地面，為地面刷色 (平滑)</touchBottom>
   </overlay>
@@ -421,9 +425,9 @@
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 增加和刷上材質紋理 (方塊狀)
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 增加和刷上材質紋理 (方塊狀)
 	</touch>
     <touchBottom>地面刷具：增加地面，為地面刷色 (方塊狀)</touchBottom>
   </overlay>
@@ -432,9 +436,9 @@
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 移除地面
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 移除地面
 	</touch>
     <touchBottom>地面刷具：移除地面</touchBottom>
   </overlay>
@@ -444,28 +448,28 @@
 
     <keyMouse>
 	  &lt;leftmouse&gt; 刷色及增加材質紋理
-	  [Shift] +&lt;leftmouse&gt; 刷上材質紋理
-	  [Ctrl] +&lt;leftmouse&gt; 增加材質紋理
-	  &lt;rightmouse&gt; 刪除
+      [Shift] +&lt;leftmouse&gt; 刷上材質紋理
+      [Ctrl] +&lt;leftmouse&gt; 增加材質紋理
+      &lt;rightmouse&gt; 刪除
 
-	  [leftarrow][rightarrow] 變更刷頭大小
-	  [uparrow] 樣式：方塊狀
-	  [downarrow] 樣式：平滑
+      [leftarrow][rightarrow] 變更刷具大小
+      [uparrow] 樣式：方塊狀
+      [downarrow] 樣式：平滑
 
-	  HelpLevelMid
-	  [Alt] 從地域中挑選材質紋理
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Alt] 從地形中挑選材質紋理
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>地面刷具：刷色、增加，或刪除地面</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
-	  &lt;drag&gt; 刷上和增加材質紋理
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
+      &lt;drag&gt; 刷上和增加材質紋理
 	</touch>
     <touchBottom>地面刷具：刷色、增加，或刪除地面</touchBottom>
   </overlay>
@@ -474,24 +478,24 @@
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 升高地域
-	  &lt;middlemouse&gt; 平滑地域
-	  &lt;rightmouse&gt; 降低地域
+	  &lt;leftmouse&gt; 升高地形
+      &lt;middlemouse&gt; 平滑地形
+      &lt;rightmouse&gt; 降低地形
 
-	  [leftarrow][rightarrow] 變更刷頭大小
+      [leftarrow][rightarrow] 變更刷具大小
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>上/下：創造山丘或山谷</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
 	</touch>
     <touchBottom>上/下：創造山丘或山谷</touchBottom>
   </overlay>
@@ -499,9 +503,9 @@
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 升高地域
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 升高地形
 	</touch>
     <touchBottom>上/下：創造山丘或山谷</touchBottom>
   </overlay>
@@ -509,9 +513,9 @@
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 降低地域
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 降低地形
 	</touch>
     <touchBottom>上/下：創造山丘或山谷</touchBottom>
   </overlay>
@@ -520,72 +524,72 @@
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 使其平滑
-	  &lt;middlemouse&gt; 平滑地域
-	  &lt;rightmouse&gt; 使其高低起伏
+	  &lt;leftmouse&gt; 使其平滑
+      &lt;middlemouse&gt; 平滑地形
+      &lt;rightmouse&gt; 整平地面
 
-	  [leftarrow][rightarrow] 變更刷頭大小
+      [leftarrow][rightarrow] 變更刷具大小
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
-    <keyMouseBottom>變形：讓地面平滑或出現高低起伏</keyMouseBottom>
+    <keyMouseBottom>整平：讓地面變平滑或平整</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
 	</touch>
-    <touchBottom>變形：讓地面平滑或出現高低起伏</touchBottom>
+    <touchBottom>整平：讓地面變平滑或平整</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 讓地域變形
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 整平地形
 	</touch>
-    <touchBottom>變形：讓地面平滑或出現高低起伏</touchBottom>
+    <touchBottom>整平：讓地面變平滑或平整</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;drag&gt; 讓地域平滑
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;drag&gt; 讓地形平滑
 	</touch>
-    <touchBottom>變形：讓地面平滑或出現高低起伏</touchBottom>
+    <touchBottom>整平：讓地面變平滑或平整</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 製造山尖
-	  &lt;middlemouse&gt; 平滑地域
-	  &lt;rightmouse&gt; 製造山巒
+	  &lt;leftmouse&gt; 製造山尖
+      &lt;middlemouse&gt; 平滑地形
+      &lt;rightmouse&gt; 製造山巒
 
-	  [leftarrow][rightarrow] 變更刷頭大小
+      [leftarrow][rightarrow] 變更刷具大小
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>粗糙化：創造有山尖或是山巒的地面</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
 	</touch>
     <touchBottom>粗糙化：創造有山尖或是山巒的地面</touchBottom>
   </overlay>
@@ -594,9 +598,9 @@
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 讓地域平滑
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 讓地形平滑
 	</touch>
     <touchBottom>粗糙化：創造有山尖或是山巒的地面</touchBottom>
   </overlay>
@@ -604,9 +608,9 @@
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 製造山巒
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 製造山巒
 	</touch>
     <touchBottom>粗糙化：創造有山尖或是山巒的地面</touchBottom>
   </overlay>
@@ -614,9 +618,9 @@
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 製造山尖
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 製造山尖
 	</touch>
     <touchBottom>粗糙化：創造有山尖或是山巒的地面</touchBottom>
   </overlay>
@@ -626,22 +630,22 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 升高水面
-	  &lt;middlemouse&gt; 變更水的顏色
-	  &lt;rightmouse&gt; 降低水面
+	  &lt;leftmouse&gt; 升高水面
+      &lt;middlemouse&gt; 變更水的顏色
+      &lt;rightmouse&gt; 降低水面
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>水工具：增加和移除水，或是為水染色</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
 	</touch>
     <touchBottom>水工具：增加和移除水，或是為水染色</touchBottom>
   </overlay>
@@ -649,9 +653,9 @@
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 升高水面
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 升高水面
 	</touch>
     <touchBottom>水工具：增加和移除水，或是為水染色</touchBottom>
   </overlay>
@@ -659,9 +663,9 @@
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 降低水面
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 降低水面
 	</touch>
     <touchBottom>水工具：增加和移除水，或是為水染色</touchBottom>
   </overlay>
@@ -670,23 +674,23 @@
     <id>MouseEditDeleteObjects</id>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 刪除
-	  &lt;rightmouse&gt; 這裡什麼都沒有，到處晃晃
+	  &lt;leftmouse&gt; 刪除
+      &lt;rightmouse&gt; 這裡沒東西，請往別處看看。
 
-	  [leftarrow][rightarrow] 變更刷頭大小
+      [leftarrow][rightarrow] 變更刷具大小
 
-	  HelpLevelMid
-	  [F3] 切換對齊網格
-	  [Space] 移動攝影機
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [F3] 切換對齊網格
+      [Space] 移動攝影機
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>刪除工具：使用刷具清除物件</keyMouseBottom>
 
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 移動刷具
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 移動刷具
 	</touch>
     <touchBottom>刪除工具：使用刷具清除物件</touchBottom>
   </overlay>
@@ -694,9 +698,9 @@
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-	  &lt;brushBigger&gt; 增加刷頭大小
-	  &lt;brushSmaller&gt; 減少刷頭大小
-	  &lt;tap&gt; 刪除物件
+	  &lt;brushBigger&gt; 放大刷具
+      &lt;brushSmaller&gt; 縮小刷具
+      &lt;tap&gt; 刪除物件
 	</touch>
     <touchBottom>刪除工具：使用刷具清除物件</touchBottom>
   </overlay>
@@ -708,9 +712,9 @@
     <keyMouse>
 	  變更世界設定
 
-	  HelpLevelMid
-	  [Home] 首頁功能表
-	  [Esc] 執行
+      HelpLevelMid
+      [Home] 首頁選單
+      [Esc] 執行
 	</keyMouse>
     <keyMouseBottom>變更世界設定</keyMouseBottom>
     <touchBottom>變更世界設定</touchBottom>
@@ -734,7 +738,7 @@
     <b></b>
     <a>選取工具</a>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
@@ -744,25 +748,25 @@
   <overlay>
     <id>ToolMenuRunSim</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>玩遊戲</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
 
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>玩遊戲</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  HelpLevelMid
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      HelpLevelMid
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>玩遊戲</keyMouseBottom>
     <touchBottom>玩遊戲</touchBottom>
@@ -770,25 +774,25 @@
   <overlay>
     <id>ToolMenuHomeMenu</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>首頁功能表</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <a>首頁選單</a>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
 
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
-    <bottom>首頁功能表</bottom>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
+    <bottom>首頁選單</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  HelpLevelMid
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      HelpLevelMid
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>玩遊戲</keyMouseBottom>
     <touchBottom>玩遊戲</touchBottom>
@@ -796,23 +800,23 @@
   <overlay>
     <id>ToolMenuObjectEdit</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>物件工具：新增或編輯角色和物件</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>物件工具：新增或編輯角色和物件</keyMouseBottom>
 
@@ -821,23 +825,23 @@
   <overlay>
     <id>ToolMenuDeleteObjects</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>刪除工具：使用刷具清除物件</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>刪除工具：使用刷具清除物件</keyMouseBottom>
 
@@ -846,49 +850,49 @@
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
-    <bottom>變形：讓地面平滑或出現高低起伏</bottom>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
+    <bottom>整平：讓地面變平滑或平整</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
-    <keyMouseBottom>變形：讓地面平滑或出現高低起伏</keyMouseBottom>
+    <keyMouseBottom>整平：讓地面變平滑或平整</keyMouseBottom>
 
-    <touchBottom>變形：讓地面平滑或出現高低起伏</touchBottom>
+    <touchBottom>整平：讓地面變平滑或平整</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>地面刷具：增加或移除地面</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>地面刷具：刷色、增加，或刪除地面</keyMouseBottom>
 
@@ -898,23 +902,23 @@
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>粗糙化：創造有山尖或是山巒的地面</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>粗糙化：創造有山尖或是山巒的地面</keyMouseBottom>
 
@@ -924,23 +928,23 @@
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>上/下：創造山丘或山谷</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>上/下：創造山丘或山谷</keyMouseBottom>
 
@@ -950,23 +954,23 @@
   <overlay>
     <id>ToolMenuTerrainWater</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>水工具：增加和移除水，或是為水染色</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>水工具：增加和移除水，或是為水染色</keyMouseBottom>
 
@@ -976,23 +980,23 @@
   <overlay>
     <id>ToolMenuWorldSettings</id>
     <back>執行遊戲</back>
-    <start>首頁功能表</start>
+    <start>首頁選單</start>
     <y></y>
     <x></x>
     <b></b>
     <a>選取工具</a>
-    <leftStick mid = "false">移動游標</leftStick>
-    <rightStick mid = "false">軌道攝影機</rightStick>
+    <leftStick mid="false">移動游標</leftStick>
+    <rightStick mid="false">環繞視角</rightStick>
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
-    <leftShoulder mid = "false">縮小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">縮小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>變更世界設定</bottom>
 
     <keyMouse>
 	  [Esc] 執行
-	  [Home] 首頁功能表
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
+      [Home] 首頁選單
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
 	</keyMouse>
     <keyMouseBottom>變更世界設定</keyMouseBottom>
 
@@ -1215,17 +1219,17 @@
 
     <keyMouse>
 	  [Enter] 接受
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 	</keyMouse>
     <keyMouseBottom>將攝影機移至你要的位置，然後按下 [Enter]</keyMouseBottom>
 
     <touch>
-	  &lt;doubleDrag&gt; 拖曳地域
-	  &lt;drag&gt; 上下視角攝影機
-	  &lt;rotate&gt; 軌道攝影機
-	  &lt;pinch&gt; 放大縮小
+	  &lt;doubleDrag&gt; 拖曳地形
+      &lt;drag&gt; 俯仰視角
+      &lt;rotate&gt; 環繞視角
+      &lt;pinch&gt; 放大縮小
 	</touch>
 
     <touchBottom>將攝影機移至你要的位置，然後點選此處</touchBottom>
@@ -1241,24 +1245,24 @@
     <b>工具選單</b>
     <a>增加</a>
 
-    <leftTrigger ghosted = "true">剪下</leftTrigger>
-    <rightTrigger ghosted = "false">貼上</rightTrigger>
+    <leftTrigger ghosted="true">剪下</leftTrigger>
+    <rightTrigger ghosted="false">貼上</rightTrigger>
 
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [Alt]+&lt;leftmouse&gt; 貼上
-	  [Space]+&lt;leftmouse&gt; 增加
+      [Space]+&lt;leftmouse&gt; 增加
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -1270,11 +1274,11 @@
     <b>工具選單</b>
     <a>增加</a>
 
-    <leftTrigger ghosted = "true">剪下</leftTrigger>
-    <rightTrigger ghosted = "true">貼上</rightTrigger>
+    <leftTrigger ghosted="true">剪下</leftTrigger>
+    <rightTrigger ghosted="true">貼上</rightTrigger>
 
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1282,38 +1286,18 @@
     <keyMouse>
 	  [Space]+&lt;leftmouse&gt; 增加
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
-  </overlay>
-
-  <overlay>
-	<!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-	<id>ObjectEditSelected</id>
-    <y></y>
-    <x>設定</x>
-    <a>放在此處</a>
-    <leftTrigger>剪下</leftTrigger>
-    <rightTrigger>複製</rightTrigger>
-    <dpadHorizontal>變更顏色</dpadHorizontal>
-    <dpadVertical>向上移動/向下移動</dpadVertical>
-    <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
-    <leftShoulder>縮小</leftShoulder>
-    <rightShoulder>放大</rightShoulder>
-    <bottom></bottom>
   </overlay>
 
   <overlay>
 	<!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
 	<id>ObjectEditSelectedProgrammable</id>
-    <y>編排程式</y>
+    <y>編寫程式</y>
     <x>設定</x>
     <a>放在此處</a>
     <leftTrigger>剪下</leftTrigger>
@@ -1321,28 +1305,7 @@
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <dpadVertical>向上移動/向下移動</dpadVertical>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
-    <leftShoulder>縮小</leftShoulder>
-    <rightShoulder>放大</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-	<!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-	<id>ObjectEditFocus</id>
-    <y></y>
-    <x>設定</x>
-    <b>工具選單</b>
-    <a>挑選</a>
-    <leftTrigger>剪下</leftTrigger>
-    <rightTrigger>複製</rightTrigger>
-    <dpadHorizontal>變更顏色</dpadHorizontal>
-    <dpadVertical>變更大小</dpadVertical>
-    <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1350,16 +1313,16 @@
   <overlay>
 	<!-- GameActor cursored (not picked up, blue), nothing moused.-->
 	<id>ObjectEditFocusProgrammable</id>
-    <y>編排程式</y>
+    <y>編寫程式</y>
     <x>設定</x>
     <b>工具選單</b>
-    <a>挑選</a>
+    <a>拿起</a>
     <leftTrigger>剪下</leftTrigger>
     <rightTrigger>複製</rightTrigger>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <dpadVertical>變更大小</dpadVertical>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1369,16 +1332,16 @@
   <overlay>
 	<!--A Tree is cursored (not picked up), nothing highlighted.-->
 	<id>TreeEditFocusProgrammable</id>
-    <y>編排程式</y>
+    <y>編寫程式</y>
     <x>設定</x>
     <b>工具選單</b>
-    <a>挑選</a>
+    <a>拿起</a>
     <leftTrigger>剪下</leftTrigger>
     <rightTrigger>複製</rightTrigger>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <dpadVertical>變更類型</dpadVertical>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1387,47 +1350,47 @@
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-	  [Y] 編排程式
-	  [X] 設定
-	  [leftarrow][rightarrow] 變更顏色
-	  [uparrow][downarrow] 變更大小
+	  [Y] 編寫程式
+      [X] 設定
+      [leftarrow][rightarrow] 變更顏色
+      [uparrow][downarrow] 變更大小
 
-	  &lt;leftmouse&gt; 拖曳
-	  [Shift]+&lt;leftmouse&gt; 升高/降低
-	  [Shift]+&lt;rightmouse&gt; 旋轉
+      &lt;leftmouse&gt; 拖曳
+      [Shift]+&lt;leftmouse&gt; 升高/降低
+      [Shift]+&lt;rightmouse&gt; 旋轉
 
-	  [Space]+&lt;leftmouse&gt; 增加
-	  [Alt]+&lt;leftmouse&gt; 複製
-	  [Ctrl]+&lt;leftmouse&gt; 剪下
+      [Space]+&lt;leftmouse&gt; 增加
+      [Alt]+&lt;leftmouse&gt; 複製
+      [Ctrl]+&lt;leftmouse&gt; 剪下
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-	  [Y] 編排程式
-	  [X] 設定
-	  [leftarrow][rightarrow] 變更顏色
-	  [uparrow][downarrow] 變更大小
-	  [Tab] 變更類型
+	  [Y] 編寫程式
+      [X] 設定
+      [leftarrow][rightarrow] 變更顏色
+      [uparrow][downarrow] 變更大小
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 拖曳
-	  [Shift]+&lt;leftmouse&gt; 升高/降低
-	  [Shift]+&lt;rightmouse&gt; 旋轉
+      &lt;leftmouse&gt; 拖曳
+      [Shift]+&lt;leftmouse&gt; 升高/降低
+      [Shift]+&lt;rightmouse&gt; 旋轉
 
-	  [Space]+&lt;leftmouse&gt; 增加
-	  [Alt]+&lt;leftmouse&gt; 複製
-	  [Ctrl]+&lt;leftmouse&gt; 剪下
+      [Space]+&lt;leftmouse&gt; 增加
+      [Alt]+&lt;leftmouse&gt; 複製
+      [Ctrl]+&lt;leftmouse&gt; 剪下
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
@@ -1439,7 +1402,7 @@
     <b>工具選單</b>
     <a></a>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1452,20 +1415,20 @@
     <a>調整設定</a>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>編排程式</y>
+    <y>編寫程式</y>
     <x></x>
     <b>工具選單</b>
     <a>調整設定</a>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -1591,7 +1554,7 @@
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>使用機器人選取材質紋理</y>
+    <y>選取機器人下方的材質</y>
     <x></x>
     <b>取消</b>
     <a>接受</a>
@@ -1632,24 +1595,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 降低
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 升高
+      [Ctrl]+&lt;leftmouse&gt; 降低
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 升高
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1664,24 +1627,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 降低
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 升高
+      [Ctrl]+&lt;leftmouse&gt; 降低
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 升高
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 略過直線
+      [Esc] 略過直線
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1696,24 +1659,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 降低
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 升高
+      [Ctrl]+&lt;leftmouse&gt; 降低
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 升高
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -1729,25 +1692,25 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [Y] 材質紋理挑選器　
-	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [X] 刷具挑選器
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 清除地面
-	  [Alt]+&lt;leftmouse&gt; 變更地面顏色
-	  [Space]+&lt;leftmouse&gt; 增加地面
+      [Ctrl]+&lt;leftmouse&gt; 清除地面
+      [Alt]+&lt;leftmouse&gt; 變更地面顏色
+      [Space]+&lt;leftmouse&gt; 增加地面
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1757,32 +1720,32 @@
     <b>工具選單</b>
     <a>變更地面顏色</a>
     <leftTrigger>清除地面</leftTrigger>
-    <rightTrigger ghosted = "true">增加地面</rightTrigger>
+    <rightTrigger ghosted="true">增加地面</rightTrigger>
 
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <dpadUp>樣式：方塊</dpadUp>
     <dpadDown>樣式：平滑</dpadDown>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [Y] 材質紋理挑選器
-	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
-	  [uparrow] 樣式：方塊狀
-	  [downarrow] 樣式：平滑
+      [X] 刷具挑選器
+      [leftarrow][rightarrow] 刷具大小
+      [uparrow] 樣式：方塊狀
+      [downarrow] 樣式：平滑
 
-	  [Ctrl]+&lt;leftmouse&gt; 清除地面
-	  [Alt]+&lt;leftmouse&gt; 變更地面顏色
+      [Ctrl]+&lt;leftmouse&gt; 清除地面
+      [Alt]+&lt;leftmouse&gt; 變更地面顏色
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
 
   </overlay>
@@ -1798,25 +1761,25 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [Y] 材質紋理挑選器　
-	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [X] 刷具挑選器
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 清除地面
-	  [Alt]+&lt;leftmouse&gt; 變更地面顏色
-	  [Space]+&lt;leftmouse&gt; 增加地面
+      [Ctrl]+&lt;leftmouse&gt; 清除地面
+      [Alt]+&lt;leftmouse&gt; 變更地面顏色
+      [Space]+&lt;leftmouse&gt; 增加地面
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 略過直線
+      [Esc] 略過直線
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1830,25 +1793,25 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [Y] 材質紋理挑選器　
-	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [X] 刷具挑選器
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 清除地面
-	  [Alt]+&lt;leftmouse&gt; 變更地面顏色
-	  [Space]+&lt;leftmouse&gt; 增加地面
+      [Ctrl]+&lt;leftmouse&gt; 清除地面
+      [Alt]+&lt;leftmouse&gt; 變更地面顏色
+      [Space]+&lt;leftmouse&gt; 增加地面
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -1863,24 +1826,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 山巒
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 山尖
+      [Ctrl]+&lt;leftmouse&gt; 山尖
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 山巒
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1894,24 +1857,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 山巒
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 山尖
+      [Ctrl]+&lt;leftmouse&gt; 山尖
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 山巒
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 略過直線
+      [Esc] 略過直線
 	</keyMouse>
   </overlay>
   <overlay>
@@ -1925,24 +1888,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 山巒
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 山尖
+      [Ctrl]+&lt;leftmouse&gt; 山尖
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 山巒
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -1953,26 +1916,26 @@
     <b>工具選單</b>
     <a></a>
     <leftTrigger>平滑</leftTrigger>
-    <rightTrigger>高低起伏</rightTrigger>
+    <rightTrigger>整平</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Alt]+&lt;leftmouse&gt; 平滑
-	  [Space]+&lt;leftmouse&gt; 高低起伏
+      [Alt]+&lt;leftmouse&gt; 平滑
+      [Space]+&lt;leftmouse&gt; 整平
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
     <bottom></bottom>
   </overlay>
@@ -1987,24 +1950,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 平滑
-	  [Alt]+&lt;leftmouse&gt; 立刻鋪路
-	  [Space]+&lt;leftmouse&gt; 慢慢地鋪路
+      [Ctrl]+&lt;leftmouse&gt; 平滑
+      [Alt]+&lt;leftmouse&gt; 立刻鋪路
+      [Space]+&lt;leftmouse&gt; 慢慢地鋪路
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 略過直線
+      [Esc] 略過直線
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2018,24 +1981,24 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 平滑
-	  [Alt]+&lt;leftmouse&gt; 立刻鋪路
-	  [Space]+&lt;leftmouse&gt; 慢慢地鋪路
+      [Ctrl]+&lt;leftmouse&gt; 平滑
+      [Alt]+&lt;leftmouse&gt; 立刻鋪路
+      [Space]+&lt;leftmouse&gt; 慢慢地鋪路
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -2051,7 +2014,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2059,16 +2022,15 @@
     <keyMouse>
 	  [Y] 挑選水的類型
 
-	  [Ctrl]+&lt;leftmouse&gt; 降低水面
-	  [Alt]+&lt;leftmouse&gt; 設定水的類型
-	  [Space]+&lt;leftmouse&gt; 升高水面
+      [Ctrl]+&lt;leftmouse&gt; 降低水面
+      [Alt]+&lt;leftmouse&gt; 設定水的類型
+      [Space]+&lt;leftmouse&gt; 升高水面
 
-	  &lt;leftmouse&gt; 移動游標
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -2084,23 +2046,23 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <leftStick>移動刷具</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
 	  [X] 刷具挑選器
-	  [leftarrow][rightarrow] 刷具大小
+      [leftarrow][rightarrow] 刷具大小
 
-	  [Ctrl]+&lt;leftmouse&gt; 刪除
-	  [Space]+&lt;leftmouse&gt; 刪除
+      [Ctrl]+&lt;leftmouse&gt; 刪除
+      [Space]+&lt;leftmouse&gt; 刪除
 
-	  &lt;leftmouse&gt; 移動攝影機
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大／縮小
+      &lt;leftmouse&gt; 移動攝影機
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大／縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -2109,13 +2071,13 @@
     <y>增加更多節點</y>
     <x>選取整條路徑</x>
     <b>完成</b>
-    <a>挑選</a>
+    <a>拿起</a>
     <dpadVertical>變更類型</dpadVertical>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <leftTrigger>刪除節點</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2125,13 +2087,13 @@
     <y>變更方向</y>
     <x>選取整條路徑</x>
     <b>完成</b>
-    <a>挑選</a>
+    <a>拿起</a>
     <dpadVertical>變更類型</dpadVertical>
     <dpadHorizontal>變更顏色</dpadHorizontal>
-    <leftTrigger>刪除邊緣</leftTrigger>
-    <rightTrigger>分割邊緣</rightTrigger>
+    <leftTrigger>刪除線段</leftTrigger>
+    <rightTrigger>分割線段</rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2139,15 +2101,15 @@
   <overlay>
     <id>EditWayPointPath</id>
     <y>變更方向</y>
-    <x>選取節點/邊緣</x>
+    <x>選取節點/線段</x>
     <b>完成</b>
-    <a>挑選</a>
+    <a>拿起</a>
     <dpadVertical>變更類型</dpadVertical>
     <dpadHorizontal>變更顏色</dpadHorizontal>
     <leftTrigger>刪除路徑</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2155,7 +2117,7 @@
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>挑選整條路徑</x>
+    <x>拿起整條路徑</x>
     <b>完成</b>
     <a>放下</a>
     <dpadVertical>變更高度</dpadVertical>
@@ -2163,7 +2125,7 @@
     <leftTrigger>刪除節點</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2171,15 +2133,15 @@
   <overlay>
     <id>EditWayPointMoveEdge</id>
     <y>變更方向</y>
-    <x>挑選整條路徑</x>
+    <x>拿起整條路徑</x>
     <b>完成</b>
     <a>放下</a>
     <dpadVertical>變更高度</dpadVertical>
     <dpadHorizontal>變更顏色</dpadHorizontal>
-    <leftTrigger>刪除邊緣</leftTrigger>
+    <leftTrigger>刪除線段</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2187,7 +2149,7 @@
   <overlay>
     <id>EditWayPointMovePath</id>
     <y>變更方向</y>
-    <x>選取節點/邊緣</x>
+    <x>選取節點/線段</x>
     <b>完成</b>
     <a>放下</a>
     <dpadVertical>變更高度</dpadVertical>
@@ -2195,7 +2157,7 @@
     <leftTrigger>刪除路徑</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2211,7 +2173,7 @@
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>移動游標</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2227,7 +2189,7 @@
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>新位置</leftStick>
-    <rightStick>軌道攝影機</rightStick>
+    <rightStick>環繞視角</rightStick>
     <leftShoulder>縮小</leftShoulder>
     <rightShoulder>放大</rightShoulder>
     <bottom></bottom>
@@ -2237,19 +2199,19 @@
 
     <keyMouse>
 	  [leftarrow][rightarrow] 變更顏色
-	  [Tab] 變更類型
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 拖曳節點
-	  [Shift]+&lt;leftmouse&gt; 升高/降低節點
-	  [X] 整條路徑模式
+      &lt;leftmouse&gt; 拖曳節點
+      [Shift]+&lt;leftmouse&gt; 升高/降低節點
+      [X] 整條路徑模式
 
-	  [Space]+&lt;leftmouse&gt; 增加更多節點
-	  [Ctrl]+&lt;leftmouse&gt; 刪除節點
+      [Space]+&lt;leftmouse&gt; 增加更多節點
+      [Ctrl]+&lt;leftmouse&gt; 刪除節點
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2257,19 +2219,19 @@
 
     <keyMouse>
 	  [leftarrow][rightarrow] 變更顏色
-	  [Tab] 變更類型
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 拖曳邊緣
-	  [Shift]+&lt;leftmouse&gt; 升高/降低邊緣
-	  [X] 整條路徑模式
+      &lt;leftmouse&gt; 拖曳線段
+      [Shift]+&lt;leftmouse&gt; 升高/降低線段
+      [X] 整條路徑模式
 
-	  [Space]+&lt;leftmouse&gt; 分割邊緣
-	  [Ctrl]+&lt;leftmouse&gt; 刪除邊緣
+      [Space]+&lt;leftmouse&gt; 分割線段
+      [Ctrl]+&lt;leftmouse&gt; 刪除線段
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2277,19 +2239,19 @@
 
     <keyMouse>
 	  [leftarrow][rightarrow] 變更顏色
-	  [Tab] 變更類型
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 拖曳路徑
-	  [Shift]+&lt;leftmouse&gt; 升高/降低路徑
-	  [X] 節點/邊緣模式
+      &lt;leftmouse&gt; 拖曳路徑
+      [Shift]+&lt;leftmouse&gt; 升高/降低路徑
+      [X] 節點/線段模式
 
-	  [Space]+&lt;leftmouse&gt; 增加更多節點
-	  [Ctrl]+&lt;leftmouse&gt; 刪除路徑
+      [Space]+&lt;leftmouse&gt; 增加更多節點
+      [Ctrl]+&lt;leftmouse&gt; 刪除路徑
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 工具選單
+      [Esc] 工具選單
 	</keyMouse>
   </overlay>
 
@@ -2297,31 +2259,31 @@
     <id>EditWayPointAddFree</id>
 
     <keyMouse>
-	  [Leftarrow][rightarrow] 變更顏色
-	  [Tab] 變更類型
+	  [leftarrow][rightarrow] 變更顏色
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 增加節點後繼續
-	  [Alt]+&lt;leftmouse&gt; 增加節點後完成
+      &lt;leftmouse&gt; 增加節點後繼續
+      [Alt]+&lt;leftmouse&gt; 增加節點後完成
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 增加完成
+      [Esc] 增加完成
 	</keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEndFree</id>
 
     <keyMouse>
-	  [Leftarrow][rightarrow] 變更顏色
-	  [Tab] 變更類型
+	  [leftarrow][rightarrow] 變更顏色
+      [Tab] 變更類型
 
-	  &lt;leftmouse&gt; 增加完成
+      &lt;leftmouse&gt; 增加完成
 
-	  &lt;rightmouse&gt; 軌道攝影機
-	  [PgUp][PgDn] 放大/縮小
+      &lt;rightmouse&gt; 環繞視角
+      [PgUp][PgDn] 放大/縮小
 
-	  [Esc] 增加完成
+      [Esc] 增加完成
 	</keyMouse>
   </overlay>
 
@@ -2331,7 +2293,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 以編輯。</bottom>
+    <bottom mid="false">按下<![CDATA[<back>]]> 以編輯。</bottom>
 
     <keyMouseBottom>按下 [Esc] 以編輯。</keyMouseBottom>
     <touchBottom>點選此處以編輯。</touchBottom>
@@ -2343,7 +2305,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<a>]]> 以繼續。</bottom>
+    <bottom mid="false">按下<![CDATA[<a>]]> 以繼續。</bottom>
 
     <keyMouseBottom>按下 [Enter] 以繼續。</keyMouseBottom>
     <touchBottom>點選此處以繼續。</touchBottom>
@@ -2385,16 +2347,16 @@
     <bottom></bottom>
 
     <keyMouse>
-	  [Leftarrow][rightarrow] 切換頁面
-	  [Delete] 剪下整頁
-	  [Insert] 貼上整頁
-	  [Esc] 上一步
-	  [Ctrl-P] 列印 Kode
+	  [leftarrow][rightarrow] 切換頁面
+      [Delete] 剪下整頁
+      [Insert] 貼上整頁
+      [Esc] 上一步
+      [Ctrl-P] 列印 Kode
 	</keyMouse>
 
     <touch>
-	  &lt;Tap&gt; 切換頁面
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 切換頁面
+      &lt;touchHold&gt; 選項
 	</touch>
   </overlay>
   <overlay>
@@ -2404,19 +2366,19 @@
     <b>關閉</b>
     <a></a>
     <leftTrigger>剪下整頁</leftTrigger>
-    <rightTrigger ghosted = "true">貼上整頁</rightTrigger>
+    <rightTrigger ghosted="true">貼上整頁</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-	  [Leftarrow][rightarrow] 切換頁面
-	  [Delete] 剪下整頁
-	  [Esc] 上一步
-	  [Ctrl-P] 列印 Kode
+	  [leftarrow][rightarrow] 切換頁面
+      [Delete] 剪下整頁
+      [Esc] 上一步
+      [Ctrl-P] 列印 Kode
 	</keyMouse>
 
     <touch>
-	  &lt;Tap&gt; 切換頁面
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 切換頁面
+      &lt;touchHold&gt; 選項
 	</touch>
 
   </overlay>
@@ -2432,21 +2394,21 @@
     <bottom></bottom>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 挑選列
-	  &lt;rightmouse&gt; 剪下整列
-	  [Enter] 挑選列
-	  [Tab] 下一頁
-	  [Shift][Tab] 上一頁
-	  [Delete] 剪下整列
-	  [Insert] 貼上整列
-	  [Esc] 上一步
-	  [Ctrl-P] 列印 Kode
+	  &lt;leftmouse&gt; 拿起列
+      &lt;rightmouse&gt; 剪下整列
+      [Enter] 拿起列
+      [Tab] 下一頁
+      [Shift][Tab] 上一頁
+      [Delete] 剪下整列
+      [Insert] 貼上整列
+      [Esc] 上一步
+      [Ctrl-P] 列印 Kode
 	</keyMouse>
 
     <touch>
-	  &lt;Tap&gt; 選取列
-	  &lt;drag&gt; 移動整列
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取列
+      &lt;drag&gt; 移動整列
+      &lt;touchHold&gt; 選項
 	</touch>
 
   </overlay>
@@ -2457,24 +2419,24 @@
     <b>關閉</b>
     <a>移動整列</a>
     <leftTrigger>剪下整列</leftTrigger>
-    <rightTrigger ghosted = "true">貼上整列</rightTrigger>
+    <rightTrigger ghosted="true">貼上整列</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-	  &lt;Leftmouse&gt; 挑選列
-	  &lt;rightmouse&gt; 剪下整列
-	  [Enter] 挑選列
-	  [Tab] 下一頁
-	  [Shift][Tab] 上一頁
-	  [Delete] 剪下整列
-	  [Esc] 上一步
-	  [Ctrl-P] 列印 Kode
+	  &lt;leftmouse&gt; 拿起列
+      &lt;rightmouse&gt; 剪下整列
+      [Enter] 拿起列
+      [Tab] 下一頁
+      [Shift][Tab] 上一頁
+      [Delete] 剪下整列
+      [Esc] 上一步
+      [Ctrl-P] 列印 Kode
 	</keyMouse>
 
     <touch>
-	  &lt;Tap&gt; 選取列
-	  &lt;drag&gt; 移動整列
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取列
+      &lt;drag&gt; 移動整列
+      &lt;touchHold&gt; 選項
 	</touch>
 
   </overlay>
@@ -2488,18 +2450,18 @@
     <bottom></bottom>
 
     <keyMouse>
-	  [Uparrow] 向上移動
-	  [downarrow] 向下移動
-	  [rightarrow] 方塊後縮
-	  [leftarrow] 取消方塊後縮
-	  [Enter] 置於此處
-	  [Ctrl-P] 列印 Kode
+	  [uparrow] 向上移動
+      [downarrow] 向下移動
+      [rightarrow] 區塊縮排
+      [leftarrow] 取消區塊縮排
+      [Enter] 置於此處
+      [Ctrl-P] 列印 Kode
 	</keyMouse>
 
     <touch>
-	  &lt;Tap&gt; 選取列
-	  &lt;drag&gt; 移動整列
-	  &lt;touchHold&gt; 選項
+	  &lt;tap&gt; 選取列
+      &lt;drag&gt; 移動整列
+      &lt;touchHold&gt; 選項
 
 	</touch>
   </overlay>
@@ -2528,23 +2490,6 @@
 	  &lt;touchHold&gt; 選項
 	</touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>編輯世界設定</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>編輯物件設定</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2567,16 +2512,6 @@
     <x></x>
     <b>退出</b>
     <a>變更</a>
-    <dpadVertical>切換屬性</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>退出</b>
-    <a></a>
-    <dpadHorizontal>左/右以變更</dpadHorizontal>
     <dpadVertical>切換屬性</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2636,8 +2571,8 @@
     <dpadHorizontal>變更選取範圍</dpadHorizontal>
 
     <keyMouse>
-	  [Leftarrow][rightarrow] 變更設定
-	  [Esc] 上一步
+	  [leftarrow][rightarrow] 變更設定
+      [Esc] 上一步
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2670,8 +2605,8 @@
     <id>ModularSlider</id>
     <dpadHorizontal>變更數值</dpadHorizontal>
     <keyMouse>
-	  [Leftarrow][rightarrow] 變更數值
-	  [Esc] 上一步
+	  [leftarrow][rightarrow] 變更數值
+      [Esc] 上一步
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2687,9 +2622,9 @@
     <a>變更</a>
     <b>完成</b>
     <keyMouse>
-	  [Uparrow][downarrow] 選取標籤
-	  [Enter] 切換標籤
-	  [Esc] 上一步
+	  [uparrow][downarrow] 選取標籤
+      [Enter] 切換標籤
+      [Esc] 上一步
 	</keyMouse>
   </overlay>
   <overlay>
@@ -2704,3 +2639,4 @@
   </overlay>
 
 </XmlOverlayData>
+

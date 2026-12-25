@@ -4,11 +4,12 @@
   <overlay>
     <id>MiniHub</id>
     <a>Seleccionar</a>
-    <start>Reiniciar</start>
+    <back>Reanudar</back>
+    
     <bottom>Presiona &lt;start&gt; en cualquier momento para regresar aquí.</bottom>
 	
     <keyMouse>
-      [enter] Seleccionar
+      [Enter] Seleccionar
     </keyMouse>
     <keyMouseBottom>Presiona [home] en cualquier momento para regresar aquí.</keyMouseBottom>
     <touch></touch>
@@ -33,7 +34,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
+    <bottom mid="false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
 
     <keyMouseBottom>Presiona [Esc] para regresar al menú anterior.</keyMouseBottom>
     <touchBottom>Toca aquí para regresar al menú anterior.</touchBottom>
@@ -57,7 +58,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
+    <bottom mid="false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
 
     <keyMouseBottom>Presiona [Esc] para regresar al menú anterior.</keyMouseBottom>
     <touchBottom>Toca aquí para regresar al menú anterior.</touchBottom>
@@ -67,7 +68,7 @@
     <id>MouseEditBase</id>
 	
     <keyMouse></keyMouse>
-    <keyMouseBottom>Ratón Editar Base</keyMouseBottom>
+    <keyMouseBottom>Base de Edición con Ratón</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
@@ -101,8 +102,8 @@
 	
     <touch>
       &lt;doubleDrag&gt; Arrastrar Terreno
-      &lt;drag&gt; Rotar Cámara
-      &lt;rotate&gt; Orbitar Camera
+      &lt;drag&gt; Inclinar Cámara
+      &lt;rotate&gt; Orbitar Cámara
       &lt;pinch&gt; Zoom
     </touch>
     <touchBottom>Mover Cámara</touchBottom>
@@ -155,9 +156,9 @@
       [Tab] Encontrar Siguiente Personaje
       [F3] Ajustar a la Cuadrícula
       [F4] Centrar Cámara
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Objeto: Añadir o Editar Personajes y Objetos</keyMouseBottom>
 
@@ -182,10 +183,11 @@
       [Tab] Encontrar Siguiente Personaje
       [F3] Ajustar a la Cuadrícula
       [F4] Centrar Cámara
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
+    <keyMouseBottom>Herramienta de Objeto: Añadir o Editar Personajes y Objetos</keyMouseBottom>
     <touchBottom>Herramienta de Objeto: Añadir o Editar Personajes y Objetos</touchBottom>
 
     <touch>
@@ -196,7 +198,7 @@
       &lt;rotate&gt; Rotar Objeto
       &lt;pinch&gt; Escalar Objeto
     </touch>
-    <touchBottom>Herramienta de Objeto: Añadir o Editar Personajes y Objetos</touchBottom>
+    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
@@ -209,9 +211,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Objeto: Añadir o Editar Personajes y Objetos</keyMouseBottom>
 
@@ -231,12 +233,12 @@
     <keyMouse>
       &lt;leftmouse&gt; Arrastrar Nodo o Borde
       &lt;rightmouse&gt; Opciones
-      [shift] Actuar sobre la Ruta Completa
+      [Shift] Actuar sobre la Ruta Completa
 
       HelpLevelMid
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Rutas: Añadir o Editar Rutas</keyMouseBottom>
 
@@ -316,14 +318,14 @@
     <keyMouse>
       &lt;leftmouse&gt; Arrastrar Nodo
       &lt;rightmouse&gt; Opciones
-      [shift] Actuar sobre la Ruta Completa
+      [Shift] Actuar sobre la Ruta Completa
       [leftarrow][rightarrow] Cambiar Color
       [uparrow][downarrow] Cambiar Estilo de la Ruta
 
       HelpLevelMid
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Rutas: Añadir o Editar Rutas</keyMouseBottom>
 
@@ -340,13 +342,13 @@
     <keyMouse>
       &lt;leftmouse&gt; Arrastrar Borde
       &lt;rightmouse&gt; Opciones
-      [shift] Actuar sobre la Ruta Completa
+      [Shift] Actuar sobre la Ruta Completa
       [leftarrow][rightarrow] Cambiar Color
 
       HelpLevelMid
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Rutas: Añadir o Editar Rutas</keyMouseBottom>
 
@@ -363,13 +365,13 @@
     <keyMouse>
       &lt;leftmouse&gt; Arrastrar Ruta
       &lt;rightmouse&gt; Opciones
-      [shift] Actuar sobre la Ruta Completa
+      [Shift] Actuar sobre la Ruta Completa
       [leftarrow][rightarrow] Cambiar Color
 
       HelpLevelMid
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Rutas: Añadir o Editar Rutas</keyMouseBottom>
 
@@ -387,18 +389,18 @@
 	
     <keyMouse>
       &lt;leftmouse&gt; Pintar y Añadir Material
-      [shift] +&lt;leftmouse&gt; Pintar Material
-      [ctrl] +&lt;leftmouse&gt; Añadir Material
+      [Shift] +&lt;leftmouse&gt; Pintar Material
+      [Ctrl] +&lt;leftmouse&gt; Añadir Material
       &lt;rightmouse&gt; Borrar
 
       [leftarrow][rightarrow] Cambiar Tamaño de la Brocha
 
       HelpLevelMid
-      [alt] Copiar Material del Terreno
+      [Alt] Copiar Material del Terreno
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Brocha de Suelo: Pintar, Añadir o Borrar Suelo</keyMouseBottom>
 
@@ -448,20 +450,20 @@
 	
     <keyMouse>
       &lt;leftmouse&gt; Pintar y Añadir Material
-      [shift] +&lt;leftmouse&gt; Pintar Material
-      [ctrl] +&lt;leftmouse&gt; Añadir Material
+      [Shift] +&lt;leftmouse&gt; Pintar Material
+      [Ctrl] +&lt;leftmouse&gt; Añadir Material
       &lt;rightmouse&gt; Borrar
 
       [leftarrow][rightarrow] Cambiar Tamaño de la Brocha
-      [uparrow] Cambiar a Cúbico
-      [downarrow] Cambiar a Tejido
+      [uparrow] Estilo: Cúbico
+      [downarrow] Estilo: Suave
 
       HelpLevelMid
-      [alt] Recoger Material del Terreno
+      [Alt] Tomar Material del Terreno
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Brocha de Suelo: Pintar, Añadir o Borrar Suelo</keyMouseBottom>
 
@@ -486,9 +488,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Arriba/Abajo: Crear Colinas o Valles</keyMouseBottom>
 
@@ -532,9 +534,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Aplanar: Hacer el Suelo Suave o Nivelarlo</keyMouseBottom>
 
@@ -580,9 +582,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Accidentado: Crear Suelo Arrugado o con Colinas</keyMouseBottom>
 
@@ -636,9 +638,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Agua: Añadir, Remover, o Teñir el Agua</keyMouseBottom>
 
@@ -681,9 +683,9 @@
 
       HelpLevelMid
       [F3] Ajustar a la cuadrícula
-      [space] Mover Cámara
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Space] Mover Cámara
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Herramienta de Borrar: Usar una Brocha para Limpiar Objetos</keyMouseBottom>
 
@@ -713,8 +715,8 @@
       Cambiar Configuración del Mundo
 
       HelpLevelMid
-      [home] Menú Inicio
-      [esc] Ejecutar
+      [Home] Menú Inicio
+      [Esc] Ejecutar
     </keyMouse>
     <keyMouseBottom>Cambiar Configuración del Mundo</keyMouseBottom>
     <touchBottom>Cambiar Configuración del Mundo</touchBottom>
@@ -725,7 +727,7 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Valor
-      [esc] Aceptar
+      [Esc] Aceptar
     </keyMouse>
   </overlay>
   
@@ -740,8 +742,8 @@
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   
@@ -757,13 +759,13 @@
     <rightStick mid="false">Orbitar Cámara</rightStick>
 	
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Jugar Juego</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       HelpLevelMid
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
@@ -783,13 +785,13 @@
     <rightStick mid="false">Orbitar Cámara</rightStick>
 	
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Menú Inicio</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       HelpLevelMid
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
@@ -808,13 +810,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Herramientas de Objetos: Añadir o Editar Personajes y Objetos</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -833,13 +835,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Herramienta de Borrar: Usar una Brocha para Limpiar Objetos</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -859,13 +861,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Aplanar: Hacer el Suelo Suave o Nivelarlo</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -885,19 +887,19 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Brocha de Suelo: Añadir o Borrar Suelo</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
-    <keyMouseBottom>Brocha de Suelo: Añadir o Borrar Suelo</keyMouseBottom>
+    <keyMouseBottom>Brocha de Suelo: Pintar, Añadir o Borrar Suelo</keyMouseBottom>
 
-    <touchBottom>Brocha de Suelo: Añadir o Borrar Suelo</touchBottom>
+    <touchBottom>Brocha de Suelo: Pintar, Añadir o Borrar Suelo</touchBottom>
 
   </overlay>
   <overlay>
@@ -911,13 +913,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Accidentado: Crear Suelo Arrugado o con Colinas</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -937,13 +939,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Arriba/Abajo: Crear Colinas o Valles</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -963,13 +965,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Herramienta de Agua: Añadir, Remover, o Teñir el Agua</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -989,13 +991,13 @@
     <leftStick mid="false">Mover Cursor</leftStick>
     <rightStick mid="false">Orbitar Cámara</rightStick>
     <dpadHorizontal>Cambiar Selección</dpadHorizontal>
-    <leftShoulder mid="false">Zoom más pequeño</leftShoulder>
-    <rightShoulder mid="false">Zoom más grande</rightShoulder>
+    <leftShoulder mid="false">Alejar</leftShoulder>
+    <rightShoulder mid="false">Acercar</rightShoulder>
     <bottom>Cambiar Configuración del Mundo</bottom>
 	
     <keyMouse>
-      [esc] Jugar Juego
-      [home] Menú Inicio
+      [Esc] Jugar Juego
+      [Home] Menú Inicio
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
     </keyMouse>
@@ -1017,7 +1019,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha Cuadrada</keyMouseBottom>
 
@@ -1027,6 +1029,7 @@
   <overlay>
     <id>BrushPickerSquareLinear</id>
     <y>Aceptar y Cambiar a Selector de Material</y>
+    <b>Cancelar</b>
     <a>Seleccionar Brocha</a>
     <leftTrigger>Brocha Anterior</leftTrigger>
     <rightTrigger>Brocha Siguiente</rightTrigger>
@@ -1035,7 +1038,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha Cuadrada Lineal</keyMouseBottom>
 
@@ -1054,7 +1057,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda dura</keyMouseBottom>
 
@@ -1072,7 +1075,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda mediana</keyMouseBottom>
 
@@ -1091,7 +1094,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda suave</keyMouseBottom>
 
@@ -1110,7 +1113,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda dura lineal</keyMouseBottom>
 
@@ -1129,7 +1132,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda mediana lineal</keyMouseBottom>
 
@@ -1148,7 +1151,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha redonda suave lineal</keyMouseBottom>
 
@@ -1167,7 +1170,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha moteada</keyMouseBottom>
 
@@ -1186,7 +1189,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha moteada lineal</keyMouseBottom>
  
@@ -1205,7 +1208,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
     <keyMouseBottom>Brocha mágica</keyMouseBottom>
 
@@ -1219,16 +1222,16 @@
     <bottom>Mueve la cámara hacia la posición que quieras, luego presiona &lt;A&gt;</bottom>
 	
     <keyMouse>
-      [enter] Aceptar
+      [Enter] Aceptar
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
     </keyMouse>
-    <keyMouseBottom>Mueve la cámara hacia la posición que quieras, luego presiona [enter]</keyMouseBottom>
+    <keyMouseBottom>Mueve la cámara hacia la posición que quieras, luego presiona [Enter]</keyMouseBottom>
 
     <touch>
       &lt;doubleDrag&gt; Arrastrar Terreno
-      &lt;drag&gt; Rotar Cámara
+      &lt;drag&gt; Inclinar Cámara
       &lt;rotate&gt; Orbitar Cámara
       &lt;pinch&gt; Zoom
     </touch>
@@ -1251,19 +1254,19 @@
 	
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
-      [alt]+&lt;leftmouse&gt; Pegar
-      [space]+&lt;leftmouse&gt; Añadir
+      [Alt]+&lt;leftmouse&gt; Pegar
+      [Space]+&lt;leftmouse&gt; Añadir
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -1280,39 +1283,19 @@
 	
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
-      [space]+&lt;leftmouse&gt; Añadir
+      [Space]+&lt;leftmouse&gt; Añadir
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
-  </overlay>
-  
-  <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Configuración</x>
-    <a>Poner Aquí</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Cambiar Color</dpadHorizontal>
-    <dpadVertical>Mover Arriba/Abajo</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
-    <bottom></bottom>
   </overlay>
   
   <overlay>
@@ -1327,29 +1310,8 @@
     <dpadVertical>Mover Arriba/Abajo</dpadVertical>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Configuración</x>
-    <b>Menú Herramientas</b>
-    <a>Recoger</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Cambiar Color</dpadHorizontal>
-    <dpadVertical>Cambiar Tamaño</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1365,8 +1327,8 @@
     <dpadVertical>Cambiar Tamaño</dpadVertical>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   
@@ -1384,8 +1346,8 @@
     <dpadVertical>Cambiar Tipo</dpadVertical>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1398,17 +1360,17 @@
       [uparrow][downarrow] Cambiar Tamaño
 
       &lt;leftmouse&gt; Arrastrar
-      [shift]+&lt;leftmouse&gt; Subir/Bajar
-      [shift]+&lt;rightmouse&gt; Rotar
+      [Shift]+&lt;leftmouse&gt; Subir/Bajar
+      [Shift]+&lt;rightmouse&gt; Rotar
 
-      [space]+&lt;leftmouse&gt; Añadir
-      [alt]+&lt;leftmouse&gt; Clonar
-      [ctrl]+&lt;leftmouse&gt; Cortar
+      [Space]+&lt;leftmouse&gt; Añadir
+      [Alt]+&lt;leftmouse&gt; Clonar
+      [Ctrl]+&lt;leftmouse&gt; Cortar
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -1419,20 +1381,20 @@
       [X] Configuración
       [leftarrow][rightarrow] Cambiar Color
       [uparrow][downarrow] Cambiar Tamaño
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
-      &lt;leftmouse&gt; Drag
-      [shift]+&lt;leftmouse&gt; Subir/Bajar
-      [shift]+&lt;rightmouse&gt; Rotar
+      &lt;leftmouse&gt; Arrastrar
+      [Shift]+&lt;leftmouse&gt; Subir/Bajar
+      [Shift]+&lt;rightmouse&gt; Rotar
 
-      [space]+&lt;leftmouse&gt; Añadir
-      [alt]+&lt;leftmouse&gt; Clonar
-      [ctrl]+&lt;leftmouse&gt; Cortar
+      [Space]+&lt;leftmouse&gt; Añadir
+      [Alt]+&lt;leftmouse&gt; Clonar
+      [Ctrl]+&lt;leftmouse&gt; Cortar
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <!--End of the object Edit permutations-->
@@ -1445,8 +1407,8 @@
     <a></a>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1458,8 +1420,8 @@
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1471,8 +1433,8 @@
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   
@@ -1551,7 +1513,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
   </overlay>
   <overlay>
@@ -1569,7 +1531,7 @@
     <keyMouse>
       [Y] Aceptar y Cambiar a Selector de Material
       [leftarrow][rightarrow] Cambiar Brocha
-      [enter] Seleccionar Brocha
+      [Enter] Seleccionar Brocha
     </keyMouse>
   </overlay>
   <overlay>
@@ -1589,7 +1551,7 @@
       [leftarrow][rightarrow] Cambiar Material
       [uparrow] Estilo: Cúbico
       [downarrow] Estilo: Suave
-      [enter] Seleccionar Material
+      [Enter] Seleccionar Material
       &lt;leftmouse&gt; Seleccionar Material Bajo el Cursor
       [Alt] + &lt;leftmouse&gt;  Seleccionar Material desde el Mundo
     </keyMouse>
@@ -1606,15 +1568,15 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Material
-      [enter] Seleccionar Material
+      [Enter] Seleccionar Material
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Seleccionar Agua con el Cursor</y>
+    <y>Seleccionar Agua bajo el Cursor</y>
     <x></x>
-    <leftTrigger>Anterior Agua</leftTrigger>
-    <rightTrigger>Siguiente Agua</rightTrigger>
+    <leftTrigger>Agua Anterior</leftTrigger>
+    <rightTrigger>Agua Siguiente</rightTrigger>
 	
     <b>Cancelar</b>
     <a>Aceptar</a>
@@ -1622,7 +1584,7 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Tipo de Agua
-      [enter] Seleccionar Tipo de Agua
+      [Enter] Seleccionar Tipo de Agua
     </keyMouse>
   </overlay>
   
@@ -1638,23 +1600,23 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Bajar
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Subir
+      [Ctrl]+&lt;leftmouse&gt; Bajar
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Subir
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -1670,23 +1632,23 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Bajar
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Subir
+      [Ctrl]+&lt;leftmouse&gt; Bajar
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Subir
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Omitir Línea
+      [Esc] Omitir Línea
     </keyMouse>
   </overlay>
   <overlay>
@@ -1702,23 +1664,23 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Bajar
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Subir
+      [Ctrl]+&lt;leftmouse&gt; Bajar
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Subir
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -1735,8 +1697,8 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
@@ -1744,15 +1706,15 @@
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Borrar Suelo
-      [alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
-      [space]+&lt;leftmouse&gt; Añadir Suelo
+      [Ctrl]+&lt;leftmouse&gt; Borrar Suelo
+      [Alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
+      [Space]+&lt;leftmouse&gt; Añadir Suelo
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -1769,8 +1731,8 @@
     <dpadDown>Estilo: Suave</dpadDown>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
@@ -1780,14 +1742,14 @@
       [uparrow] Estilo: Cúbico
       [downarrow] Estilo: Suave
 
-      [ctrl]+&lt;leftmouse&gt; Borrar Suelo
-      [alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
+      [Ctrl]+&lt;leftmouse&gt; Borrar Suelo
+      [Alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
 	
   </overlay>
@@ -1804,8 +1766,8 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
@@ -1813,15 +1775,15 @@
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Borrar Suelo
-      [alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
-      [space]+&lt;leftmouse&gt; Añadir Suelo
+      [Ctrl]+&lt;leftmouse&gt; Borrar Suelo
+      [Alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
+      [Space]+&lt;leftmouse&gt; Añadir Suelo
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Omitir Línea
+      [Esc] Omitir Línea
     </keyMouse>
   </overlay>
   <overlay>
@@ -1836,8 +1798,8 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
@@ -1845,15 +1807,15 @@
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Borrar Suelo
-      [alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
-      [space]+&lt;leftmouse&gt; Añadir Suelo
+      [Ctrl]+&lt;leftmouse&gt; Borrar Suelo
+      [Alt]+&lt;leftmouse&gt; Cambiar Color de Suelo
+      [Space]+&lt;leftmouse&gt; Añadir Suelo
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -1863,29 +1825,29 @@
     <x>Selector de Brocha</x>
     <b>Menú Herramientas</b>
     <a>Suavizar</a>
-    <leftTrigger>Espigado</leftTrigger>
+    <leftTrigger>Picos</leftTrigger>
     <rightTrigger>Colinas</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [alt]+&lt;leftmouse&gt; Colinas
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Espigado
+      [Ctrl]+&lt;leftmouse&gt; Picos
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Colinas
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -1894,29 +1856,29 @@
     <x>Selector de Brocha</x>
     <b>Omitir</b>
     <a>Suavizar</a>
-    <leftTrigger>Espigado</leftTrigger>
+    <leftTrigger>Picos</leftTrigger>
     <rightTrigger>Colinas</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [alt]+&lt;leftmouse&gt; Colinas
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Espigado
+      [Ctrl]+&lt;leftmouse&gt; Picos
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Colinas
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Omitir Línea
+      [Esc] Omitir Línea
     </keyMouse>
   </overlay>
   <overlay>
@@ -1925,29 +1887,29 @@
     <x>Selector de Brocha</x>
     <b>Menú Herramientas</b>
     <a>Suavizar</a>
-    <leftTrigger>Espigado</leftTrigger>
+    <leftTrigger>Picos</leftTrigger>
     <rightTrigger>Colinas</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [alt]+&lt;leftmouse&gt; Colinas
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Espigado
+      [Ctrl]+&lt;leftmouse&gt; Picos
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Colinas
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -1963,21 +1925,21 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [alt]+&lt;leftmouse&gt; Suavizar
-      [space]+&lt;leftmouse&gt; Nivelar
+      [Alt]+&lt;leftmouse&gt; Suavizar
+      [Space]+&lt;leftmouse&gt; Nivelar
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
     <bottom></bottom>
   </overlay>
@@ -1993,23 +1955,23 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Suavizar
-      [alt]+&lt;leftmouse&gt; Pavimentar inmediatamente
-      [space]+&lt;leftmouse&gt; Pavimentar despacio
+      [Ctrl]+&lt;leftmouse&gt; Suavizar
+      [Alt]+&lt;leftmouse&gt; Pavimentar inmediatamente
+      [Space]+&lt;leftmouse&gt; Pavimentar despacio
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Omitir Línea
+      [Esc] Omitir Línea
     </keyMouse>
   </overlay>
   <overlay>
@@ -2024,23 +1986,23 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Suavizar
-      [alt]+&lt;leftmouse&gt; Pavimentar inmediatamente
-      [space]+&lt;leftmouse&gt; Pavimentar despacio
+      [Ctrl]+&lt;leftmouse&gt; Suavizar
+      [Alt]+&lt;leftmouse&gt; Pavimentar inmediatamente
+      [Space]+&lt;leftmouse&gt; Pavimentar despacio
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -2057,23 +2019,22 @@
     <dpadHorizontal></dpadHorizontal>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [Y] Seleccionar Tipo de Agua
 
-      [ctrl]+&lt;leftmouse&gt; Bajar Agua
-      [alt]+&lt;leftmouse&gt; Fijar Tipo de Agua
-      [space]+&lt;leftmouse&gt; Levantar Agua
+      [Ctrl]+&lt;leftmouse&gt; Bajar Agua
+      [Alt]+&lt;leftmouse&gt; Fijar Tipo de Agua
+      [Space]+&lt;leftmouse&gt; Subir Agua
 
-      &lt;leftmouse&gt; Mover Cursor
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -2090,22 +2051,22 @@
     <dpadHorizontal>Tamaño de Brocha</dpadHorizontal>
     <leftStick>Mover Brocha</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
 	
     <keyMouse>
       [X] Selector de Brocha
       [leftarrow][rightarrow] Tamaño de Brocha
 
-      [ctrl]+&lt;leftmouse&gt; Borrar
-      [space]+&lt;leftmouse&gt; Borrar
+      [Ctrl]+&lt;leftmouse&gt; Borrar
+      [Space]+&lt;leftmouse&gt; Borrar
 
       &lt;leftmouse&gt; Mover Cámara
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -2121,8 +2082,8 @@
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2137,8 +2098,8 @@
     <rightTrigger>Separar Borde</rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2153,8 +2114,8 @@
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2162,15 +2123,15 @@
     <y></y>
     <x>Recoger Ruta Completa</x>
     <b>Listo</b>
-    <a>Poner Abajo</a>
+    <a>Soltar</a>
     <dpadVertical>Cambiar Altura</dpadVertical>
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <leftTrigger>Borrar Nodo</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2178,15 +2139,15 @@
     <y>Cambiar Dirección</y>
     <x>Recoger Ruta Completa</x>
     <b>Listo</b>
-    <a>Poner Abajo</a>
+    <a>Soltar</a>
     <dpadVertical>Cambiar Altura</dpadVertical>
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <leftTrigger>Borrar Borde</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2194,15 +2155,15 @@
     <y>Cambiar Dirección</y>
     <x>Seleccionar Nodo/Borde</x>
     <b>Listo</b>
-    <a>Poner Abajo</a>
+    <a>Soltar</a>
     <dpadVertical>Cambiar Altura</dpadVertical>
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <leftTrigger>Borrar Ruta</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2217,8 +2178,8 @@
     <rightTrigger></rightTrigger>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2233,8 +2194,8 @@
     <rightTrigger></rightTrigger>
     <leftStick>Nueva Posición</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
+    <leftShoulder>Alejar</leftShoulder>
+    <rightShoulder>Acercar</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2242,19 +2203,19 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Color
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
       &lt;leftmouse&gt; Arrastrar Nodo
-      [shift]+&lt;leftmouse&gt; Subir/Bajar Nodo
+      [Shift]+&lt;leftmouse&gt; Subir/Bajar Nodo
       [X] Modo de Ruta Completa
 
-      [space]+&lt;leftmouse&gt; Añadir Más Nodos
-      [ctrl]+&lt;leftmouse&gt; Borrar Nodo
+      [Space]+&lt;leftmouse&gt; Añadir Más Nodos
+      [Ctrl]+&lt;leftmouse&gt; Borrar Nodo
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -2262,19 +2223,19 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Color
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
       &lt;leftmouse&gt; Arrastrar Borde
-      [shift]+&lt;leftmouse&gt; Subir/Bajar Borde
+      [Shift]+&lt;leftmouse&gt; Subir/Bajar Borde
       [X] Modo de Ruta Completa
 
-      [space]+&lt;leftmouse&gt; Separar Borde
-      [ctrl]+&lt;leftmouse&gt; Borrar Borde
+      [Space]+&lt;leftmouse&gt; Separar Borde
+      [Ctrl]+&lt;leftmouse&gt; Borrar Borde
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   <overlay>
@@ -2282,19 +2243,19 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Color
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
       &lt;leftmouse&gt; Arrastrar Ruta
-      [shift]+&lt;leftmouse&gt; Subir/Bajar Ruta
+      [Shift]+&lt;leftmouse&gt; Subir/Bajar Ruta
       [X] Modo Nodo/Borde
 
-      [space]+&lt;leftmouse&gt; Añadir Más Nodos
-      [ctrl]+&lt;leftmouse&gt; Borrar Ruta
+      [Space]+&lt;leftmouse&gt; Añadir Más Nodos
+      [Ctrl]+&lt;leftmouse&gt; Borrar Ruta
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Menú Herramientas
+      [Esc] Menú Herramientas
     </keyMouse>
   </overlay>
   
@@ -2303,15 +2264,15 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Color
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
       &lt;leftmouse&gt; Añadir Nodo y Continuar
-      [alt]+&lt;leftmouse&gt; Añadir Nodo y Listo
+      [Alt]+&lt;leftmouse&gt; Añadir Nodo y Listo
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Listo Añadir
+      [Esc] Terminar de Añadir
     </keyMouse>
   </overlay>
   <overlay>
@@ -2319,14 +2280,14 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Color
-      [tab] Cambiar Tipo
+      [Tab] Cambiar Tipo
 
       &lt;leftmouse&gt; Terminar de Añadir
 
       &lt;rightmouse&gt; Orbitar Cámara
-      [pgup][pgdn] Zoom más grande/pequeño
+      [PgUp][PgDn] Acercar/Alejar
 
-      [esc] Terminar de Añadir
+      [Esc] Terminar de Añadir
     </keyMouse>
   </overlay>
   
@@ -2336,9 +2297,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Presiona <![CDATA[<back>]]>para editar.</bottom>
+    <bottom mid="false">Presiona &lt;back&gt; para editar.</bottom>
 	
-    <keyMouseBottom>Presiona [esc] para editar.</keyMouseBottom>
+    <keyMouseBottom>Presiona [Esc] para editar.</keyMouseBottom>
     <touchBottom>Toca aquí para editar.</touchBottom>
   </overlay>
   
@@ -2348,9 +2309,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Presiona <![CDATA[<a>]]>para continuar.</bottom>
+    <bottom mid="false">Presiona &lt;a&gt; para continuar.</bottom>
 	
-    <keyMouseBottom>Presiona [enter] para continuar</keyMouseBottom>
+    <keyMouseBottom>Presiona [Enter] para continuar.</keyMouseBottom>
     <touchBottom>Toca aquí para continuar.</touchBottom>
   </overlay>
   
@@ -2359,15 +2320,15 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Resume</a>
-    <bottom>Juego en pausa, presiona <![CDATA[<a>]]>para reanudar.</bottom>
+    <a>Reanudar</a>
+    <bottom>Juego en pausa, presiona &lt;a&gt; para reanudar.</bottom>
 	
     <keyMouse>
-      [pause] Reanudar
+      [Pause] Reanudar
     </keyMouse>
 	
-    <keyMouseBottom>Juego en pausa, presiona [pause] para reanudar.</keyMouseBottom>
-    <touchBottom>Juego en pausa, toca aquí para continuar.</touchBottom>
+    <keyMouseBottom>Juego en pausa, presiona [Pause] para reanudar.</keyMouseBottom>
+    <touchBottom>Juego en pausa, toca aquí para reanudar.</touchBottom>
   </overlay>
   
   <overlay>
@@ -2391,10 +2352,10 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Página
-      [delete] Cortar Página
-      [insert] Pegar Página
-      [esc] Atrás
-      [ctrl-P] Imprimir Código
+      [Delete] Cortar Página
+      [Insert] Pegar Página
+      [Esc] Atrás
+      [Ctrl-P] Imprimir Código
     </keyMouse>
     
     <touch>
@@ -2414,9 +2375,9 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Página
-      [delete] Cortar Página
-      [esc] Atrás
-      [ctrl-P] Imprimir Código
+      [Delete] Cortar Página
+      [Esc] Atrás
+      [Ctrl-P] Imprimir Código
     </keyMouse>
      
     <touch>
@@ -2439,13 +2400,13 @@
     <keyMouse>
       &lt;leftmouse&gt; Seleccionar Fila
       &lt;rightmouse&gt; Cortar Fila
-      [enter] Seleccionar Fila
-      [tab] Página Siguiente
-      [shift][tab] Página Anterior
-      [delete] Cortar Fila
-      [insert] Pegar Fila
-      [esc] Atrás
-      [ctrl-P] Imprimir Código
+      [Enter] Seleccionar Fila
+      [Tab] Página Siguiente
+      [Shift][Tab] Página Anterior
+      [Delete] Cortar Fila
+      [Insert] Pegar Fila
+      [Esc] Atrás
+      [Ctrl-P] Imprimir Código
     </keyMouse>
 
     <touch>
@@ -2468,12 +2429,12 @@
     <keyMouse>
       &lt;leftmouse&gt; Seleccionar Fila
       &lt;rightmouse&gt; Cortar Fila
-      [enter] Seleccionar Fila
-      [tab] Página Siguiente
-      [shift][tab] Página Anterior
-      [delete] Cortar Fila
-      [esc] Atrás
-      [ctrl-P] Imprimir Código
+      [Enter] Seleccionar Fila
+      [Tab] Página Siguiente
+      [Shift][Tab] Página Anterior
+      [Delete] Cortar Fila
+      [Esc] Atrás
+      [Ctrl-P] Imprimir Código
     </keyMouse>
 
     <touch>
@@ -2497,8 +2458,8 @@
       [downarrow] Mover Abajo
       [rightarrow] Poner Sangría al Bloque
       [leftarrow] Quitar Sangría al Bloque
-      [enter] Poner Aquí
-      [ctrl-P] Imprimir Código
+      [Enter] Poner Aquí
+      [Ctrl-P] Imprimir Código
     </keyMouse>
 
     <touch>
@@ -2520,35 +2481,18 @@
     <keyMouse>
       &lt;leftmouse&gt; Añadir/Cambiar Mosaico
       &lt;rightmouse&gt; Borrar Mosaico
-      [enter] Add/Cambiar Mosaico
-      [tab] Página Siguiente
-      [shift][tab] Página Anterior
-      [del] Borrar Mosaico
-      [esc] Regresar
-      [ctrl-P] Imprimir Código
+      [Enter] Añadir/Cambiar Mosaico
+      [Tab] Página Siguiente
+      [Shift][Tab] Página Anterior
+      [Delete] Borrar Mosaico
+      [Esc] Regresar
+      [Ctrl-P] Imprimir Código
     </keyMouse>
 
     <touch>
       &lt;tap&gt; Añadir/Cambiar Mosaico
       &lt;touchHold&gt; Opciones
     </touch>
-  </overlay>
-  
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Configuración del Mundo</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Configuración del Objeto</bottom>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2572,16 +2516,6 @@
     <x></x>
     <b>Salir</b>
     <a>Cambiar</a>
-    <dpadVertical>Cambiar Propiedad</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Salir</b>
-    <a></a>
-    <dpadHorizontal>Izquierda/Derecha para Cambiar</dpadHorizontal>
     <dpadVertical>Cambiar Propiedad</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2625,9 +2559,9 @@
     <bottom>Presiona &lt;a&gt; para Iniciar Juego</bottom>
 	
     <keyMouse>
-      [enter] Iniciar Juego
+      [Enter] Iniciar Juego
     </keyMouse>
-    <keyMouseBottom>Presiona [enter] para Iniciar Juego</keyMouseBottom>
+    <keyMouseBottom>Presiona [Enter] para Iniciar Juego</keyMouseBottom>
     <touchBottom>Toca aquí para Iniciar Juego</touchBottom>
   </overlay>
   
@@ -2642,7 +2576,7 @@
 	
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Configuración
-      [esc] Atrás
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
@@ -2652,15 +2586,15 @@
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Cámara
       [X] Poner Cámara
-      [esc] Atrás
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckbox</id>
     <a>Cambiar</a>
     <keyMouse>
-      [enter] Cambiar
-      [esc] Atrás
+      [Enter] Cambiar
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
@@ -2676,15 +2610,15 @@
     <dpadHorizontal>Cambiar Valor</dpadHorizontal>
     <keyMouse>
       [leftarrow][rightarrow] Cambiar Valor
-      [esc] Atrás
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
     <a>Cambiar</a>
     <keyMouse>
-      [enter] Cambiar Selección
-      [esc] Atrás
+      [Enter] Cambiar Selección
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
@@ -2693,8 +2627,8 @@
     <b>Listo</b>
     <keyMouse>
       [uparrow][downarrow] Seleccionar Etiqueta
-      [enter] Fijar Etiqueta
-      [esc] Atrás
+      [Enter] Marcar Etiqueta
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   <overlay>
@@ -2704,7 +2638,7 @@
     <keyMouse>
       [A] Ver Historial de Cambios
       [X] Borrar Historial de Cambios
-      [esc] Atrás
+      [Esc] Atrás
     </keyMouse>
   </overlay>
   

@@ -1,9 +1,9 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
     <ExamplePage>
-      <description>Quando vedo una mela, muovimi verso di lei.</description>
+      <description>Quando vedo una mela, vai verso di lei.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -30,7 +30,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando vedo una mela porpora, èvitala.</description>
+      <description>Quando vedo una mela viola, evitala.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando sento un Kodu, muovimi verso di lui.</description>
+      <description>Quando sento un Kodu, vai verso di lui.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando sono trattenuto da un dirigibile, colorami di rosso</description>
+      <description>Quando mi tiene un dirigibile, colorami di rosso.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Quando il giocatore 1 preme il suo pulsante A, spara un missile rosa.</description>
+      <description>Quando il giocatore 1 preme il suo pulsante A, spara un missile rosa dritto in alto.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando non vedo altri Kodus, finisce il gioco.</description>
+      <description>Quando non vedo altri Kodu, finisce il gioco.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando vedo qualcosa, èvitalo.</description>
+      <description>Quando vedo qualcosa, evitalo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando vedo un PushPad arrabbiato, èvitalo.</description>
+      <description>Quando vedo un PushPad arrabbiato, evitalo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando una mela è vicina, muovimi verso di lei.</description>
+      <description>Quando una mela è vicina, vai verso di lei.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando vedo diverse mine, muovimi lontano!</description>
+      <description>Quando vedo tante mine, allontanati!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ogni tanto tra 0 e 5 secondi, lancia un sasso.</description>
+      <description>Dopo un tempo a caso tra 0 e 5 secondi, lancia un sasso.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ogni tanto tra 5 e 10 secondi, lancia una moneta.</description>
+      <description>Dopo un tempo a caso tra 5 e 10 secondi, lancia una moneta.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Se il mio punteggio raggiunge i 20 punti, vinci il gioco.</description>
+      <description>Se il mio punteggio supera i 20 punti, vinci il gioco.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il mio sparo colpisce un Wisp, annientalo.</description>
+      <description>Quando il mio sparo colpisce un Wisp, mettilo K.O.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando lo stick destro viene mosso, muovi verso Nord o verso Sud.</description>
+      <description>Quando lo stick destro viene mosso, muoviti lungo una linea nord-sud.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando lo stick destro viene mosso, muovi verso Est o verso Ovest.</description>
+      <description>Quando lo stick destro viene mosso, muoviti lungo una linea est-ovest.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il pulsante Y viene premuto, muovi verso Nord.</description>
+      <description>Quando il pulsante Y viene premuto, muoviti verso Nord.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il pulsante B viene premuto, muovi verso Est.</description>
+      <description>Quando il pulsante B viene premuto, muoviti verso Est.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il pulsante A viene premuto, muovi verso Sud.</description>
+      <description>Quando il pulsante A viene premuto, muoviti verso Sud.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il pulsante X viene premuto, muovi verso Ovest.</description>
+      <description>Quando il pulsante X viene premuto, muoviti verso Ovest.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il Trigger sinistro viene premuto, muovi in avanti lentamente.</description>
+      <description>Quando il Trigger sinistro viene premuto, vai avanti lentamente.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando il Trigger destro viene premuto, muovi in avanti velocemente.</description>
+      <description>Quando il Trigger destro viene premuto, vai avanti velocemente.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando sento il suono dell'Arena, lancio un cuore in aria.</description>
+      <description>Quando sento il suono dell'Arena, lancia con forza un cuore in aria.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Giròvaga velocemente attorno al mondo.</description>
+      <description>Vaga velocemente per il mondo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Quando lo stick sinistro viene mosso, muovi il mio personaggio.</description>
+      <description>Quando lo stick sinistro si muove, muovi il mio personaggio.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -846,7 +846,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Giròvaga attorno al mondo.</description>
+      <description>Vaga per il mondo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,7 +870,7 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu è un po' lento ed ha problemi con i percorsi ripidi.
+            Kodu è un po' lento e fatica a salire i pendii ripidi.
           </description>
           <upid>filter.boku</upid>
           <programs>
@@ -1027,13 +1027,13 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            La conchiglia è un personaggio che può aprirsi e chiudersi.
+            La vongola è un personaggio che può aprirsi e chiudersi.
           </description>
 
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Crea una conchiglia che si apre e si chiude.</description>
+              <description>Crea una vongola che si apre e si chiude.</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
 
@@ -1269,7 +1269,7 @@
 
             <ExampleProgram>
               <description>
-                Crea un cannone che puoi guidare.  Lo stick sinistro controlla il movimento.  Un pulsante lo fa saltare.
+                Crea un cannone che puoi guidare.  Lo stick sinistro controlla il movimento.  Il pulsante A fa saltare il cannone.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1528,7 +1528,7 @@
       <value>
         <ActorHelp>
           <description>
-            Il Jet normalmente sfreccia vicino al suolo, ma tu puoi programmarlo perchè si sposti verso l'alto o verso il basso.
+            Il Jet normalmente sfreccia vicino al suolo, ma tu puoi programmarlo perché si sposti verso l'alto o verso il basso.
           </description>
           <upid>filter.jet</upid>
           <programs>
@@ -1760,7 +1760,7 @@
 
             <ExampleProgram>
               <description>
-                Crea un monociclo che viene controllato dall'utente.  Lo stick sinistro controlla il movimento.  Il pulsante A fa saltare Mobiko.
+                Crea un monociclo controllato dall'utente.  Lo stick sinistro controlla il movimento.  Il pulsante A fa saltare il monociclo.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1800,14 +1800,14 @@
       <value>
         <ActorHelp>
           <description>
-            Lo Stick non si muove, ma può nascondersi sottoterra chiudendosi.  E' invulnerabile quando è chiuso.
+            Lo Stick non si muove, ma può nascondersi sottoterra chiudendosi.  È invulnerabile quando è chiuso.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Crea uno Stick che viene controllato dall'utente.  Lo Stick viene aperto e chiuso dai pulsanti Y ed A, rispettivamente.  Il pulsante B spara un missile.
+                Crea uno Stick controllato dall'utente.  I pulsanti Y e A aprono e chiudono lo Stick.  Il pulsante B spara un missile.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1854,14 +1854,14 @@
       <value>
         <ActorHelp>
           <description>
-            Il sub lavora meglio sott'acqua.
+            Il sottomarino funziona meglio sott'acqua.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Crea un sub che viene controllato dall'utente.  Lo stick sinistro controllano il movimento.  Emerge e si immerge con i pulsanti Y ed A, rispettivamente.
+                Crea un sottomarino controllato dall'utente.  Lo stick sinistro controlla il movimento.  Con i pulsanti Y e A emerge e si immerge.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1914,7 +1914,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Crea una luce the cerca e segue i dischi volanti
+                Crea un ventilatore che cerca e segue i dischi volanti.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -2073,7 +2073,7 @@
 
             <ExampleProgram>
               <description>
-                Crea un Wisp che cerca e segue altri Wisps.
+                Crea un Wisp che cerca e segue altri Wisp.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -2297,7 +2297,7 @@
       <value>
         <ActorHelp>
           <description>
-            La mongolfiera si libra lentamente nell'aria sorvegliando ogni cosa.  Questo ne fa un buon referente per il gioco.
+            La mongolfiera si libra lentamente nell'aria sorvegliando tutto.  Per questo è un buon arbitro per i giochi.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
@@ -2351,7 +2351,7 @@
       <value>
         <ActorHelp>
           <description>
-            Il Puck è l'ideale per giochi veloci, poichè si muove senza attrito e può rimbalzare senza perdere velocità.
+            Il Puck è l'ideale per giochi veloci, poiché si muove senza attrito e può rimbalzare senza perdere velocità.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2453,7 +2453,7 @@
       <value>
         <ActorHelp>
           <description>
-            La nuvola è dedicata alla città di Redmond.
+            La nuvola è un omaggio al tempo di Redmond.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2469,7 +2469,7 @@
       <value>
         <ActorHelp>
           <description>
-            La mina possiede punte che possono fuoriuscire o ritirarsi.  Use l'azione Apri per mostrare le punte e l'azione Chiudi per nasconderle.
+            La mina ha punte che possono uscire o rientrare.  Usa l'azione Apri per mostrare le punte e l'azione Chiudi per nasconderle.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2501,7 +2501,7 @@
       <value>
         <ActorHelp>
           <description>
-            Lo Sputnik è di grande compagnia al disco volante.
+            Lo Sputnik è un ottimo compagno per il disco volante.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2581,7 +2581,7 @@
       <value>
         <ActorHelp>
           <description>
-            La mele è deliziosa ed è diventente lanciarla.
+            Le mele sono buonissime ed è divertente lanciarle.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2629,7 +2629,7 @@
       <value>
         <ActorHelp>
           <description>
-            Le rocce ignee possono essere programmate per rispondere ad ogni azione che solo la rover può fare.
+            Le rocce ignee possono essere programmate per reagire ad azioni che solo il Rover può fare.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2645,7 +2645,7 @@
       <value>
         <ActorHelp>
           <description>
-            Le rocce sedimentarie possono essere programmate per rispondere ad ogni azione che solo la rover può fare.
+            Le rocce sedimentarie possono essere programmate per reagire ad azioni che solo il Rover può fare.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2661,7 +2661,7 @@
       <value>
         <ActorHelp>
           <description>
-            Una roccia sconosciuta che quando viene scandita dalla rover si rivela una roccia ignea.  
+            Una roccia sconosciuta che, scansionata da un Rover, si rivela una roccia ignea.  
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2677,7 +2677,7 @@
       <value>
         <ActorHelp>
           <description>
-            Una roccia sconosciuta che quando viene scandita dalla rover si rivela una roccia sedimentaria.  
+            Una roccia sconosciuta che, scansionata da un Rover, si rivela una roccia sedimentaria.  
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2693,7 +2693,7 @@
       <value>
         <ActorHelp>
           <description>
-            Le stelle possono essere programmati come ogni altra cosa.
+            Le stelle possono essere programmate come ogni altra cosa.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2747,7 +2747,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Crea un acstello che salta in aria quando qualcosa lo urta.
+                Crea un castello che salta in aria quando qualcosa lo urta.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -2796,7 +2796,7 @@
       <value>
         <ActorHelp>
           <description>
-            Quesi sono molto utili per bonus di munizioni.
+            Questi sono ottimi come scorte di munizioni.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2844,7 +2844,7 @@
       <value>
         <ActorHelp>
           <description>
-            I percorsi sono molto versatili.  Puoi usarli per definire una traccia da seguire per un robot.  Normalmente i percorsi sono invisibili, ma possono essere trasformati in strade o muri cambiando il tipo.  Quando programmi un percorso da seguire per un robot, puoi anche specificare il colore del percorso da seguire.  Il colore del percorso può essere scelto nello stesso modo nel quale si sceglie per un oggetto.  Nelle opzioni del mondo puoi selezionare Debug Sequenza Percorso per visualizzare i percorsi che risultano normalmente invisibili durante l'esecuzione del gioco.
+            I percorsi sono molto versatili.  Puoi usarli per tracciare la strada che un robot deve seguire.  Di solito i percorsi sono invisibili, ma cambiando il tipo possono diventare strade o muri.  Quando programmi un robot per seguire un percorso, puoi anche dirgli di quale colore.  Il colore di un percorso si cambia come quello dei robot.  Nelle impostazioni del mondo puoi selezionare Debug Sequenza Percorso per vedere durante il gioco i percorsi normalmente invisibili.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2861,7 +2861,7 @@
       <value>
         <ActorHelp>
           <description>
-            I percorsi sono molto versatili.  Puoi usarli per definire una traccia da seguire per un robot.  Normalmente i percorsi sono invisibili, ma possono essere trasformati in strade o muri cambiando il tipo.  Quando programmi un percorso da seguire per un robot, puoi anche specificare il colore del percorso da seguire.  Il colore del percorso può essere scelto nello stesso modo nel quale si sceglie per un oggetto.  Nelle opzioni del mondo puoi selezionare Debug Sequenza Percorso per visualizzare i percorsi che risultano normalmente invisibili durante l'esecuzione del gioco.
+            I percorsi sono molto versatili.  Puoi usarli per tracciare la strada che un robot deve seguire.  Di solito i percorsi sono invisibili durante il gioco.  Quando programmi un robot per seguire un percorso, puoi anche dirgli di quale colore.  Il colore di un percorso si cambia come quello dei robot.  Nelle impostazioni del mondo puoi selezionare Debug Sequenza Percorso per vedere durante il gioco i percorsi normalmente invisibili.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2929,14 +2929,14 @@
       <value>
         <ActorHelp>
           <description>
-            Una rover di Marte che può compiere diverse azioni speciali (raggio, scansione, ispezione, foto) sulle rocce di Marte.
+            Un Rover marziano che può compiere azioni speciali (raggio, scansione, ispezione, foto) sulle rocce di Marte.
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Controllo dei movimenti di base e mappatura dei pulsanti per una rover completamente funzionante.
+                Comandi di movimento di base e pulsanti per un Rover completamente funzionante.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
@@ -2987,7 +2987,7 @@
 			
 			<ExampleProgram>
               <description>
-                Crea una rover che trova e scandisce rocce sconosciute.
+                Crea un Rover che trova e scansiona rocce sconosciute.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>

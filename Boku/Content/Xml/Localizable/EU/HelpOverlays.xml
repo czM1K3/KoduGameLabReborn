@@ -1,0 +1,2389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <overlay>
+    <id>MiniHub</id>
+    <a>Aukeratu</a>
+    <back>Jarraitu</back>
+    <bottom>Sakatu &lt;start&gt; edonoiz hona itzultzeko.</bottom>
+
+    <keyMouse>[Enter] Aukeratu</keyMouse>
+    <keyMouseBottom>Sakatu [home] edonoiz hona itzultzeko.</keyMouseBottom>
+    <touch></touch>
+    <touchBottom>Ukitu [home] edonoiz hona itzultzeko.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>ModularMessageDialog</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>LoadLevelMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Sakatu &lt;back&gt; aurreko menura itzultzeko.</bottom>
+
+    <keyMouseBottom>Sakatu [Esc] aurreko menura itzultzeko.</keyMouseBottom>
+    <touchBottom>Ukitu hemen aurreko menura itzultzeko.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>LoadLevelPopup</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>SelectNextLevel</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Sakatu &lt;back&gt; aurreko menura itzultzeko.</bottom>
+
+    <keyMouseBottom>Sakatu [Esc] aurreko menura itzultzeko.</keyMouseBottom>
+    <touchBottom>Ukitu hemen aurreko menura itzultzeko.</touchBottom>
+  </overlay>  
+
+  <overlay>
+    <id>MouseEditBase</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Saguaren edizio-oinarria</keyMouseBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditHome</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Hasiera-menua</keyMouseBottom>
+    <touch></touch>
+    <touchBottom>Hasiera-menua</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPlay</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Jolastu</keyMouseBottom>
+
+    <touch></touch>
+    <touchBottom>Jolastu</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditCameraMove</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu lurra
+      &lt;rightmouse&gt; Biratu kamera
+      &lt;middlemouse&gt; Gurpila: zooma
+      [Tab] Hurrengo pertsonaia
+      [F4] Zentratu kamera</keyMouse>
+    <keyMouseBottom>Mugitu kamera</keyMouseBottom>
+
+    <touch>&lt;doubleDrag&gt; Arrastatu lurra
+      &lt;drag&gt; Okertu kamera
+      &lt;rotate&gt; Biratu kamera
+      &lt;pinch&gt; Zooma</touch>
+    <touchBottom>Mugitu kamera</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditAddItemPieMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>  
+
+  <overlay>
+    <id>MouseEditEditObject</id>
+
+    <keyMouse>&lt;leftmouse&gt; Gehitu/Aukeratu objektua
+      &lt;rightmouse&gt; Aukerak
+
+      HelpLevelMid
+      [Tab] Hurrengo pertsonaia
+      [F3] Saretara doitu
+      [F4] Zentratu kamera
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Gehitu objektua      
+      &lt;tap&gt; Aukeratu objektua
+      &lt;drag&gt; Arrastatu objektua
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditEditObjectFocus</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu objektua
+      &lt;rightmouse&gt; Aukerak
+      [leftarrow][rightarrow] Aldatu kolorea
+      [uparrow][downarrow] Lerrokatu IHEM
+
+      HelpLevelMid
+      [Tab] Hurrengo pertsonaia
+      [F3] Saretara doitu
+      [F4] Zentratu kamera
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Gehitu objektua
+      &lt;tap&gt; Aukeratu objektua
+      &lt;drag&gt; Arrastatu objektua
+      &lt;touchHold&gt; Aukerak
+      &lt;rotate&gt; Biratu objektua
+      &lt;pinch&gt; Eskalatu objektua</touch>
+    <touchBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</touchBottom>    
+  </overlay>
+  <overlay>
+    <id>MouseEditEditObjectFocusTree</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu objektua
+      &lt;rightmouse&gt; Aukerak
+      [leftarrow][rightarrow] Aldatu kolorea
+      [uparrow][downarrow] Aldatu zuhaitz mota
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Gehitu objektua
+      &lt;tap&gt; Aukeratu objektua
+      &lt;drag&gt; Arrastatu objektua
+      &lt;touchHold&gt; Aukerak
+      &lt;rotate&gt; Biratu objektua
+      &lt;pinch&gt; Eskalatu objektua</touch>
+    <touchBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPaths</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu nodoa edo ertza
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Aukeratu nodoa edo ertza
+      &lt;drag&gt; Arrastatu nodoa edo ertza
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu edo editatu bideak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsAllPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu nodoa edo ertza
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Aukeratu bidea
+      &lt;drag&gt; Arrastatu bidea
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu edo editatu bideak (bide osoa)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsAddPath</id>
+    <keyMouse>&lt;leftmouse&gt; Arrastatu nodoa edo ertza
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Gehitu nodoa edo lotu nodora
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu bideak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsDeletePath</id>
+    <touch>&lt;tap&gt; Ezabatu bide osoa
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Ezabatu bideak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsDeleteNode</id>
+    <touch>&lt;tap&gt; Ezabatu nodoa
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Ezabatu nodoak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsFocusNode</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu nodoa
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+      [leftarrow][rightarrow] Aldatu kolorea
+      [uparrow][downarrow] Aldatu bide-estiloa
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Aukeratu nodoa
+      &lt;drag&gt; Arrastatu nodoa
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu edo editatu bideak</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsFocusEdge</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu ertza
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+      [leftarrow][rightarrow] Aldatu kolorea
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Aukeratu ertza
+      &lt;drag&gt; Arrastatu ertza
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu edo editatu bideak</touchBottom>    
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsFocusPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Arrastatu bidea
+      &lt;rightmouse&gt; Aukerak
+      [Shift] Bide osoan eragin
+      [leftarrow][rightarrow] Aldatu kolorea
+
+      HelpLevelMid
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Bide-tresna: Gehitu edo editatu bideak</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Aukeratu bidea
+      &lt;drag&gt; Arrastatu bidea
+      &lt;touchHold&gt; Aukerak</touch>
+    <touchBottom>Bide-tresna: Gehitu edo editatu bideak</touchBottom>    
+  </overlay>
+
+
+  <overlay>
+    <id>MouseEditTerrainPaint</id>
+
+    <keyMouse>&lt;leftmouse&gt; Margotu eta gehitu materiala
+      [Shift] +&lt;leftmouse&gt; Margotu materiala
+      [Ctrl] +&lt;leftmouse&gt; Gehitu materiala
+      &lt;rightmouse&gt; Ezabatu
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+
+      HelpLevelMid
+      [Alt] Hartu materiala lurretik
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Mugitu brotxa</touch>
+    <touchBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Gehitu eta margotu materiala (leuna)</touch>
+    <touchBottom>Lur-brotxa: Gehitu eta margotu lurra (leuna)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintCubic</id>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Gehitu eta margotu materiala (kubikoa)</touch>
+    <touchBottom>Lur-brotxa: Gehitu eta margotu lurra (kubikoa)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainDelete</id>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Kendu lurra</touch>
+    <touchBottom>Lur-brotxa: Kendu lurra</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintMagicBrush</id>
+
+    <keyMouse>&lt;leftmouse&gt; Margotu eta gehitu materiala
+      [Shift] +&lt;leftmouse&gt; Margotu materiala
+      [Ctrl] +&lt;leftmouse&gt; Gehitu materiala
+      &lt;rightmouse&gt; Ezabatu
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+      [uparrow] Estiloa: Kubikoa
+      [downarrow] Estiloa: Leuna
+
+      HelpLevelMid
+      [Alt] Hartu materiala lurretik
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa
+      &lt;drag&gt; Margotu eta gehitu materiala</touch>
+    <touchBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</touchBottom>    
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditTerrainRaiseLower</id>
+
+    <keyMouse>&lt;leftmouse&gt; Igo lurra
+      &lt;middlemouse&gt; Leundu lurra
+      &lt;rightmouse&gt; Jaitsi lurra
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Gora/Behera: Sortu muinoak edo haranak</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa</touch>
+    <touchBottom>Gora/Behera: Sortu muinoak edo haranak</touchBottom>    
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainRaising</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Igo lurra</touch>
+    <touchBottom>Gora/Behera: Sortu muinoak edo haranak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainLowering</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Jaitsi lurra</touch>
+    <touchBottom>Gora/Behera: Sortu muinoak edo haranak</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel</id>
+
+    <keyMouse>&lt;leftmouse&gt; Leundu
+      &lt;middlemouse&gt; Leundu lurra
+      &lt;rightmouse&gt; Berdindu
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Berdindu: Utzi lurra leun edo lau</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa</touch>
+    <touchBottom>Berdindu: Utzi lurra leun edo lau</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
+    
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Berdindu lurra</touch>
+    <touchBottom>Berdindu: Utzi lurra leun edo lau</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;drag&gt; Leundu lurra</touch>
+    <touchBottom>Berdindu: Utzi lurra leun edo lau</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly</id>
+
+    <keyMouse>&lt;leftmouse&gt; Egin zorrotz
+      &lt;middlemouse&gt; Leundu lurra
+      &lt;rightmouse&gt; Egin muinotsu
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa</touch>
+    <touchBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</touchBottom>
+  </overlay>
+
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Leundu lurra</touch>
+    <touchBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Egin muinotsu</touch>
+    <touchBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Egin zorrotz</touch>
+    <touchBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</touchBottom>
+  </overlay>
+  
+
+  <overlay>
+    <id>MouseEditWaterRaiseLower</id>
+
+    <keyMouse>&lt;leftmouse&gt; Igo ura
+      &lt;middlemouse&gt; Aldatu uraren kolorea
+      &lt;rightmouse&gt; Jaitsi ura
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa</touch>
+    <touchBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleRaise</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Igo ura</touch>
+    <touchBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleLower</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Jaitsi ura</touch>
+    <touchBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditDeleteObjects</id>
+
+    <keyMouse>&lt;leftmouse&gt; Ezabatu
+      &lt;rightmouse&gt; Hemen ez dago ezer, jarraitu aurrera.
+
+      [leftarrow][rightarrow] Aldatu brotxa-tamaina
+
+      HelpLevelMid
+      [F3] Saretara doitu
+      [Space] Mugitu kamera
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Ezabatze-tresna: Garbitu objektuak brotxaz</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Mugitu brotxa</touch>
+    <touchBottom>Ezabatze-tresna: Garbitu objektuak brotxaz</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditDeleteObjects_Deleting</id>
+    <touch>&lt;brushBigger&gt; Handitu brotxa
+      &lt;brushSmaller&gt; Txikitu brotxa
+      &lt;tap&gt; Ezabatu objektuak</touch>
+    <touchBottom>Ezabatze-tresna: Garbitu objektuak brotxaz</touchBottom>
+  </overlay>
+  
+
+  <overlay>
+    <id>MouseEditWorldTweak</id>
+
+    <keyMouse>Aldatu munduaren ezarpenak
+
+      HelpLevelMid
+      [Home] Hasiera-menua
+      [Esc] Abiatu</keyMouse>
+    <keyMouseBottom>Aldatu munduaren ezarpenak</keyMouseBottom>
+    <touchBottom>Aldatu munduaren ezarpenak</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditSlider</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu balioa
+      [Esc] Onartu</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>ToolMenu</id>
+    <!-- Placeholder, should not be seen. -->
+    <back>Abiatu jokoa</back>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>ToolMenuRunSim</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Jolastu</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Jolastu</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      HelpLevelMid
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Jolastu</keyMouseBottom>
+    <touchBottom>Jolastu</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuHomeMenu</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Hasiera-menua</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Hasiera-menua</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      HelpLevelMid
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Jolastu</keyMouseBottom>
+    <touchBottom>Jolastu</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuObjectEdit</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</keyMouseBottom>
+
+    <touchBottom>Objektu-tresna: Gehitu edo editatu pertsonaiak eta objektuak</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuDeleteObjects</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Ezabatze-tresna: Garbitu objektuak brotxaz</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Ezabatze-tresna: Garbitu objektuak brotxaz</keyMouseBottom>
+
+    <touchBottom>Ezabatze-tresna: Garbitu objektuak brotxaz</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>ToolMenuTerrainSmoothLevel</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Berdindu: Utzi lurra leun edo lau</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Berdindu: Utzi lurra leun edo lau</keyMouseBottom>
+
+    <touchBottom>Berdindu: Utzi lurra leun edo lau</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainMaterial</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Lur-brotxa: gehitu eta kendu lurra</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</keyMouseBottom>
+
+    <touchBottom>Lur-brotxa: Margotu, gehitu edo ezabatu lurra</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainSpikeyHilly</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Zimurtu: Sortu lur zorrotza edo muinotsua</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</keyMouseBottom>
+
+    <touchBottom>Zimurtu: Sortu lur zorrotza edo muinotsua</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainUpDown</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Gora/Behera: Sortu muinoak edo haranak</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Gora/Behera: Sortu muinoak edo haranak</keyMouseBottom>
+
+    <touchBottom>Gora/Behera: Sortu muinoak edo haranak</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainWater</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Ur-tresna: Gehitu, kendu edo tindatu ura</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</keyMouseBottom>
+
+    <touchBottom>Ur-tresna: Gehitu, kendu edo tindatu ura</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuWorldSettings</id>
+    <back>Abiatu jokoa</back>
+    <start>Hasiera-menua</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu tresna</a>
+    <leftStick mid="false">Mugitu kurtsorea</leftStick>
+    <rightStick mid="false">Biratu kamera</rightStick>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+    <leftShoulder mid="false">Urrundu</leftShoulder>
+    <rightShoulder mid="false">Hurbildu</rightShoulder>
+    <bottom>Aldatu munduaren ezarpenak</bottom>
+
+    <keyMouse>[Esc] Abiatu
+      [Home] Hasiera-menua
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera</keyMouse>
+    <keyMouseBottom>Aldatu munduaren ezarpenak</keyMouseBottom>
+
+    <touchBottom>Aldatu munduaren ezarpenak</touchBottom>
+
+  </overlay>
+
+  <overlay>
+    <id>BrushPickerSquare</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa karratua</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa karratua</keyMouseBottom>
+
+    <touchBottom>Brotxa karratua</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSquareLinear</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa karratu lineala</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa karratu lineala</keyMouseBottom>
+
+    <touchBottom>Brotxa karratu lineala</touchBottom>
+  </overlay>
+  <overlay>
+    <id>BrushPickerHardRound</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil gogorra</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil gogorra</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil gogorra</touchBottom>
+  </overlay>
+  <overlay>
+    <id>BrushPickerMediumRound</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil ertaina</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil ertaina</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil ertaina</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRound</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil leuna</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil leuna</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil leuna</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerHardRoundLinear</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil gogor lineala</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil gogor lineala</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil gogor lineala</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMediumRoundLinear</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil ertain lineala</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil ertain lineala</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil ertain lineala</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRoundLinear</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa biribil leun lineala</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa biribil leun lineala</keyMouseBottom>
+
+    <touchBottom>Brotxa biribil leun lineala</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMottled</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa pikarta</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa pikarta</keyMouseBottom>
+
+    <touchBottom>Brotxa pikarta</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMottledLinear</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa pikart lineala</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa pikart lineala</keyMouseBottom>
+
+    <touchBottom>Brotxa pikart lineala</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMagic</id>
+    <y>Onartu eta joan material-hautatzailera</y>
+    <b>Utzi</b>
+    <a>Aukeratu brotxa</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Brotxa magikoa</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+    <keyMouseBottom>Brotxa magikoa</keyMouseBottom>
+
+    <touchBottom>Brotxa magikoa</touchBottom>
+
+  </overlay>
+
+  <overlay>
+    <id>CameraSetMode</id>
+    <a>Onartu</a>
+    <bottom>Mugitu kamera nahi duzun lekura, eta sakatu &lt;A&gt;</bottom>
+
+    <keyMouse>[Enter] Onartu
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma</keyMouse>
+    <keyMouseBottom>Mugitu kamera nahi duzun lekura, eta sakatu [Enter]</keyMouseBottom>
+
+    <touch>&lt;doubleDrag&gt; Arrastatu lurra
+      &lt;drag&gt; Okertu kamera
+      &lt;rotate&gt; Biratu kamera
+      &lt;pinch&gt; Zooma</touch>
+
+    <touchBottom>Mugitu kamera nahi duzun lekura, eta ukitu hemen.</touchBottom>
+
+  </overlay>
+
+  <!--Object edit permutations-->
+  <overlay>
+    <!-- Nothing selected, nothing moused, something in the clipboard-->
+    <id>ObjectEdit</id>
+    <y></y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a>Gehitu</a>
+
+    <leftTrigger ghosted="true">Ebaki</leftTrigger>
+    <rightTrigger ghosted="false">Itsatsi</rightTrigger>
+
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Alt]+&lt;leftmouse&gt; Itsatsi
+      [Space]+&lt;leftmouse&gt; Gehitu
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <!-- Nothing selected, nothing moused, nothing in the clipboard-->
+    <id>ObjectEditEmptyClipboard</id>
+    <y></y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a>Gehitu</a>
+
+    <leftTrigger ghosted="true">Ebaki</leftTrigger>
+    <rightTrigger ghosted="true">Itsatsi</rightTrigger>
+
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Space]+&lt;leftmouse&gt; Gehitu
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
+    <id>ObjectEditSelectedProgrammable</id>
+    <y>Programatu</y>
+    <x>Ezarpenak</x>
+    <a>Jarri hemen</a>
+    <leftTrigger>Ebaki</leftTrigger>
+    <rightTrigger>Klonatu</rightTrigger>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <dpadVertical>Igo/Jaitsi</dpadVertical>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <!-- GameActor cursored (not picked up, blue), nothing moused.-->
+    <id>ObjectEditFocusProgrammable</id>
+    <y>Programatu</y>
+    <x>Ezarpenak</x>
+    <b>Tresnen menua</b>
+    <a>Hartu</a>
+    <leftTrigger>Ebaki</leftTrigger>
+    <rightTrigger>Klonatu</rightTrigger>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <dpadVertical>Aldatu tamaina</dpadVertical>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <!--And one for the trees-->
+  <overlay>
+    <!--A Tree is cursored (not picked up), nothing highlighted.-->
+    <id>TreeEditFocusProgrammable</id>
+    <y>Programatu</y>
+    <x>Ezarpenak</x>
+    <b>Tresnen menua</b>
+    <a>Hartu</a>
+    <leftTrigger>Ebaki</leftTrigger>
+    <rightTrigger>Klonatu</rightTrigger>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectEditMouseOver</id>
+
+    <keyMouse>[Y] Programatu
+      [X] Ezarpenak
+      [leftarrow][rightarrow] Aldatu kolorea
+      [uparrow][downarrow] Aldatu tamaina
+
+      &lt;leftmouse&gt; Arrastatu
+      [Shift]+&lt;leftmouse&gt; Igo/Jaitsi
+      [Shift]+&lt;rightmouse&gt; Biratu
+
+      [Space]+&lt;leftmouse&gt; Gehitu
+      [Alt]+&lt;leftmouse&gt; Klonatu
+      [Ctrl]+&lt;leftmouse&gt; Ebaki
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>TreeEditMouseOver</id>
+
+    <keyMouse>[Y] Programatu
+      [X] Ezarpenak
+      [leftarrow][rightarrow] Aldatu kolorea
+      [uparrow][downarrow] Aldatu tamaina
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Arrastatu
+      [Shift]+&lt;leftmouse&gt; Igo/Jaitsi
+      [Shift]+&lt;rightmouse&gt; Biratu
+
+      [Space]+&lt;leftmouse&gt; Gehitu
+      [Alt]+&lt;leftmouse&gt; Klonatu
+      [Ctrl]+&lt;leftmouse&gt; Ebaki
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <!--End of the object edit permutations-->
+
+  <overlay>
+    <id>ObjectTweak</id>
+    <y></y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a></a>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectTweakFocus</id>
+    <y></y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a>Doitu ezarpenak</a>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectTweakFocusProgrammable</id>
+    <y>Programatu</y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a>Doitu ezarpenak</a>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>TextDisplay</id>
+    <a>Jarraitu</a>
+  </overlay>
+
+  <overlay>
+    <id>ScrollableTextDisplay</id>
+    <a>Jarraitu</a>
+    <leftStick>Korritu testua</leftStick>
+  </overlay>
+
+  <overlay>
+    <id>PieSelectorProgrammingNoSelection</id>
+    <b>Utzi</b>
+    <leftStick>Aukeratu fitxa</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorProgramming</id>
+    <a>Gehitu fitxa</a>
+    <b>Utzi</b>
+    <y>Laguntza</y>
+    <leftStick>Aukeratu elementua</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorAddItemNoSelection</id>
+    <b>Utzi</b>
+    <leftStick>Aukeratu elementua</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorAddItem</id>
+    <a>Gehitu hautapena</a>
+    <b>Utzi</b>
+    <y>Laguntza</y>
+    <leftStick>Aukeratu elementua</leftStick>
+  </overlay>
+  <overlay>
+    <id>HelpCardProgramming</id>
+  </overlay>
+  <overlay>
+    <id>HelpCardAddItem</id>
+  </overlay>
+
+  <overlay>
+    <id>ToolBox</id>
+    <!-- Placeholder, should not be seen. -->
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>BasePicker</id>
+    <!-- Placeholder, should not be seen. -->
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>BrushPicker</id>
+    <y></y>
+    <x></x>
+
+    <b>Utzi</b>
+    <a>Onartu</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Aukeratu brotxa bat</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+  </overlay>
+  <overlay>
+    <id>BrushPickerMaterial</id>
+    <!-- Placeholder, should not be seen. -->
+    <y>Onartu eta joan material-hautatzailera</y>
+    <x></x>
+
+    <b>Utzi</b>
+    <a>Onartu</a>
+    <leftTrigger>Aurreko brotxa</leftTrigger>
+    <rightTrigger>Hurrengo brotxa</rightTrigger>
+    <bottom>Aukeratu brotxa bat</bottom>
+
+    <keyMouse>[Y] Onartu eta joan material-hautatzailera
+      [leftarrow][rightarrow] Aldatu brotxa
+      [Enter] Aukeratu brotxa</keyMouse>
+  </overlay>
+  <overlay>
+    <id>MaterialPicker</id>
+    <y>Hartu kurtsorepeko materiala</y>
+    <x>Onartu eta joan brotxa-hautatzailera</x>
+    <b>Utzi</b>
+    <a>Onartu</a>
+    <dpadUp>Estiloa: Kubikoa</dpadUp>
+    <dpadDown>Estiloa: Leuna</dpadDown>
+    <leftTrigger>Aurreko materiala</leftTrigger>
+    <rightTrigger>Hurrengo materiala</rightTrigger>
+    <bottom>Aukeratu material bat</bottom>
+
+    <keyMouse>[X] Onartu eta joan brotxa-hautatzailera
+      [leftarrow][rightarrow] Aldatu materiala
+      [uparrow] Estiloa: Kubikoa
+      [downarrow] Estiloa: Leuna
+      [Enter] Aukeratu materiala
+      &lt;leftmouse&gt; Hartu kurtsorepeko materiala
+      [Alt] + &lt;leftmouse&gt;  Hartu materiala mundutik</keyMouse>
+  </overlay>
+  <overlay>
+    <id>MaterialFilterPicker</id>
+    <y>Hartu robotaren azpiko materiala</y>
+    <x></x>
+    <b>Utzi</b>
+    <a>Onartu</a>
+    <leftTrigger>Aurreko materiala</leftTrigger>
+    <rightTrigger>Hurrengo materiala</rightTrigger>
+    <bottom>Aukeratu material bat</bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu materiala
+      [Enter] Aukeratu materiala</keyMouse>
+  </overlay>
+  <overlay>
+    <id>WaterPicker</id>
+    <y>Hartu kurtsorepeko ura</y>
+    <x></x>
+    <leftTrigger>Aurreko ura</leftTrigger>
+    <rightTrigger>Hurrengo ura</rightTrigger>
+
+    <b>Utzi</b>
+    <a>Onartu</a>
+    <bottom>Aukeratu ur mota bat</bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu ur mota
+      [Enter] Aukeratu ur mota</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>HeightMapTool</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Leundu</a>
+    <leftTrigger>Jaitsi</leftTrigger>
+    <rightTrigger>Igo</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Jaitsi
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Igo
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>HeightMapToolStart</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Saltatu</b>
+    <a>Leundu</a>
+    <leftTrigger>Jaitsi lurra</leftTrigger>
+    <rightTrigger>Igo lurra</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Jaitsi
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Igo
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Saltatu</keyMouse>
+  </overlay>
+  <overlay>
+    <id>HeightMapToolGoing</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Leundu</a>
+    <leftTrigger>Jaitsi lurra</leftTrigger>
+    <rightTrigger>Igo lurra</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Jaitsi
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Igo
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>AddTool</id>
+    <y>Material-hautatzailea</y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Aldatu lurraren kolorea</a>
+    <leftTrigger>Ezabatu lurra</leftTrigger>
+    <rightTrigger>Gehitu lurra</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Material-hautatzailea
+      [X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu lurra
+      [Alt]+&lt;leftmouse&gt; Aldatu lurraren kolorea
+      [Space]+&lt;leftmouse&gt; Gehitu lurra
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>AddToolMagicBrush</id>
+    <y>Material-hautatzailea</y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Aldatu lurraren kolorea</a>
+    <leftTrigger>Ezabatu lurra</leftTrigger>
+    <rightTrigger ghosted="true">Gehitu lurra</rightTrigger>
+
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <dpadUp>Estiloa: Kubikoa</dpadUp>
+    <dpadDown>Estiloa: Leuna</dpadDown>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Material-hautatzailea
+      [X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+      [uparrow] Estiloa: Kubikoa
+      [downarrow] Estiloa: Leuna
+
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu lurra
+      [Alt]+&lt;leftmouse&gt; Aldatu lurraren kolorea
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+
+  </overlay>
+  <overlay>
+    <id>AddToolStart</id>
+    <y>Material-hautatzailea</y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Saltatu</b>
+    <a>Aldatu materiala</a>
+    <leftTrigger>Ezabatu</leftTrigger>
+    <rightTrigger>Gehitu</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Material-hautatzailea
+      [X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu lurra
+      [Alt]+&lt;leftmouse&gt; Aldatu lurraren kolorea
+      [Space]+&lt;leftmouse&gt; Gehitu lurra
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Saltatu</keyMouse>
+  </overlay>
+  <overlay>
+    <id>AddToolGoing</id>
+    <y>Material-hautatzailea</y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Aldatu materiala</a>
+    <leftTrigger>Ezabatu</leftTrigger>
+    <rightTrigger>Gehitu</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Material-hautatzailea
+      [X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu lurra
+      [Alt]+&lt;leftmouse&gt; Aldatu lurraren kolorea
+      [Space]+&lt;leftmouse&gt; Gehitu lurra
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>NoiseTool</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Leundu</a>
+    <leftTrigger>Zorrotza</leftTrigger>
+    <rightTrigger>Muinotsua</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Zorrotza
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Muinotsua
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>NoiseToolStart</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Saltatu</b>
+    <a>Leundu</a>
+    <leftTrigger>Zorrotza</leftTrigger>
+    <rightTrigger>Muinotsua</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Zorrotza
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Muinotsua
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Saltatu</keyMouse>
+  </overlay>
+  <overlay>
+    <id>NoiseToolGoing</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Leundu</a>
+    <leftTrigger>Zorrotza</leftTrigger>
+    <rightTrigger>Muinotsua</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Zorrotza
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Muinotsua
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>LevelTool</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a></a>
+    <leftTrigger>Leundu</leftTrigger>
+    <rightTrigger>Berdindu</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Alt]+&lt;leftmouse&gt; Leundu
+      [Space]+&lt;leftmouse&gt; Berdindu
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>LevelToolStart</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <a>Zoladu berehala</a>
+    <leftTrigger>Leundu</leftTrigger>
+    <rightTrigger>Zoladu poliki</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Leundu
+      [Alt]+&lt;leftmouse&gt; Zoladu berehala
+      [Space]+&lt;leftmouse&gt; Zoladu poliki
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Saltatu</keyMouse>
+  </overlay>
+  <overlay>
+    <id>LevelToolGoing</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Eginda</b>
+    <a>Zoladu berehala</a>
+    <leftTrigger>Leundu</leftTrigger>
+    <rightTrigger>Zoladu poliki</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Leundu
+      [Alt]+&lt;leftmouse&gt; Zoladu berehala
+      [Space]+&lt;leftmouse&gt; Zoladu poliki
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>WaterAdd</id>
+    <y>Hartu ur mota</y>
+    <x></x>
+    <b>Tresnen menua</b>
+    <a>Ezarri ur mota</a>
+    <leftTrigger>Jaitsi ura</leftTrigger>
+    <rightTrigger>Igo ura</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal></dpadHorizontal>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Hartu ur mota
+
+      [Ctrl]+&lt;leftmouse&gt; Jaitsi ura
+      [Alt]+&lt;leftmouse&gt; Ezarri ur mota
+      [Space]+&lt;leftmouse&gt; Igo ura
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>DelObjTool</id>
+    <y></y>
+    <x>Brotxa-hautatzailea</x>
+    <b>Tresnen menua</b>
+    <leftTrigger>Ezabatu objektuak</leftTrigger>
+    <rightTrigger>Ezabatu objektuak</rightTrigger>
+    <rightTrigger></rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Brotxa-tamaina</dpadHorizontal>
+    <leftStick>Mugitu brotxa</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Brotxa-hautatzailea
+      [leftarrow][rightarrow] Brotxa-tamaina
+
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu
+      [Space]+&lt;leftmouse&gt; Ezabatu
+
+      &lt;leftmouse&gt; Mugitu kamera
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>EditWayPointNode</id>
+    <y>Gehitu nodo gehiago</y>
+    <x>Aukeratu bide osoa</x>
+    <b>Eginda</b>
+    <a>Hartu</a>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu nodoa</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEdge</id>
+    <y>Aldatu norabidea</y>
+    <x>Aukeratu bide osoa</x>
+    <b>Eginda</b>
+    <a>Hartu</a>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu ertza</leftTrigger>
+    <rightTrigger>Zatitu ertza</rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointPath</id>
+    <y>Aldatu norabidea</y>
+    <x>Aukeratu nodoa/ertza</x>
+    <b>Eginda</b>
+    <a>Hartu</a>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu bidea</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMoveNode</id>
+    <y></y>
+    <x>Hartu bide osoa</x>
+    <b>Eginda</b>
+    <a>Utzi hemen</a>
+    <dpadVertical>Aldatu altuera</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu nodoa</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMoveEdge</id>
+    <y>Aldatu norabidea</y>
+    <x>Hartu bide osoa</x>
+    <b>Eginda</b>
+    <a>Utzi hemen</a>
+    <dpadVertical>Aldatu altuera</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu ertza</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMovePath</id>
+    <y>Aldatu norabidea</y>
+    <x>Aukeratu nodoa/ertza</x>
+    <b>Eginda</b>
+    <a>Utzi hemen</a>
+    <dpadVertical>Aldatu altuera</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger>Ezabatu bidea</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointAddNode</id>
+    <y>Jarri nodoa eta amaitu</y>
+    <x></x>
+    <b>Eginda</b>
+    <a>Jarri nodoa</a>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger></leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Mugitu kurtsorea</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEndAddNode</id>
+    <y></y>
+    <x></x>
+    <b>Eginda</b>
+    <a></a>
+    <dpadVertical>Aldatu mota</dpadVertical>
+    <dpadHorizontal>Aldatu kolorea</dpadHorizontal>
+    <leftTrigger></leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Kokapen berria</leftStick>
+    <rightStick>Biratu kamera</rightStick>
+    <leftShoulder>Urrundu</leftShoulder>
+    <rightShoulder>Hurbildu</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointNodeFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kolorea
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Arrastatu nodoa
+      [Shift]+&lt;leftmouse&gt; Igo/Jaitsi nodoa
+      [X] Bide osoaren modua
+
+      [Space]+&lt;leftmouse&gt; Gehitu nodo gehiago
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu nodoa
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEdgeFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kolorea
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Arrastatu ertza
+      [Shift]+&lt;leftmouse&gt; Igo/Jaitsi ertza
+      [X] Bide osoaren modua
+
+      [Space]+&lt;leftmouse&gt; Zatitu ertza
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu ertza
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointPathFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kolorea
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Arrastatu bidea
+      [Shift]+&lt;leftmouse&gt; Igo/Jaitsi bidea
+      [X] Nodo/Ertz modua
+
+      [Space]+&lt;leftmouse&gt; Gehitu nodo gehiago
+      [Ctrl]+&lt;leftmouse&gt; Ezabatu bidea
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Tresnen menua</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>EditWayPointAddFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kolorea
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Gehitu nodoa eta jarraitu
+      [Alt]+&lt;leftmouse&gt; Gehitu nodoa eta amaitu
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Amaitu gehitzea</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEndFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kolorea
+      [Tab] Aldatu mota
+
+      &lt;leftmouse&gt; Amaitu gehitzea
+
+      &lt;rightmouse&gt; Biratu kamera
+      [PgUp][PgDn] Zooma
+
+      [Esc] Amaitu gehitzea</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>RunSimulation</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Sakatu &lt;back&gt; editatzeko.</bottom>
+
+    <keyMouseBottom>Sakatu [Esc] editatzeko.</keyMouseBottom>
+    <touchBottom>Ukitu hemen editatzeko.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>RunSimulationPreGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Sakatu &lt;a&gt; jarraitzeko.</bottom>
+
+    <keyMouseBottom>Sakatu [Enter] jarraitzeko.</keyMouseBottom>
+    <touchBottom>Ukitu hemen jarraitzeko.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>PauseGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Jarraitu</a>
+    <bottom>Jokoa pausatuta; sakatu &lt;a&gt; jarraitzeko.</bottom>
+
+    <keyMouse>[Pause] Jarraitu</keyMouse>
+
+    <keyMouseBottom>Jokoa pausatuta; sakatu [Pause] jarraitzeko.</keyMouseBottom>
+    <touchBottom>Jokoa pausatuta; ukitu hemen jarraitzeko.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>Programming</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>PageHandleFullPasteBuffer</id>
+    <y>Inprimatu kodea</y>
+    <x>Kopiatu orria</x>
+    <b>Itxi</b>
+    <a></a>
+    <leftTrigger>Ebaki orria</leftTrigger>
+    <rightTrigger>Itsatsi orria</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu orria
+      [Delete] Ebaki orria
+      [Insert] Itsatsi orria
+      [Esc] Atzera
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+    
+    <touch>&lt;tap&gt; Aldatu orria
+      &lt;touchHold&gt; Aukerak</touch>    
+  </overlay>
+  <overlay>
+    <id>PageHandleEmptyPasteBuffer</id>
+    <y>Inprimatu kodea</y>
+    <x>Kopiatu orria</x>
+    <b>Itxi</b>
+    <a></a>
+    <leftTrigger>Ebaki orria</leftTrigger>
+    <rightTrigger ghosted="true">Itsatsi orria</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu orria
+      [Delete] Ebaki orria
+      [Esc] Atzera
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+    
+    <touch>&lt;tap&gt; Aldatu orria
+      &lt;touchHold&gt; Aukerak</touch>
+    
+  </overlay>
+
+  <overlay>
+    <id>RowHandleFullPasteBuffer</id>
+    <y>Inprimatu kodea</y>
+    <x>Kopiatu errenkada</x>
+    <b>Itxi</b>
+    <a>Mugitu errenkada</a>
+    <leftTrigger>Ebaki errenkada</leftTrigger>
+    <rightTrigger>Itsatsi errenkada</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Hartu errenkada
+      &lt;rightmouse&gt; Ebaki errenkada
+      [Enter] Hartu errenkada
+      [Tab] Hurrengo orria
+      [Shift][Tab] Aurreko orria
+      [Delete] Ebaki errenkada
+      [Insert] Itsatsi errenkada
+      [Esc] Atzera
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+
+    <touch>&lt;tap&gt; Aukeratu errenkada
+      &lt;drag&gt; Mugitu errenkada
+      &lt;touchHold&gt; Aukerak</touch>
+
+  </overlay>
+  <overlay>
+    <id>RowHandleEmptyPasteBuffer</id>
+    <y>Inprimatu kodea</y>
+    <x>Kopiatu errenkada</x>
+    <b>Itxi</b>
+    <a>Mugitu errenkada</a>
+    <leftTrigger>Ebaki errenkada</leftTrigger>
+    <rightTrigger ghosted="true">Itsatsi errenkada</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Hartu errenkada
+      &lt;rightmouse&gt; Ebaki errenkada
+      [Enter] Hartu errenkada
+      [Tab] Hurrengo orria
+      [Shift][Tab] Aurreko orria
+      [Delete] Ebaki errenkada
+      [Esc] Atzera
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+
+    <touch>&lt;tap&gt; Aukeratu errenkada
+      &lt;drag&gt; Mugitu errenkada
+      &lt;touchHold&gt; Aukerak</touch>
+    
+  </overlay>
+  <overlay>
+    <id>RowMove</id>
+    <y>Inprimatu kodea</y>
+    <x></x>
+    <b>Itxi</b>
+    <leftStick>Aldatu lehentasuna</leftStick>
+    <a>Jarri errenkada hemen</a>
+    <bottom></bottom>
+
+    <keyMouse>[uparrow] Gora
+      [downarrow] Behera
+      [rightarrow] Koskatu blokea
+      [leftarrow] Kendu koska
+      [Enter] Jarri hemen
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+
+    <touch>&lt;tap&gt; Aukeratu errenkada
+      &lt;drag&gt; Mugitu errenkada
+      &lt;touchHold&gt; Aukerak</touch>
+    
+  </overlay>
+  <overlay>
+    <id>Tile</id>
+    <y>Laguntza</y>
+    <x>Ezabatu fitxa</x>
+    <b>Itxi</b>
+    <a>Aldatu fitxa</a>
+    <leftTrigger>Ezabatu fitxa</leftTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Gehitu/Aldatu fitxa
+      &lt;rightmouse&gt; Ezabatu fitxa
+      [Enter] Gehitu/Aldatu fitxa
+      [Tab] Hurrengo orria
+      [Shift][Tab] Aurreko orria
+      [Delete] Ezabatu fitxa
+      [Esc] Itzuli
+      [Ctrl-P] Inprimatu kodea</keyMouse>
+
+    <touch>&lt;tap&gt; Gehitu/Aldatu fitxa
+      &lt;touchHold&gt; Aukerak</touch>
+  </overlay>
+  <overlay>
+    <id>EditWorldParameters</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Aukeratu</a>
+    <bottom>Munduaren ezarpenak</bottom>
+  </overlay>
+  <overlay>
+    <id>EditObjectParameters</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom>Pertsonaiaren ezarpenak</bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridCheckbox</id>
+    <y></y>
+    <x></x>
+    <b>Irten</b>
+    <a>Aldatu</a>
+    <dpadVertical>Aldatu propietatea</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridPictureList</id>
+    <y></y>
+    <x></x>
+    <b>Irten</b>
+    <a></a>
+    <dpadHorizontal>Ezker/Eskuin aldatzeko</dpadHorizontal>
+    <dpadVertical>Aldatu propietatea</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridTextList</id>
+    <y></y>
+    <x></x>
+    <b>Irten</b>
+    <a>Hurrengo aukera</a>
+    <dpadVertical>Aldatu propietatea</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>PreGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <dpadHorizontal></dpadHorizontal>
+    <dpadVertical></dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>PreGameDescription</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Hasi jokoa</a>
+    <dpadHorizontal></dpadHorizontal>
+    <dpadVertical></dpadVertical>
+    <bottom>Sakatu &lt;a&gt; jokoa hasteko</bottom>
+
+    <keyMouse>[Enter] Hasi jokoa</keyMouse>
+    <keyMouseBottom>Sakatu [Enter] jokoa hasteko</keyMouseBottom>
+    <touchBottom>Ukitu hemen jokoa hasteko</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>ModularMenu</id>
+    <a>Aukeratu</a>
+    <leftStick>Aldatu hautapena</leftStick>
+  </overlay>
+  <overlay>
+    <id>ModularPictureList</id>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu ezarpena
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCameraMode</id>
+    <dpadHorizontal>Aldatu hautapena</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Aldatu kamera
+      [X] Ezarri kamera
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCheckbox</id>
+    <a>Aldatu</a>
+    <keyMouse>[Enter] Aldatu
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularNextLevel</id>
+    <a>Aldatu</a>
+    <keyMouse>[Enter] Aldatu
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularSlider</id>
+    <dpadHorizontal>Aldatu balioa</dpadHorizontal>
+    <keyMouse>[leftarrow][rightarrow] Aldatu balioa
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularRadioBox</id>
+    <a>Aldatu</a>
+    <keyMouse>[Enter] Aldatu hautapena
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCheckboxList</id>
+    <a>Aldatu</a>
+    <b>Eginda</b>
+    <keyMouse>[uparrow][downarrow] Aukeratu etiketa
+      [Enter] Jarri/kendu etiketa
+      [Esc] Atzera</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularButtonElement</id>
+    <a>Ikusi aldaketen historia</a>
+    <x>Ezabatu aldaketen historia</x>
+    <keyMouse>[A] Ikusi aldaketen historia
+      [X] Ezabatu aldaketen historia
+      [Esc] Atzera</keyMouse>
+  </overlay>
+
+</XmlOverlayData>

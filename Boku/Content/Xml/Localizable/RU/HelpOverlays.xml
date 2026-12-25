@@ -1,16 +1,39 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
     <id>MiniHub</id>
     <a>Выбрать</a>
     <back>Возобновить</back>
-    <bottom>Нажмите &lt;start&gt; чтобы вернуться</bottom>
+    <bottom>Нажмите &lt;start&gt;, чтобы вернуться сюда.</bottom>
 
     <keyMouse>
       [Enter] Выбрать
     </keyMouse>
-    <keyMouseBottom>Нажмите [home] чтобы вернуться.</keyMouseBottom>
+    <keyMouseBottom>Нажмите [home], чтобы вернуться сюда.</keyMouseBottom>
+    <touchBottom>Коснитесь [home], чтобы вернуться сюда.</touchBottom>
+  </overlay>
+  <overlay>
+    <id>LoadLevelMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Нажмите &lt;back&gt;, чтобы вернуться в прошлое меню.</bottom>
+
+    <keyMouseBottom>Нажмите [Esc], чтобы вернуться в прошлое меню.</keyMouseBottom>
+    <touchBottom>Коснитесь здесь, чтобы вернуться назад.</touchBottom>
+  </overlay>
+  <overlay>
+    <id>SelectNextLevel</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Нажмите &lt;back&gt;, чтобы вернуться в прошлое меню.</bottom>
+
+    <keyMouseBottom>Нажмите [Esc], чтобы вернуться в прошлое меню.</keyMouseBottom>
+    <touchBottom>Коснитесь здесь, чтобы вернуться назад.</touchBottom>
   </overlay>
 
   <overlay>
@@ -24,24 +47,32 @@
 
     <keyMouse></keyMouse>
     <keyMouseBottom>Главное меню</keyMouseBottom>
+    <touchBottom>Главное меню</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
 
     <keyMouse></keyMouse>
     <keyMouseBottom>Играть</keyMouseBottom>
+    <touchBottom>Играть</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Переместить поверхность
-      &lt;rightmouse&gt; Перемещать камеру
-      &lt;middlemouse&gt; Крутить, чтобы приблизить
-      [Tab] Ищет следующий персонаж
+      &lt;leftmouse&gt; Тащить землю
+      &lt;rightmouse&gt; Вращать камеру
+      &lt;middlemouse&gt; Колесико: масштаб
+      [Tab] Следующий персонаж
+      [F4] Центрировать камеру
 
     </keyMouse>
-    <keyMouseBottom>Перемещает камеру</keyMouseBottom>
+    <keyMouseBottom>Двигать камеру</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Тащить землю
+      &lt;drag&gt; Наклон камеры
+      &lt;rotate&gt; Вращать камеру
+      &lt;pinch&gt; Масштаб</touch>
+    <touchBottom>Двигать камеру</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObject</id>
@@ -51,111 +82,195 @@
       &lt;rightmouse&gt; Параметры
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Tab] Ищет следующий персонаж
-      [Space] Переместить камеру
+      [Tab] Следующий персонаж
+      [F3] Привязка к сетке
+      [F4] Центрировать камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Объект: Добавляет или редактирует персонажи или объекты</keyMouseBottom>
+    <keyMouseBottom>Объекты: добавить или изменить персонажей и предметы</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Добавить объект
+      &lt;tap&gt; Выбрать объект
+      &lt;drag&gt; Тащить объект
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Объекты: добавить или изменить персонажей и предметы</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить объект
+      &lt;leftmouse&gt; Тащить объект
       &lt;rightmouse&gt; Параметры
       [leftarrow][rightarrow] Изменить цвет
+      [uparrow][downarrow] По сторонам света
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Tab] Ищет следующий персонаж
-      [Space] Переместить камеру
+      [Tab] Следующий персонаж
+      [F3] Привязка к сетке
+      [F4] Центрировать камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Объект: Добавляет или редактирует персонажи или объекты</keyMouseBottom>
+    <keyMouseBottom>Объекты: добавить или изменить персонажей и предметы</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Добавить объект
+      &lt;tap&gt; Выбрать объект
+      &lt;drag&gt; Тащить объект
+      &lt;touchHold&gt; Параметры
+      &lt;rotate&gt; Повернуть объект
+      &lt;pinch&gt; Размер объекта</touch>
+    <touchBottom>Объекты: добавить или изменить персонажей и предметы</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить объект
+      &lt;leftmouse&gt; Тащить объект
       &lt;rightmouse&gt; Параметры
       [leftarrow][rightarrow] Изменить цвет
-      [uparrow][downarrow] Изменить тип дерева
+      [uparrow][downarrow] Тип дерева
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Объект: Добавляет или редактирует персонажи или объекты</keyMouseBottom>
+    <keyMouseBottom>Объекты: добавить или изменить персонажей и предметы</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Добавить объект
+      &lt;tap&gt; Выбрать объект
+      &lt;drag&gt; Тащить объект
+      &lt;touchHold&gt; Параметры
+      &lt;rotate&gt; Повернуть объект
+      &lt;pinch&gt; Размер объекта</touch>
+    <touchBottom>Объекты: добавить или изменить персонажей и предметы</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить узел или ребро
+      &lt;leftmouse&gt; Тащить узел или ребро
       &lt;rightmouse&gt; Параметры
-      [Shift] Действие - на весь путь
+      [Shift] Действие на весь путь
 
       HelpLevelMid
-      [Space] Переместить камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Путь: Добавляет или редактирует пути</keyMouseBottom>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+    <touch>&lt;tap&gt; Выбрать узел или ребро
+      &lt;drag&gt; Тащить узел или ребро
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить или изменить пути</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsAllPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тащить узел или ребро
+      &lt;rightmouse&gt; Параметры
+      [Shift] Действие на весь путь
+
+      HelpLevelMid
+      [Space] Двигать камеру
+      [Home] Главное меню
+      [Esc] Запустить</keyMouse>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Выбрать путь
+      &lt;drag&gt; Тащить путь
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить или изменить (весь путь)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsAddPath</id>
+    <keyMouse>&lt;leftmouse&gt; Тащить узел или ребро
+      &lt;rightmouse&gt; Параметры
+      [Shift] Действие на весь путь
+
+      HelpLevelMid
+      [Space] Двигать камеру
+      [Home] Главное меню
+      [Esc] Запустить</keyMouse>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Добавить узел или соединить с узлом
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить пути</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeletePath</id>
+    <touch>&lt;tap&gt; Удалить весь путь
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: удалить пути</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeleteNode</id>
+    <touch>&lt;tap&gt; Удалить узел
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: удалить узлы</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить узел
+      &lt;leftmouse&gt; Тащить узел
       &lt;rightmouse&gt; Параметры
-      [Shift] Действие - на весь путь
+      [Shift] Действие на весь путь
       [leftarrow][rightarrow] Изменить цвет
-      [uparrow][downarrow] Изменить стиль пути
+      [uparrow][downarrow] Стиль пути
 
       HelpLevelMid
-      [Space] Переместить камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Путь: Добавляет или редактирует пути</keyMouseBottom>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+    <touch>&lt;tap&gt; Выбрать узел
+      &lt;drag&gt; Тащить узел
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить или изменить пути</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить ребро
+      &lt;leftmouse&gt; Тащить ребро
       &lt;rightmouse&gt; Параметры
-      [Shift] Действие - на весь путь
+      [Shift] Действие на весь путь
       [leftarrow][rightarrow] Изменить цвет
 
       HelpLevelMid
-      [Space] Переместить камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Путь: Добавляет или редактирует пути</keyMouseBottom>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+    <touch>&lt;tap&gt; Выбрать ребро
+      &lt;drag&gt; Тащить ребро
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить или изменить пути</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Перетащить путь
+      &lt;leftmouse&gt; Тащить путь
       &lt;rightmouse&gt; Параметры
-      [Shift] Действие - на весь путь
+      [Shift] Действие на весь путь
       [leftarrow][rightarrow] Изменить цвет
 
       HelpLevelMid
-      [Space] Переместить камеру
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Путь: Добавляет или редактирует пути</keyMouseBottom>
+    <keyMouseBottom>Пути: добавить или изменить пути</keyMouseBottom>
+    <touch>&lt;tap&gt; Выбрать путь
+      &lt;drag&gt; Тащить путь
+      &lt;touchHold&gt; Параметры</touch>
+    <touchBottom>Пути: добавить или изменить пути</touchBottom>
   </overlay>
 
 
@@ -163,142 +278,268 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Красит и добавляет материал
-      [Shift] +&lt;leftmouse&gt; Красит по земле
-      [Ctrl] +&lt;leftmouse&gt; Добавляет землю
+      &lt;leftmouse&gt; Красить и добавлять землю
+      [Shift] +&lt;leftmouse&gt; Красить землю
+      [Ctrl] +&lt;leftmouse&gt; Добавить землю
       &lt;rightmouse&gt; Удалить
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
 
       HelpLevelMid
-      [Alt] Выбрать материал из территории
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [Alt] Взять материал с земли
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Кисть для земли: Рисует, добавляет или удаляет землю</keyMouseBottom>
+    <keyMouseBottom>Кисть для земли: красить, добавлять, удалять</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Двигать кисть</touch>
+    <touchBottom>Кисть для земли: красить, добавлять, удалять</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Добавить и красить (гладко)</touch>
+    <touchBottom>Кисть для земли: добавить и красить (гладко)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintCubic</id>
+
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Добавить и красить (кубики)</touch>
+    <touchBottom>Кисть для земли: добавить и красить (кубики)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainDelete</id>
+
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Убрать землю</touch>
+    <touchBottom>Кисть для земли: убрать землю</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Рисует или добавляет материал
-      [Shift] +&lt;leftmouse&gt; Рисует поверх
-      [Ctrl] +&lt;leftmouse&gt; Добавляет новое
+      &lt;leftmouse&gt; Красить и добавлять землю
+      [Shift] +&lt;leftmouse&gt; Красить землю
+      [Ctrl] +&lt;leftmouse&gt; Добавить землю
       &lt;rightmouse&gt; Удалить
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
       [uparrow] Стиль: кубический
       [downarrow] Стиль: гладкий
 
       HelpLevelMid
-      [Alt] Выбрать материал этой территории
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [Alt] Взять материал с земли
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Кисть для земли: Рисует, добавляет или удаляет землю</keyMouseBottom>
+    <keyMouseBottom>Кисть для земли: красить, добавлять, удалять</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть
+      &lt;drag&gt; Красить и добавлять землю</touch>
+    <touchBottom>Кисть для земли: красить, добавлять, удалять</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Поднять территорию
-      &lt;middlemouse&gt; Сгладить территорию
-      &lt;rightmouse&gt; Понизить территорию
+      &lt;leftmouse&gt; Поднять землю
+      &lt;middlemouse&gt; Сгладить землю
+      &lt;rightmouse&gt; Опустить землю
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Вверх/Вниз: Создает холмы и долины</keyMouseBottom>
+    <keyMouseBottom>Вверх/Вниз: холмы и долины</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть</touch>
+    <touchBottom>Вверх/Вниз: холмы и долины</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainRaising</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Поднять землю</touch>
+    <touchBottom>Вверх/Вниз: холмы и долины</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainLowering</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Опустить землю</touch>
+    <touchBottom>Вверх/Вниз: холмы и долины</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Сгладить
-      &lt;middlemouse&gt; Сгладить территорию
-      &lt;rightmouse&gt; Сделать ровной
+      &lt;middlemouse&gt; Сгладить землю
+      &lt;rightmouse&gt; Выровнять
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Сглаживание: Делает землю более гладкой или даже ровной </keyMouseBottom>
+    <keyMouseBottom>Сглаживание: гладкая или ровная земля </keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть</touch>
+    <touchBottom>Сглаживание: гладкая или ровная земля</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
+    
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Выровнять землю</touch>
+    <touchBottom>Сглаживание: гладкая или ровная земля</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;drag&gt; Сгладить землю</touch>
+    <touchBottom>Сглаживание: гладкая или ровная земля</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Сделать пики
-      &lt;middlemouse&gt; Сгладить территорию
+      &lt;middlemouse&gt; Сгладить землю
       &lt;rightmouse&gt; Сделать холмы
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Неровности: Создает пики или холмистую местность</keyMouseBottom>
+    <keyMouseBottom>Неровности: пики или холмы</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть</touch>
+    <touchBottom>Неровности: пики или холмы</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Сгладить землю</touch>
+    <touchBottom>Неровности: пики или холмы</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Сделать холмы</touch>
+    <touchBottom>Неровности: пики или холмы</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Сделать пики</touch>
+    <touchBottom>Неровности: пики или холмы</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Поднять уровень воды
+      &lt;leftmouse&gt; Поднять воду
       &lt;middlemouse&gt; Изменить цвет воды
-      &lt;rightmouse&gt; Снизить уровень воды
+      &lt;rightmouse&gt; Опустить воду
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Вода: Создает, удаляет воду, а также волнение на воде</keyMouseBottom>
+    <keyMouseBottom>Вода: добавить, убрать или покрасить</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть</touch>
+    <touchBottom>Вода: добавить, убрать или покрасить</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleRaise</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Поднять воду</touch>
+    <touchBottom>Вода: добавить, убрать или покрасить</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleLower</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Опустить воду</touch>
+    <touchBottom>Вода: добавить, убрать или покрасить</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditDeleteObjects</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Удалить
-      &lt;rightmouse&gt; Ничего, двигаться дальше
+      &lt;rightmouse&gt; Тут ничего нет.
 
-      [leftarrow][rightarrow] Изменить размер кисти
+      [leftarrow][rightarrow] Размер кисти
 
       HelpLevelMid
-      [F3] Показывать сетку
-      [Space] Переместить камеру
+      [F3] Привязка к сетке
+      [Space] Двигать камеру
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Удалить: используйте эту кисть для удаления объектов</keyMouseBottom>
+    <keyMouseBottom>Удаление: стирайте объекты кистью</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Двигать кисть</touch>
+    <touchBottom>Удаление: стирайте объекты кистью</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditDeleteObjects_Deleting</id>
+    <touch>&lt;brushBigger&gt; Увеличить кисть
+      &lt;brushSmaller&gt; Уменьшить кисть
+      &lt;tap&gt; Удалить объекты</touch>
+    <touchBottom>Удаление: стирайте объекты кистью</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      Изменить Параметры мира
+      Изменить параметры мира
 
       HelpLevelMid
       [Home] Главное меню
       [Esc] Запустить
     </keyMouse>
-    <keyMouseBottom>Изменяет параметры мира</keyMouseBottom>
+    <keyMouseBottom>Изменить параметры мира</keyMouseBottom>
+    <touchBottom>Изменить параметры мира</touchBottom>
   </overlay>
 
   <overlay>
@@ -318,10 +559,10 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder>Отодвинуть</leftShoulder>
+    <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
@@ -334,22 +575,23 @@
     <x></x>
     <b></b>
     <a>Играть</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
 
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Играть</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
       HelpLevelMid
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
     <keyMouseBottom>Играть</keyMouseBottom>
+    <touchBottom>Играть</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
@@ -359,22 +601,23 @@
     <x></x>
     <b></b>
     <a>Главное меню</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
 
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Главное меню</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
       HelpLevelMid
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
     <keyMouseBottom>Играть</keyMouseBottom>
+    <touchBottom>Играть</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
@@ -384,20 +627,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Объект: Добавляет или редактирует персонажи или объекты</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Объекты: добавить или изменить персонажей и предметы</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Объект: Добавляет или редактирует персонажи или объекты</keyMouseBottom>
+    <keyMouseBottom>Объекты: добавить или изменить персонажей и предметы</keyMouseBottom>
+    <touchBottom>Объекты: добавить или изменить персонажей и предметы</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
@@ -407,20 +651,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Удалить: используйте эту кисть для удаления объектов</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Удаление: стирайте объекты кистью</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Удалить: используйте эту кисть для удаления объектов</keyMouseBottom>
+    <keyMouseBottom>Удаление: стирайте объекты кистью</keyMouseBottom>
+    <touchBottom>Удаление: стирайте объекты кистью</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
@@ -430,20 +675,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Сглаживание: Делает землю более гладкой или даже ровной</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Сглаживание: гладкая или ровная земля</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Сглаживание: Делает землю более гладкой или даже ровной</keyMouseBottom>
+    <keyMouseBottom>Сглаживание: гладкая или ровная земля</keyMouseBottom>
+    <touchBottom>Сглаживание: гладкая или ровная земля</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
@@ -453,20 +699,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Кисть для земли: Рисует, добавляет или удаляет землю</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Кисть для земли: добавить и убрать</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Кисть для земли: Рисует, добавляет или удаляет землю</keyMouseBottom>
+    <keyMouseBottom>Кисть для земли: красить, добавлять, удалять</keyMouseBottom>
+    <touchBottom>Кисть для земли: красить, добавлять, удалять</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
@@ -476,20 +723,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Неровности: Создает пики или холмистую местность</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Неровности: пики или холмы</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Неровности: Создает пики или холмистую местность</keyMouseBottom>
+    <keyMouseBottom>Неровности: пики или холмы</keyMouseBottom>
+    <touchBottom>Неровности: пики или холмы</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
@@ -499,20 +747,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Вверх/Вниз: Создает холмы и долины</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Вверх/Вниз: холмы и долины</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Вверх/Вниз: Создает холмы и долины</keyMouseBottom>
+    <keyMouseBottom>Вверх/Вниз: холмы и долины</keyMouseBottom>
+    <touchBottom>Вверх/Вниз: холмы и долины</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
@@ -522,20 +771,21 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
-    <bottom>Вода: Создает, удаляет воду, а также волнение на воде</bottom>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
+    <bottom>Вода: добавить, убрать или покрасить</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
-    <keyMouseBottom>Вода: Создает, удаляет воду, а также волнение на воде</keyMouseBottom>
+    <keyMouseBottom>Вода: добавить, убрать или покрасить</keyMouseBottom>
+    <touchBottom>Вода: добавить, убрать или покрасить</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
@@ -545,211 +795,228 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Двигать курсор</leftStick>
+    <rightStick mid="false">Вращать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Изменить параметры мира</bottom>
 
     <keyMouse>
       [Esc] Запустить
       [Home] Главное меню
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
     </keyMouse>
     <keyMouseBottom>Изменить параметры мира</keyMouseBottom>
+    <touchBottom>Изменить параметры мира</touchBottom>
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
     <bottom>Квадратная кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
     <keyMouseBottom>Квадратная кисть</keyMouseBottom>
+    <touchBottom>Квадратная кисть</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Длинная прямая кисть</bottom>
+    <bottom>Квадратная кисть-линия</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Длинная прямая кисть</keyMouseBottom>
+    <keyMouseBottom>Квадратная кисть-линия</keyMouseBottom>
+    <touchBottom>Квадратная кисть-линия</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Кисть с жестким закруглением</bottom>
+    <bottom>Круглая жесткая кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Кисть с жестким закруглением</keyMouseBottom>
+    <keyMouseBottom>Круглая жесткая кисть</keyMouseBottom>
+    <touchBottom>Круглая жесткая кисть</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Кисть с закруглением средней мягкости</bottom>
+    <bottom>Круглая средняя кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Кисть с закруглением средней мягкости</keyMouseBottom>
+    <keyMouseBottom>Круглая средняя кисть</keyMouseBottom>
+    <touchBottom>Круглая средняя кисть</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Мягкая кисть</bottom>
+    <bottom>Круглая мягкая кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Мягкая кисть</keyMouseBottom>
+    <keyMouseBottom>Круглая мягкая кисть</keyMouseBottom>
+    <touchBottom>Круглая мягкая кисть</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Длинная кисть со слабым закруглением</bottom>
+    <bottom>Жесткая кисть-линия</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Длинная кисть со слабым закруглением</keyMouseBottom>
+    <keyMouseBottom>Жесткая кисть-линия</keyMouseBottom>
+    <touchBottom>Жесткая кисть-линия</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Длинная кисть со средним закруглением</bottom>
+    <bottom>Средняя кисть-линия</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Длинная кисть со средним закруглением</keyMouseBottom>
+    <keyMouseBottom>Средняя кисть-линия</keyMouseBottom>
+    <touchBottom>Средняя кисть-линия</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Длинная кисть с сильным закруглением</bottom>
+    <bottom>Мягкая кисть-линия</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Длинная кисть с сильным закруглением</keyMouseBottom>
+    <keyMouseBottom>Мягкая кисть-линия</keyMouseBottom>
+    <touchBottom>Мягкая кисть-линия</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Мраморная кисть</bottom>
+    <bottom>Пятнистая кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Мраморная кисть</keyMouseBottom>
+    <keyMouseBottom>Пятнистая кисть</keyMouseBottom>
+    <touchBottom>Пятнистая кисть</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Длинная мраморная кисть</bottom>
+    <bottom>Пятнистая кисть-линия</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
-    <keyMouseBottom>Linear mottled brush</keyMouseBottom>
+    <keyMouseBottom>Пятнистая кисть-линия</keyMouseBottom>
+    <touchBottom>Пятнистая кисть-линия</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Выбрать и перейти к выбору материалов</y>
+    <y>Принять и выбрать материал</y>
     <b>Отмена</b>
-    <a>Выберите кисть</a>
+    <a>Выбрать кисть</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
     <bottom>Волшебная кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
     <keyMouseBottom>Волшебная кисть</keyMouseBottom>
+    <touchBottom>Волшебная кисть</touchBottom>
   </overlay>
 
   <overlay>
     <id>CameraSetMode</id>
     <a>Принять</a>
-    <bottom>Переместите камеру куда хотите, затем нажмите &lt;Ф&gt;</bottom>
+    <bottom>Поставьте камеру куда нужно и нажмите &lt;A&gt;</bottom>
 
     <keyMouse>
-      [Enter] Выбрать
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      [Enter] Принять
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
     </keyMouse>
-    <keyMouseBottom>Переместите камеру куда хотите, затем нажмите [Enter]</keyMouseBottom>
+    <keyMouseBottom>Поставьте камеру куда нужно и нажмите [Enter]</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Тащить землю
+      &lt;drag&gt; Наклон камеры
+      &lt;rotate&gt; Вращать камеру
+      &lt;pinch&gt; Масштаб</touch>
+    <touchBottom>Поставьте камеру куда нужно и коснитесь здесь.</touchBottom>
   </overlay>
 
   <!--Object edit permutations-->
@@ -758,14 +1025,14 @@
     <id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>Меню Инструменты</b>
+    <b>Инструменты</b>
     <a>Добавить</a>
 
-    <leftTrigger ghosted = "true">Вырезать</leftTrigger>
-    <rightTrigger ghosted = "false">Вставить</rightTrigger>
+    <leftTrigger ghosted="true">Вырезать</leftTrigger>
+    <rightTrigger ghosted="false">Вставить</rightTrigger>
 
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -774,9 +1041,9 @@
       [Alt]+&lt;leftmouse&gt; Вставить
       [Space]+&lt;leftmouse&gt; Добавить
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -787,14 +1054,14 @@
     <id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>Меню Инструменты</b>
+    <b>Инструменты</b>
     <a>Добавить</a>
 
-    <leftTrigger ghosted = "true">Вырезать</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить</rightTrigger>
+    <leftTrigger ghosted="true">Вырезать</leftTrigger>
+    <rightTrigger ghosted="true">Вставить</rightTrigger>
 
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -802,67 +1069,26 @@
     <keyMouse>
       [Space]+&lt;leftmouse&gt; Добавить
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't Программаmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is Программаmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Установки</x>
-    <a>Поставить здесь</a>
-    <leftTrigger>Вырезать</leftTrigger>
-    <rightTrigger>Клонировать</rightTrigger>
-    <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <dpadVertical>Переместить вверх/вниз</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
-    <leftShoulder>Отдалить</leftShoulder>
-    <rightShoulder>Приблизить</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Программа</y>
-    <x>Установки </x>
-    <a>Поставить здесь </a>
+    <x>Настройки </x>
+    <a>Поставить </a>
     <leftTrigger>Вырезать</leftTrigger>
     <rightTrigger>Клонировать</rightTrigger>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <dpadVertical>Переместить вверх/вниз</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
-    <leftShoulder>Отдалить</leftShoulder>
-    <rightShoulder>Приблизить</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is Программаmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Установки</x>
-    <b>Меню Инструменты</b>
-    <a>Выбрать</a>
-    <leftTrigger>Вырезать</leftTrigger>
-    <rightTrigger>Клонировать</rightTrigger>
-    <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <dpadVertical>Изменить размер</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <dpadVertical>Вверх/вниз</dpadVertical>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -871,15 +1097,15 @@
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
     <y>Программа</y>
-    <x>Установки </x>
+    <x>Настройки </x>
     <b>Инструменты</b>
-    <a>Выбрать</a>
+    <a>Взять</a>
     <leftTrigger>Вырезать</leftTrigger>
     <rightTrigger>Клонировать</rightTrigger>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <dpadVertical>Изменить размер</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -890,15 +1116,15 @@
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
     <y>Программа</y>
-    <x>Установки </x>
+    <x>Настройки </x>
     <b>Инструменты</b>
-    <a>Выбрать</a>
+    <a>Взять</a>
     <leftTrigger>Вырезать</leftTrigger>
     <rightTrigger>Клонировать</rightTrigger>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <dpadVertical>Изменить тип</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -908,11 +1134,11 @@
 
     <keyMouse>
       [Y] Программа
-      [X] Установки
+      [X] Настройки
       [leftarrow][rightarrow] Изменить цвет
       [uparrow][downarrow] Изменить размер
 
-      &lt;leftmouse&gt; Перетащить
+      &lt;leftmouse&gt; Тащить
       [Shift]+&lt;leftmouse&gt; Поднять/опустить
       [Shift]+&lt;rightmouse&gt; Повернуть
 
@@ -920,8 +1146,8 @@
       [Alt]+&lt;leftmouse&gt; Клонировать
       [Ctrl]+&lt;leftmouse&gt; Вырезать
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -931,12 +1157,12 @@
 
     <keyMouse>
       [Y] Программа
-      [X] Установки
+      [X] Настройки
       [leftarrow][rightarrow] Изменить цвет
       [uparrow][downarrow] Изменить размер
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Перетащить
+      &lt;leftmouse&gt; Тащить
       [Shift]+&lt;leftmouse&gt; Поднять/опустить
       [Shift]+&lt;rightmouse&gt; Повернуть
 
@@ -944,8 +1170,8 @@
       [Alt]+&lt;leftmouse&gt; Клонировать
       [Ctrl]+&lt;leftmouse&gt; Вырезать
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -958,8 +1184,8 @@
     <x></x>
     <b>Инструменты</b>
     <a></a>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -968,11 +1194,11 @@
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>Инструментыты</b>
-    <a>Установки tweak</a>
+    <b>Инструменты</b>
+    <a>Настроить</a>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -982,10 +1208,10 @@
     <y>Программа</y>
     <x></x>
     <b>Инструменты </b>
-    <a>Установки tweak</a>
+    <a>Настроить</a>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -999,7 +1225,7 @@
   <overlay>
     <id>ScrollableTextDisplay</id>
     <a>Продолжить</a>
-    <leftStick>Прокрутить текст</leftStick>
+    <leftStick>Листать текст</leftStick>
   </overlay>
 
   <overlay>
@@ -1061,82 +1287,82 @@
     <a>Принять</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Выбрать кисть</bottom>
+    <bottom>Выберите кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Выбрать и перейти к выбору материала</y>
+    <y>Принять и выбрать материал</y>
     <x></x>
 
     <b>Отмена</b>
     <a>Принять</a>
     <leftTrigger>Предыдущая кисть</leftTrigger>
     <rightTrigger>Следующая кисть</rightTrigger>
-    <bottom>Выбрать кисть</bottom>
+    <bottom>Выберите кисть</bottom>
 
     <keyMouse>
-      [Y] Выбрать и перейти к выбору материала
-      [leftarrow][rightarrow] Изменить кисть
+      [Y] Принять и выбрать материал
+      [leftarrow][rightarrow] Сменить кисть
       [Enter] Выбрать кисть
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Выбрать материал под кистью</y>
-    <x>Выбрать и перейти к выбору кисти</x>
+    <y>Взять материал под курсором</y>
+    <x>Принять и выбрать кисть</x>
     <b>Отмена</b>
     <a>Принять</a>
     <dpadUp>Стиль: кубический</dpadUp>
-    <dpadDown>Стиль: Гладкий</dpadDown>
+    <dpadDown>Стиль: гладкий</dpadDown>
     <leftTrigger>Предыдущий материал</leftTrigger>
     <rightTrigger>Следующий материал</rightTrigger>
-    <bottom>Выбрать материал</bottom>
+    <bottom>Выберите материал</bottom>
 
     <keyMouse>
-      [X] Выбрать и перейти к выбору кисти
-      [leftarrow][rightarrow] Изменить материал
+      [X] Принять и выбрать кисть
+      [leftarrow][rightarrow] Сменить материал
       [uparrow] Стиль: кубический
       [downarrow] Стиль: гладкий
       [Enter] Выбрать материал
-      &lt;leftmouse&gt; Выбрать материал под курсором
-      [Alt] + &lt;leftmouse&gt;  Выбрать материал из мира
+      &lt;leftmouse&gt; Взять материал под курсором
+      [Alt] + &lt;leftmouse&gt;  Взять материал из мира
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Выбрать материал под ботом</y>
+    <y>Взять материал под ботом</y>
     <x></x>
     <b>Отмена</b>
     <a>Принять</a>
     <leftTrigger>Предыдущий материал</leftTrigger>
     <rightTrigger>Следующий материал</rightTrigger>
-    <bottom>Выбрать материал</bottom>
+    <bottom>Выберите материал</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Изменить материал
+      [leftarrow][rightarrow] Сменить материал
       [Enter] Выбрать материал
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Выбрать воду под курсором</y>
+    <y>Взять воду под курсором</y>
     <x></x>
     <leftTrigger>Предыдущая вода</leftTrigger>
     <rightTrigger>Следующая вода</rightTrigger>
 
     <b>Отмена</b>
     <a>Принять</a>
-    <bottom>Выбрать тип воды</bottom>
+    <bottom>Выберите тип воды</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Изменить тип воды
+      [leftarrow][rightarrow] Сменить тип воды
       [Enter] Выбрать тип воды
     </keyMouse>
   </overlay>
@@ -1151,8 +1377,8 @@
     <rightTrigger>Поднять</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1161,13 +1387,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Ниже
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Выше
+      [Ctrl]+&lt;leftmouse&gt; Опустить
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Поднять
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1183,8 +1409,8 @@
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1193,15 +1419,15 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Ниже
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Выше
+      [Ctrl]+&lt;leftmouse&gt; Опустить
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Поднять
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Пропустить линию
+      [Esc] Пропустить
     </keyMouse>
   </overlay>
   <overlay>
@@ -1215,8 +1441,8 @@
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1225,13 +1451,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Ниже
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Выше
+      [Ctrl]+&lt;leftmouse&gt; Опустить
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Поднять
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1248,8 +1474,8 @@
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1259,13 +1485,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Удалить землю
+      [Ctrl]+&lt;leftmouse&gt; Стереть землю
       [Alt]+&lt;leftmouse&gt; Изменить цвет земли
       [Space]+&lt;leftmouse&gt; Добавить землю
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1277,13 +1503,13 @@
     <b>Инструменты</b>
     <a>Изменить цвет земли</a>
     <leftTrigger>Стереть землю</leftTrigger>
-    <rightTrigger ghosted = "true">Добавить землю</rightTrigger>
+    <rightTrigger ghosted="true">Добавить землю</rightTrigger>
 
     <dpadHorizontal>Размер кисти</dpadHorizontal>
     <dpadUp>Стиль: кубический</dpadUp>
     <dpadDown>Стиль: гладкий</dpadDown>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1295,12 +1521,12 @@
       [uparrow] Стиль: кубический
       [downarrow] Стиль: гладкий
 
-      [Ctrl]+&lt;leftmouse&gt; Удалить землю
+      [Ctrl]+&lt;leftmouse&gt; Стереть землю
       [Alt]+&lt;leftmouse&gt; Изменить цвет земли
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1317,8 +1543,8 @@
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1328,15 +1554,15 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Удалить землю
+      [Ctrl]+&lt;leftmouse&gt; Стереть землю
       [Alt]+&lt;leftmouse&gt; Изменить цвет земли
       [Space]+&lt;leftmouse&gt; Добавить землю
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Пропустить линию
+      [Esc] Пропустить
     </keyMouse>
   </overlay>
   <overlay>
@@ -1349,8 +1575,8 @@
     <rightTrigger>Добавить</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти </dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1360,13 +1586,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Удалить землю
+      [Ctrl]+&lt;leftmouse&gt; Стереть землю
       [Alt]+&lt;leftmouse&gt; Изменить цвет земли
       [Space]+&lt;leftmouse&gt; Добавить землю
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1378,12 +1604,12 @@
     <x>Выбор кисти</x>
     <b>Инструменты</b>
     <a>Сгладить</a>
-    <leftTrigger>Неровности</leftTrigger>
+    <leftTrigger>Пики</leftTrigger>
     <rightTrigger>Холмы</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1392,13 +1618,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Холмисто
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Пики
+      [Ctrl]+&lt;leftmouse&gt; Пики
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Холмы
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1409,12 +1635,12 @@
     <x>Выбор кисти</x>
     <b>Пропустить</b>
     <a>Сгладить</a>
-    <leftTrigger>Неровности</leftTrigger>
+    <leftTrigger>Пики</leftTrigger>
     <rightTrigger>Холмы</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1423,15 +1649,15 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Холмисто
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Пики
+      [Ctrl]+&lt;leftmouse&gt; Пики
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Холмы
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Skip Line
+      [Esc] Пропустить
     </keyMouse>
   </overlay>
   <overlay>
@@ -1440,12 +1666,12 @@
     <x>Выбор кисти</x>
     <b>Инструменты</b>
     <a>Сгладить</a>
-    <leftTrigger>Неровности</leftTrigger>
+    <leftTrigger>Пики</leftTrigger>
     <rightTrigger>Холмы</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1454,13 +1680,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Холмисто
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Пики
+      [Ctrl]+&lt;leftmouse&gt; Пики
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Холмы
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1473,11 +1699,11 @@
     <b>Инструменты</b>
     <a></a>
     <leftTrigger>Сгладить</leftTrigger>
-    <rightTrigger>Ровно</rightTrigger>
+    <rightTrigger>Выровнять</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
 
@@ -1485,12 +1711,12 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Alt]+&lt;leftmouse&gt; Гладко
-      [Space]+&lt;leftmouse&gt; Ровно
+      [Alt]+&lt;leftmouse&gt; Сгладить
+      [Space]+&lt;leftmouse&gt; Выровнять
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1501,13 +1727,13 @@
     <y></y>
     <x>Выбор кисти</x>
     <b>Инструменты</b>
-    <a>Замостить быстро</a>
+    <a>Замостить сразу</a>
     <leftTrigger>Сгладить</leftTrigger>
-    <rightTrigger>Замостить медленно</rightTrigger>
+    <rightTrigger>Мостить медленно</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1516,29 +1742,29 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Гладко
-      [Alt]+&lt;leftmouse&gt; Замостить быстро
+      [Ctrl]+&lt;leftmouse&gt; Сгладить
+      [Alt]+&lt;leftmouse&gt; Замостить сразу
       [Space]+&lt;leftmouse&gt; Мостить медленно
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Пропустить линию
+      [Esc] Пропустить
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
     <x>Выбор кисти</x>
-    <b>Done</b>
-    <a>Замостить быстро</a>
+    <b>Готово</b>
+    <a>Замостить сразу</a>
     <leftTrigger>Сгладить</leftTrigger>
-    <rightTrigger>Замостить медленно</rightTrigger>
+    <rightTrigger>Мостить медленно</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1547,13 +1773,13 @@
       [X] Выбор кисти
       [leftarrow][rightarrow] Размер кисти
 
-      [Ctrl]+&lt;leftmouse&gt; Гладко
-      [Alt]+&lt;leftmouse&gt; Замостить быстро
+      [Ctrl]+&lt;leftmouse&gt; Сгладить
+      [Alt]+&lt;leftmouse&gt; Замостить сразу
       [Space]+&lt;leftmouse&gt; Мостить медленно
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1564,14 +1790,14 @@
     <y>Выбрать тип воды</y>
     <x></x>
     <b>Инструменты</b>
-    <a>Установить тип воды</a>
-    <leftTrigger>Понизить воду</leftTrigger>
+    <a>Задать тип воды</a>
+    <leftTrigger>Опустить воду</leftTrigger>
     <rightTrigger>Поднять воду</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1579,14 +1805,13 @@
     <keyMouse>
       [Y] Выбрать тип воды
 
-      [Ctrl]+&lt;leftmouse&gt; Понизить воду
-      [Alt]+&lt;leftmouse&gt; Установить тип воды
+      [Ctrl]+&lt;leftmouse&gt; Опустить воду
+      [Alt]+&lt;leftmouse&gt; Задать тип воды
       [Space]+&lt;leftmouse&gt; Поднять воду
 
-      &lt;leftmouse&gt; Переместить курсор
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1603,8 +1828,8 @@
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Размер кисти</dpadHorizontal>
-    <leftStick>Переместить кисть</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать кисть</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1616,9 +1841,9 @@
       [Ctrl]+&lt;leftmouse&gt; Удалить
       [Space]+&lt;leftmouse&gt; Удалить
 
-      &lt;leftmouse&gt; Переместить камеру
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;leftmouse&gt; Двигать камеру
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1627,47 +1852,47 @@
   <overlay>
     <id>EditWayPointNode</id>
     <y>Добавить узлы</y>
-    <x>Выделить весь путь</x>
-    <b>Сделано</b>
-    <a>Выбрать</a>
+    <x>Выбрать весь путь</x>
+    <b>Готово</b>
+    <a>Взять</a>
     <dpadVertical>Изменить тип</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить узел</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEdge</id>
-    <y>Изменить направление</y>
-    <x>Выделить весь путь</x>
-    <b>Сделано</b>
-    <a>Выбрать</a>
+    <y>Сменить направление</y>
+    <x>Выбрать весь путь</x>
+    <b>Готово</b>
+    <a>Взять</a>
     <dpadVertical>Изменить тип</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить ребро</leftTrigger>
     <rightTrigger>Разделить ребро</rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointPath</id>
-    <y>Изменить направление</y>
+    <y>Сменить направление</y>
     <x>Выбрать узел/ребро</x>
-    <b>Сделано</b>
-    <a>Выбрать</a>
+    <b>Готово</b>
+    <a>Взять</a>
     <dpadVertical>Изменить тип</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить путь</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1675,63 +1900,63 @@
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Выбрать весь путь</x>
-    <b>Сделано</b>
-    <a>Положить вниз</a>
+    <x>Взять весь путь</x>
+    <b>Готово</b>
+    <a>Положить</a>
     <dpadVertical>Изменить высоту</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить узел</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveEdge</id>
-    <y>Изменить направление</y>
-    <x>Выбрать весь путь</x>
-    <b>Сделано</b>
-    <a>Положить вниз</a>
+    <y>Сменить направление</y>
+    <x>Взять весь путь</x>
+    <b>Готово</b>
+    <a>Положить</a>
     <dpadVertical>Изменить высоту</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить ребро</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMovePath</id>
-    <y>Изменить направление</y>
-    <x></x>
-    <b>Сделано</b>
-    <a>Положить вниз</a>
+    <y>Сменить направление</y>
+    <x>Выбрать узел/ребро</x>
+    <b>Готово</b>
+    <a>Положить</a>
     <dpadVertical>Изменить высоту</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger>Удалить путь</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Добавить узел и зкончить</y>
+    <y>Поставить узел и всё</y>
     <x></x>
-    <b>Сделано</b>
-    <a>Добавить узел</a>
+    <b>Готово</b>
+    <a>Поставить узел</a>
     <dpadVertical>Изменить тип</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Двигать курсор</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1740,14 +1965,14 @@
     <id>EditWayPointEndAddNode</id>
     <y></y>
     <x></x>
-    <b>Сделано</b>
+    <b>Готово</b>
     <a></a>
     <dpadVertical>Изменить тип</dpadVertical>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Новая позиция</leftStick>
-    <rightStick>Двигать камеру</rightStick>
+    <leftStick>Новое место</leftStick>
+    <rightStick>Вращать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
     <rightShoulder>Приблизить</rightShoulder>
     <bottom></bottom>
@@ -1759,15 +1984,15 @@
       [leftarrow][rightarrow] Изменить цвет
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Перетащить узел
+      &lt;leftmouse&gt; Тащить узел
       [Shift]+&lt;leftmouse&gt; Поднять/опустить узел
-      [X] Whole Path Mode
+      [X] Режим «весь путь»
 
       [Space]+&lt;leftmouse&gt; Добавить узлы
       [Ctrl]+&lt;leftmouse&gt; Удалить узел
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1779,15 +2004,15 @@
       [leftarrow][rightarrow] Изменить цвет
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Перетащить ребро
+      &lt;leftmouse&gt; Тащить ребро
       [Shift]+&lt;leftmouse&gt; Поднять/опустить ребро
-      [X] Режим Весь путь
+      [X] Режим «весь путь»
 
-      [Space]+&lt;leftmouse&gt; Разъединить ребро
+      [Space]+&lt;leftmouse&gt; Разделить ребро
       [Ctrl]+&lt;leftmouse&gt; Удалить ребро
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1799,15 +2024,15 @@
       [leftarrow][rightarrow] Изменить цвет
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Перетащить путь
+      &lt;leftmouse&gt; Тащить путь
       [Shift]+&lt;leftmouse&gt; Поднять/опустить путь
-      [X] Режим Узел/ребро
+      [X] Режим «узел/ребро»
 
-      [Space]+&lt;leftmouse&gt; Добавить узел
+      [Space]+&lt;leftmouse&gt; Добавить узлы
       [Ctrl]+&lt;leftmouse&gt; Удалить путь
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
       [Esc] Инструменты
     </keyMouse>
@@ -1820,13 +2045,13 @@
       [leftarrow][rightarrow] Изменить цвет
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Добавить узел и продолжить
-      [Alt]+&lt;leftmouse&gt; Добавить узел и закончить
+      &lt;leftmouse&gt; Добавить узел и дальше
+      [Alt]+&lt;leftmouse&gt; Добавить узел и всё
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Закончить с добавлением
+      [Esc] Закончить
     </keyMouse>
   </overlay>
   <overlay>
@@ -1836,12 +2061,12 @@
       [leftarrow][rightarrow] Изменить цвет
       [Tab] Изменить тип
 
-      &lt;leftmouse&gt; Закончить с добавлением
+      &lt;leftmouse&gt; Закончить
 
-      &lt;rightmouse&gt; Перемещать камеру
-      [PgUp][PgDn] Близко/далеко
+      &lt;rightmouse&gt; Вращать камеру
+      [PgUp][PgDn] Ближе/дальше
 
-      [Esc] Закончить с добавлением
+      [Esc] Закончить
     </keyMouse>
   </overlay>
 
@@ -1851,9 +2076,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Нажать<![CDATA[<back>]]>to edit.</bottom>
+    <bottom mid="false">Нажмите &lt;back&gt; для редактирования.</bottom>
 
-    <keyMouseBottom>Нажать [Esc] для редактирования.</keyMouseBottom>
+    <keyMouseBottom>Нажмите [Esc] для редактирования.</keyMouseBottom>
+    <touchBottom>Коснитесь здесь для редактирования.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1862,9 +2088,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Нажать<![CDATA[<a>]]>to continue.</bottom>
+    <bottom mid="false">Нажмите &lt;a&gt;, чтобы продолжить.</bottom>
 
-    <keyMouseBottom>Нажать [Enter] чтобы продолжить.</keyMouseBottom>
+    <keyMouseBottom>Нажмите [Enter], чтобы продолжить.</keyMouseBottom>
+    <touchBottom>Коснитесь здесь, чтобы продолжить.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1873,13 +2100,14 @@
     <x></x>
     <b></b>
     <a>Возобновить</a>
-    <bottom>Игра приостановлена, нажмите<![CDATA[<a>]]>to resume.</bottom>
+    <bottom>Пауза. Нажмите &lt;a&gt;, чтобы продолжить.</bottom>
 
     <keyMouse>
-      [pause] Возобновить
+      [Pause] Продолжить
     </keyMouse>
 
-    <keyMouseBottom>Игра приостановлена, нажмите [pause] чтобы возобновить.</keyMouseBottom>
+    <keyMouseBottom>Пауза. Нажмите [Pause], чтобы продолжить.</keyMouseBottom>
+    <touchBottom>Пауза. Коснитесь здесь, чтобы продолжить.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1894,7 +2122,7 @@
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
     <y>Печать кода</y>
-    <x></x>
+    <x>Копировать страницу</x>
     <b>Закрыть</b>
     <a></a>
     <leftTrigger>Вырезать страницу</leftTrigger>
@@ -1902,12 +2130,14 @@
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Переключить страницу
-      [Delete]Вырезать страницу
+      [leftarrow][rightarrow] Листать страницы
+      [Delete] Вырезать страницу
       [Insert] Вставить страницу
       [Esc] Назад
       [Ctrl-P] Печать кода
     </keyMouse>
+    <touch>&lt;tap&gt; Сменить страницу
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
@@ -1916,77 +2146,88 @@
     <b>Закрыть</b>
     <a></a>
     <leftTrigger>Вырезать страницу</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить страницу</rightTrigger>
+    <rightTrigger ghosted="true">Вставить страницу</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Переключить страницу
-      [Delete]Вырезать страницу
+      [leftarrow][rightarrow] Листать страницы
+      [Delete] Вырезать страницу
       [Esc] Назад
       [Ctrl-P] Печать кода
     </keyMouse>
+    <touch>&lt;tap&gt; Сменить страницу
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
     <y>Печать кода</y>
-    <x>Копировать строчку</x>
+    <x>Копировать строку</x>
     <b>Закрыть</b>
-    <a>Переместить строчку</a>
-    <leftTrigger>Вырезать строчку</leftTrigger>
-    <rightTrigger>Вставить строчку</rightTrigger>
+    <a>Переместить строку</a>
+    <leftTrigger>Вырезать строку</leftTrigger>
+    <rightTrigger>Вставить строку</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Выбрать строку
+      &lt;leftmouse&gt; Взять строку
       &lt;rightmouse&gt; Вырезать строку
-      [Enter] Выбрать строку
+      [Enter] Взять строку
       [Tab] След. страница
       [Shift][Tab] Пред. страница
-      [Delete]Вырезать строку
+      [Delete] Вырезать строку
       [Insert] Вставить строку
       [Esc] Назад
       [Ctrl-P] Печать кода
     </keyMouse>
+    <touch>&lt;tap&gt; Выбрать строку
+      &lt;drag&gt; Переместить строку
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
     <y>Печать кода</y>
-    <x>Копировать строчку</x>
+    <x>Копировать строку</x>
     <b>Закрыть</b>
-    <a>Переместить строчку</a>
-    <leftTrigger>Вырезать строчку</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить строчку</rightTrigger>
+    <a>Переместить строку</a>
+    <leftTrigger>Вырезать строку</leftTrigger>
+    <rightTrigger ghosted="true">Вставить строку</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Выбрать строку
+      &lt;leftmouse&gt; Взять строку
       &lt;rightmouse&gt; Вырезать строку
-      [Enter] Выбрать строку
+      [Enter] Взять строку
       [Tab] След. страница
       [Shift][Tab] Пред. страница
-      [Delete]Вырезать строку
+      [Delete] Вырезать строку
       [Esc] Назад
       [Ctrl-P] Печать кода
     </keyMouse>
+    <touch>&lt;tap&gt; Выбрать строку
+      &lt;drag&gt; Переместить строку
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Помощь</y>
+    <y>Печать кода</y>
     <x></x>
     <b>Закрыть</b>
-    <leftStick>Изменить приоритет строк</leftStick>
-    <a>Поместить строку здесь</a>
+    <leftStick>Изменить порядок строк</leftStick>
+    <a>Поставить строку</a>
     <bottom></bottom>
 
     <keyMouse>
       [uparrow] Вверх
       [downarrow] Вниз
       [rightarrow] Сдвинуть блок
-      [leftarrow] Отменить сдвиг
-      [Enter] Поместить сюда
+      [leftarrow] Убрать сдвиг
+      [Enter] Поставить
       [Ctrl-P] Печать кода
     </keyMouse>
+    <touch>&lt;tap&gt; Выбрать строку
+      &lt;drag&gt; Переместить строку
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
   <overlay>
     <id>Tile</id>
@@ -2003,27 +2244,12 @@
       [Enter] Добавить/изменить карточку
       [Tab] След. страница
       [Shift][Tab] Пред. страница
-      [Delete]Удалить карточку
-      [Esc] Возврат
+      [Delete] Удалить карточку
+      [Esc] Назад
       [Ctrl-P] Печать кода
     </keyMouse>
-  </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Редактировать параметры мира</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Редактировать параметры объекта</bottom>
+    <touch>&lt;tap&gt; Добавить/изменить карточку
+      &lt;touchHold&gt; Параметры</touch>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2047,17 +2273,7 @@
     <x></x>
     <b>Выход</b>
     <a>Изменить</a>
-    <dpadVertical>Переключить свойство</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Выход</b>
-    <a></a>
-    <dpadHorizontal>Поменять местами Право/Лево</dpadHorizontal>
-    <dpadVertical>Switch Property</dpadVertical>
+    <dpadVertical>Выбрать свойство</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2066,8 +2282,8 @@
     <x></x>
     <b>Выход</b>
     <a></a>
-    <dpadHorizontal>Поменять местами Право/Лево</dpadHorizontal>
-    <dpadVertical>Переключить свойство</dpadVertical>
+    <dpadHorizontal>Влево/вправо: изменить</dpadHorizontal>
+    <dpadVertical>Выбрать свойство</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2075,8 +2291,8 @@
     <y></y>
     <x></x>
     <b>Выход</b>
-    <a>Выбрать следующий параметр</a>
-    <dpadVertical>Переключить свойство</dpadVertical>
+    <a>Следующий вариант</a>
+    <dpadVertical>Выбрать свойство</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2097,12 +2313,13 @@
     <a>Начать игру</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Нажмите  &lt;a&gt; чтобы начать игру</bottom>
+    <bottom>Нажмите &lt;a&gt;, чтобы начать игру</bottom>
 
     <keyMouse>
       [Enter] Начать игру
     </keyMouse>
-    <keyMouseBottom>Нажмите [Enter] чтобы начать игру</keyMouseBottom>
+    <keyMouseBottom>Нажмите [Enter], чтобы начать игру</keyMouseBottom>
+    <touchBottom>Коснитесь здесь, чтобы начать игру</touchBottom>
   </overlay>
 
   <overlay>
@@ -2115,7 +2332,7 @@
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Изменить установки
+      [leftarrow][rightarrow] Изменить настройку
       [Esc] Назад
     </keyMouse>
   </overlay>
@@ -2124,7 +2341,7 @@
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Изменить камеру
+      [leftarrow][rightarrow] Сменить камеру
       [X] Установить камеру
       [Esc] Назад
     </keyMouse>
@@ -2136,6 +2353,12 @@
       [Enter] Изменить
       [Esc] Назад
     </keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularNextLevel</id>
+    <a>Изменить</a>
+    <keyMouse>[Enter] Изменить
+      [Esc] Назад</keyMouse>
   </overlay>
   <overlay>
     <id>ModularSlider</id>
@@ -2156,22 +2379,23 @@
   <overlay>
     <id>ModularCheckboxList</id>
     <a>Изменить</a>
-    <b>Сделано</b>
+    <b>Готово</b>
     <keyMouse>
       [uparrow][downarrow] Выбрать тег
-      [Enter] Поменять тег
+      [Enter] Отметить тег
       [Esc] Назад
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Смотреть историю изменений</a>
-    <x>Удалить историю изменений</x>
+    <a>История изменений</a>
+    <x>Удалить историю</x>
     <keyMouse>
-      [A] Просмотр истории изменений
-      [X] Удалить историю изменений
+      [A] История изменений
+      [X] Удалить историю
       [Esc] Назад
     </keyMouse>
   </overlay>
 
 </XmlOverlayData>
+

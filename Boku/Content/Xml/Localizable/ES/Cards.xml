@@ -1,28 +1,28 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
-    <gamepad label="controlador">Permite a un jugador controlar a un personaje. Especifica botón, disparador, o joystick y opcionalmente jugador.</gamepad>
-    <keyboard label="teclado">Permite a un jugador controlar a un personaje. Especifica cual tecla.</keyboard>
+    <gamepad label="controlador">Permite a un jugador controlar a un personaje. Especifica botón, disparador o joystick y, opcionalmente, jugador.</gamepad>
+    <keyboard label="teclado">Permite a un jugador controlar a un personaje. Especifica qué tecla.</keyboard>
     <mouse label="ratón">Responde a una entrada del ratón.</mouse>
-    <touch label="tocar">Responde a una entrada touch.</touch>
-    <eyes label="mira">Reacciona cuando mira un objeto, dependiendo del tipo o color. Colinas y valles pueden bloquear la vista si utilizas un filtro de linea-de-visión.</eyes>
-    <ears label="escucha">Reacciona cuando escucha un objeto, dependiendo del tipo o sonido. Escuchar funciona a través de las paredes.</ears>
-    <bumpers label="choca">Reacciona cuando se choca contra otro objeto, dependiendo del tipo, color, etc.</bumpers>
+    <touch label="tocar">Responde a la pantalla táctil.</touch>
+    <eyes label="mira">Reacciona cuando ves un objeto según su tipo o color. Las colinas y paredes pueden tapar la vista si usas el filtro de línea de visión (LOS).</eyes>
+    <ears label="escucha">Reacciona cuando escuchas un objeto según su tipo o sonido. El sonido atraviesa las paredes.</ears>
+    <bumpers label="choca">Reacciona cuando chocas contra otro objeto según su tipo, color, etc.</bumpers>
     <timer label="temporizador">Reacciona a un número de segundos que pasan. Añade números para hacer los tiempos más largos.</timer>
-    <got label="recoge">Reacciona a recoger algo según el tipo, color, etc..</got>
+    <got label="recoge">Reacciona cuando recoges algo según su tipo, color, etc.</got>
     <scored label="puntos">Reacciona a cambios en el puntaje.</scored>
     <health label="salud">Reacciona a cambios en la salud.</health>
-    <missilehit label="disparo">Reacciona cuando el disparo alcanza otro objeto. Bueno para mantener el puntaje, pero se puede hacer lo que quiera - cómo volver los bots rosados al dispararlos.</missilehit>
-    <held label="recogido por">Reacciona a ser recogido por otro objeto.</held>
+    <missilehit label="acierta">Reacciona cuando tu disparo alcanza otro objeto. Sirve para llevar el puntaje, pero puedes hacer lo que quieras, como volver rosados a los bots al dispararles.</missilehit>
+    <held label="sostenido por">Reacciona cuando otro objeto te recoge.</held>
     <terrain label="en tierra">Reacciona a diferentes tipos de suelo. </terrain>
     <water label="en agua">Reacciona a diferentes tipos de agua.</water>
-    <path label="en ruta">Reacciona cuando está en una ruta o una cerca.</path>
+    <path label="en ruta">Reacciona cuando está en un camino o una valla.</path>
     <beamed label="irradiada">Reacciona cuando una roca de Marte ha sido irradiada.</beamed>
-    <inspected  label="inspeccionada">Reacciona cuando una roca de Marte ha sido inspeccionada.</inspected>
+    <inspected label="inspeccionada">Reacciona cuando una roca de Marte ha sido inspeccionada.</inspected>
     <scanned label="escaneada">Reacciona cuando una roca desconocida ha sido escaneada para revelarla.</scanned>
-    <endofpath  label="fin de ruta">Reacciona cuando has llegado al final de la ruta</endofpath>
-    <endofpathnonmover  label="fin de ruta">Reacciona cuando otro personaje ha llegado al final de la ruta</endofpathnonmover>
-    <always label="siempre">Hace algo todo el tiempo. Opcional.</always>
+    <endofpath label="fin de ruta">Reacciona cuando has llegado al final de una ruta.</endofpath>
+    <endofpathnonmover label="fin de ruta">Reacciona cuando otro personaje llega al final de una ruta.</endofpathnonmover>
+    <always label="siempre">Haz algo todo el tiempo. Opcional.</always>
   </sensor>
   <filter>
     <nothing />
@@ -33,22 +33,22 @@
     <anything label="cualquiera" />
     <dead label="noqueado">Reacciona a personajes noqueados.</dead>
     <squashed label="aplastado">Reacciona a personajes aplastados.</squashed>
-    <me label="mí">Solo chequea el bot ejecutando este programa.</me>
+    <me label="mí">Solo revisa el bot que ejecuta este programa.</me>
     <said label="dijo">Escucha a otro personaje decir algo.  Escribe lo que deseas escuchar.</said>
     <countnone label="ninguno">Reacciona cuando no puedas ver nada que coincida con la descripción. Por ejemplo, ver - azul - ninguno reaccionará cuando nada azul esté a la vista.</countnone>
-    <starfish label="estrella">Reacciona a una estrella de mar.</starfish>
+    <starfish label="estrella de mar">Reacciona a una estrella de mar.</starfish>
     <clam label="almeja">Reacciona a una almeja.</clam>
     <seagrass label="algas">Reacciona a un grupo de algas.</seagrass>
-    <seagrasssingle label="alga">Reacciona a una alga.</seagrasssingle>
-    <lilypad label="nenúfar">Reacciona a nenúfar.</lilypad>
-    <lilypadsingle label="nenúfar">Reacciona a nenúfar.</lilypadsingle>
+    <seagrasssingle label="alga">Reacciona a un alga.</seagrasssingle>
+    <lilypad label="nenúfares">Reacciona a los nenúfares.</lilypad>
+    <lilypadsingle label="nenúfar">Reacciona a un nenúfar.</lilypadsingle>
     <flyfish label="pez volador">Pez Volador es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</flyfish>
     <jet label="jet">Jet es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</jet>
-    <light label="luz">La Luz es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado. También ilumina las cosas. Pero puedes tener solamente cuatro.</light>
+    <light label="luz">La Luz es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado. También ilumina las cosas. Pero solo puedes tener ocho.</light>
     <fan label="ventilador">Reacciona a un ventilador.</fan>
     <octopus label="pulpo">Reacciona a un pulpo.</octopus>
-    <fastbot label="ciclo">Ciclo es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</fastbot>
-    <saucer label="platillo">Lo siento, no puedo decirte nada más.  La información sobre el platillo es clasificada.</saucer>
+    <fastbot label="moto">La Moto es un personaje que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</fastbot>
+    <saucer label="platillo">Lo siento, no puedo decirte nada más.  La información sobre el platillo está clasificada.</saucer>
     <windblimp label="zepelín">Zepelín es un personaje volador que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</windblimp>
     <balloonbot label="globo">Globo es un personaje flotante que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</balloonbot>
     <subbot label="sub">Sub es un personaje submarino que puedes añadir a tu juego y cuyo comportamiento puede ser programado.</subbot>
@@ -62,7 +62,7 @@
     <sputnik label="sputnik">Reacciona a un sputnik.</sputnik>
     <stick label="stick">Reacciona a un stick.</stick>
     <stickboy label="stick">Reacciona a un stick.</stickboy>
-    <drum label="drum">Reacciona a un drum.</drum>
+    <drum label="tambor">Reacciona a un tambor.</drum>
     <mine label="mina">Reacciona a una mina.</mine>
     <missile label="misil">Reacciona a un misil.</missile>
     <cloud label="nube">Reacciona a una nube.</cloud>
@@ -72,11 +72,11 @@
     <hut label="cabaña">Reacciona a una cabaña.</hut>
     <castle label="castillo">Reacciona a un castillo.</castle>
     <fruit label="manzana">Reacciona a una manzana.</fruit>
-    <inkjet label="tinta">Reacciona a una tinta.</inkjet>
+    <inkjet label="tinta">Reacciona a una nube de tinta.</inkjet>
     <iceberg label="iceberg">Reacciona a un iceberg.</iceberg>
     <rock label="roca">Reacciona a una roca.</rock>
     <rockLowValue label="Ígnea">Reacciona a una roca ígnea.</rockLowValue>
-    <rockHighValue label="Sedimento">Reacciona a una roca sedimentaria.</rockHighValue>
+    <rockHighValue label="Sedimentaria">Reacciona a una roca sedimentaria.</rockHighValue>
     <rockLowValueUnknown label="Roca Desconocida">Una roca ígnea que se muestra como desconocida hasta que es escaneada, radiada o inspeccionada.</rockLowValueUnknown>
     <rockHighValueUnknown label="Roca Desconocida">Una roca sedimentaria que se muestra como desconocida hasta que es escaneada, radiada o inspeccionada.</rockHighValueUnknown>
     <rockUnknown label="Roca Desconocida">Reacciona a una roca desconocida.</rockUnknown>
@@ -85,7 +85,7 @@
     <pipeStraight label="tubo recto">Reacciona a un tubo recto.</pipeStraight>
     <pipeCross label="tubo cruz">Reacciona a un tubo en cruz.</pipeCross>
     <pipeCorner label="tubo esquina">Reacciona a un tubo de esquina.</pipeCorner>
-    <underwater label="bajo el agua">Reacciona a objetos marinos.</underwater>
+    <underwater label="bajo el agua">Reacciona a objetos que están bajo el agua.</underwater>
     <building label="edificio">Reacciona a un edificio.</building>
     <flower label="flor" />
     <gate label="puerta" />
@@ -118,7 +118,7 @@
     <PathPink label="ruta rosada">Reacciona a una ruta rosada.</PathPink>
     <PathBrown label="ruta marrón">Reacciona a una ruta marrón.</PathBrown>
     <pathplain label="planicie" />
-    <pathroad label="ruta" />
+    <pathroad label="camino" />
     <pathwall label="pared" />
     <pathflora label="flora" />
     <yucca1 label="árbol" />
@@ -137,8 +137,8 @@
     <expressnone label="vacío">Reacciona a un bot que actúa normal.</expressnone>
     <moving label="moviéndose">Reacciona a un bot solo si está moviéndose.</moving>
     <camouflage label="camuflaje">Reacciona a un bot solo si tiene camuflaje.</camouflage>
-    <closeby label="cerca de">Cerca De causa que el personaje preste atención a objetos solo si están cerca de él.  Objetos lejanos son ignorados.</closeby>
-    <faraway label="lejos de">Reacciona solo a objetos que están lejos.</faraway>
+    <closeby label="cerca">Cerca hace que el personaje solo preste atención a los objetos que están cerca de él.  Los objetos lejanos se ignoran.</closeby>
+    <faraway label="lejos">Reacciona solo a objetos que están lejos.</faraway>
 
     <infront label="en frente">Reacciona solo a cosas que están frente al bot.</infront>
     <behind label="detrás">Reacciona solo a cosas que están detrás al bot.</behind>
@@ -149,20 +149,20 @@
 
     <lineofsight label="línea de visión">Terreno y paredes bloquean el sensor.</lineofsight>
     
-    <countfew label="pocos">Reacciona solo cuando ve pocas cantidades de algo.</countfew>
-    <countmany label="muchos">Reacciona solo cuando ve muchas cantidades de algo.</countmany>
-    <clustermany label="racimo">Reacciona solo cuando ve muchas cantidades de algo que están agrupados muy juntos.</clustermany>
+    <countfew label="pocos">Reacciona solo cuando ves unos pocos de algo.</countfew>
+    <countmany label="muchos">Reacciona solo cuando ves muchos de algo.</countmany>
+    <clustermany label="racimo">Reacciona solo cuando ves muchos de algo agrupados muy juntos.</clustermany>
     <countany label="cualquiera" />
-    <leftstick label="Palanca L">Reacciona a la palanca izquierda del controlador. Bueno para moverse.</leftstick>
-    <rightstick label="Palanca R">Reacciona a la palanca derecha del controlador. Bueno para disparar.</rightstick>
+    <leftstick label="joy izq">Reacciona al joystick izquierdo del controlador. Bueno para moverse.</leftstick>
+    <rightstick label="joy der">Reacciona al joystick derecho del controlador. Bueno para disparar.</rightstick>
     <abutton label="botón A">Reacciona al botón A del controlador.</abutton>
     <bbutton label="botón B">Reacciona al botón B del controlador.</bbutton>
     <xbutton label="botón X">Reacciona al botón X del controlador.</xbutton>
     <ybutton label="botón Y">Reacciona al botón Y del controlador.</ybutton>
     <lefttrigger label="disp izq">Reacciona al disparador izquierdo del controlador.</lefttrigger>
-    <righttrigger label="disp derecho">Reacciona al disparador derecho del controlador.</righttrigger>
+    <righttrigger label="disp der">Reacciona al disparador derecho del controlador.</righttrigger>
     <lefttrigger_analog label="disp izq">Reacciona al disparador izquierdo del controlador.</lefttrigger_analog>
-    <righttrigger_analog label="disp derecho">Reacciona al disparador derecho del controlador.</righttrigger_analog>
+    <righttrigger_analog label="disp der">Reacciona al disparador derecho del controlador.</righttrigger_analog>
     <strongly label="fuerte">Detecta una señal o valor fuerte.</strongly>
     <weakly label="débil">Detecta una señal o valor débil.</weakly>
     <mouse>
@@ -170,16 +170,16 @@
         <left label="izquierdo">Reacciona al botón izquierdo del ratón.</left>
         <right label="derecho">Reacciona al botón derecho del ratón.</right>
       </button>
-      <hover label="sobre">Reacciona cuando el ratón se encuentra sobre un terreno u objeto</hover>
+      <hover label="sobre">Reacciona cuando el ratón está sobre un objeto o el terreno.</hover>
       <move label="movimiento">Reacciona al movimiento del ratón.</move>
     </mouse>
     <touch>
       <gesture>
-        <touching label="tocar">Reacciona cuando se toca la pantalla (touch screen).</touching>
-        <tap label="tap">Reacciona a un tap (touch screen).</tap>
-        <rotate label="rotar">Reacciona al gesto de rotación (touch screen).</rotate>
-        <swipe label="swipe">Reacciona al gesto de swipe (touch screen).</swipe>
-        <slide label="deslizar">Reacciona al gesto de deslizar (touch screen).</slide>
+        <touching label="tocando">Reacciona cuando se toca la pantalla (pantalla táctil).</touching>
+        <tap label="toque">Reacciona a un toque (pantalla táctil).</tap>
+        <rotate label="rotar">Reacciona al gesto de rotación (pantalla táctil).</rotate>
+        <swipe label="barrido">Reacciona al gesto de barrido (pantalla táctil).</swipe>
+        <slide label="deslizar">Reacciona al gesto de deslizar (pantalla táctil).</slide>
       </gesture>
 
       <guiButton>
@@ -189,18 +189,14 @@
         <Red label="rojo">Reacciona al botón ROJO del HUD. (Visita la configuración del mundo para cambiarlo)</Red>
         <Green label="verde">Reacciona al botón VERDE del HUD. (Visita la configuración del mundo para cambiarlo)</Green>
         <Blue label="azul">Reacciona al botón AZUL del HUD. (Visita la configuración del mundo para cambiarlo)</Blue>
-        <Orange label="naranja">Reacciona al NARANJA BLANCO del HUD. (Visita la configuración del mundo para cambiarlo)</Orange>
-        <Yellow label="amarillo">Reacciona al AMARILLO BLANCO del HUD. (Visita la configuración del mundo para cambiarlo)</Yellow>
-        <Purple label="púrpura">Reacciona al botón PURPURA del HUD. (Visita la configuración del mundo para cambiarlo)</Purple>
+        <Orange label="naranja">Reacciona al botón NARANJA del HUD. (Visita la configuración del mundo para cambiarlo)</Orange>
+        <Yellow label="amarillo">Reacciona al botón AMARILLO del HUD. (Visita la configuración del mundo para cambiarlo)</Yellow>
+        <Purple label="púrpura">Reacciona al botón PÚRPURA del HUD. (Visita la configuración del mundo para cambiarlo)</Purple>
         <Pink label="rosado">Reacciona al botón ROSADO del HUD. (Visita la configuración del mundo para cambiarlo)</Pink>
-        <Brown label="marrón">Reacciona al botón MARRON del HUD. (Visita la configuración del mundo para cambiarlo)</Brown>
+        <Brown label="marrón">Reacciona al botón MARRÓN del HUD. (Visita la configuración del mundo para cambiarlo)</Brown>
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="Botón X">Reacciona al botón en pantalla X.</controllerButton_X>
-      <controllerButton_Y label="Botón Y">Reacciona al botón en pantalla Y.</controllerButton_Y>
-      <controllerButton_A label="Botón A">Reacciona al botón en pantalla A.</controllerButton_A>
-      <controllerButton_B label="Botón B">Reacciona al botón en pantalla B.</controllerButton_B>
 
     </touch>
     
@@ -256,7 +252,7 @@
     <RightWindowskey label="Windows Der">Reacciona a la tecla Windows Derecha del teclado.</RightWindowskey>
     <Multiplykey label="*">Reacciona a la tecla Multiplicar del teclado.</Multiplykey>
     <Addkey label="+">Reacciona a la tecla Sumar del teclado.</Addkey>
-    <Subtractkey label="-">Reacciona a la tecla Substraer del teclado.</Subtractkey>
+    <Subtractkey label="-">Reacciona a la tecla Restar del teclado.</Subtractkey>
     <Decimalkey label=".">Reacciona a la tecla Decimal del teclado.</Decimalkey>
     <Dividekey label="/">Reacciona a la tecla Dividir del teclado.</Dividekey>
     <LeftShiftkey label="Mayús Izq">Reacciona a la tecla Mayús Izquierda del teclado.</LeftShiftkey>
@@ -271,12 +267,12 @@
     <OemMinuskey label="-">Reacciona a la tecla Menos del teclado.</OemMinuskey>
     <OemPeriodkey label=".">Reacciona a la tecla Punto del teclado.</OemPeriodkey>
     <OemQuestionkey label="?">Reacciona a la tecla Interrogación del teclado.</OemQuestionkey>
-    <OemTildekey label="~">Reacciona a la tecla Tilde del teclado.</OemTildekey>
+    <OemTildekey label="~">Reacciona a la tecla Virgulilla del teclado.</OemTildekey>
     <OemOpenBracketskey label="[">Reacciona a la tecla Abrir Corchetes del teclado.</OemOpenBracketskey>
     <OemPipekey label="|">Reacciona a la tecla Barra Vertical del teclado.</OemPipekey>
     <OemCloseBracketskey label="]">Reacciona a la tecla Cerrar Corchetes del teclado.</OemCloseBracketskey>
     <OemQuoteskey label="&quot;">Reacciona a la tecla Comillas del teclado.</OemQuoteskey>
-    <OemBackslashkey label="\">Reacciona a la tecla Barra Invertida (BackSlash) del teclado.</OemBackslashkey>
+    <OemBackslashkey label="\">Reacciona a la tecla Barra Invertida del teclado.</OemBackslashkey>
     <F1key label="F1">Reacciona a la tecla F1 del teclado.</F1key>
     <F2key label="F2">Reacciona a la tecla F2 del teclado.</F2key>
     <F3key label="F3">Reacciona a la tecla F3 del teclado.</F3key>
@@ -293,15 +289,15 @@
     <Controlkey label="Ctrl">Reacciona a cualquier tecla Ctrl del teclado.</Controlkey>
     <Altkey label="Alt">Reacciona a cualquier tecla Alt del teclado.</Altkey>
     <Windowskey label="Windows">Reacciona a cualquier tecla Windows del teclado.</Windowskey>
-    <player1 label="jugador 1">Reacciona solo al Jugador 1 del controlador. Por defecto reacciona a cualquiera.</player1>
-    <player2 label="jugador 2">Reacciona solo al Jugador 2 del controlador. Por defecto reacciona a cualquiera.</player2>
-    <player3 label="jugador 3">Reacciona solo al Jugador 3 del controlador. Por defecto reacciona a cualquiera.</player3>
-    <player4 label="jugador 4">Reacciona solo al Jugador 4 del controlador. Por defecto reacciona a cualquiera.</player4>
+    <player1 label="jugador 1">Reacciona solo al control del Jugador 1. Por defecto reacciona a cualquiera.</player1>
+    <player2 label="jugador 2">Reacciona solo al control del Jugador 2. Por defecto reacciona a cualquiera.</player2>
+    <player3 label="jugador 3">Reacciona solo al control del Jugador 3. Por defecto reacciona a cualquiera.</player3>
+    <player4 label="jugador 4">Reacciona solo al control del Jugador 4. Por defecto reacciona a cualquiera.</player4>
     <terrain label="tipo">Reacciona a un tipo específico de terreno.</terrain>
     <water label="tipo">Reacciona a un tipo específico de agua.</water>
     <eighthsecond label="segundos">1/8 de segundo.  Combina con otros para sumar tiempos más largos.</eighthsecond>
     <quartersecond label="segundos">1/4 de segundo.  Combina con otros para sumar tiempos más largos.</quartersecond>
-    <_01second label="segundos">1 segundos.  Combina con otros para sumar tiempos más largos.</_01second>
+    <_01second label="segundo">1 segundo.  Combina con otros para sumar tiempos más largos.</_01second>
     <_02seconds label="segundos">2 segundos.  Combina con otros para sumar tiempos más largos.</_02seconds>
     <_03seconds label="segundos">3 segundos.  Combina con otros para sumar tiempos más largos.</_03seconds>
     <_04seconds label="segundos">4 segundos.  Combina con otros para sumar tiempos más largos.</_04seconds>
@@ -311,30 +307,30 @@
     <_30seconds label="segundos">30 segundos.  Combina con otros para sumar tiempos más largos.</_30seconds>
     <_60seconds label="segundos">60 segundos.  Combina con otros para sumar tiempos más largos.</_60seconds>
     <_000point label="puntos">0 puntos.</_000point>
-    <_001point label="puntos">1 puntos.  Combina con otros para sumar cantidades más largas.</_001point>
-    <_002points label="puntos">2 puntos.  Combina con otros para sumar cantidades más largas.</_002points>
-    <_003points label="puntos">3 puntos.  Combina con otros para sumar cantidades más largas.</_003points>
-    <_004points label="puntos">4 puntos.  Combina con otros para sumar cantidades más largas.</_004points>
-    <_005points label="puntos">5 puntos.  Combina con otros para sumar cantidades más largas.</_005points>
-    <_010points label="puntos">10 puntos.  Combina con otros para sumar cantidades más largas.</_010points>
-    <_020points label="puntos">20 puntos.  Combina con otros para sumar cantidades más largas.</_020points>
-    <_050points label="puntos">50 puntos.  Combina con otros para sumar cantidades más largas.</_050points>
-    <_100points label="puntos">100 puntos.  Combina con otros para sumar cantidades más largas.</_100points>
+    <_001point label="punto">1 punto.  Combina con otros para sumar cantidades mayores.</_001point>
+    <_002points label="puntos">2 puntos.  Combina con otros para sumar cantidades mayores.</_002points>
+    <_003points label="puntos">3 puntos.  Combina con otros para sumar cantidades mayores.</_003points>
+    <_004points label="puntos">4 puntos.  Combina con otros para sumar cantidades mayores.</_004points>
+    <_005points label="puntos">5 puntos.  Combina con otros para sumar cantidades mayores.</_005points>
+    <_010points label="puntos">10 puntos.  Combina con otros para sumar cantidades mayores.</_010points>
+    <_020points label="puntos">20 puntos.  Combina con otros para sumar cantidades mayores.</_020points>
+    <_050points label="puntos">50 puntos.  Combina con otros para sumar cantidades mayores.</_050points>
+    <_100points label="puntos">100 puntos.  Combina con otros para sumar cantidades mayores.</_100points>
     <random label="aleatorio">Crea un número aleatorio utilizando mosaicos numéricos. Por ejemplo, Aleatorio - 5 crea un número aleatorio entre 0 y 5.</random>
     <percent label="porcentaje">Toma el porcentaje de otro número.  Por ejemplo 50 % Rojo te dará la mitad del puntaje actual rojo.</percent>
     <scorebucket>
       <color>
-        <white label="blanco">Prueba puntajes blancos, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</white>
-        <black label="negro">Prueba puntajes negros, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</black>
-        <grey label="gris">Prueba puntajes grises, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</grey>
-        <red label="rojo">Prueba puntajes rojos, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</red>
-        <green label="verde">Prueba puntajes verdes, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</green>
-        <blue label="azul">Prueba puntajes azules, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</blue>
-        <orange label="naranja">Prueba puntajes naranjas, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</orange>
-        <yellow label="amarillo">Prueba puntajes amarillos, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</yellow>
-        <purple label="púrpura">Prueba puntajes púrpuras, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</purple>
-        <pink label="rosado">Prueba puntajes rosados, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</pink>
-        <brown label="marrón">Prueba puntajes marrones, estos se muestran en el tablero por defecto. Visita la configuración del mundo para cambiarlo</brown>
+        <white label="blanco">Comprueba el puntaje blanco, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</white>
+        <black label="negro">Comprueba el puntaje negro, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</black>
+        <grey label="gris">Comprueba el puntaje gris, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</grey>
+        <red label="rojo">Comprueba el puntaje rojo, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</red>
+        <green label="verde">Comprueba el puntaje verde, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</green>
+        <blue label="azul">Comprueba el puntaje azul, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</blue>
+        <orange label="naranja">Comprueba el puntaje naranja, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</orange>
+        <yellow label="amarillo">Comprueba el puntaje amarillo, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</yellow>
+        <purple label="púrpura">Comprueba el puntaje púrpura, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</purple>
+        <pink label="rosado">Comprueba el puntaje rosado, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</pink>
+        <brown label="marrón">Comprueba el puntaje marrón, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</brown>
       </color>
       <letter>
         <a label="puntaje A">El puntaje 'A', que es compartido por todos los personajes del mundo.</a>
@@ -402,47 +398,47 @@
     <scorebelow label="debajo">Reacciona cuando el puntaje está por debajo de cierto número.</scorebelow>
     <scoregteq label="&gt;=">Reacciona cuando el puntaje es igual o sube por encima de cierto número.</scoregteq>
     <scorelteq label="&lt;=">Reacciona cuando el puntaje es igual o está por debajo de cierto número.</scorelteq>
-    <health label="salud">Número de putos de salud que tiene este personaje.</health>
+    <health label="salud">Número de puntos de salud que tiene este personaje.</health>
     <healthis label="es" />
     <healthabove label="sobre">Reacciona cuando la salud sube por encima de cierto número.</healthabove>
     <healthbelow label="debajo">Reacciona cuando la salud está por debajo de cierto número.</healthbelow>
-    <maxhealth label="max salud">Puntos de Salud máxima que un personaje puede tener.</maxhealth>
+    <maxhealth label="salud máx">Puntos de salud máximos que puede tener el personaje.</maxhealth>
 
     <settings>
-      <maxhealth label="max salud">Puntos de Salud máxima que un personaje puede tener.</maxhealth>
+      <maxhealth label="salud máx">Puntos de salud máximos que puede tener el personaje.</maxhealth>
       <blipdamage label="daño de blip">Daño hecho por blips.</blipdamage>
       <missiledamage label="daño de misil">Daño hecho por misiles.</missiledamage>
     </settings>
 
     <direction>
-      <up label="arriba">Reacciona al una palanca de juego empujada hacia arriba.</up>
-      <right label="derecha">Reacciona al una palanca de juego empujada hacia la derecha.</right>
-      <down label="abajo">Reacciona al una palanca de juego empujada hacia abajo.</down>
-      <left label="izquierda">Reacciona al una palanca de juego empujada hacia la izquierda.</left>
-      <clockwise label="derecha">Reacciona a un gesto de rotación en sentido del reloj.</clockwise>
-      <counterclockwise label="izquierda">Reacciona a un gesto de rotación en sentido en contra el reloj.</counterclockwise>
+      <up label="arriba">Reacciona a una palanca de juego empujada hacia arriba.</up>
+      <right label="derecha">Reacciona a una palanca de juego empujada hacia la derecha.</right>
+      <down label="abajo">Reacciona a una palanca de juego empujada hacia abajo.</down>
+      <left label="izquierda">Reacciona a una palanca de juego empujada hacia la izquierda.</left>
+      <clockwise label="derecha">Reacciona a un gesto de rotación en el sentido del reloj.</clockwise>
+      <counterclockwise label="izquierda">Reacciona a un gesto de rotación en sentido contrario al reloj.</counterclockwise>
     </direction>
-    <not label="no">Reacciona cuando la condición no coincide.</not>
+    <not label="no">Reacciona cuando la condición CUANDO no se cumple.</not>
   </filter>
 
   <selector>
     <closest label="cercano" />
     <objectrelative label="relativo" />
-    <towardclosest label="hacia">Mover hacia aquello a lo que estoy reaccionando.</towardclosest>
-    <awayfromall label="lejos de">Mover lejos de aquello a lo que estoy reaccionando.</awayfromall>
+    <towardclosest label="hacia">Moverse hacia aquello a lo que estoy reaccionando.</towardclosest>
+    <awayfromall label="lejos">Moverse lejos de aquello a lo que estoy reaccionando.</awayfromall>
     <avoidall label="evitar">Evitar aquello a lo que estoy reaccionando manteniendo cierta distancia.</avoidall>
     <wander label="deambular">Deambular tomando una dirección aleatoria. Útil como la última línea de un programa de tal manera que el personaje se mueva cuando no está activamente haciendo algo.</wander>
-    <cruise label="recto">Mover en la dirección que estás apuntando actualmente.</cruise>
+    <cruise label="recto">Moverse en la dirección a la que estás apuntando.</cruise>
     <circle label="círculo" />
     <spin label="girar">Girar en el mismo sitio.</spin>
     <forward label="adelante" />
     <hiddenturn label="girar" />
-    <escape label="rechazar" />
+    <escape label="huir" />
     <followwaypoints label="en ruta">Moverse en una ruta de cierto color. Por defecto se mueve en cualquier ruta.</followwaypoints>
-    <moveupdown label="arriba/abajo">Mover hacia arriba y abajo.</moveupdown>
-    <moveup label="arriba">Mover hacia arriba.</moveup>
-    <movedown label="abajo">Mover hacia abajo.</movedown>
-    <moveleftright label="girar">Mover hacia la izquierda y derecha.</moveleftright>
+    <moveupdown label="arriba/abajo">Moverse hacia arriba y abajo.</moveupdown>
+    <moveup label="arriba">Moverse hacia arriba.</moveup>
+    <movedown label="abajo">Moverse hacia abajo.</movedown>
+    <moveleftright label="girar">Moverse a la izquierda o a la derecha.</moveleftright>
   </selector>
   <modifier>
     <player>
@@ -453,17 +449,17 @@
     </player>
     <reset>
       <world label="mundo">Reinicia el juego, excepto el tablero de puntos.</world>
-      <score label="puntaje">Reinicia el tablero de puntos, o un puntaje individual del color proveído.</score>
+      <score label="puntaje">Reinicia el tablero de puntos, o un puntaje individual si indicas un color.</score>
       <expression label="expresar">Reinicia la expresión del personaje.</expression>
       <glow label="brillo">Reinicia el brillo del personaje.</glow>
       <health label="salud">Reinicia la salud del personaje.</health>
     </reset>
     <projectile>
       <blip label="blip">Los Blips son proyectiles de disparo rápido - más livianos que los misiles.</blip>
-      <missile label="misil">Los misiles son grandes pero no muy rápidos, pero son lo suficientemente inteligentes como para seguir a su objetivo!</missile>
+      <missile label="misil">¡Los misiles son grandes y no muy rápidos, pero son lo bastante listos para seguir a su objetivo!</missile>
     </projectile>
-    <slowly label="lento">Moverse más lento. Utilizalo varias veces para moverte aún más lento.</slowly>
-    <quickly label="rápido">Moverse más rápido. Utilizalo varias veces para moverte aún más rápido.</quickly>
+    <slowly label="lento">Moverse más lento. Úsalo varias veces para ir aún más lento.</slowly>
+    <quickly label="rápido">Moverse más rápido. Úsalo varias veces para ir aún más rápido.</quickly>
     <speednormally label="normal">Moverse normalmente. Opcional.</speednormally>
     <weakly label="débil">Hacer esto de forma más débil que lo usual.</weakly>
     <strongly label="fuerte">Hacer esto de forma más fuerte que lo usual.</strongly>
@@ -475,7 +471,7 @@
     <turnleft label="izquierda" />
     <turnright label="derecha" />
     <turntoward label="hacia" />
-    <turnforward label="adelante">Indica que el movimiento no debe determina la dirección.</turnforward>
+    <turnforward label="adelante">Indica que el movimiento no debe determinar hacia dónde se mira.</turnforward>
     <pitchup label="arriba" />
     <pitchdown label="abajo" />
     <forward label="adelante">La dirección a la cual apunta el personaje.</forward>
@@ -487,7 +483,7 @@
     <down label="abajo" />
     <distance>
       <near label="cerca">Hacer que el personaje rodee el objetivo más de cerca.</near>
-      <far label="lejos">Hacer que el personaje rodee el objetivo haciendo círculo más grande.</far>
+      <far label="lejos">Hacer que el personaje rodee el objetivo en un círculo más grande.</far>
     </distance>
     <objecticeberg label="iceberg">Crear un iceberg.</objecticeberg>
     <objectrock label="roca">Crear una roca.</objectrock>
@@ -500,22 +496,22 @@
     <objectheart label="corazón">Crear un corazón.</objectheart>
   </modifier>
   <modifer>
-    <objectsoccerball label="balón">Crear un balón.</objectsoccerball>
+    <objectsoccerball label="balón">Crear un balón de fútbol.</objectsoccerball>
     <objectbullet label="munición">Crear munición.</objectbullet>
   </modifer>
   <modifier>
-    <taska label="página 1">Cambiar a o poner en-línea la página 1.</taska>
-    <taskb label="página 2">Cambiar a o poner en-línea la página 2.</taskb>
-    <taskc label="página 3">Cambiar a o poner en-línea la página 3.</taskc>
-    <taskd label="página 4">Cambiar a o poner en-línea la página 4.</taskd>
-    <taske label="página 5">Cambiar a o poner en-línea la página 5.</taske>
-    <taskf label="página 6">Cambiar a o poner en-línea la página 6.</taskf>
-    <taskg label="página 7">Cambiar a o poner en-línea la página 7.</taskg>
-    <taskh label="página 8">Cambiar a o poner en-línea la página 8.</taskh>
-    <taski label="página 9">Cambiar a o poner en-línea la página 9.</taski>
-    <taskj label="página 10">Cambiar a o poner en-línea la página 10.</taskj>
-    <taskk label="página 11">Cambiar a o poner en-línea la página 11.</taskk>
-    <taskl label="página 12">Cambiar a o poner en-línea la página 12.</taskl>
+    <taska label="página 1">Cambiar a la página 1 o insertarla aquí.</taska>
+    <taskb label="página 2">Cambiar a la página 2 o insertarla aquí.</taskb>
+    <taskc label="página 3">Cambiar a la página 3 o insertarla aquí.</taskc>
+    <taskd label="página 4">Cambiar a la página 4 o insertarla aquí.</taskd>
+    <taske label="página 5">Cambiar a la página 5 o insertarla aquí.</taske>
+    <taskf label="página 6">Cambiar a la página 6 o insertarla aquí.</taskf>
+    <taskg label="página 7">Cambiar a la página 7 o insertarla aquí.</taskg>
+    <taskh label="página 8">Cambiar a la página 8 o insertarla aquí.</taskh>
+    <taski label="página 9">Cambiar a la página 9 o insertarla aquí.</taski>
+    <taskj label="página 10">Cambiar a la página 10 o insertarla aquí.</taskj>
+    <taskk label="página 11">Cambiar a la página 11 o insertarla aquí.</taskk>
+    <taskl label="página 12">Cambiar a la página 12 o insertarla aquí.</taskl>
     <expresshappy label="feliz">Actuar feliz.</expresshappy>
     <expresssad label="triste">Actuar triste.</expresssad>
     <expressangry label="ENOJADO">Actuar enojado.</expressangry>
@@ -537,12 +533,12 @@
     <_100points label="puntos">100 puntos.  Utiliza varios para añadir diferentes números. Puedes especificar un color también.</_100points>
     <random label="aleatorio">Hacer un número aleatorio utilizando mosaicos de número. Por ejemplo, Aleatorio - 5 crea un número aleatorio entre 0 y 5.</random>
     <percent label="porcentaje">Toma un porcentaje de otro número.  Por ejemplo 50 % Rojo te dará la mitad del puntaje actual rojo.</percent>
-    <health label="salud">El número de puntos de golpe que tiene el personaje.</health>
-    <maxhealth label="salud max">El número máximo de puntos de golpe que puede tener el personaje.</maxhealth>
+    <health label="salud">El número de puntos de salud que tiene el personaje.</health>
+    <maxhealth label="salud máx">El número máximo de puntos de salud que puede tener el personaje.</maxhealth>
     <teama label="equipo A" />
     <teamb label="equipo B" />
     <payloadzap label="aturdir">Aturde al objetivo por algunos segundos.</payloadzap>
-    <payloadpop label="noquear">Pone e dormir al objetivo hasta que alguien más reinicie su salud.</payloadpop>
+    <payloadpop label="noquear">Pone a dormir al objetivo hasta que alguien más reinicie su salud.</payloadpop>
     <payloadsquash label="aplastar">Aplastar al objetivo.</payloadsquash>
     <payloadboom label="explotar">Hacer que el objetivo desaparezca en una explosión.</payloadboom>
     <payloadvanish label="desvanecer">Hacer que el objetivo desaparezca silenciosamente.</payloadvanish>
@@ -563,7 +559,7 @@
       <black label="ruta negra" />
       <grey label="ruta gris" />
       <white label="ruta blanca" />
-      <red label="red ruta roja" />
+      <red label="ruta roja" />
       <orange label="ruta naranja" />
       <yellow label="ruta amarilla" />
       <green label="ruta verde" />
@@ -574,17 +570,17 @@
     </path>
     <scorebucket>
       <color>
-        <white label="blanco">Cambia el puntaje blanco, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</white>
-        <black label="negro">Cambia el puntaje negro, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</black>
-        <grey label="gris">Cambia el puntaje gris, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</grey>
-        <red label="rojo">Cambia el puntaje rojo, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</red>
-        <green label="verde">Cambia el puntaje verde, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</green>
-        <blue label="azul">Cambia el puntaje azul, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</blue>
-        <orange label="naranja">Cambia el puntaje naranja, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</orange>
-        <yellow label="amarillo">Cambia el puntaje amarillo, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</yellow>
-        <purple label="púrpura">Cambia el puntaje púrpura, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</purple>
-        <pink label="rosado">Cambia el puntaje rosado, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</pink>
-        <brown label="marrón">Cambia el puntaje marrón, estos se muestran tablero por defecto. Visita la configuración del mundo para cambiarlo.</brown>
+        <white label="blanco">Cambia el puntaje blanco, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</white>
+        <black label="negro">Cambia el puntaje negro, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</black>
+        <grey label="gris">Cambia el puntaje gris, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</grey>
+        <red label="rojo">Cambia el puntaje rojo, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</red>
+        <green label="verde">Cambia el puntaje verde, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</green>
+        <blue label="azul">Cambia el puntaje azul, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</blue>
+        <orange label="naranja">Cambia el puntaje naranja, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</orange>
+        <yellow label="amarillo">Cambia el puntaje amarillo, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</yellow>
+        <purple label="púrpura">Cambia el puntaje púrpura, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</purple>
+        <pink label="rosado">Cambia el puntaje rosado, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</pink>
+        <brown label="marrón">Cambia el puntaje marrón, que se muestra en el tablero por defecto. (Visita la configuración del mundo para cambiarlo.)</brown>
       </color>
       <letter>
         <a label="puntaje A">Modifica el puntaje 'A', que es compartido por todos los personajes del mundo.</a>
@@ -643,12 +639,12 @@
         <z label="puntaje z">El puntaje 'z', que es privado para este personaje.</z>
       </local>
     </scorebucket>
-    <me label="mí">Aplicar la acción al bot ejecutando el programa.</me>
+    <me label="mí">Aplicar la acción al bot que ejecuta el programa.</me>
     <it label="esto">Aplicar la acción al objeto objetivo.</it>
     <any label="cualquiera">Cualquier sonido.</any>
 
     <settings>
-      <maxhealth label="salud max">Máximos puntos de salud que el personaje puede tener.</maxhealth>
+      <maxhealth label="salud máx">Máximos puntos de salud que el personaje puede tener.</maxhealth>
       <blipdamage label="daño de blip">Daño hecho por los blips.</blipdamage>
       <missiledamage label="daño de misil">Daño hecho por los misiles.</missiledamage>
     </settings>
@@ -772,38 +768,36 @@
         <inkjet_impact label="impacto de inkjet">Sonido de impacto de Ink Jet.</inkjet_impact>
       </arcade>
       <misc>
-        <any label="misc">Cualquier sonido miscelaneo.</any>
+        <any label="misc">Cualquier sonido misceláneo.</any>
         <countdown_beep label="conteo">Un sonido de conteo regresivo.</countdown_beep>
         <countdown_alarm label="conteo alarma">Un sonido urgente de conteo regresivo.</countdown_alarm>
-        <epic_stinger label="aguijón épico">Un sonido de aguijón épico.</epic_stinger>
-        <epic_stinger_a label="aguijón épico a">Un sonido de aguijón épico.</epic_stinger_a>
-        <epic_stinger_b label="aguijón épico b">Un sonido de aguijón épico.</epic_stinger_b>
+        <epic_stinger_a label="fanfarria épica a">Un sonido de fanfarria épica.</epic_stinger_a>
+        <epic_stinger_b label="fanfarria épica b">Un sonido de fanfarria épica.</epic_stinger_b>
         <firepoof label="ignición">Sonido de ignición.</firepoof>
         <forcefieldup label="escudo +">Sonido de escudo de fuerza aumentado.</forcefieldup>
         <forcefielddown label="escudo -">Sonido de escudo de fuerza disminuido.</forcefielddown>
         <hide label="esconder">Sonido de esconderse.</hide>
-        <lockontarget label="bloquear">Sonido de bloquear objetivo.</lockontarget>
-        <losetarget label="desbloquear">Sonido de perder objetivo.</losetarget>
+        <lockontarget label="fijar blanco">Sonido de fijar el objetivo.</lockontarget>
+        <losetarget label="perder blanco">Sonido de perder el objetivo.</losetarget>
         <positivecondition label="bueno">Sonido de que algo bueno pasó.</positivecondition>
         <negativecondition label="malo">Sonido de que algo malo pasó.</negativecondition>
         <points label="puntos">Sonido de puntos ganados.</points>
         <pop label="pop">Sonido de pop.</pop>
         <popout label="escapar">Sonido pop de que algo se escapó.</popout>
-        <powerup label="encender">Sonido de encendido.</powerup>
+        <powerup label="potenciador">Sonido de recoger un potenciador.</powerup>
         <servo label="servo">Sonido de servo.</servo>
         <watersplash label="salpicar">Sonido de salpicaduras de agua.</watersplash>
         <waterdrop label="gota">Sonido de gota de agua.</waterdrop>
-        <tagbase label="tag base">Sonido de tag base.</tagbase>
+        <tagbase label="tocar base">Sonido de tocar la base.</tagbase>
         <whistlehuman label="silbido">Sonido de silbido humano.</whistlehuman>
         <whistlereferee label="silbido">Sonido de silbido de árbitro.</whistlereferee>
       </misc>
       <tower>
-        <any label="torre">Sonidos añadidos para juego de tower defense.</any>
         <air_raid_siren label="ataque aéreo">Un sonido de sirena de ataque aéreo.</air_raid_siren>
         <bomb_fall label="bomba cayendo">Un sonido de bomba cayendo.</bomb_fall>
         <stun_fire label="disparo aturdir">Sonido de disparo de torreta de aturdir.</stun_fire>
         <zapper_fire label="disparo zapper">Sonido de disparo de torreta zapper.</zapper_fire>
-        <missile_fire label="fuego de misil">Sonido de disparo de torreta de misiles.</missile_fire>
+        <missile_fire label="disparo de misil">Sonido de disparo de torreta de misiles.</missile_fire>
         <shrinker_fire label="disparo encogedor">Sonido de disparo de torreta encogedora.</shrinker_fire>
         <clam_coin_spit label="escupir moneda">El sonido majestuoso de una almeja escupiendo una moneda.</clam_coin_spit>
         <enemy_converted label="enemigo convertido">Un sonido para cuando un enemigo es convertido.</enemy_converted>
@@ -814,7 +808,7 @@
       </tower>
     </event>
     <music>
-      <any label="musical">Cualquier música de este grupo.</any>
+      <any label="música">Cualquier música de este grupo.</any>
       <omni>
         <any label="Omni">Cualquier música de este grupo.</any>
       </omni>
@@ -822,7 +816,7 @@
     <mu_action label="acción">Acción</mu_action>
     <mu_ambientlight label="ligera">Música ambiental ligera.</mu_ambientlight>
     <mu_ambinetmodd label="ambiental">Música ambiental</mu_ambinetmodd>
-    <mu_brightdowntempo label="slo-mo">Música brillante downtempo.</mu_brightdowntempo>
+    <mu_brightdowntempo label="slo-mo">Música alegre y lenta.</mu_brightdowntempo>
     <mu_brightfunk label="funk">Funkalicioso!</mu_brightfunk>
     <mu_brightguitar label="guitarra">Música brillante de guitarra.</mu_brightguitar>
     <mu_kodu label="kodu">Tema de Kodu.</mu_kodu>
@@ -836,12 +830,12 @@
     <mysteryc label="mist C">Música misteriosa.</mysteryc>
     <music>
       <driving>
-        <any label="conducir">Cualquier música de este grupo.</any>
+        <any label="enérgica">Cualquier música de este grupo.</any>
       </driving>
     </music>
-    <drivinga label="rápido A">Música de conducción rápida.</drivinga>
-    <drivingb label="rápido B">Música de conducción rápida.</drivingb>
-    <drivingc label="rápido C">Música de conducción rápida.</drivingc>
+    <drivinga label="rápido A">Música rápida y enérgica.</drivinga>
+    <drivingb label="rápido B">Música rápida y enérgica.</drivingb>
+    <drivingc label="rápido C">Música rápida y enérgica.</drivingc>
     <music>
       <drama>
         <any label="drama">Cualquier música de este grupo.</any>
@@ -855,7 +849,7 @@
       <ambforest label="bosque">Sonidos de bosque.</ambforest>
       <ambcity label="ciudad">Sonidos de ciudad.</ambcity>
       <ambmeadow label="prado">Sonidos de prado.</ambmeadow>
-      <ambmars label="marte">Sonidos de Marte.</ambmars>
+      <ambmars label="Marte">Sonidos de Marte.</ambmars>
       <arena>
         <any label="arena">Cualquiera de los sonidos de arena.</any>
         <a label="arena A">Una gran multitud.</a>
@@ -867,7 +861,7 @@
         <g label="arena G">Una gran multitud.</g>
       </arena>
     </environ>
-    <trackingnone label="nivel">El misil volará directo y no se moverá ni arriba ni abajo.</trackingnone>
+    <trackingnone label="horizontal">El misil volará directo y no se moverá ni arriba ni abajo.</trackingnone>
     <trackinghoming label="crucero">El misil seguirá el terreno y tratará de volar sobre colinas y paredes.</trackinghoming>
     <constraint>
       <leftright label="izq/der">Mover izquierda y derecha solamente.</leftright>
@@ -877,7 +871,7 @@
       <eastwest label="E/O">Mover este y oeste solamente.</eastwest>
       <immobile label="congelar">No permitir movimiento, incluso si es empujado.</immobile>
     </constraint>
-    <once label="una vez">El código en HAGA será ejecutado una sola vez cuando la condición CUANDO sea activada.</once>
+    <once label="una vez">El código en HAZ solo se ejecuta una vez cada vez que se activa la condición CUANDO.</once>
     <watertype label="tipo de agua">Fijar el tipo de agua.</watertype>
     <on label="encendido">Fijar el estado actual a 'encendido'.</on>
     <off label="apagado">Fijar el estado actual a 'apagado'.</off>
@@ -890,36 +884,35 @@
     <movement label="mover">Viaja a través del mundo. Explora las opciones. Diferentes personajes tienen habilidades de movimiento diferentes.</movement>
     <turn label="girar">Cambia la dirección a la que apuntas.</turn>
     <eat label="comer">Consumir el objeto objetivo, que debe estar cerca.</eat>
-    <say label="decir">Mostrar un mensaje de texto, ya sea en un globo o un diálogo. Utiliza &lt;cr&gt; para dividirlo en líneas.</say>
-    <open label="abrir">Funciona diferente en diferentes personajes. Experimenta!</open>
-    <close label="cerrar">Funciona diferente en diferentes personajes. Experimenta!</close>
-    <kick label="patear">Patear al objetivo, si esta lo suficientemente cerca. Su fuerza puede variar.</kick>
+    <say label="decir">Mostrar un mensaje de texto, ya sea en un globo o un diálogo. Utiliza &lt;cr&gt;  para dividirlo en líneas.</say>
+    <open label="abrir">Funciona diferente en diferentes personajes. ¡Experimenta!</open>
+    <close label="cerrar">Funciona diferente en diferentes personajes. ¡Experimenta!</close>
+    <kick label="patear">Patear al objetivo, si está lo suficientemente cerca. Su fuerza puede variar.</kick>
     <make label="crear">Crear otro objeto. Puede crear objetos básicos o cualquier cosa marcada como Creable.</make>
-    <launch label="lanzar">Patear al objetivo, si esta lo suficientemente cerca. Su fuerza puede variar.</launch>
+    <launch label="lanzar">Lanzar un objeto por el aire. Puede lanzar objetos básicos o cualquier cosa marcada como Creable. Su fuerza puede variar.</launch>
     <push label="empujar">Empujar el objetivo en cierta dirección, si está lo suficientemente cerca. Su fuerza puede variar.</push>
     <pull label="halar">Halar al objetivo en cierta dirección, si está lo suficientemente cerca. Su fuerza puede variar.</pull>
     <camouflage label="camuflar">Camuflar el objetivo, haciéndolo difícil de ver.</camouflage>
-    <uncamouflage label="no camuflar">Quitar camuflaje del objetivo, haciéndolo visible.</uncamouflage>
+    <uncamouflage label="descamuflar">Quitar camuflaje del objetivo, haciéndolo visible.</uncamouflage>
     <express label="expresar">Expresar una emoción o mostrar un efecto especial.  Algunas expresiones cambian el rostro del personaje mientras que otras son mostradas encima del mismo.</express>
-    <color label="color">Cambiar el color de ti mismo o de el objeto objetivo.</color>
+    <color label="color">Cambiar tu color o el del objeto objetivo.</color>
     <glow label="brillo">Emitir un brillo radioactivo. Puedes cambiar el color.</glow>
-    <sound label="sonar">Hacer un sonido! Muchísimos de donde escoger.</sound>
+    <sound label="sonar">¡Haz un sonido! Hay muchísimos para escoger.</sound>
     <stopsound label="silencio">Detener sonido.</stopsound>
-    <jump label="salta">Diferentes personajes pueden saltar a diferentes alturas.</jump>
+    <jump label="saltar">Diferentes personajes pueden saltar a diferentes alturas.</jump>
     <watersurface label="superficie">La acción de Superficie causa que los personajes acuáticos suban a la superficie del agua.</watersurface>
     <waterdive label="sumergir">La acción de Sumergir causa que los personajes acuáticos se sumerjan al fondo del agua.</waterdive>
     <airrise label="subir">La acción de Subir causa que los personajes voladores suban al cielo.</airrise>
     <airdrop label="bajar">La acción de Bajar causa que los personajes voladores bajen hacia el suelo.</airdrop>
     <switchtask label="cambiar">Cambiar a una página diferente. Solo las reglas en la página actual son aplicadas. Las páginas son realmente útiles para cambiar el comportamiento.</switchtask>
-    <inlinetask label="en línea">En tiempo de ejecución esto incluirá toda la programación de otra página aquí.  Esto es útil para kódigo que deseas esté en varias páginas ya que puedes escribirlo una sola vez, y luego ponerlo en línea cuando lo necesites.</inlinetask>
-    <nextlevel label="siguiente nivel">Cargar el siguiente nivel. Útil para juegos multi-nivel!</nextlevel>
-    <prevlevel label="anterior nivel">Cargar el nivel anterior. Útil para juegos multi-nivel!</prevlevel>
+    <inlinetask label="en línea">En tiempo de ejecución esto incluirá aquí toda la programación de otra página.  Es útil para kódigo que quieres tener en varias páginas, ya que puedes escribirlo una sola vez y ponerlo en línea donde lo necesites.</inlinetask>
+    <nextlevel label="siguiente nivel">Cargar el siguiente nivel. ¡Útil para juegos multinivel!</nextlevel>
     <waterraise label="subir agua">Subir el nivel del agua que está debajo de este objeto.</waterraise>
     <waterlower label="bajar agua">Bajar el nivel del agua que está debajo de este objeto.</waterlower>
-    <setwater label="fijar agua">Fijar el nivel del agua que está debajo de este objeto.</setwater>
+    <setwater label="fijar agua">Fijar el tipo de agua que está debajo de este objeto.</setwater>
     <rescale label="escalar">Cambia el tamaño del objeto suavemente.</rescale>
-    <rescaleinstant label="escalar (instante)">Cambia el tamaño del objeto suavemente.</rescaleinstant>
-    <holddistance label="sostener a">Cambia la distancia de objetos "sostenidos" instantáneamente.</holddistance>
+    <rescaleinstant label="escalar (instante)">Cambia el tamaño del objeto al instante.</rescaleinstant>
+    <holddistance label="sostener a">Cambia la distancia de los objetos "sostenidos" suavemente.</holddistance>
     <holddistanceinstant label="sostener a (instante)">Cambia la distancia de objetos "sostenidos" instantáneamente.</holddistanceinstant>
     <maxhitpoints label="salud max">Cambia la salud máxima del personaje.</maxhitpoints>
     <movementspeedmodify label="vel movimiento">Fija la velocidad de movimiento hacia adelante para este actor.</movementspeedmodify>
@@ -940,18 +933,18 @@
     <shoot label="disparar" />
     <shoot2 label="disparar">Dispara blips o misiles.</shoot2>
     <beam label="rayo">Dispara un rayo láser a rocas de Marte para identificar las características básicas de la roca.</beam>
-    <inspect label="inspeccionar">Taladra rocas de Marte, Drills into a Mars rock type, recolectando muestras para su estudio.</inspect>
-    <scan label="escanear">Revela el tipo de roca de rocas desconocidas en el área alrededor de Rover.</scan>
-    <picture label="foto">Toma fotos de vista en primera persona.</picture>
+    <inspect label="inspeccionar">Taladra rocas de Marte y recoge muestras para estudiarlas.</inspect>
+    <scan label="escanear">Revela el tipo de las rocas desconocidas en el área alrededor del Rover.</scan>
+    <picture label="foto">Toma una foto en vista de primera persona.</picture>
     <damage label="dañar">Reduce la salud de mi personaje o del personaje objetivo.</damage>
-    <heal label="curar">Añade la salud de mi personaje o del personaje objetivo.
-        La acción Curar causa que el personaje o el personaje objetivo se rcuperen del daño. La acción por defecto es curar al personaje objetivo; el peronaje actual puede ser curado incluyendo el modificador "mí". Modificadores pueden ser utilizados para determinar el tipo y cantidad de puntos a curar.</heal>
-    <zap label="aturdir">Aturdir ya sea a mi mismo o un personaje objetivo por algunos segundos.</zap>
+    <heal label="curar">Da salud a mi personaje o al personaje objetivo.
+        La acción Curar hace que el personaje o el objetivo se recupere del daño. Por defecto se cura al objetivo; el personaje puede curarse incluyendo el modificador "mí". También se pueden usar modificadores para determinar el tipo y la cantidad de puntos a curar.</heal>
+    <zap label="aturdir">Aturdir a mí mismo o al personaje objetivo por algunos segundos.</zap>
     <pop label="noquear">Causa que un bot o yo mismo se vean completamente inutilizados hasta que la salud sea reiniciada por alguien más.</pop>
     <squash label="aplastar">Causa que un bot o yo mismo queden aplastados.</squash>
     <boom label="bum">Hacer que yo mismo o el objetivo desaparezcan en una explosión.</boom>
     <vanish label="desvanecer">Hacer que yo mismo o el objetivo desaparezcan silenciosamente.</vanish>
-    <grab label="sostener">Sostener al objetivo si está lo suficientemente cerca. Puedes sostener una sola cosa a la vez.</grab>
+    <grab label="agarrar">Recoger el objetivo si está lo suficientemente cerca. Solo puedes sostener una cosa a la vez.</grab>
     <drop label="soltar">Soltar cualquier cosa que estés sosteniendo.</drop>
     <give label="dar">Dar cualquier cosa que estés sosteniendo al personaje objetivo. Si el objetivo no puede sostenerlo, se caerá.</give>
     <reset label="reiniciar">Reiniciar un aspecto del juego o personaje.</reset>
@@ -962,7 +955,7 @@
     <unscore label="restar">Restar puntaje.</unscore>
     <scoreset label="fijar puntaje">Fijar puntaje a un valor especifico.</scoreset>
     <camera>
-      <followme label="seguir">El punto de vista debería seguir al personaje.</followme>
+      <followme label="seguir">El punto de vista debería seguir a este personaje.</followme>
       <ignoreme label="ignorar">No te preocupes por mantener este personaje visible.</ignoreme>
       <firstperson label="1ra persona">Ver a través de los ojos de este personaje.</firstperson>
     </camera>
@@ -1000,17 +993,16 @@
       <forest label="bosque" />
       <arena label="arena" />
     </environ>
-    <music label="musical">
+    <music label="música">
       <omni label="nuevo" />
       <mystery label="misterio" />
-      <driving label="conducción" />
+      <driving label="enérgica" />
       <drama label="drama" />
     </music>
     <constraints label="límite" />
     <directions label="dirección" />
     <filters>
       <directions label="dirección" />
-      <touchbuttons label="botones" />
       <touchGuiButtons label="Botones" />
       <gestures label="gestos" />
     </filters>
@@ -1029,12 +1021,12 @@
     <bots label="bots I" />
     <bots2 label="bots II" />
     <objects label="objetos" />
-    <tasks label="tareas" />
+    <tasks label="páginas" />
     <terrains label="tipos" />
     <waters label="tipos" />
     <setwater label="tipos de agua" />
     <creatables label="creables" />
-    <named label="nombre-usuario" />
+    <named label="con nombre" />
     <keyboard>
       <letters label="letras" />
       <numbers label="números" />
@@ -1044,7 +1036,6 @@
     
     <scorebucketmodifiers label="puntajes de mundo" />
     <scorebucketmodifiers.local label="puntajes privados" />
-    <scorefilters label="puntajes"></scorefilters>
     <scorebucketfilters label="puntajes de mundo" />
     <scorebucketfilters.local label="puntajes privados" />
     <settingsfilters label="configuración" />

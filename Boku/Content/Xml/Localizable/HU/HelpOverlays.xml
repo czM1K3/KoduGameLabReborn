@@ -5,14 +5,14 @@
     <id>MiniHub</id>
     <a>Kiválasztás</a>
     <back>Folytatás</back>
-    <bottom>Nyomd meg a &lt;start&gt; gombot bármikor, ha vissza szeretnél térni ide.</bottom>
+    <bottom>A &lt;start&gt; gombbal bármikor visszatérhetsz ide.</bottom>
 
     <keyMouse>
-      [Enter] kiválasztás
+      [Enter] Kiválasztás
     </keyMouse>
-    <keyMouseBottom>Nyomd meg a [home] gombot bármikor, ha vissza szeretnél térni ide.</keyMouseBottom>
+    <keyMouseBottom>A [home] gombbal bármikor visszatérhetsz ide.</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Koppints [home] gombra bármikor, ha vissza szeretnél térni ide.</touchBottom>
+    <touchBottom>Koppints a [home] gombra, hogy bármikor visszatérj ide.</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
+    <bottom mid="false">A &lt;back&gt; gombbal visszatérhetsz az előző menübe.</bottom>
 
-    <keyMouseBottom>Nyomd meg az [Esc] gombot az előző menübe való visszatéréshez.</keyMouseBottom>
-    <touchBottom>Koppints az [Esc] gombra az előző menübe való visszatéréshez.</touchBottom>
+    <keyMouseBottom>Az [Esc] gombbal visszatérhetsz az előző menübe.</keyMouseBottom>
+    <touchBottom>Koppints ide az előző menübe való visszatéréshez.</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,51 +57,52 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
+    <bottom mid="false">A &lt;back&gt; gombbal visszatérhetsz az előző menübe.</bottom>
 
-    <keyMouseBottom>Nyomd meg az [Esc] gombot az előző menübe való visszatéréshez.</keyMouseBottom>
-    <touchBottom>Koppints az [Esc] gombra az előző menübe való visszatéréshez.</touchBottom>
+    <keyMouseBottom>Az [Esc] gombbal visszatérhetsz az előző menübe.</keyMouseBottom>
+    <touchBottom>Koppints ide az előző menübe való visszatéréshez.</touchBottom>
   </overlay>  
 
   <overlay>
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Egér szerkesztési alap</keyMouseBottom>
+    <keyMouseBottom>Egeres szerkesztés alapja</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Főmenü</keyMouseBottom>
+    <keyMouseBottom>Kezdőmenü</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Főmenü</touchBottom>
+    <touchBottom>Kezdőmenü</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Játék elindítása</keyMouseBottom>
+    <keyMouseBottom>Játék indítása</keyMouseBottom>
 
     <touch></touch>
-    <touchBottom>Játék elindítása</touchBottom>
+    <touchBottom>Játék indítása</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Talaj húzása 
-      &lt;rightmouse&gt; Kamera pálya 
-      &lt;middlemouse&gt; Zoomolás a kerék görgetésével 
-      [Tab] Következő karakter keresése
+      &lt;leftmouse&gt; Terep húzása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      &lt;middlemouse&gt; Nagyítás görgővel
+      [Tab] Következő karakter
+      [F4] Kamera középre
     </keyMouse>
     <keyMouseBottom>Kamera mozgatása</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Talaj húzása 
-      &lt;drag&gt; Kamera forgatása 
-      &lt;rotate&gt; Kamera pálya 
-      &lt;pinch&gt; Zoomolás
+      &lt;doubleDrag&gt; Terep húzása
+      &lt;drag&gt; Kamera döntése
+      &lt;rotate&gt; Kamera körbeforgatása
+      &lt;pinch&gt; Nagyítás
     </touch>
     <touchBottom>Kamera mozgatása</touchBottom>
   </overlay>
@@ -146,216 +147,237 @@
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Tárgy kiválasztása/hozzáadása 
-      &lt;rightmouse&gt; HelpLevelMid beállítások 
-      [F3] Rácshoz kapcsolás 
-      [Tab] Következő karakter keresése 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Tárgy hozzáadása/kiválasztása
+      &lt;rightmouse&gt; Lehetőségek
+
+      HelpLevelMid
+      [Tab] Következő karakter
+      [F3] Rácshoz igazítás be/ki
+      [F4] Kamera középre
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Tárgy hozzáadása 
-      &lt;tap&gt; Tárgy kiválasztása 
-      &lt;drag&gt; Tárgy húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;doubleTap&gt; Tárgy hozzáadása      
+      &lt;tap&gt; Tárgy kiválasztása
+      &lt;drag&gt; Tárgy húzása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
+    <touchBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Tárgy húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [leftarrow][rightarrow] Szín módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Tab] Következő karakter keresése 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Tárgy húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [leftarrow][rightarrow] Szín módosítása
+      [uparrow][downarrow] Igazítás égtájakhoz
+
+      HelpLevelMid
+      [Tab] Következő karakter
+      [F3] Rácshoz igazítás be/ki
+      [F4] Kamera középre
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Tárgy hozzáadása 
-      &lt;tap&gt; Tárgy kiválasztása 
-      &lt;drag&gt; Tárgy húzása 
-      &lt;touchHold&gt; Beállítások 
-      &lt;rotate&gt; Tárgy forgatása 
+      &lt;doubleTap&gt; Tárgy hozzáadása
+      &lt;tap&gt; Tárgy kiválasztása
+      &lt;drag&gt; Tárgy húzása
+      &lt;touchHold&gt; Lehetőségek
+      &lt;rotate&gt; Tárgy forgatása
       &lt;pinch&gt; Tárgy méretezése
     </touch>
-    <touchBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>    
+    <touchBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Tárgy húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [leftarrow][rightarrow] Szín módosítása 
-      [uparrow][downarrow] Fatípus módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Tárgy húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [leftarrow][rightarrow] Szín módosítása
+      [uparrow][downarrow] Fatípus módosítása
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Tárgy hozzáadása 
-      &lt;tap&gt; Tárgy kiválasztása 
-      &lt;drag&gt; Tárgy húzása 
-      &lt;touchHold&gt; Beállítások 
-      &lt;rotate&gt; Tárgy forgatása 
+      &lt;doubleTap&gt; Tárgy hozzáadása
+      &lt;tap&gt; Tárgy kiválasztása
+      &lt;drag&gt; Tárgy húzása
+      &lt;touchHold&gt; Lehetőségek
+      &lt;rotate&gt; Tárgy forgatása
       &lt;pinch&gt; Tárgy méretezése
     </touch>
-    <touchBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
+    <touchBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Csomópont vagy él húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Teljes útra hatás HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Csomópont vagy él húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Csomópont vagy él kiválasztása 
-      &lt;drag&gt; Csomópont vagy él húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Csomópont vagy él kiválasztása
+      &lt;drag&gt; Csomópont vagy él húzása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Út hozzáadása vagy szerkesztése</touchBottom>
+    <touchBottom>Útkészítő: utak hozzáadása vagy szerkesztése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Csomópont vagy él húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Teljes útra hatás HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Csomópont vagy él húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Út kiválasztása 
-      &lt;drag&gt; Út húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Út kiválasztása
+      &lt;drag&gt; Út húzása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Út hozzáadása vagy szerkesztése (hatás az útra)</touchBottom>
+    <touchBottom>Útkészítő: utak szerkesztése (teljes útra)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-      &lt;leftmouse&gt; Csomópont vagy él húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Teljes útra hatás HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Csomópont vagy él húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Csomópont hozzáadása vagy csatlakozás csomóponthoz 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Csomópont hozzáadása vagy összekötése
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Út hozzáadása</touchBottom>
+    <touchBottom>Útkészítő: utak hozzáadása</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeletePath</id>
     <touch>
-      &lt;tap&gt; Teljes út törlése 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Teljes út törlése
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Utak törlése</touchBottom>
+    <touchBottom>Útkészítő: utak törlése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-      &lt;tap&gt; Csomópont törlése 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Csomópont törlése
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Csomópontok törlése</touchBottom>
+    <touchBottom>Útkészítő: csomópontok törlése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Csomópont húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Hatás a teljes útra 
-      [leftarrow][rightarrow] Szín módosítása 
-      [uparrow][downarrow] Útstílus módosítása HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Csomópont húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+      [leftarrow][rightarrow] Szín módosítása
+      [uparrow][downarrow] Útstílus módosítása
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Csomópont kiválasztása 
-      &lt;drag&gt; Csomópont húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Csomópont kiválasztása
+      &lt;drag&gt; Csomópont húzása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Út hozzáadása vagy szerkesztése</touchBottom>
+    <touchBottom>Útkészítő: utak hozzáadása vagy szerkesztése</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Él húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Hatás a teljes útra 
-      [leftarrow][rightarrow] Szín módosítása HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Él húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+      [leftarrow][rightarrow] Szín módosítása
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Él kiválasztása 
-      &lt;drag&gt; Él húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Él kiválasztása
+      &lt;drag&gt; Él húzása
+      &lt;touchHold&gt; Lehetőségek
      </touch>
-    <touchBottom>Út eszköz: Út hozzáadása vagy szerkesztése</touchBottom>    
+    <touchBottom>Útkészítő: utak hozzáadása vagy szerkesztése</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Út húzása 
-      &lt;rightmouse&gt; Beállítások 
-      [Shift] Hatás a teljes útra 
-      [leftarrow][rightarrow] Szín módosítása HelpLevelMid 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Út húzása
+      &lt;rightmouse&gt; Lehetőségek
+      [Shift] Teljes útra hat
+      [leftarrow][rightarrow] Szín módosítása
+
+      HelpLevelMid
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Út eszköz: Út hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Útkészítő: utak hozzáadása vagy szerkesztése</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Út kiválasztása 
-      &lt;drag&gt; Út húzása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Út kiválasztása
+      &lt;drag&gt; Út húzása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
-    <touchBottom>Út eszköz: Út hozzáadása vagy szerkesztése</touchBottom>    
+    <touchBottom>Útkészítő: utak hozzáadása vagy szerkesztése</touchBottom>    
   </overlay>
 
 
@@ -363,228 +385,243 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Anyag színezése és hozzáadása 
-      [Shift] +&lt;leftmouse&gt; Anyag színezése 
-      [Ctrl] +&lt;leftmouse&gt; Anyag hozzáadása 
-      &lt;rightmouse&gt; Törlés 
-      [leftarrow][rightarrow] Ecset méretének módosítása HelpLevelMid 
-      [Alt] Anyag felvétele a földről 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Anyag festése és hozzáadása
+      [Shift] +&lt;leftmouse&gt; Anyag festése
+      [Ctrl] +&lt;leftmouse&gt; Anyag hozzáadása
+      &lt;rightmouse&gt; Törlés
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+
+      HelpLevelMid
+      [Alt] Anyag felvétele a terepről
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</keyMouseBottom>
+    <keyMouseBottom>Talajecset: talaj festése, hozzáadása, törlése</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;drag&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</touchBottom>
+    <touchBottom>Talajecset: talaj festése, hozzáadása, törlése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;drag&gt; Anyag hozzáadása és színezése (sima)
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;drag&gt; Anyag hozzáadása és festése (sima)
     </touch>
-    <touchBottom>Talaj ecset: Talaj hozzáadása és színezése (sima)</touchBottom>
+    <touchBottom>Talajecset: talaj hozzáadása és festése (sima)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;drag&gt; Anyag hozzáadása és színezése (szögletes)
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;drag&gt; Anyag hozzáadása és festése (szögletes)
     </touch>
-    <touchBottom>Talaj ecset: Talaj hozzáadása és színezése (szögletes)</touchBottom>
+    <touchBottom>Talajecset: talaj hozzáadása és festése (szögletes)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;drag&gt; Talaj eltávolítása
     </touch>
-    <touchBottom>Talaj ecset: Talaj eltávolítása</touchBottom>
+    <touchBottom>Talajecset: talaj eltávolítása</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Anyag színezése és hozzáadása 
-      [Shift] +&lt;leftmouse&gt; Anyag színezése 
-      [Ctrl] +&lt;leftmouse&gt; Anyag hozzáadása 
-      &lt;rightmouse&gt; Törlés 
-      [leftarrow][rightarrow] Ecsetméret módosítása 
-      [uparrow] Stílus: Szögletes 
-      [downarrow] stílus: Sima HelpLevelMid 
-      [Alt] Anyag felvétele a talajról 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatás 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Anyag festése és hozzáadása
+      [Shift] +&lt;leftmouse&gt; Anyag festése
+      [Ctrl] +&lt;leftmouse&gt; Anyag hozzáadása
+      &lt;rightmouse&gt; Törlés
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+      [uparrow] Stílus: szögletes
+      [downarrow] Stílus: sima
+
+      HelpLevelMid
+      [Alt] Anyag felvétele a terepről
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</keyMouseBottom>
+    <keyMouseBottom>Talajecset: talaj festése, hozzáadása, törlése</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;tap&gt; Ecset mozgatása 
-      &lt;drag&gt; Anyag színezése és hozzáadása
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;tap&gt; Ecset mozgatása
+      &lt;drag&gt; Anyag festése és hozzáadása
     </touch>
-    <touchBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</touchBottom>    
+    <touchBottom>Talajecset: talaj festése, hozzáadása, törlése</touchBottom>    
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Terep emelése 
-      &lt;middlemouse&gt; Sima terep 
-      &lt;rightmouse&gt; Terep mélyítése 
-      [leftarrow][rightarrow] Ecsetméret módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Terep emelése
+      &lt;middlemouse&gt; Terep simítása
+      &lt;rightmouse&gt; Terep süllyesztése
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Fel/le: Dombok vagy völgyek létrehozása</keyMouseBottom>
+    <keyMouseBottom>Fel/le: dombok és völgyek készítése</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Fel/le: Dombok vagy völgyek létrehozása</touchBottom>    
+    <touchBottom>Fel/le: dombok és völgyek készítése</touchBottom>    
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;drag&gt; Terep emelése
     </touch>
-    <touchBottom>Fel/le: Dombok vagy völgyek létrehozása</touchBottom>
+    <touchBottom>Fel/le: dombok és völgyek készítése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;drag&gt; Terep mélyítése
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;drag&gt; Terep süllyesztése
     </touch>
-    <touchBottom>Fel/le: Dombok vagy völgyek létrehozása</touchBottom>
+    <touchBottom>Fel/le: dombok és völgyek készítése</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Simává tétel 
-      &lt;middlemouse&gt; Sima terep 
-      &lt;rightmouse&gt; Szint készítés 
-      [leftarrow][rightarrow] Ecsetméret módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Simítás
+      &lt;middlemouse&gt; Terep simítása
+      &lt;rightmouse&gt; Egyengetés
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Simítás: Talaj simává és vízszintessé tétele</keyMouseBottom>
+    <keyMouseBottom>Simítás: talaj simítása vagy egyengetése</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Simítás: Talaj simává és vízszintessé tétele</touchBottom>
+    <touchBottom>Simítás: talaj simítása vagy egyengetése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;drag&gt; Terep simítása
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;drag&gt; Terep egyengetése
     </touch>
-    <touchBottom>Simítás: Talaj simává és vízszintessé tétele</touchBottom>
+    <touchBottom>Simítás: talaj simítása vagy egyengetése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;drag&gt; Sima terep
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;drag&gt; Terep simítása
     </touch>
-    <touchBottom>Simítás: Talaj simává és vízszintessé tétele</touchBottom>
+    <touchBottom>Simítás: talaj simítása vagy egyengetése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Tüskék készítése 
-      &lt;middlemouse&gt; Sima terep 
-      &lt;rightmouse&gt; Domb készítése 
-      [leftarrow][rightarrow] Ecsetméret módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Tüskés talaj
+      &lt;middlemouse&gt; Terep simítása
+      &lt;rightmouse&gt; Dombos talaj
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</keyMouseBottom>
+    <keyMouseBottom>Durvítás: tüskés vagy dombos talaj</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</touchBottom>
+    <touchBottom>Durvítás: tüskés vagy dombos talaj</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;tap&gt; Sima terep
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;tap&gt; Terep simítása
     </touch>
-    <touchBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</touchBottom>
+    <touchBottom>Durvítás: tüskés vagy dombos talaj</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;tap&gt; Dombossá tétel
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;tap&gt; Dombos talaj
     </touch>
-    <touchBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</touchBottom>
+    <touchBottom>Durvítás: tüskés vagy dombos talaj</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;tap&gt; Tüskéssé tétel
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;tap&gt; Tüskés talaj
     </touch>
-    <touchBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</touchBottom>
+    <touchBottom>Durvítás: tüskés vagy dombos talaj</touchBottom>
   </overlay>
   
 
@@ -592,74 +629,79 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Vízszint emelése 
-      &lt;middlemouse&gt; Vízszín módosítása 
-      &lt;rightmouse&gt; Vízszint csökkentése HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Vízszint emelése
+      &lt;middlemouse&gt; Vízszín módosítása
+      &lt;rightmouse&gt; Vízszint csökkentése
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</keyMouseBottom>
+    <keyMouseBottom>Vízeszköz: víz hozzáadása, törlése, színezése</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</touchBottom>
+    <touchBottom>Vízeszköz: víz hozzáadása, törlése, színezése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
-      &lt;tap&gt; Vízszint növelése
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
+      &lt;tap&gt; Vízszint emelése
     </touch>
-    <touchBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</touchBottom>
+    <touchBottom>Vízeszköz: víz hozzáadása, törlése, színezése</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Vízszint csökkentése
     </touch>
-    <touchBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</touchBottom>
+    <touchBottom>Vízeszköz: víz hozzáadása, törlése, színezése</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Törlés 
-      &lt;rightmouse&gt; Nincs semmi, menj tovább. 
-      [leftarrow][rightarrow] Ecsetméret módosítása HelpLevelMid 
-      [F3] Rácshoz kapcsolás 
-      [Space] Kamera mozgatása 
-      [Home] Főmenü 
+      &lt;leftmouse&gt; Törlés
+      &lt;rightmouse&gt; Itt nincs semmi, menj tovább.
+
+      [leftarrow][rightarrow] Ecsetméret módosítása
+
+      HelpLevelMid
+      [F3] Rácshoz igazítás be/ki
+      [Space] Kamera mozgatása
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</keyMouseBottom>
+    <keyMouseBottom>Törlőeszköz: tárgyak törlése ecsettel</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Ecset mozgatása
     </touch>
-    <touchBottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</touchBottom>
+    <touchBottom>Törlőeszköz: tárgyak törlése ecsettel</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Ecsetméret növelése 
-      &lt;brushSmaller&gt; Ecsetméret csökkentése 
+      &lt;brushBigger&gt; Nagyobb ecset
+      &lt;brushSmaller&gt; Kisebb ecset
       &lt;tap&gt; Tárgyak törlése
     </touch>
-    <touchBottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</touchBottom>
+    <touchBottom>Törlőeszköz: tárgyak törlése ecsettel</touchBottom>
   </overlay>
   
 
@@ -667,20 +709,21 @@
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      Világ beállítások módosítása 
-      HelpLevelMid 
-      [Home] Főmenü 
+      Világbeállítások módosítása
+
+      HelpLevelMid
+      [Home] Kezdőmenü
       [Esc] Futtatás
     </keyMouse>
-    <keyMouseBottom>Világ beállítások módosítása</keyMouseBottom>
-    <touchBottom>Világ beállítások módosítása</touchBottom>
+    <keyMouseBottom>Világbeállítások módosítása</keyMouseBottom>
+    <touchBottom>Világbeállítások módosítása</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditSlider</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Érték módosítása 
+      [leftarrow][rightarrow] Érték módosítása
       [Esc] Elfogadás
     </keyMouse>
   </overlay>
@@ -690,10 +733,10 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
+    <a>Eszközválasztás</a>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
+    <rightStick>Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -702,264 +745,265 @@
   <overlay>
     <id>ToolMenuRunSim</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Játék elindítása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <a>Játék indítása</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
 
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Játék elindítása</bottom>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Játék indítása</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü HelpLevelMid 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      HelpLevelMid
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Játék elindítása</keyMouseBottom>
-    <touchBottom>Játék elindítása</touchBottom>
+    <keyMouseBottom>Játék indítása</keyMouseBottom>
+    <touchBottom>Játék indítása</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Főmenü</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <a>Kezdőmenü</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
 
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Főmenü</bottom>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Kezdőmenü</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      HelpLevelMid 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      HelpLevelMid
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Játék elindítása</keyMouseBottom>
-    <touchBottom>Játék elindítása</touchBottom>
+    <keyMouseBottom>Játék indítása</keyMouseBottom>
+    <touchBottom>Játék indítása</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
+    <keyMouseBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</keyMouseBottom>
 
-    <touchBottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
+    <touchBottom>Tárgyeszköz: karakterek és tárgyak hozzáadása vagy szerkesztése</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Törlőeszköz: tárgyak törlése ecsettel</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</keyMouseBottom>
+    <keyMouseBottom>Törlőeszköz: tárgyak törlése ecsettel</keyMouseBottom>
 
-    <touchBottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</touchBottom>
+    <touchBottom>Törlőeszköz: tárgyak törlése ecsettel</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Simítás: Talaj simává és vízszintessé tétele</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Simítás: talaj simítása vagy egyengetése</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Simítás: Talaj simává és vízszintessé tétele</keyMouseBottom>
+    <keyMouseBottom>Simítás: talaj simítása vagy egyengetése</keyMouseBottom>
 
-    <touchBottom>Simítás: Talaj simává és vízszintessé tétele</touchBottom>
+    <touchBottom>Simítás: talaj simítása vagy egyengetése</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Talaj ecset: talaj hozzáadása és eltávolítása</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Talajecset: talaj hozzáadása és törlése</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</keyMouseBottom>
+    <keyMouseBottom>Talajecset: talaj festése, hozzáadása, törlése</keyMouseBottom>
 
-    <touchBottom>Talaj ecset: Talaj színezése, hozzáadása vagy törlése</touchBottom>
+    <touchBottom>Talajecset: talaj festése, hozzáadása, törlése</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Durvává tétel: Tüskés vagy dombos talaj készítése</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Durvítás: tüskés vagy dombos talaj</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</keyMouseBottom>
+    <keyMouseBottom>Durvítás: tüskés vagy dombos talaj</keyMouseBottom>
 
-    <touchBottom>Durvává tétel: Tüskés vagy dombos talaj készítése</touchBottom>
+    <touchBottom>Durvítás: tüskés vagy dombos talaj</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Fel/le: Dombok vagy völgyek létrehozása</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Fel/le: dombok és völgyek készítése</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Fel/le: Dombok vagy völgyek létrehozása</keyMouseBottom>
+    <keyMouseBottom>Fel/le: dombok és völgyek készítése</keyMouseBottom>
 
-    <touchBottom>Fel/le: Dombok vagy völgyek létrehozása</touchBottom>
+    <touchBottom>Fel/le: dombok és völgyek készítése</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Vízeszköz: víz hozzáadása, törlése, színezése</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</keyMouseBottom>
+    <keyMouseBottom>Vízeszköz: víz hozzáadása, törlése, színezése</keyMouseBottom>
 
-    <touchBottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</touchBottom>
+    <touchBottom>Vízeszköz: víz hozzáadása, törlése, színezése</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
     <back>Játék futtatása</back>
-    <start>Főmenü</start>
+    <start>Kezdőmenü</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
-    <bottom>Világ beállítások módosítása</bottom>
+    <a>Eszközválasztás</a>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera körbeforgatása</rightStick>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
+    <bottom>Világbeállítások módosítása</bottom>
 
     <keyMouse>
-      [Esc] Futtatás 
-      [Home] Főmenü 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya
+      [Esc] Futtatás
+      [Home] Kezdőmenü
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
     </keyMouse>
-    <keyMouseBottom>Világ beállítások módosítása</keyMouseBottom>
+    <keyMouseBottom>Világbeállítások módosítása</keyMouseBottom>
 
-    <touchBottom>Világ beállítások módosítása</touchBottom>
+    <touchBottom>Világbeállítások módosítása</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
@@ -967,8 +1011,8 @@
     <bottom>Szögletes ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
     <keyMouseBottom>Szögletes ecset</keyMouseBottom>
@@ -978,25 +1022,25 @@
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egyenes szögletes ecset</bottom>
+    <bottom>Vonalas szögletes ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Egyenes szögletes ecset</keyMouseBottom>
+    <keyMouseBottom>Vonalas szögletes ecset</keyMouseBottom>
 
-    <touchBottom>Egyenes szögletes ecset</touchBottom>
+    <touchBottom>Vonalas szögletes ecset</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
@@ -1004,8 +1048,8 @@
     <bottom>Kemény kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
     <keyMouseBottom>Kemény kerek ecset</keyMouseBottom>
@@ -1014,7 +1058,7 @@
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
@@ -1022,8 +1066,8 @@
     <bottom>Közepes kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
     <keyMouseBottom>Közepes kerek ecset</keyMouseBottom>
@@ -1033,7 +1077,7 @@
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
@@ -1041,8 +1085,8 @@
     <bottom>Puha kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
     <keyMouseBottom>Puha kerek ecset</keyMouseBottom>
@@ -1052,102 +1096,102 @@
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egyenes, kemény kerek ecset</bottom>
+    <bottom>Vonalas kemény kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Egyenes, kemény kerek ecset</keyMouseBottom>
+    <keyMouseBottom>Vonalas kemény kerek ecset</keyMouseBottom>
 
-    <touchBottom>Egyenes, kemény kerek ecset</touchBottom>
+    <touchBottom>Vonalas kemény kerek ecset</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egyenes, közepes kerek ecset</bottom>
+    <bottom>Vonalas közepes kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Egyenes, közepes kerek ecset</keyMouseBottom>
+    <keyMouseBottom>Vonalas közepes kerek ecset</keyMouseBottom>
 
-    <touchBottom>Egyenes, közepes kerek ecset</touchBottom>
+    <touchBottom>Vonalas közepes kerek ecset</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egyenes, lágy kerek ecset</bottom>
+    <bottom>Vonalas puha kerek ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Egyenes, lágy kerek ecset</keyMouseBottom>
+    <keyMouseBottom>Vonalas puha kerek ecset</keyMouseBottom>
 
-    <touchBottom>Egyenes, lágy kerek ecset</touchBottom>
+    <touchBottom>Vonalas puha kerek ecset</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Mintás ecset</bottom>
+    <bottom>Foltos ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Mintás ecset</keyMouseBottom>
+    <keyMouseBottom>Foltos ecset</keyMouseBottom>
 
-    <touchBottom>Mintás ecset</touchBottom>
+    <touchBottom>Foltos ecset</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egyenes mintás ecset</bottom>
+    <bottom>Vonalas foltos ecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
-    <keyMouseBottom>Egyenes mintás ecset</keyMouseBottom>
+    <keyMouseBottom>Vonalas foltos ecset</keyMouseBottom>
 
-    <touchBottom>Egyenes mintás ecset</touchBottom>
+    <touchBottom>Vonalas foltos ecset</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <b>Mégsem</b>
     <a>Ecset kiválasztása</a>
     <leftTrigger>Előző ecset</leftTrigger>
@@ -1155,8 +1199,8 @@
     <bottom>Varázsecset</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
     <keyMouseBottom>Varázsecset</keyMouseBottom>
@@ -1168,127 +1212,90 @@
   <overlay>
     <id>CameraSetMode</id>
     <a>Elfogadás</a>
-    <bottom>Helyezd a kamerát a kívánt pozícióba, majd nyomd meg az &lt;A&gt; gombot</bottom>
+    <bottom>Vidd a kamerát a kívánt helyre, majd nyomd meg az &lt;A&gt; gombot</bottom>
 
     <keyMouse>
-      [Enter] Elfogadás 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
+      [Enter] Elfogadás
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
       [PgUp][PgDn] Nagyítás/kicsinyítés
     </keyMouse>
-    <keyMouseBottom>Helyezd a kamerát a kívánt pozícióba, majd nyomd meg az [Enter] gombot</keyMouseBottom>
+    <keyMouseBottom>Vidd a kamerát a kívánt helyre, majd nyomd meg az [Enter] gombot</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Talaj húzása 
-      &lt;drag&gt; Kamera forgatása 
-      &lt;rotate&gt; Kamera pálya 
-      &lt;pinch&gt; Zoomolás
+      &lt;doubleDrag&gt; Terep húzása
+      &lt;drag&gt; Kamera döntése
+      &lt;rotate&gt; Kamera körbeforgatása
+      &lt;pinch&gt; Nagyítás
     </touch>
 
-    <touchBottom>Helyezd a kamerát a kívánt pozícióba, majd koppints ide.</touchBottom>
+    <touchBottom>Vidd a kamerát a kívánt helyre, majd koppints ide.</touchBottom>
 
   </overlay><!--Object edit permutations--><overlay><!-- Nothing selected, nothing moused, something in the clipboard--><id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Hozzáadás</a>
 
-    <leftTrigger ghosted = "true">Kivágás</leftTrigger>
-    <rightTrigger ghosted = "false">Beillesztés</rightTrigger>
+    <leftTrigger ghosted="true">Kivágás</leftTrigger>
+    <rightTrigger ghosted="false">Beillesztés</rightTrigger>
 
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Alt]+&lt;leftmouse&gt; Beillesztés 
-      [Space]+&lt;leftmouse&gt; Hozzáadás 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Alt]+&lt;leftmouse&gt; Beillesztés
+      [Space]+&lt;leftmouse&gt; Hozzáadás
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
   <overlay><!-- Nothing selected, nothing moused, nothing in the clipboard--><id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Hozzáadás</a>
 
-    <leftTrigger ghosted = "true">Kivágás</leftTrigger>
-    <rightTrigger ghosted = "true">Beillesztés</rightTrigger>
+    <leftTrigger ghosted="true">Kivágás</leftTrigger>
+    <rightTrigger ghosted="true">Beillesztés</rightTrigger>
 
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Space]+&lt;leftmouse&gt; Hozzáadás 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
-    </keyMouse>
-  </overlay>
+      [Space]+&lt;leftmouse&gt; Hozzáadás
 
-  <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Beállítások</x>
-    <a>Tedd ide</a>
-    <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
-    <dpadHorizontal>Szín módosítása</dpadHorizontal>
-    <dpadVertical>Fel és le mozgatás</dpadVertical>
-    <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
-    <leftShoulder>Kicsinyítés</leftShoulder>
-    <rightShoulder>Nagyítás</rightShoulder>
-    <bottom></bottom>
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
+    </keyMouse>
   </overlay>
 
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
-    <y>Program</y>
+    <y>Programozás</y>
     <x>Beállítások</x>
     <a>Tedd ide</a>
     <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
+    <rightTrigger>Klónozás</rightTrigger>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
-    <dpadVertical>Fel és le mozgatás</dpadVertical>
+    <dpadVertical>Fel/le mozgatás</dpadVertical>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
-    <leftShoulder>Kicsinyítés</leftShoulder>
-    <rightShoulder>Nagyítás</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Beállítások</x>
-    <b>Eszköz menü</b>
-    <a>Felvétel</a>
-    <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
-    <dpadHorizontal>Szín módosítása</dpadHorizontal>
-    <dpadVertical>Méret módosítása</dpadVertical>
-    <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -1296,16 +1303,16 @@
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Program</y>
+    <y>Programozás</y>
     <x>Beállítások</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Felvétel</a>
     <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
+    <rightTrigger>Klónozás</rightTrigger>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <dpadVertical>Méret módosítása</dpadVertical>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -1315,16 +1322,16 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Program</y>
+    <y>Programozás</y>
     <x>Beállítások</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Felvétel</a>
     <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
+    <rightTrigger>Klónozás</rightTrigger>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <dpadVertical>Típus módosítása</dpadVertical>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -1333,48 +1340,56 @@
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-      [Y] Program 
-      [X] Beállítások 
-      [leftarrow][rightarrow] Szín módosítása 
-      [uparrow][downarrow] Méret módosítása 
-      &lt;leftmouse&gt; Drag 
-      [Shift]+&lt;leftmouse&gt; Emelés/csökkentés 
-      [Shift]+&lt;rightmouse&gt; Forgatás 
-      [Space]+&lt;leftmouse&gt; Hozzáadás 
-      [Alt]+&lt;leftmouse&gt; Lemásolás 
-      [Ctrl]+&lt;leftmouse&gt; Kivágás 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Programozás
+      [X] Beállítások
+      [leftarrow][rightarrow] Szín módosítása
+      [uparrow][downarrow] Méret módosítása
+
+      &lt;leftmouse&gt; Húzás
+      [Shift]+&lt;leftmouse&gt; Emelés/süllyesztés
+      [Shift]+&lt;rightmouse&gt; Forgatás
+
+      [Space]+&lt;leftmouse&gt; Hozzáadás
+      [Alt]+&lt;leftmouse&gt; Klónozás
+      [Ctrl]+&lt;leftmouse&gt; Kivágás
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-      [Y] Program 
-      [X] Beállítások 
-      [leftarrow][rightarrow] Szín módosítása 
-      [uparrow][downarrow] Méret módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Drag 
-      [Shift]+&lt;leftmouse&gt; Emelés/csökkentés 
-      [Shift]+&lt;rightmouse&gt; Forgatás 
-      [Space]+&lt;leftmouse&gt; Hozzáadás 
-      [Alt]+&lt;leftmouse&gt; Lemásolás 
-      [Ctrl]+&lt;leftmouse&gt; Kivágás 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Programozás
+      [X] Beállítások
+      [leftarrow][rightarrow] Szín módosítása
+      [uparrow][downarrow] Méret módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Húzás
+      [Shift]+&lt;leftmouse&gt; Emelés/süllyesztés
+      [Shift]+&lt;rightmouse&gt; Forgatás
+
+      [Space]+&lt;leftmouse&gt; Hozzáadás
+      [Alt]+&lt;leftmouse&gt; Klónozás
+      [Ctrl]+&lt;leftmouse&gt; Kivágás
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay><!--End of the object edit permutations--><overlay>
     <id>ObjectTweak</id>
     <y></y>
     <x></x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a></a>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -1383,24 +1398,24 @@
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>Eszköz menü</b>
-    <a>Csavarás beállítások</a>
+    <b>Eszközmenü</b>
+    <a>Beállítások</a>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>Program</y>
+    <y>Programozás</y>
     <x></x>
-    <b>Eszköz menü</b>
-    <a>Csavarás beállítások</a>
+    <b>Eszközmenü</b>
+    <a>Beállítások</a>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -1420,26 +1435,26 @@
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
     <b>Mégsem</b>
-    <leftStick>Csempe kiválasztása</leftStick>
+    <leftStick>Csempeválasztás</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
     <a>Csempe hozzáadása</a>
     <b>Mégsem</b>
     <y>Súgó</y>
-    <leftStick>Elem kiválasztása</leftStick>
+    <leftStick>Elemválasztás</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItemNoSelection</id>
     <b>Mégsem</b>
-    <leftStick>Elem kiválasztása</leftStick>
+    <leftStick>Elemválasztás</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
     <a>Kiválasztott hozzáadása</a>
     <b>Mégsem</b>
     <y>Súgó</y>
-    <leftStick>Elem kiválasztása</leftStick>
+    <leftStick>Elemválasztás</leftStick>
   </overlay>
   <overlay>
     <id>HelpCardProgramming</id>
@@ -1476,82 +1491,82 @@
     <a>Elfogadás</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egy ecset kiválasztása</bottom>
+    <bottom>Válassz ecsetet</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Elfogadás és váltás anyagválasztóra</y>
+    <y>Elfogad és anyagválasztó</y>
     <x></x>
 
     <b>Mégsem</b>
     <a>Elfogadás</a>
     <leftTrigger>Előző ecset</leftTrigger>
     <rightTrigger>Következő ecset</rightTrigger>
-    <bottom>Egy ecset kiválasztása</bottom>
+    <bottom>Válassz ecsetet</bottom>
 
     <keyMouse>
-      [Y] Elfogadás és váltás anyagválasztóra 
-      [leftarrow][rightarrow] Ecset módosítása 
+      [Y] Elfogad és anyagválasztó
+      [leftarrow][rightarrow] Ecsetcsere
       [Enter] Ecset kiválasztása
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Kurzor alatti anyag kiválasztása</y>
-    <x>Elfogadás és váltás az ecsetválasztóra</x>
+    <y>Anyag a kurzor alól</y>
+    <x>Elfogad és ecsetválasztó</x>
     <b>Mégsem</b>
     <a>Elfogadás</a>
-    <dpadUp>Stílus: Szögletes</dpadUp>
-    <dpadDown>Stílus: Sima</dpadDown>
+    <dpadUp>Stílus: szögletes</dpadUp>
+    <dpadDown>Stílus: sima</dpadDown>
     <leftTrigger>Előző anyag</leftTrigger>
     <rightTrigger>Következő anyag</rightTrigger>
-    <bottom>Anyag kiválasztása</bottom>
+    <bottom>Válassz anyagot</bottom>
 
     <keyMouse>
-      [X] Elfogadás és váltás az ecsetválasztóra 
-      [leftarrow][rightarrow] Anyag módosítása 
-      [uparrow] Stílus: Szögletes 
-      [downarrow] stílus: Sima 
-      [Enter] Anyag kiválasztása 
-      &lt;leftmouse&gt; Kurzor alattu anyag kiválasztása 
-      [Alt] + &lt;leftmouse&gt; Anyag kiválasztása a világból
+      [X] Elfogad és ecsetválasztó
+      [leftarrow][rightarrow] Anyag módosítása
+      [uparrow] Stílus: szögletes
+      [downarrow] Stílus: sima
+      [Enter] Anyag kiválasztása
+      &lt;leftmouse&gt; Anyag a kurzor alól
+      [Alt] + &lt;leftmouse&gt;  Anyag a világból
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Robot alatti anyag kiválasztása</y>
+    <y>Anyag a robot alól</y>
     <x></x>
     <b>Mégsem</b>
     <a>Elfogadás</a>
     <leftTrigger>Előző anyag</leftTrigger>
     <rightTrigger>Következő anyag</rightTrigger>
-    <bottom>Anyag kiválasztása</bottom>
+    <bottom>Válassz anyagot</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Anyag módosítása 
+      [leftarrow][rightarrow] Anyag módosítása
       [Enter] Anyag kiválasztása
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Víz kiválasztása a kurzornál</y>
+    <y>Víz a kurzor alól</y>
     <x></x>
     <leftTrigger>Előző víz</leftTrigger>
     <rightTrigger>Következő víz</rightTrigger>
 
     <b>Mégsem</b>
     <a>Elfogadás</a>
-    <bottom>Víztípus kiválasztása</bottom>
+    <bottom>Válassz víztípust</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Víztípus módosítása 
+      [leftarrow][rightarrow] Víztípus módosítása
       [Enter] Víztípus kiválasztása
     </keyMouse>
   </overlay>
@@ -1560,28 +1575,31 @@
     <id>HeightMapTool</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
-    <a>Sima</a>
-    <leftTrigger>Csökkentés</leftTrigger>
-    <rightTrigger>Növelés</rightTrigger>
+    <b>Eszközmenü</b>
+    <a>Simítás</a>
+    <leftTrigger>Süllyesztés</leftTrigger>
+    <rightTrigger>Emelés</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Csökkentés 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Emelés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Süllyesztés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Emelés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1589,27 +1607,30 @@
     <y></y>
     <x>Ecsetválasztó</x>
     <b>Kihagyás</b>
-    <a>Sima</a>
-    <leftTrigger>Talaj mélyítése</leftTrigger>
-    <rightTrigger>Talaj felemelése</rightTrigger>
+    <a>Simítás</a>
+    <leftTrigger>Talaj süllyesztése</leftTrigger>
+    <rightTrigger>Talaj emelése</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Csökkentés 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Emelés 
-      &lt;leftmouse&gt; Kamera 
-      &lt;rightmouse&gt; Kamera 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Süllyesztés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Emelés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Sor kihagyása
     </keyMouse>
   </overlay>
@@ -1617,29 +1638,32 @@
     <id>HeightMapToolGoing</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
-    <a>Sima</a>
-    <leftTrigger>Talaj mélyítése</leftTrigger>
-    <rightTrigger>Talaj felemelése</rightTrigger>
+    <b>Eszközmenü</b>
+    <a>Simítás</a>
+    <leftTrigger>Talaj süllyesztése</leftTrigger>
+    <rightTrigger>Talaj emelése</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Csökkentés 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Emelés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Süllyesztés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Emelés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -1647,62 +1671,68 @@
     <id>AddTool</id>
     <y>Anyagválasztó</y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Talajszín módosítása</a>
     <leftTrigger>Talaj törlése</leftTrigger>
     <rightTrigger>Talaj hozzáadása</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Anyagválaztó 
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Talaj törlése 
-      [Alt]+&lt;leftmouse&gt; Talajszín módosítása 
-      [Space]+&lt;leftmouse&gt; Talaj hozzáadása 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Anyagválasztó
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Talaj törlése
+      [Alt]+&lt;leftmouse&gt; Talajszín módosítása
+      [Space]+&lt;leftmouse&gt; Talaj hozzáadása
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
     <y>Anyagválasztó</y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Talajszín módosítása</a>
     <leftTrigger>Talaj törlése</leftTrigger>
-    <rightTrigger ghosted = "true">Talaj hozzáadása</rightTrigger>
+    <rightTrigger ghosted="true">Talaj hozzáadása</rightTrigger>
 
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
-    <dpadUp>Stílus: Szögletes</dpadUp>
-    <dpadDown>Stílus: Sima</dpadDown>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
+    <dpadUp>Stílus: szögletes</dpadUp>
+    <dpadDown>Stílus: sima</dpadDown>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Anyagválasztó 
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [uparrow] Stílus: Szögletes 
-      [downarrow] stílus: Sima 
-      [Ctrl]+&lt;leftmouse&gt; Talaj törlése 
-      [Alt]+&lt;leftmouse&gt; Talajszín módosítása 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Anyagválasztó
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+      [uparrow] Stílus: szögletes
+      [downarrow] Stílus: sima
+
+      [Ctrl]+&lt;leftmouse&gt; Talaj törlése
+      [Alt]+&lt;leftmouse&gt; Talajszín módosítása
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
 
   </overlay>
@@ -1716,23 +1746,26 @@
     <rightTrigger>Hozzáadás</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Anyagválaztó 
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Talaj törlése 
-      [Alt]+&lt;leftmouse&gt; Talajszín módosítása 
-      [Space]+&lt;leftmouse&gt; Talaj hozzáadása 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [Y] Anyagválasztó
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Talaj törlése
+      [Alt]+&lt;leftmouse&gt; Talajszín módosítása
+      [Space]+&lt;leftmouse&gt; Talaj hozzáadása
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Sor kihagyása
     </keyMouse>
   </overlay>
@@ -1740,29 +1773,32 @@
     <id>AddToolGoing</id>
     <y>Anyagválasztó</y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Anyag módosítása</a>
     <leftTrigger>Törlés</leftTrigger>
     <rightTrigger>Hozzáadás</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Anyagválaztó 
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Talaj törlése 
-      [Alt]+&lt;leftmouse&gt; Talajszín módosítása 
-      [Space]+&lt;leftmouse&gt; Talaj hozzáadása 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Anyagválasztó
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Talaj törlése
+      [Alt]+&lt;leftmouse&gt; Talajszín módosítása
+      [Space]+&lt;leftmouse&gt; Talaj hozzáadása
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -1770,28 +1806,31 @@
     <id>NoiseTool</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
-    <a>Sima</a>
+    <b>Eszközmenü</b>
+    <a>Simítás</a>
     <leftTrigger>Tüskés</leftTrigger>
     <rightTrigger>Dombos</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Dombos 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Tüskés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Tüskés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Dombos
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1799,26 +1838,29 @@
     <y></y>
     <x>Ecsetválasztó</x>
     <b>Kihagyás</b>
-    <a>Sima</a>
+    <a>Simítás</a>
     <leftTrigger>Tüskés</leftTrigger>
     <rightTrigger>Dombos</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Dombos 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Tüskés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Tüskés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Dombos
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Sor kihagyása
     </keyMouse>
   </overlay>
@@ -1826,28 +1868,31 @@
     <id>NoiseToolGoing</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
-    <a>Sima</a>
+    <b>Eszközmenü</b>
+    <a>Simítás</a>
     <leftTrigger>Tüskés</leftTrigger>
     <rightTrigger>Dombos</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Dombos 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Tüskés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Tüskés
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Dombos
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -1855,26 +1900,29 @@
     <id>LevelTool</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a></a>
-    <leftTrigger>Sima</leftTrigger>
-    <rightTrigger>Vízszintes</rightTrigger>
+    <leftTrigger>Simítás</leftTrigger>
+    <rightTrigger>Egyengetés</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Alt]+&lt;leftmouse&gt; Sima 
-      [Space]+&lt;leftmouse&gt; Vízszintes 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Alt]+&lt;leftmouse&gt; Simítás
+      [Space]+&lt;leftmouse&gt; Egyengetés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
     <bottom></bottom>
   </overlay>
@@ -1882,27 +1930,30 @@
     <id>LevelToolStart</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Azonnali kövezés</a>
-    <leftTrigger>Sima</leftTrigger>
+    <leftTrigger>Simítás</leftTrigger>
     <rightTrigger>Lassú kövezés</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Sima 
-      [Alt]+&lt;leftmouse&gt; Azonnali kövezés 
-      [Space]+&lt;leftmouse&gt; Lassú kövezés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Simítás
+      [Alt]+&lt;leftmouse&gt; Azonnali kövezés
+      [Space]+&lt;leftmouse&gt; Lassú kövezés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Sor kihagyása
     </keyMouse>
   </overlay>
@@ -1912,26 +1963,29 @@
     <x>Ecsetválasztó</x>
     <b>Kész</b>
     <a>Azonnali kövezés</a>
-    <leftTrigger>Sima</leftTrigger>
+    <leftTrigger>Simítás</leftTrigger>
     <rightTrigger>Lassú kövezés</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Sima 
-      [Alt]+&lt;leftmouse&gt; Azonnali kövezés 
-      [Space]+&lt;leftmouse&gt; Lassú kövezés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Simítás
+      [Alt]+&lt;leftmouse&gt; Azonnali kövezés
+      [Space]+&lt;leftmouse&gt; Lassú kövezés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -1939,7 +1993,7 @@
     <id>WaterAdd</id>
     <y>Víztípus választása</y>
     <x></x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <a>Víztípus beállítása</a>
     <leftTrigger>Vízszint csökkentése</leftTrigger>
     <rightTrigger>Vízszint emelése</rightTrigger>
@@ -1947,21 +2001,23 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Víztípus választása 
-      [Ctrl]+&lt;leftmouse&gt; Vízszint csökkentése 
-      [Alt]+&lt;leftmouse&gt; Víztípus beállítása 
-      [Space]+&lt;leftmouse&gt; Vízszint emelése 
-      &lt;leftmouse&gt; Kurzor mozgatása 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [Y] Víztípus választása
+
+      [Ctrl]+&lt;leftmouse&gt; Vízszint csökkentése
+      [Alt]+&lt;leftmouse&gt; Víztípus beállítása
+      [Space]+&lt;leftmouse&gt; Vízszint emelése
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -1969,35 +2025,38 @@
     <id>DelObjTool</id>
     <y></y>
     <x>Ecsetválasztó</x>
-    <b>Eszköz menü</b>
+    <b>Eszközmenü</b>
     <leftTrigger>Tárgyak törlése</leftTrigger>
     <rightTrigger>Tárgyak törlése</rightTrigger>
     <rightTrigger></rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Ecset mérete</dpadHorizontal>
+    <dpadHorizontal>Ecsetméret</dpadHorizontal>
     <leftStick>Ecset mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Ecsetválasztó 
-      [leftarrow][rightarrow] Ecsetméret 
-      [Ctrl]+&lt;leftmouse&gt; Törlés 
-      [Space]+&lt;leftmouse&gt; Törlés 
-      &lt;leftmouse&gt; Kamera mozgatása 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [X] Ecsetválasztó
+      [leftarrow][rightarrow] Ecsetméret
+
+      [Ctrl]+&lt;leftmouse&gt; Törlés
+      [Space]+&lt;leftmouse&gt; Törlés
+
+      &lt;leftmouse&gt; Kamera mozgatása
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Több csomópont hozzáadása</y>
-    <x>Teljes út kiválasztása</x>
+    <y>Több csomópont</y>
+    <x>Teljes út kijelölése</x>
     <b>Kész</b>
     <a>Felvétel</a>
     <dpadVertical>Típus módosítása</dpadVertical>
@@ -2005,7 +2064,7 @@
     <leftTrigger>Csomópont törlése</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2013,15 +2072,15 @@
   <overlay>
     <id>EditWayPointEdge</id>
     <y>Irány módosítása</y>
-    <x>Teljes út kiválasztása</x>
+    <x>Teljes út kijelölése</x>
     <b>Kész</b>
     <a>Felvétel</a>
     <dpadVertical>Típus módosítása</dpadVertical>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger>Él törlése</leftTrigger>
-    <rightTrigger>Él osztása</rightTrigger>
+    <rightTrigger>Él felosztása</rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2029,7 +2088,7 @@
   <overlay>
     <id>EditWayPointPath</id>
     <y>Irány módosítása</y>
-    <x>Csomópont/él kiválasztása</x>
+    <x>Csomópont/él kijelölése</x>
     <b>Kész</b>
     <a>Felvétel</a>
     <dpadVertical>Típus módosítása</dpadVertical>
@@ -2037,7 +2096,7 @@
     <leftTrigger>Út törlése</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2047,13 +2106,13 @@
     <y></y>
     <x>Teljes út felvétele</x>
     <b>Kész</b>
-    <a>Letesz</a>
+    <a>Letevés</a>
     <dpadVertical>Magasság módosítása</dpadVertical>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger>Csomópont törlése</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2063,13 +2122,13 @@
     <y>Irány módosítása</y>
     <x>Teljes út felvétele</x>
     <b>Kész</b>
-    <a>Letesz</a>
+    <a>Letevés</a>
     <dpadVertical>Magasság módosítása</dpadVertical>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger>Él törlése</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2077,31 +2136,31 @@
   <overlay>
     <id>EditWayPointMovePath</id>
     <y>Irány módosítása</y>
-    <x>Csomópont/él kiválasztása</x>
+    <x>Csomópont/él kijelölése</x>
     <b>Kész</b>
-    <a>Letesz</a>
+    <a>Letevés</a>
     <dpadVertical>Magasság módosítása</dpadVertical>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger>Út törlése</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Csomópont elhelyezése és kész</y>
+    <y>Csomópont le és kész</y>
     <x></x>
     <b>Kész</b>
-    <a>Csomópont elhelyezése</a>
+    <a>Csomópont letétele</a>
     <dpadVertical>Típus módosítása</dpadVertical>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2116,8 +2175,8 @@
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Új pozíció</leftStick>
-    <rightStick>Kamera pálya</rightStick>
+    <leftStick>Új hely</leftStick>
+    <rightStick>Kamera körbeforgatása</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
     <rightShoulder>Nagyítás</rightShoulder>
     <bottom></bottom>
@@ -2126,48 +2185,60 @@
     <id>EditWayPointNodeFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Szín módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Csomópont húzása 
-      [Shift]+&lt;leftmouse&gt; Csomópont felemelése/leengedése 
-      [X] Teljes út mód 
-      [Space]+&lt;leftmouse&gt; Több csomópont hozzáadása 
-      [Ctrl]+&lt;leftmouse&gt; Csomópont törlése 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [leftarrow][rightarrow] Szín módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Csomópont húzása
+      [Shift]+&lt;leftmouse&gt; Csomópont emelése/süllyesztése
+      [X] Teljes út mód
+
+      [Space]+&lt;leftmouse&gt; Több csomópont
+      [Ctrl]+&lt;leftmouse&gt; Csomópont törlése
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEdgeFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Szín módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Él húzása 
-      [Shift]+&lt;leftmouse&gt; Él felemelése/leengedése 
-      [X] Teljes út mód 
-      [Space]+&lt;leftmouse&gt; Él felosztása 
-      [Ctrl]+&lt;leftmouse&gt; Él törlése 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [leftarrow][rightarrow] Szín módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Él húzása
+      [Shift]+&lt;leftmouse&gt; Él emelése/süllyesztése
+      [X] Teljes út mód
+
+      [Space]+&lt;leftmouse&gt; Él felosztása
+      [Ctrl]+&lt;leftmouse&gt; Él törlése
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointPathFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Szín módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Út húzása 
-      [Shift]+&lt;leftmouse&gt; Út felemelése/leengedése 
-      [X] Csomópont/él mód 
-      [Space]+&lt;leftmouse&gt; Több csomópont hozzáadása 
-      [Ctrl]+&lt;leftmouse&gt; Út törlése 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
-      [Esc] Eszköz menü
+      [leftarrow][rightarrow] Szín módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Út húzása
+      [Shift]+&lt;leftmouse&gt; Út emelése/süllyesztése
+      [X] Csomópont/él mód
+
+      [Space]+&lt;leftmouse&gt; Több csomópont
+      [Ctrl]+&lt;leftmouse&gt; Út törlése
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
+      [Esc] Eszközmenü
     </keyMouse>
   </overlay>
 
@@ -2175,12 +2246,15 @@
     <id>EditWayPointAddFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Szín módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Csomópont hozzáadása és folytatás 
-      [Alt]+&lt;leftmouse&gt; Csomópont hozzáadása és kész 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [leftarrow][rightarrow] Szín módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Csomópont hozzáadása és folytatás
+      [Alt]+&lt;leftmouse&gt; Csomópont hozzáadása és kész
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Hozzáadás kész
     </keyMouse>
   </overlay>
@@ -2188,11 +2262,14 @@
     <id>EditWayPointEndFree</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] Szín módosítása 
-      [Tab] Típus módosítása 
-      &lt;leftmouse&gt; Hozzáadás kész 
-      &lt;rightmouse&gt; Kamera pálya 
-      [PgUp][PgDn] Nagyítás/kicsinyítés 
+      [leftarrow][rightarrow] Szín módosítása
+      [Tab] Típus módosítása
+
+      &lt;leftmouse&gt; Hozzáadás kész
+
+      &lt;rightmouse&gt; Kamera körbeforgatása
+      [PgUp][PgDn] Nagyítás/kicsinyítés
+
       [Esc] Hozzáadás kész
     </keyMouse>
   </overlay>
@@ -2203,9 +2280,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot a szerkesztéshez.</bottom>
+    <bottom mid="false">A szerkesztéshez nyomd meg a &lt;back&gt; gombot.</bottom>
 
-    <keyMouseBottom>Nyomd meg az [Esc] gombot a szerkesztéshez.</keyMouseBottom>
+    <keyMouseBottom>A szerkesztéshez nyomd meg az [Esc] gombot.</keyMouseBottom>
     <touchBottom>A szerkesztéshez koppints ide.</touchBottom>
   </overlay>
 
@@ -2215,9 +2292,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg az <![CDATA[<a>]]> gombot a folytatáshoz.</bottom>
+    <bottom mid="false">A folytatáshoz nyomd meg az &lt;a&gt; gombot.</bottom>
 
-    <keyMouseBottom>Nyomd meg az [Enter] gombot a folytatáshoz.</keyMouseBottom>
+    <keyMouseBottom>A folytatáshoz nyomd meg az [Enter] gombot.</keyMouseBottom>
     <touchBottom>A folytatáshoz koppints ide.</touchBottom>
   </overlay>
 
@@ -2227,14 +2304,14 @@
     <x></x>
     <b></b>
     <a>Folytatás</a>
-    <bottom>Játék szüneteltetve, nyomd meg az <![CDATA[<a>]]> gombot a folytatáshoz.</bottom>
+    <bottom>A játék szünetel, a folytatáshoz nyomd meg az &lt;a&gt; gombot.</bottom>
 
     <keyMouse>
       [Pause] Folytatás
     </keyMouse>
 
-    <keyMouseBottom>Játék szüneteltetve, nyomd meg a [Pause] gombot a folytatáshoz.</keyMouseBottom>
-    <touchBottom>Játék szüneteltetve, koppints ide a folytatáshoz.</touchBottom>
+    <keyMouseBottom>A játék szünetel, a folytatáshoz nyomd meg a [Pause] gombot.</keyMouseBottom>
+    <touchBottom>A játék szünetel, a folytatáshoz koppints ide.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2257,16 +2334,16 @@
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Oldal átváltása 
-      [Delete] Oldal kivágása 
-      [Insert] Oldal beillesztése 
-      [Esc] Vissza 
+      [leftarrow][rightarrow] Oldalváltás
+      [Delete] Oldal kivágása
+      [Insert] Oldal beillesztése
+      [Esc] Vissza
       [Ctrl-P] Kód nyomtatása
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Oldal átváltása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Oldalváltás
+      &lt;touchHold&gt; Lehetőségek
     </touch>    
   </overlay>
   <overlay>
@@ -2276,19 +2353,19 @@
     <b>Bezárás</b>
     <a></a>
     <leftTrigger>Oldal kivágása</leftTrigger>
-    <rightTrigger ghosted = "true">Oldal beillesztése</rightTrigger>
+    <rightTrigger ghosted="true">Oldal beillesztése</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Oldal átváltása 
-      [Delete] Oldal kivágása 
-      [Esc] Vissza 
+      [leftarrow][rightarrow] Oldalváltás
+      [Delete] Oldal kivágása
+      [Esc] Vissza
       [Ctrl-P] Kód nyomtatása
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Oldal átváltása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Oldalváltás
+      &lt;touchHold&gt; Lehetőségek
     </touch>
     
   </overlay>
@@ -2304,21 +2381,21 @@
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Sor felvétele 
-      &lt;rightmouse&gt; Sor kivágása 
-      [Enter] Sor felvétele 
-      [Tab] Következő oldal 
-      [Shift][Tab] Előző oldal 
-      [Delete] Sor kivágása 
-      [Insert] Sor beillesztése 
-      [Esc] Vissza 
+      &lt;leftmouse&gt; Sor felvétele
+      &lt;rightmouse&gt; Sor kivágása
+      [Enter] Sor felvétele
+      [Tab] Következő oldal
+      [Shift][Tab] Előző oldal
+      [Delete] Sor kivágása
+      [Insert] Sor beillesztése
+      [Esc] Vissza
       [Ctrl-P] Kód nyomtatása
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Sor kiválasztása 
-      &lt;drag&gt; Sor mozgatása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Sor kiválasztása
+      &lt;drag&gt; Sor mozgatása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
 
   </overlay>
@@ -2329,24 +2406,24 @@
     <b>Bezárás</b>
     <a>Sor mozgatása</a>
     <leftTrigger>Sor kivágása</leftTrigger>
-    <rightTrigger ghosted = "true">Sor beillesztése</rightTrigger>
+    <rightTrigger ghosted="true">Sor beillesztése</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Sor felvétele 
-      &lt;rightmouse&gt; Sor kivágása 
-      [Enter] Sor felvétele 
-      [Tab] Következő oldal 
-      [Shift][Tab] Előző oldal 
-      [Delete] Sor kivágása 
-      [Esc] Vissza 
+      &lt;leftmouse&gt; Sor felvétele
+      &lt;rightmouse&gt; Sor kivágása
+      [Enter] Sor felvétele
+      [Tab] Következő oldal
+      [Shift][Tab] Előző oldal
+      [Delete] Sor kivágása
+      [Esc] Vissza
       [Ctrl-P] Kód nyomtatása
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Sor kiválasztása 
-      &lt;drag&gt; Sor mozgatása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Sor kiválasztása
+      &lt;drag&gt; Sor mozgatása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
     
   </overlay>
@@ -2355,74 +2432,66 @@
     <y>Kód nyomtatása</y>
     <x></x>
     <b>Bezárás</b>
-    <leftStick>Sor prioritásának módosítása</leftStick>
-    <a>Sor ide helyezése</a>
+    <leftStick>Sorrend módosítása</leftStick>
+    <a>Sor letétele ide</a>
     <bottom></bottom>
 
     <keyMouse>
-      [uparrow] Mozgatás felfelé 
-      [downarrow] Mozgatás lefelé 
-      [rightarrow] Behúzás blokkolása 
-      [leftarrow] Behúzás visszavonásának blokkolása 
-      [Enter] Ide letesz 
+      [uparrow] Mozgatás fel
+      [downarrow] Mozgatás le
+      [rightarrow] Blokk behúzása
+      [leftarrow] Behúzás visszavonása
+      [Enter] Tedd ide
       [Ctrl-P] Kód nyomtatása
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Sor kiválasztása 
-      &lt;drag&gt; Sor mozgatása 
-      &lt;touchHold&gt; Beállítások
+      &lt;tap&gt; Sor kiválasztása
+      &lt;drag&gt; Sor mozgatása
+      &lt;touchHold&gt; Lehetőségek
     </touch>
   </overlay>
   <overlay>
-    <id>Csempe</id>
+    <id>Tile</id>
     <y>Súgó</y>
     <x>Csempe törlése</x>
     <b>Bezárás</b>
-    <a>Csempe módosítása</a>
+    <a>Csempe cseréje</a>
     <leftTrigger>Csempe törlése</leftTrigger>
     <bottom></bottom>
 
-    <keyMouse>
-      &lt;leftmouse&gt; Csempe hozzáadása/módosítása 
-      &lt;rightmouse&gt; Csempe törlése 
-      [Enter] Csempe hozzáadása/módosítása 
-      [Tab] Következő oldal 
-      [Shift][Tab] Előző oldal 
-      [Delete] Csempe törlése 
-      [Esc] Visszatérés 
-      [Ctrl-P] Kód nyomtatása
-    </keyMouse>
+    <keyMouse>&lt;leftmouse&gt; Csempe hozzáadása/cseréje
+      &lt;rightmouse&gt; Csempe törlése
+      [Enter] Csempe hozzáadása/cseréje
+      [Tab] Következő oldal
+      [Shift][Tab] Előző oldal
+      [Delete] Csempe törlése
+      [Esc] Vissza
+      [Ctrl-P] Kód nyomtatása</keyMouse>
 
-    <touch>
-      &lt;tap&gt; Csempe hozzáadás/módosítása 
-      &lt;touchHold&gt; Beállítások
-    </touch>
-  </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Világ beállításainak szerkesztése</bottom>
+    <touch>&lt;tap&gt; Csempe hozzáadása/cseréje
+      &lt;touchHold&gt; Lehetőségek</touch>
   </overlay>
   <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Tárgy beállításainak szerkesztése</bottom>
+    <id>Csempe</id>
+    
+    
+    
+    
+    
+    <bottom></bottom>
+
+    
+
+    
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
     <x></x>
     <b></b>
-    <a>Kiválaszt</a>
-    <bottom>Világ beállításai</bottom>
+    <a>Kiválasztás</a>
+    <bottom>Világbeállítások</bottom>
   </overlay>
   <overlay>
     <id>EditObjectParameters</id>
@@ -2430,7 +2499,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>Karakter beállításai</bottom>
+    <bottom>Karakterbeállítások</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
@@ -2438,17 +2507,7 @@
     <x></x>
     <b>Kilépés</b>
     <a>Módosítás</a>
-    <dpadVertical>Tulajdonság átváltása</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Kilépés</b>
-    <a></a>
-    <dpadHorizontal>Bal/jobb a módosításhoz</dpadHorizontal>
-    <dpadVertical>Tulajdonság átváltása</dpadVertical>
+    <dpadVertical>Tulajdonság váltása</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2457,8 +2516,8 @@
     <x></x>
     <b>Kilépés</b>
     <a></a>
-    <dpadHorizontal>Bal/jobb a módosításhoz</dpadHorizontal>
-    <dpadVertical>Tulajdonság átváltása</dpadVertical>
+    <dpadHorizontal>Balra/jobbra: módosítás</dpadHorizontal>
+    <dpadVertical>Tulajdonság váltása</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2466,8 +2525,8 @@
     <y></y>
     <x></x>
     <b>Kilépés</b>
-    <a>Következő opció választása</a>
-    <dpadVertical>Tulajdonság átváltása</dpadVertical>
+    <a>Következő lehetőség</a>
+    <dpadVertical>Tulajdonság váltása</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2499,25 +2558,25 @@
 
   <overlay>
     <id>ModularMenu</id>
-    <a>Kiválaszt</a>
-    <leftStick>Kiválasztás módosítása</leftStick>
+    <a>Kiválasztás</a>
+    <leftStick>Kijelölés váltása</leftStick>
   </overlay>
   <overlay>
     <id>ModularPictureList</id>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Beállítás módosítása 
+      [leftarrow][rightarrow] Beállítás módosítása
       [Esc] Vissza
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCameraMode</id>
-    <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
+    <dpadHorizontal>Kijelölés váltása</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Kamera módosítása 
-      [X] Kamera beállítása 
+      [leftarrow][rightarrow] Kamera módosítása
+      [X] Kamera beállítása
       [Esc] Vissza
     </keyMouse>
   </overlay>
@@ -2525,7 +2584,7 @@
     <id>ModularCheckbox</id>
     <a>Módosítás</a>
     <keyMouse>
-      [Enter] Módosítás 
+      [Enter] Módosítás
       [Esc] Vissza
     </keyMouse>
   </overlay>
@@ -2533,7 +2592,7 @@
     <id>ModularNextLevel</id>
     <a>Módosítás</a>
     <keyMouse>
-      [Enter] Módosítás 
+      [Enter] Módosítás
       [Esc] Vissza
     </keyMouse>
   </overlay>
@@ -2541,7 +2600,7 @@
     <id>ModularSlider</id>
     <dpadHorizontal>Érték módosítása</dpadHorizontal>
     <keyMouse>
-      [leftarrow][rightarrow] Érték módosítása 
+      [leftarrow][rightarrow] Érték módosítása
       [Esc] Vissza
     </keyMouse>
   </overlay>
@@ -2549,7 +2608,7 @@
     <id>ModularRadioBox</id>
     <a>Módosítás</a>
     <keyMouse>
-      [Enter] Kiválasztás módosítása 
+      [Enter] Kijelölés váltása
       [Esc] Vissza
     </keyMouse>
   </overlay>
@@ -2558,18 +2617,18 @@
     <a>Módosítás</a>
     <b>Kész</b>
     <keyMouse>
-      [uparrow][downarrow] Címke kiválasztása 
-      [Enter] Címkeváltás 
+      [uparrow][downarrow] Címke kiválasztása
+      [Enter] Címke be/ki
       [Esc] Vissza
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Előzmények módosításának megtekintése</a>
-    <x>Előzmények módosításának törlése</x>
+    <a>Előzmények megtekintése</a>
+    <x>Előzmények törlése</x>
     <keyMouse>
-      [A] Előzmények módosításának megtekintése 
-      [X] Előzmények módosításának törlése 
+      [A] Előzmények megtekintése
+      [X] Előzmények törlése
       [Esc] Vissza
     </keyMouse>
   </overlay>

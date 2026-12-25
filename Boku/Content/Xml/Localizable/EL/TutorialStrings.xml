@@ -4,130 +4,128 @@
 		<!--  To HomeMenu, yes you can get here from anywhere -->
 		<Crumb id="HomeMenu0">
 			<gamepadText>Πάτησε &lt;start&gt; για να πας στο Αρχικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να πας στο Αρχικό Μενού.</mouseText>
+			<mouseText>Πάτησε [ESC] για να πας στο Αρχικό Μενού.</mouseText>
+      <touchText>Πάτησε στο κάτω μέρος της οθόνης για να πας στο Αρχικό Μενού.</touchText>
 		</Crumb>
 		<!--  From InGame  -->
 		<Crumb id="MouseCameraMove0">
-			<gamepadText>Πάτησε &lt;back&gt; για να μεταβείς σε λειτουργία Επεξεργασίας.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να μεταβείς στη λειτουργία Επεξεργασίας.</mouseText>
+			<gamepadText>Πάτησε &lt;back&gt; για να πας στην Επεξεργασία.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να πας στην Επεξεργασία.</mouseText>
+      <touchText>Πάτησε στο κάτω μέρος της οθόνης για να πας στην Επεξεργασία.</touchText>
 		</Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>Πάτησε &lt;back&gt; για να πας στην Επεξεργασία.</gamepadText>
+      <mouseText>Πάτησε [ESC] για να πας στην Επεξεργασία.</mouseText>
+      <touchText>Πάτησε στο κάτω μέρος της οθόνης για να πας στην Επεξεργασία.</touchText>
+    </Crumb>
 		<Crumb id="ToolMenuEditObject0">
-			<gamepadText>Πάτησε &lt;back&gt; για να μεταβείς σε λειτουργία Επεξεργασίας.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να μεταβείς στη λειτουργία Επεξεργασίας.</mouseText>
+			<gamepadText>Πάτησε &lt;back&gt; για να πας στην Επεξεργασία.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να πας στην Επεξεργασία.</mouseText>
+      <touchText>Πάτησε στο κάτω μέρος της οθόνης για να πας στην Επεξεργασία.</touchText>
 		</Crumb>
 		<!--  From MainMenu  -->
 		<Crumb id="InGame0">
-			<gamepadText>Επίλεξε ΣΥΝΕΧΕΙΑ και Πάτησε το πλήκτρο &lt;a&gt;</gamepadText>
+			<gamepadText>Επίλεξε ΣΥΝΕΧΕΙΑ και πάτησε &lt;a&gt;.</gamepadText>
 			<mouseText>Κάνε κλικ στο ΣΥΝΕΧΕΙΑ.</mouseText>
+      <touchText>Πάτησε ΣΥΝΕΧΕΙΑ.</touchText>
 		</Crumb>
 		<Crumb id="LoadLevelMenu0">
-			<gamepadText>Επίλεξε ΦΟΡΤΩΣΕ ΚΟΣΜΟ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
-			<mouseText>Κάνε κλικ στο ΦΟΡΤΩΣΕ ΚΟΣΜΟ.</mouseText>
+			<gamepadText>Επίλεξε ΦΟΡΤΩΣΗ ΚΟΣΜΟΥ και πάτησε &lt;a&gt;.</gamepadText>
+			<mouseText>Κάνε κλικ στο ΦΟΡΤΩΣΗ ΚΟΣΜΟΥ.</mouseText>
+      <touchText>Πάτησε ΦΟΡΤΩΣΗ ΚΟΣΜΟΥ.</touchText>
 		</Crumb>
 		<Crumb id="OptionsMenu0">
-			<gamepadText>Επίλεξε ΕΠΙΛΟΓΕΣ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
+			<gamepadText>Επίλεξε ΕΠΙΛΟΓΕΣ και πάτησε &lt;a&gt;.</gamepadText>
 			<mouseText>Κάνε κλικ στο ΕΠΙΛΟΓΕΣ.</mouseText>
+      <touchText>Πάτησε ΕΠΙΛΟΓΕΣ.</touchText>
 		</Crumb>
 		<Crumb id="HelpScreens0">
-			<gamepadText>Επίλεξε ΒΟΗΘΕΙΑ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
+			<gamepadText>Επίλεξε ΒΟΗΘΕΙΑ και πάτησε &lt;a&gt;.</gamepadText>
 			<mouseText>Κάνε κλικ στο ΒΟΗΘΕΙΑ.</mouseText>
-		</Crumb>
-		<Crumb id="SharingHub0">
-			<gamepadText>Επίλεξε ΜΟΙΡΑΣΟΥ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
-			<mouseText>Κάνε κλικ στο ΜΟΙΡΑΣΟΥ.</mouseText>
+      <touchText>Πάτησε ΒΟΗΘΕΙΑ.</touchText>
 		</Crumb>
 		<!--  From SharingHub -->
-		<Crumb id="SharingSession0">
-			<gamepadText>Πάτησε &lt;start&gt; για να εισέλθεις στη σύνοδο διαμοιρασμού.</gamepadText>
-			<mouseText>Πάτησε &lt;enter&gt; ή Κάνε κλικ στην ανοιχτή πόρτα για να εισέλθεις στη σύνοδο διαμοιρασμού.</mouseText>
-		</Crumb>
-		<Crumb id="MainMenu0">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε &lt;esc&gt; για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
-		</Crumb>
 		<!--  From SharingSession -->
-		<Crumb id="SharingHub1">
-			<gamepadText>Πάτησε &lt;back&gt; για να βγεις από τη σύνοδο διαμοιρασμού.</gamepadText>
-			<mouseText>Πάτησε &lt;esc&gt; για να βγεις από τη σύνοδο διαμοιρασμού.</mouseText>
-		</Crumb>
 		<!--  From OptionsMenu  -->
 		<Crumb id="MainMenu1">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] ή να κάνε κλικ μακριά από τα στοιχεία του μενού, για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
+			<gamepadText>Πάτησε &lt;b&gt; για να γυρίσεις στο Κεντρικό Μενού.</gamepadText>
+			<mouseText>Πάτησε [ESC] ή κάνε κλικ έξω από το μενού για να γυρίσεις στο Κεντρικό Μενού.</mouseText>
+      <touchText>Πάτησε [ESC] ή πάτησε έξω από το μενού για να γυρίσεις στο Κεντρικό Μενού.</touchText>
 		</Crumb>
 		<!--  From HelpScreens  -->
 		<Crumb id="MainMenu2">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
+			<gamepadText>Πάτησε &lt;b&gt; για να γυρίσεις στο Κεντρικό Μενού.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Κεντρικό Μενού.</mouseText>
+      <tapText>Πάτησε κάτω αριστερά για να γυρίσεις στο Κεντρικό Μενού.</tapText>
 		</Crumb>
 		<!--  From LoadLevelMenu  -->
 		<Crumb id="Unknown0">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Κάνε κλικ στο πράσινο βέλος για να μετακινηθείς, κάνε κλικ στο παιχνίδι για να το επιλέξεις.
- Χρησιμοποίησε  [leftarrow][rightarrow] για να μετακινηθείς, πάτησε  [Enter] για να επιλέξεις το παιχνίδι.</mouseText>
+			<gamepadText>Πάτησε &lt;b&gt; για να γυρίσεις στο Κεντρικό Μενού.</gamepadText>
+			<mouseText>Κάνε κλικ στα πράσινα βέλη για κύλιση και στο πλακίδιο ενός παιχνιδιού για να το διαλέξεις.
+ Με [leftarrow][rightarrow] κάνεις κύλιση και με [Enter] διαλέγεις παιχνίδι.</mouseText>
+      <touchText>Πάτησε τα πράσινα βέλη ή σύρε για κύλιση και πάτησε ένα παιχνίδι για να το διαλέξεις.</touchText>
 		</Crumb>
 		<Crumb id="MainMenu3">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
+			<gamepadText>Πάτησε &lt;b&gt; για να γυρίσεις στο Κεντρικό Μενού.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Κεντρικό Μενού.</mouseText>
+      <touchText>Πάτησε [ESC] για να γυρίσεις στο Κεντρικό Μενού.</touchText>
 		</Crumb>
 		<Crumb id="HomeMenu1">
-			<gamepadText>Πάτησε &lt;b&gt;για να επιστρέψεις στο Αρχικό Mενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Αρχικό Mενού.</mouseText>
-		</Crumb>
-		<Crumb id="MainMenu4">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
+			<gamepadText>Πάτησε &lt;b&gt; για να γυρίσεις στο Αρχικό Μενού.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Αρχικό Μενού.</mouseText>
+      <touchText>Πάτησε [ESC] για να γυρίσεις στο Αρχικό Μενού.</touchText>
 		</Crumb>
 		<!--  ToolMenu from any tool to every other. Gamepad only.  -->
 		<Crumb id="InGame1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις Εκκίνηση &lt;play&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε Παίξε &lt;play&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuEditObject1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις Επεξεργασία Αντικειμένου &lt;ObjectEdit&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε Επεξεργασία Αντικειμένου &lt;ObjectEdit&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<!-- Lead user through EditObjectFocus to get to Programming -->
 		<Crumb id="GamepadEditObjectFocus0">
 			<gamepadText>Πάτησε &lt;a&gt; για να προγραμματίσεις αντικείμενα.</gamepadText>
 			<mouseText></mouseText>
+      <touchText>Πάτησε &lt;Kodu&gt; για να προγραμματίσεις αντικείμενα.</touchText>
 		</Crumb>
 		<!-- Lead user through EditObject to get to Programming -->
 		<Crumb id="Programming0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις Επεξεργασία Αντικειμένου &lt;ObjectEdit&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε Επεξεργασία Αντικειμένου &lt;ObjectEdit&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainSmoothLevel0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Ομαλοποίησης/Διαβάθμιση Ανάγλυφου &lt;terrainsmoothlevel&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Ομαλό/Επίπεδο Έδαφος &lt;terrainsmoothlevel&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainPaint0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Χρωματισμού Ανάγλυφου &lt;terrainpaint&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Βάψιμο Εδάφους &lt;terrainpaint&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainSpikeyHilly0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Αγκαθωτού/Λοφώδους Ανάγλυφου &lt;terrainspikeyhilly&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Αιχμηρό/Λοφώδες Έδαφος &lt;terrainspikeyhilly&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainUpDown0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Ανύψωσης/Χαμηλώματος Ανάγλυφου &lt;terrainUpDown&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Ανύψωση/Χαμήλωμα Εδάφους &lt;terrainUpDown&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuWater0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Νερό &lt;water&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Νερού &lt;water&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuDeleteObjects0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuWorldSettings0">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να επιλέξεις τις Ρυθμίσεις Κόσμου &lt;worldsettings&gt;</gamepadText>
+			<gamepadText>Με τις σκανδάλες διάλεξε Ρυθμίσεις Κόσμου &lt;worldsettings&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<!--  GamePad Tools, from any tool back to the ToolBar -->
 		<Crumb id="ToolMenuEditObject2">
-			<gamepadText>Πάτησε &lt;back&gt; για να μεταβείς στο Μενού Εργαλείων.</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να πας στο Μενού Εργαλείων.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuEditObject3">
@@ -141,35 +139,35 @@
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadEditObject0">
-			<gamepadText>Πίεσε &lt;a&gt; για να προσθέσεις, προγραμματίσεις ή να επεξεργαστείς αντικείμενα.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να προσθέσεις, να προγραμματίσεις ή να αλλάξεις αντικείμενα.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadTerrainSmoothLevel0">
-			<gamepadText>Πάτησε &lt;a&gt; για να αλλάξεις το ανάγλυφό σου.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να αλλάξεις το έδαφός σου.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadTerrainPaint0">
-			<gamepadText>Πίεσε &lt;a&gt; για να προσθέσεις ή να χρωματίσεις το ανάγλυφό σου.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να προσθέσεις ή να βάψεις έδαφος.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadTerrainSpikeyHilly0">
-			<gamepadText>Πάτησε &lt;a&gt; για να αλλάξεις  το ανάγλυφό σου.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να αλλάξεις το έδαφός σου.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadEditObject1">
-			<gamepadText>Πίεσε &lt;a&gt; για να προσθέσεις, προγραμματίσεις ή να επεξεργαστείς αντικείμενα.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να προσθέσεις, να προγραμματίσεις ή να αλλάξεις αντικείμενα.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadTerrainUpDown0">
-			<gamepadText>Πάτησε &lt;a&gt; για να ανυψώσεις ή να χαμηλώσεις  το ανάγλυφό σου.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να σηκώσεις ή να χαμηλώσεις το έδαφός σου.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadWater0">
-			<gamepadText>Πίεσε &lt;a&gt; για να προσθέσεις ή να αλλάξεις το νερό.</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για να προσθέσεις ή να αλλάξεις νερό.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadDeleteObjects0">
-			<gamepadText>Πάτησε &lt;a&gt; για να χρησιμοποιήσεις το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt;</gamepadText>
+			<gamepadText>Πάτησε &lt;a&gt; για το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt;</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadWorldSettings0">
@@ -178,196 +176,346 @@
 		</Crumb>
 		<!-- From gamepad tools back to tool menu -->
 		<Crumb id="ToolMenuEditObject4">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainPaint1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainUpDown1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainSmoothLevel1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuTerrainSpikeyHilly1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuWater1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="ToolMenuDeleteObjects1">
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="InGame3">
 			<!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-			<gamepadText>Πάτησε &lt;back&gt; για να επιστρέψεις στο Μενού Εργαλείων</gamepadText>
+			<gamepadText>Πάτησε &lt;back&gt; για να γυρίσεις στο Μενού Εργαλείων</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<!--  Mouse Tools, from every tool to every other tool -->
 		<Crumb id="MousePlay0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο Εκκίνηση &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+			<mouseText>Κάνε κλικ στο Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+      <touchText>Πάτησε Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</touchText>
 		</Crumb>
 		<Crumb id="InGame4">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο Εκκίνηση &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+			<mouseText>Κάνε κλικ στο Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+      <touchText>Πάτησε Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</touchText>
 		</Crumb>
 		<Crumb id="MouseHome0">
 			<gamepadText></gamepadText>
 			<mouseText>Κάνε κλικ στο Αρχικό Μενού &lt;homemenu&gt;</mouseText>
+      <touchText>Πάτησε Αρχικό Μενού &lt;homemenu&gt;</touchText>
 		</Crumb>
 		<Crumb id="HomeMenu3">
 			<gamepadText></gamepadText>
 			<mouseText>Κάνε κλικ στο Αρχικό Μενού &lt;homemenu&gt;</mouseText>
+      <touchText>Πάτησε Αρχικό Μενού &lt;homemenu&gt;</touchText>
 		</Crumb>
 		<Crumb id="MouseCameraMove1">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο Μετακίνηση Κάμερας &lt;cameramove&gt;</mouseText>
+			<mouseText>Κάνε κλικ στη Μετακίνηση Κάμερας &lt;cameramove&gt;</mouseText>
+      <touchText>Πάτησε Μετακίνηση Κάμερας &lt;cameramove&gt;</touchText>
 		</Crumb>
 		<Crumb id="MouseEditObject0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Αντικείμενο &lt;ObjectEdit&gt; στο μενού παρακάτω για να προσθέσεις ή να προγραμματίσεις αντικείμενα.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt; στο μενού κάτω για να προσθέσεις ή να προγραμματίσεις αντικείμενα.</mouseText>
+      <touchText>Πάτησε το εργαλείο Αντικειμένων &lt;ObjectEdit&gt; στο μενού κάτω για να προσθέσεις ή να προγραμματίσεις αντικείμενα.</touchText>
 		</Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ έξω από το μενού ή πάτησε [Esc] για να γυρίσεις στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Πάτησε έξω από το μενού για να γυρίσεις στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
 		<Crumb id="MousePaths0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Μονοπάτια &lt;paths&gt; στο μενού παρακάτω για να προσθέσεις ή να επεξεργαστείς τα μονοπάτια.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Μονοπατιών &lt;paths&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις μονοπάτια.</mouseText>
+      <touchText>Πάτησε το εργαλείο Μονοπατιών &lt;paths&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις μονοπάτια.</touchText>
 		</Crumb>
 		<Crumb id="MouseTerrainPaint0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Ανάγλυφο &lt;terrainpaint&gt; στο μενού παρακάτω για να προσθέσεις ή να χρωματίσεις το ανάγλυφο.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Εδάφους &lt;terrainpaint&gt; στο μενού κάτω για να προσθέσεις ή να βάψεις έδαφος.</mouseText>
+      <touchText>Πάτησε το εργαλείο Εδάφους &lt;terrainpaint&gt; στο μενού κάτω για να προσθέσεις ή να βάψεις έδαφος.</touchText>
 		</Crumb>
 		<Crumb id="MouseTerrainUpDown0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Ανάγλυφο Πάνω/Κάτω &lt;terrainUpDown&gt; στο μενού παρακάτω για να τροποποιήσεις  το ανάγλυφο.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Έδαφος Πάνω/Κάτω &lt;terrainUpDown&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Έδαφος Πάνω/Κάτω &lt;terrainUpDown&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
 		</Crumb>
 		<Crumb id="MouseTerrainSmoothLevel0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Ομαλοποίηση/Διαβάθμιση Ανάγλυφου &lt;terrainsmoothlevel&gt; στο μενού παρακάτω για να τροποποιήσεις το ανάγλυφό σου.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Ομαλό/Επίπεδο Έδαφος &lt;terrainsmoothlevel&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Ομαλό/Επίπεδο Έδαφος &lt;terrainsmoothlevel&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
 		</Crumb>
 		<Crumb id="MouseTerrainSpikeyHilly0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Αγκαθωτού/Λοφόδους Ανάγλυφου &lt;terrainspikeyhilly&gt; στο μενού παρακάτω για να τροποποιήσεις το ανάγλυφό σου.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Αιχμηρό/Λοφώδες Έδαφος &lt;terrainspikeyhilly&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Αιχμηρό/Λοφώδες Έδαφος &lt;terrainspikeyhilly&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
 		</Crumb>
 		<Crumb id="MouseWater0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Νερό &lt;water&gt; στο μενού παρακάτω για να προσθέσεις ή να αλλάξεις το νερό.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Νερού &lt;water&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις νερό.</mouseText>
+      <touchText>Πάτησε το εργαλείο Νερού &lt;water&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις νερό.</touchText>
 		</Crumb>
 		<Crumb id="MouseDeleteObjects0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο εργαλείο Διαγραφή Αντικειμένων &lt;deleteobjects&gt; στο μενού παρακάτω για να αφαιρέσεις γρήγορα αντικείμενα από τον κόσμο σου.</mouseText>
+			<mouseText>Κάνε κλικ στο εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt; στο μενού κάτω για να βγάλεις γρήγορα αντικείμενα από τον κόσμο σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt; στο μενού κάτω για να βγάλεις γρήγορα αντικείμενα από τον κόσμο σου.</touchText>
 		</Crumb>
 		<Crumb id="MouseWorldSettings0">
 			<gamepadText></gamepadText>
-			<mouseText>Κάνε κλικ στο Ρυθμίσεις Κόσμου &lt;worldsettings&gt; στο μενού παρακάτω.</mouseText>
+			<mouseText>Κάνε κλικ στις Ρυθμίσεις Κόσμου &lt;worldsettings&gt; στο μενού κάτω.</mouseText>
+      <touchText>Πάτησε Ρυθμίσεις Κόσμου &lt;worldsettings&gt; στο μενού κάτω.</touchText>
 		</Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+      <touchText>Πάτησε Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</mouseText>
+      <touchText>Πάτησε Παίξε &lt;play&gt; για να τρέξει το παιχνίδι σου.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο Αρχικό Μενού &lt;homemenu&gt;</mouseText>
+      <touchText>Πάτησε Αρχικό Μενού &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο Αρχικό Μενού &lt;homemenu&gt;</mouseText>
+      <touchText>Πάτησε Αρχικό Μενού &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στη Μετακίνηση Κάμερας &lt;cameramove&gt;</mouseText>
+      <touchText>Πάτησε Μετακίνηση Κάμερας &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt; στο μενού κάτω για να προσθέσεις ή να προγραμματίσεις αντικείμενα.</mouseText>
+      <touchText>Πάτησε το εργαλείο Αντικειμένων &lt;ObjectEdit&gt; στο μενού κάτω για να προσθέσεις ή να προγραμματίσεις αντικείμενα.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ έξω από το μενού ή πάτησε [Esc] για να γυρίσεις στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>Πάτησε έξω από το μενού για να γυρίσεις στο εργαλείο Αντικειμένων &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Μονοπατιών &lt;paths&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις μονοπάτια.</mouseText>
+      <touchText>Πάτησε το εργαλείο Μονοπατιών &lt;paths&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις μονοπάτια.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Εδάφους &lt;terrainpaint&gt; στο μενού κάτω για να προσθέσεις ή να βάψεις έδαφος.</mouseText>
+      <touchText>Πάτησε το εργαλείο Εδάφους &lt;terrainpaint&gt; στο μενού κάτω για να προσθέσεις ή να βάψεις έδαφος.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Έδαφος Πάνω/Κάτω &lt;terrainUpDown&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Έδαφος Πάνω/Κάτω &lt;terrainUpDown&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Ομαλό/Επίπεδο Έδαφος &lt;terrainsmoothlevel&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Ομαλό/Επίπεδο Έδαφος &lt;terrainsmoothlevel&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Αιχμηρό/Λοφώδες Έδαφος &lt;terrainspikeyhilly&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Αιχμηρό/Λοφώδες Έδαφος &lt;terrainspikeyhilly&gt; στο μενού κάτω για να αλλάξεις το έδαφός σου.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Νερού &lt;water&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις νερό.</mouseText>
+      <touchText>Πάτησε το εργαλείο Νερού &lt;water&gt; στο μενού κάτω για να προσθέσεις ή να αλλάξεις νερό.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στο εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt; στο μενού κάτω για να βγάλεις γρήγορα αντικείμενα από τον κόσμο σου.</mouseText>
+      <touchText>Πάτησε το εργαλείο Διαγραφής Αντικειμένων &lt;deleteobjects&gt; στο μενού κάτω για να βγάλεις γρήγορα αντικείμενα από τον κόσμο σου.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>Κάνε κλικ στις Ρυθμίσεις Κόσμου &lt;worldsettings&gt; στο μενού κάτω.</mouseText>
+      <touchText>Πάτησε Ρυθμίσεις Κόσμου &lt;worldsettings&gt; στο μενού κάτω.</touchText>
+    </Crumb>
 		<!--  Into pickers  -->
 		<Crumb id="MaterialPicker0">
-			<gamepadText>Πάτησε &lt;y&gt; για να επιλέξεις ένα νέο υλικό.</gamepadText>
-			<mouseText>Κάνε κλικ στο εικονίδιο επιλογής υλικών &lt;materialtype&gt; πάνω από το εικονίδιο των εργαλείων για να επιλέξεις ένα νέο υλικό.</mouseText>
+			<gamepadText>Πάτησε &lt;y&gt; για να διαλέξεις νέο υλικό.</gamepadText>
+			<mouseText>Κάνε κλικ στο εικονίδιο υλικών &lt;materialtype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέο υλικό.</mouseText>
+      <touchText>Πάτησε το εικονίδιο υλικών &lt;materialtype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέο υλικό.</touchText>
 		</Crumb>
 		<Crumb id="BrushPicker0">
-			<gamepadText>Πάτησε &lt;x&gt; για να επιλέξεις μια νέα βούρτσα.</gamepadText>
-			<mouseText>Κάνε κλικ στο εικονίδιο επιλογής  βούρτσας &lt;brushtype&gt; πάνω από το εικονίδιο του εργαλείου για να επιλέξεις μια νέα βούρτσα.</mouseText>
+			<gamepadText>Πάτησε &lt;x&gt; για να διαλέξεις νέα βούρτσα.</gamepadText>
+			<mouseText>Κάνε κλικ στο εικονίδιο βούρτσας &lt;brushtype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέα βούρτσα.</mouseText>
+      <touchText>Πάτησε το εικονίδιο βούρτσας &lt;brushtype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέα βούρτσα.</touchText>
 		</Crumb>
 		<Crumb id="WaterPicker0">
-			<gamepadText>Πάτησε &lt;y&gt; για να επιλέξεις ένα νέο χρώμα για το νερό.</gamepadText>
-			<mouseText>Κάνε κλικ στο εικονίδιο επιλογής νερού &lt;watertype&gt; πάνω από το εικονίδιο του εργαλείου για να επιλέξεις ένα νέο χρώμα για το νερό.</mouseText>
+			<gamepadText>Πάτησε &lt;y&gt; για να διαλέξεις νέο χρώμα νερού.</gamepadText>
+			<mouseText>Κάνε κλικ στο εικονίδιο νερού &lt;watertype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέο χρώμα νερού.</mouseText>
+      <touchText>Πάτησε το εικονίδιο νερού &lt;watertype&gt; πάνω από το εικονίδιο του εργαλείου για να διαλέξεις νέο χρώμα νερού.</touchText>
 		</Crumb>
 		<!--  Out of pickers  -->
 		<Crumb id="MouseTerrainPaint1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για την επιλογή υλικού και πάτησε το πλήκτρο &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να επιλέξεις υλικό, πάτησε  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε υλικό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε υλικό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις υλικό, πάτησε για επιλογή.</touchText>
 		</Crumb>
 		<Crumb id="MouseWater1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να διαλέξεις το νερό και πίεσε &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να επιλέξεις το νερό, πάτησε το πλήκτρο  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε νερό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε νερό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις νερό, πάτησε για επιλογή.</touchText>
 		</Crumb>
 		<Crumb id="MouseTerrainPaint2">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να διαλέξεις  βούρτσα και πάτησε το πλήκτρο &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να διαλέξεις βούρτσα, πάτησε  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε βούρτσα και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε βούρτσα και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις βούρτσα, πάτησε για επιλογή.</touchText>
 		</Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>Με τις σκανδάλες διάλεξε υλικό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+      <mouseText>Με [leftarrow][rightarrow] διάλεξε υλικό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις υλικό, πάτησε για επιλογή.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>Με τις σκανδάλες διάλεξε νερό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+      <mouseText>Με [leftarrow][rightarrow] διάλεξε νερό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις νερό, πάτησε για επιλογή.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>Με τις σκανδάλες διάλεξε βούρτσα και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+      <mouseText>Με [leftarrow][rightarrow] διάλεξε βούρτσα και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις βούρτσα, πάτησε για επιλογή.</touchText>
+    </Crumb>
 		<Crumb id="GamepadTerrainPaint1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για την επιλογή υλικού και πάτησε το πλήκτρο &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να επιλέξεις υλικό, πάτησε  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε υλικό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε υλικό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις υλικό, πάτησε για επιλογή.</touchText>
 		</Crumb>
 		<Crumb id="GamepadWater1">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να διαλέξεις το νερό και πίεσε &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να επιλέξεις το νερό, πάτησε το πλήκτρο  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε νερό και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε νερό και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις νερό, πάτησε για επιλογή.</touchText>
 		</Crumb>
 		<Crumb id="GamepadTerrainPaint2">
-			<gamepadText>Χρησιμοποίησε τις σκανδάλες για να διαλέξεις  βούρτσα και πάτησε το πλήκτρο &lt;a&gt; για να επιλέξεις.</gamepadText>
-			<mouseText>Χρησιμοποίησε  [leftarrow][rightarrow] για να διαλέξεις βούρτσα, πάτησε  [Enter] ή κάνε κλικ για να επιλέξεις.</mouseText>
+			<gamepadText>Με τις σκανδάλες διάλεξε βούρτσα και πάτησε &lt;a&gt; για επιλογή.</gamepadText>
+			<mouseText>Με [leftarrow][rightarrow] διάλεξε βούρτσα και πάτησε [Enter] ή κάνε κλικ για επιλογή.</mouseText>
+      <touchText>Σύρε για να βρεις βούρτσα, πάτησε για επιλογή.</touchText>
 		</Crumb>
 		<Crumb id="ToolMenuEditObject5">
 			<gamepadText>Πάτησε &lt;b&gt; για έξοδο.</gamepadText>
-			<mouseText>Πάτησε  [ESC] ή να κάνε κλικ μακριά από το μενού.</mouseText>
+			<mouseText>Πάτησε [ESC] ή κάνε κλικ έξω από το μενού.</mouseText>
+      <touchText>Πάτησε [ESC] ή πάτησε έξω από το μενού.</touchText>
 		</Crumb>
 		<!-- From HomeMenu -->
 		<Crumb id="MainMenu5">
 			<gamepadText>Επίλεξε το Κεντρικό Μενού.</gamepadText>
 			<mouseText>Κάνε κλικ στο Κεντρικό Μενού.</mouseText>
+      <touchText>Πάτησε Κεντρικό Μενού.</touchText>
 		</Crumb>
 		<Crumb id="InGame6">
 			<gamepadText>Επίλεξε Επανεκκίνηση Κόσμου.</gamepadText>
-			<mouseText>Κάνε κλικ στο Επανεκκίνηση Κόσμου.</mouseText>
+			<mouseText>Κάνε κλικ στην Επανεκκίνηση Κόσμου.</mouseText>
+      <touchText>Πάτησε Επανεκκίνηση Κόσμου.</touchText>
 		</Crumb>
 		<Crumb id="ToolMenuEditObject6">
 			<gamepadText>Επίλεξε Επεξεργασία Κόσμου.</gamepadText>
-			<mouseText>Κάνε κλικ στο Επεξεργασία Κόσμου.</mouseText>
+			<mouseText>Κάνε κλικ στην Επεξεργασία Κόσμου.</mouseText>
+      <touchText>Πάτησε Επεξεργασία Κόσμου.</touchText>
 		</Crumb>
 		<Crumb id="MouseCameraMove2">
 			<gamepadText>Επίλεξε Επεξεργασία Κόσμου.</gamepadText>
-			<mouseText>Κάνε κλικ στο Επεξεργασία Κόσμου.</mouseText>
+			<mouseText>Κάνε κλικ στην Επεξεργασία Κόσμου.</mouseText>
+      <touchText>Πάτησε Επεξεργασία Κόσμου.</touchText>
 		</Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>Επίλεξε Επεξεργασία Κόσμου.</gamepadText>
+      <mouseText>Κάνε κλικ στην Επεξεργασία Κόσμου.</mouseText>
+      <touchText>Πάτησε Επεξεργασία Κόσμου.</touchText>
+    </Crumb>
 		<Crumb id="LoadLevelMenu1">
-			<gamepadText>Επίλεξε Φόρτωσε Κόσμο.</gamepadText>
-			<mouseText>Κάνε κλικ στο Φόρτωσε Κόσμο.</mouseText>
-		</Crumb>
-		<Crumb id="SharingHub2">
-			<gamepadText>Επίλεξε το Μοιραστείτε με Φίλους.</gamepadText>
-			<mouseText>Κάνε κλικ στο Μοιραστείτε με Φίλους.</mouseText>
+			<gamepadText>Επίλεξε Φόρτωση Κόσμου.</gamepadText>
+			<mouseText>Κάνε κλικ στη Φόρτωση Κόσμου.</mouseText>
+      <touchText>Πάτησε Φόρτωση Κόσμου.</touchText>
 		</Crumb>
 		<!-- Into Add Item -->
 		<Crumb id="AddItem0">
-			<gamepadText>Μετακίνησε το δρομέα στο σημείο όπου θέλεις να προσθέσεις ένα νέο αντικείμενο και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
-			<mouseText>Αριστερό κλικ &lt;leftmouse&gt; οπουδήποτε στο έδαφος για να προσθέσεις ένα νέο αντικείμενο.</mouseText>
+			<gamepadText>Πήγαινε τον κέρσορα εκεί που θέλεις το νέο αντικείμενο και πάτησε &lt;a&gt;.</gamepadText>
+			<mouseText>Κάνε αριστερό κλικ &lt;leftmouse&gt; οπουδήποτε στο έδαφος για να προσθέσεις ένα νέο αντικείμενο.</mouseText>
+      <touchText>Πάτησε δύο φορές οπουδήποτε στο έδαφος για να προσθέσεις ένα νέο αντικείμενο.</touchText>
 		</Crumb>
 		<!-- From mouse world settings -->
 		<Crumb id="MouseCameraMove3">
 			<gamepadText></gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο μενού του εργαλείου.</mouseText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Μενού Εργαλείων.</mouseText>
 		</Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Πάτησε [ESC] ή πάτησε έξω από το μενού για να γυρίσεις στο Μενού Εργαλείων.</touchText>
+    </Crumb>
 		<!-- To and From Programming -->
 		<Crumb id="Programming1">
-			<gamepadText>Πίεσε &lt;B&gt; για να επιστρέψεις.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να πας πίσω.</mouseText>
+			<gamepadText>Πάτησε &lt;B&gt; για να γυρίσεις πίσω.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις πίσω.</mouseText>
+      <touchText>Πάτησε στο φόντο ή πάτησε [ESC] για να γυρίσεις πίσω.</touchText>
 		</Crumb>
 		<Crumb id="GamepadEditObjectFocus1">
-			<gamepadText>Μετακίνησε τον κέρσορα στο χαρακτήρα.</gamepadText>
+			<gamepadText>Πήγαινε τον κέρσορα στον χαρακτήρα.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="GamepadEditObject2">
-			<gamepadText>Μετακίνησε τον κέρσορα σε έναν κενό χώρο.</gamepadText>
+			<gamepadText>Πήγαινε τον κέρσορα σε έναν κενό χώρο.</gamepadText>
 			<mouseText></mouseText>
 		</Crumb>
 		<Crumb id="Programming2">
-			<gamepadText>Πάτησε  &lt;Y&gt;  για να μπεις στον προγραμματισμό.</gamepadText>
-			<mouseText>Κάνε δεξί κλικ στο χαρακτήρα και επίλεξε Προγραμματισμός.</mouseText>
+			<gamepadText>Πάτησε &lt;Y&gt; για να μπεις στον Προγραμματισμό.</gamepadText>
+			<mouseText>Κάνε δεξί κλικ στον χαρακτήρα και διάλεξε Προγραμματισμός.</mouseText>
+      <touchText>Πάτησε δύο φορές το αντικείμενο και διάλεξε Προγραμματισμός.</touchText>
 		</Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>Πάτησε &lt;Y&gt; για να μπεις στον Προγραμματισμό.</gamepadText>
+      <mouseText>Κάνε δεξί κλικ στον χαρακτήρα και διάλεξε Προγραμματισμός.</mouseText>
+      <touchText>Πάτησε δύο φορές το αντικείμενο και διάλεξε Προγραμματισμός.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>Πάτησε Προγραμματισμός.</touchText>
+    </Crumb>
 		<Crumb id="MouseEditObject2">
-			<gamepadText>Πίεσε &lt;B&gt; για να κλείσεις και να επιστρέψεις στο Μενού Επεξεργασίας.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Μενού Επεξεργασίας.</mouseText>
+			<gamepadText>Πάτησε &lt;B&gt; για να κλείσεις και να γυρίσεις στο Μενού Επεξεργασίας.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</mouseText>
+      <touchText>Πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</touchText>
 		</Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>Πάτησε &lt;B&gt; για να κλείσεις και να γυρίσεις στο Μενού Επεξεργασίας.</gamepadText>
+      <mouseText>Πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</mouseText>
+      <touchText>Πάτησε στο φόντο ή πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</touchText>
+    </Crumb>
 		<Crumb id="GamepadEditObject3">
-			<gamepadText>Πίεσε &lt;B&gt; για να κλείσεις και να επιστρέψεις στο Μενού Επεξεργασίας.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Μενού Επεξεργασίας.</mouseText>
+			<gamepadText>Πάτησε &lt;B&gt; για να κλείσεις και να γυρίσεις στο Μενού Επεξεργασίας.</gamepadText>
+			<mouseText>Πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</mouseText>
+      <touchText>Πάτησε [ESC] για να γυρίσεις στο Μενού Επεξεργασίας.</touchText>
 		</Crumb>
 		<!--  Transitions that don't make sense  -->
 		<Crumb id="HomeMenu5">
@@ -380,4 +528,5 @@
 		</Crumb>
 	</Crumbs>
 </CrumbList>
+
 

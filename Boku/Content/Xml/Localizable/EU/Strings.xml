@@ -1,0 +1,1400 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <foo>Foo katea</foo>
+
+  <actorNames>
+    <balloon>Globoa</balloon>
+    <bigYucca1>Zuhaitza</bigYucca1>
+    <boku>Kodu</boku>
+    <bullet>Munizioa</bullet>
+    <cloud>Hodeia</cloud>
+    <castle>Gaztelua</castle>
+    <coin>Txanpona</coin>
+    <cycle>Motorra</cycle>
+    <soccerBall>Pilota</soccerBall>
+    <daisy>Bitxilorea</daisy>
+    <drum>Danborra</drum>
+    <factory>Lantegia</factory>
+    <floatBot>Ontzia</floatBot>
+    <flower>Lorea</flower>
+    <flyFish>Arrain hegalaria</flyFish>
+    <fruit>Sagarra</fruit>
+    <heart>Bihotza</heart>
+    <hut>Txabola</hut>
+    <iceBerg>Izeberga</iceBerg>
+    <jet>Jet</jet>
+    <light>Argia</light>
+    <mine>Mina</mine>
+    <popsy>Popsy</popsy>
+    <puck>Diskoa</puck>
+    <pushPad>Bultza-plaka</pushPad>
+    <rock>Arroka</rock>
+    <rockLowValue>Ignea</rockLowValue>
+    <rockHighValue>Sedimentarioa</rockHighValue>
+    <rockLowValueUnknown>Ezezaguna (ignea)</rockLowValueUnknown>
+    <rockHighValueUnknown>Ezezaguna (sedimentarioa)</rockHighValueUnknown>
+    <rockUnknown>Arroka ezezaguna</rockUnknown>
+    <saucer>Platertxoa</saucer>
+    <sputnik>Sputnik</sputnik>
+    <star>Izarra</star>
+    <stick>Makila</stick>
+    <sub>Urpekontzia</sub>
+    <swimFish>Arraina</swimFish>
+    <turtle>Dortoka</turtle>
+    <terraCannon>Kanoia</terraCannon>
+    <wayPoint>Bidea</wayPoint>
+    <windBlimp>Zepelina</windBlimp>
+    <wisp>Wisp</wisp>
+    <pipestraight>Hodi zuzena</pipestraight>
+    <pipecross>Gurutze-hodia</pipecross>
+    <pipecorner>Izkina-hodia</pipecorner>
+    <yucca1>Zuhaitza</yucca1>
+    <yucca2>Zuhaitza</yucca2>
+    <yucca3>Zuhaitza</yucca3>
+    <pathGeneric>arrunta</pathGeneric>
+    <pathRoad>errepidea</pathRoad>
+    <pathWall>horma</pathWall>
+    <pathVeggie>landaredia</pathVeggie>
+    <rover>Rover</rover>
+    <clam>Txirla</clam>
+    <lilypad>Nenufarra</lilypad>
+    <seagrass>Itsas belarra</seagrass>
+    <octopus>Olagarroa</octopus>
+    <starfish>Itsas izarra</starfish>
+    <fan>Haizagailua</fan>
+    <inkjet>Tinta-hodeia</inkjet>
+  </actorNames>
+
+  <colorNames>
+    <white>Zuria</white>
+    <black>Beltza</black>
+    <grey>Grisa</grey>
+    <red>Gorria</red>
+    <green>Berdea</green>
+    <blue>Urdina</blue>
+    <orange>Laranja</orange>
+    <yellow>Horia</yellow>
+    <purple>Morea</purple>
+    <pink>Arrosa</pink>
+    <brown>Marroia</brown>
+  </colorNames>
+
+  <tutorial>
+    <continue>Jarraitu</continue>
+    <back>Atzera</back>
+    <exitTutorial>Irten tutorialetik</exitTutorial>
+  </tutorial>
+
+  <auth>
+    <signInTitle>Hasi saioa</signInTitle>
+    <signOutTitle>Amaitu saioa</signOutTitle>
+    <newUserTitle>Gehitu sortzaile berria</newUserTitle>
+    
+    <creator>Sortzailea</creator>
+    <currentlySignedInAs>Saio hau hasita dago :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>PIN baliogabea</pinError>
+    <pinTooShort>Laburregia: 4 digitu izan behar ditu.</pinTooShort>
+    <pinTooSimple>Errazegia.</pinTooSimple>
+
+    <keepSignedIn>Mantendu saioa Kodu ixtean.</keepSignedIn>
+
+    <ok>Ados</ok>
+    <cancel>Utzi</cancel>
+    <signOut>Amaitu saioa</signOut>
+
+    <helpText>Ongi etorri Kodu-ren saio-hasierako orrira.  Elkarrizketa-koadro honetan kontu berri bat sor dezakezu, edo lehendik dagoen batean saioa hasi.
+
+Kontu berri bat sortzeko, aukeratu sortzaile-izen bat eta PIN zenbaki bat.  Sortzaile-izena zure munduetan agertuko da.  Horri esker, zure munduak aurkitu ahal izango dituzu bai Kodu-n bai Kodu komunitatearen webgunean.  Zure segurtasunerako, sarean erabili zure izena bakarrik edo, hobeto, ezizen bat.  Ez erabili abizena, helbide elektronikoa edo sarean identifikatzeko balio dezakeen beste daturik, izen hau ikusgai egongo baita munduak Kodu komunitatearen gunera igotzen badituzu.
+
+PIN zenbakiak 4 digitu izan behar ditu.  Zure pasahitz pribatua da.  1111 edo 1234 bezalako eredu errazak ez dira onartzen.
+
+Kontua sortu ondoren, sortzaile-izen eta PIN berarekin has dezakezu saioa.
+
+Nahi baduzu, ez sortu konturik.  Kasu horretan, sakatu 'Ados' eta gonbidatu-kontuan sartuko zara.
+
+Edozein unetan kontu berri bat sortu nahi baduzu, aukeratu sortzaile-izen eta PIN berri bat.</helpText>
+
+    <helpTextShort>Zure segurtasunerako, sarean erabili zure izena bakarrik edo, hobeto, ezizen bat.  Ez erabili abizena, helbide elektronikoa edo sarean identifikatzeko balio dezakeen beste daturik.</helpTextShort>
+  </auth>
+  
+  <mainMenu>
+    <mainMenu></mainMenu>
+    <resume>JARRAITU</resume>
+    <new>MUNDU BERRIA</new>
+    <play>KARGATU MUNDUA</play>
+    <import>INPORTATU MAHAIGAINETIK</import>
+    <options>AUKERAK</options>
+    <help>LAGUNTZA</help>
+    <exit>IRTEN KODUTIK</exit>
+    <paused>Kodu pausatuta.  Leheneratu zabalera osora jarraitzeko.</paused>
+  </mainMenu>
+
+  <programming>
+    <page>Orria</page>
+    <back>Atzera</back>
+    <save>Gorde</save>
+    <fullScreen>Pantaila osoa</fullScreen>
+    <thoughtBalloonSequential>Pentsamendu-globoa, lerroak hurrenkeran</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Pentsamendu-globoa, lerroak ausaz</thoughtBalloonRandom>
+
+    <triggerAtBeginning>Bat etorri entzun bezain laster.</triggerAtBeginning>
+    <triggerAtEnd>Bat etorri entzun ondoren.</triggerAtEnd>
+
+    <when>NOIZ</when>
+    <do>EGIN</do>
+
+    <help>Laguntza</help>
+    <cutTile>Ebaki fitxa</cutTile>
+    <copyTile>Kopiatu fitxa</copyTile>
+    <pasteTile>Itsatsi fitxa</pasteTile>
+    <cutRow>Ebaki errenkada</cutRow>
+    <copyRow>Kopiatu errenkada</copyRow>
+    <pasteRow>Itsatsi errenkada</pasteRow>
+    <cutPage>Ebaki orria</cutPage>
+    <copyPage>Kopiatu orria</copyPage>
+    <pastePage>Itsatsi orria</pastePage>
+  </programming>
+
+  <miniHub>
+    <minihub>Hasiera-menua</minihub>
+    <emptyLevel>Mundu berria</emptyLevel>
+    <reset>Jolastu mundua</reset>
+    <edit>Editatu mundua</edit>
+    <save>Gorde nire mundua</save>
+    <load>Kargatu mundua</load>
+    <print>Inprimatu mailaren kodea</print>
+    <quit>Irten menu nagusira</quit>
+
+  </miniHub>
+
+  <toolBar>
+    <home>Hasiera-menua</home>
+    <runGame>Jolastu</runGame>
+    <cameraMove>Kokatu eta biratu kamera</cameraMove>
+    <objectEdit>Gehitu, editatu eta programatu objektua</objectEdit>
+    <paths>Gehitu eta editatu bideak</paths>
+    <terrainPaint>Margotu lurraren materiala</terrainPaint>
+    <terrainRaiseLower>Igo eta jaitsi lurra</terrainRaiseLower>
+    <terrainSmoothLevel>Leundu eta berdindu lurra</terrainSmoothLevel>
+    <terrainSpikeyHilly>Zimurtu lurra</terrainSpikeyHilly>
+    <waterRaiseLower>Gehitu, igo edo jaitsi ura</waterRaiseLower>
+    <deleteObjects>Ezabatu objektua</deleteObjects>
+    <worldTweak>Aldatu munduaren ezarpenak</worldTweak>
+  </toolBar>
+
+  <mouseEdit>
+    <addObject>Gehitu objektua</addObject>
+    <worldTweak>Aldatu munduaren ezarpenak</worldTweak>
+    <paste>Itsatsi</paste>
+    <empty>hutsik</empty>
+
+    <rename>Aldatu izena</rename>
+    <program>Programatu</program>
+    <objectTweak>Aldatu ezarpenak</objectTweak>
+    <cut>Ebaki</cut>
+    <copy>Kopiatu</copy>
+    <size>Aldatu tamaina</size>
+    <rotate>Biratu</rotate>
+    <height>Aldatu altuera</height>
+
+    <sizeValue>Tamaina</sizeValue>
+    <rotationValue>Biraketa</rotationValue>
+    <heightValue>Altuera</heightValue>
+
+    <addNodePlain>Gehitu bide arrunta</addNodePlain>
+    <addNodeRoad>Gehitu errepidea</addNodeRoad>
+    <addNodeWall>Gehitu horma</addNodeWall>
+    <addNodeFlora>Gehitu landaredia</addNodeFlora>
+
+    <addMore>Gehitu nodo gehiago</addMore>
+    <type>Aldatu mota</type>
+    <delete>Ezabatu</delete>
+    <directions>Aldatu norabidea</directions>
+    <split>Zatitu</split>
+
+  </mouseEdit>
+
+  <shareHub>
+    <appName>Kodu Game Lab</appName>
+  </shareHub>
+
+  <loadLevelMenu>
+    <localTitle>LOKALA</localTitle>
+
+    <noMatch>Ez dago bilaketarekin bat datorren mundurik</noMatch>
+    <noLevels>Ez da mundurik aurkitu</noLevels>
+    <searching>Bilatzen...</searching>
+    <date>Data</date>
+
+    <title>IZENBURUA</title>
+    <tags>Etiketak</tags>
+    <creator>SORTZAILEA</creator>
+    <description>DESKRIBAPENA</description>
+    <editTags>Editatu etiketak</editTags>
+    <delete>Ezabatu</delete>
+    <sortBy>Ordena:</sortBy>
+    <authoredBy>egilea:</authoredBy>
+    <playLevel>Jolastu</playLevel>
+    <editLevel>Editatu</editLevel>
+    <export>Esportatu</export>
+    <exportDialogTitle>Non esportatu nahi duzu fitxategia?</exportDialogTitle>
+    <exportMultiDialogTitle>Non esportatu nahi duzu fitxategia (erantsitako maila guztiak barne)?</exportMultiDialogTitle>
+    <videoOut>Bideo-irteera</videoOut>
+    <attach>Erantsi</attach>
+    <back>Atzera</back>
+    <showMyWorlds>Nire munduak</showMyWorlds>
+    <showDownloads>Deskargak</showDownloads>
+    <showLessons>Ikasgaiak</showLessons>
+    <showSamples>Adibideak</showSamples>
+    <showStarterWorlds>Hasierakoak</showStarterWorlds>
+    <showAll>Denak</showAll>
+
+    <sortDate>Data</sortDate>
+    <sortCreator>Sortzailea</sortCreator>
+    <sortTitle>Izenburua</sortTitle>
+    <sortRank>Sailkapena</sortRank>
+
+    <loadingLevelMessage>Mundua kargatzen, itxaron...</loadingLevelMessage>
+    <deletingLevelMessage>Mundua ezabatzen, itxaron...</deletingLevelMessage>
+
+    <levelNotFirstMessage>Maila honetara beste maila batzuk lotuta daude.  Kateko lehen maila kargatu nahi duzu?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Maila hau hautsitako estekak dituen kate batean dago; baliteke maila batzuk ondo ez lotzea.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Ezin dira mailak zirkuluan lotu.  Lotu kate honetan ez dagoen maila bat.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Maila horretara lotura bat dago jada.  Jarraituz gero, aurreko lotura kenduko da.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Izen edo bertsio berria antzeman da.
+      Beste mailetarako estekak mantendu nahi dituzu?
+      ‘Ez’ aukeratuz gero, maila honetako lotura guztiak ezabatuko dira.</preserveLinksMessage>
+    <brokenLevelExportMessage>Maila honek hautsitako estekak ditu.  Editatu maila eta eguneratu edo kendu estekak esportatu aurretik.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Maila honek hautsitako estekak ditu.  Editatu maila eta eguneratu edo kendu estekak partekatu aurretik.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>Maila honek lotutako mailak zituen erantsita.  Erantsitako maila guztiak deskargatu dira.</confirmLinkedDownloadMessage>
+  </loadLevelMenu>
+
+  <inGame>
+    <saveRequiredBeforeLink>Maila honetan gorde gabeko aldaketak daude.  Gorde orain eta jarraitu?</saveRequiredBeforeLink>
+    <nextLevelNotFound>"Hurrengo maila" fitxa exekutatu da, baina mundu honen hurrengo mailaren propietatea falta da edo baliogabea da.  Eguneratu esteka edo saiatu maila berriro deskargatzen.</nextLevelNotFound>
+    <previousLevelNotFound>"Aurreko maila" fitxa exekutatu da, baina maila honetara ez dago beste mailarik lotuta (edo lotura baliogabea da).  Eguneratu esteka edo saiatu maila berriro deskargatzen.</previousLevelNotFound>  
+  </inGame>
+
+  <tools>
+    <heightMapTool>Igo/Jaitsi</heightMapTool>
+    <noiseTool>Zimurtu/Leundu</noiseTool>
+    <levelTool>Berdindu</levelTool>
+    <addTool>Materiala</addTool>
+    <waterAdd>Ura</waterAdd>
+    <delObjTool>Ezabatu gauzak</delObjTool>
+    <tooManyLights>Barkatu, ezin duzu argi gehiago gehitu.  Mundu bakoitzak 8 argi izan ditzake gehienez.</tooManyLights>
+    <balloonText>&lt;y&gt; Programatu
+&lt;a&gt; Hartu</balloonText>
+    <balloonTextMouse>&lt;rightmouse&gt; Programatu
+&lt;leftmouse&gt; Arrastatu</balloonTextMouse>
+    <balloonTextTouch>&lt;rotate&gt; Biratu
+      &lt;pinch&gt; Eskalatu</balloonTextTouch>
+  </tools>
+
+  <editWorldParams>
+    <changeHistoryTitle>Aldaketen historia</changeHistoryTitle>
+    <viewHistory>Ikusi</viewHistory>
+    <clearHistory>Ezabatu dena</clearHistory>
+    <noHistory>Mundu honek ez du historiarik.</noHistory>
+
+    <glassWallsCheckbox>Beirazko hormak</glassWallsCheckbox>
+    <cameraMode>Kamera-modua</cameraMode>
+    <cameraModeFixedPosition>Kokapen finkoa</cameraModeFixedPosition>
+    <cameraModeFixedOffset>Distantzia finkoa</cameraModeFixedOffset>
+    <cameraModeFree>Askea</cameraModeFree>
+    <startingCameraCheckbox>Hasierako kamera</startingCameraCheckbox>
+    <setCamera>Ezarri kamera</setCamera>
+    <cameraSpringStrength>Kamera-malgukiaren indarra</cameraSpringStrength>
+    <showCompassCheckbox>Erakutsi iparrorratza</showCompassCheckbox>
+    <showResourceMeterCheckbox>Erakutsi baliabide-neurgailua</showResourceMeterCheckbox>
+    <enableResourceLimitingCheckbox>Gaitu baliabide-muga</enableResourceLimitingCheckbox>
+    <waveHeight>Olatuen altuera</waveHeight>
+    <waterStrength>Uraren indarra</waterStrength>
+    <skyPictureList>Zerua</skyPictureList>
+    <lightRigPictureList>Argiztapena</lightRigPictureList>
+    <windMin>Haize minimoa</windMin>
+    <windMax>Haize maximoa</windMax>
+
+    <preGame>Jokoa hasteko:</preGame>
+    <nothing>Ezer ez</nothing>
+    <countdown>Atzerakontua</countdown>
+    <countdownWithDesc>Deskribapena atzerakontuarekin</countdownWithDesc>
+    <levelTitle>Munduaren izenburua</levelTitle>
+    <levelDesc>Munduaren deskribapena</levelDesc>
+
+    <debugPathFollow>Araztu bide-jarraipena</debugPathFollow>
+    <debugDisplayCollisions>Araztu talka-datuak</debugDisplayCollisions>
+    <debugDisplayLinesOfPerception>Araztu ikus- eta entzun-lerroak</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Araztu uneko programazio-orria</debugDisplayCurrentPage>
+    <foleyVolume>Efektuen bolumena</foleyVolume>
+    <musicVolume>Musikaren bolumena</musicVolume>
+
+    <scoreVisibility>Puntuazioaren ikusgaitasuna:</scoreVisibility>
+    <scorePersistence>Puntuazioa mantendu:</scorePersistence>
+    <loudLabel>Nabarmena, etiketaz</loudLabel>
+    <loud>Nabarmena</loud>
+    <quietLabel>Isila, etiketaz</quietLabel>
+    <quiet>Isila</quiet>
+    <on>Piztuta</on>
+    <off>Itzalita</off>
+
+    <guiButtonVisibility>Pantailako botoiak:</guiButtonVisibility>
+    <labeledButton>Etiketaduna</labeledButton>
+    <solidButton>Etiketarik gabe</solidButton>
+    
+    <showVirtualController>Erakutsi aginte birtuala</showVirtualController>
+
+    <nextLevel>Hurrengo maila</nextLevel>
+    <noLevelSelected>Ez da mailarik aukeratu</noLevelSelected>
+    <clearNextLevel>Garbitu</clearNextLevel>
+  </editWorldParams>
+
+  <skyGradientNames>
+    <grassAndSky>1</grassAndSky>
+    <space>2</space>
+    <rampBW>3</rampBW>
+    <pink>4</pink>
+    <venus>5</venus>
+    <sunset>6</sunset>
+    <mars>7</mars>
+    <blues>8</blues>
+    <mars2>9</mars2>
+    <twilight>10</twilight>
+    <G1>11</G1>
+    <G2>12</G2>
+    <G3>13</G3>
+    <G4>14</G4>
+    <G5>15</G5>
+    <G6>16</G6>
+    <G7>17</G7>
+    <G8>18</G8>
+    <G9>19</G9>
+    <G10>20</G10>
+    <G11>21</G11>
+  </skyGradientNames>
+
+  <lightRigNames>
+    <day>Eguna</day>
+    <night>Gaua</night>
+    <space>Espazioa</space>
+    <dream>Ametsa</dream>
+    <venus>Artizarra</venus>
+    <mars>Marte</mars>
+    <dark>Iluna</dark>
+    <realdark>Oso iluna</realdark>
+  </lightRigNames>
+
+  <editObjectParams>
+    <help>Laguntza</help>
+    <back>Atzera</back>
+    <pushRange>Bultzada-irismena</pushRange>
+    <pushStrength>Bultzada-indarra</pushStrength>
+    <renameTitle>Aldatu pertsonaiaren izena</renameTitle>
+    <rename>Aldatu izena</rename>
+    <lightrange>Argiaren irismena</lightrange>
+    <immobile>Mugiezina</immobile>
+    <invulnerable>Zauriezina</invulnerable>
+    <creatable>Sortzeko modukoa</creatable>
+    <maxCreated>Gehienez sortuta</maxCreated>
+    <mute>Mutua</mute>
+    <stayAboveWater>Egon uraren gainean</stayAboveWater>
+    <hearing>Entzumena</hearing>
+    <nearByDistance>'Gertu' distantzia</nearByDistance>
+    <farAwayDistance>'Urrun' distantzia</farAwayDistance>
+    <showSensors>Erakutsi sentsoreak</showSensors>
+    <showHitPoints>Erakutsi osasun-puntuak</showHitPoints>
+    <maxHitPoints>Gehienezko osasun-puntuak</maxHitPoints>
+    <camouflaged>Kamuflajea</camouflaged>
+    <kickStrength>Ostikadaren indarra</kickStrength>
+    <kickRate>Ostikaden maiztasuna</kickRate>
+    <reScale>Tamaina-eskala</reScale>
+    <holdDistance>Eusteko distantzia</holdDistance>
+    <movementSpeedMultiplier>Aurreranzko abiadura-biderkatzailea</movementSpeedMultiplier>
+    <turningSpeedMultiplier>Biratze-abiadura biderkatzailea</turningSpeedMultiplier>
+    <linearAccelerationMultiplier>Aurreranzko azelerazio-biderkatzailea</linearAccelerationMultiplier>
+    <turningAccelerationMultiplier>Biratze-azelerazio biderkatzailea</turningAccelerationMultiplier>
+    <verticalSpeedMultiplier>Abiadura bertikalaren biderkatzailea</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Azelerazio bertikalaren biderkatzailea</verticalAccelerationMultiplier>
+    <bounciness>Errebote-gaitasuna</bounciness>
+    <friction>Marruskadura</friction>
+
+    <blipDamage>Tirotxoen kaltea</blipDamage>
+    <blipReloadTime>Tirotxoen birkarga-denbora</blipReloadTime>
+    <blipSpeed>Tirotxoen abiadura</blipSpeed>
+    <blipRange>Tirotxoen irismena</blipRange>
+    <blipsInAir>Tirotxoak aldi berean</blipsInAir>
+
+    <missileDamage>Misilen kaltea</missileDamage>
+    <missileReloadTime>Misilen birkarga-denbora</missileReloadTime>
+    <missileSpeed>Misilen abiadura</missileSpeed>
+    <missileRange>Misilen irismena</missileRange>
+    <missilesInAir>Misilak aldi berean</missilesInAir>
+    <missileTrails>Misilen kea</missileTrails>
+
+    <shieldEffects>Ezkutu-efektuak</shieldEffects>
+    <invisible>Ikusezina</invisible>
+    <ignored>Mamua</ignored>
+
+    <glowAmt>Distiraren indarra</glowAmt>
+    <glowLights>Distiraren argiaren indarra</glowLights>
+    <glowEmission>Norberaren argiztapena</glowEmission>
+    <displayLOS>Araztu oztopoetarako lerroak</displayLOS>
+    <displayLOP>Araztu ikus- eta entzun-lerroak</displayLOP>
+    <displayCurrentPage>Erakutsi uneko programazio-orria.</displayCurrentPage>
+
+  </editObjectParams>
+
+  <optionsParams>
+    <showToolTips>Erakutsi argibideak</showToolTips>
+    <showHints>Erakutsi aholkuak</showHints>
+    <restoreDisabledHints>Berrezarri desgaitutako aholkuak</restoreDisabledHints>
+    <showFramerate>Erakutsi fotograma-tasa</showFramerate>
+    <modalToolMenu>Aginteko tresna-menua modala</modalToolMenu>
+    <buttonIcons>Aginteko botoien ikonoak</buttonIcons>
+    <buttonIconsAuto>Agintearen araberakoa</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Laguntza-testuaren kopurua</helpLevel>
+    <lowHelp>Bat ere ez</lowHelp>
+    <midHelp>Zerbait</midHelp>
+    <highHelp>Denak</highHelp>
+    <language>Hizkuntza</language>
+    <invertYAxis>Alderantzikatu palanka robota gora/behera:</invertYAxis>
+    <invertXAxis>Alderantzikatu palanka robota biratzeko:</invertXAxis>
+    <invertCamY>Alderantzikatu palanka kamera okertzeko:</invertCamY>
+    <invertCamX>Alderantzikatu palanka kamera biratzeko:</invertCamX>
+    <terrainSpeed>Lurra editatzeko abiadura</terrainSpeed>
+    <uiVolume>Interfazearen bolumena</uiVolume>
+    <foleyVolume>Efektuen bolumena</foleyVolume>
+    <musicVolume>Musikaren bolumena</musicVolume>
+    <viewCodeOfConduct>Portaera-kodea</viewCodeOfConduct>
+    <viewPrivacyStatement>Pribatutasuna eta cookieak</viewPrivacyStatement>
+    <viewEULA>Azken erabiltzailearen lizentzia</viewEULA>
+    <viewButtonLabel>Ikusi</viewButtonLabel>
+    <showTutorialDebug>Erakutsi tutorialen arazketa-informazioa.</showTutorialDebug>
+    <changeLanguageMessage>Hizkuntza aldatzeko Kodu itxi eta berriro ireki behar da.  Kodu itxi nahi duzu?</changeLanguageMessage>
+    <noContinue>Ez, jarraitu</noContinue>
+    <yesQuitKodu>Bai, itxi Kodu</yesQuitKodu>
+  </optionsParams>
+
+  <gameOver>
+    <edit>Editatu mundu hau</edit>
+    <browse>Hasiera-menua</browse>
+    <restart>Berrabiarazi mundua</restart>
+    <team>Taldea</team>
+  </gameOver>
+
+  <textDialog>
+    <saveChangesPrompt>Aldaketak gorde?</saveChangesPrompt>
+    <deletePrompt>Mundu hau ezabatu?</deletePrompt>
+    <deleteLinkedPrompt>Mundu hau beste maila batzuekin lotuta dago.  Ezabatuz gero, lotura horiek hautsiko dira.  Jarraitu?</deleteLinkedPrompt>
+    <linkedLevelExport>Mundu hau beste maila batzuekin lotuta dago.  Lotutako maila guztiak esportatuko dira.</linkedLevelExport>
+    <levelExported>Maila hona esportatu da :</levelExported>
+    <logonPrompt>Idatzi zure erabiltzaile-izena.  Sortzen dituzun mailetan 'Sortzaile' izen gisa erabiliko da.</logonPrompt>
+    <save>Gorde</save>
+    <back>Atzera</back>
+    <ok>Ados</ok>
+    <continue>Jarraitu</continue>
+    <accept>Onartu</accept>
+    <cancel>Utzi</cancel>
+    <discard>Baztertu</discard>
+    <delete>Ezabatu</delete>
+    <signOut>Amaitu saioa</signOut>
+    <yes>Bai</yes>
+    <no>Ez</no>
+  </textDialog>
+
+  <buttonAliasStrings>
+    <aButton>
+      
+      
+      
+      
+      
+      <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
+      <alias>a botoia</alias>
+    </aButton>
+    <bButton>
+      
+      
+      
+      
+      
+      <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
+      <alias>b botoia</alias>
+    </bButton>
+    <xButton>
+      
+      
+      
+      
+      
+      <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
+      <alias>x botoia</alias>
+    </xButton>
+    <yButton>
+      
+      
+      
+      
+      
+      <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
+      <alias>y botoia</alias>
+    </yButton>
+    <leftStick>
+      
+      
+      
+      
+      
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
+      <alias>ezker palanka</alias>
+    </leftStick>
+    <rightStick>
+      
+      
+      
+      
+      
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
+      <alias>eskuin palanka</alias>
+    </rightStick>
+    <leftShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
+      <alias>ezker goiko botoia</alias>
+    </leftShoulder>
+    <rightShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
+      <alias>eskuin goiko botoia</alias>
+    </rightShoulder>
+    <leftTrigger>
+      
+      
+      
+      
+      
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
+      <alias>ezker gatilua</alias>
+    </leftTrigger>
+    <rightTrigger>
+      
+      
+      
+      
+      
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
+      <alias>eskuin gatilua</alias>
+    </rightTrigger>
+    <dpadUpDown>
+      
+      
+      
+      
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
+      <alias>gurutzeta gora behera</alias>
+    </dpadUpDown>
+    <dpadUp>
+      
+      
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
+      <alias>gurutzeta gora</alias>
+    </dpadUp>
+    <dpadDown>
+      
+      
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
+      <alias>gurutzeta behera</alias>
+    </dpadDown>
+    <dpadRightLeft>
+      
+      
+      
+      
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
+      <alias>gurutzeta ezker eskuin</alias>
+    </dpadRightLeft>
+    <dpadRight>
+      
+      
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
+      <alias>gurutzeta eskuin</alias>
+    </dpadRight>
+    <dpadLeft>
+      
+      
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
+      <alias>gurutzeta ezker</alias>
+    </dpadLeft>
+    <start>
+      
+      
+      <alias>start</alias>
+      <alias>start button</alias>
+      <alias>hasi</alias>
+    </start>
+    <back>
+      
+      
+      <alias>back</alias>
+      <alias>back button</alias>
+      <alias>atzera</alias>
+    </back>
+    <gamepad>
+      
+      <alias>gamepad</alias>
+      <alias>agintea</alias>
+    </gamepad>
+
+    <!-- GLYPH SUBSTITUTIONS -->
+    <apple>
+      
+      
+      <alias>apple</alias>
+      <alias>fruit</alias>
+      <alias>sagarra</alias>
+      <alias>fruta</alias>
+    </apple>
+    <ball>
+      
+      
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
+      <alias>pilota</alias>
+    </ball>
+    <balloon>
+      
+      <alias>balloon</alias>
+      <alias>globoa</alias>
+    </balloon>
+    <blimp>
+      
+      
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
+      <alias>zepelina</alias>
+    </blimp>
+    <boat>
+      
+      
+      
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
+      <alias>ontzia</alias>
+      <alias>itsasontzia</alias>
+    </boat>
+    <boku>
+      
+      <alias>kodu</alias>
+    </boku>
+    <bullet>
+      
+      <alias>bullet</alias>
+      <alias>bala</alias>
+      <alias>munizioa</alias>
+    </bullet>
+    <castle>
+      
+      <alias>castle</alias>
+      <alias>gaztelua</alias>
+    </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>txirla</alias>
+    </clam>
+    <cloud>
+      
+      <alias>cloud</alias>
+      <alias>hodeia</alias>
+    </cloud>
+    <coin>
+      
+      <alias>coin</alias>
+      <alias>txanpona</alias>
+    </coin>
+    <cursor>
+      
+      <alias>cursor</alias>
+      <alias>kurtsorea</alias>
+    </cursor>
+    <drum>
+      
+      <alias>drum</alias>
+      <alias>danborra</alias>
+    </drum>
+    <factory>
+      
+      <alias>factory</alias>
+      <alias>lantegia</alias>
+    </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>haizagailua</alias>
+    </fan>
+    <fastbot>
+      
+      
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
+      <alias>motorra</alias>
+    </fastbot>
+    <flyfish>
+      
+      <alias>flyfish</alias>
+      <alias>arrain hegalaria</alias>
+    </flyfish>
+    <heart>
+      
+      <alias>heart</alias>
+      <alias>bihotza</alias>
+    </heart>
+    <hut>
+      
+      <alias>hut</alias>
+      <alias>txabola</alias>
+    </hut>
+    <iceBerg>
+      
+      <alias>iceBerg</alias>
+      <alias>izeberga</alias>
+    </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>tinta</alias>
+    </inkjet>
+    <jet>
+      
+      <alias>jet</alias>
+    </jet>
+    <light>
+      
+      <alias>light</alias>
+      <alias>argia</alias>
+    </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>nenufarra</alias>
+    </lilypad>
+    <mine>
+      
+      <alias>mine</alias>
+      <alias>mina</alias>
+    </mine>
+    <missile>
+      
+      
+      <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>misila</alias>
+    </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>olagarroa</alias>
+    </octopus>
+    <pad>
+      
+      
+      <alias>pad</alias>
+      <alias>pushpad</alias>
+      <alias>bultza-plaka</alias>
+    </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>hodia</alias>
+    </pipe>
+    <puck>
+      
+      <alias>puck</alias>
+      <alias>diskoa</alias>
+    </puck>
+    <rock>
+      
+      <alias>rock</alias>
+      <alias>arroka</alias>
+    </rock>
+    <rockLowValue>
+      
+      <alias>rockLowValue</alias>
+    </rockLowValue>
+    <rockHighValue>
+      
+      <alias>rockHighValue</alias>
+    </rockHighValue>
+    <rockLowValueUnknown>
+      
+      <alias>rockLowValueUnknown</alias>
+    </rockLowValueUnknown>
+    <rockHighValueUnknown>
+      
+      <alias>rockHighValueUnknown</alias>
+    </rockHighValueUnknown>
+    <rockUnknown>
+      
+      <alias>rockUnknown</alias>
+    </rockUnknown>
+    <satellite>
+      
+      
+      <alias>satellite</alias>
+      <alias>sputnik</alias>
+    </satellite>
+    <saucer>
+      
+      <alias>saucer</alias>
+      <alias>platertxoa</alias>
+    </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>itsas belarra</alias>
+    </seagrass>
+    <star>
+      
+      <alias>star</alias>
+      <alias>izarra</alias>
+    </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>itsas izarra</alias>
+    </starfish>
+    <stick>
+      
+      
+      <alias>stick</alias>
+      <alias>stickboy</alias>
+      <alias>makila</alias>
+    </stick>
+    <sub>
+      
+      
+      <alias>sub</alias>
+      <alias>subbot</alias>
+      <alias>urpekontzia</alias>
+    </sub>
+    <swimfish>
+      
+      
+      <alias>fish</alias>
+      <alias>swimfish</alias>
+      <alias>arraina</alias>
+    </swimfish>
+    <terracannon>
+      
+      
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
+      <alias>kanoia</alias>
+    </terracannon>
+    <tree>
+      
+      <alias>tree</alias>
+      <alias>zuhaitza</alias>
+    </tree>
+    <turtle>
+      
+      <alias>turtle</alias>
+      <alias>dortoka</alias>
+    </turtle>
+    <rover>
+      
+      <alias>rover</alias>
+    </rover>
+    <wisp>
+      
+      <alias>wisp</alias>
+    </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
+
+    <!-- Tools -->
+    <play>
+      
+      <alias>play</alias>
+    </play>
+    <homeMenu>
+      
+      <alias>homeMenu</alias>
+    </homeMenu>
+    <cameraMove>
+      
+      <alias>cameraMove</alias>
+    </cameraMove>
+    <objectEdit>
+      
+      <alias>objectEdit</alias>
+    </objectEdit>
+    <objectSettings>
+      
+      <alias>objectSettings</alias>
+    </objectSettings>
+    <paths>
+      
+      <alias>paths</alias>
+    </paths>
+    <terrainPaint>
+      
+      <alias>terrainPaint</alias>
+    </terrainPaint>
+    <terrainUpDown>
+      
+      <alias>terrainUpDown</alias>
+    </terrainUpDown>
+    <terrainSmoothLevel>
+      
+      <alias>terrainSmoothLevel</alias>
+    </terrainSmoothLevel>
+    <terrainSpikeyHilly>
+      
+      <alias>terrainSpikeyHilly</alias>
+    </terrainSpikeyHilly>
+    <deleteObjects>
+      
+      <alias>deleteObjects</alias>
+    </deleteObjects>
+    <water>
+      
+      <alias>water</alias>
+    </water>
+    <worldSettings>
+      
+      <alias>worldSettings</alias>
+    </worldSettings>
+    <waterType>
+      
+      <alias>waterType</alias>
+    </waterType>
+    <materialType>
+      
+      <alias>materialType</alias>
+    </materialType>
+    <brushType>
+      
+      <alias>brushType</alias>
+    </brushType>
+
+    <heartIcon>
+      
+      <alias>heartIcon</alias>
+    </heartIcon>
+    <brokenHeartIcon>
+      
+      <alias>brokenHeartIcon</alias>
+    </brokenHeartIcon>
+    <reportAbuseIcon>
+      
+      <alias>reportAbuseIcon</alias>
+    </reportAbuseIcon>
+    <reportAbuseGreyIcon>
+      
+      <alias>reportAbuseGreyIcon</alias>
+    </reportAbuseGreyIcon>
+
+    <scoreblack>
+      
+      
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
+    </scoreblack>
+    <scorewhite>
+      
+      
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
+    </scorewhite>
+    <scoregrey>
+      
+      
+      
+      
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
+    </scoregrey>
+    <scorered>
+      
+      
+      <alias>score red</alias>
+      <alias>scorered</alias>
+    </scorered>
+    <scoregreen>
+      
+      
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
+    </scoregreen>
+    <scoreblue>
+      
+      
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
+    </scoreblue>
+    <scoreorange>
+      
+      
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
+    </scoreorange>
+    <scorepurple>
+      
+      
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
+    </scorepurple>
+    <scoreyellow>
+      
+      
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
+    </scoreyellow>
+    <scorebrown>
+      
+      
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
+    </scorebrown>
+    <scorepink>
+      
+      
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
+    </scorepink>
+
+    <arrowleft>
+      
+      
+      <alias>leftarrow</alias>
+      <alias>left</alias>
+      <alias>ezkerra</alias>
+    </arrowleft>
+    <arrowright>
+      
+      
+      <alias>rightarrow</alias>
+      <alias>right</alias>
+      <alias>eskuina</alias>
+    </arrowright>
+    <arrowup>
+      
+      
+      <alias>uparrow</alias>
+      <alias>up</alias>
+      <alias>gora</alias>
+    </arrowup>
+    <arrowdown>
+      
+      
+      <alias>downarrow</alias>
+      <alias>down</alias>
+      <alias>behera</alias>
+    </arrowdown>
+
+    <keyboard>
+      
+      <alias>keyboard</alias>
+      <alias>teklatua</alias>
+    </keyboard>
+    <mouse>
+      
+      <alias>mouse</alias>
+      <alias>sagua</alias>
+    </mouse>
+    <leftmouse>
+      
+      <alias>leftmouse</alias>
+    </leftmouse>
+    <middlemouse>
+      
+      <alias>middlemouse</alias>
+    </middlemouse>
+    <rightmouse>
+      
+      <alias>rightmouse</alias>
+    </rightmouse>
+
+    <drag>
+      
+      <alias>drag</alias>
+    </drag>
+    <doubleDrag>
+      
+      <alias>doubleDrag</alias>
+    </doubleDrag>
+    <rotate>
+      
+      <alias>rotate</alias>
+    </rotate>
+    <pinch>
+      
+      <alias>pinch</alias>
+    </pinch>
+    <tap>
+      
+      <alias>tap</alias>
+    </tap>
+    <doubleTap>
+      
+      <alias>doubleTap</alias>
+    </doubleTap>
+    <touchHold>
+      
+      <alias>touchHold</alias>
+    </touchHold>
+
+    <brushBigger>
+      
+      <alias>brushBigger</alias>
+    </brushBigger>
+    <brushSmaller>
+      
+      <alias>brushSmaller</alias>
+    </brushSmaller>
+
+    <undo>
+      
+      <alias>undo</alias>
+      <alias>desegin</alias>
+    </undo>
+    <redo>
+      
+      <alias>redo</alias>
+      <alias>berregin</alias>
+    </redo>
+  </buttonAliasStrings>
+
+  <helpCard>
+    <back>Atzera</back>
+    <examples>Adibideak</examples>
+    <insert>Txertatu adibidea</insert>
+    <noDescription>Sakatu &lt;a&gt; fitxa bat gehitzeko.</noDescription>
+    <noLabel>Hutsik</noLabel>
+    <create>Sortu adibide-pertsonaia bat</create>
+    <choose>Aukeratu</choose>
+  </helpCard>
+
+  <toolTips>
+    <examples>Adibideak</examples>
+    <change>Aldatu</change>
+    <add>Gehitu</add>
+    <group>taldea</group>
+    <groupDesc>Sakatu &lt;a&gt; gehiago ikusteko...</groupDesc>
+
+    <pageHandleLabel>orri-heldulekua</pageHandleLabel>
+    <pageHandleDesc>Zure programak hamabi orri izan ditzake gehienez.  Erabili ALDATU ekintza orriz aldatzeko.</pageHandleDesc>
+    <rowHandleLabel>errenkada-heldulekua</rowHandleLabel>
+    <rowHandleDesc>Erabili &lt;lt&gt; errenkadak ebakitzeko eta &lt;rt&gt; itsasteko.  Zenbakiek arauen lehentasuna adierazten dute.</rowHandleDesc>
+  </toolTips>
+
+  <saveLevelDialog>
+    <change>Aldatu</change>
+    <save>Gorde</save>
+    <cancel>Utzi</cancel>
+    <name>Izena :</name>
+    <description>Deskribapena :</description>
+    <version>v</version>
+    <tags>Etiketak :</tags>
+    <noTags>Bat ere ez</noTags>
+
+    <overwriteWarning>Kontuz: lehendik dagoen fitxategi bat gainidaztera zoaz.</overwriteWarning>
+    <overwrite>Gorde</overwrite>
+    <back>Atzera</back>
+    <incrementVersion>Igo bertsioa eta gorde</incrementVersion>
+
+    <safetyWarning>Zure segurtasunerako, ez erabili zure izena, helbide elektronikoa edo web-helbiderik munduaren izenean edo deskribapenean.</safetyWarning>
+  </saveLevelDialog>
+
+  <gamePadInputDialog>
+    <unPluggedMoron>Agintea deskonektatu da. Sakatu A botoia jarraitzeko prest zaudenean.</unPluggedMoron>
+    <unPluggedAction>Jarraitu</unPluggedAction>
+  </gamePadInputDialog>
+
+  <newerVersionDialog>
+    <text>Inportatu dituzun maila batzuk Kodu bertsio berriago batekin sortu dira.  Ezingo dituzu ikusi eguneratu arte.</text>
+    <action>Jarraitu</action>
+  </newerVersionDialog>
+
+  <undoStack>
+    <undo>Desegin</undo>
+    <redo>Berregin</redo>
+  </undoStack>
+
+  <toast>
+    <yButtonMore>Gehiago</yButtonMore>
+
+    <continue>Jarraitu</continue>
+    <dismiss>Ez erakutsi berriro</dismiss>
+
+    <!--
+      The *Toast strings are the short version which is displayed in the toast pop-up.
+      The *Modal strings are the longer strings displayed in the modal help dialog.
+    -->
+
+    <resourceMeterToast>Gauza gehiegi!</resourceMeterToast>
+    <resourceMeterModal>Pantailaren eskuinaldeko termometroak erakusten du munduko baliabide ia guztiak erabili dituzula.  Horrek fotograma-tasa jaistea eragin dezake eta animazioa trakets ikustea.
+      Munduko lurrak eta pertsonaiek baliabideak erabiltzen dituzte; beraz, horietako bat gutxitzeak jokoa hobeto ibiltzen lagunduko du.</resourceMeterModal>
+
+    <fullResourceToast>Baliabideen gehienezko mugara iritsi zara.</fullResourceToast>
+    <fullResourceModal>Soinu burrunbatsuak eta pantailaren eskuinaldeko termometroak erakusten dute munduko baliabide guztiak erabili dituzula.
+      Orain ezin duzu lur edo pertsonaia gehiago gehitu jokora.
+      Munduko lurrak eta pertsonaiek baliabideak erabiltzen dituzte; beraz, horietako bat gutxitzeak jokoa hobeto ibiltzen lagunduko du.</fullResourceModal>
+
+    <noControllerToast>Maila honetan jolasteko agintea behar da.</noControllerToast>
+    <noControllerModal>Badirudi maila honetan jolasteko agintea behar dela.
+      Ez dugu bat ere antzeman zure sisteman.
+      Hala ere jolas dezakezu, baina seguruenik programazioa aldatu beharko duzu teklatuz kontrolatzeko.</noControllerModal>
+
+    <quietMainMenuToast>Aukeratu 'Kargatu mundua'</quietMainMenuToast>
+    <quietMainMenuModal>Ongi etorri.  Berria bazara, has zaitez 'Kargatu mundua' aukeratuz.
+      Horrela, eginda dagoen maila bat kargatu eta jolastu ahal izango duzu.</quietMainMenuModal>
+
+    <waterTerrainToast>Ura isuri egiten da.</waterTerrainToast>
+    <waterTerrainModal>Mundura ura gehitzean, hedatu egingo da ahalik eta leku gehien betetzeko.
+      Ura leku batean eusteko, erabili lurra editatzeko tresnak eta igo urez bete nahi duzun eremuaren inguruko lurra.
+
+      "Hustu zure burua, izan formarik gabea, ura bezala. Ura katilu batean jartzen baduzu, katilu bihurtzen da; botila batean, botila; teontzi batean, teontzi. Ura isuri edo talka egin dezake. Izan ur, lagun."
+      Bruce Lee</waterTerrainModal>
+
+    <waterNoTerrainToast>Urak lurraren gainean egon behar du.</waterNoTerrainToast>
+    <waterNoTerrainModal>Ura lurraren gainean bakarrik gehitu daiteke.  Ura gehitu aurretik, gehitu lurra edo eraman kurtsorea lur gainera.</waterNoTerrainModal>
+
+    <noTerrainToRaiseToast>Lehenik gehitu lurra Lur-brotxarekin &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseModal>Muinoak igo aurretik, lurra gehitu behar duzu Lur-brotxarekin &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
+    
+    <gamepadNoFilterToast>Aginterako programatu duzu, baina ez duzu botoi edo palankarik zehaztu.</gamepadNoFilterToast>
+    <gamepadNoFilterModal>Pertsonaia aginteari erantzuteko programatzean, zein palanka edo botoi egiaztatu ere zehaztu behar duzu.
+      Adibidez:
+      NOIZ &lt;gamepad&gt;&lt;leftstick&gt; EGIN Mugitu
+      NOIZ &lt;gamepad&gt;&lt;abutton&gt; EGIN Tiro egin</gamepadNoFilterModal>
+
+    <switchNoTargetToast>Aldaketa programatu duzu, baina ez duzu zein orritara esan.</switchNoTargetToast>
+    <switchNoTargetModal>Aldatu &lt;actuator.switchtask&gt; fitxa erabiltzean, sistemari zein orritara aldatu ere esan behar diozu.
+      
+      Adibidez: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
+    
+  </toast>
+
+  <warning>
+    <noncomplianttouch_title>Windows 8 bateragarritasuna</noncomplianttouch_title>
+    <noncomplianttouch>Antzemandako ukipen-gailua ez da Windows 8rekin bateragarria eta baliteke Kodu-ren ukipen-keinu guztiak ondo ez ezagutzea.
+
+Ukipen-keinuei ondo erantzuten ez badie, erabili gailu bateragarri bat edo beste sarrera-metodo bat.</noncomplianttouch>
+  </warning>
+
+  <genres>
+    <all>Denak</all>
+    <action>Ekintza</action>
+    <adventure>Abentura</adventure>
+    <puzzle>Puzzlea</puzzle>
+    <racing>Lasterketak</racing>
+    <rpg>RPG</rpg>
+    <shooter>Tiroak</shooter>
+    <sports>Kirolak</sports>
+    <strategy>Estrategia</strategy>
+    <multiplayer>Hainbat jokalari</multiplayer>
+    <favorite>Gogokoa</favorite>
+    <keyboard>Teklatua/Sagua</keyboard>
+    <controller>Xbox agintea</controller>
+    <touch>Ukimena</touch>
+
+    <lessons>Ikasgaiak</lessons>
+    <sampleWorlds>Adibide-munduak</sampleWorlds>
+    <starterWorlds>Hasierako munduak</starterWorlds>
+    <finishedWorlds>Amaituak</finishedWorlds>
+
+    <builtInWorlds>Barneko munduak</builtInWorlds>
+    <myWorlds>Nire munduak</myWorlds>
+    <downloads>Deskargak</downloads>
+  </genres>
+
+</Strings>

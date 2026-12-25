@@ -1,11 +1,11 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
     <gamepad label="gamepad">Allow a player to control a character.  Specify button, trigger, or stick, and optionally player.</gamepad>
     <keyboard label="keyboard">Allow a player to control a character.  Specify which key.</keyboard>
     <mouse label="mouse">Respond to mouse input.</mouse>
     <touch label="touch">Respond to touch input.</touch>
-    <eyes label="see">React when you see an object depending on type or color. Hills and walls can block sight if you use the line-of-sight(LOS) filter.</eyes>
+    <eyes label="see">React when you see an object depending on type or color. Hills and walls can block sight if you use the line-of-sight (LOS) filter.</eyes>
     <ears label="hear">React when you hear an object depending on type or sound. Hearing works through walls.</ears>
     <bumpers label="bumped">React when you bump into another object depending on type, color, etc.</bumpers>
     <timer label="timer">React to a number of seconds passing. Add numbers to make longer times.</timer>
@@ -17,11 +17,11 @@
     <terrain label="on land">React to different types of ground.</terrain>
     <water label="on water">React to different types of water.</water>
     <path label="on path">React when on a road or fence.</path>
-    <beamed label="beamed">React to when a Mars rock type has been beamed.</beamed>
-    <inspected  label="inspected">React to when a Mars rock type has been inspected.</inspected>
-    <scanned label="scanned">React to when an unknown rock has been scanned in order to reveal it.</scanned>
-    <endofpath  label="end of path">React to when you have reached the end of a path</endofpath>
-    <endofpathnonmover  label="end of path">React to when another character reaches the end of a path</endofpathnonmover>
+    <beamed label="beamed">React when a Mars rock type has been beamed.</beamed>
+    <inspected label="inspected">React when a Mars rock type has been inspected.</inspected>
+    <scanned label="scanned">React when an unknown rock has been scanned in order to reveal it.</scanned>
+    <endofpath label="end of path">React when you have reached the end of a path.</endofpath>
+    <endofpathnonmover label="end of path">React when another character reaches the end of a path.</endofpathnonmover>
     <always label="always">Do something all the time. Optional.</always>
   </sensor>
   <filter>
@@ -44,7 +44,7 @@
     <lilypadsingle label="lily pad">React to a lily pad.</lilypadsingle>
     <flyfish label="fly fish">Flyfish is a character you can add to your game and whose behavior can be programmed.</flyfish>
     <jet label="jet">Jet is a character you can add to your game and whose behavior can be programmed.</jet>
-    <light label="light">The Light is a character you can add to your game and whose behavior can be programmed. It also lights things up. But you can only have four.</light>
+    <light label="light">The Light is a character you can add to your game and whose behavior can be programmed. It also lights things up. But you can only have eight.</light>
     <fan label="fan">React to a fan.</fan>
     <octopus label="octopus">React to an octopus.</octopus>
     <fastbot label="cycle">Cycle is a character you can add to your game and whose behavior can be programmed.</fastbot>
@@ -73,7 +73,7 @@
     <castle label="castle">React to a castle.</castle>
     <fruit label="apple">React to an apple.</fruit>
     <inkjet label="ink cloud">React to an ink cloud.</inkjet>
-    <iceberg label="iceberg">React to an ice berg.</iceberg>
+    <iceberg label="iceberg">React to an iceberg.</iceberg>
     <rock label="rock">React to a rock.</rock>
     <rockLowValue label="Igneous">React to an igneous rock.</rockLowValue>
     <rockHighValue label="Sedimentary">React to a sedimentary rock.</rockHighValue>
@@ -127,20 +127,20 @@
     <bigyucca1 label="tree" />
     <expresshappy label="happy">React to a happy bot.</expresshappy>
     <expresssad label="sad">React to a sad bot.</expresssad>
-    <expressangry label="ANGRY">React to a mad bot</expressangry>
+    <expressangry label="ANGRY">React to an angry bot.</expressangry>
     <expresscrazy label="cRaZy">React to a crazy bot.</expresscrazy>
     <expresshearts label="hearts">React to a bot showing hearts.</expresshearts>
     <expressflowers label="flowers">React to a bot showing flowers.</expressflowers>
     <expressstars label="stars">React to a bot showing stars.</expressstars>
     <expressswear label="swears">React to a swearing bot.</expressswear>
-    <expressnormal label="normal">React to bot that's just acting normal.</expressnormal>
+    <expressnormal label="normal">React to a bot that's just acting normal.</expressnormal>
     <expressnone label="blank">React to a bot that's just acting normal.</expressnone>
     <moving label="moving">React to a bot only if it's moving.</moving>
     <camouflage label="camouflage">React to a bot only if it's camouflaged.</camouflage>
     <closeby label="close by">Close By causes the character to only pay attention to objects that are close to itself.  Far objects are ignored.</closeby>
     <faraway label="far away">React only to things that are far away.</faraway>
 
-    <infront label="in front">React only to things in front of bot.</infront>
+    <infront label="in front">React only to things in front of the bot.</infront>
     <behind label="behind">React only to things behind the bot.</behind>
     <toleft label="to left">React only to things to the left of the bot.</toleft>
     <toright label="to right">React only to things to the right of the bot.</toright>
@@ -197,10 +197,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X Button">React to touching on-screen button X.</controllerButton_X>
-      <controllerButton_Y label="Y Button">React to touching on-screen button Y.</controllerButton_Y>
-      <controllerButton_A label="A Button">React to touching on-screen button A.</controllerButton_A>
-      <controllerButton_B label="B Button">React to touching on-screen button B.</controllerButton_B>
 
     </touch>
     
@@ -404,8 +400,8 @@
     <scorelteq label="&lt;=">React when a score is equal to or goes below a certain number.</scorelteq>
     <health label="health">Number of health points the character has.</health>
     <healthis label="is" />
-    <healthabove label="above">React when a health goes above a certain number.</healthabove>
-    <healthbelow label="below">React when a health goes below a certain number.</healthbelow>
+    <healthabove label="above">React when health goes above a certain number.</healthabove>
+    <healthbelow label="below">React when health goes below a certain number.</healthbelow>
     <maxhealth label="max health">Maximum health points the character can have.</maxhealth>
 
     <settings>
@@ -422,7 +418,7 @@
       <clockwise label="right">React to a clockwise rotation gesture.</clockwise>
       <counterclockwise label="left">React to a counterclockwise rotation gesture.</counterclockwise>
     </direction>
-    <not label="not">React when the when condition doesn't match.</not>
+    <not label="not">React when the WHEN condition doesn't match.</not>
   </filter>
   <selector>
     <closest label="nearest" />
@@ -430,7 +426,7 @@
     <towardclosest label="toward">Move toward whatever you're reacting to.</towardclosest>
     <awayfromall label="away">Move away from whatever you're reacting to.</awayfromall>
     <avoidall label="avoid">Avoid whatever you're reacting to by keeping a certain distance.</avoidall>
-    <wander label="wander">Wander around by picking a random direction. Useful as a last line in the program so you character moves when he's not actively pursuing anything.</wander>
+    <wander label="wander">Wander around by picking a random direction. Useful as a last line in the program so your character moves when it's not actively pursuing anything.</wander>
     <cruise label="straight">Move in whatever direction you're currently facing.</cruise>
     <circle label="circle" />
     <spin label="turn">Spin in place.</spin>
@@ -452,7 +448,7 @@
     </player>
     <reset>
       <world label="world">Resets the game, except for the scoreboard.</world>
-      <score label="score">Resets the scoreboard, or an individual score of you provide a color.</score>
+      <score label="score">Resets the scoreboard, or an individual score if you provide a color.</score>
       <expression label="express">Resets the character's expression.</expression>
       <glow label="glow">Resets the character's glow.</glow>
       <health label="health">Resets the character's health.</health>
@@ -488,7 +484,7 @@
       <near label="close">Make the character circle the target more closely.</near>
       <far label="far">Make the character circle the target in a bigger circle.</far>
     </distance>
-    <objecticeberg label="iceberg">Create an ice berg.</objecticeberg>
+    <objecticeberg label="iceberg">Create an iceberg.</objecticeberg>
     <objectrock label="rock">Create a rock.</objectrock>
     <objectrockLowValue label="rock">Create an igneous rock.</objectrockLowValue>
     <objectrockHighValue label="rock">Create a sedimentary rock.</objectrockHighValue>
@@ -774,7 +770,6 @@
         <any label="misc">Any miscellaneous sound.</any>
         <countdown_beep label="countdown">A beep countdown sound.</countdown_beep>
         <countdown_alarm label="alarm countdown">An urgent beep countdown.</countdown_alarm>
-        <epic_stinger label="epic stinger">An epic stinger sound.</epic_stinger>
         <epic_stinger_a label="epic stinger a">An epic stinger sound.</epic_stinger_a>
         <epic_stinger_b label="epic stinger b">An epic stinger sound.</epic_stinger_b>
         <firepoof label="fire poof">Fire ignition sound.</firepoof>
@@ -797,19 +792,18 @@
         <whistlereferee label="whistle">Referee whistle sound.</whistlereferee>
       </misc>
       <tower>
-        <any label="tower">Sounds added for tower defense gameplay.</any>
         <air_raid_siren label="air raid siren">An air raid siren sound.</air_raid_siren>
-        <bomb_fall label="bomb fall">An falling bomb sound.</bomb_fall>
+        <bomb_fall label="bomb fall">A falling bomb sound.</bomb_fall>
         <stun_fire label="stun fire">Turret stun fire sound.</stun_fire>
         <zapper_fire label="zapper fire">Turret zapper fire sound.</zapper_fire>
         <missile_fire label="missile fire">Turret missile fire sound.</missile_fire>
-        <shrinker_fire label="shrinker fire">Turrent shrinker fire sound.</shrinker_fire>
+        <shrinker_fire label="shrinker fire">Turret shrinker fire sound.</shrinker_fire>
         <clam_coin_spit label="coin spit">The majestic sound of a clam spitting a coin out.</clam_coin_spit>
         <enemy_converted label="enemy converted">A sound for when an enemy is converted.</enemy_converted>
         <enemy_escape label="enemy escape">A sound for when an enemy escapes.</enemy_escape>
         <place_tower label="place tower">A sound for when a tower has been placed.</place_tower>
         <star_collect label="star collect">A sound for when a star has been collected.</star_collect>
-        <coin_collect label="coin collect">A sound for when a coin hs been collected.</coin_collect>
+        <coin_collect label="coin collect">A sound for when a coin has been collected.</coin_collect>
       </tower>
     </event>
     <music>
@@ -822,7 +816,7 @@
     <mu_ambientlight label="light">Light ambient music.</mu_ambientlight>
     <mu_ambinetmodd label="mood">Mood music</mu_ambinetmodd>
     <mu_brightdowntempo label="slo-mo">Bright downtempo music.</mu_brightdowntempo>
-    <mu_brightfunk label="funk">Funkaliscious!</mu_brightfunk>
+    <mu_brightfunk label="funk">Funkalicious!</mu_brightfunk>
     <mu_brightguitar label="guitar">Bright guitar music.</mu_brightguitar>
     <mu_kodu label="kodu">Kodu theme.</mu_kodu>
     <music>
@@ -894,7 +888,7 @@
     <close label="close">Works differently for different characters. Experiment!</close>
     <kick label="kick">Kick the target, if it's close enough. Can vary strength.</kick>
     <make label="create">Make another object. Can create basic objects or anything marked Creatable.</make>
-    <launch label="launch">Kick the target, if it's close enough. Can vary strength.</launch>
+    <launch label="launch">Launch an object into the air. Can launch basic objects or anything marked Creatable. Can vary strength.</launch>
     <push label="push">Push a target in a certain direction if it's close enough. Can vary in strength.</push>
     <pull label="pull">Pull a target in a certain direction if it's close enough. Can vary in strength.</pull>
     <camouflage label="camouflage">Camouflage the target, making it hard to see.</camouflage>
@@ -906,13 +900,12 @@
     <stopsound label="quiet">Stop playing a sound.</stopsound>
     <jump label="jump">Different characters can jump different heights.</jump>
     <watersurface label="surface">The Surface action causes underwater characters to rise to the surface of the water.</watersurface>
-    <waterdive label="dive">The Dive action cause underwater characters to dive to the bottom of the water.</waterdive>
+    <waterdive label="dive">The Dive action causes underwater characters to dive to the bottom of the water.</waterdive>
     <airrise label="go up">The Go Up action causes flying characters to rise up into the sky.</airrise>
     <airdrop label="go down">The Go Down action causes flying characters to fly down toward the ground.</airdrop>
     <switchtask label="switch">Change to a different page. Only rules on the current page are applied. Pages are really handy for changing behavior.</switchtask>
     <inlinetask label="inline">At runtime this will include all the programming from another page here.  This is handy for kode that you want on several pages since you can type it in once, and then inline it wherever you need it.</inlinetask>
     <nextlevel label="next level">Load the next level. Useful for multi-level games!</nextlevel>
-    <prevlevel label="previous level">Load the previous level. Useful for multi-level games!</prevlevel>
     <waterraise label="raise water">Raise the water level under this object.</waterraise>
     <waterlower label="lower water">Lower the water level under this object.</waterlower>
     <setwater label="set water">Sets the water type under this object.</setwater>
@@ -1009,7 +1002,6 @@
     <directions label="direction" />
     <filters>
       <directions label="direction" />
-      <touchbuttons label="buttons" />
       <touchGuiButtons label="Buttons" />
       <gestures label="gestures" />
     </filters>
@@ -1043,7 +1035,6 @@
     
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
     <settingsfilters label="settings" />
@@ -1051,3 +1042,4 @@
   </group>
 
 </Tiles>
+

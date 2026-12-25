@@ -1,265 +1,257 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Press &lt;start&gt; to go to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to go to the Home Menu.</mouseText>
+      <gamepadText>לחץ &lt;start&gt; כדי לעבור לתפריט הבית.</gamepadText>
+      <mouseText>לחץ [esc] כדי לעבור לתפריט הבית.</mouseText>
+      <touchText>גע בתחתית המסך כדי לעבור לתפריט הבית.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>
+      <gamepadText>לחץ &lt;back&gt; כדי לעבור למצב עריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לעבור למצב עריכה.</mouseText>
+      <touchText>גע בתחתית המסך כדי לעבור למצב עריכה.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>לחץ &lt;back&gt; כדי לעבור למצב עריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לעבור למצב עריכה.</mouseText>
+      <touchText>גע בתחתית המסך כדי לעבור למצב עריכה.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>    
+      <gamepadText>לחץ &lt;back&gt; כדי לעבור למצב עריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לעבור למצב עריכה.</mouseText>
+      <touchText>גע בתחתית המסך כדי לעבור למצב עריכה.</touchText>    
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>Select RESUME and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on RESUME.</mouseText>
+      <gamepadText>בחר 'המשך' ולחץ &lt;a&gt;.</gamepadText>
+      <mouseText>לחץ על 'המשך'.</mouseText>
+      <touchText>גע ב'המשך'.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>Select LOAD WORLD and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on LOAD WORLD.</mouseText>
+      <gamepadText>בחר 'טען עולם' ולחץ &lt;a&gt;.</gamepadText>
+      <mouseText>לחץ על 'טען עולם'.</mouseText>
+      <touchText>גע ב'טען עולם'.</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Select OPTIONS and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on OPTIONS.</mouseText>
+      <gamepadText>בחר 'אפשרויות' ולחץ &lt;a&gt;.</gamepadText>
+      <mouseText>לחץ על 'אפשרויות'.</mouseText>
+      <touchText>גע ב'אפשרויות'.</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Select HELP and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on HELP.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Select SHARE and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on SHARE.</mouseText>
+      <gamepadText>בחר 'עזרה' ולחץ &lt;a&gt;.</gamepadText>
+      <mouseText>לחץ על 'עזרה'.</mouseText>
+      <touchText>גע ב'עזרה'.</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Press &lt;start&gt; to enter sharing session.</gamepadText>
-      <mouseText>Press &lt;enter&gt; or click on the open door to enter sharing session .</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Press &lt;b&gt; to return to Main Menu.</gamepadText>
-      <mouseText>Press &lt;esc&gt; to return to Main Menu.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Press &lt;back&gt; to exit sharing session.</gamepadText>
-      <mouseText>Press &lt;esc&gt; to exit sharing session .</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu items to return to the Main Menu.</mouseText>
+      <gamepadText>לחץ &lt;b&gt; כדי לחזור לתפריט הראשי.</gamepadText>
+      <mouseText>לחץ [esc] או לחץ מחוץ לפריטי התפריט כדי לחזור לתפריט הראשי.</mouseText>
+      <touchText>לחץ [esc] או גע מחוץ לפריטי התפריט כדי לחזור לתפריט הראשי.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>לחץ &lt;b&gt; כדי לחזור לתפריט הראשי.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט הראשי.</mouseText>
+      <tapText>גע בפינה השמאלית התחתונה כדי לחזור לתפריט הראשי.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
+      <gamepadText>לחץ &lt;b&gt; כדי לחזור לתפריט הראשי.</gamepadText>
       <mouseText>
-        Click on green arrows to scroll, click on game tile to choose game.
-        Use [leftarrow][rightarrow] to scroll, press [enter] to choose game.
+        לחץ על החיצים הירוקים כדי לגלול, לחץ על משחק כדי לבחור אותו.
+        השתמש ב-[leftarrow][rightarrow] כדי לגלול, לחץ [enter] כדי לבחור משחק.
       </mouseText>
+      <touchText>גע בחיצים הירוקים או גרור כדי לגלול, גע במשחק כדי לבחור אותו.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>לחץ &lt;b&gt; כדי לחזור לתפריט הראשי.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט הראשי.</mouseText>
+      <touchText>לחץ [esc] כדי לחזור לתפריט הראשי.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Home Menu.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>לחץ &lt;b&gt; כדי לחזור לתפריט הבית.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט הבית.</mouseText>
+      <touchText>לחץ [esc] כדי לחזור לתפריט הבית.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Use the triggers to choose Play &lt;play&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור 'שחק' &lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בעריכת עצמים &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Press &lt;a&gt; to program objects.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי לתכנת עצמים.</gamepadText>
       <mouseText></mouseText>
-      <touchText>Tap &lt;Kodu&gt; to program objects.</touchText>
+      <touchText>גע ב-&lt;Kodu&gt; כדי לתכנת עצמים.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בעריכת עצמים &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Use the triggers to choose the Terrain Smooth/Level tool &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי החלקה/יישור שטח &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Use the triggers to choose the Terrain Paint tool &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי צביעת השטח &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Use the triggers to choose the Terrain Spikey/Hilly tool &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי צוקים/גבעות &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Use the triggers to choose the Terrain Raise/Lower tool &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי הגבהה/הנמכה של השטח &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Use the triggers to choose the Water tool &lt;water&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי המים &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Use the triggers to choose Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בכלי מחיקת עצמים &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Use the triggers to choose World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>השתמש בהדקים כדי לבחור בהגדרות העולם &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Press &lt;back&gt; to go to the Tool Menu.</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לעבור לתפריט הכלים.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Press &lt;back&gt; to exit.</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לצאת.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Press &lt;a&gt; to run your game.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להריץ את המשחק.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להוסיף, לתכנת או לערוך עצמים.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי לשנות את השטח.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Press &lt;a&gt; to add or paint your terrain.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להוסיף או לצבוע שטח.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי לשנות את השטח.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להוסיף, לתכנת או לערוך עצמים.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Press &lt;a&gt; to raise and lower your terrain.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להגביה ולהנמיך את השטח.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Press &lt;a&gt; to add or change water.</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להוסיף או לשנות מים.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Press &lt;a&gt; to use the Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי להשתמש בכלי מחיקת עצמים &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Press &lt;a&gt; to change World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>לחץ &lt;a&gt; כדי לשנות את הגדרות העולם &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>לחץ &lt;back&gt; כדי לחזור לתפריט הכלים</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -267,215 +259,349 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>לחץ על 'שחק' &lt;play&gt; כדי להריץ את המשחק.</mouseText>
+      <touchText>גע ב'שחק' &lt;play&gt; כדי להריץ את המשחק.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>לחץ על 'שחק' &lt;play&gt; כדי להריץ את המשחק.</mouseText>
+      <touchText>גע ב'שחק' &lt;play&gt; כדי להריץ את המשחק.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>לחץ על תפריט הבית &lt;homemenu&gt;</mouseText>
+      <touchText>גע בתפריט הבית &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>לחץ על תפריט הבית &lt;homemenu&gt;</mouseText>
+      <touchText>גע בתפריט הבית &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Click on Camera Move &lt;cameramove&gt;</mouseText>
-      <touchText>Tap on Camera Move &lt;cameramove&gt;</touchText>
+      <mouseText>לחץ על הזזת מצלמה &lt;cameramove&gt;</mouseText>
+      <touchText>גע בהזזת מצלמה &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</mouseText>
-      <touchText>Tap on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</touchText>
+      <mouseText>לחץ על כלי העצמים &lt;ObjectEdit&gt; בתפריט למטה כדי להוסיף או לתכנת עצמים.</mouseText>
+      <touchText>גע בכלי העצמים &lt;ObjectEdit&gt; בתפריט למטה כדי להוסיף או לתכנת עצמים.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ מחוץ לתפריט או לחץ [Esc] כדי לחזור לכלי העצמים &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>גע מחוץ לתפריט כדי לחזור לכלי העצמים &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</mouseText>
-      <touchText>Tap on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</touchText>
+      <mouseText>לחץ על כלי המסלולים &lt;paths&gt; בתפריט למטה כדי להוסיף או לערוך מסלולים.</mouseText>
+      <touchText>גע בכלי המסלולים &lt;paths&gt; בתפריט למטה כדי להוסיף או לערוך מסלולים.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</mouseText>
-      <touchText>Tap on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</touchText>
+      <mouseText>לחץ על כלי השטח &lt;terrainpaint&gt; בתפריט למטה כדי להוסיף או לצבוע שטח.</mouseText>
+      <touchText>גע בכלי השטח &lt;terrainpaint&gt; בתפריט למטה כדי להוסיף או לצבוע שטח.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>לחץ על כלי הגבהה/הנמכה &lt;terrainUpDown&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי הגבהה/הנמכה &lt;terrainUpDown&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>לחץ על כלי החלקה/יישור &lt;terrainsmoothlevel&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי החלקה/יישור &lt;terrainsmoothlevel&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>לחץ על כלי צוקים/גבעות &lt;terrainspikeyhilly&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי צוקים/גבעות &lt;terrainspikeyhilly&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Water Tool &lt;water&gt; in the menu below to add or change water.</mouseText>
-      <touchText>Tap on the Water Tool &lt;water&gt; in the menu below to add or change water.</touchText>
+      <mouseText>לחץ על כלי המים &lt;water&gt; בתפריט למטה כדי להוסיף או לשנות מים.</mouseText>
+      <touchText>גע בכלי המים &lt;water&gt; בתפריט למטה כדי להוסיף או לשנות מים.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</mouseText>
-      <touchText>Tap on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</touchText>
+      <mouseText>לחץ על כלי מחיקת עצמים &lt;deleteobjects&gt; בתפריט למטה כדי להסיר במהירות עצמים מהעולם.</mouseText>
+      <touchText>גע בכלי מחיקת עצמים &lt;deleteobjects&gt; בתפריט למטה כדי להסיר במהירות עצמים מהעולם.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Click on World Settings &lt;worldsettings&gt; in the menu below.</mouseText>
-      <touchText>Tap on World Settings &lt;worldsettings&gt; in the menu below.</touchText>
+      <mouseText>לחץ על הגדרות העולם &lt;worldsettings&gt; בתפריט למטה.</mouseText>
+      <touchText>גע בהגדרות העולם &lt;worldsettings&gt; בתפריט למטה.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על 'שחק' &lt;play&gt; כדי להריץ את המשחק.</mouseText>
+      <touchText>גע ב'שחק' &lt;play&gt; כדי להריץ את המשחק.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על 'שחק' &lt;play&gt; כדי להריץ את המשחק.</mouseText>
+      <touchText>גע ב'שחק' &lt;play&gt; כדי להריץ את המשחק.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על תפריט הבית &lt;homemenu&gt;</mouseText>
+      <touchText>גע בתפריט הבית &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על תפריט הבית &lt;homemenu&gt;</mouseText>
+      <touchText>גע בתפריט הבית &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על הזזת מצלמה &lt;cameramove&gt;</mouseText>
+      <touchText>גע בהזזת מצלמה &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי העצמים &lt;ObjectEdit&gt; בתפריט למטה כדי להוסיף או לתכנת עצמים.</mouseText>
+      <touchText>גע בכלי העצמים &lt;ObjectEdit&gt; בתפריט למטה כדי להוסיף או לתכנת עצמים.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ מחוץ לתפריט או לחץ [Esc] כדי לחזור לכלי העצמים &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>גע מחוץ לתפריט כדי לחזור לכלי העצמים &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי המסלולים &lt;paths&gt; בתפריט למטה כדי להוסיף או לערוך מסלולים.</mouseText>
+      <touchText>גע בכלי המסלולים &lt;paths&gt; בתפריט למטה כדי להוסיף או לערוך מסלולים.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי השטח &lt;terrainpaint&gt; בתפריט למטה כדי להוסיף או לצבוע שטח.</mouseText>
+      <touchText>גע בכלי השטח &lt;terrainpaint&gt; בתפריט למטה כדי להוסיף או לצבוע שטח.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי הגבהה/הנמכה &lt;terrainUpDown&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי הגבהה/הנמכה &lt;terrainUpDown&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי החלקה/יישור &lt;terrainsmoothlevel&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי החלקה/יישור &lt;terrainsmoothlevel&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי צוקים/גבעות &lt;terrainspikeyhilly&gt; בתפריט למטה כדי לשנות את השטח.</mouseText>
+      <touchText>גע בכלי צוקים/גבעות &lt;terrainspikeyhilly&gt; בתפריט למטה כדי לשנות את השטח.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי המים &lt;water&gt; בתפריט למטה כדי להוסיף או לשנות מים.</mouseText>
+      <touchText>גע בכלי המים &lt;water&gt; בתפריט למטה כדי להוסיף או לשנות מים.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על כלי מחיקת עצמים &lt;deleteobjects&gt; בתפריט למטה כדי להסיר במהירות עצמים מהעולם.</mouseText>
+      <touchText>גע בכלי מחיקת עצמים &lt;deleteobjects&gt; בתפריט למטה כדי להסיר במהירות עצמים מהעולם.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>לחץ על הגדרות העולם &lt;worldsettings&gt; בתפריט למטה.</mouseText>
+      <touchText>גע בהגדרות העולם &lt;worldsettings&gt; בתפריט למטה.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new material.</gamepadText>
-      <mouseText>Click on the material picker icon &lt;materialtype&gt; above the tool icon to select a new material.</mouseText>
+      <gamepadText>לחץ &lt;y&gt; כדי לבחור חומר חדש.</gamepadText>
+      <mouseText>לחץ על סמל בורר החומרים &lt;materialtype&gt; שמעל סמל הכלי כדי לבחור חומר חדש.</mouseText>
+      <touchText>גע בסמל בורר החומרים &lt;materialtype&gt; שמעל סמל הכלי כדי לבחור חומר חדש.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Press &lt;x&gt; to select a new brush.</gamepadText>
-      <mouseText>Click on the brush picker icon &lt;brushtype&gt; above the tool icon to select a new brush.</mouseText>
+      <gamepadText>לחץ &lt;x&gt; כדי לבחור מברשת חדשה.</gamepadText>
+      <mouseText>לחץ על סמל בורר המברשות &lt;brushtype&gt; שמעל סמל הכלי כדי לבחור מברשת חדשה.</mouseText>
+      <touchText>גע בסמל בורר המברשות &lt;brushtype&gt; שמעל סמל הכלי כדי לבחור מברשת חדשה.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new water color.</gamepadText>
-      <mouseText>Click on the water picker icon &lt;watertype&gt; above the tool icon to select a new water color.</mouseText>
+      <gamepadText>לחץ &lt;y&gt; כדי לבחור צבע מים חדש.</gamepadText>
+      <mouseText>לחץ על סמל בורר המים &lt;watertype&gt; שמעל סמל הכלי כדי לבחור צבע מים חדש.</mouseText>
+      <touchText>גע בסמל בורר המים &lt;watertype&gt; שמעל סמל הכלי כדי לבחור צבע מים חדש.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין החומרים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין החומרים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין החומרים, גע כדי לבחור.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין סוגי המים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין סוגי המים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין סוגי המים, גע כדי לבחור.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין המברשות ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין המברשות, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין המברשות, גע כדי לבחור.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>השתמש בהדקים כדי לדפדף בין החומרים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין החומרים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין החומרים, גע כדי לבחור.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>השתמש בהדקים כדי לדפדף בין סוגי המים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין סוגי המים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין סוגי המים, גע כדי לבחור.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>השתמש בהדקים כדי לדפדף בין המברשות ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין המברשות, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין המברשות, גע כדי לבחור.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין החומרים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין החומרים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין החומרים, גע כדי לבחור.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין סוגי המים ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין סוגי המים, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין סוגי המים, גע כדי לבחור.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>השתמש בהדקים כדי לדפדף בין המברשות ולחץ &lt;a&gt; כדי לבחור.</gamepadText>
+      <mouseText>השתמש ב-[leftarrow][rightarrow] כדי לדפדף בין המברשות, לחץ [enter] או לחץ בעכבר כדי לבחור.</mouseText>
+      <touchText>גרור כדי לדפדף בין המברשות, גע כדי לבחור.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Press &lt;b&gt; to exit.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu.</mouseText>
+      <gamepadText>לחץ &lt;b&gt; כדי לצאת.</gamepadText>
+      <mouseText>לחץ [esc] או לחץ מחוץ לתפריט.</mouseText>
+      <touchText>לחץ [esc] או גע מחוץ לתפריט.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Select Main Menu.</gamepadText>
-      <mouseText>Click on Main Menu.</mouseText>
+      <gamepadText>בחר 'תפריט ראשי'.</gamepadText>
+      <mouseText>לחץ על 'תפריט ראשי'.</mouseText>
+      <touchText>גע ב'תפריט ראשי'.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Select Restart World.</gamepadText>
-      <mouseText>Click on Restart World.</mouseText>
+      <gamepadText>בחר 'התחל עולם מחדש'.</gamepadText>
+      <mouseText>לחץ על 'התחל עולם מחדש'.</mouseText>
+      <touchText>גע ב'התחל עולם מחדש'.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>בחר 'ערוך עולם'.</gamepadText>
+      <mouseText>לחץ על 'ערוך עולם'.</mouseText>
+      <touchText>גע ב'ערוך עולם'.</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>בחר 'ערוך עולם'.</gamepadText>
+      <mouseText>לחץ על 'ערוך עולם'.</mouseText>
+      <touchText>גע ב'ערוך עולם'.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>בחר 'ערוך עולם'.</gamepadText>
+      <mouseText>לחץ על 'ערוך עולם'.</mouseText>
+      <touchText>גע ב'ערוך עולם'.</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Select Load World.</gamepadText>
-      <mouseText>Click on Load World.</mouseText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Select Share with Friends.</gamepadText>
-      <mouseText>Click on Share with Friends.</mouseText>
+      <gamepadText>בחר 'טען עולם'.</gamepadText>
+      <mouseText>לחץ על 'טען עולם'.</mouseText>
+      <touchText>גע ב'טען עולם'.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Move the cursor to where you want to add a new object and press &lt;a&gt;.</gamepadText>
-      <mouseText>Left click &lt;leftmouse&gt; anywhere on the ground to add a new object.</mouseText>
+      <gamepadText>הזז את הסמן למקום שבו תרצה להוסיף עצם חדש ולחץ &lt;a&gt;.</gamepadText>
+      <mouseText>לחץ בלחצן השמאלי &lt;leftmouse&gt; במקום כלשהו על הקרקע כדי להוסיף עצם חדש.</mouseText>
+      <touchText>גע פעמיים במקום כלשהו על הקרקע כדי להוסיף עצם חדש.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Press [esc] to return to the tool menu.</mouseText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט הכלים.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>לחץ [esc] או גע מחוץ לתפריט כדי לחזור לתפריט הכלים.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
-      <gamepadText>Press &lt;B&gt; to go back.</gamepadText>
-      <mouseText>Press [esc] to go back.</mouseText>
+      <gamepadText>לחץ &lt;B&gt; כדי לחזור.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור.</mouseText>
+      <touchText>גע ברקע או לחץ [esc] כדי לחזור.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>Move the cursor to the character.</gamepadText>
+      <gamepadText>הזז את הסמן אל הדמות.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Move the cursor to an empty space.</gamepadText>
+      <gamepadText>הזז את הסמן למקום ריק.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Press &lt;Y&gt; to enter Programming.</gamepadText>
-      <mouseText>Right click on the character and select Program.</mouseText>
-      <touchText>Double tap the object and select Program.</touchText>
+      <gamepadText>לחץ &lt;Y&gt; כדי להיכנס לתכנות.</gamepadText>
+      <mouseText>לחץ על הדמות בלחצן הימני ובחר 'תכנת'.</mouseText>
+      <touchText>גע פעמיים בעצם ובחר 'תכנת'.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>לחץ &lt;Y&gt; כדי להיכנס לתכנות.</gamepadText>
+      <mouseText>לחץ על הדמות בלחצן הימני ובחר 'תכנת'.</mouseText>
+      <touchText>גע פעמיים בעצם ובחר 'תכנת'.</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>גע ב'תכנת'.</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>לחץ &lt;B&gt; כדי לסגור ולחזור לתפריט העריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט העריכה.</mouseText>
+      <touchText>לחץ [esc] כדי לחזור לתפריט העריכה.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>לחץ &lt;B&gt; כדי לסגור ולחזור לתפריט העריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט העריכה.</mouseText>
+      <touchText>גע ברקע או לחץ [esc] כדי לחזור לתפריט העריכה.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>לחץ &lt;B&gt; כדי לסגור ולחזור לתפריט העריכה.</gamepadText>
+      <mouseText>לחץ [esc] כדי לחזור לתפריט העריכה.</mouseText>
+      <touchText>לחץ [esc] כדי לחזור לתפריט העריכה.</touchText>
     </Crumb>
 
 
@@ -492,4 +618,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

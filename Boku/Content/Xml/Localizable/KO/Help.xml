@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>코두의 소리가 들리면 그쪽으로 움직입니다.</description>
+      <description>Kodu의 소리가 들리면 그쪽으로 움직입니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -72,7 +72,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>사과와 부딪치면 사과를 먹습니다.</description>
+      <description>빨간 사과와 부딪치면 그 사과를 먹습니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>블림프를 가지고 있으면 스스로 빨간색으로 변합니다.</description>
+      <description>블림프에게 붙잡히면 내 색을 빨간색으로 바꿉니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>플레이어 1이 A버튼을 누르면 분홍색 미사일을 직선으로 발사합니다.</description>
+      <description>플레이어 1이 A 버튼을 누르면 분홍색 미사일을 똑바로 위로 발사합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>코두가 모두 없어지면 게임이 끝납니다.</description>
+      <description>Kodu가 모두 없어지면 게임이 끝납니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>화가 난 푸시패드를 보면 피합니다.</description>
+      <description>화난 푸시패드를 보면 피합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>0에서 5초 사이에 돌을 발사합니다.</description>
+      <description>0에서 5초 사이에 바위를 발사합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>가까운 곳에서 코두를 보면 무언가를 말합니다.</description>
+      <description>가까운 곳에서 Kodu를 보면 무언가를 말합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -317,7 +317,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>코두를 보면 기뻐합니다.</description>
+      <description>Kodu를 보면 기뻐합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -347,7 +347,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>코두가 보이지 않으면 빨간색으로 물듭니다.</description>
+      <description>Kodu가 보이지 않으면 빨갛게 빛납니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>10초마다 돌을 만들어냅니다.</description>
+      <description>10초마다 바위를 만들어냅니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>항상 소리가 납니다.</description>
+      <description>항상 소리를 냅니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>항상 가까이 붙어 다닙니다. 일부 캐릭터들에서만 작동됩니다.</description>
+      <description>항상 닫혀 있습니다.  일부 캐릭터만 됩니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>화가 난 코두를 보면 소리가 멈춥니다.</description>
+      <description>화가 난 Kodu를 보면 소리가 멈춥니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>별을 잡으면 두 번째 화면으로 넘어갑니다.</description>
+      <description>별을 잡으면 페이지 2로 바꿉니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>내 총알이 어떤 로봇을 맞히던지 총을 맞은 로봇은 기절합니다.</description>
+      <description>내가 쏜 것이 아무 로봇에나 맞으면 그 로봇을 마비시킵니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>내 총알이 도깨비불을 맞히면 도깨비불이 쓰러집니다.</description>
+      <description>내가 쏜 것이 도깨비불에 맞으면 녹아웃시킵니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>내 총알이 지뢰를 맞히면 지뢰가 폭발합니다.</description>
+      <description>내가 쏜 것이 지뢰에 맞으면 지뢰를 폭발시킵니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>내 총알이 지뢰를 맞히면 지뢰가 사라집니다.</description>
+      <description>내가 쏜 것이 스푸트니크에 맞으면 사라지게 합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>총알이 배를 맞히면 점수가 깎입니다.</description>
+      <description>내가 쏜 것이 배에 맞으면 1점을 뺍니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>총알이 노란색 코두를 맞히면 코두의 체력 점수 5점이 깎입니다.</description>
+      <description>내 미사일이 노란 Kodu에 맞으면 그 Kodu의 체력을 5점 깎습니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>그 영역의 소리가 들리면 하트를 하늘로 세게 날립니다.</description>
+      <description>경기장 소리가 들리면 하트를 공중으로 세게 발사합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>총알이 초록색 코두를 맞히면 빨간 점수가 5점 올라갑니다.</description>
+      <description>내 미사일이 초록 Kodu에 맞으면 빨간 점수에 5점을 더합니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>여러분의 세계를 빠르게 돌아다닙니다.</description>
+      <description>월드를 빠르게 돌아다닙니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>돌에 부딪치면 청팀이 1점을 얻습니다.</description>
+      <description>바위에 부딪치면 청팀이 1점을 얻습니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -846,7 +846,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>여러분의 세계를 돌아다닙니다.</description>
+      <description>월드를 돌아다닙니다.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,20 +870,20 @@
       <value>
         <ActorHelp>
           <description>
-            코두는 조금 느리고 언덕 오르기를 힘들어합니다.
+            Kodu는 조금 느리고 언덕 오르기를 힘들어합니다.
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                사과를 찾아 먹는 코두를 만듭니다.
+                사과를 찾아 먹는 Kodu를 만듭니다.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                조종할 수 있는 코두를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다. A 버튼을 누르면 코두가 점프합니다.
+                조종할 수 있는 Kodu를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다. A 버튼을 누르면 Kodu가 점프합니다.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                빨간색 선을 따라가는 코두를 만듭니다.
+                빨간색 패스를 따라가는 Kodu를 만듭니다.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                화면이 바뀌면 두 가지 행동을 번갈아 하는 코두를 만듭니다. A 버튼을 누르면 빨갛거나 파랗게 물듭니다.
+                페이지를 바꿔 두 가지 행동을 하는 Kodu를 만듭니다.  A 버튼을 누르면 빨간빛과 파란빛이 번갈아 납니다.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>빨갛게 물듭니다.</description>
+                  <description>빨갛게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>파랗게 물듭니다.</description>
+                  <description>파랗게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1239,7 +1239,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1276,7 +1276,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1300,13 +1300,13 @@
 
             <ExampleProgram>
               <description>
-                빨간색 선을 따라가는 대포를 만듭니다.
+                빨간색 패스를 따라가는 대포를 만듭니다.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1323,12 +1323,12 @@
 
             <ExampleProgram>
               <description>
-                화면이 바뀌면 두 가지 행동을 번갈아 하는 대포를 만듭니다. A 버튼을 누르면 빨갛거나 파랗게 물듭니다.
+                페이지를 바꿔 두 가지 행동을 하는 대포를 만듭니다.  A 버튼을 누르면 빨간빛과 파란빛이 번갈아 납니다.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>빨갛게 물듭니다.</description>
+                  <description>빨갛게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1348,7 +1348,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>파랗게 물듭니다.</description>
+                  <description>파랗게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1381,20 +1381,20 @@
       <value>
         <ActorHelp>
           <description>
-            플라이피쉬 주변을 빠르게 돕니다. 빨리 빨리 움직여야 할 때 좋습니다.
+            플라이피시는 공중에 떠서 빠르게 돕니다. 재빠른 움직임에 좋습니다.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                사과를 찾아 먹는 플라이피쉬를 만듭니다.
+                사과를 찾아 먹는 플라이피시를 만듭니다.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1425,13 +1425,13 @@
 
             <ExampleProgram>
               <description>
-                조종할 수 있는 플라이피쉬를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다.
+                조종할 수 있는 플라이피시를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1448,13 +1448,13 @@
 
             <ExampleProgram>
               <description>
-                빨간색 선을 따라가는 플라이피쉬를 만듭니다.
+                빨간색 패스를 따라가는 플라이피시를 만듭니다.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1471,12 +1471,12 @@
 
             <ExampleProgram>
               <description>
-                화면이 바뀌면 두 가지 행동을 번갈아 하는 플라이피쉬를 만듭니다. A 버튼을 누르면 빨갛거나 파랗게 물듭니다.
+                페이지를 바꿔 두 가지 행동을 하는 플라이피시를 만듭니다.  A 버튼을 누르면 빨간빛과 파란빛이 번갈아 납니다.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>빨갛게 물듭니다.</description>
+                  <description>빨갛게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1496,7 +1496,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>파랗게 물듭니다.</description>
+                  <description>파랗게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1542,7 +1542,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1579,7 +1579,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1596,13 +1596,13 @@
 
             <ExampleProgram>
               <description>
-                초록색 선을 따라가는 제트 비행기를 만듭니다.
+                초록색 패스를 따라가는 제트 비행기를 만듭니다.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1619,12 +1619,12 @@
 
             <ExampleProgram>
               <description>
-                화면이 바뀌면 두 가지 행동을 번갈아 하는 제트 비행기를 만듭니다. A 버튼을 누르면 빨갛거나 파랗게 물듭니다.
+                페이지를 바꿔 두 가지 행동을 하는 제트 비행기를 만듭니다.  A 버튼을 누르면 빨간빛과 파란빛이 번갈아 납니다.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>빨갛게 물듭니다.</description>
+                  <description>빨갛게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1644,7 +1644,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>파랗게 물듭니다.</description>
+                  <description>파랗게 빛납니다.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1690,7 +1690,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1713,7 +1713,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1754,20 +1754,20 @@
       <value>
         <ActorHelp>
           <description>
-            자전거는 빠르고 높은 언덕을 올라갈 수 있고 점프할 수 있습니다.
+            사이클는 빠르고 높은 언덕을 올라갈 수 있고 점프할 수 있습니다.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                조종할 수 있는 자전거를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다. A 버튼을 누르면 자전거가 점프합니다.
+                조종할 수 있는 사이클를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다. A 버튼을 누르면 사이클가 점프합니다.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1801,20 +1801,20 @@
       <value>
         <ActorHelp>
           <description>
-            막대기는 움직일 수 없지만 땅 속에 숨길 수 있습니다. 닫혀 있을 때는 무적입니다.
+            스틱은 움직이지 않지만 닫으면 땅속에 숨을 수 있습니다.  닫혀 있을 때는 무적입니다.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                조종할 수 있는 막대기를 만듭니다. Y 와 A 버튼으로 막대기를 열고 닫습니다. B 버튼으로 미사일을 발사합니다.
+                조종할 수 있는 스틱을 만듭니다. Y와 A 버튼으로 스틱을 열고 닫습니다. B 버튼으로 미사일을 발사합니다.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1868,7 +1868,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1915,13 +1915,13 @@
           <programs>
             <ExampleProgram>
               <description>
-                비행접시를 따라다니는 불빛을 만듭니다.
+                비행접시를 찾아 따라다니는 선풍기를 만듭니다.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1961,11 +1961,11 @@
 
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>스스로 숨었다가 다시 나타날 수 있는 문어를 만듭니다.</description>
+              <description>위장했다가 다시 원래대로 돌아오는 문어를 만듭니다.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>첫 번째 화면</description>
+                  <description>페이지 1</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2020,20 +2020,20 @@
       <value>
         <ActorHelp>
           <description>
-            불빛은 빠르게 움직이며 여러분의 세계를 밝게 합니다.
+            라이트는 빠르게 움직이며 월드를 밝힐 수 있습니다.
           </description>
           <upid>filter.light</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                비행접시를 따라다니는 불빛을 만듭니다.
+                비행접시를 찾아 따라다니는 라이트를 만듭니다.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2080,7 +2080,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2114,20 +2114,20 @@
       <value>
         <ActorHelp>
           <description>
-            비행접시는 가장 빠르고 날렵한 캐릭터입니다. 비행접시는 빨리빨리 방향을 바꿀 수 있습니다.
+            비행접시는 가장 빠르고 날렵한 캐릭터입니다. 방향을 순식간에 바꿀 수 있습니다.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                사과를 잡고 움직이는 비행접시를 만듭니다. 이 예제는 많은 화면을 사용합니다.
+                사과를 잡아 옮기는 비행접시를 만듭니다. 이 예제는 여러 페이지를 사용합니다.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2163,7 +2163,7 @@
 
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2192,7 +2192,7 @@
 
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2223,7 +2223,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2258,20 +2258,20 @@
       <value>
         <ActorHelp>
           <description>
-            블림프은 천천히 돌아다닙니다.
+            블림프는 천천히 돌아다닙니다.
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                조종할 수 있는 블림프을 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다.
+                조종할 수 있는 블림프를 만듭니다. 왼쪽 스틱으로 움직임을 조종합니다.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2298,7 +2298,7 @@
       <value>
         <ActorHelp>
           <description>
-            풍선은 모든 것을 볼 수 있고 천천히 하늘로 올라갑니다. 풍선은 멋진 게임 심판으로 쓸 수 있습니다.
+            풍선은 공중에 천천히 떠다니며 모든 것을 지켜봅니다. 그래서 게임 심판으로 좋습니다.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
@@ -2311,7 +2311,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2397,7 +2397,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2470,7 +2470,7 @@
       <value>
         <ActorHelp>
           <description>
-            지뢰에는 숨기거나 뽑을 수 있는 못이 달려있습니다. 열림으로 못을 보이게 하거나 닫힘으로 못을 숨길 수 있습니다.
+            지뢰에는 내밀거나 넣을 수 있는 가시가 있습니다. '열다'로 가시를 내밀고 '닫다'로 숨깁니다.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            빙산은 모든 물 위로 떠오릅니다.
+            빙산은 어떤 물에서도 뜹니다.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2614,7 +2614,7 @@
       <value>
         <ActorHelp>
           <description>
-            돌도 다른 모든 물체들처럼 프로그래밍 할 수 있습니다.
+            바위도 다른 모든 물체들처럼 프로그래밍 할 수 있습니다.
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2630,7 +2630,7 @@
       <value>
         <ActorHelp>
           <description>
-            화성암은 오직 로버가 하는 움직임에 반응하도록 프로그래밍 할 수 있습니다.
+            화성암은 로버만 할 수 있는 행동에 반응하도록 프로그래밍할 수 있습니다.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2646,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            퇴적암은 오직 로버가 하는 움직임에 반응하도록 프로그래밍 할 수 있습니다.
+            퇴적암은 로버만 할 수 있는 행동에 반응하도록 프로그래밍할 수 있습니다.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2662,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            수수께끼 돌은 로버가 훑어봤을 때 화성암인 것으로 나타납니다.
+            로버가 스캔하면 화성암으로 밝혀지는 알 수 없는 바위입니다.
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2678,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            수수께끼 돌은 로버가 훑어봤을 때 퇴적암인 것으로 나타납니다.
+            로버가 스캔하면 퇴적암으로 밝혀지는 알 수 없는 바위입니다.
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2710,7 +2710,7 @@
       <value>
         <ActorHelp>
           <description>
-            동전은 고전적인 적 피하기 게임의 필수 요소입니다.
+            동전은 옛날 오락실 게임에 꼭 있어야 하는 것입니다.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2726,7 +2726,7 @@
       <value>
         <ActorHelp>
           <description>
-            프로그래밍을 하던가, 그냥 차버립니다. 어떻게 하던지, 그건 그냥 공일뿐입니다.
+            프로그래밍하든 그냥 차고 놀든, 공은 공입니다.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2754,7 +2754,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2813,7 +2813,7 @@
       <value>
         <ActorHelp>
           <description>
-            만화영화 공장은 모든 게임에서 훌륭한 표시건물입니다.
+            ACME 공장은 어떤 게임에서든 멋진 길잡이 건물입니다.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2829,7 +2829,7 @@
       <value>
         <ActorHelp>
           <description>
-            오두막은 모든 게임에서 훌륭한 표시건물입니다.
+            오두막은 어떤 게임에서든 멋진 길잡이 건물입니다.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            패스은 여러모로 쓸 수 있습니다. 로봇이 따라가는 길을 정하는데 쓸 수 있습니다. 보통 로봇이 가는 길은 눈에 보이지 않지만, 선의 설정을 바꿔서 도로나 벽으로 정할 수 있습니다. 로봇이 길을 따라가게 프로그래밍 한다면, 따라가는 길의 색을 정할 수 있습니다. 선의 색은 로봇의 색 바꾸기와 같은 방법으로 바꿀 수 있습니다. 설정 메뉴에서 패스 추적하기를 설정하면 눈에 보이지 않는 패스을 보이게 할 수 있습니다. </description>
+            패스는 여러 가지로 쓸 수 있습니다.  로봇이 따라갈 길을 정할 수 있습니다.  패스는 보통 보이지 않지만 패스 종류를 바꾸면 도로나 벽이 됩니다.  로봇이 패스를 따라가게 프로그래밍할 때 따라갈 패스의 색을 정할 수도 있습니다.  패스의 색은 로봇의 색과 같은 방법으로 바꿉니다.  월드 설정에서 '패스 디버깅'을 켜면 게임 실행 중에도 보이지 않는 패스를 볼 수 있습니다. </description>
           <upid>selector.followwaypoints</upid>
           <programs>
 
@@ -2861,7 +2861,7 @@
       <value>
         <ActorHelp>
           <description>
-            패스는 여러모로 쓸 수 있습니다. 로봇이 따라가는 길을 정하는데 쓸 수 있습니다. 보통 로봇이 가는 길은 눈에 보이지 않지만, 선의 설정을 바꿔서 도로나 벽으로 정할 수 있습니다. 로봇이 길을 따라가게 프로그래밍 한다면, 따라가는 길의 색을 정할 수 있습니다. 선의 색은 로봇의 색 바꾸기와 같은 방법으로 바꿀 수 있습니다. 설정 메뉴에서 패스 추적하기를 설정하면 눈에 보이지 않는 패스를 보이게 할 수 있습니다.
+            패스는 여러 가지로 쓸 수 있습니다.  로봇이 따라갈 길을 정할 수 있습니다.  패스는 보통 게임 실행 중에는 보이지 않습니다.  로봇이 패스를 따라가게 프로그래밍할 때 따라갈 패스의 색을 정할 수도 있습니다.  패스의 색은 로봇의 색과 같은 방법으로 바꿉니다.  월드 설정에서 '패스 디버깅'을 켜면 게임 실행 중에도 보이지 않는 패스를 볼 수 있습니다.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2878,7 +2878,7 @@
       <value>
         <ActorHelp>
           <description>
-            꽃길을 그리면 여러분의 세계에 꽃을 심을 수 있습니다.
+            식물 패스로 월드에 꽃무늬를 만들 수 있습니다.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2895,7 +2895,7 @@
       <value>
         <ActorHelp>
           <description>
-            패스를 그리면 여러분의 세계에 길을 만드는 것입니다.
+            이 패스로 게임 월드에 도로를 만들 수 있습니다.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2912,7 +2912,7 @@
       <value>
         <ActorHelp>
           <description>
-            패스를 그리면 여러분의 세계에 벽을 만드는 것과 마찬가지입니다. 선을 연결하는 점의 높이를 조절해서 벽의 높이를 정할 수 있습니다.
+            이 패스로 게임 월드에 벽을 만들 수 있습니다.  노드를 올리고 내려 벽의 높이를 정합니다.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2929,7 +2929,7 @@
       <value>
         <ActorHelp>
           <description>
-            화성의 로버는 화성의 돌에 특별한 행동을 할 수 있습니다. (비춰보기, 훑어보기, 조사하기, 사진찍기)
+            화성 바위에 특별한 행동(광선 쏘기, 스캔, 조사, 사진 찍기)을 할 수 있는 화성 로버입니다.
           </description>
           <upid>filter.rover</upid>
           <programs>
@@ -2942,7 +2942,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2987,13 +2987,13 @@
 
 			<ExampleProgram>
               <description>
-                수수께끼 돌을 찾아 훑어보는 로버를 만듭니다.
+                알 수 없는 바위를 찾아 스캔하는 로버를 만듭니다.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    이것은 화면 설명입니다. 등장인물 도움말에서는 보이지 않지만, 프로그램 도움말에서는 보입니다.
+                    페이지 설명입니다.  캐릭터 도움말에는 안 보이고 프로그래밍 도움말에 보입니다.
                   </description>
                   <reflexes>
                     <reflex>

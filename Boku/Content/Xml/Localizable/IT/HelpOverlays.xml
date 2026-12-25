@@ -1,14 +1,14 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
     <id>MiniHub</id>
     <a>Scegli</a>
-    <back>Ripristina</back>
+    <back>Riprendi</back>
     <bottom>Premi &lt;start&gt; in ogni momento per tornare qui.</bottom>
 
     <keyMouse>
-      [Invio] Scegli
+      [Enter] Scegli
     </keyMouse>
     <keyMouseBottom>Premi [home] in ogni momento per tornare qui.</keyMouseBottom>
     <touch></touch>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premi <![CDATA[<back>]]> per tornare al menu precedente.</bottom>
+    <bottom mid="false">Premi <![CDATA[<back>]]> per tornare al menu precedente.</bottom>
 
     <keyMouseBottom>Premi [Esc] per tornare al menu precedente.</keyMouseBottom>
     <touchBottom>Tocca qui per tornare al menu precedente.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premi <![CDATA[<back>]]> per tornare al menu precedente.</bottom>
+    <bottom mid="false">Premi <![CDATA[<back>]]> per tornare al menu precedente.</bottom>
 
     <keyMouseBottom>Premi [Esc] per tornare al menu precedente.</keyMouseBottom>
     <touchBottom>Tocca qui per tornare al menu precedente.</touchBottom>
@@ -67,7 +67,7 @@
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Modifica con il mouse</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
@@ -91,9 +91,10 @@
 
     <keyMouse>
       &lt;leftmouse&gt; trascina il terreno
-      &lt;rightmouse&gt; muovi la telecamera
+      &lt;rightmouse&gt; ruota la telecamera
       &lt;middlemouse&gt; zoom con rotellina
       [Tab] trova un altro personaggio
+      [F4] Centra la telecamera
 
     </keyMouse>
     <keyMouseBottom>Muovi la telecamera</keyMouseBottom>
@@ -150,13 +151,14 @@
       &lt;rightmouse&gt; Opzioni
 
       HelpLevelMid
+      [Tab] Trova un altro personaggio
       [F3] Aggancia alla griglia
-      [Tab] trova un altro personaggio
+      [F4] Centra la telecamera
       [Space] Muovi la telecamera
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</keyMouseBottom>
+    <keyMouseBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Aggiungi oggetto      
@@ -164,23 +166,26 @@
       &lt;drag&gt; Trascina oggetto
       &lt;touchHold&gt; Opzioni
     </touch>
+    <touchBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Trascina gli oggetti
+      &lt;leftmouse&gt; Trascina oggetto
       &lt;rightmouse&gt; Opzioni
-      [leftarrow][rightarrow] Cambia il colore
+      [leftarrow][rightarrow] Cambia colore
+      [uparrow][downarrow] Allinea NSEO
 
       HelpLevelMid
+      [Tab] Trova un altro personaggio
       [F3] Aggancia alla griglia
-      [Tab] trova un altro personaggio
+      [F4] Centra la telecamera
       [Space] Muovi la telecamera
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</keyMouseBottom>
+    <keyMouseBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Aggiungi oggetto
@@ -190,7 +195,7 @@
       &lt;rotate&gt; Ruota oggetto
       &lt;pinch&gt; Scala oggetto
     </touch>
-    <touchBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</touchBottom>    
+    <touchBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
@@ -207,7 +212,7 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</keyMouseBottom>
+    <keyMouseBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</keyMouseBottom>
 
     <touch>
       &lt;doubleTap&gt; Aggiungi oggetto
@@ -217,7 +222,7 @@
       &lt;rotate&gt; Ruota oggetto
       &lt;pinch&gt; Scala oggetto
     </touch>
-    <touchBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</touchBottom>
+    <touchBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
@@ -232,14 +237,14 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Seleziona nodo o segmento
       &lt;drag&gt; Trascina nodo o segmento
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi</touchBottom>
+    <touchBottom>Strumento percorsi: Aggiungi o modifica i percorsi</touchBottom>
   </overlay>
 
   <overlay>
@@ -255,14 +260,14 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Seleziona percorso
       &lt;drag&gt; Trascina percorso
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi (Agisce sui percorsi)</touchBottom>
+    <touchBottom>Strumento percorsi: Aggiungi o modifica (intero percorso)</touchBottom>
   </overlay>
 
   <overlay>
@@ -277,13 +282,13 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Aggiunge nodo o connette a nodo
+      &lt;tap&gt; Aggiungi o collega un nodo
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi</touchBottom>
+    <touchBottom>Strumento percorsi: Aggiungi percorsi</touchBottom>
   </overlay>
 
   <overlay>
@@ -292,7 +297,7 @@
       &lt;tap&gt; Elimina l'intero percorso
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Elimina percorsi</touchBottom>
+    <touchBottom>Strumento percorsi: Elimina percorsi</touchBottom>
   </overlay>
 
   <overlay>
@@ -301,7 +306,7 @@
       &lt;tap&gt; Elimina nodo
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Elimina nodi</touchBottom>
+    <touchBottom>Strumento percorsi: Elimina nodi</touchBottom>
   </overlay>
   
   <overlay>
@@ -319,14 +324,14 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Seleziona nodo
       &lt;drag&gt; Trascina nodo
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi</touchBottom>
+    <touchBottom>Strumento percorsi: Aggiungi o modifica i percorsi</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
@@ -342,14 +347,14 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Seleziona segmento
       &lt;drag&gt; Trascina segmento
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi</touchBottom>    
+    <touchBottom>Strumento percorsi: Aggiungi o modifica i percorsi</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
@@ -365,14 +370,14 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Strumento percorso: Aggiungi o edita i percorsi</keyMouseBottom>
+    <keyMouseBottom>Strumento percorsi: Aggiungi o modifica i percorsi</keyMouseBottom>
 
     <touch>
       &lt;tap&gt; Seleziona percorso
       &lt;drag&gt; Trascina il percorso
       &lt;touchHold&gt; Opzioni
     </touch>
-    <touchBottom>Strumento percorso: Aggiungi o edita i percorsi</touchBottom>    
+    <touchBottom>Strumento percorsi: Aggiungi o modifica i percorsi</touchBottom>    
   </overlay>
 
 
@@ -394,21 +399,21 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Pennello terreno: Dipingi, aggiungi o rimuovi il terreno</keyMouseBottom>
+    <keyMouseBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
-      &lt;drag&gt; Muove pennello
+      &lt;drag&gt; Muovi pennello
     </touch>
-    <touchBottom>Pennello terreno: Dipingi, aggiungi o rimuovi il terreno</touchBottom>
+    <touchBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Aggiungi e dipingi (Liscio)
     </touch>
@@ -419,7 +424,7 @@
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Aggiungi e dipingi (Cubico)
     </touch>
@@ -430,7 +435,7 @@
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Rimuovi terreno
     </touch>
@@ -456,15 +461,15 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Pennello terreno: Dipingi, aggiungi o rimuovi il terreno</keyMouseBottom>
+    <keyMouseBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
       &lt;drag&gt; Aggiungi e dipingi
     </touch>
-    <touchBottom>Pennello terreno: Dipingi, aggiungi o rimuovi il terreno</touchBottom>    
+    <touchBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
@@ -482,34 +487,34 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Su/giù: Crea colline o vallate</keyMouseBottom>
+    <keyMouseBottom>Su/giù: crea colline o vallate</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
     </touch>
-    <touchBottom>Su/giù: Crea colline o vallate</touchBottom>    
+    <touchBottom>Su/giù: crea colline o vallate</touchBottom>    
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Eleva il terreno
     </touch>
-    <touchBottom>Su/giù: Crea colline o vallate</touchBottom>
+    <touchBottom>Su/giù: crea colline o vallate</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Abbassa il terreno
     </touch>
-    <touchBottom>Su/giù: Crea colline o vallate</touchBottom>
+    <touchBottom>Su/giù: crea colline o vallate</touchBottom>
   </overlay>
   
   <overlay>
@@ -528,36 +533,36 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Appiattisce: Leviga o livella il terreno</keyMouseBottom>
+    <keyMouseBottom>Appiattisci: leviga o livella il terreno</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
     </touch>
-    <touchBottom>Appiattisce: Leviga o livella il terreno</touchBottom>
+    <touchBottom>Appiattisci: leviga o livella il terreno</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
-      &lt;drag&gt; Appiattisce terreno
+      &lt;drag&gt; Appiattisci terreno
     </touch>
-    <touchBottom>Appiattisce: Leviga o livella il terreno</touchBottom>
+    <touchBottom>Appiattisci: leviga o livella il terreno</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;drag&gt; Liscia terreno
     </touch>
-    <touchBottom>Appiattisce: Leviga o livella il terreno</touchBottom>
+    <touchBottom>Appiattisci: leviga o livella il terreno</touchBottom>
   </overlay>
 
   <overlay>
@@ -576,45 +581,45 @@
       [Home] Menu Home
       [Esc] Avvia
     </keyMouse>
-    <keyMouseBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</keyMouseBottom>
+    <keyMouseBottom>Increspa: crea terreno aguzzo o collinoso</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
     </touch>
-    <touchBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</touchBottom>
+    <touchBottom>Increspa: crea terreno aguzzo o collinoso</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Liscia terreno
     </touch>
-    <touchBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</touchBottom>
+    <touchBottom>Increspa: crea terreno aguzzo o collinoso</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Crea colline
     </touch>
-    <touchBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</touchBottom>
+    <touchBottom>Increspa: crea terreno aguzzo o collinoso</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
-      &lt;tap&gt; Rende aguzzo
+      &lt;tap&gt; Rendi aguzzo
     </touch>
-    <touchBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</touchBottom>
+    <touchBottom>Increspa: crea terreno aguzzo o collinoso</touchBottom>
   </overlay>
   
 
@@ -622,7 +627,7 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Aumenta l'acqua
+      &lt;leftmouse&gt; Alza l'acqua
       &lt;middlemouse&gt; Cambia il colore dell'acqua
       &lt;rightmouse&gt; Abbassa l'acqua
 
@@ -635,7 +640,7 @@
     <keyMouseBottom>Strumento acqua: Aggiungi, rimuovi o colora l'acqua</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
     </touch>
@@ -645,9 +650,9 @@
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
-      &lt;tap&gt; Aumenta acqua
+      &lt;tap&gt; Alza l'acqua
     </touch>
     <touchBottom>Strumento acqua: Aggiungi, rimuovi o colora l'acqua</touchBottom>
   </overlay>
@@ -655,9 +660,9 @@
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
-      &lt;tap&gt; Dimunuisce acqua
+      &lt;tap&gt; Abbassa l'acqua
     </touch>
     <touchBottom>Strumento acqua: Aggiungi, rimuovi o colora l'acqua</touchBottom>
   </overlay>
@@ -680,7 +685,7 @@
     <keyMouseBottom>Strumento elimina: Usa il pennello per cancellare gli oggetti</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Muovi pennello
     </touch>
@@ -690,7 +695,7 @@
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Ingradisci pennello
+      &lt;brushBigger&gt; Ingrandisci pennello
       &lt;brushSmaller&gt; Rimpicciolisci pennello
       &lt;tap&gt; Elimina oggetti
     </touch>
@@ -728,9 +733,9 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick>Muove il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick>Muovi il cursore</leftStick>
+    <rightStick>Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
@@ -745,12 +750,12 @@
     <x></x>
     <b></b>
     <a>Gioca</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
 
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
     <bottom>Gioca</bottom>
 
     <keyMouse>
@@ -758,7 +763,7 @@
       [Home] Menu Home
       HelpLevelMid
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
     <keyMouseBottom>Gioca</keyMouseBottom>
     <touchBottom>Gioca</touchBottom>
@@ -771,12 +776,12 @@
     <x></x>
     <b></b>
     <a>Menu Home</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
 
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
     <bottom>Menu Home</bottom>
 
     <keyMouse>
@@ -784,7 +789,7 @@
       [Home] Menu Home
       HelpLevelMid
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
     <keyMouseBottom>Gioca</keyMouseBottom>
     <touchBottom>Gioca</touchBottom>
@@ -796,23 +801,23 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
-    <bottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</bottom>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
+    <bottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
-    <keyMouseBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</keyMouseBottom>
+    <keyMouseBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</keyMouseBottom>
 
-    <touchBottom>Strumento oggetto: Aggiungi o edita personaggi ed oggetti</touchBottom>
+    <touchBottom>Strumento oggetti: Aggiungi o modifica personaggi e oggetti</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
@@ -821,19 +826,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
     <bottom>Strumento elimina: Usa il pennello per cancellare gli oggetti</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
     <keyMouseBottom>Strumento elimina: Usa il pennello per cancellare gli oggetti</keyMouseBottom>
 
@@ -846,23 +851,23 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
-    <bottom>Appiattisce: Leviga o livella il terreno</bottom>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
+    <bottom>Appiattisci: leviga o livella il terreno</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
-    <keyMouseBottom>Appiattisce: Leviga o livella il terreno</keyMouseBottom>
+    <keyMouseBottom>Appiattisci: leviga o livella il terreno</keyMouseBottom>
 
-    <touchBottom>Appiattisce: Leviga o livella il terreno</touchBottom>
+    <touchBottom>Appiattisci: leviga o livella il terreno</touchBottom>
 
   </overlay>
   <overlay>
@@ -872,23 +877,23 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
-    <bottom>Strumento terreno: aggiungi, dipingi e rimuovi il terreno</bottom>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
+    <bottom>Pennello terreno: aggiungi e rimuovi il terreno</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
-    <keyMouseBottom>Strumento terreno: aggiungi, dipingi e rimuovi il terreno</keyMouseBottom>
+    <keyMouseBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</keyMouseBottom>
 
-    <touchBottom>Strumento terreno: aggiungi, dipingi e rimuovi il terreno</touchBottom>
+    <touchBottom>Pennello terreno: dipingi, aggiungi o rimuovi il terreno</touchBottom>
 
   </overlay>
   <overlay>
@@ -898,23 +903,23 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
-    <bottom>Irruvidisce: Rende aguzzo o collinoso il terreno</bottom>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
+    <bottom>Increspa: crea terreno aguzzo o collinoso</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
-    <keyMouseBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</keyMouseBottom>
+    <keyMouseBottom>Increspa: crea terreno aguzzo o collinoso</keyMouseBottom>
 
-    <touchBottom>Irruvidisce: Rende aguzzo o collinoso il terreno</touchBottom>
+    <touchBottom>Increspa: crea terreno aguzzo o collinoso</touchBottom>
 
   </overlay>
   <overlay>
@@ -924,23 +929,23 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
-    <bottom>Su/giù: Crea colline o vallate</bottom>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
+    <bottom>Su/giù: crea colline o vallate</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
-    <keyMouseBottom>Su/giù: Crea colline o vallate</keyMouseBottom>
+    <keyMouseBottom>Su/giù: crea colline o vallate</keyMouseBottom>
 
-    <touchBottom>Su/giù: Crea colline o vallate</touchBottom>
+    <touchBottom>Su/giù: crea colline o vallate</touchBottom>
 
   </overlay>
   <overlay>
@@ -950,19 +955,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
     <bottom>Strumento acqua: Aggiungi, rimuovi o colora l'acqua</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
     <keyMouseBottom>Strumento acqua: Aggiungi, rimuovi o colora l'acqua</keyMouseBottom>
 
@@ -976,19 +981,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Strumento selezione</a>
-    <leftStick mid = "false">Muovi il cursore</leftStick>
-    <rightStick mid = "false">Inclina la telecamera</rightStick>
+    <a>Scegli strumento</a>
+    <leftStick mid="false">Muovi il cursore</leftStick>
+    <rightStick mid="false">Ruota telecamera</rightStick>
     <dpadHorizontal>Cambia selezione</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom -</leftShoulder>
-    <rightShoulder mid = "false">Zoom +</rightShoulder>
+    <leftShoulder mid="false">Zoom -</leftShoulder>
+    <rightShoulder mid="false">Zoom +</rightShoulder>
     <bottom>Modifica le impostazioni del mondo</bottom>
 
     <keyMouse>
       [Esc] Avvia
       [Home] Menu Home
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
     </keyMouse>
     <keyMouseBottom>Modifica le impostazioni del mondo</keyMouseBottom>
 
@@ -1191,7 +1196,7 @@
     <a>Seleziona il pennello</a>
     <leftTrigger>Pennello precedente</leftTrigger>
     <rightTrigger>Pennello successivo</rightTrigger>
-    <bottom>Magic brush</bottom>
+    <bottom>Pennello magico</bottom>
 
     <keyMouse>
       [Y] Conferma e vai alla scelta del materiale
@@ -1212,7 +1217,7 @@
     <keyMouse>
       [Enter] Conferma
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
     </keyMouse>
     <keyMouseBottom>Muovi la telecamera dove vuoi, quindi premi [Enter]</keyMouseBottom>
@@ -1234,14 +1239,14 @@
     <id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Aggiungi</a>
 
-    <leftTrigger ghosted = "true">Taglia</leftTrigger>
-    <rightTrigger ghosted = "false">Incolla</rightTrigger>
+    <leftTrigger ghosted="true">Taglia</leftTrigger>
+    <rightTrigger ghosted="false">Incolla</rightTrigger>
 
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1251,10 +1256,10 @@
       [Space]+&lt;leftmouse&gt; Aggiungi
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -1263,14 +1268,14 @@
     <id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Aggiungi</a>
 
-    <leftTrigger ghosted = "true">Taglia</leftTrigger>
-    <rightTrigger ghosted = "true">Incolla</rightTrigger>
+    <leftTrigger ghosted="true">Taglia</leftTrigger>
+    <rightTrigger ghosted="true">Incolla</rightTrigger>
 
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1279,31 +1284,11 @@
       [Space]+&lt;leftmouse&gt; Aggiungi
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
-  </overlay>
-
-  <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Impostazioni</x>
-    <a>Metti qui</a>
-    <leftTrigger>Taglia</leftTrigger>
-    <rightTrigger>Clona</rightTrigger>
-    <dpadHorizontal>Cambia colore</dpadHorizontal>
-    <dpadVertical>Muovi su/giù</dpadVertical>
-    <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
-    <leftShoulder>Zoom -</leftShoulder>
-    <rightShoulder>Zoom +</rightShoulder>
-    <bottom></bottom>
   </overlay>
 
   <overlay>
@@ -1317,28 +1302,7 @@
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <dpadVertical>Muovi su/giù</dpadVertical>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
-    <leftShoulder>Zoom -</leftShoulder>
-    <rightShoulder>Zoom +</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Impostazioni</x>
-    <b>Menu strumento</b>
-    <a>Prendi su</a>
-    <leftTrigger>Taglia</leftTrigger>
-    <rightTrigger>Clona</rightTrigger>
-    <dpadHorizontal>Cambia colore</dpadHorizontal>
-    <dpadVertical>Cambia dimensione</dpadVertical>
-    <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1348,14 +1312,14 @@
     <id>ObjectEditFocusProgrammable</id>
     <y>Programma</y>
     <x>Impostazioni</x>
-    <b>Menu strumento</b>
-    <a>Prendi su</a>
+    <b>Menu strumenti</b>
+    <a>Prendi</a>
     <leftTrigger>Taglia</leftTrigger>
     <rightTrigger>Clona</rightTrigger>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <dpadVertical>Cambia dimensione</dpadVertical>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1367,14 +1331,14 @@
     <id>TreeEditFocusProgrammable</id>
     <y>Programma</y>
     <x>Impostazioni</x>
-    <b>Menu strumento</b>
-    <a>Prendi su</a>
+    <b>Menu strumenti</b>
+    <a>Prendi</a>
     <leftTrigger>Taglia</leftTrigger>
     <rightTrigger>Clona</rightTrigger>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <dpadVertical>Cambia tipo</dpadVertical>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1396,10 +1360,10 @@
       [Alt]+&lt;leftmouse&gt; Clona
       [Ctrl]+&lt;leftmouse&gt; Taglia
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
@@ -1420,10 +1384,10 @@
       [Alt]+&lt;leftmouse&gt; Clona
       [Ctrl]+&lt;leftmouse&gt; Taglia
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
@@ -1432,10 +1396,10 @@
     <id>ObjectTweak</id>
     <y></y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a></a>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1444,11 +1408,11 @@
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Impostazioni speciali</a>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1457,11 +1421,11 @@
     <id>ObjectTweakFocusProgrammable</id>
     <y>Programma</y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Impostazioni speciali</a>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1475,7 +1439,7 @@
   <overlay>
     <id>ScrollableTextDisplay</id>
     <a>Continua</a>
-    <leftStick>Scrolla testo</leftStick>
+    <leftStick>Scorri testo</leftStick>
   </overlay>
 
   <overlay>
@@ -1621,14 +1585,14 @@
     <id>HeightMapTool</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Leviga</a>
     <leftTrigger>Abbassa</leftTrigger>
     <rightTrigger>Rialza</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1642,17 +1606,17 @@
       [Space]+&lt;leftmouse&gt; Rialza
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Tralascia</b>
+    <b>Salta</b>
     <a>Leviga</a>
     <leftTrigger>Abbassa il terreno</leftTrigger>
     <rightTrigger>Rialza il terreno</rightTrigger>
@@ -1660,7 +1624,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1674,17 +1638,17 @@
       [Space]+&lt;leftmouse&gt; Rialza
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Tralascia
+      [Esc] Salta
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Leviga</a>
     <leftTrigger>Abbassa il terreno</leftTrigger>
     <rightTrigger>Rialza il terreno</rightTrigger>
@@ -1692,7 +1656,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1706,10 +1670,10 @@
       [Space]+&lt;leftmouse&gt; Rialza
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -1717,15 +1681,15 @@
     <id>AddTool</id>
     <y>Scelta materiale</y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Cambia il colore del terreno</a>
-    <leftTrigger>Cencella il terreno</leftTrigger>
+    <leftTrigger>Cancella il terreno</leftTrigger>
     <rightTrigger>Aggiungi il terreno</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1740,26 +1704,26 @@
       [Space]+&lt;leftmouse&gt; Aggiungi il terreno
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
     <y>Scelta materiale</y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Cambia il colore del terreno</a>
     <leftTrigger>Cancella il terreno</leftTrigger>
-    <rightTrigger ghosted = "true">Aggiungi il terreno</rightTrigger>
+    <rightTrigger ghosted="true">Aggiungi il terreno</rightTrigger>
 
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <dpadUp>Stile: Cubico</dpadUp>
     <dpadDown>Stile: Levigato</dpadDown>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1775,10 +1739,10 @@
       [Alt]+&lt;leftmouse&gt; Cambia il colore del terreno
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
 
   </overlay>
@@ -1786,7 +1750,7 @@
     <id>AddToolStart</id>
     <y>Scelta materiale</y>
     <x>Scelta pennello</x>
-    <b>Tralascia</b>
+    <b>Salta</b>
     <a>Cambia il materiale</a>
     <leftTrigger>Cancella</leftTrigger>
     <rightTrigger>Aggiungi</rightTrigger>
@@ -1794,7 +1758,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1809,7 +1773,7 @@
       [Space]+&lt;leftmouse&gt; Aggiungi il terreno
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
       [Esc] Skip Line
@@ -1819,14 +1783,14 @@
     <id>AddToolGoing</id>
     <y>Scelta materiale</y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Cambia il materiale</a>
     <leftTrigger>Cancella</leftTrigger>
     <rightTrigger>Aggiungi</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1841,10 +1805,10 @@
       [Space]+&lt;leftmouse&gt; Aggiungi il terreno
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -1852,14 +1816,14 @@
     <id>NoiseTool</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Leviga</a>
     <leftTrigger>Aguzzo</leftTrigger>
     <rightTrigger>Collinoso</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1868,29 +1832,29 @@
       [X] Scelta pennello
       [leftarrow][rightarrow] Dimensione pennello
 
-      [Ctrl]+&lt;leftmouse&gt; Collinoso
+      [Ctrl]+&lt;leftmouse&gt; Aguzzo
       [Alt]+&lt;leftmouse&gt; Leviga
-      [Space]+&lt;leftmouse&gt; Aguzzo
+      [Space]+&lt;leftmouse&gt; Collinoso
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Tralascia</b>
+    <b>Salta</b>
     <a>Leviga</a>
     <leftTrigger>Aguzzo</leftTrigger>
     <rightTrigger>Collinoso</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1899,29 +1863,29 @@
       [X] Scelta pennello
       [leftarrow][rightarrow] Dimensione pennello
 
-      [Ctrl]+&lt;leftmouse&gt; Collinoso
+      [Ctrl]+&lt;leftmouse&gt; Aguzzo
       [Alt]+&lt;leftmouse&gt; Leviga
-      [Space]+&lt;leftmouse&gt; Aguzzo
+      [Space]+&lt;leftmouse&gt; Collinoso
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Tralascia
+      [Esc] Salta
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolGoing</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Leviga</a>
     <leftTrigger>Aguzzo</leftTrigger>
     <rightTrigger>Collinoso</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1930,15 +1894,15 @@
       [X] Scelta pennello
       [leftarrow][rightarrow] Dimensione pennello
 
-      [Ctrl]+&lt;leftmouse&gt; Collinoso
+      [Ctrl]+&lt;leftmouse&gt; Aguzzo
       [Alt]+&lt;leftmouse&gt; Leviga
-      [Space]+&lt;leftmouse&gt; Aguzzo
+      [Space]+&lt;leftmouse&gt; Collinoso
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -1946,14 +1910,14 @@
     <id>LevelTool</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a></a>
     <leftTrigger>Leviga</leftTrigger>
-    <rightTrigger>Level</rightTrigger>
+    <rightTrigger>Livella</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
 
@@ -1965,10 +1929,10 @@
       [Space]+&lt;leftmouse&gt; Livella
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
     <bottom></bottom>
   </overlay>
@@ -1976,14 +1940,14 @@
     <id>LevelToolStart</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Pavimenta istantaneamente</a>
     <leftTrigger>Leviga</leftTrigger>
     <rightTrigger>Pavimenta lentamente</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -1997,10 +1961,10 @@
       [Space]+&lt;leftmouse&gt; Pavimenta lentamente
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Tralascia
+      [Esc] Salta
     </keyMouse>
   </overlay>
   <overlay>
@@ -2014,7 +1978,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2028,10 +1992,10 @@
       [Space]+&lt;leftmouse&gt; Pavimenta lentamente
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -2039,7 +2003,7 @@
     <id>WaterAdd</id>
     <y>Scegli tipo d'acqua</y>
     <x></x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <a>Imposta tipo d'acqua</a>
     <leftTrigger>Abbassa l'acqua</leftTrigger>
     <rightTrigger>Alza l'acqua</rightTrigger>
@@ -2047,7 +2011,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2059,12 +2023,11 @@
       [Alt]+&lt;leftmouse&gt; Imposta tipo d'acqua
       [Space]+&lt;leftmouse&gt; Alza l'acqua
 
-      &lt;leftmouse&gt; Muovi il cursore
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -2072,7 +2035,7 @@
     <id>DelObjTool</id>
     <y></y>
     <x>Scelta pennello</x>
-    <b>Menu strumento</b>
+    <b>Menu strumenti</b>
     <leftTrigger>Elimina oggetti</leftTrigger>
     <rightTrigger>Elimina oggetti</rightTrigger>
     <rightTrigger></rightTrigger>
@@ -2080,7 +2043,7 @@
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Dimensione pennello</dpadHorizontal>
     <leftStick>Muovi il pennello</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2093,10 +2056,10 @@
       [Space]+&lt;leftmouse&gt; Elimina
 
       &lt;leftmouse&gt; Muovi la telecamera
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -2105,13 +2068,13 @@
     <y>Aggiungi altri nodi</y>
     <x>Scegli l'intero percorso</x>
     <b>Fatto</b>
-    <a>Prendi su</a>
+    <a>Prendi</a>
     <dpadVertical>Cambia tipo</dpadVertical>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <leftTrigger>Elimina nodo</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2121,13 +2084,13 @@
     <y>Cambia direzione</y>
     <x>Scegli l'intero percorso</x>
     <b>Fatto</b>
-    <a>Prendi su</a>
+    <a>Prendi</a>
     <dpadVertical>Cambia tipo</dpadVertical>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <leftTrigger>Elimina segmento</leftTrigger>
     <rightTrigger>Suddividi segmento</rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2137,13 +2100,13 @@
     <y>Cambia direzione</y>
     <x>Scegli nodo/segmento</x>
     <b>Fatto</b>
-    <a>Prendi su</a>
+    <a>Prendi</a>
     <dpadVertical>Cambia tipo</dpadVertical>
     <dpadHorizontal>Cambia colore</dpadHorizontal>
     <leftTrigger>Elimina percorso</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2159,7 +2122,7 @@
     <leftTrigger>Elimina nodo</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2175,7 +2138,7 @@
     <leftTrigger>Elimina segmento</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2191,7 +2154,7 @@
     <leftTrigger>Elimina percorso</leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2207,7 +2170,7 @@
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Muovi il cursore</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2223,7 +2186,7 @@
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
     <leftStick>Nuova posizione</leftStick>
-    <rightStick>Inclina la telecamera</rightStick>
+    <rightStick>Ruota telecamera</rightStick>
     <leftShoulder>Zoom -</leftShoulder>
     <rightShoulder>Zoom +</rightShoulder>
     <bottom></bottom>
@@ -2237,15 +2200,15 @@
 
       &lt;leftmouse&gt; Trascina nodo
       [Shift]+&lt;leftmouse&gt; Alza/abbassa nodo
-      [X] Modo 'intero percorso'
+      [X] Modalità 'intero percorso'
 
       [Space]+&lt;leftmouse&gt; Aggiungi altri nodi
       [Ctrl]+&lt;leftmouse&gt; Elimina nodo
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
@@ -2257,15 +2220,15 @@
 
       &lt;leftmouse&gt; Trascina segmento
       [Shift]+&lt;leftmouse&gt; Alza/abbassa segmento
-      [X] Modo 'intero percorso'
+      [X] Modalità 'intero percorso'
 
       [Space]+&lt;leftmouse&gt; Suddividi segmento
       [Ctrl]+&lt;leftmouse&gt; Elimina segmento
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
   <overlay>
@@ -2277,15 +2240,15 @@
 
       &lt;leftmouse&gt; Trascina percorso
       [Shift]+&lt;leftmouse&gt; Alza/abbassa percorso
-      [X] Modo 'nodo/segmento'
+      [X] Modalità 'nodo/segmento'
 
       [Space]+&lt;leftmouse&gt; Aggiungi altri nodi
       [Ctrl]+&lt;leftmouse&gt; Elimina percorso
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
-      [Esc] Menu strumento
+      [Esc] Menu strumenti
     </keyMouse>
   </overlay>
 
@@ -2299,7 +2262,7 @@
       &lt;leftmouse&gt; Aggiungi nodo e continua
       [Alt]+&lt;leftmouse&gt; Aggiungi nodo e concludi
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
       [Esc] Termina aggiunta
@@ -2314,7 +2277,7 @@
 
       &lt;leftmouse&gt; Termina aggiunta
 
-      &lt;rightmouse&gt; Inclina la telecamera
+      &lt;rightmouse&gt; Ruota la telecamera
       [PgUp][PgDn] Zoom +/-
 
       [Esc] Termina aggiunta
@@ -2327,10 +2290,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premi <![CDATA[<back>]]> per editare.</bottom>
+    <bottom mid="false">Premi &lt;back&gt; per modificare.</bottom>
 
-    <keyMouseBottom>Premi [Esc] per editare.</keyMouseBottom>
-    <touchBottom>Scorri in su per editare.</touchBottom>
+    <keyMouseBottom>Premi [Esc] per modificare.</keyMouseBottom>
+    <touchBottom>Tocca qui per modificare.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2339,7 +2302,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premi <![CDATA[<a>]]> per continuare.</bottom>
+    <bottom mid="false">Premi <![CDATA[<a>]]> per continuare.</bottom>
 
     <keyMouseBottom>Premi [Enter] per continuare.</keyMouseBottom>
     <touchBottom>Tocca qui per continuare.</touchBottom>
@@ -2354,10 +2317,10 @@
     <bottom>Gioco in pausa, premi <![CDATA[<a>]]> per riprendere.</bottom>
 
     <keyMouse>
-      [pause] Riprendi
+      [Pause] Riprendi
     </keyMouse>
 
-    <keyMouseBottom>Gioco in pausa, premi [pause] per riprendere.</keyMouseBottom>
+    <keyMouseBottom>Gioco in pausa, premi [Pause] per riprendere.</keyMouseBottom>
     <touchBottom>Gioco in pausa, tocca qui per riprendere.</touchBottom>
   </overlay>
 
@@ -2400,7 +2363,7 @@
     <b>Chiudi</b>
     <a></a>
     <leftTrigger>Taglia la pagina</leftTrigger>
-    <rightTrigger ghosted = "true">Incolla la pagina</rightTrigger>
+    <rightTrigger ghosted="true">Incolla la pagina</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2453,7 +2416,7 @@
     <b>Chiudi</b>
     <a>Sposta la riga</a>
     <leftTrigger>Taglia la riga</leftTrigger>
-    <rightTrigger ghosted = "true">Incolla la riga</rightTrigger>
+    <rightTrigger ghosted="true">Incolla la riga</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2476,7 +2439,7 @@
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Aiuto</y>
+    <y>Stampa il Kode</y>
     <x></x>
     <b>Chiudi</b>
     <leftStick>Cambia la priorità della riga</leftStick>
@@ -2524,23 +2487,6 @@
       &lt;touchHold&gt; Opzioni
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Modifica impostazioni del mondo</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Modifica impostazioni dell'oggetto</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2563,16 +2509,6 @@
     <x></x>
     <b>Esci</b>
     <a>Modifica</a>
-    <dpadVertical>Cambia proprietà</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Esci</b>
-    <a></a>
-    <dpadHorizontal>Sinistra/destra per modificare</dpadHorizontal>
     <dpadVertical>Cambia proprietà</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2656,7 +2592,7 @@
   </overlay>
   <overlay>
     <id>ModularNextLevel</id>
-    <a>Change</a>
+    <a>Modifica</a>
     <keyMouse>
       [Enter] Modifica
       [Esc] Indietro

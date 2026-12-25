@@ -1,157 +1,277 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
     <id>MiniHub</id>
     <a>Auswählen</a>
-    <start>Fortsetzen</start>
+    <back>Weiter</back>
+    
     <bottom>Drücke jederzeit &lt;start&gt;, um hierher zurückzukehren.</bottom>
 
     <keyMouse>
-      [enter] Wähle
+      [Enter] Auswählen
     </keyMouse>
-    <keyMouseBottom>Drücke jederzeit [pos1], um hierher zurückzukehren.</keyMouseBottom>
+    <keyMouseBottom>Drücke jederzeit [Pos1], um hierher zurückzukehren.</keyMouseBottom>
+    <touchBottom>Tippe jederzeit auf [Pos1], um hierher zurückzukehren.</touchBottom>
+  </overlay>
+  <overlay>
+    <id>LoadLevelMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Drücke &lt;back&gt; für das vorige Menü.</bottom>
+
+    <keyMouseBottom>Drücke [Esc] für das vorige Menü.</keyMouseBottom>
+    <touchBottom>Tippe hier für das vorige Menü.</touchBottom>
+  </overlay>
+  <overlay>
+    <id>SelectNextLevel</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Drücke &lt;back&gt; für das vorige Menü.</bottom>
+
+    <keyMouseBottom>Drücke [Esc] für das vorige Menü.</keyMouseBottom>
+    <touchBottom>Tippe hier für das vorige Menü.</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditBase</id>
     
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>Maus-Bearbeitung</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
     <keyMouseBottom>Startmenü</keyMouseBottom>
+    <touchBottom>Startmenü</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
 
     <keyMouse></keyMouse>
     <keyMouseBottom>Spielen</keyMouseBottom>
+    <touchBottom>Spielen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Landschaft ziehen
+      &lt;leftmouse&gt; Gelände ziehen
       &lt;rightmouse&gt; Kamera drehen
-      &lt;middlemouse&gt; Scrollrad Zoom
+      &lt;middlemouse&gt; Zoomen mit Mausrad
+      [Tab] Nächste Spielfigur suchen
+      [F4] Kamera zentrieren
       
     </keyMouse>
     <keyMouseBottom>Kamera bewegen</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Gelände ziehen
+      &lt;drag&gt; Kamera neigen
+      &lt;rotate&gt; Kamera drehen
+      &lt;pinch&gt; Zoomen</touch>
+    <touchBottom>Kamera bewegen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Objekt wählen/hinzufügen
+      &lt;leftmouse&gt; Objekt hinzufügen/wählen
       &lt;rightmouse&gt; Optionen
-      
+
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen     
-      [pos1] Startmenü
-      [esc] Spielen
+      [Tab] Nächste Spielfigur suchen
+      [F3] Am Gitter ausrichten an/aus
+      [F4] Kamera zentrieren
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Objekt-Werkzeug: Spielfiguren und Objekte bearbeiten</keyMouseBottom>
+    <keyMouseBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Objekt hinzufügen
+      &lt;tap&gt; Objekt wählen
+      &lt;drag&gt; Objekt ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Objekt verschieben
+      &lt;leftmouse&gt; Objekt ziehen
       &lt;rightmouse&gt; Optionen
       [leftarrow][rightarrow] Farbe ändern
+      [uparrow][downarrow] Nach Himmelsrichtung ausrichten
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Tab] Nächste Spielfigur suchen
+      [F3] Am Gitter ausrichten an/aus
+      [F4] Kamera zentrieren
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Objekt-Werkzeug: Hinzufügen oder Ändern von Spielfiguren und Objekten</keyMouseBottom>
+    <keyMouseBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Objekt hinzufügen
+      &lt;tap&gt; Objekt wählen
+      &lt;drag&gt; Objekt ziehen
+      &lt;touchHold&gt; Optionen
+      &lt;rotate&gt; Objekt drehen
+      &lt;pinch&gt; Objektgröße ändern</touch>
+    <touchBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Objekt verschieben
+      &lt;leftmouse&gt; Objekt ziehen
       &lt;rightmouse&gt; Optionen
       [leftarrow][rightarrow] Farbe ändern
-      [uparrow][downarrow] Ändere Baum Typ
+      [uparrow][downarrow] Baumart ändern
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Objekt-Werkzeug: Hinzufügen oder Ändern von Spielfiguren und Objekten</keyMouseBottom>
+    <keyMouseBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Objekt hinzufügen
+      &lt;tap&gt; Objekt wählen
+      &lt;drag&gt; Objekt ziehen
+      &lt;touchHold&gt; Optionen
+      &lt;rotate&gt; Objekt drehen
+      &lt;pinch&gt; Objektgröße ändern</touch>
+    <touchBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Verschiebe Knoten oder Kante
+      &lt;leftmouse&gt; Knoten oder Kante ziehen
       &lt;rightmouse&gt; Optionen
-      [shift] Auf den gesamten Pfad anwenden
+      [Shift] Ganzer Pfad
 
       HelpLevelMid
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder bearbeiten</keyMouseBottom>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+    <touch>&lt;tap&gt; Knoten oder Kante wählen
+      &lt;drag&gt; Knoten oder Kante ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsAllPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Knoten oder Kante ziehen
+      &lt;rightmouse&gt; Optionen
+      [Shift] Ganzer Pfad
+
+      HelpLevelMid
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen</keyMouse>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Pfad wählen
+      &lt;drag&gt; Pfad ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade ändern (ganzer Pfad)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsAddPath</id>
+    <keyMouse>&lt;leftmouse&gt; Knoten oder Kante ziehen
+      &lt;rightmouse&gt; Optionen
+      [Shift] Ganzer Pfad
+
+      HelpLevelMid
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen</keyMouse>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Knoten hinzufügen oder verbinden
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade hinzufügen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeletePath</id>
+    <touch>&lt;tap&gt; Ganzen Pfad löschen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade löschen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeleteNode</id>
+    <touch>&lt;tap&gt; Knoten löschen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Knoten löschen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Knoten verschieben
+      &lt;leftmouse&gt; Knoten ziehen
       &lt;rightmouse&gt; Optionen
-      [shift] Auf den gesamten Pfad anwenden
+      [Shift] Ganzer Pfad
       [leftarrow][rightarrow] Farbe ändern
+      [uparrow][downarrow] Pfadart ändern
 
       HelpLevelMid
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Pfad-Werkzeug: Pfad hinzufügen oder bearbeiten</keyMouseBottom>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+    <touch>&lt;tap&gt; Knoten wählen
+      &lt;drag&gt; Knoten ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Kante verschieben
+      &lt;leftmouse&gt; Kante ziehen
       &lt;rightmouse&gt; Optionen
-      [shift] Auf den gesamten Pfad anwenden
+      [Shift] Ganzer Pfad
       [leftarrow][rightarrow] Farbe ändern
 
       HelpLevelMid
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Pfad-Werkzeug: Pfad hinzufügen oder bearbeiten</keyMouseBottom>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+    <touch>&lt;tap&gt; Kante wählen
+      &lt;drag&gt; Kante ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Pfad verschieben
+      &lt;leftmouse&gt; Pfad ziehen
       &lt;rightmouse&gt; Optionen
-      [shift] Auf den gesamten Pfad anwenden
+      [Shift] Ganzer Pfad
       [leftarrow][rightarrow] Farbe ändern
 
       HelpLevelMid
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Pfad-Werkzeug: Pfad hinzufügen oder bearbeiten</keyMouseBottom>
+    <keyMouseBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</keyMouseBottom>
+    <touch>&lt;tap&gt; Pfad wählen
+      &lt;drag&gt; Pfad ziehen
+      &lt;touchHold&gt; Optionen</touch>
+    <touchBottom>Pfad-Werkzeug: Pfade hinzufügen oder ändern</touchBottom>
   </overlay>
 
 
@@ -159,21 +279,75 @@
     <id>MouseEditTerrainPaint</id>
     
     <keyMouse>
-      &lt;leftmouse&gt; Male und ergänze Gelände
-      [shift] +&lt;leftmouse&gt; Male Gelände
-      [strg] +&lt;leftmouse&gt; Ergänze Gelände
+      &lt;leftmouse&gt; Material malen und hinzufügen
+      [Shift] +&lt;leftmouse&gt; Material malen
+      [Strg] +&lt;leftmouse&gt; Material hinzufügen
       &lt;rightmouse&gt; Löschen
 
       [leftarrow][rightarrow] Pinselgröße ändern
 
       HelpLevelMid
-      [alt] Geländeart (Terraintyp) wählen
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [Alt] Material vom Gelände wählen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Bodenpinsel: Male, ergänze oder lösche Boden</keyMouseBottom>
+    <keyMouseBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Pinsel bewegen</touch>
+    <touchBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Material hinzufügen und malen (glatt)</touch>
+    <touchBottom>Bodenpinsel: Boden hinzufügen und bemalen (glatt)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintCubic</id>
+
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Material hinzufügen und malen (eckig)</touch>
+    <touchBottom>Bodenpinsel: Boden hinzufügen und bemalen (eckig)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainDelete</id>
+
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Boden entfernen</touch>
+    <touchBottom>Bodenpinsel: Boden entfernen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintMagicBrush</id>
+
+    <keyMouse>&lt;leftmouse&gt; Material malen und hinzufügen
+      [Shift] +&lt;leftmouse&gt; Material malen
+      [Strg] +&lt;leftmouse&gt; Material hinzufügen
+      &lt;rightmouse&gt; Löschen
+
+      [leftarrow][rightarrow] Pinselgröße ändern
+      [uparrow] Stil: Eckig
+      [downarrow] Stil: Glatt
+
+      HelpLevelMid
+      [Alt] Material vom Gelände wählen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen</keyMouse>
+    <keyMouseBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen
+      &lt;drag&gt; Material malen und hinzufügen</touch>
+    <touchBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
@@ -184,31 +358,70 @@
       &lt;rightmouse&gt; Gelände senken
 
       [leftarrow][rightarrow] Pinselgröße ändern
+
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Hoch runter: Schaffe Hügel und Täler</keyMouseBottom>
+    <keyMouseBottom>Heben/Senken: Hügel und Täler bauen</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen</touch>
+    <touchBottom>Heben/Senken: Hügel und Täler bauen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainRaising</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Gelände heben</touch>
+    <touchBottom>Heben/Senken: Hügel und Täler bauen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainLowering</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Gelände senken</touch>
+    <touchBottom>Heben/Senken: Hügel und Täler bauen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Glätten
-      &lt;middlemouse&gt; Glätte Gelände
-      &lt;rightmouse&gt; Einebnen
+      &lt;middlemouse&gt; Gelände glätten
+      &lt;rightmouse&gt; Ebnen
 
       [leftarrow][rightarrow] Pinselgröße ändern
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Einebnen: Mache den Boden glatt oder flach</keyMouseBottom>
+    <keyMouseBottom>Einebnen: Boden glatt oder eben machen</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen</touch>
+    <touchBottom>Einebnen: Boden glatt oder eben machen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
+    
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Gelände einebnen</touch>
+    <touchBottom>Einebnen: Boden glatt oder eben machen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;drag&gt; Gelände glätten</touch>
+    <touchBottom>Einebnen: Boden glatt oder eben machen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
@@ -221,57 +434,112 @@
       [leftarrow][rightarrow] Pinselgröße ändern
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Aufrauen: Schaffe zackigen oder hügeligen Boden</keyMouseBottom>
+    <keyMouseBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen</touch>
+    <touchBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Gelände glätten</touch>
+    <touchBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Hügelig machen</touch>
+    <touchBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Zackig machen</touch>
+    <touchBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Wasser steigen lassen
-      &lt;middlemouse&gt; Ändere die Wasserfarbe
-      &lt;rightmouse&gt; Wasser absenken
+      &lt;leftmouse&gt; Wasser heben
+      &lt;middlemouse&gt; Wasserfarbe ändern
+      &lt;rightmouse&gt; Wasser senken
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Wasser-Werkzeug: Ergänze, lösche oder färbe das Wasser</keyMouseBottom>
+    <keyMouseBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen</touch>
+    <touchBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleRaise</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Wasser heben</touch>
+    <touchBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleLower</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Wasser senken</touch>
+    <touchBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditDeleteObjects</id>
 
     <keyMouse>
       &lt;leftmouse&gt; Löschen
-      &lt;rightmouse&gt; Nix
+      &lt;rightmouse&gt; Hier gibt es nichts.
 
       [leftarrow][rightarrow] Pinselgröße ändern
 
       HelpLevelMid
-      [F3] Gitterhaftung an/aus
-      [leertaste] Kamera bewegen
-      [pos1] Startmenü
-      [esc] Spielen
+      [F3] Am Gitter ausrichten an/aus
+      [Leertaste] Kamera bewegen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Lösch-Werkzeug: Nutze einen Pinsel um Objekte zu löschen</keyMouseBottom>
+    <keyMouseBottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Pinsel bewegen</touch>
+    <touchBottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditDeleteObjects_Deleting</id>
+    <touch>&lt;brushBigger&gt; Pinsel größer
+      &lt;brushSmaller&gt; Pinsel kleiner
+      &lt;tap&gt; Objekte löschen</touch>
+    <touchBottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      Grundeinstellungen der Welt ändern
-      
+      Welt-Einstellungen ändern
+
       HelpLevelMid
-      [pos1] Startmenü
-      [esc] Spielen
+      [Pos1] Startmenü
+      [Esc] Spielen
     </keyMouse>
-    <keyMouseBottom>Grundeinstellungen der Welt ändern</keyMouseBottom>
+    <keyMouseBottom>Welt-Einstellungen ändern</keyMouseBottom>
+    <touchBottom>Welt-Einstellungen ändern</touchBottom>
   </overlay>
 
   <overlay>
@@ -279,7 +547,7 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Wert ändern
-      [esc] Übernehmen
+      [Esc] Übernehmen
     </keyMouse>
   </overlay>
   
@@ -290,40 +558,81 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick>Bewege Zeiger</leftStick>
+    <a>Werkzeug wählen</a>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
   </overlay>
-
   <overlay>
-    <id>ToolMenuPlaySim</id>
+    <id>ToolMenuRunSim</id>
     <back>Spielen</back>
     <start>Startmenü</start>
     <y></y>
     <x></x>
     <b></b>
     <a>Spielen</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
 
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Spielen</bottom>
 
-    <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen 
-      [pos1] Startmenü
+    <keyMouse>[Esc] Spielen
+      [Pos1] Startmenü
       HelpLevelMid
       &lt;leftmouse&gt; Kamera bewegen
-      &lt;rightmouse&gt; Kamera drehen
-    </keyMouse>
+      &lt;rightmouse&gt; Kamera drehen</keyMouse>
     <keyMouseBottom>Spielen</keyMouseBottom>
+    <touchBottom>Spielen</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuHomeMenu</id>
+    <back>Spielen</back>
+    <start>Startmenü</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Startmenü</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
+
+    <dpadHorizontal>Auswahl ändern</dpadHorizontal>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Startmenü</bottom>
+
+    <keyMouse>[Esc] Spielen
+      [Pos1] Startmenü
+      HelpLevelMid
+      &lt;leftmouse&gt; Kamera bewegen
+      &lt;rightmouse&gt; Kamera drehen</keyMouse>
+    <keyMouseBottom>Spielen</keyMouseBottom>
+    <touchBottom>Spielen</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>ToolMenuPlaySim</id>
+    
+    
+    <y></y>
+    <x></x>
+    <b></b>
+    
+    
+    
+
+    
+    
+    
+    
+
+    
+    
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
@@ -332,22 +641,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Objekt-Werkzeug: Hinzufügen oder Ändern von Spielfiguren und Objekten</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Objekt-Werkzeug: Hinzufügen oder Ändern von Spielfiguren und Objekten</keyMouseBottom>
+    <keyMouseBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</keyMouseBottom>
+    <touchBottom>Objekt-Werkzeug: Figuren und Objekte hinzufügen und ändern</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
@@ -356,22 +665,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Lösch-Werkzeug: Benutze einen Pinsel, um Objekte zu löschen</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Lösch-Werkzeug: Benutze einen Pinsel, um Objekte zu löschen</keyMouseBottom>
+    <keyMouseBottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</keyMouseBottom>
+    <touchBottom>Lösch-Werkzeug: Objekte mit dem Pinsel löschen</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
@@ -380,22 +689,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Einebnen: Mache den Boden glatt oder flach</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Einebnen: Boden glatt oder eben machen</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Glätten: Mache den Grund glatt oder flach</keyMouseBottom>
+    <keyMouseBottom>Einebnen: Boden glatt oder eben machen</keyMouseBottom>
+    <touchBottom>Einebnen: Boden glatt oder eben machen</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
@@ -404,22 +713,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Boden Pinsel: Hinzufügen, ändern und entfernen von Boden</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Bodenpinsel: Boden hinzufügen und entfernen</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Boden Pinsel: Boden bemalen, hinzufügen oder löschen</keyMouseBottom>
+    <keyMouseBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</keyMouseBottom>
+    <touchBottom>Bodenpinsel: Boden bemalen, hinzufügen oder löschen</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
@@ -428,22 +737,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Aufrauhen: Erstelle gezackten oder rauhen Untergrund</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Aufrauen: Zackigen oder hügeligen Boden bauen</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Aufrauhen: Erstelle gezackten oder rauhen Untergrund</keyMouseBottom>
+    <keyMouseBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</keyMouseBottom>
+    <touchBottom>Aufrauen: Zackigen oder hügeligen Boden bauen</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
@@ -452,22 +761,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Hoch/Runter: Erstelle Hügel oder Täler</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Heben/Senken: Hügel und Täler bauen</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Hoch/Runter: Erstelle Hügel oder Täler</keyMouseBottom>
+    <keyMouseBottom>Heben/Senken: Hügel und Täler bauen</keyMouseBottom>
+    <touchBottom>Heben/Senken: Hügel und Täler bauen</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
@@ -476,22 +785,22 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Wasser-Werkzeug: Hinzufügen, Löschen, oder Umfärben von Wasser</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Wasser-Werkzeug: Hinzufügen, Löschen, oder Umfärben von Wasser</keyMouseBottom>
+    <keyMouseBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</keyMouseBottom>
+    <touchBottom>Wasser-Werkzeug: Wasser hinzufügen, entfernen oder färben</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
@@ -500,158 +809,229 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <a>Werkzeug wählen</a>
+    <leftStick mid="false">Zeiger bewegen</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
-    <bottom>Ändere Welt Einstellungen</bottom>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
+    <bottom>Welt-Einstellungen ändern</bottom>
 
     <keyMouse>
-      [enter] Wähle Werkzeug
-      [esc] Spielen
-      [pos1] Startmenü
+      [Esc] Spielen
+      [Pos1] Startmenü
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
     </keyMouse>
-    <keyMouseBottom>Ändere Welt Einstellunge</keyMouseBottom>
+    <keyMouseBottom>Welt-Einstellungen ändern</keyMouseBottom>
+    <touchBottom>Welt-Einstellungen ändern</touchBottom>
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <bottom>quadratischer Pinsel</bottom>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
+    <bottom>Quadratischer Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
-    <keyMouseBottom>quadratischer Pinsel</keyMouseBottom>
+    <keyMouseBottom>Quadratischer Pinsel</keyMouseBottom>
+    <touchBottom>Quadratischer Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Linearer quadratischer Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Linearer quadratischer Pinsel</keyMouseBottom>
+    <touchBottom>Linearer quadratischer Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Harter runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Harter runder Pinsel</keyMouseBottom>
+    <touchBottom>Harter runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Mittlerer runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Mittlerer runder Pinsel</keyMouseBottom>
+    <touchBottom>Mittlerer runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Weicher runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Weicher runder Pinsel</keyMouseBottom>
+    <touchBottom>Weicher runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Linearer harter runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Linearer harter runder Pinsel</keyMouseBottom>
+    <touchBottom>Linearer harter runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Linearer mittlerer runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Linearer mittlerer runder Pinsel</keyMouseBottom>
+    <touchBottom>Linearer mittlerer runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <bottom>Linearer mittlerer runder Pinsel</bottom>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
+    <bottom>Linearer weicher runder Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Linearer weicher runder Pinsel</keyMouseBottom>
+    <touchBottom>Linearer weicher runder Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Gesprenkelter Pinsel</bottom>
 
     <keyMouse>
-      [Y] Aktzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
     <keyMouseBottom>Gesprenkelter Pinsel</keyMouseBottom>
+    <touchBottom>Gesprenkelter Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <bottom>Linear Gesprenkelter Pinsel</bottom>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
+    <bottom>Linearer gesprenkelter Pinsel</bottom>
 
     <keyMouse>
-      [Y] Aktzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
-    <keyMouseBottom>Linear gesprenkelter Pinsel</keyMouseBottom>
+    <keyMouseBottom>Linearer gesprenkelter Pinsel</keyMouseBottom>
+    <touchBottom>Linearer gesprenkelter Pinsel</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <bottom>Magischer Pinsel</bottom>
+    <y>Übernehmen und zur Materialwahl</y>
+    <b>Abbrechen</b>
+    <a>Pinsel wählen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
+    <rightTrigger>Nächster Pinsel</rightTrigger>
+    <bottom>Zauberpinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
-    <keyMouseBottom>Magischer Pinsel</keyMouseBottom>
+    <keyMouseBottom>Zauberpinsel</keyMouseBottom>
+    <touchBottom>Zauberpinsel</touchBottom>
   </overlay>
 
   <overlay>
     <id>CameraSetMode</id>
-    <a>Zustimmen</a>
-    <bottom>Bewege die Kamera zu der gewünschten Position, dann drücke  &lt;A&gt;</bottom>
+    <a>Übernehmen</a>
+    <bottom>Bewege die Kamera an die gewünschte Stelle und drücke &lt;A&gt;</bottom>
 
     <keyMouse>
-      [enter] Accept
+      [Enter] Übernehmen
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom In/Out
+      [Bild auf][Bild ab] Zoom rein/raus
     </keyMouse>
-    <keyMouseBottom>Bewege die Kamera zu der gewünschten Position, dann drücke [enter]</keyMouseBottom>
+    <keyMouseBottom>Bewege die Kamera an die gewünschte Stelle und drücke [Enter]</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Gelände ziehen
+      &lt;drag&gt; Kamera neigen
+      &lt;rotate&gt; Kamera drehen
+      &lt;pinch&gt; Zoomen</touch>
+    <touchBottom>Bewege die Kamera an die gewünschte Stelle und tippe hier.</touchBottom>
   </overlay>
 
   <!--Object edit permutations-->
@@ -663,24 +1043,24 @@
     <b>Werkzeugmenü</b>
     <a>Hinzufügen</a>
 
-    <leftTrigger ghosted = "true">Löschen</leftTrigger>
-    <rightTrigger ghosted = "false">Einfügen</rightTrigger>
+    <leftTrigger ghosted="true">Ausschneiden</leftTrigger>
+    <rightTrigger ghosted="false">Einfügen</rightTrigger>
 
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [alt]+&lt;leftmouse&gt; Einfügen
-      [leertaste]+&lt;leftmouse&gt; Hinzufügen
+      [Alt]+&lt;leftmouse&gt; Einfügen
+      [Leertaste]+&lt;leftmouse&gt; Hinzufügen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
+      [Bild auf][Bild ab] Zoom rein/raus
 
-      [esc]-Werkzeug-Menü
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   
@@ -692,44 +1072,24 @@
     <b>Werkzeugmenü</b>
     <a>Hinzufügen</a>
 
-    <leftTrigger ghosted = "true">Ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Einfügen</rightTrigger>
+    <leftTrigger ghosted="true">Ausschneiden</leftTrigger>
+    <rightTrigger ghosted="true">Einfügen</rightTrigger>
 
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [leertaste]+&lt;leftmouse&gt; Hinzufügen
+      [Leertaste]+&lt;leftmouse&gt; Hinzufügen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeug-Menü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
-  </overlay>
-  
-  <overlay>
-    <!-- Something Selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Einstellungen</x>
-    <a>Hier hin tun</a>
-    <leftTrigger>Löschen</leftTrigger>
-    <rightTrigger>Klonen</rightTrigger>
-    <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Bewege hoch/runter</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
-    <rightStick>Kamera drehen</rightStick>
-    <leftShoulder>Zoom raus</leftShoulder>
-    <rightShoulder>Zoom rein</rightShoulder>
-    <bottom></bottom>
   </overlay>
   
   <overlay>
@@ -737,33 +1097,12 @@
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programmieren</y>
     <x>Einstellungen</x>
-    <a>Put Here</a>
-    <leftTrigger>Löschen</leftTrigger>
+    <a>Hier absetzen</a>
+    <leftTrigger>Ausschneiden</leftTrigger>
     <rightTrigger>Klonen</rightTrigger>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Bewege hoch/runter</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
-    <rightStick>Kamera drehen</rightStick>
-    <leftShoulder>Zoom raus</leftShoulder>
-    <rightShoulder>Zoom rein</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Einstellungen</x>
-    <b>Werkzeugmenü</b>
-    <a>Aufnehmen</a>
-    <leftTrigger>Löschen</leftTrigger>
-    <rightTrigger>Klonen</rightTrigger>
-    <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Größe ändern</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
+    <dpadVertical>Hoch/runter</dpadVertical>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -772,15 +1111,15 @@
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Programieren</y>
+    <y>Programmieren</y>
     <x>Einstellungen</x>
     <b>Werkzeugmenü</b>
     <a>Aufnehmen</a>
-    <leftTrigger>Löschen</leftTrigger>
+    <leftTrigger>Ausschneiden</leftTrigger>
     <rightTrigger>Klonen</rightTrigger>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
     <dpadVertical>Größe ändern</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -791,15 +1130,15 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Programieren</y>
+    <y>Programmieren</y>
     <x>Einstellungen</x>
     <b>Werkzeugmenü</b>
     <a>Aufnehmen</a>
-    <leftTrigger>Löschen</leftTrigger>
+    <leftTrigger>Ausschneiden</leftTrigger>
     <rightTrigger>Klonen</rightTrigger>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Art Ändern</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
+    <dpadVertical>Art ändern</dpadVertical>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -809,47 +1148,47 @@
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-      [Y] Programm
+      [Y] Programmieren
       [X] Einstellungen
       [leftarrow][rightarrow] Farbe ändern
       [uparrow][downarrow] Größe ändern
 
       &lt;leftmouse&gt; Ziehen
-      [shift]+&lt;leftmouse&gt; Anheben/Absenken
-      [shift]+&lt;rightmouse&gt; Drehen
+      [Shift]+&lt;leftmouse&gt; Heben/senken
+      [Shift]+&lt;rightmouse&gt; Drehen
 
-      [leertaste]+&lt;leftmouse&gt; Hinzufügen
-      [alt]+&lt;leftmouse&gt; Klonen
-      [strg]+&lt;leftmouse&gt; Ausschneiden
+      [Leertaste]+&lt;leftmouse&gt; Hinzufügen
+      [Alt]+&lt;leftmouse&gt; Klonen
+      [Strg]+&lt;leftmouse&gt; Ausschneiden
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-      [Y] Programm
+      [Y] Programmieren
       [X] Einstellungen
       [leftarrow][rightarrow] Farbe ändern
       [uparrow][downarrow] Größe ändern
-      [tab] Typ ändern
+      [Tab] Art ändern
 
       &lt;leftmouse&gt; Ziehen
-      [shift]+&lt;leftmouse&gt; Anheben/Absenken
-      [shift]+&lt;rightmouse&gt; Drehen
+      [Shift]+&lt;leftmouse&gt; Heben/senken
+      [Shift]+&lt;rightmouse&gt; Drehen
 
-      [leertaste]+&lt;leftmouse&gt; Hinzufügen
-      [alt]+&lt;leftmouse&gt; Klonen
-      [strg]+&lt;leftmouse&gt; Ausschneiden
+      [Leertaste]+&lt;leftmouse&gt; Hinzufügen
+      [Alt]+&lt;leftmouse&gt; Klonen
+      [Strg]+&lt;leftmouse&gt; Ausschneiden
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
@@ -860,7 +1199,7 @@
     <x></x>
     <b>Werkzeugmenü</b>
     <a></a>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -873,7 +1212,7 @@
     <b>Werkzeugmenü</b>
     <a>Einstellungen ändern</a>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -886,7 +1225,7 @@
     <b>Werkzeugmenü</b>
     <a>Einstellungen ändern</a>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -895,19 +1234,19 @@
 
   <overlay>
     <id>TextDisplay</id>
-    <a>Fortsetzen</a>
+    <a>Weiter</a>
   </overlay>
 
   <overlay>
     <id>ScrollableTextDisplay</id>
-    <a>Fortsetzen</a>
-    <leftStick>Blättere Text</leftStick>
+    <a>Weiter</a>
+    <leftStick>Text blättern</leftStick>
   </overlay>
 
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
     <b>Abbrechen</b>
-    <leftStick>Kachel auswählen</leftStick>
+    <leftStick>Kachel wählen</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
@@ -925,7 +1264,7 @@
     <id>PieSelectorAddItem</id>
     <a>Auswahl hinzufügen</a>
     <b>Abbrechen</b>
-    <y>Help</y>
+    <y>Hilfe</y>
     <leftStick>Element wählen</leftStick>
   </overlay>
   <overlay>
@@ -960,177 +1299,182 @@
     <x></x>
 
     <b>Abbrechen</b>
-    <a>Zustimmen</a>
-    <leftTrigger>Letzter Pinsel</leftTrigger>
+    <a>Übernehmen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
     <rightTrigger>Nächster Pinsel</rightTrigger>
-    <bottom>Pinsel Auswählen</bottom>
+    <bottom>Wähle einen Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Akzeptieren und zu Materialwähler wechseln</y>
+    <y>Übernehmen und zur Materialwahl</y>
     <x></x>
 
     <b>Abbrechen</b>
-    <a>Zustimmen</a>
-    <leftTrigger>Letzter Pinsel</leftTrigger>
+    <a>Übernehmen</a>
+    <leftTrigger>Voriger Pinsel</leftTrigger>
     <rightTrigger>Nächster Pinsel</rightTrigger>
     <bottom>Wähle einen Pinsel</bottom>
 
     <keyMouse>
-      [Y] Akzeptieren und zu Materialwähler wechseln
-      [leftarrow][rightarrow] Ändere Pinsel
-      [enter] Wähle Pinsel
+      [Y] Übernehmen und zur Materialwahl
+      [leftarrow][rightarrow] Pinsel ändern
+      [Enter] Pinsel wählen
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Wähle Material beim Cursor</y>
-    <x>Akzeptieren und zu Materialwähler wechseln</x>
+    <y>Material unter Zeiger wählen</y>
+    <x>Übernehmen und zur Pinselwahl</x>
     <b>Abbrechen</b>
-    <a>Zustimmen</a>
-    <leftTrigger>Nächstes Material</leftTrigger>
+    <a>Übernehmen</a>
+    <dpadUp>Stil: Eckig</dpadUp>
+    <dpadDown>Stil: Glatt</dpadDown>
+    <leftTrigger>Voriges Material</leftTrigger>
     <rightTrigger>Nächstes Material</rightTrigger>
     <bottom>Wähle ein Material</bottom>
 
     <keyMouse>
-      [X] Akzeptieren und zu Pinselwähler wechseln
-      [leftarrow][rightarrow] Ändere Material
-      [enter] Wähle Material
-      &lt;leftmouse&gt; Wähle Material
+      [X] Übernehmen und zur Pinselwahl
+      [leftarrow][rightarrow] Material ändern
+      [uparrow] Stil: Eckig
+      [downarrow] Stil: Glatt
+      [Enter] Material wählen
+      &lt;leftmouse&gt; Material unter Zeiger wählen
+      [Alt] + &lt;leftmouse&gt; Material aus der Welt wählen
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Wähle Material beim Bot</y>
+    <y>Material unter dem Bot wählen</y>
     <x></x>
     <b>Abbrechen</b>
-    <a>Zustimmen</a>
-    <leftTrigger>Nächstes Material</leftTrigger>
+    <a>Übernehmen</a>
+    <leftTrigger>Voriges Material</leftTrigger>
     <rightTrigger>Nächstes Material</rightTrigger>
-    <bottom>Wähle Material</bottom>
+    <bottom>Wähle ein Material</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Ändere Material
-      [enter] Wähle Material
+      [leftarrow][rightarrow] Material ändern
+      [Enter] Material wählen
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Wähle Wasser beim Cursor</y>
+    <y>Wasser am Zeiger wählen</y>
     <x></x>
-    <leftTrigger>Nächstes Wasser</leftTrigger>
+    <leftTrigger>Voriges Wasser</leftTrigger>
     <rightTrigger>Nächstes Wasser</rightTrigger>
 
     <b>Abbrechen</b>
-    <a>Zustimmen</a>
-    <bottom>Wähle einen Wasser Typ</bottom>
+    <a>Übernehmen</a>
+    <bottom>Wähle eine Wasserart</bottom>
 
     <keyMouse>
-      [leftarrow][rightarrow] Ändere Wasser Typ
-      [enter] Wähle Wasser Typ
+      [leftarrow][rightarrow] Wasserart ändern
+      [Enter] Wasserart wählen
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Pinsel auswählen</x>
+    <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>Glatt</a>
-    <leftTrigger>Absenken</leftTrigger>
-    <rightTrigger>Anheben</rightTrigger>
+    <a>Glätten</a>
+    <leftTrigger>Senken</leftTrigger>
+    <rightTrigger>Heben</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Pinselgröße</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Pinsel auswählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [X] Pinsel wählen
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; tiefer
-      [alt]+&lt;leftmouse&gt; glatt
-      [leertaste]+&lt;leftmouse&gt; höher
+      [Strg]+&lt;leftmouse&gt; Senken
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Heben
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeug Menü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
-    <x>Pinsel Picker</x>
-    <b>Skip</b>
-    <a>Smooth</a>
-    <leftTrigger>Boden höher</leftTrigger>
-    <rightTrigger>Boden tiefer</rightTrigger>
+    <x>Pinsel wählen</x>
+    <b>Überspringen</b>
+    <a>Glätten</a>
+    <leftTrigger>Boden senken</leftTrigger>
+    <rightTrigger>Boden heben</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Pinsel auswählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [X] Pinsel wählen
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; tiefer
-      [alt]+&lt;leftmouse&gt; glatt
-      [leertaste]+&lt;leftmouse&gt; höher
+      [Strg]+&lt;leftmouse&gt; Senken
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Heben
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Zeile überspringen
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Zeile überspringen
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
-    <x>Pinsel auswählen</x>
+    <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>Gätten</a>
-    <leftTrigger>Boden höher</leftTrigger>
-    <rightTrigger>Boden tiefer</rightTrigger>
+    <a>Glätten</a>
+    <leftTrigger>Boden senken</leftTrigger>
+    <rightTrigger>Boden heben</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Pinsel auswählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [X] Pinsel wählen
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; tiefer
-      [alt]+&lt;leftmouse&gt; glatt
-      [leertaste]+&lt;leftmouse&gt; höher
+      [Strg]+&lt;leftmouse&gt; Senken
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Heben
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
@@ -1139,13 +1483,13 @@
     <y>Material wählen</y>
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>Ändere Boden Typ</a>
+    <a>Bodenfarbe ändern</a>
     <leftTrigger>Boden löschen</leftTrigger>
     <rightTrigger>Boden hinzufügen</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1154,17 +1498,17 @@
     <keyMouse>
       [Y] Material wählen
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Boden löschen
-      [alt]+&lt;leftmouse&gt; Ändere Boden Typ
-      [leertaste]+&lt;leftmouse&gt; Boden hinzufügen
+      [Strg]+&lt;leftmouse&gt; Boden löschen
+      [Alt]+&lt;leftmouse&gt; Bodenfarbe ändern
+      [Leertaste]+&lt;leftmouse&gt; Boden hinzufügen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1172,13 +1516,15 @@
     <y>Material wählen</y>
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>Ändere Boden Typ</a>
+    <a>Bodenfarbe ändern</a>
     <leftTrigger>Boden löschen</leftTrigger>
-    <rightTrigger ghosted = "true">Boden hinzufügen</rightTrigger>
+    <rightTrigger ghosted="true">Boden hinzufügen</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <dpadUp>Stil: Eckig</dpadUp>
+    <dpadDown>Stil: Glatt</dpadDown>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1187,16 +1533,18 @@
     <keyMouse>
       [Y] Material wählen
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
+      [uparrow] Stil: Eckig
+      [downarrow] Stil: Glatt
 
-      [strg]+&lt;leftmouse&gt; Boden löschen
-      [alt]+&lt;leftmouse&gt; Ändere Boden Typ
+      [Strg]+&lt;leftmouse&gt; Boden löschen
+      [Alt]+&lt;leftmouse&gt; Bodenfarbe ändern
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
 
   </overlay>
@@ -1204,14 +1552,14 @@
     <id>AddToolStart</id>
     <y>Material wählen</y>
     <x>Pinsel wählen</x>
-    <b>überspringen</b>
-    <a>Ändere Material</a>
+    <b>Überspringen</b>
+    <a>Material ändern</a>
     <leftTrigger>Löschen</leftTrigger>
     <rightTrigger>Hinzufügen</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1220,17 +1568,17 @@
     <keyMouse>
       [Y] Material wählen
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Boden löschen
-      [alt]+&lt;leftmouse&gt; Ändere Boden Typ
-      [leertaste]+&lt;leftmouse&gt; Boden hinzufügen
+      [Strg]+&lt;leftmouse&gt; Boden löschen
+      [Alt]+&lt;leftmouse&gt; Bodenfarbe ändern
+      [Leertaste]+&lt;leftmouse&gt; Boden hinzufügen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Zeile überspringen
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Zeile überspringen
     </keyMouse>
   </overlay>
   <overlay>
@@ -1238,12 +1586,12 @@
     <y>Material wählen</y>
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>Ändere Material</a>
+    <a>Material ändern</a>
     <leftTrigger>Löschen</leftTrigger>
     <rightTrigger>Hinzufügen</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1252,17 +1600,17 @@
     <keyMouse>
       [Y] Material wählen
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Boden löschen
-      [alt]+&lt;leftmouse&gt; Ändere Boden Typ
-      [leertaste]+&lt;leftmouse&gt; Boden hinzufügen
+      [Strg]+&lt;leftmouse&gt; Boden löschen
+      [Alt]+&lt;leftmouse&gt; Bodenfarbe ändern
+      [Leertaste]+&lt;leftmouse&gt; Boden hinzufügen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
@@ -1272,11 +1620,11 @@
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
     <a>Glätten</a>
-    <leftTrigger>Gezackt</leftTrigger>
+    <leftTrigger>Zackig</leftTrigger>
     <rightTrigger>Hügelig</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1284,30 +1632,30 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Hügelig
-      [alt]+&lt;leftmouse&gt; Glätten
-      [leertaste]+&lt;leftmouse&gt; Gezackt
+      [Strg]+&lt;leftmouse&gt; Zackig
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Hügelig
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
     <x>Pinsel wählen</x>
-    <b>überspringen</b>
+    <b>Überspringen</b>
     <a>Glätten</a>
-    <leftTrigger>Gezackt</leftTrigger>
+    <leftTrigger>Zackig</leftTrigger>
     <rightTrigger>Hügelig</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1315,17 +1663,17 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Hügelig
-      [alt]+&lt;leftmouse&gt; Glätten
-      [leertaste]+&lt;leftmouse&gt; Gezackt
+      [Strg]+&lt;leftmouse&gt; Zackig
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Hügelig
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Zeile überspringen
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Zeile überspringen
     </keyMouse>
   </overlay>
   <overlay>
@@ -1334,11 +1682,11 @@
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
     <a>Glätten</a>
-    <leftTrigger>Gezackt</leftTrigger>
+    <leftTrigger>Zackig</leftTrigger>
     <rightTrigger>Hügelig</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1346,17 +1694,17 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Hügelig
-      [alt]+&lt;leftmouse&gt; Glätten
-      [leertaste]+&lt;leftmouse&gt; Gezackt
+      [Strg]+&lt;leftmouse&gt; Zackig
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Hügelig
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
@@ -1369,24 +1717,24 @@
     <leftTrigger>Glätten</leftTrigger>
     <rightTrigger>Ebnen</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [alt]+&lt;leftmouse&gt; Glätten
-      [leertaste]+&lt;leftmouse&gt; Ebnen
+      [Alt]+&lt;leftmouse&gt; Glätten
+      [Leertaste]+&lt;leftmouse&gt; Ebnen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
     <bottom></bottom>
   </overlay>
@@ -1395,12 +1743,12 @@
     <y></y>
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <a>schnell Pflastern</a>
+    <a>Sofort pflastern</a>
     <leftTrigger>Glätten</leftTrigger>
-    <rightTrigger>langsam Pflastern</rightTrigger>
+    <rightTrigger>Langsam pflastern</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1408,17 +1756,17 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Glätten
-      [alt]+&lt;leftmouse&gt; schnell Pflastern
-      [leertaste]+&lt;leftmouse&gt; langsam Pflastern
+      [Strg]+&lt;leftmouse&gt; Glätten
+      [Alt]+&lt;leftmouse&gt; Sofort pflastern
+      [Leertaste]+&lt;leftmouse&gt; Langsam pflastern
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Zeile überspringen
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Zeile überspringen
     </keyMouse>
   </overlay>
   <overlay>
@@ -1426,12 +1774,12 @@
     <y></y>
     <x>Pinsel wählen</x>
     <b>Fertig</b>
-    <a>schnell Pflastern</a>
+    <a>Sofort pflastern</a>
     <leftTrigger>Glätten</leftTrigger>
-    <rightTrigger>langsam Pflastern</rightTrigger>
+    <rightTrigger>Langsam pflastern</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1439,50 +1787,49 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Glätten
-      [alt]+&lt;leftmouse&gt; schnell Pflastern
-      [leertaste]+&lt;leftmouse&gt; langsam Pflastern
+      [Strg]+&lt;leftmouse&gt; Glätten
+      [Alt]+&lt;leftmouse&gt; Sofort pflastern
+      [Leertaste]+&lt;leftmouse&gt; Langsam pflastern
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>WaterAdd</id>
-    <y>wähle Wasser Typ</y>
+    <y>Wasserart wählen</y>
     <x></x>
     <b>Werkzeugmenü</b>
-    <a>Wasser Typ anwenden</a>
-    <leftTrigger>Wasserspiegel senken</leftTrigger>
-    <rightTrigger>Wasserspiegel erhöhen</rightTrigger>
+    <a>Wasserart setzen</a>
+    <leftTrigger>Wasser senken</leftTrigger>
+    <rightTrigger>Wasser heben</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] wähle Wasser Typ
+      [Y] Wasserart wählen
 
-      [strg]+&lt;leftmouse&gt; Wasserspiegel senken
-      [alt]+&lt;leftmouse&gt; wähle Wasser Typ
-      [leertaste]+&lt;leftmouse&gt; Wasserspiegel erhöhen
+      [Strg]+&lt;leftmouse&gt; Wasser senken
+      [Alt]+&lt;leftmouse&gt; Wasserart setzen
+      [Leertaste]+&lt;leftmouse&gt; Wasser heben
 
-      &lt;leftmouse&gt; Bewege Zeiger
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
@@ -1491,13 +1838,13 @@
     <y></y>
     <x>Pinsel wählen</x>
     <b>Werkzeugmenü</b>
-    <leftTrigger>Lösche Objekte</leftTrigger>
-    <rightTrigger>Lösche Objekte</rightTrigger>
+    <leftTrigger>Objekte löschen</leftTrigger>
+    <rightTrigger>Objekte löschen</rightTrigger>
     <rightTrigger></rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Pinsel Größe</dpadHorizontal>
-    <leftStick>Bewege Pinsel</leftStick>
+    <dpadHorizontal>Pinselgröße</dpadHorizontal>
+    <leftStick>Pinsel bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1505,30 +1852,30 @@
 
     <keyMouse>
       [X] Pinsel wählen
-      [leftarrow][rightarrow] Pinsel Größe
+      [leftarrow][rightarrow] Pinselgröße
 
-      [strg]+&lt;leftmouse&gt; Löschen
-      [leertaste]+&lt;leftmouse&gt; Löschen
+      [Strg]+&lt;leftmouse&gt; Löschen
+      [Leertaste]+&lt;leftmouse&gt; Löschen
 
       &lt;leftmouse&gt; Kamera bewegen
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>mehr Knoten hinzufügen</y>
-    <x>gesamten Pfad auswählen</x>
+    <y>Mehr Knoten hinzufügen</y>
+    <x>Ganzen Pfad wählen</x>
     <b>Fertig</b>
     <a>Aufnehmen</a>
-    <dpadVertical>Ändere Typ</dpadVertical>
+    <dpadVertical>Art ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Knoten</leftTrigger>
+    <leftTrigger>Knoten löschen</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1536,15 +1883,15 @@
   </overlay>
   <overlay>
     <id>EditWayPointEdge</id>
-    <y>Ändere Richtung</y>
-    <x>gesamten Pfad auswählen</x>
+    <y>Richtung ändern</y>
+    <x>Ganzen Pfad wählen</x>
     <b>Fertig</b>
     <a>Aufnehmen</a>
-    <dpadVertical>Ändere Typ</dpadVertical>
+    <dpadVertical>Art ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Kante</leftTrigger>
-    <rightTrigger>Teile Kante</rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftTrigger>Kante löschen</leftTrigger>
+    <rightTrigger>Kante teilen</rightTrigger>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1552,15 +1899,15 @@
   </overlay>
   <overlay>
     <id>EditWayPointPath</id>
-    <y>Ändere Richtung</y>
-    <x>Wähle Knoten/Kante</x>
+    <y>Richtung ändern</y>
+    <x>Knoten/Kante wählen</x>
     <b>Fertig</b>
     <a>Aufnehmen</a>
-    <dpadVertical>Ändere Typ</dpadVertical>
+    <dpadVertical>Art ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Pfad</leftTrigger>
+    <leftTrigger>Pfad löschen</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1569,14 +1916,14 @@
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>gesamten Pfad auswählen</x>
+    <x>Ganzen Pfad aufnehmen</x>
     <b>Fertig</b>
     <a>Ablegen</a>
-    <dpadVertical>Ändere Höhe</dpadVertical>
+    <dpadVertical>Höhe ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Knoten</leftTrigger>
+    <leftTrigger>Knoten löschen</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1584,15 +1931,15 @@
   </overlay>
   <overlay>
     <id>EditWayPointMoveEdge</id>
-    <y>Ändere Richtung</y>
-    <x>gesamten Pfad auswählen</x>
+    <y>Richtung ändern</y>
+    <x>Ganzen Pfad aufnehmen</x>
     <b>Fertig</b>
     <a>Ablegen</a>
-    <dpadVertical>Ändere Höhe</dpadVertical>
+    <dpadVertical>Höhe ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Kante</leftTrigger>
+    <leftTrigger>Kante löschen</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1600,15 +1947,15 @@
   </overlay>
   <overlay>
     <id>EditWayPointMovePath</id>
-    <y>Ändere Richtung</y>
-    <x>Wähle Knoten/Kante</x>
+    <y>Richtung ändern</y>
+    <x>Knoten/Kante wählen</x>
     <b>Fertig</b>
     <a>Ablegen</a>
-    <dpadVertical>Ändere Höhe</dpadVertical>
+    <dpadVertical>Höhe ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <leftTrigger>Lösche Pfad</leftTrigger>
+    <leftTrigger>Pfad löschen</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1616,15 +1963,15 @@
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Knoten setzen und fertig</y>
+    <y>Knoten setzen, fertig</y>
     <x></x>
     <b>Fertig</b>
-    <a>Setze Knoten</a>
-    <dpadVertical>Ändere Typ</dpadVertical>
+    <a>Knoten setzen</a>
+    <dpadVertical>Art ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Bewege Zeiger</leftStick>
+    <leftStick>Zeiger bewegen</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
     <rightShoulder>Zoom rein</rightShoulder>
@@ -1636,7 +1983,7 @@
     <x></x>
     <b>Fertig</b>
     <a></a>
-    <dpadVertical>Ändere Typ</dpadVertical>
+    <dpadVertical>Art ändern</dpadVertical>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
@@ -1651,19 +1998,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Farbe ändern
-      [tab] Ändere Typ
+      [Tab] Art ändern
 
       &lt;leftmouse&gt; Knoten ziehen
-      [shift]+&lt;leftmouse&gt; Anheben/Absenken Knoten
-      [X] gesamter Pfad Modus
+      [Shift]+&lt;leftmouse&gt; Knoten heben/senken
+      [X] Ganzer-Pfad-Modus
 
-      [leertaste]+&lt;leftmouse&gt; mehr Knoten hinzufügen
-      [strg]+&lt;leftmouse&gt; Lösche Knoten
+      [Leertaste]+&lt;leftmouse&gt; Mehr Knoten hinzufügen
+      [Strg]+&lt;leftmouse&gt; Knoten löschen
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1671,19 +2018,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Farbe ändern
-      [tab] Ändere Typ
+      [Tab] Art ändern
 
       &lt;leftmouse&gt; Kante ziehen
-      [shift]+&lt;leftmouse&gt; Anheben/Absenken Kante
-      [X] gesamter Pfad Modus
+      [Shift]+&lt;leftmouse&gt; Kante heben/senken
+      [X] Ganzer-Pfad-Modus
 
-      [leertaste]+&lt;leftmouse&gt; Kante teilen
-      [strg]+&lt;leftmouse&gt;Kante löschen
+      [Leertaste]+&lt;leftmouse&gt; Kante teilen
+      [Strg]+&lt;leftmouse&gt; Kante löschen
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
   <overlay>
@@ -1691,19 +2038,19 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Farbe ändern
-      [tab] Ändere Typ
+      [Tab] Art ändern
 
       &lt;leftmouse&gt; Pfad ziehen
-      [shift]+&lt;leftmouse&gt; Anheben/Absenken Pfad
-      [X] Knoten/Kante Modus
+      [Shift]+&lt;leftmouse&gt; Pfad heben/senken
+      [X] Knoten/Kante-Modus
 
-      [leertaste]+&lt;leftmouse&gt; mehr Knoten hinzufügen
-      [strg]+&lt;leftmouse&gt; Lösche Pfad
+      [Leertaste]+&lt;leftmouse&gt; Mehr Knoten hinzufügen
+      [Strg]+&lt;leftmouse&gt; Pfad löschen
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc]-Werkzeugmenü
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Werkzeugmenü
     </keyMouse>
   </overlay>
 
@@ -1712,15 +2059,15 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Farbe ändern
-      [tab] Ändere Typ
+      [Tab] Art ändern
 
-      &lt;leftmouse&gt; Füge Knoten hinzu und fortsetzen
-      [alt]+&lt;leftmouse&gt; Füge Knoten hinzu und fertig
+      &lt;leftmouse&gt; Knoten setzen und weiter
+      [Alt]+&lt;leftmouse&gt; Knoten setzen, fertig
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Hinzufügen fertig
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Hinzufügen beenden
     </keyMouse>
   </overlay>
   <overlay>
@@ -1728,14 +2075,14 @@
 
     <keyMouse>
       [leftarrow][rightarrow] Farbe ändern
-      [tab] Ändere Typ
+      [Tab] Art ändern
 
-      &lt;leftmouse&gt; Hinzufügen beendet
+      &lt;leftmouse&gt; Hinzufügen beenden
 
       &lt;rightmouse&gt; Kamera drehen
-      [pgup][pgdn] Zoom rein/raus
-      
-      [esc] Hinzufügen beendet
+      [Bild auf][Bild ab] Zoom rein/raus
+
+      [Esc] Hinzufügen beenden
     </keyMouse>
   </overlay>
 
@@ -1745,9 +2092,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Drücke <![CDATA[<back>]]> zum Verändern.</bottom>
+    <bottom mid="false">Drücke &lt;back&gt; zum Bearbeiten.</bottom>
 
-    <keyMouseBottom>Drücke [esc] zum Verändern.</keyMouseBottom>
+    <keyMouseBottom>Drücke [Esc] zum Bearbeiten.</keyMouseBottom>
+    <touchBottom>Tippe hier zum Bearbeiten.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1756,9 +2104,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Drücke <![CDATA[<a>]]> zum Fortsetzen.</bottom>
+    <bottom mid="false">Drücke &lt;a&gt; zum Weitermachen.</bottom>
 
-    <keyMouseBottom>Drücke [enter] zum Fortsetzen.</keyMouseBottom>
+    <keyMouseBottom>Drücke [Enter] zum Weitermachen.</keyMouseBottom>
+    <touchBottom>Tippe hier zum Weitermachen.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1766,14 +2115,15 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Resume</a>
-    <bottom>Spiel pausiert, drücke <![CDATA[<a>]]> zum Fortfahren.</bottom>
+    <a>Weiter</a>
+    <bottom>Pause. Drücke &lt;a&gt; zum Weitermachen.</bottom>
 
     <keyMouse>
-      [pause] Resume
+      [Pause] Weiter
     </keyMouse>
 
-    <keyMouseBottom>Spiel pausiert, drücke [pause] zum Fortfahren.</keyMouseBottom>
+    <keyMouseBottom>Pause. Drücke [Pause] zum Weitermachen.</keyMouseBottom>
+    <touchBottom>Pause. Tippe hier zum Weitermachen.</touchBottom>
   </overlay>
 
   <overlay>
@@ -1787,8 +2137,8 @@
 
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
-    <y></y>
-    <x>Seite ausschneiden</x>
+    <y>Kode drucken</y>
+    <x>Seite kopieren</x>
     <b>Schließen</b>
     <a></a>
     <leftTrigger>Seite ausschneiden</leftTrigger>
@@ -1798,128 +2148,132 @@
     <keyMouse>
       [leftarrow][rightarrow] Seite wechseln
       [Entf] Seite ausschneiden
-      [Einf] Seite einfügen
-      [esc] Zurück
+      [Einfg] Seite einfügen
+      [Esc] Zurück
+      [Strg-P] Kode drucken
     </keyMouse>
+    <touch>&lt;tap&gt; Seite wechseln
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
-    <y></y>
-    <x>Seite ausschneiden</x>
+    <y>Kode drucken</y>
+    <x>Seite kopieren</x>
     <b>Schließen</b>
     <a></a>
     <leftTrigger>Seite ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Seite einfügen</rightTrigger>
+    <rightTrigger ghosted="true">Seite einfügen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] Seite wechseln
       [Entf] Seite ausschneiden
-      [esc] Zurück
+      [Esc] Zurück
+      [Strg-P] Kode drucken
     </keyMouse>
+    <touch>&lt;tap&gt; Seite wechseln
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
-    <y></y>
-    <x> Zeile ausschneiden</x>
+    <y>Kode drucken</y>
+    <x> Zeile kopieren</x>
     <b>Schließen</b>
-    <a>Zeile verschieben</a>
+    <a>Zeile bewegen</a>
     <leftTrigger> Zeile ausschneiden</leftTrigger>
     <rightTrigger>Zeile einfügen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-    &lt;leftmouse&gt; Zeile wählen
-    &lt;rightmouse&gt; Zeile ausschneiden
-    [enter] Zeile wählen
-    [tab] Nächste Seite
-    [shift][tab] Vorige Seite
-    [Entf] Zeile ausschneiden
-    [Einfg] Zeile einfügen
-    [esc] Zurück
+    &lt;leftmouse&gt; Zeile aufnehmen
+      &lt;rightmouse&gt; Zeile ausschneiden
+      [Enter] Zeile aufnehmen
+      [Tab] Nächste Seite
+      [Shift][Tab] Vorige Seite
+      [Entf] Zeile ausschneiden
+      [Einfg] Zeile einfügen
+      [Esc] Zurück
+      [Strg-P] Kode drucken
   </keyMouse>
+    <touch>&lt;tap&gt; Zeile wählen
+      &lt;drag&gt; Zeile bewegen
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
-    <y></y>
-    <x>Zeile ausschneiden</x>
+    <y>Kode drucken</y>
+    <x>Zeile kopieren</x>
     <b>Schließen</b>
     <a>Zeile bewegen</a>
-    <leftTrigger>Zeile Ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Zeile einfügen</rightTrigger>
+    <leftTrigger>Zeile ausschneiden</leftTrigger>
+    <rightTrigger ghosted="true">Zeile einfügen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Nimm Zeile
-      &lt;rightmouse&gt;  Zeile ausschneiden
-      [enter] Nimm Zeile
-      [tab] Nächste Seite
-      [shift][tab] Vorige Seite
-      [Entf]  Zeile ausschneiden
-      [esc] Zurück
+      &lt;leftmouse&gt; Zeile aufnehmen
+      &lt;rightmouse&gt; Zeile ausschneiden
+      [Enter] Zeile aufnehmen
+      [Tab] Nächste Seite
+      [Shift][Tab] Vorige Seite
+      [Entf] Zeile ausschneiden
+      [Esc] Zurück
+      [Strg-P] Kode drucken
     </keyMouse>
+    <touch>&lt;tap&gt; Zeile wählen
+      &lt;drag&gt; Zeile bewegen
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Hilfe</y>
+    <y>Kode drucken</y>
     <x></x>
     <b>Schließen</b>
-    <leftStick>Ändere Priorität der Zeile</leftStick>
-    <a>Füge Zeile hier ein</a>
+    <leftStick>Zeile verschieben</leftStick>
+    <a>Zeile hier einfügen</a>
     <bottom></bottom>
 
     <keyMouse>
-      [uparrow] Nach oben bewegen
-      [downarrow] Nach unten bewegen
+      [uparrow] Nach oben
+      [downarrow] Nach unten
       [rightarrow] Block einrücken
-      [leftarrow] Block herausziehen
-      [enter] Hier einfügen
+      [leftarrow] Block ausrücken
+      [Enter] Hier absetzen
+      [Strg-P] Kode drucken
     </keyMouse>
+    <touch>&lt;tap&gt; Zeile wählen
+      &lt;drag&gt; Zeile bewegen
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
   <overlay>
     <id>Tile</id>
     <y>Hilfe</y>
     <x>Kachel löschen</x>
     <b>Schließen</b>
-    <a>Ändere Kachel</a>
-    <leftTrigger>Lösche Kachel</leftTrigger>
+    <a>Kachel ändern</a>
+    <leftTrigger>Kachel löschen</leftTrigger>
     <bottom></bottom>
 
     <keyMouse>
     &lt;leftmouse&gt; Kachel hinzufügen/ändern
-    &lt;rightmouse&gt; Kachel löschen
-    [enter] Kachel hinzufügen/ändern
-    [tab] Nächste Seite
-    [shift][tab] Letzte Seite
-    [del] Kachel löschen
-    [esc] Zurück
+      &lt;rightmouse&gt; Kachel löschen
+      [Enter] Kachel hinzufügen/ändern
+      [Tab] Nächste Seite
+      [Shift][Tab] Vorige Seite
+      [Entf] Kachel löschen
+      [Esc] Zurück
+      [Strg-P] Kode drucken
   </keyMouse>
-  </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ändere Welt Einstellungen</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ändere Objekt Einstellungen</bottom>
+    <touch>&lt;tap&gt; Kachel hinzufügen/ändern
+      &lt;touchHold&gt; Optionen</touch>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
     <x></x>
     <b></b>
-    <a>auswählen</a>
-    <bottom>ändere Welt Einstellungen</bottom>
+    <a>Auswählen</a>
+    <bottom>Welt-Einstellungen</bottom>
   </overlay>
   <overlay>
     <id>EditObjectParameters</id>
@@ -1927,7 +2281,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>ändere Spielfigur Einstellungen</bottom>
+    <bottom>Figur-Einstellungen</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
@@ -1935,17 +2289,7 @@
     <x></x>
     <b>Zurück</b>
     <a>Ändern</a>
-    <dpadVertical>Schalter Eigenschaft</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Zurück</b>
-    <a></a>
-    <dpadHorizontal>links/rechts zum Ändern</dpadHorizontal>
-    <dpadVertical>Schalter Eigenschaft</dpadVertical>
+    <dpadVertical>Eigenschaft wechseln</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1954,8 +2298,8 @@
     <x></x>
     <b>Zurück</b>
     <a></a>
-    <dpadHorizontal>links/rechts zum Ändern</dpadHorizontal>
-    <dpadVertical>Schalter Eigenschaft</dpadVertical>
+    <dpadHorizontal>Links/rechts ändert</dpadHorizontal>
+    <dpadVertical>Eigenschaft wechseln</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1963,8 +2307,8 @@
     <y></y>
     <x></x>
     <b>Zurück</b>
-    <a>Nächste Option wählen</a>
-    <dpadVertical>Schalter Eigenschaft</dpadVertical>
+    <a>Nächste Option</a>
+    <dpadVertical>Eigenschaft wechseln</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1985,17 +2329,18 @@
     <a>Spiel starten</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Drücke &lt;a&gt; um Spiel zu starten</bottom>
+    <bottom>Drücke &lt;a&gt; zum Spielen</bottom>
 
     <keyMouse>
-      [enter] Spiel starten
+      [Enter] Spiel starten
     </keyMouse>
-    <keyMouseBottom>Drücke [enter] um Spiel zu starten</keyMouseBottom>
+    <keyMouseBottom>Drücke [Enter] zum Spielen</keyMouseBottom>
+    <touchBottom>Tippe hier zum Spielen</touchBottom>
   </overlay>
 
   <overlay>
     <id>ModularMenu</id>
-    <a>auswählen</a>
+    <a>Auswählen</a>
     <leftStick>Auswahl ändern</leftStick>
   </overlay>
   <overlay>
@@ -2003,8 +2348,8 @@
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Ändere Einstellung
-      [esc] Zurück
+      [leftarrow][rightarrow] Einstellung ändern
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
@@ -2012,33 +2357,39 @@
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] Ändere Kameraposition
-      [X] Kameraposition setzen
-      [esc] Zurück
+      [leftarrow][rightarrow] Kamera ändern
+      [X] Kamera festlegen
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckbox</id>
     <a>Ändern</a>
     <keyMouse>
-      [enter] Ändere
-      [esc] Zurück
+      [Enter] Ändern
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
+    <id>ModularNextLevel</id>
+    <a>Ändern</a>
+    <keyMouse>[Enter] Ändern
+      [Esc] Zurück</keyMouse>
+  </overlay>
+  <overlay>
     <id>ModularSlider</id>
-    <dpadHorizontal>Ändere Wert</dpadHorizontal>
+    <dpadHorizontal>Wert ändern</dpadHorizontal>
     <keyMouse>
-      [leftarrow][rightarrow] Ändere Wert
-      [esc] Zurück
+      [leftarrow][rightarrow] Wert ändern
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
     <a>Ändern</a>
     <keyMouse>
-      [enter] Auswahl ändern
-      [esc] Zurück
+      [Enter] Auswahl ändern
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
@@ -2046,19 +2397,19 @@
     <a>Ändern</a>
     <b>Fertig</b>
     <keyMouse>
-      [uparrow][downarrow] Wähle Tag
-      [enter] Tag umschalten
-      [esc] Zurück
+      [uparrow][downarrow] Stichwort wählen
+      [Enter] Stichwort an/aus
+      [Esc] Zurück
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>Öffne Ändere History</a>
-    <x>Lösche Ändere History</x>
+    <a>Verlauf ansehen</a>
+    <x>Verlauf löschen</x>
     <keyMouse>
-      [A] Ändere Ändere History
-      [X] Lösche Ändere History
-      [esc] Zurück
+      [A] Verlauf ansehen
+      [X] Verlauf löschen
+      [Esc] Zurück
     </keyMouse>
   </overlay>
 

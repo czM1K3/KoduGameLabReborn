@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
 
     <keyMouseBottom>Press [Esc] to return to previous menu.</keyMouseBottom>
     <touchBottom>Tap here to return to previous menu.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
 
     <keyMouseBottom>Press [Esc] to return to previous menu.</keyMouseBottom>
     <touchBottom>Tap here to return to previous menu.</touchBottom>
@@ -572,7 +572,7 @@
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Make Spikey
+      &lt;leftmouse&gt; Make Spiky
       &lt;middlemouse&gt; Smooth Terrain
       &lt;rightmouse&gt; Make Hilly
 
@@ -584,14 +584,14 @@
       [Home] Home Menu
       [Esc] Run
     </keyMouse>
-    <keyMouseBottom>Roughen: Create Spikey or Hilly Ground</keyMouseBottom>
+    <keyMouseBottom>Roughen: Create Spiky or Hilly Ground</keyMouseBottom>
 
     <touch>
       &lt;brushBigger&gt; Increase Brush Size
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Move Brush
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
 
@@ -602,7 +602,7 @@
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Smooth Terrain
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
   <overlay>
@@ -612,7 +612,7 @@
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Make Hilly
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
   <overlay>
@@ -620,9 +620,9 @@
     <touch>
       &lt;brushBigger&gt; Increase Brush Size
       &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Make Spikey
+      &lt;tap&gt; Make Spiky
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
   
 
@@ -753,12 +753,12 @@
     <x></x>
     <b></b>
     <a>Play Game</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
 
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Play Game</bottom>
 
     <keyMouse>
@@ -779,12 +779,12 @@
     <x></x>
     <b></b>
     <a>Home Menu</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
 
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Home Menu</bottom>
 
     <keyMouse>
@@ -805,11 +805,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Object Tool: Add or Edit Characters and Objects</bottom>
 
     <keyMouse>
@@ -830,11 +830,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Delete Tool: Use a Brush to Clear Objects</bottom>
 
     <keyMouse>
@@ -856,11 +856,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Flatten: Make Ground Smooth or Level</bottom>
 
     <keyMouse>
@@ -882,11 +882,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Ground Brush: add and remove ground</bottom>
 
     <keyMouse>
@@ -908,12 +908,12 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
-    <bottom>Roughen: Create Spikey or Hilly Ground</bottom>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
+    <bottom>Roughen: Create Spiky or Hilly Ground</bottom>
 
     <keyMouse>
       [Esc] Run
@@ -921,9 +921,9 @@
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
     </keyMouse>
-    <keyMouseBottom>Roughen: Create Spikey or Hilly Ground</keyMouseBottom>
+    <keyMouseBottom>Roughen: Create Spiky or Hilly Ground</keyMouseBottom>
 
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
 
   </overlay>
   <overlay>
@@ -934,11 +934,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Up/Down: Create Hills or Valleys</bottom>
 
     <keyMouse>
@@ -960,11 +960,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Water Tool: Add, Remove, or Tint Water</bottom>
 
     <keyMouse>
@@ -986,11 +986,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">Orbit Camera</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">Orbit Camera</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Change World Settings</bottom>
 
     <keyMouse>
@@ -1246,8 +1246,8 @@
     <b>Tool Menu</b>
     <a>Add</a>
 
-    <leftTrigger ghosted = "true">Cut</leftTrigger>
-    <rightTrigger ghosted = "false">Paste</rightTrigger>
+    <leftTrigger ghosted="true">Cut</leftTrigger>
+    <rightTrigger ghosted="false">Paste</rightTrigger>
 
     <leftStick>Move Cursor</leftStick>
     <rightStick>Orbit Camera</rightStick>
@@ -1275,8 +1275,8 @@
     <b>Tool Menu</b>
     <a>Add</a>
 
-    <leftTrigger ghosted = "true">Cut</leftTrigger>
-    <rightTrigger ghosted = "true">Paste</rightTrigger>
+    <leftTrigger ghosted="true">Cut</leftTrigger>
+    <rightTrigger ghosted="true">Paste</rightTrigger>
 
     <leftStick>Move Cursor</leftStick>
     <rightStick>Orbit Camera</rightStick>
@@ -1296,26 +1296,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Settings</x>
-    <a>Put Here</a>
-    <leftTrigger>Cut</leftTrigger>
-    <rightTrigger>Clone</rightTrigger>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Program</y>
@@ -1325,27 +1305,6 @@
     <rightTrigger>Clone</rightTrigger>
     <dpadHorizontal>Change Color</dpadHorizontal>
     <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>Orbit Camera</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Settings</x>
-    <b>Tool Menu</b>
-    <a>Pick Up</a>
-    <leftTrigger>Cut</leftTrigger>
-    <rightTrigger>Clone</rightTrigger>
-    <dpadHorizontal>Change Color</dpadHorizontal>
-    <dpadVertical>Change Size</dpadVertical>
     <leftStick>Move Cursor</leftStick>
     <rightStick>Orbit Camera</rightStick>
     <leftShoulder>Zoom Out</leftShoulder>
@@ -1762,7 +1721,7 @@
     <b>Tool Menu</b>
     <a>Change Ground Color</a>
     <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger ghosted = "true">Add Ground</rightTrigger>
+    <rightTrigger ghosted="true">Add Ground</rightTrigger>
 
     <dpadHorizontal>Brush Size</dpadHorizontal>
     <dpadUp>Style: Cubic</dpadUp>
@@ -1877,9 +1836,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -1908,9 +1867,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -1939,9 +1898,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -2068,7 +2027,6 @@
       [Alt]+&lt;leftmouse&gt; Set Water Type
       [Space]+&lt;leftmouse&gt; Raise Water
 
-      &lt;leftmouse&gt; Move Cursor
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
       [PgUp][PgDn] Zoom In/Out
@@ -2336,7 +2294,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to edit.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to edit.</bottom>
 
     <keyMouseBottom>Press [Esc] to edit.</keyMouseBottom>
     <touchBottom>Tap here to edit.</touchBottom>
@@ -2348,7 +2306,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<a>]]> to continue.</bottom>
+    <bottom mid="false">Press <![CDATA[<a>]]> to continue.</bottom>
 
     <keyMouseBottom>Press [Enter] to continue.</keyMouseBottom>
     <touchBottom>Tap here to continue.</touchBottom>
@@ -2409,7 +2367,7 @@
     <b>Close</b>
     <a></a>
     <leftTrigger>Cut Page</leftTrigger>
-    <rightTrigger ghosted = "true">Paste Page</rightTrigger>
+    <rightTrigger ghosted="true">Paste Page</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2462,7 +2420,7 @@
     <b>Close</b>
     <a>Move Row</a>
     <leftTrigger>Cut Row</leftTrigger>
-    <rightTrigger ghosted = "true">Paste Row</rightTrigger>
+    <rightTrigger ghosted="true">Paste Row</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2533,23 +2491,6 @@
       &lt;touchHold&gt; Options
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Edit World Settings</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Edit Object Settings</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2572,16 +2513,6 @@
     <x></x>
     <b>Exit</b>
     <a>Change</a>
-    <dpadVertical>Switch Property</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Exit</b>
-    <a></a>
-    <dpadHorizontal>Left/Right to Change</dpadHorizontal>
     <dpadVertical>Switch Property</dpadVertical>
     <bottom></bottom>
   </overlay>

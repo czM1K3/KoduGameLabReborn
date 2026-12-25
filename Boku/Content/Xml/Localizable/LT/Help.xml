@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai matai piktą Jungiklį - venk jo.</description>
+      <description>Kai matai piktą Stūmiklį - venk jo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kažkada tarp 0 ir 5 sekundžių sviesk akmenį.</description>
+      <description>Kažkada tarp 0 ir 5 sekundžių sviesk uolą.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kažkada tarp 5 ir 10 sekundžių mesk monetą.</description>
+      <description>Kažkada tarp 5 ir 10 sekundžių sviesk monetą.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Būk atsidaręs. Veikia tik su kai kuriais veikėjais..</description>
+      <description>Būk atsidaręs. Veikia tik su kai kuriais veikėjais.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai tavo šūvis pataiko į žaltvykslę, ji išsisklaido.</description>
+      <description>Kai tavo šūvis pataiko į žaltvykslę - nokautuok ją.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai tavo šūvis pataiko į miną - ji dingsta.</description>
+      <description>Kai tavo šūvis pataiko į palydovą - pradangink jį.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai įjungtas kairysis jungiklis - judėk į priekį lėtai.</description>
+      <description>Kai nuspaustas kairysis gaidukas - lėtai judėk pirmyn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai įjungtas dešinysis jungiklis - judėk į priekį greitai.</description>
+      <description>Kai nuspaustas dešinysis gaidukas - greitai judėk pirmyn.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai girdi arenos garsą - mesk aukštai į orą širdelę.</description>
+      <description>Kai girdi arenos garsą - sviesk širdelę aukštai į orą.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Kai judinama kairė svirtelė - judėk kartu.</description>
+      <description>Kai judinama kairė svirtelė - judink mano veikėją.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -883,7 +883,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -920,7 +920,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -950,7 +950,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Jūros žvagždė gyvena ir sausumoje, ir vandenyje.</description>
+          <description>Jūros žvaigždė gyvena ir sausumoje, ir vandenyje.</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Ant lelijų lapų smagu užšokti.</description>
+          <description>Ant lelijų lapų smagu šokinėti.</description>
 
           <programs>
           </programs>
@@ -1111,7 +1111,7 @@
         <ActorHelp>
 
           <upid>filter.lilypad</upid>
-          <description>Visa lelijų puokštė.</description>
+          <description>Lelijų lapų būrelis.</description>
           <programs>
           </programs>
 
@@ -1239,7 +1239,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1276,7 +1276,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1300,13 +1300,13 @@
 
             <ExampleProgram>
               <description>
-                Sukurk patranką judančią raudonu taku.
+                Sukurk patranką, judančią raudonu taku.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1381,7 +1381,7 @@
       <value>
         <ActorHelp>
           <description>
-            Žuvis skraiduolė greit juda ir sukiojasi - puikiai tinka aktyviam veiksmui.
+            Žuvis skraiduolė kybo ore ir greitai sukiojasi - puikiai tinka žvitriam veiksmui.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
@@ -1394,7 +1394,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1431,7 +1431,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1454,7 +1454,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1542,7 +1542,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1573,13 +1573,13 @@
 
             <ExampleProgram>
               <description>
-                Sukurk skraiduolę, kurią gali valdyti. Kairė svirtelė valdo judėjimą.
+                Sukurk Turbo, kurią gali valdyti. Kairė svirtelė valdo judėjimą.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1602,7 +1602,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1690,7 +1690,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1713,7 +1713,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1767,7 +1767,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1814,7 +1814,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1868,7 +1868,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1921,7 +1921,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1954,7 +1954,7 @@
       <value>
         <ActorHelp>
           <description>
-            Aštuonkojis yra slidus padaras mėgstantis jūrą.
+            Aštuonkojis yra slidus padaras, mėgstantis jūrą.
           </description>
           <upid>filter.octopus</upid>
           <programs>
@@ -2020,7 +2020,7 @@
       <value>
         <ActorHelp>
           <description>
-            Blyksė juda greitai in nušviečia pasaulį.
+            Blyksė juda greitai ir nušviečia pasaulį.
           </description>
           <upid>filter.light</upid>
           <programs>
@@ -2033,7 +2033,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2080,7 +2080,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2127,7 +2127,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2163,7 +2163,7 @@
 
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2192,7 +2192,7 @@
 
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2223,7 +2223,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2271,7 +2271,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2311,7 +2311,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2368,7 +2368,7 @@
       <value>
         <ActorHelp>
           <description>
-            Jungiklis yra didelis ir stiprus.
+            Stūmiklis yra didelis ir stiprus.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2397,7 +2397,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2754,7 +2754,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2781,7 +2781,7 @@
       <value>
         <ActorHelp>
           <description>
-            Jos labai gerai tinka sveikatinimo ryšuliukams.
+            Jos puikiai tinka kaip sveikatos rinkiniai.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2797,7 +2797,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ji labai gerai tinka šaudmenų rinkinukams.
+            Ji puikiai tinka kaip šaudmenų rinkinys.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Takai yra labai lankstūs ir universalūs. Galite jais nurodyti botams kelią, kuriuo jie turi judėti. Paprastai takai yra nematomi, bet keisdami jų tipą galite takus paversti keliais ar sienomis. Jei liepiate botui keliauti taku, galite nurodyti ir kokios būtent spalvos taku jis turi judėti. Tako spalvą galite keisti taip pat kaip ir botų spalvas. Kad takai būtų matomi, kai bandote žaidimą, pasaulio nustatymuose galite pasirinkti rodyti keliavimą takais.
+            Takai yra labai lankstūs. Jais gali nurodyti veikėjui kelią, kuriuo jis turi judėti. Paprastai takai nematomi, bet pakeitęs tako tipą gali jį paversti keliu ar siena. Liepdamas veikėjui keliauti taku, gali nurodyti, kokios spalvos taku jis turi judėti. Tako spalvą keisk taip pat, kaip veikėjų spalvą. Pasaulio nustatymuose įjungęs keliavimo takais rodymą, matysi takus žaidimo metu.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Takai yra labai lankstūs ir universalūs. Galite jais nurodyti botams kelią, kuriuo jie turi judėti. Paprastai takai yra nematomi, bet keisdami jų tipą galite takus paversti keliais ar sienomis. Jei liepiate botui keliauti taku, galite nurodyti ir kokios būtent spalvos taku jis turi judėti. Tako spalvą galite keisti taip pat kaip ir botų spalvas. Kad takai būtų matomi, kai bandote žaidimą, pasaulio nustatymuose galite pasirinkti rodyti keliavimą takais.
+            Takai yra labai lankstūs. Jais gali nurodyti veikėjui kelią, kuriuo jis turi judėti. Paprastai žaidimo metu takai nematomi. Liepdamas veikėjui keliauti taku, gali nurodyti, kokios spalvos taku jis turi judėti. Tako spalvą keisk taip pat, kaip veikėjų spalvą. Pasaulio nustatymuose įjungęs keliavimo takais rodymą, matysi takus žaidimo metu.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2879,7 +2879,7 @@
       <value>
         <ActorHelp>
           <description>
-            Floros takai leidžia jums savo pasaulyje išdėlioti gėlių ornamentus.
+            Floros takais savo pasaulyje gali išdėlioti gėlių raštus.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2896,7 +2896,7 @@
       <value>
         <ActorHelp>
           <description>
-            Šie takai leidžia jūsų pasaulyje sukurti kelius.
+            Šiais takais savo pasaulyje gali nutiesti kelius.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2913,7 +2913,7 @@
       <value>
         <ActorHelp>
           <description>
-            Šie takai leidžia jūsų pasaulyje sukurti sienas. Pakeldami ar nuleisdami tako taškus, galite kontroliuoti sienų aukštį.
+            Šiais takais savo pasaulyje gali pastatyti sienas. Keldamas ar leisdamas tako taškus, keiti sienų aukštį.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2943,7 +2943,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2994,7 +2994,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    Tai puslapio aprašymas. Jis naudojams pagalboje programuotojams.
+                    Tai lapo aprašymas. Jis nenaudojamas veikėjų pagalboje, bet naudojamas programavimo pagalboje.
                   </description>
                   <reflexes>
                     <reflex>
