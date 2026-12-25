@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When held by a Blimp, color myself red</description>
+      <description>When held by a Blimp, color myself red.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Sometime between 0, and 5 seconds, launch a Rock.</description>
+      <description>Sometime between 0 and 5 seconds, launch a Rock.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Sometime between 5, and 10 seconds, launch a Coin.</description>
+      <description>Sometime between 5 and 10 seconds, launch a Coin.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When my shot hits a Mine, make it vanish.</description>
+      <description>When my shot hits a Sputnik, make it vanish.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the right stick is moved, move on a north and South axis.</description>
+      <description>When the right stick is moved, move along a north-south line.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>When the right stick is moved, move on an East and West axis.</description>
+      <description>When the right stick is moved, move along an east-west line.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -1270,7 +1270,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Cannon that you can drive.  Left stick controls the movement.  A button causes Cannon to jump.
+                Create a Cannon that you can drive.  The left stick controls the movement.  The A button causes Cannon to jump.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1761,7 +1761,7 @@
 
             <ExampleProgram>
               <description>
-                Create a Cycle that is user controlled.  The left stick controls the movement.  The A button causes Mobiko to jump.
+                Create a Cycle that is user controlled.  The left stick controls the movement.  The A button causes the Cycle to jump.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1915,7 +1915,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Create a Light that looks for and follows saucers.
+                Create a Fan that looks for and follows saucers.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -2114,14 +2114,14 @@
       <value>
         <ActorHelp>
           <description>
-            Saucer is the fastest and most nimble character. They can change direction instantly.
+            Saucer is the fastest and most nimble character. It can change direction instantly.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Create a Saucer that grabs and moves apples.  This examples uses multiple pages.
+                Create a Saucer that grabs and moves apples.  This example uses multiple pages.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
@@ -2438,7 +2438,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Fish does best in water.  On land its just stranded.
+            The Fish does best in water.  On land it's just stranded.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2582,7 +2582,7 @@
       <value>
         <ActorHelp>
           <description>
-            The Apple tastes great and they're fun to launch.
+            Apples taste great and they're fun to launch.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2598,7 +2598,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ice Bergs float in any water.
+            Icebergs float in any water.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2845,7 +2845,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible but they can be changed into roads or walls by changing the Path Type.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible but they can be changed into roads or walls by changing the Path Type.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In World Settings you can check Debug Path Following to display the normally invisible paths while running your world.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2862,7 +2862,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible when the game is running.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible when the game is running.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In World Settings you can check Debug Path Following to display the normally invisible paths while running your world.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2930,7 +2930,7 @@
       <value>
         <ActorHelp>
           <description>
-            A Mars Rover that can perform special actions (Beam, Scan, Inspect, Photo) on Mars rock types.
+            A Mars Rover that can perform special actions (Beam, Scan, Inspect, Picture) on Mars rock types.
           </description>
           <upid>filter.rover</upid>
           <programs>

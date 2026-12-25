@@ -46,9 +46,9 @@
     <wayPoint>Path</wayPoint>
     <windBlimp>Blimp</windBlimp>
     <wisp>Wisp</wisp>
-    <pipestraight>Pipe Straight</pipestraight>
+    <pipestraight>Straight Pipe</pipestraight>
     <pipecross>Cross Pipe</pipecross>
-    <pipecorner>CornerPipe</pipecorner>
+    <pipecorner>Corner Pipe</pipecorner>
     <yucca1>Tree</yucca1>
     <yucca2>Tree</yucca2>
     <yucca3>Tree</yucca3>
@@ -92,7 +92,7 @@
     <newUserTitle>Add New Creator</newUserTitle>
     
     <creator>Creator</creator>
-    <currentlySignedInAs>Currently signed is as : </currentlySignedInAs>
+    <currentlySignedInAs>Currently signed in as : </currentlySignedInAs>
     <pin>Pin</pin>
     <pinError>Invalid Pin</pinError>
     <pinTooShort>Too short, must be 4 digits.</pinTooShort>
@@ -273,7 +273,7 @@ At any time, if you want to create a new account you can do so by picking a new 
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>This level contains un-saved changes.  Save now and continue?</saveRequiredBeforeLink>
+    <saveRequiredBeforeLink>This level contains unsaved changes.  Save now and continue?</saveRequiredBeforeLink>
     <nextLevelNotFound>A "Next Level" tile was executed, but the next level property for this world is either missing or invalid.  Please update the link or try re-downloading the level.</nextLevelNotFound>
     <previousLevelNotFound>A "Previous Level" tile was executed, but this level is not linked to from another level (or that link is invalid).  Please update the link or try re-downloading the level.</previousLevelNotFound>  
   </inGame>
@@ -486,7 +486,7 @@ At any time, if you want to create a new account you can do so by picking a new 
     <viewEULA>End-User License Agreement</viewEULA>
     <viewButtonLabel>View</viewButtonLabel>
     <showTutorialDebug>Show tutorial debugging info.</showTutorialDebug>
-    <changeLanguageMessage>Changing the language requires quiting and restarting Kodu.  Do you want to quit Kodu?</changeLanguageMessage>
+    <changeLanguageMessage>Changing the language requires quitting and restarting Kodu.  Do you want to quit Kodu?</changeLanguageMessage>
     <noContinue>No, continue</noContinue>
     <yesQuitKodu>Yes, Quit Kodu</yesQuitKodu>
   </optionsParams>
@@ -1026,7 +1026,7 @@ At any time, if you want to create a new account you can do so by picking a new 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>A controller has come unplugged. Press A button when ready to continue.</unPluggedMoron>
+    <unPluggedMoron>A controller has come unplugged. Press the A button when ready to continue.</unPluggedMoron>
     <unPluggedAction> Continue</unPluggedAction>
   </gamePadInputDialog>
 
@@ -1053,13 +1053,13 @@ At any time, if you want to create a new account you can do so by picking a new 
 
     <resourceMeterToast>Too much stuff!</resourceMeterToast>
     <resourceMeterModal>
-      The thermometer gage on the right side of the screen is showing you that you've almost used up all the resources of the world.  This can cause a low frame rate making the animation look chunky.
+      The thermometer gauge on the right side of the screen is showing you that you've almost used up all the resources of the world.  This can cause a low frame rate making the animation look chunky.
       Both the terrain in the world and the characters in the world use up resources so reducing either of them will help your game's performance.
     </resourceMeterModal>
 
     <fullResourceToast>Maximum resource limit reached.</fullResourceToast>
     <fullResourceModal>
-      The rude buzzing sound and the thermometer gage on the right side of the screen are showing you that you've used up all the resources available to the world.
+      The rude buzzing sound and the thermometer gauge on the right side of the screen are showing you that you've used up all the resources available to the world.
       At this point you are not allowed to add any more terrain or characters to your game.
       Both the terrain in the world and the characters in the world use up resources so reducing either of them will help your game's performance.
     </fullResourceModal>
@@ -1102,7 +1102,7 @@ At any time, if you want to create a new account you can do so by picking a new 
       When <![CDATA[<gamepad><abutton>]]> Do Shoot
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>You programmed a switch without telling what page to switch to.</switchNoTargetToast>
+    <switchNoTargetToast>You programmed a switch without saying which page to switch to.</switchNoTargetToast>
     <switchNoTargetModal>
       When using the Switch &lt;actuator.switchtask&gt; tile you also need to tell the system what page to switch to.
       

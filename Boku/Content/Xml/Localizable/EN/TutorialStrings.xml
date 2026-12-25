@@ -7,7 +7,7 @@
     <Crumb id="HomeMenu0">
       <gamepadText>Press &lt;start&gt; to go to the Home Menu.</gamepadText>
       <mouseText>Press [esc] to go to the Home Menu.</mouseText>
-      <touchText>Tap at bottom of screen to go to Home Menu.</touchText>
+      <touchText>Tap at the bottom of the screen to go to the Home Menu.</touchText>
     </Crumb>
 
 
@@ -16,19 +16,19 @@
     <Crumb id="MouseCameraMove0">
       <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
       <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap at bottom of screen to go to Edit mode.</touchText>
+      <touchText>Tap at the bottom of the screen to go to Edit mode.</touchText>
     </Crumb>
 
     <Crumb id="TouchCameraMove0">
       <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
       <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap at bottom of screen to go to Edit mode.</touchText>
+      <touchText>Tap at the bottom of the screen to go to Edit mode.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
       <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
       <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap at bottom of screen to go to Edit mode.</touchText>
+      <touchText>Tap at the bottom of the screen to go to Edit mode.</touchText>
     </Crumb>
 
     <!--  From MainMenu  -->
@@ -71,7 +71,7 @@
     <Crumb id="MainMenu2">
       <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
       <mouseText>Press [esc] to return to the Main Menu.</mouseText>
-      <tapText>Tap in lower left corner to return to the Main Menu.</tapText>
+      <tapText>Tap in the lower left corner to return to the Main Menu.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
@@ -139,7 +139,7 @@
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Use the triggers to choose the Terrain Spikey/Hilly tool &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>Use the triggers to choose the Terrain Spiky/Hilly tool &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
       <touchText></touchText>
     </Crumb>
@@ -157,7 +157,7 @@
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Use the triggers to choose Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>Use the triggers to choose the Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
       <touchText></touchText>
     </Crumb>
@@ -344,8 +344,8 @@
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>Click on the Terrain Up/Down Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
+      <touchText>Tap on the Terrain Up/Down Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
@@ -356,8 +356,8 @@
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>Click on the Terrain Spiky/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
+      <touchText>Tap on the Terrain Spiky/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
@@ -435,8 +435,8 @@
 
     <Crumb id="TouchTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>Click on the Terrain Up/Down Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
+      <touchText>Tap on the Terrain Up/Down Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
     </Crumb>
 
     <Crumb id="TouchTerrainSmoothLevel0">
@@ -447,8 +447,8 @@
 
     <Crumb id="TouchTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>Click on the Terrain Spiky/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
+      <touchText>Tap on the Terrain Spiky/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
     </Crumb>
 
     <Crumb id="TouchWater0">
@@ -512,7 +512,7 @@
     <Crumb id="MouseTerrainPaint2">
       <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
       <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
-      <touchText>Drag to choose brush tap to select.</touchText>
+      <touchText>Drag to choose brush, tap to select.</touchText>
     </Crumb>
 
     <Crumb id="TouchTerrainPaint1">
@@ -530,7 +530,7 @@
     <Crumb id="TouchTerrainPaint2">
       <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
       <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
-      <touchText>Drag to choose brush tap to select.</touchText>
+      <touchText>Drag to choose brush, tap to select.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
@@ -548,7 +548,7 @@
     <Crumb id="GamepadTerrainPaint2">
       <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
       <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
-      <touchText>Drag to choose brush tap to select.</touchText>
+      <touchText>Drag to choose brush, tap to select.</touchText>
     </Crumb>
 
 
@@ -637,13 +637,13 @@
     <Crumb id="Programming2">
       <gamepadText>Press &lt;Y&gt; to enter Programming.</gamepadText>
       <mouseText>Right click on the character and select Program.</mouseText>
-      <touchText>Double tap the object and select Program.</touchText>
+      <touchText>Double-tap the object and select Program.</touchText>
     </Crumb>
 
     <Crumb id="TouchEditMenu0">
       <gamepadText>Press &lt;Y&gt; to enter Programming.</gamepadText>
       <mouseText>Right click on the character and select Program.</mouseText>
-      <touchText>Double tap the object and select Program.</touchText>
+      <touchText>Double-tap the object and select Program.</touchText>
     </Crumb>
 
     <Crumb id="Programming3">
@@ -654,17 +654,17 @@
 
     <!-- Out of programming -->
     <Crumb id="MouseEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
+      <gamepadText>Press &lt;B&gt; to close and go back to the Edit Menu.</gamepadText>
       <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
       <touchText>Press [esc] to go back to the Edit Menu.</touchText>
     </Crumb>
     <Crumb id="TouchEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
+      <gamepadText>Press &lt;B&gt; to close and go back to the Edit Menu.</gamepadText>
       <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
       <touchText>Tap on the background or press [esc] to go back to the Edit Menu.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
+      <gamepadText>Press &lt;B&gt; to close and go back to the Edit Menu.</gamepadText>
       <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
       <touchText>Press [esc] to go back to the Edit Menu.</touchText>
     </Crumb>

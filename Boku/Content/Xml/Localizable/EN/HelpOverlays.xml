@@ -572,7 +572,7 @@
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Make Spikey
+      &lt;leftmouse&gt; Make Spiky
       &lt;middlemouse&gt; Smooth Terrain
       &lt;rightmouse&gt; Make Hilly
 
@@ -584,14 +584,14 @@
       [Home] Home Menu
       [Esc] Run
     </keyMouse>
-    <keyMouseBottom>Roughen: Create Spikey or Hilly Ground</keyMouseBottom>
+    <keyMouseBottom>Roughen: Create Spiky or Hilly Ground</keyMouseBottom>
 
     <touch>
       &lt;brushBigger&gt; Increase Brush Size
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Move Brush
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
 
@@ -602,7 +602,7 @@
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Smooth Terrain
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
   <overlay>
@@ -612,7 +612,7 @@
       &lt;brushSmaller&gt; Decrease Brush Size
       &lt;tap&gt; Make Hilly
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
 
   <overlay>
@@ -620,9 +620,9 @@
     <touch>
       &lt;brushBigger&gt; Increase Brush Size
       &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Make Spikey
+      &lt;tap&gt; Make Spiky
     </touch>
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
   </overlay>
   
 
@@ -913,7 +913,7 @@
     <dpadHorizontal>Change Selection</dpadHorizontal>
     <leftShoulder mid="false">Zoom Out</leftShoulder>
     <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>Roughen: Create Spikey or Hilly Ground</bottom>
+    <bottom>Roughen: Create Spiky or Hilly Ground</bottom>
 
     <keyMouse>
       [Esc] Run
@@ -921,9 +921,9 @@
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
     </keyMouse>
-    <keyMouseBottom>Roughen: Create Spikey or Hilly Ground</keyMouseBottom>
+    <keyMouseBottom>Roughen: Create Spiky or Hilly Ground</keyMouseBottom>
 
-    <touchBottom>Roughen: Create Spikey or Hilly Ground</touchBottom>
+    <touchBottom>Roughen: Create Spiky or Hilly Ground</touchBottom>
 
   </overlay>
   <overlay>
@@ -1836,9 +1836,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -1867,9 +1867,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -1898,9 +1898,9 @@
       [X] Brush Picker
       [leftarrow][rightarrow] Brush Size
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
+      [Ctrl]+&lt;leftmouse&gt; Spiky
       [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Space]+&lt;leftmouse&gt; Hilly
 
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
@@ -2027,7 +2027,6 @@
       [Alt]+&lt;leftmouse&gt; Set Water Type
       [Space]+&lt;leftmouse&gt; Raise Water
 
-      &lt;leftmouse&gt; Move Cursor
       &lt;leftmouse&gt; Move Camera
       &lt;rightmouse&gt; Orbit Camera
       [PgUp][PgDn] Zoom In/Out

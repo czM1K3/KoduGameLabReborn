@@ -59,10 +59,10 @@ For creatables, this count limits the number that can be created during gameplay
     <desc>This controls how far away a "held" object is carried.</desc>
   </helpText>
   <helpText id="Bounciness">
-    <desc>This controls how bouncy a bot is when colliding the the terrain, walls, or other bots.</desc>
+    <desc>This controls how bouncy a bot is when colliding with the terrain, walls, or other bots.</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>This controls how much a bot slides when colliding the the terrain, walls, or other bots.</desc>
+    <desc>This controls how much a bot slides when colliding with the terrain, walls, or other bots.</desc>
   </helpText>
 
   <helpText id="BlipDamage">
@@ -70,7 +70,7 @@ For creatables, this count limits the number that can be created during gameplay
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-The blip reload time controls long after a bot fires a blip before it can fire again.
+The blip reload time controls how long after a bot fires a blip before it can fire again.
 This is measured in seconds.
     </desc>
   </helpText>
@@ -137,7 +137,7 @@ Once the bot has fired this number, it can't fire again until some missiles eith
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>True if bot is ghosted but still collidable with the environment.</desc>
+    <desc>Other bots can't see or hear this bot, but it can still bump into things.</desc>
   </helpText>
   
   <helpText id="KickStrength">
@@ -160,7 +160,7 @@ Once the bot has fired this number, it can't fire again until some missiles eith
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>When characters are programmed to wander, circle, or move away from something, this shows any barriers that are obstructing its path.</desc>
+    <desc>When characters are programmed to wander, circle, or move away from something, this shows any barriers that are obstructing their path.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>If this bot is using vision or hearing, shows which bots this bot can see and hear.</desc>
@@ -189,12 +189,12 @@ The Fixed Position option keeps the camera from moving at all while your game is
 
 The Fixed Offset option keeps the camera a fixed distance and direction from whatever object the camera is following.  This can be the cursor or a bot.  Useful for sidescrollers.
 
-The Free option is the default and lets the camera roam free unless a bot's programming tells the camera to be in first person or to follow it.  If you're using fixed or offset camera, pressing the &lt;X&gt; button will let you set the position of the camera.
+The Free option is the default and lets the camera roam free unless a bot's programming tells the camera to be in first person or to follow it.  If you're using a fixed or offset camera, pressing the &lt;X&gt; button will let you set the position of the camera.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
     <desc>Controls where the camera is positioned when your game starts.  To use, move the camera to where you want it to be when the game starts, open World Settings and check the box.
-If you later want to change the position you can press &lt;x&gt; which will be put into a mode which will let you freely align the camera to whatever position you need.</desc>
+If you later want to change the position you can press &lt;x&gt; which will put you into a mode that lets you freely align the camera to whatever position you need.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
     <desc>Controls how strongly the camera swings to be behind a user-controlled character. </desc>
@@ -207,7 +207,7 @@ If you later want to change the position you can press &lt;x&gt; which will be p
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-Lets you turn off the resource limiting as shown by the Resource Meter (thermometer) which normally appears on the right side of the screen.  With this option off you can add as much terrain and as many object to your world as you want.  
+Lets you turn off the resource limiting as shown by the Resource Meter (thermometer) which normally appears on the right side of the screen.  With this option off you can add as much terrain and as many objects to your world as you want.  
 WARNING:  Without this limit you may cause Kodu to run extremely slowly.  You may also exceed your system's memory and cause Kodu to crash.
   </desc>
   </helpText>
@@ -219,11 +219,11 @@ WARNING:  Without this limit you may cause Kodu to run extremely slowly.  You ma
   </helpText>
   <helpText id="Sky">
     <desc>Choose a set of background colors for your world.
-Combine the Sky and Lighting settings to help create a mood for you game.</desc>
+Combine the Sky and Lighting settings to help create a mood for your game.</desc>
   </helpText>
   <helpText id="Lighting">
     <desc>Choose a set of lights for your world.  If you choose a dark lighting setup then it will only be dark when you run your game.  During editing a brighter lighting setup will be used so you can still clearly see your world.
-Combine the Sky and Lighting settings to help create a mood for you game.</desc>
+Combine the Sky and Lighting settings to help create a mood for your game.</desc>
   </helpText>
   <helpText id="MinBreeze">
     <desc>Controls the softest the breeze blows through the trees in game.</desc>
@@ -232,11 +232,12 @@ Combine the Sky and Lighting settings to help create a mood for you game.</desc>
     <desc>Controls the hardest the breeze blows through the trees in game.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Control how your game starts when you play it:
+    <desc>Controls how your game starts when you play it:
 "Nothing" just starts the game as normal, with no effect.
 "World Title" displays the name of the world for 3 seconds and then starts playing.
 "World Description" displays the name of the world and prompts the user to press &lt;a&gt; to start playing.  This uses the description you provide when you save the game.
-"Countdown" displays a 3-2-1 countdown before the game begins.  This is great for racing games.</desc>
+"Countdown" displays a 3-2-1 countdown before the game begins.  This is great for racing games.
+"Description with Countdown" displays the world description and then does the countdown.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>When characters are following paths, this shows which waypoint each character is moving towards. Target goals show as wireframes and are colored the same as the character who is moving towards them</desc>
@@ -354,7 +355,7 @@ The buttons work the same either way: Cross is A, Circle is B, Square is X and T
   </helpText>
 
   <helpText id="InvertYAxis">
-    <desc>Make pushing the stick move the bot down.</desc>
+    <desc>Make pushing the stick up move the bot down.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
