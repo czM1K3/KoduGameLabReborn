@@ -51,6 +51,11 @@ namespace Boku.Platform.Windows
         {
             return WindowsFileDialogs.Save(title, filter, initialDirectory, defaultFileName);
         }
+
+        public PrintResult PrintTextFile(string path, out string error)
+        {
+            return WindowsPrinting.PrintTextFile(path, out error);
+        }
     }
 
     class WindowsClipboard : IPlatformClipboard

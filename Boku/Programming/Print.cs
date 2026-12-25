@@ -471,13 +471,16 @@ namespace Boku.Programming
 
         private static void SendToPrinter(string fullPath)
         {
-            // PORT: the original showed a WinForms PrintDialog and then printed the page via System.Drawing.Printing.
-            // There is no cross-platform print dialog, and printing silently to the default printer would be a
-            // behavior change, so printing is disabled until a platform print dialog exists. The programs are
-            // still written to the text file, and its path is shown. (The System.Drawing.Printing code that
-            // printed the file, PageToPrinter/PrintDocumentPrintPage, was removed in Phase 7.)
-            Boku.Platform.PortLog.Write("Print requested but not supported yet: " + fullPath);
-            Boku.Platform.MessageBox.Show("Printing is not supported in this version yet.\n" + fullPath);
+            // PORT: the original's WinForms PrintDialog and System.Drawing.Printing code is behind
+            // IPlatformDialogs (Windows: WindowsPrinting; Linux/macOS: UnixPrinting). A failure is
+            // reported instead of swallowed, with the path of the text file.
+            string error;
+            Boku.Platform.PrintResult result = Boku.Platform.PlatformServices.Dialogs.PrintTextFile(fullPath, out error);
+            Boku.Platform.PortLog.Write("Print " + result + ": " + fullPath + (error == null ? "" : " (" + error + ")"));
+            if (result == Boku.Platform.PrintResult.Failed)
+            {
+                Boku.Platform.MessageBox.Show("Printing failed: " + error + "\nThe program listing was saved to:\n" + fullPath);
+            }
         }   // end of SendToPrinter()
 
         #endregion

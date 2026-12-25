@@ -211,6 +211,7 @@ namespace Boku.Platform
         }
         public string[] ShowOpenFilesDialog(string title, string filter, string initialDirectory) { return UnixFileDialogs.Open(title, filter, initialDirectory); }
         public string ShowSaveFileDialog(string title, string filter, string initialDirectory, string defaultFileName) { return UnixFileDialogs.Save(title, filter, initialDirectory, defaultFileName); }
+        public PrintResult PrintTextFile(string path, out string error) { return UnixPrinting.PrintTextFile(path, out error); }
     }
 
     /// <summary>
