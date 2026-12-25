@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
-  <foo>The foo string</foo>
+  <foo>Строка foo</foo>
 
   <actorNames>
-    <balloon>Шарик</balloon>
+    <balloon>Воздушный шар</balloon>
     <bigYucca1>Дерево</bigYucca1>
     <boku>Kodu</boku>
-    <bullet>Ammo</bullet>
+    <bullet>Патроны</bullet>
     <cloud>Облако</cloud>
     <castle>Замок</castle>
     <coin>Монета</coin>
@@ -16,37 +16,54 @@
     <daisy>Ромашка</daisy>
     <drum>Барабан</drum>
     <factory>Завод</factory>
-    <floatBot>Лодка</floatBot>
+    <floatBot>Корабль</floatBot>
     <flower>Цветок</flower>
-    <flyFish>Рыбка</flyFish>
+    <flyFish>Летучая рыба</flyFish>
     <fruit>Яблоко</fruit>
     <heart>Сердце</heart>
-    <hut>Дом</hut>
+    <hut>Хижина</hut>
+    <iceBerg>Айсберг</iceBerg>
     <jet>Самолет</jet>
     <light>Свет</light>
-    <mine>Mine</mine>
+    <mine>Мина</mine>
     <popsy>Popsy</popsy>
     <puck>Шайба</puck>
     <pushPad>Тумба</pushPad>
     <rock>Камень</rock>
-    <saucer>Блюдце</saucer>
+    <rockLowValue>Магматический камень</rockLowValue>
+    <rockHighValue>Осадочный камень</rockHighValue>
+    <rockLowValueUnknown>Неизвестный (магматич.)</rockLowValueUnknown>
+    <rockHighValueUnknown>Неизвестный (осадочный)</rockHighValueUnknown>
+    <rockUnknown>Неизвестный камень</rockUnknown>
+    <saucer>Тарелка</saucer>
     <sputnik>Спутник</sputnik>
     <star>Звезда</star>
-    <stick>Задвижка</stick>
+    <stick>Столбик</stick>
     <sub>Подлодка</sub>
     <swimFish>Рыба</swimFish>
-    <turtle>Черепашка</turtle>
+    <turtle>Черепаха</turtle>
     <terraCannon>Пушка</terraCannon>
     <wayPoint>Путь</wayPoint>
     <windBlimp>Аэростат</windBlimp>
-    <wisp>Wisp</wisp>
+    <wisp>Плазма</wisp>
+    <pipestraight>Прямая труба</pipestraight>
+    <pipecross>Крестовая труба</pipecross>
+    <pipecorner>Угловая труба</pipecorner>
     <yucca1>Дерево</yucca1>
     <yucca2>Дерево</yucca2>
     <yucca3>Дерево</yucca3>
-    <pathGeneric>плоскость</pathGeneric>
+    <pathGeneric>обычный</pathGeneric>
     <pathRoad>дорога</pathRoad>
     <pathWall>стена</pathWall>
     <pathVeggie>флора</pathVeggie>
+    <rover>Ровер</rover>
+    <clam>Ракушка</clam>
+    <lilypad>Кувшинка</lilypad>
+    <seagrass>Водоросли</seagrass>
+    <octopus>Осьминог</octopus>
+    <starfish>Морская звезда</starfish>
+    <fan>Вентилятор</fan>
+    <inkjet>Чернильное облако</inkjet>
   </actorNames>
 
   <colorNames>
@@ -58,7 +75,7 @@
     <blue>Синий</blue>
     <orange>Оранжевый</orange>
     <yellow>Желтый</yellow>
-    <purple>Пурпур</purple>
+    <purple>Фиолетовый</purple>
     <pink>Розовый</pink>
     <brown>Коричневый</brown>
   </colorNames>
@@ -68,14 +85,49 @@
     <back>Назад</back>
     <exitTutorial>Выйти из учебника</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Вход</signInTitle>
+    <signOutTitle>Выход</signOutTitle>
+    <newUserTitle>Новый автор</newUserTitle>
+    
+    <creator>Автор</creator>
+    <currentlySignedInAs>Вы вошли как :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>Неверный PIN</pinError>
+    <pinTooShort>Слишком коротко, нужно 4 цифры.</pinTooShort>
+    <pinTooSimple>Слишком просто.</pinTooSimple>
+
+    <keepSignedIn>Не выходить из учетной записи при закрытии Kodu.</keepSignedIn>
+
+    <ok>ОК</ok>
+    <cancel>Отмена</cancel>
+    <signOut>Выйти</signOut>
+
+    <helpText>Добро пожаловать на страницу входа Kodu. Здесь можно создать новую учетную запись или войти в уже созданную.
+
+Чтобы создать запись, придумайте имя автора и PIN. Имя автора будет видно в мирах, которые вы создаете. По нему вы найдете свои миры и в Kodu, и на сайте сообщества Kodu. Ради безопасности в интернете берите только свое имя, а лучше — прозвище. Не указывайте фамилию, адрес электронной почты и другие данные, по которым вас можно узнать: это имя увидят все, если вы выложите миры на сайт сообщества Kodu.
+
+PIN должен состоять из 4 цифр. Это ваш личный пароль. Простые сочетания вроде 1111 или 1234 не подойдут.
+
+После создания записи входите с тем же именем автора и PIN.
+
+Запись можно и не создавать. Тогда просто нажмите «ОК», и вы войдете как гость.
+
+Новую запись можно создать в любое время: придумайте новое имя автора и PIN.</helpText>
+
+    <helpTextShort>Ради безопасности в интернете берите в качестве имени автора только свое имя, а лучше — прозвище. Не указывайте фамилию, адрес электронной почты и другие данные, по которым вас можно узнать.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>ВОЗОБНОВИТЬ</resume>
+    <new>НОВЫЙ МИР</new>
     <play>ЗАГРУЗИТЬ МИР</play>
+    <import>ИМПОРТ С РАБОЧЕГО СТОЛА</import>
     <options>ПАРАМЕТРЫ</options>
     <help>ПОМОЩЬ</help>
     <exit>ВЫЙТИ</exit>
+    <paused>Kodu на паузе. Разверните окно на всю ширину, чтобы продолжить.</paused>
   </mainMenu>
 
   <programming>
@@ -85,14 +137,16 @@
     <fullScreen>Полный экран</fullScreen>
     <thoughtBalloonSequential>В облачке, выбирать строки последовательно</thoughtBalloonSequential>
     <thoughtBalloonRandom>В облачке, выбирать строки произвольно</thoughtBalloonRandom>
+    <triggerAtBeginning>Сразу, как услышу.</triggerAtBeginning>
+    <triggerAtEnd>Когда дослушаю.</triggerAtEnd>
 
     <when>Когда</when>
     <do>Делать</do>
 
-    <help>Справка</help>
+    <help>Помощь</help>
     <cutTile>Вырезать карточку</cutTile>
     <copyTile>Копировать карточку</copyTile>
-    <pasteTile>Вставит карточку</pasteTile>
+    <pasteTile>Вставить карточку</pasteTile>
     <cutRow>Вырезать строку</cutRow>
     <copyRow>Копировать строку</copyRow>
     <pasteRow>Вставить строку</pasteRow>
@@ -114,15 +168,15 @@
 
   <toolBar>
     <home>Главное меню</home>
-    <runGame>Запуск игры</runGame>
-    <cameraMove>Позиция и вращение камеры</cameraMove>
-    <objectEdit>Добавить, редактировать и программировать объект</objectEdit>
+    <runGame>Играть</runGame>
+    <cameraMove>Двигать и вращать камеру</cameraMove>
+    <objectEdit>Добавить, изменить и программировать объект</objectEdit>
     <paths>Добавить и редактировать пути</paths>
-    <terrainPaint>Красить материал территории</terrainPaint>
-    <terrainRaiseLower>Поднять и опустить территорию</terrainRaiseLower>
-    <terrainSmoothLevel>Сгладить территорию или сделать ее ровной</terrainSmoothLevel>
-    <terrainSpikeyHilly>Сделать территорию неровной</terrainSpikeyHilly>
-    <waterRaiseLower>Добавить, поднять или опустить воду. </waterRaiseLower>
+    <terrainPaint>Красить землю</terrainPaint>
+    <terrainRaiseLower>Поднять и опустить землю</terrainRaiseLower>
+    <terrainSmoothLevel>Сгладить и выровнять землю</terrainSmoothLevel>
+    <terrainSpikeyHilly>Сделать землю неровной</terrainSpikeyHilly>
+    <waterRaiseLower>Добавить, поднять или опустить воду </waterRaiseLower>
     <deleteObjects>Удалить объект</deleteObjects>
     <worldTweak>Изменить параметры мира</worldTweak>
   </toolBar>
@@ -132,6 +186,7 @@
     <worldTweak>Изменить параметры мира</worldTweak>
     <paste>Вставить</paste>
     <empty>пусто</empty>
+    <rename>Переименовать</rename>
 
     <program>Программа</program>
     <objectTweak>Изменить установки</objectTweak>
@@ -142,10 +197,10 @@
     <height>Изменить высоту</height>
 
     <sizeValue>Размер</sizeValue>
-    <rotationValue>Повернуть</rotationValue>
+    <rotationValue>Поворот</rotationValue>
     <heightValue>Высота</heightValue>
 
-    <addNodePlain>Добавить плоский путь</addNodePlain>
+    <addNodePlain>Добавить обычный путь</addNodePlain>
     <addNodeRoad>Добавить дорогу</addNodeRoad>
     <addNodeWall>Добавить стену</addNodeWall>
     <addNodeFlora>Добавить флору</addNodeFlora>
@@ -154,7 +209,7 @@
     <type>Изменить тип</type>
     <delete>Удалить </delete>
     <directions>Изменить направление</directions>
-    <split>Разбить</split>
+    <split>Разделить</split>
 
   </mouseEdit>
 
@@ -179,39 +234,60 @@
     <sortBy>Сортировать: </sortBy>
     <authoredBy>автор: </authoredBy>
     <playLevel>Играть</playLevel>
+    <editLevel>Изменить</editLevel>
     <export>Экспорт</export>
     <exportDialogTitle>Куда вы хотите экспортировать ваш файл? </exportDialogTitle>
+    <exportMultiDialogTitle>Куда экспортировать файл (вместе со всеми связанными уровнями)?</exportMultiDialogTitle>
     <videoOut>Видео</videoOut>
+    <attach>Связать</attach>
     <back>Назад</back>
-    <showMyWorlds>Мой мир</showMyWorlds>
+    <showMyWorlds>Мои миры</showMyWorlds>
     <showDownloads>Загрузки</showDownloads>
     <showLessons>Уроки</showLessons>
     <showSamples>Примеры</showSamples>
-    <showStarterWorlds>Начинающие</showStarterWorlds>
+    <showStarterWorlds>Для начала</showStarterWorlds>
     <showAll>Все</showAll>
 
     <sortDate>Дата</sortDate>
     <sortCreator>Создатель</sortCreator>
     <sortTitle>Название</sortTitle>
+    <sortRank>Рейтинг</sortRank>
 
     <loadingLevelMessage>Загрузка мира, подождите, пожалуйста...</loadingLevelMessage>
     <deletingLevelMessage>Удаление мира, подождите, пожалуйста...</deletingLevelMessage>
+    <levelNotFirstMessage>На этот уровень ссылаются другие уровни. Загрузить первый уровень цепочки?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Этот уровень входит в цепочку с неработающими ссылками — некоторые уровни могут связываться неправильно.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Нельзя связывать уровни по кругу. Выберите уровень, которого еще нет в этой цепочке.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>На этот уровень уже есть ссылка. Если продолжить, прежняя ссылка будет удалена.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Новое имя или версия.
+      Сохранить связи с другими уровнями?
+      Если выбрать «Нет», все связи с этим уровнем будут удалены.</preserveLinksMessage>
+    <brokenLevelExportMessage>В этом уровне есть неработающие ссылки. Перед экспортом откройте уровень и исправьте или удалите их.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>В этом уровне есть неработающие ссылки. Перед отправкой откройте уровень и исправьте или удалите их.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>К этому уровню были прикреплены связанные уровни. Все они загружены.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
+  <inGame>
+    <saveRequiredBeforeLink>В этом уровне есть несохраненные изменения. Сохранить и продолжить?</saveRequiredBeforeLink>
+    <nextLevelNotFound>Сработала карточка «след. уровень», но следующий уровень этого мира не задан или неверен. Исправьте ссылку или скачайте уровень заново.</nextLevelNotFound>
+    <previousLevelNotFound>Сработала карточка «пред. уровень», но на этот уровень не ссылается другой уровень (или ссылка неверна). Исправьте ссылку или скачайте уровень заново.</previousLevelNotFound>  
+  </inGame>
 
   <tools>
     <heightMapTool>Поднять/Опустить</heightMapTool>
-    <noiseTool>Неровная / сглаженная</noiseTool>
-    <levelTool>Ровно </levelTool>
+    <noiseTool>Неровно/гладко</noiseTool>
+    <levelTool>Выровнять </levelTool>
     <addTool>Материал</addTool>
     <waterAdd>Вода</waterAdd>
     <delObjTool>Удалить объекты</delObjTool>
-    <tooManyLights>Извините, вы не можете добавить еще один Свет. Вы можете добавлять только 8 объектов Свет. </tooManyLights>
+    <tooManyLights>Извините, еще один Свет добавить нельзя. В одном мире может быть только 8 источников света. </tooManyLights>
     <balloonText>
 &lt;y&gt; Программа
-&lt;a&gt; Выбрать</balloonText>
+&lt;a&gt; Взять</balloonText>
     <balloonTextMouse>
 &lt;rightmouse&gt; Программа
-&lt;leftmouse&gt; Перетащить</balloonTextMouse>
+&lt;leftmouse&gt; Тащить</balloonTextMouse>
+    <balloonTextTouch>&lt;rotate&gt; Повернуть
+      &lt;pinch&gt; Размер</balloonTextTouch>
   </tools>
 
   <editWorldParams>
@@ -225,12 +301,12 @@
     <cameraModeFixedPosition>Фикс. позиция</cameraModeFixedPosition>
     <cameraModeFixedOffset>Фикс. сдвиг</cameraModeFixedOffset>
     <cameraModeFree>Свободно</cameraModeFree>
-    <startingCameraCheckbox>Запустить камеру </startingCameraCheckbox>
+    <startingCameraCheckbox>Стартовая камера </startingCameraCheckbox>
     <setCamera>Установить камеру</setCamera>
-    <cameraSpringStrength>Сила отдачи камеры</cameraSpringStrength>
+    <cameraSpringStrength>Пружинность камеры</cameraSpringStrength>
     <showCompassCheckbox>Показать компас</showCompassCheckbox>
     <showResourceMeterCheckbox>Показать уровень ресурсов</showResourceMeterCheckbox>
-    <enableResourceLimitingCheckbox>Возможно ограничение ресурсов</enableResourceLimitingCheckbox>
+    <enableResourceLimitingCheckbox>Ограничивать ресурсы</enableResourceLimitingCheckbox>
     <waveHeight>Высота волны</waveHeight>
     <waterStrength>Искажения в воде</waterStrength>
     <skyPictureList>Небо</skyPictureList>
@@ -248,13 +324,25 @@
     <debugPathFollow>Отладка: пути </debugPathFollow>
     <debugDisplayCollisions>Отладка: отображать формы столкновений</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Отладка: линии видимости и слышимости</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Отладка: текущая страница</debugDisplayCurrentPage>
     <foleyVolume>Уровень эффектов</foleyVolume>
     <musicVolume>Уровень музыки</musicVolume>
 
     <scoreVisibility>Вывод счета: </scoreVisibility>
-    <loud>Loud</loud>
-    <quiet>Quiet</quiet>
-    <off>Off</off>
+    <scorePersistence>Сохранять счет:</scorePersistence>
+    <loudLabel>Громко с подписью</loudLabel>
+    <loud>Громко</loud>
+    <quietLabel>Тихо с подписью</quietLabel>
+    <quiet>Тихо</quiet>
+    <on>Вкл.</on>
+    <off>Выкл.</off>
+    <guiButtonVisibility>Кнопки на экране:</guiButtonVisibility>
+    <labeledButton>С подписью</labeledButton>
+    <solidButton>Без подписи</solidButton>
+    <showVirtualController>Виртуальный геймпад</showVirtualController>
+    <nextLevel>Следующий уровень</nextLevel>
+    <noLevelSelected>Уровень не выбран</noLevelSelected>
+    <clearNextLevel>Убрать</clearNextLevel>
 
   </editWorldParams>
 
@@ -290,11 +378,16 @@
     <venus>Венера</venus>
     <mars>Марс</mars>
     <dark>Темно</dark>
-    <realdark>Реально темно</realdark>
+    <realdark>Очень темно</realdark>
   </lightRigNames>
 
   <editObjectParams>
-    <help>Справка</help>
+    <help>Помощь</help>
+    <back>Назад</back>
+    <pushRange>Дальность толчка</pushRange>
+    <pushStrength>Сила толчка</pushStrength>
+    <renameTitle>Переименовать персонажа</renameTitle>
+    <rename>Переименовать</rename>
     <lightrange>Дальность света</lightrange>
     <immobile>Обездвиженный</immobile>
     <invulnerable>Неуязвимый</invulnerable>
@@ -308,16 +401,19 @@
     <showSensors>Показать сенсоры</showSensors>
     <showHitPoints>Показать жизни</showHitPoints>
     <maxHitPoints>Макс. количество жизней</maxHitPoints>
+    <camouflaged>Маскировка</camouflaged>
     <kickStrength>Сила запуска</kickStrength>
     <kickRate>Частота запуска</kickRate>
-    <reScale>Шкала размеров</reScale>
+    <reScale>Размер</reScale>
+    <holdDistance>Расстояние удержания</holdDistance>
     <movementSpeedMultiplier>Линейная скорость</movementSpeedMultiplier>
     <turningSpeedMultiplier>Скорость на поворотах</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Ускорение</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Ускорение на поворотах</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Вертикальная скорость</verticalSpeedMultiplier>
-    <bounciness>Сила отлета</bounciness>
-    <friction>Скольжение</friction>
+    <verticalAccelerationMultiplier>Ускорение по вертикали</verticalAccelerationMultiplier>
+    <bounciness>Прыгучесть</bounciness>
+    <friction>Трение</friction>
 
     <blipDamage>Ущерб от пулек</blipDamage>
     <blipReloadTime>Время перезарядки пульками</blipReloadTime>
@@ -341,38 +437,49 @@
     <glowEmission>Свечение свое</glowEmission>
     <displayLOS>Отладка: линии  барьеров</displayLOS>
     <displayLOP>Отладка: траектории звука и зрения</displayLOP>
+    <displayCurrentPage>Показывать текущую страницу программы.</displayCurrentPage>
 
   </editObjectParams>
 
   <optionsParams>
-    <showToolTips>Показать советы</showToolTips>
-    <showHints>Показать подсказки</showHints>
-    <restoreDisabledHints>Восстановить подсказки</restoreDisabledHints>
+    <showToolTips>Показывать подсказки</showToolTips>
+    <showHints>Показывать советы</showHints>
+    <restoreDisabledHints>Вернуть отключенные советы</restoreDisabledHints>
+    <showFramerate>Показывать частоту кадров</showFramerate>
     <modalToolMenu>Сделать меню геймпада модальным</modalToolMenu>
+    <buttonIcons>Значки кнопок геймпада</buttonIcons>
+    <buttonIconsAuto>По контроллеру</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Вывод справки</helpLevel>
     <lowHelp>Нет</lowHelp>
     <midHelp>Частично</midHelp>
     <highHelp>Полностью</highHelp>
+    <language>Язык</language>
     <invertYAxis>
-      Вверх-Вниз для бота:
+      Инверсия стика: бот вверх/вниз:
     </invertYAxis>
     <invertXAxis>
-      Влево-Вправо для бота:
+      Инверсия стика: поворот бота:
     </invertXAxis>
     <invertCamY>
-      Вверх-Вниз для камеры:
+      Инверсия стика: наклон камеры:
     </invertCamY>
     <invertCamX>
-      Влево-Вправо для камеры:
+      Инверсия стика: поворот камеры:
     </invertCamX>
-    <terrainSpeed>Скорость правки территории </terrainSpeed>
+    <terrainSpeed>Скорость правки земли </terrainSpeed>
     <uiVolume>Звук интерфейса</uiVolume>
     <foleyVolume>Уровень звука эффектов</foleyVolume>
     <musicVolume>Уровень музыки</musicVolume>
     <viewCodeOfConduct>Правила поведения</viewCodeOfConduct>
-    <viewPrivacyStatement>Заявление о конфиденциальности </viewPrivacyStatement>
+    <viewPrivacyStatement>Конфиденциальность и cookie </viewPrivacyStatement>
     <viewEULA>Лицензионное соглашение</viewEULA>
     <viewButtonLabel>Просмотр</viewButtonLabel>
+    <showTutorialDebug>Отладочные сведения обучения.</showTutorialDebug>
+    <changeLanguageMessage>Чтобы сменить язык, нужно закрыть и снова запустить Kodu. Закрыть Kodu?</changeLanguageMessage>
+    <noContinue>Нет, продолжить</noContinue>
+    <yesQuitKodu>Да, закрыть Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
@@ -385,16 +492,21 @@
   <textDialog>
     <saveChangesPrompt>Сохранить?</saveChangesPrompt>
     <deletePrompt>Удалить этот мир?</deletePrompt>
-    <levelExported>Экспорт уровня: </levelExported>
-    <logonPrompt>Введите ваше имя. Оно будет отображаться в графе Создатель для всех построенных вами миров</logonPrompt>
+    <deleteLinkedPrompt>Этот мир связан с другими уровнями. Если удалить его, связи сломаются. Продолжить?</deleteLinkedPrompt>
+    <linkedLevelExport>Этот мир связан с другими уровнями. Все связанные уровни будут экспортированы.</linkedLevelExport>
+    <levelExported>Уровень экспортирован в : </levelExported>
+    <logonPrompt>Введите имя пользователя. Оно будет указано как «Создатель» в уровнях, которые вы построите.</logonPrompt>
     <save>Сохранить</save>
     <back>Назад</back>
-    <ok>Ок</ok>
+    <ok>ОК</ok>
     <continue>Продолжить</continue>
     <accept>Принять</accept>
     <cancel>Отмена</cancel>
-    <discard>Отменить</discard>
+    <discard>Не сохранять</discard>
     <delete>Удалить</delete>
+    <signOut>Выйти</signOut>
+    <yes>Да</yes>
+    <no>Нет</no>
   </textDialog>
 
   <buttonAliasStrings>
@@ -518,119 +630,237 @@
 
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
       <alias>яблоко</alias>
       <alias>фрукт</alias>
     </apple>
     <ball>
       <alias>ball</alias>
       <alias>soccer ball</alias>
+      <alias>мяч</alias>
     </ball>
     <balloon>
       <alias>balloon</alias>
+      <alias>шар</alias>
+      <alias>воздушный шар</alias>
     </balloon>
     <blimp>
       <alias>blimp</alias>
       <alias>windblimp</alias>
+      <alias>аэростат</alias>
     </blimp>
     <boat>
       <alias>boat</alias>
       <alias>ship</alias>
       <alias>floatbot</alias>
+      <alias>корабль</alias>
+      <alias>лодка</alias>
     </boat>
     <boku>
       <alias>kodu</alias>
+      <alias>коду</alias>
     </boku>
     <bullet>
       <alias>bullet</alias>
+      <alias>пуля</alias>
     </bullet>
     <castle>
       <alias>castle</alias>
+      <alias>замок</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>ракушка</alias>
+    </clam>
     <cloud>
       <alias>cloud</alias>
+      <alias>облако</alias>
     </cloud>
     <coin>
       <alias>coin</alias>
+      <alias>монета</alias>
     </coin>
     <cursor>
       <alias>cursor</alias>
+      <alias>курсор</alias>
     </cursor>
     <drum>
       <alias>drum</alias>
+      <alias>барабан</alias>
     </drum>
     <factory>
       <alias>factory</alias>
+      <alias>завод</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>вентилятор</alias>
+    </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
+      <alias>байкер</alias>
     </fastbot>
     <flyfish>
       <alias>flyfish</alias>
+      <alias>летучая рыба</alias>
     </flyfish>
     <heart>
       <alias>heart</alias>
+      <alias>сердце</alias>
     </heart>
     <hut>
       <alias>hut</alias>
+      <alias>хижина</alias>
     </hut>
+    <iceBerg>
+      
+      <alias>iceBerg</alias>
+      <alias>айсберг</alias>
+    </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>чернила</alias>
+    </inkjet>
     <jet>
       <alias>jet</alias>
+      <alias>самолет</alias>
     </jet>
     <light>
       <alias>light</alias>
+      <alias>свет</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>кувшинка</alias>
+    </lilypad>
     <mine>
       <alias>mine</alias>
+      <alias>мина</alias>
     </mine>
     <missile>
       <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>ракета</alias>
+      <alias>патроны</alias>
     </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>осьминог</alias>
+    </octopus>
     <pad>
       <alias>pad</alias>
       <alias>pushpad</alias>
+      <alias>тумба</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>труба</alias>
+    </pipe>
     <puck>
       <alias>puck</alias>
+      <alias>шайба</alias>
     </puck>
     <rock>
       <alias>rock</alias>
+      <alias>камень</alias>
     </rock>
+    <rockLowValue>
+      
+      <alias>rockLowValue</alias>
+    </rockLowValue>
+    <rockHighValue>
+      
+      <alias>rockHighValue</alias>
+    </rockHighValue>
+    <rockLowValueUnknown>
+      
+      <alias>rockLowValueUnknown</alias>
+    </rockLowValueUnknown>
+    <rockHighValueUnknown>
+      
+      <alias>rockHighValueUnknown</alias>
+    </rockHighValueUnknown>
+    <rockUnknown>
+      
+      <alias>rockUnknown</alias>
+      <alias>неизвестный камень</alias>
+    </rockUnknown>
     <satellite>
       <alias>satellite</alias>
       <alias>sputnik</alias>
+      <alias>спутник</alias>
     </satellite>
     <saucer>
       <alias>saucer</alias>
+      <alias>тарелка</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>водоросли</alias>
+    </seagrass>
     <star>
       <alias>star</alias>
+      <alias>звезда</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>морская звезда</alias>
+    </starfish>
     <stick>
       <alias>stick</alias>
       <alias>stickboy</alias>
+      <alias>столбик</alias>
     </stick>
     <sub>
       <alias>sub</alias>
       <alias>subbot</alias>
+      <alias>подлодка</alias>
     </sub>
     <swimfish>
       <alias>fish</alias>
       <alias>swimfish</alias>
+      <alias>рыба</alias>
     </swimfish>
     <terracannon>
       <alias>cannon</alias>
       <alias>terracannon</alias>
+      <alias>пушка</alias>
     </terracannon>
     <tree>
       <alias>tree</alias>
+      <alias>дерево</alias>
     </tree>
     <turtle>
       <alias>turtle</alias>
+      <alias>черепаха</alias>
     </turtle>
+    <rover>
+      
+      <alias>rover</alias>
+      <alias>ровер</alias>
+    </rover>
     <wisp>
       <alias>wisp</alias>
+      <alias>плазма</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -774,6 +1004,42 @@
     <rightmouse>
       <alias>rightmouse</alias>
     </rightmouse>
+    <drag>
+      
+      <alias>drag</alias>
+    </drag>
+    <doubleDrag>
+      
+      <alias>doubleDrag</alias>
+    </doubleDrag>
+    <rotate>
+      
+      <alias>rotate</alias>
+    </rotate>
+    <pinch>
+      
+      <alias>pinch</alias>
+    </pinch>
+    <tap>
+      
+      <alias>tap</alias>
+    </tap>
+    <doubleTap>
+      
+      <alias>doubleTap</alias>
+    </doubleTap>
+    <touchHold>
+      
+      <alias>touchHold</alias>
+    </touchHold>
+    <brushBigger>
+      
+      <alias>brushBigger</alias>
+    </brushBigger>
+    <brushSmaller>
+      
+      <alias>brushSmaller</alias>
+    </brushSmaller>
 
     <undo>
       <alias>undo</alias>
@@ -798,12 +1064,12 @@
     <change>Изменить</change>
     <add>Добавить</add>
     <group>группа</group>
-    <groupDesc><![CDATA[Нажмите <a> для доп. опций...]]></groupDesc>
+    <groupDesc>Нажмите &lt;a&gt;, чтобы увидеть больше...</groupDesc>
 
     <pageHandleLabel>управление страницами</pageHandleLabel>
     <pageHandleDesc><![CDATA[Ваша программа может использовать до 12 страниц. Используйте команду Перейти для смены страницы.]]></pageHandleDesc>
     <rowHandleLabel>Управление строкой </rowHandleLabel>
-    <rowHandleDesc><![CDATA[Используйте <lt>, чтобы вырезать, и <rt>, чтобы вставить строку.  Номер строки влияет на приоритет команды.]]></rowHandleDesc>
+    <rowHandleDesc>&lt;lt&gt; вырезает строки, а &lt;rt&gt; вставляет. Номер показывает порядок выполнения правил.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
@@ -812,31 +1078,36 @@
     <cancel>Отмена</cancel>
     <name>Имя : </name>
     <description>Описание : </description>
-    <version>в</version>
+    <version>v</version>
     <tags>Теги :</tags>
     <noTags>Нет</noTags>
 
-    <overwriteWarning>Предупреждение: Вы собираетесь сохранить поверх имеющегося файла. </overwriteWarning>
-    <overwrite>Сохр</overwrite>
+    <overwriteWarning>Внимание: вы собираетесь заменить уже существующий файл. </overwriteWarning>
+    <overwrite>Сохранить</overwrite>
     <back>Назад</back>
-    <incrementVersion>Увеличить &amp; сохр</incrementVersion>
+    <incrementVersion>Новая версия</incrementVersion>
+    <safetyWarning>Ради безопасности в интернете не пишите свое имя, адрес электронной почты и адреса сайтов в названии и описании мира.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>Контроллер не подключен. Нажмите кнопку А, когда вы готовы продолжить.</unPluggedMoron>
+    <unPluggedMoron>Контроллер отключился. Подключите его и нажмите кнопку A, когда будете готовы.</unPluggedMoron>
     <unPluggedAction>Продолжить</unPluggedAction>
   </gamePadInputDialog>
+  <newerVersionDialog>
+    <text>Некоторые импортированные уровни созданы в более новой версии Kodu. Они не будут видны, пока вы не обновите программу.</text>
+    <action>Продолжить</action>
+  </newerVersionDialog>
 
   <undoStack>
-    <undo>Откатить</undo>
+    <undo>Отменить</undo>
     <redo>Повторить</redo>
   </undoStack>
 
   <toast>
     <yButtonMore>Еще</yButtonMore>
 
-    <continue>Продолж.</continue>
+    <continue>Дальше</continue>
     <dismiss>Не показывать</dismiss>
 
     <!--
@@ -846,22 +1117,22 @@
 
     <resourceMeterToast>Слишком много объектов!</resourceMeterToast>
     <resourceMeterModal>
-      Термометр справа показывает, что вы почти использовали все ресурсы мира. Это может вызвать замедление вывода на экран. 
-      И земли, и персонажи в вашем мире используют ресурсы. Уменьшая что-либо из этого, вы улучшите производительность вашей игры. 
+      Градусник справа на экране показывает, что вы почти использовали все ресурсы мира. Из-за этого может упасть частота кадров, и анимация станет дерганой.
+      Ресурсы расходуют и земля, и персонажи в мире: уберите часть чего-нибудь из этого, и игра будет работать лучше. 
     </resourceMeterModal>
 
-    <fullResourceToast>Выбран лимит ресурсов. </fullResourceToast>
+    <fullResourceToast>Достигнут предел ресурсов. </fullResourceToast>
     <fullResourceModal>
-      Неприятный дребезжащий звук и термометр справа на экране показывают вам, что вы исчерпали все ресурсы мира. 
-      Вы уже не можете добавлять земли и персонажи к своей игре. 
-      И земли, и персонажи в вашем мире используют ресурсы. Уменьшая что-либо из этого, вы улучшите производительность вашей игры. 
+      Неприятный гудящий звук и градусник справа на экране показывают, что вы израсходовали все ресурсы мира.
+      Больше нельзя добавлять в игру ни землю, ни персонажей.
+      Ресурсы расходуют и земля, и персонажи в мире: уберите часть чего-нибудь из этого, и игра будет работать лучше. 
     </fullResourceModal>
 
     <noControllerToast>Для этой игры требуется контроллер. </noControllerToast>
     <noControllerModal>
-      Для этой игры требуется геймпад. 
-      Похоже, он не подключен к вашей системе. 
-      Вы можете играть в эту игру, но вам потребуется внести изменения в программу, чтобы добавить управление с клавиатуры. 
+      Похоже, для этой игры нужен геймпад.
+      Мы не нашли его в вашей системе.
+      Играть все равно можно, но, скорее всего, придется изменить программы, чтобы управлять с клавиатуры. 
     </noControllerModal>
 
     <quietMainMenuToast>Попробуйте выбрать 'Загрузить мир'</quietMainMenuToast>
@@ -880,44 +1151,51 @@
     </waterTerrainModal>
 
     <waterNoTerrainToast>Вода должна быть поверх территории. </waterNoTerrainToast>
-    <waterNoTerrainModal>Вода может быть добавлена только поверх земли. Либо добавьте землю, или переместите курсор поверх уже имеющейся земли, прежде чем добавлять воду. </waterNoTerrainModal>
+    <waterNoTerrainModal>Воду можно добавить только поверх земли. Добавьте землю или переместите курсор на уже имеющуюся, а потом добавляйте воду. </waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>Сначала добавьте территорию при помощи Кисти для земли &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>Сначала добавьте землю кистью для земли &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-      Прежде чем вы начнете создавать холмы, вам нужна территория, для чего используйте Кисть для земли &lt;terrainpaint&gt;.
+      Чтобы поднимать холмы, сначала добавьте землю кистью для земли &lt;terrainpaint&gt;.
     </noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>Вы программировали с использованием геймпада, но без указания каких либо кнопок или джойстиков. </gamepadNoFilterToast>
+    <gamepadNoFilterToast>Вы запрограммировали геймпад, но не указали ни кнопки, ни стики. </gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      Когда вы программируете персонажи, чтобы они реагировали на геймпад, вы также должны указать, на какой джойстик или кнопку реагировать.
+      Программируя персонажа реагировать на геймпад, нужно также указать, какой стик или кнопку проверять.
       Например:
-      When <![CDATA[<gamepad><leftstick>]]> Двигаться
-      When <![CDATA[<gamepad><abutton>]]> Стрелять 
+      КОГДА &lt;gamepad&gt;&lt;leftstick&gt; ДЕЛАТЬ двигаться
+      КОГДА &lt;gamepad&gt;&lt;abutton&gt; ДЕЛАТЬ стрелять 
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>Вы запрограммировали переключение, но не указали номер страницы. </switchNoTargetToast>
+    <switchNoTargetToast>Вы запрограммировали переход, но не указали, на какую страницу. </switchNoTargetToast>
     <switchNoTargetModal>
-      Когда используется карточка перехода&lt;actuator.switchtask&gt;, вы также должны указать, на какую страницу перейти. 
+      Вместе с карточкой перехода &lt;actuator.switchtask&gt; нужно указать, на какую страницу переходить.
       
       Например: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
     </switchNoTargetModal>
     
   </toast>
+  <warning>
+    <noncomplianttouch_title>Совместимость с Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>Обнаруженное сенсорное устройство не соответствует требованиям Windows 8 и может плохо распознавать жесты Kodu.
+
+Если оно неправильно реагирует на жесты, используйте совместимое устройство или другой способ управления.</noncomplianttouch>
+  </warning>
 
   <genres>
     <all>Все</all>
-    <action>Акшн</action>
+    <action>Экшен</action>
     <adventure>Приключения</adventure>
-    <puzzle>Загадка</puzzle>
+    <puzzle>Головоломка</puzzle>
     <racing>Гонки</racing>
     <rpg>Ролевые</rpg>
     <shooter>Стрелялка</shooter>
     <sports>Спорт</sports>
     <strategy>Стратегия</strategy>
-    <multiplayer>Командная</multiplayer>
+    <multiplayer>Для нескольких игроков</multiplayer>
     <favorite>Избранное</favorite>
     <keyboard>Клав./Мышь</keyboard>
-    <controller>Xbox контроллер</controller>
+    <controller>Контроллер Xbox</controller>
+    <touch>Сенсорные</touch>
 
     <lessons>Уроки</lessons>
     <sampleWorlds>Примеры миров</sampleWorlds>

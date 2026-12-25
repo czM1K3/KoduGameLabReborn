@@ -1,0 +1,2389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <overlay>
+    <id>MiniHub</id>
+    <a>Вибрати</a>
+    <back>Продовжити</back>
+    <bottom>Натисни &lt;start&gt; будь-коли, щоб повернутися сюди.</bottom>
+
+    <keyMouse>[Enter] Вибрати</keyMouse>
+    <keyMouseBottom>Натисни [home] будь-коли, щоб повернутися сюди.</keyMouseBottom>
+    <touch></touch>
+    <touchBottom>Торкнися [home] будь-коли, щоб повернутися сюди.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>ModularMessageDialog</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>LoadLevelMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Натисни &lt;back&gt;, щоб повернутися в попереднє меню.</bottom>
+
+    <keyMouseBottom>Натисни [Esc], щоб повернутися в попереднє меню.</keyMouseBottom>
+    <touchBottom>Торкнися тут, щоб повернутися в попереднє меню.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>LoadLevelPopup</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>SelectNextLevel</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Натисни &lt;back&gt;, щоб повернутися в попереднє меню.</bottom>
+
+    <keyMouseBottom>Натисни [Esc], щоб повернутися в попереднє меню.</keyMouseBottom>
+    <touchBottom>Торкнися тут, щоб повернутися в попереднє меню.</touchBottom>
+  </overlay>  
+
+  <overlay>
+    <id>MouseEditBase</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Редагування мишею</keyMouseBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditHome</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Домашнє меню</keyMouseBottom>
+    <touch></touch>
+    <touchBottom>Домашнє меню</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPlay</id>
+
+    <keyMouse></keyMouse>
+    <keyMouseBottom>Грати</keyMouseBottom>
+
+    <touch></touch>
+    <touchBottom>Грати</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditCameraMove</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути землю
+      &lt;rightmouse&gt; Обертати камеру
+      &lt;middlemouse&gt; Масштаб коліщатком
+      [Tab] Наступний персонаж
+      [F4] Центрувати камеру</keyMouse>
+    <keyMouseBottom>Рухати камеру</keyMouseBottom>
+
+    <touch>&lt;doubleDrag&gt; Тягнути землю
+      &lt;drag&gt; Нахил камери
+      &lt;rotate&gt; Обертати камеру
+      &lt;pinch&gt; Масштаб</touch>
+    <touchBottom>Рухати камеру</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditAddItemPieMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+
+    <keyMouseBottom></keyMouseBottom>
+    <touchBottom></touchBottom>
+  </overlay>  
+
+  <overlay>
+    <id>MouseEditEditObject</id>
+
+    <keyMouse>&lt;leftmouse&gt; Додати/вибрати предмет
+      &lt;rightmouse&gt; Опції
+
+      HelpLevelMid
+      [Tab] Наступний персонаж
+      [F3] Прив'язка до сітки
+      [F4] Центрувати камеру
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент предметів: персонажі й предмети</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Додати предмет      
+      &lt;tap&gt; Вибрати предмет
+      &lt;drag&gt; Тягнути предмет
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент предметів: персонажі й предмети</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditEditObjectFocus</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути предмет
+      &lt;rightmouse&gt; Опції
+      [leftarrow][rightarrow] Колір
+      [uparrow][downarrow] Вирівняти по сторонах світу
+
+      HelpLevelMid
+      [Tab] Наступний персонаж
+      [F3] Прив'язка до сітки
+      [F4] Центрувати камеру
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент предметів: персонажі й предмети</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Додати предмет
+      &lt;tap&gt; Вибрати предмет
+      &lt;drag&gt; Тягнути предмет
+      &lt;touchHold&gt; Опції
+      &lt;rotate&gt; Повернути предмет
+      &lt;pinch&gt; Розмір предмета</touch>
+    <touchBottom>Інструмент предметів: персонажі й предмети</touchBottom>    
+  </overlay>
+  <overlay>
+    <id>MouseEditEditObjectFocusTree</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути предмет
+      &lt;rightmouse&gt; Опції
+      [leftarrow][rightarrow] Колір
+      [uparrow][downarrow] Вид дерева
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент предметів: персонажі й предмети</keyMouseBottom>
+
+    <touch>&lt;doubleTap&gt; Додати предмет
+      &lt;tap&gt; Вибрати предмет
+      &lt;drag&gt; Тягнути предмет
+      &lt;touchHold&gt; Опції
+      &lt;rotate&gt; Повернути предмет
+      &lt;pinch&gt; Розмір предмета</touch>
+    <touchBottom>Інструмент предметів: персонажі й предмети</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPaths</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути вузол чи ребро
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Вибрати вузол чи ребро
+      &lt;drag&gt; Тягнути вузол чи ребро
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: додати чи змінити</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsAllPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути вузол чи ребро
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Вибрати шлях
+      &lt;drag&gt; Тягнути шлях
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів (дія на весь шлях)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsAddPath</id>
+    <keyMouse>&lt;leftmouse&gt; Тягнути вузол чи ребро
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Додати вузол чи з'єднати
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: додати шлях</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsDeletePath</id>
+    <touch>&lt;tap&gt; Видалити весь шлях
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: видалити шляхи</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsDeleteNode</id>
+    <touch>&lt;tap&gt; Видалити вузол
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: видалити вузли</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditPathsFocusNode</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути вузол
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+      [leftarrow][rightarrow] Колір
+      [uparrow][downarrow] Стиль шляху
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Вибрати вузол
+      &lt;drag&gt; Тягнути вузол
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: додати чи змінити</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsFocusEdge</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути ребро
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+      [leftarrow][rightarrow] Колір
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Вибрати ребро
+      &lt;drag&gt; Тягнути ребро
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: додати чи змінити</touchBottom>    
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsFocusPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Тягнути шлях
+      &lt;rightmouse&gt; Опції
+      [Shift] Дія на весь шлях
+      [leftarrow][rightarrow] Колір
+
+      HelpLevelMid
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент шляхів: додати чи змінити</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Вибрати шлях
+      &lt;drag&gt; Тягнути шлях
+      &lt;touchHold&gt; Опції</touch>
+    <touchBottom>Інструмент шляхів: додати чи змінити</touchBottom>    
+  </overlay>
+
+
+  <overlay>
+    <id>MouseEditTerrainPaint</id>
+
+    <keyMouse>&lt;leftmouse&gt; Малювати й додавати матеріал
+      [Shift] +&lt;leftmouse&gt; Малювати матеріал
+      [Ctrl] +&lt;leftmouse&gt; Додати матеріал
+      &lt;rightmouse&gt; Видалити
+
+      [leftarrow][rightarrow] Розмір пензля
+
+      HelpLevelMid
+      [Alt] Взяти матеріал із землі
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Пензель землі: фарбуй, додавай, прибирай</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Рухати пензель</touch>
+    <touchBottom>Пензель землі: фарбуй, додавай, прибирай</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Додати й фарбувати (гладко)</touch>
+    <touchBottom>Пензель землі: додати й фарбувати (гладко)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintCubic</id>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Додати й фарбувати (кубиками)</touch>
+    <touchBottom>Пензель землі: додати й фарбувати (кубиками)</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainDelete</id>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Прибрати землю</touch>
+    <touchBottom>Пензель землі: прибрати землю</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainPaintMagicBrush</id>
+
+    <keyMouse>&lt;leftmouse&gt; Малювати й додавати матеріал
+      [Shift] +&lt;leftmouse&gt; Малювати матеріал
+      [Ctrl] +&lt;leftmouse&gt; Додати матеріал
+      &lt;rightmouse&gt; Видалити
+
+      [leftarrow][rightarrow] Розмір пензля
+      [uparrow] Стиль: кубики
+      [downarrow] Стиль: гладкий
+
+      HelpLevelMid
+      [Alt] Взяти матеріал із землі
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Пензель землі: фарбуй, додавай, прибирай</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель
+      &lt;drag&gt; Малювати й додавати матеріал</touch>
+    <touchBottom>Пензель землі: фарбуй, додавай, прибирай</touchBottom>    
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditTerrainRaiseLower</id>
+
+    <keyMouse>&lt;leftmouse&gt; Підняти землю
+      &lt;middlemouse&gt; Згладити землю
+      &lt;rightmouse&gt; Опустити землю
+
+      [leftarrow][rightarrow] Розмір пензля
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Вгору/вниз: пагорби й долини</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель</touch>
+    <touchBottom>Вгору/вниз: пагорби й долини</touchBottom>    
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainRaising</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Підняти землю</touch>
+    <touchBottom>Вгору/вниз: пагорби й долини</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainLowering</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Опустити землю</touch>
+    <touchBottom>Вгору/вниз: пагорби й долини</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel</id>
+
+    <keyMouse>&lt;leftmouse&gt; Згладити
+      &lt;middlemouse&gt; Згладити землю
+      &lt;rightmouse&gt; Вирівняти
+
+      [leftarrow][rightarrow] Розмір пензля
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Вирівнювання: зроби землю гладкою чи рівною</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель</touch>
+    <touchBottom>Вирівнювання: зроби землю гладкою чи рівною</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
+    
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Вирівняти землю</touch>
+    <touchBottom>Вирівнювання: зроби землю гладкою чи рівною</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;drag&gt; Згладити землю</touch>
+    <touchBottom>Вирівнювання: зроби землю гладкою чи рівною</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly</id>
+
+    <keyMouse>&lt;leftmouse&gt; Зробити гострою
+      &lt;middlemouse&gt; Згладити землю
+      &lt;rightmouse&gt; Зробити горбистою
+
+      [leftarrow][rightarrow] Розмір пензля
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Нерівності: гостра чи горбиста земля</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель</touch>
+    <touchBottom>Нерівності: гостра чи горбиста земля</touchBottom>
+  </overlay>
+
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Згладити землю</touch>
+    <touchBottom>Нерівності: гостра чи горбиста земля</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Зробити горбистою</touch>
+    <touchBottom>Нерівності: гостра чи горбиста земля</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Зробити гострою</touch>
+    <touchBottom>Нерівності: гостра чи горбиста земля</touchBottom>
+  </overlay>
+  
+
+  <overlay>
+    <id>MouseEditWaterRaiseLower</id>
+
+    <keyMouse>&lt;leftmouse&gt; Підняти воду
+      &lt;middlemouse&gt; Колір води
+      &lt;rightmouse&gt; Опустити воду
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Інструмент води: додай, прибери, пофарбуй</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель</touch>
+    <touchBottom>Інструмент води: додай, прибери, пофарбуй</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleRaise</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Підняти воду</touch>
+    <touchBottom>Інструмент води: додай, прибери, пофарбуй</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleLower</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Опустити воду</touch>
+    <touchBottom>Інструмент води: додай, прибери, пофарбуй</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditDeleteObjects</id>
+
+    <keyMouse>&lt;leftmouse&gt; Видалити
+      &lt;rightmouse&gt; Тут нічого немає, іди далі.
+
+      [leftarrow][rightarrow] Розмір пензля
+
+      HelpLevelMid
+      [F3] Прив'язка до сітки
+      [Space] Рухати камеру
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Видалення: пензлем прибирай предмети</keyMouseBottom>
+
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Рухати пензель</touch>
+    <touchBottom>Видалення: пензлем прибирай предмети</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditDeleteObjects_Deleting</id>
+    <touch>&lt;brushBigger&gt; Більший пензель
+      &lt;brushSmaller&gt; Менший пензель
+      &lt;tap&gt; Видалити предмети</touch>
+    <touchBottom>Видалення: пензлем прибирай предмети</touchBottom>
+  </overlay>
+  
+
+  <overlay>
+    <id>MouseEditWorldTweak</id>
+
+    <keyMouse>Налаштування світу
+
+      HelpLevelMid
+      [Home] Домашнє меню
+      [Esc] Запуск</keyMouse>
+    <keyMouseBottom>Налаштування світу</keyMouseBottom>
+    <touchBottom>Налаштування світу</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>MouseEditSlider</id>
+
+    <keyMouse>[leftarrow][rightarrow] Змінити значення
+      [Esc] Прийняти</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>ToolMenu</id>
+    <!-- Placeholder, should not be seen. -->
+    <back>Запустити гру</back>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>ToolMenuRunSim</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Грати</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Грати</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      HelpLevelMid
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Грати</keyMouseBottom>
+    <touchBottom>Грати</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuHomeMenu</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Домашнє меню</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Домашнє меню</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      HelpLevelMid
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Грати</keyMouseBottom>
+    <touchBottom>Грати</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuObjectEdit</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Інструмент предметів: персонажі й предмети</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Інструмент предметів: персонажі й предмети</keyMouseBottom>
+
+    <touchBottom>Інструмент предметів: персонажі й предмети</touchBottom>
+  </overlay>
+  <overlay>
+    <id>ToolMenuDeleteObjects</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Видалення: пензлем прибирай предмети</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Видалення: пензлем прибирай предмети</keyMouseBottom>
+
+    <touchBottom>Видалення: пензлем прибирай предмети</touchBottom>
+  </overlay>
+  
+  <overlay>
+    <id>ToolMenuTerrainSmoothLevel</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Вирівнювання: зроби землю гладкою чи рівною</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Вирівнювання: зроби землю гладкою чи рівною</keyMouseBottom>
+
+    <touchBottom>Вирівнювання: зроби землю гладкою чи рівною</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainMaterial</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Пензель землі: додати й прибрати</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Пензель землі: фарбуй, додавай, прибирай</keyMouseBottom>
+
+    <touchBottom>Пензель землі: фарбуй, додавай, прибирай</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainSpikeyHilly</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Нерівності: гостра чи горбиста земля</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Нерівності: гостра чи горбиста земля</keyMouseBottom>
+
+    <touchBottom>Нерівності: гостра чи горбиста земля</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainUpDown</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Вгору/вниз: пагорби й долини</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Вгору/вниз: пагорби й долини</keyMouseBottom>
+
+    <touchBottom>Вгору/вниз: пагорби й долини</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuTerrainWater</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Інструмент води: додай, прибери, пофарбуй</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Інструмент води: додай, прибери, пофарбуй</keyMouseBottom>
+
+    <touchBottom>Інструмент води: додай, прибери, пофарбуй</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>ToolMenuWorldSettings</id>
+    <back>Запустити гру</back>
+    <start>Домашнє меню</start>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати інструмент</a>
+    <leftStick mid="false">Курсор</leftStick>
+    <rightStick mid="false">Обертати камеру</rightStick>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+    <leftShoulder mid="false">Віддалити</leftShoulder>
+    <rightShoulder mid="false">Наблизити</rightShoulder>
+    <bottom>Налаштування світу</bottom>
+
+    <keyMouse>[Esc] Запуск
+      [Home] Домашнє меню
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру</keyMouse>
+    <keyMouseBottom>Налаштування світу</keyMouseBottom>
+
+    <touchBottom>Налаштування світу</touchBottom>
+
+  </overlay>
+
+  <overlay>
+    <id>BrushPickerSquare</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Квадратний пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Квадратний пензель</keyMouseBottom>
+
+    <touchBottom>Квадратний пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSquareLinear</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Лінійний квадратний пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Лінійний квадратний пензель</keyMouseBottom>
+
+    <touchBottom>Лінійний квадратний пензель</touchBottom>
+  </overlay>
+  <overlay>
+    <id>BrushPickerHardRound</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Твердий круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Твердий круглий пензель</keyMouseBottom>
+
+    <touchBottom>Твердий круглий пензель</touchBottom>
+  </overlay>
+  <overlay>
+    <id>BrushPickerMediumRound</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Середній круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Середній круглий пензель</keyMouseBottom>
+
+    <touchBottom>Середній круглий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRound</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>М'який круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>М'який круглий пензель</keyMouseBottom>
+
+    <touchBottom>М'який круглий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerHardRoundLinear</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Лінійний твердий круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Лінійний твердий круглий пензель</keyMouseBottom>
+
+    <touchBottom>Лінійний твердий круглий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMediumRoundLinear</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Лінійний середній круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Лінійний середній круглий пензель</keyMouseBottom>
+
+    <touchBottom>Лінійний середній круглий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRoundLinear</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Лінійний м'який круглий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Лінійний м'який круглий пензель</keyMouseBottom>
+
+    <touchBottom>Лінійний м'який круглий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMottled</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Плямистий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Плямистий пензель</keyMouseBottom>
+
+    <touchBottom>Плямистий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMottledLinear</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Лінійний плямистий пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Лінійний плямистий пензель</keyMouseBottom>
+
+    <touchBottom>Лінійний плямистий пензель</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerMagic</id>
+    <y>Прийняти й вибрати матеріал</y>
+    <b>Скасувати</b>
+    <a>Вибрати пензель</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Чарівний пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+    <keyMouseBottom>Чарівний пензель</keyMouseBottom>
+
+    <touchBottom>Чарівний пензель</touchBottom>
+
+  </overlay>
+
+  <overlay>
+    <id>CameraSetMode</id>
+    <a>Прийняти</a>
+    <bottom>Постав камеру куди треба й натисни &lt;A&gt;</bottom>
+
+    <keyMouse>[Enter] Прийняти
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити</keyMouse>
+    <keyMouseBottom>Постав камеру куди треба й натисни [Enter]</keyMouseBottom>
+
+    <touch>&lt;doubleDrag&gt; Тягнути землю
+      &lt;drag&gt; Нахил камери
+      &lt;rotate&gt; Обертати камеру
+      &lt;pinch&gt; Масштаб</touch>
+
+    <touchBottom>Постав камеру куди треба й торкнися тут.</touchBottom>
+
+  </overlay>
+
+  <!--Object edit permutations-->
+  <overlay>
+    <!-- Nothing selected, nothing moused, something in the clipboard-->
+    <id>ObjectEdit</id>
+    <y></y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a>Додати</a>
+
+    <leftTrigger ghosted="true">Вирізати</leftTrigger>
+    <rightTrigger ghosted="false">Вставити</rightTrigger>
+
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Alt]+&lt;leftmouse&gt; Вставити
+      [Space]+&lt;leftmouse&gt; Додати
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <!-- Nothing selected, nothing moused, nothing in the clipboard-->
+    <id>ObjectEditEmptyClipboard</id>
+    <y></y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a>Додати</a>
+
+    <leftTrigger ghosted="true">Вирізати</leftTrigger>
+    <rightTrigger ghosted="true">Вставити</rightTrigger>
+
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Space]+&lt;leftmouse&gt; Додати
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
+    <id>ObjectEditSelectedProgrammable</id>
+    <y>Програма</y>
+    <x>Параметри</x>
+    <a>Поставити тут</a>
+    <leftTrigger>Вирізати</leftTrigger>
+    <rightTrigger>Клонувати</rightTrigger>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <dpadVertical>Вище/нижче</dpadVertical>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <!-- GameActor cursored (not picked up, blue), nothing moused.-->
+    <id>ObjectEditFocusProgrammable</id>
+    <y>Програма</y>
+    <x>Параметри</x>
+    <b>Меню інструментів</b>
+    <a>Узяти</a>
+    <leftTrigger>Вирізати</leftTrigger>
+    <rightTrigger>Клонувати</rightTrigger>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <dpadVertical>Розмір</dpadVertical>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <!--And one for the trees-->
+  <overlay>
+    <!--A Tree is cursored (not picked up), nothing highlighted.-->
+    <id>TreeEditFocusProgrammable</id>
+    <y>Програма</y>
+    <x>Параметри</x>
+    <b>Меню інструментів</b>
+    <a>Узяти</a>
+    <leftTrigger>Вирізати</leftTrigger>
+    <rightTrigger>Клонувати</rightTrigger>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <dpadVertical>Вид</dpadVertical>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectEditMouseOver</id>
+
+    <keyMouse>[Y] Програма
+      [X] Параметри
+      [leftarrow][rightarrow] Колір
+      [uparrow][downarrow] Розмір
+
+      &lt;leftmouse&gt; Тягнути
+      [Shift]+&lt;leftmouse&gt; Підняти/опустити
+      [Shift]+&lt;rightmouse&gt; Повернути
+
+      [Space]+&lt;leftmouse&gt; Додати
+      [Alt]+&lt;leftmouse&gt; Клонувати
+      [Ctrl]+&lt;leftmouse&gt; Вирізати
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>TreeEditMouseOver</id>
+
+    <keyMouse>[Y] Програма
+      [X] Параметри
+      [leftarrow][rightarrow] Колір
+      [uparrow][downarrow] Розмір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Тягнути
+      [Shift]+&lt;leftmouse&gt; Підняти/опустити
+      [Shift]+&lt;rightmouse&gt; Повернути
+
+      [Space]+&lt;leftmouse&gt; Додати
+      [Alt]+&lt;leftmouse&gt; Клонувати
+      [Ctrl]+&lt;leftmouse&gt; Вирізати
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <!--End of the object edit permutations-->
+
+  <overlay>
+    <id>ObjectTweak</id>
+    <y></y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a></a>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectTweakFocus</id>
+    <y></y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a>Налаштувати</a>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>ObjectTweakFocusProgrammable</id>
+    <y>Програма</y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a>Налаштувати</a>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>TextDisplay</id>
+    <a>Далі</a>
+  </overlay>
+
+  <overlay>
+    <id>ScrollableTextDisplay</id>
+    <a>Далі</a>
+    <leftStick>Гортати текст</leftStick>
+  </overlay>
+
+  <overlay>
+    <id>PieSelectorProgrammingNoSelection</id>
+    <b>Скасувати</b>
+    <leftStick>Вибрати плитку</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorProgramming</id>
+    <a>Додати плитку</a>
+    <b>Скасувати</b>
+    <y>Довідка</y>
+    <leftStick>Вибрати пункт</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorAddItemNoSelection</id>
+    <b>Скасувати</b>
+    <leftStick>Вибрати пункт</leftStick>
+  </overlay>
+  <overlay>
+    <id>PieSelectorAddItem</id>
+    <a>Додати вибране</a>
+    <b>Скасувати</b>
+    <y>Довідка</y>
+    <leftStick>Вибрати пункт</leftStick>
+  </overlay>
+  <overlay>
+    <id>HelpCardProgramming</id>
+  </overlay>
+  <overlay>
+    <id>HelpCardAddItem</id>
+  </overlay>
+
+  <overlay>
+    <id>ToolBox</id>
+    <!-- Placeholder, should not be seen. -->
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>BasePicker</id>
+    <!-- Placeholder, should not be seen. -->
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>BrushPicker</id>
+    <y></y>
+    <x></x>
+
+    <b>Скасувати</b>
+    <a>Прийняти</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Вибери пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+  </overlay>
+  <overlay>
+    <id>BrushPickerMaterial</id>
+    <!-- Placeholder, should not be seen. -->
+    <y>Прийняти й вибрати матеріал</y>
+    <x></x>
+
+    <b>Скасувати</b>
+    <a>Прийняти</a>
+    <leftTrigger>Попер. пензель</leftTrigger>
+    <rightTrigger>Наст. пензель</rightTrigger>
+    <bottom>Вибери пензель</bottom>
+
+    <keyMouse>[Y] Прийняти й вибрати матеріал
+      [leftarrow][rightarrow] Змінити пензель
+      [Enter] Вибрати пензель</keyMouse>
+  </overlay>
+  <overlay>
+    <id>MaterialPicker</id>
+    <y>Матеріал під курсором</y>
+    <x>Прийняти й вибрати пензель</x>
+    <b>Скасувати</b>
+    <a>Прийняти</a>
+    <dpadUp>Стиль: кубики</dpadUp>
+    <dpadDown>Стиль: гладкий</dpadDown>
+    <leftTrigger>Попер. матеріал</leftTrigger>
+    <rightTrigger>Наст. матеріал</rightTrigger>
+    <bottom>Вибери матеріал</bottom>
+
+    <keyMouse>[X] Прийняти й вибрати пензель
+      [leftarrow][rightarrow] Змінити матеріал
+      [uparrow] Стиль: кубики
+      [downarrow] Стиль: гладкий
+      [Enter] Вибрати матеріал
+      &lt;leftmouse&gt; Матеріал під курсором
+      [Alt] + &lt;leftmouse&gt;  Матеріал зі світу</keyMouse>
+  </overlay>
+  <overlay>
+    <id>MaterialFilterPicker</id>
+    <y>Матеріал під ботом</y>
+    <x></x>
+    <b>Скасувати</b>
+    <a>Прийняти</a>
+    <leftTrigger>Попер. матеріал</leftTrigger>
+    <rightTrigger>Наст. матеріал</rightTrigger>
+    <bottom>Вибери матеріал</bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Змінити матеріал
+      [Enter] Вибрати матеріал</keyMouse>
+  </overlay>
+  <overlay>
+    <id>WaterPicker</id>
+    <y>Вода під курсором</y>
+    <x></x>
+    <leftTrigger>Попер. вода</leftTrigger>
+    <rightTrigger>Наст. вода</rightTrigger>
+
+    <b>Скасувати</b>
+    <a>Прийняти</a>
+    <bottom>Вибери вид води</bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Вид води
+      [Enter] Вибрати вид води</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>HeightMapTool</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Згладити</a>
+    <leftTrigger>Опустити</leftTrigger>
+    <rightTrigger>Підняти</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Опустити
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Підняти
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>HeightMapToolStart</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Пропустити</b>
+    <a>Згладити</a>
+    <leftTrigger>Опустити землю</leftTrigger>
+    <rightTrigger>Підняти землю</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Опустити
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Підняти
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Пропустити рядок</keyMouse>
+  </overlay>
+  <overlay>
+    <id>HeightMapToolGoing</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Згладити</a>
+    <leftTrigger>Опустити землю</leftTrigger>
+    <rightTrigger>Підняти землю</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Опустити
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Підняти
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>AddTool</id>
+    <y>Вибір матеріалу</y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Колір землі</a>
+    <leftTrigger>Стерти землю</leftTrigger>
+    <rightTrigger>Додати землю</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Вибір матеріалу
+      [X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Стерти землю
+      [Alt]+&lt;leftmouse&gt; Колір землі
+      [Space]+&lt;leftmouse&gt; Додати землю
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>AddToolMagicBrush</id>
+    <y>Вибір матеріалу</y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Колір землі</a>
+    <leftTrigger>Стерти землю</leftTrigger>
+    <rightTrigger ghosted="true">Додати землю</rightTrigger>
+
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <dpadUp>Стиль: кубики</dpadUp>
+    <dpadDown>Стиль: гладкий</dpadDown>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Вибір матеріалу
+      [X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+      [uparrow] Стиль: кубики
+      [downarrow] Стиль: гладкий
+
+      [Ctrl]+&lt;leftmouse&gt; Стерти землю
+      [Alt]+&lt;leftmouse&gt; Колір землі
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+
+  </overlay>
+  <overlay>
+    <id>AddToolStart</id>
+    <y>Вибір матеріалу</y>
+    <x>Вибір пензля</x>
+    <b>Пропустити</b>
+    <a>Змінити матеріал</a>
+    <leftTrigger>Стерти</leftTrigger>
+    <rightTrigger>Додати</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Вибір матеріалу
+      [X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Стерти землю
+      [Alt]+&lt;leftmouse&gt; Колір землі
+      [Space]+&lt;leftmouse&gt; Додати землю
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Пропустити рядок</keyMouse>
+  </overlay>
+  <overlay>
+    <id>AddToolGoing</id>
+    <y>Вибір матеріалу</y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Змінити матеріал</a>
+    <leftTrigger>Стерти</leftTrigger>
+    <rightTrigger>Додати</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Вибір матеріалу
+      [X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Стерти землю
+      [Alt]+&lt;leftmouse&gt; Колір землі
+      [Space]+&lt;leftmouse&gt; Додати землю
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>NoiseTool</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Згладити</a>
+    <leftTrigger>Гостра</leftTrigger>
+    <rightTrigger>Горбиста</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Гостра
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Горбиста
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>NoiseToolStart</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Пропустити</b>
+    <a>Згладити</a>
+    <leftTrigger>Гостра</leftTrigger>
+    <rightTrigger>Горбиста</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Гостра
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Горбиста
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Пропустити рядок</keyMouse>
+  </overlay>
+  <overlay>
+    <id>NoiseToolGoing</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Згладити</a>
+    <leftTrigger>Гостра</leftTrigger>
+    <rightTrigger>Горбиста</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Гостра
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Горбиста
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>LevelTool</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a></a>
+    <leftTrigger>Згладити</leftTrigger>
+    <rightTrigger>Рівняти</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Alt]+&lt;leftmouse&gt; Згладити
+      [Space]+&lt;leftmouse&gt; Рівняти
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>LevelToolStart</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <a>Замостити одразу</a>
+    <leftTrigger>Згладити</leftTrigger>
+    <rightTrigger>Мостити повільно</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Згладити
+      [Alt]+&lt;leftmouse&gt; Замостити одразу
+      [Space]+&lt;leftmouse&gt; Мостити повільно
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Пропустити рядок</keyMouse>
+  </overlay>
+  <overlay>
+    <id>LevelToolGoing</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Готово</b>
+    <a>Замостити одразу</a>
+    <leftTrigger>Згладити</leftTrigger>
+    <rightTrigger>Мостити повільно</rightTrigger>
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Згладити
+      [Alt]+&lt;leftmouse&gt; Замостити одразу
+      [Space]+&lt;leftmouse&gt; Мостити повільно
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>WaterAdd</id>
+    <y>Вибрати вид води</y>
+    <x></x>
+    <b>Меню інструментів</b>
+    <a>Задати вид води</a>
+    <leftTrigger>Опустити воду</leftTrigger>
+    <rightTrigger>Підняти воду</rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal></dpadHorizontal>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[Y] Вибрати вид води
+
+      [Ctrl]+&lt;leftmouse&gt; Опустити воду
+      [Alt]+&lt;leftmouse&gt; Задати вид води
+      [Space]+&lt;leftmouse&gt; Підняти воду
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>DelObjTool</id>
+    <y></y>
+    <x>Вибір пензля</x>
+    <b>Меню інструментів</b>
+    <leftTrigger>Видалити предмети</leftTrigger>
+    <rightTrigger>Видалити предмети</rightTrigger>
+    <rightTrigger></rightTrigger>
+
+    <dpadVertical></dpadVertical>
+    <dpadHorizontal>Розмір пензля</dpadHorizontal>
+    <leftStick>Рухати пензель</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+
+    <keyMouse>[X] Вибір пензля
+      [leftarrow][rightarrow] Розмір пензля
+
+      [Ctrl]+&lt;leftmouse&gt; Видалити
+      [Space]+&lt;leftmouse&gt; Видалити
+
+      &lt;leftmouse&gt; Рухати камеру
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>EditWayPointNode</id>
+    <y>Додати вузли</y>
+    <x>Вибрати весь шлях</x>
+    <b>Готово</b>
+    <a>Узяти</a>
+    <dpadVertical>Вид</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити вузол</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEdge</id>
+    <y>Напрямок</y>
+    <x>Вибрати весь шлях</x>
+    <b>Готово</b>
+    <a>Узяти</a>
+    <dpadVertical>Вид</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити ребро</leftTrigger>
+    <rightTrigger>Розділити ребро</rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointPath</id>
+    <y>Напрямок</y>
+    <x>Вузол/ребро</x>
+    <b>Готово</b>
+    <a>Узяти</a>
+    <dpadVertical>Вид</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити шлях</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMoveNode</id>
+    <y></y>
+    <x>Узяти весь шлях</x>
+    <b>Готово</b>
+    <a>Покласти</a>
+    <dpadVertical>Висота</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити вузол</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMoveEdge</id>
+    <y>Напрямок</y>
+    <x>Узяти весь шлях</x>
+    <b>Готово</b>
+    <a>Покласти</a>
+    <dpadVertical>Висота</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити ребро</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointMovePath</id>
+    <y>Напрямок</y>
+    <x>Вузол/ребро</x>
+    <b>Готово</b>
+    <a>Покласти</a>
+    <dpadVertical>Висота</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger>Видалити шлях</leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointAddNode</id>
+    <y>Поставити й готово</y>
+    <x></x>
+    <b>Готово</b>
+    <a>Поставити вузол</a>
+    <dpadVertical>Вид</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger></leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Курсор</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEndAddNode</id>
+    <y></y>
+    <x></x>
+    <b>Готово</b>
+    <a></a>
+    <dpadVertical>Вид</dpadVertical>
+    <dpadHorizontal>Колір</dpadHorizontal>
+    <leftTrigger></leftTrigger>
+    <rightTrigger></rightTrigger>
+    <leftStick>Нове місце</leftStick>
+    <rightStick>Обертати камеру</rightStick>
+    <leftShoulder>Віддалити</leftShoulder>
+    <rightShoulder>Наблизити</rightShoulder>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>EditWayPointNodeFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Колір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Тягнути вузол
+      [Shift]+&lt;leftmouse&gt; Підняти/опустити вузол
+      [X] Режим усього шляху
+
+      [Space]+&lt;leftmouse&gt; Додати вузли
+      [Ctrl]+&lt;leftmouse&gt; Видалити вузол
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEdgeFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Колір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Тягнути ребро
+      [Shift]+&lt;leftmouse&gt; Підняти/опустити ребро
+      [X] Режим усього шляху
+
+      [Space]+&lt;leftmouse&gt; Розділити ребро
+      [Ctrl]+&lt;leftmouse&gt; Видалити ребро
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointPathFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Колір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Тягнути шлях
+      [Shift]+&lt;leftmouse&gt; Підняти/опустити шлях
+      [X] Режим вузлів/ребер
+
+      [Space]+&lt;leftmouse&gt; Додати вузли
+      [Ctrl]+&lt;leftmouse&gt; Видалити шлях
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Меню інструментів</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>EditWayPointAddFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Колір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Додати вузол і далі
+      [Alt]+&lt;leftmouse&gt; Додати вузол і завершити
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Завершити додавання</keyMouse>
+  </overlay>
+  <overlay>
+    <id>EditWayPointEndFree</id>
+
+    <keyMouse>[leftarrow][rightarrow] Колір
+      [Tab] Вид
+
+      &lt;leftmouse&gt; Завершити додавання
+
+      &lt;rightmouse&gt; Обертати камеру
+      [PgUp][PgDn] Наблизити/віддалити
+
+      [Esc] Завершити додавання</keyMouse>
+  </overlay>
+
+  <overlay>
+    <id>RunSimulation</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Натисни &lt;back&gt;, щоб редагувати.</bottom>
+
+    <keyMouseBottom>Натисни [Esc], щоб редагувати.</keyMouseBottom>
+    <touchBottom>Торкнися тут, щоб редагувати.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>RunSimulationPreGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Натисни &lt;a&gt;, щоб продовжити.</bottom>
+
+    <keyMouseBottom>Натисни [Enter], щоб продовжити.</keyMouseBottom>
+    <touchBottom>Торкнися тут, щоб продовжити.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>PauseGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Продовжити</a>
+    <bottom>Гра на паузі, натисни &lt;a&gt;, щоб продовжити.</bottom>
+
+    <keyMouse>[Pause] Продовжити</keyMouse>
+
+    <keyMouseBottom>Гра на паузі, натисни [Pause], щоб продовжити.</keyMouseBottom>
+    <touchBottom>Гра на паузі, торкнися тут, щоб продовжити.</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>Programming</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom></bottom>
+  </overlay>
+
+  <overlay>
+    <id>PageHandleFullPasteBuffer</id>
+    <y>Друк коду</y>
+    <x>Копіювати сторінку</x>
+    <b>Закрити</b>
+    <a></a>
+    <leftTrigger>Вирізати сторінку</leftTrigger>
+    <rightTrigger>Вставити сторінку</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Інша сторінка
+      [Delete] Вирізати сторінку
+      [Insert] Вставити сторінку
+      [Esc] Назад
+      [Ctrl-P] Друк коду</keyMouse>
+    
+    <touch>&lt;tap&gt; Інша сторінка
+      &lt;touchHold&gt; Опції</touch>    
+  </overlay>
+  <overlay>
+    <id>PageHandleEmptyPasteBuffer</id>
+    <y>Друк коду</y>
+    <x>Копіювати сторінку</x>
+    <b>Закрити</b>
+    <a></a>
+    <leftTrigger>Вирізати сторінку</leftTrigger>
+    <rightTrigger ghosted="true">Вставити сторінку</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>[leftarrow][rightarrow] Інша сторінка
+      [Delete] Вирізати сторінку
+      [Esc] Назад
+      [Ctrl-P] Друк коду</keyMouse>
+    
+    <touch>&lt;tap&gt; Інша сторінка
+      &lt;touchHold&gt; Опції</touch>
+    
+  </overlay>
+
+  <overlay>
+    <id>RowHandleFullPasteBuffer</id>
+    <y>Друк коду</y>
+    <x>Копіювати рядок</x>
+    <b>Закрити</b>
+    <a>Перемістити рядок</a>
+    <leftTrigger>Вирізати рядок</leftTrigger>
+    <rightTrigger>Вставити рядок</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Узяти рядок
+      &lt;rightmouse&gt; Вирізати рядок
+      [Enter] Узяти рядок
+      [Tab] Наст. сторінка
+      [Shift][Tab] Попер. сторінка
+      [Delete] Вирізати рядок
+      [Insert] Вставити рядок
+      [Esc] Назад
+      [Ctrl-P] Друк коду</keyMouse>
+
+    <touch>&lt;tap&gt; Вибрати рядок
+      &lt;drag&gt; Перемістити рядок
+      &lt;touchHold&gt; Опції</touch>
+
+  </overlay>
+  <overlay>
+    <id>RowHandleEmptyPasteBuffer</id>
+    <y>Друк коду</y>
+    <x>Копіювати рядок</x>
+    <b>Закрити</b>
+    <a>Перемістити рядок</a>
+    <leftTrigger>Вирізати рядок</leftTrigger>
+    <rightTrigger ghosted="true">Вставити рядок</rightTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Узяти рядок
+      &lt;rightmouse&gt; Вирізати рядок
+      [Enter] Узяти рядок
+      [Tab] Наст. сторінка
+      [Shift][Tab] Попер. сторінка
+      [Delete] Вирізати рядок
+      [Esc] Назад
+      [Ctrl-P] Друк коду</keyMouse>
+
+    <touch>&lt;tap&gt; Вибрати рядок
+      &lt;drag&gt; Перемістити рядок
+      &lt;touchHold&gt; Опції</touch>
+    
+  </overlay>
+  <overlay>
+    <id>RowMove</id>
+    <y>Друк коду</y>
+    <x></x>
+    <b>Закрити</b>
+    <leftStick>Пріоритет рядка</leftStick>
+    <a>Покласти рядок тут</a>
+    <bottom></bottom>
+
+    <keyMouse>[uparrow] Вище
+      [downarrow] Нижче
+      [rightarrow] Зсунути праворуч
+      [leftarrow] Зсунути ліворуч
+      [Enter] Поставити тут
+      [Ctrl-P] Друк коду</keyMouse>
+
+    <touch>&lt;tap&gt; Вибрати рядок
+      &lt;drag&gt; Перемістити рядок
+      &lt;touchHold&gt; Опції</touch>
+    
+  </overlay>
+  <overlay>
+    <id>Tile</id>
+    <y>Довідка</y>
+    <x>Видалити плитку</x>
+    <b>Закрити</b>
+    <a>Змінити плитку</a>
+    <leftTrigger>Видалити плитку</leftTrigger>
+    <bottom></bottom>
+
+    <keyMouse>&lt;leftmouse&gt; Додати/змінити плитку
+      &lt;rightmouse&gt; Видалити плитку
+      [Enter] Додати/змінити плитку
+      [Tab] Наст. сторінка
+      [Shift][Tab] Попер. сторінка
+      [Delete] Видалити плитку
+      [Esc] Назад
+      [Ctrl-P] Друк коду</keyMouse>
+
+    <touch>&lt;tap&gt; Додати/змінити плитку
+      &lt;touchHold&gt; Опції</touch>
+  </overlay>
+  <overlay>
+    <id>EditWorldParameters</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Вибрати</a>
+    <bottom>Налаштування світу</bottom>
+  </overlay>
+  <overlay>
+    <id>EditObjectParameters</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom>Параметри персонажа</bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridCheckbox</id>
+    <y></y>
+    <x></x>
+    <b>Вийти</b>
+    <a>Змінити</a>
+    <dpadVertical>Інший параметр</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridPictureList</id>
+    <y></y>
+    <x></x>
+    <b>Вийти</b>
+    <a></a>
+    <dpadHorizontal>Вліво/вправо - змінити</dpadHorizontal>
+    <dpadVertical>Інший параметр</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>UIGridTextList</id>
+    <y></y>
+    <x></x>
+    <b>Вийти</b>
+    <a>Наступний варіант</a>
+    <dpadVertical>Інший параметр</dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>PreGame</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <dpadHorizontal></dpadHorizontal>
+    <dpadVertical></dpadVertical>
+    <bottom></bottom>
+  </overlay>
+  <overlay>
+    <id>PreGameDescription</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a>Почати гру</a>
+    <dpadHorizontal></dpadHorizontal>
+    <dpadVertical></dpadVertical>
+    <bottom>Натисни &lt;a&gt;, щоб почати</bottom>
+
+    <keyMouse>[Enter] Почати гру</keyMouse>
+    <keyMouseBottom>Натисни [Enter], щоб почати</keyMouseBottom>
+    <touchBottom>Торкнися тут, щоб почати</touchBottom>
+  </overlay>
+
+  <overlay>
+    <id>ModularMenu</id>
+    <a>Вибрати</a>
+    <leftStick>Змінити вибір</leftStick>
+  </overlay>
+  <overlay>
+    <id>ModularPictureList</id>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Змінити параметр
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCameraMode</id>
+    <dpadHorizontal>Змінити вибір</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Змінити камеру
+      [X] Задати камеру
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCheckbox</id>
+    <a>Змінити</a>
+    <keyMouse>[Enter] Змінити
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularNextLevel</id>
+    <a>Змінити</a>
+    <keyMouse>[Enter] Змінити
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularSlider</id>
+    <dpadHorizontal>Змінити значення</dpadHorizontal>
+    <keyMouse>[leftarrow][rightarrow] Змінити значення
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularRadioBox</id>
+    <a>Змінити</a>
+    <keyMouse>[Enter] Змінити вибір
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCheckboxList</id>
+    <a>Змінити</a>
+    <b>Готово</b>
+    <keyMouse>[uparrow][downarrow] Вибрати мітку
+      [Enter] Увімк./вимк. мітку
+      [Esc] Назад</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularButtonElement</id>
+    <a>Історія змін</a>
+    <x>Стерти історію</x>
+    <keyMouse>[A] Історія змін
+      [X] Стерти історію
+      [Esc] Назад</keyMouse>
+  </overlay>
+
+</XmlOverlayData>

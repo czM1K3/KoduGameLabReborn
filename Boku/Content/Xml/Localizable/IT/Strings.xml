@@ -7,7 +7,7 @@
     <balloon>Mongolfiera</balloon>
     <bigYucca1>Albero</bigYucca1>
     <boku>Kodu</boku>
-    <bullet>Siluro</bullet>
+    <bullet>Munizioni</bullet>
     <cloud>Nuvola</cloud>
     <castle>Castello</castle>
     <coin>Moneta</coin>
@@ -29,7 +29,7 @@
     <popsy>Popsy</popsy>
     <puck>Puck</puck>
     <pushPad>Push Pad</pushPad>
-    <rock>Roccia</rock>
+    <rock>Sasso</rock>
     <rockLowValue>Ignea</rockLowValue>
     <rockHighValue>Sedimentaria</rockHighValue>
     <rockLowValueUnknown>Sconosciuta (Ignea)</rockLowValueUnknown>
@@ -39,7 +39,7 @@
     <sputnik>Sputnik</sputnik>
     <star>Stella</star>
     <stick>Stick</stick>
-    <sub>Sub</sub>
+    <sub>Sottomarino</sub>
     <swimFish>Pesce</swimFish>
     <turtle>Tartaruga</turtle>
     <terraCannon>Cannone</terraCannon>
@@ -52,12 +52,12 @@
     <yucca1>Albero</yucca1>
     <yucca2>Albero</yucca2>
     <yucca3>Albero</yucca3>
-    <pathGeneric>piano</pathGeneric>
+    <pathGeneric>semplice</pathGeneric>
     <pathRoad>strada</pathRoad>
     <pathWall>muro</pathWall>
-    <pathVeggie>siepe</pathVeggie>
+    <pathVeggie>flora</pathVeggie>
     <rover>Rover</rover>
-    <clam>Conchiglia</clam>
+    <clam>Vongola</clam>
     <lilypad>Ninfea</lilypad>
     <seagrass>Alga</seagrass>
     <octopus>Piovra</octopus>
@@ -73,9 +73,9 @@
     <red>Rosso</red>
     <green>Verde</green>
     <blue>Blu</blue>
-    <orange>Arancio</orange>
+    <orange>Arancione</orange>
     <yellow>Giallo</yellow>
-    <purple>Porpora</purple>
+    <purple>Viola</purple>
     <pink>Rosa</pink>
     <brown>Marrone</brown>
   </colorNames>
@@ -83,32 +83,66 @@
   <tutorial>
     <continue>Continua</continue>
     <back>Indietro</back>
-    <exitTutorial>Esci dalla guida</exitTutorial>
+    <exitTutorial>Esci dal tutorial</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Accedi</signInTitle>
+    <signOutTitle>Disconnetti</signOutTitle>
+    <newUserTitle>Nuovo autore</newUserTitle>
+    
+    <creator>Autore</creator>
+    <currentlySignedInAs>Accesso effettuato come :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>PIN non valido</pinError>
+    <pinTooShort>Troppo corto, servono 4 cifre.</pinTooShort>
+    <pinTooSimple>Troppo semplice.</pinTooSimple>
+
+    <keepSignedIn>Resta connesso quando chiudo Kodu.</keepSignedIn>
+
+    <ok>OK</ok>
+    <cancel>Annulla</cancel>
+    <signOut>Disconnetti</signOut>
+
+    <helpText>Benvenuto nella pagina di accesso di Kodu.  Qui puoi creare un nuovo account o accedere a uno che hai già.
+
+Per creare un nuovo account, scegli un nome Autore e un PIN.  Il nome Autore apparirà sui mondi che crei.  Così potrai trovare i tuoi mondi sia in Kodu sia sul sito della comunità di Kodu.  Per la tua sicurezza online scegli come nome Autore solo il tuo nome o, meglio ancora, un soprannome.  Non usare il cognome, l'indirizzo email o altre informazioni che potrebbero farti riconoscere online, perché questo nome sarà visibile se decidi di caricare mondi sul sito della comunità di Kodu.
+
+Il PIN deve avere 4 cifre.  È la tua password segreta.  Sequenze semplici come 1111 o 1234 non vengono accettate.
+
+Dopo aver creato un account puoi accedere con lo stesso nome Autore e PIN.
+
+Puoi anche non creare un account.  In quel caso, clicca su 'OK' e accederai con l'account Ospite.
+
+Puoi creare un nuovo account in qualsiasi momento, scegliendo un nuovo nome Autore e un PIN.</helpText>
+
+    <helpTextShort>Per la tua sicurezza online scegli come nome Autore solo il tuo nome o, meglio ancora, un soprannome.  Non usare il cognome, l'indirizzo email o altre informazioni che potrebbero farti riconoscere online.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>RIPRENDI</resume>
     <new>NUOVO MONDO</new>
     <play>CARICA MONDO</play>
+    <import>IMPORTA DA DESKTOP</import>
     <options>OPZIONI</options>
     <help>AIUTO</help>
     <exit>ESCI DA KODU</exit>
+    <paused>Kodu è in pausa.  Ripristina la larghezza intera per riprendere.</paused>
   </mainMenu>
 
   <programming>
     <page>Pagina</page>
     <back>Indietro</back>
     <save>Salva</save>
-    <fullScreen>Tutto schermo</fullScreen>
-    <thoughtBalloonSequential>Fumetto, scegli la linea sequenzialmente</thoughtBalloonSequential>
-    <thoughtBalloonRandom>Fumetto, scegli la linea casualmente</thoughtBalloonRandom>
+    <fullScreen>Schermo intero</fullScreen>
+    <thoughtBalloonSequential>Fumetto, frasi in ordine</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Fumetto, frasi a caso</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Match as soon as I hear.</triggerAtBeginning>
-    <triggerAtEnd>Match after I've heard.</triggerAtEnd>
+    <triggerAtBeginning>Reagisci appena sento.</triggerAtBeginning>
+    <triggerAtEnd>Reagisci dopo che ho sentito.</triggerAtEnd>
 
-    <when>Quando</when>
-    <do>Fai</do>
+    <when>QUANDO</when>
+    <do>FAI</do>
 
     <help>Aiuto</help>
     <cutTile>Taglia Tassello</cutTile>
@@ -123,23 +157,23 @@
   </programming>
 
   <miniHub>
-    <minihub>Menu principale</minihub>
-    <emptyLevel>Nuovo mondo vuoto</emptyLevel>
-    <reset>Gioca</reset>
-    <edit>Edit mondo</edit>
-    <save>Salva mondo</save>
+    <minihub>Menu Home</minihub>
+    <emptyLevel>Nuovo mondo</emptyLevel>
+    <reset>Gioca nel mondo</reset>
+    <edit>Modifica mondo</edit>
+    <save>Salva il mio mondo</save>
     <load>Carica mondo</load>
-    <print>Stampa codice per il livello</print>
+    <print>Stampa il Kode del livello</print>
     <quit>Esci al menu principale</quit>
 
     </miniHub>
 
   <toolBar>
-    <home>Menu principale</home>
+    <home>Menu Home</home>
     <runGame>Gioca</runGame>
     <cameraMove>Posiziona e Ruota la Telecamera</cameraMove>
-    <objectEdit>Aggiungi, Edita e Programma un Oggetto</objectEdit>
-    <paths>Aggiungi ed Edita un Percorso</paths>
+    <objectEdit>Aggiungi, modifica e programma oggetti</objectEdit>
+    <paths>Aggiungi e modifica percorsi</paths>
     <terrainPaint>Dipingi il Terreno con un Materiale</terrainPaint>
     <terrainRaiseLower>Rialza e Abbassa il Terreno</terrainRaiseLower>
     <terrainSmoothLevel>Liscia e Livella il Terreno</terrainSmoothLevel>
@@ -154,6 +188,7 @@
     <worldTweak>Cambia le impostazioni del mondo</worldTweak>
     <paste>Incolla</paste>
     <empty>vuoto</empty>
+    <rename>Rinomina</rename>
 
     <program>Programma</program>
     <objectTweak>Cambia Impostazioni</objectTweak>
@@ -167,10 +202,10 @@
     <rotationValue>Rotazione</rotationValue>
     <heightValue>Altezza</heightValue>
 
-    <addNodePlain>Aggiungi Percorso in Piano</addNodePlain>
+    <addNodePlain>Aggiungi percorso semplice</addNodePlain>
     <addNodeRoad>Aggiungi Strada</addNodeRoad>
     <addNodeWall>Aggiungi Muro</addNodeWall>
-    <addNodeFlora>Aggiungi Vegetazione</addNodeFlora>
+    <addNodeFlora>Aggiungi flora</addNodeFlora>
 
     <addMore>Aggiungi Altri Nodi</addMore>
     <type>Cambia Tipo</type>
@@ -193,51 +228,52 @@
     <date>Data</date>
 
     <title>TITOLO</title>
-    <tags>Tags</tags>
+    <tags>Tag</tags>
     <creator>AUTORE</creator>
     <description>DESCRIZIONE</description>
-    <editTags>Modifica Tags</editTags>
+    <editTags>Modifica tag</editTags>
     <delete>Elimina</delete>
     <sortBy>Ordine:</sortBy>
-    <authoredBy>per</authoredBy>
+    <authoredBy>di</authoredBy>
     <playLevel>Gioca</playLevel>
-    <editLevel>Edita</editLevel>
+    <editLevel>Modifica</editLevel>
     <export>Esporta</export>
     <exportDialogTitle>Dove desideri esportare il tuo file?</exportDialogTitle>
     <exportMultiDialogTitle>Dove vuoi esportare il tuo file (inclusi tutti i livelli allegati)?</exportMultiDialogTitle>
     <videoOut>Uscita Video</videoOut>
     <attach>Allega</attach>
     <back>Indietro</back>
-    <showMyWorlds>Miei Mondi</showMyWorlds>
-    <showDownloads>Downloads</showDownloads>
+    <showMyWorlds>I miei mondi</showMyWorlds>
+    <showDownloads>Scaricati</showDownloads>
     <showLessons>Lezioni</showLessons>
     <showSamples>Esempi</showSamples>
     <showStarterWorlds>Principianti</showStarterWorlds>
-    <showAll>Tutto</showAll>
+    <showAll>Tutti</showAll>
 
     <sortDate>Data</sortDate>
     <sortCreator>Autore</sortCreator>
     <sortTitle>Titolo</sortTitle>
+    <sortRank>Voto</sortRank>
 
     <loadingLevelMessage>Caricamento Mondo, Attendere...</loadingLevelMessage>
     <deletingLevelMessage>Cancellazione Mondo, Attendere...</deletingLevelMessage>
 
-    <levelNotFirstMessage>Questo livello non na altri collegati.  Vuoi caricare il primo livello della catena?</levelNotFirstMessage>
+    <levelNotFirstMessage>Ci sono altri livelli collegati a questo.  Vuoi caricare il primo livello della catena?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Questo livello fa parte di una catena che contiene dei collegamenti danneggiati - qualche livello potrebbe non essere correttamente collegato.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>Non puoi create collagamenti circolari di livelli.  Collega un livello che non è già parte di questa catena.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Questo livello è già collegato.  Se procedi, il collgamento esistente verrà rimosso.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>Rilevata un nuovo nome o una nuova versione.
+    <levelChainHasCycleMessage>Non puoi creare collegamenti circolari tra livelli.  Collega un livello che non fa già parte di questa catena.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>C'è già un collegamento a questo livello.  Se procedi, il collegamento precedente verrà rimosso.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Rilevato un nuovo nome o una nuova versione.
       Vuoi conservare i collegamenti agli altri livelli?
-      Scegliendo ‘No’ verranno eliminati tutti i link da e verso questo livello.</preserveLinksMessage>
-    <brokenLevelExportMessage>Questo livello contiene collegamenti danneggiati.  Edita il livello e correggi o rimuovi i collegamenti prima di esportare il file.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>Questo livello contiene collegamenti danneggiati.  Edita il livello e correggi o rimuovi i collegamenti prima di condividere il file.</brokenLevelShareMessage>
+      Scegliendo ‘No’ verranno eliminati tutti i collegamenti da e verso questo livello.</preserveLinksMessage>
+    <brokenLevelExportMessage>Questo livello contiene collegamenti danneggiati.  Modifica il livello e correggi o rimuovi i collegamenti prima di esportarlo.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Questo livello contiene collegamenti danneggiati.  Modifica il livello e correggi o rimuovi i collegamenti prima di condividerlo.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Questo livello aveva altri livelli collegati.  Tutti i livelli collegati sono stati scaricati.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
     <saveRequiredBeforeLink>Questo livello contiene modifiche non salvate.  Salvare adesso e continuare?</saveRequiredBeforeLink>
-    <nextLevelNotFound>E' stato eseguito un tassello di un "livello successivo", ma la proprietà corrispondente è mancante o non valida.  Correggi il collegamento o prova a scaricare nuovamente il livello.</nextLevelNotFound>
-    <previousLevelNotFound>E' stato eseguito un tassello di un "livello precedente", ma questo livello non è collegato ad un altro (oppure il collegamento non è valido).  Correggi il collegamento o prova a scaricare nuovamente il livello.</previousLevelNotFound>  
+    <nextLevelNotFound>È stato eseguito un tassello "livello successivo", ma il livello successivo di questo mondo manca o non è valido.  Correggi il collegamento o prova a scaricare di nuovo il livello.</nextLevelNotFound>
+    <previousLevelNotFound>È stato eseguito un tassello "livello precedente", ma nessun livello è collegato a questo (oppure il collegamento non è valido).  Correggi il collegamento o prova a scaricare di nuovo il livello.</previousLevelNotFound>  
   </inGame>
 
   <tools>
@@ -247,7 +283,7 @@
     <addTool>Materiale</addTool>
     <waterAdd>Acqua</waterAdd>
     <delObjTool>Elimina Oggetti</delObjTool>
-    <tooManyLights>Mi spiace, ma non puoi aggiungere un'altra luce.  Tu puoi avere non più di 8 luci per mondo.</tooManyLights>
+    <tooManyLights>Mi spiace, non puoi aggiungere un'altra luce.  Puoi avere al massimo 8 luci per mondo.</tooManyLights>
     <balloonText>
 &lt;y&gt; Programma
 &lt;a&gt; Prendi</balloonText>
@@ -260,28 +296,28 @@
   </tools>
 
   <editWorldParams>
-    <changeHistoryTitle>Modifica Storia</changeHistoryTitle>
+    <changeHistoryTitle>Cronologia modifiche</changeHistoryTitle>
     <viewHistory>Mostra</viewHistory>
     <clearHistory>Elimina Tutto</clearHistory>
-    <noHistory>Non c'è storia per questo mondo.</noHistory>
+    <noHistory>Non c'è una cronologia per questo mondo.</noHistory>
 
     <glassWallsCheckbox>Muri di Cristallo</glassWallsCheckbox>
-    <cameraMode>Modo Telecamera</cameraMode>
+    <cameraMode>Modalità telecamera</cameraMode>
     <cameraModeFixedPosition>Posizione Fissa</cameraModeFixedPosition>
     <cameraModeFixedOffset>Offset Fisso</cameraModeFixedOffset>
     <cameraModeFree>Libera</cameraModeFree>
-    <startingCameraCheckbox>Avvia telecamera</startingCameraCheckbox>
+    <startingCameraCheckbox>Telecamera iniziale</startingCameraCheckbox>
     <setCamera>Imposta Telecamera</setCamera>
     <cameraSpringStrength>Elasticità Telecamera</cameraSpringStrength>
     <showCompassCheckbox>Mostra Bussola</showCompassCheckbox>
     <showResourceMeterCheckbox>Mostra Consumo Risorse</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>Abilita Limitatore di Risorse</enableResourceLimitingCheckbox>
     <waveHeight>Altezza dell'Onda</waveHeight>
-    <waterStrength>Forza dell'Onda</waterStrength>
+    <waterStrength>Forza dell'acqua</waterStrength>
     <skyPictureList>Cielo</skyPictureList>
     <lightRigPictureList>Illuminazione</lightRigPictureList>
-    <windMin>Min Brezza</windMin>
-    <windMax>Max Brezza</windMax>
+    <windMin>Brezza minima</windMin>
+    <windMax>Brezza massima</windMax>
 
     <preGame>Inizia il Gioco con:</preGame>
     <nothing>Nulla</nothing>
@@ -293,21 +329,22 @@
     <debugPathFollow>Debug Sequenza Percorso</debugPathFollow>
     <debugDisplayCollisions>Debug Mostra Info Collisione</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Debug Linee di Vista e Suono</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Debug pagina di programmazione corrente</debugDisplayCurrentPage>
     <foleyVolume>Volume Effetti</foleyVolume>
     <musicVolume>Volume Musica</musicVolume>
 
     <scoreVisibility>Visibilità punteggio: </scoreVisibility>
     <scorePersistence>Persistenza punteggio: </scorePersistence>
-    <loudLabel>Indicazione e sonoro</loudLabel>
-    <loud>Sonoro</loud>
-    <quietLabel>Solo indicazione</quietLabel>
-    <quiet>Senza suono</quiet>
+    <loudLabel>Animato con etichetta</loudLabel>
+    <loud>Animato</loud>
+    <quietLabel>Semplice con etichetta</quietLabel>
+    <quiet>Semplice</quiet>
     <on>Acceso</on>
     <off>Spento</off>
 
     <guiButtonVisibility>Visibilità pulsanti grafici: </guiButtonVisibility>
-    <labeledButton>Titolo</labeledButton>
-    <solidButton>Nessun titolo</solidButton>
+    <labeledButton>Con testo</labeledButton>
+    <solidButton>Senza testo</solidButton>
     
     <showVirtualController>Mostra controller virtuale</showVirtualController>
 
@@ -354,8 +391,10 @@
   <editObjectParams>
     <help>Aiuto</help>
     <back>Indietro</back>
-    <pushRange>Portata della pressione</pushRange>
-    <pushStrength>Intensità della pressione</pushStrength>
+    <pushRange>Portata della spinta</pushRange>
+    <pushStrength>Forza della spinta</pushStrength>
+    <renameTitle>Rinomina questo personaggio</renameTitle>
+    <rename>Rinomina</rename>
     <lightrange>Portata della Luce</lightrange>
     <immobile>Immobile</immobile>
     <invulnerable>Invulnerabile</invulnerable>
@@ -367,42 +406,45 @@
     <nearByDistance>Campo del 'Vicino a'</nearByDistance>
     <farAwayDistance>Campo del 'Distante da'</farAwayDistance>
     <showSensors>Mostra i Sensori</showSensors>
-    <showHitPoints>Mostra i Punti da colpire</showHitPoints>
-    <maxHitPoints>Max Punti da colpire</maxHitPoints>
+    <showHitPoints>Mostra punti salute</showHitPoints>
+    <maxHitPoints>Max punti salute</maxHitPoints>
     <camouflaged>Camuffamento</camouflaged>
     <kickStrength>Forza del Calcio</kickStrength>
     <kickRate>Frequenza del Calcio</kickRate>
     <reScale>Scala delle Dimensioni</reScale>
+    <holdDistance>Distanza di presa</holdDistance>
     <movementSpeedMultiplier>Coefficiente Velocità Lineare</movementSpeedMultiplier>
     <turningSpeedMultiplier>Coefficiente Velocità Angolare</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Coefficiente Accelerazione Lineare</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Coefficiente Accelerazione Angolare</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Coefficiente Velocità Verticale</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Coefficiente Accelerazione Verticale</verticalAccelerationMultiplier>
     <bounciness>Capacità di Rimbalzo</bounciness>
     <friction>Attrito</friction>
 
-    <blipDamage>Potere Distruttivo Blip</blipDamage>
+    <blipDamage>Danno blip</blipDamage>
     <blipReloadTime>Tempo di ricarica Blip</blipReloadTime>
     <blipSpeed>Velocità Blip</blipSpeed>
-    <blipRange>Campo Blip</blipRange>
-    <blipsInAir>Blip per Volta</blipsInAir>
+    <blipRange>Gittata blip</blipRange>
+    <blipsInAir>Blip contemporanei</blipsInAir>
 
-    <missileDamage>Potere Distruttivo Missile</missileDamage>
-    <missileReloadTime>Tempo di ricarica Missile Reload</missileReloadTime>
+    <missileDamage>Danno missile</missileDamage>
+    <missileReloadTime>Ricarica missile</missileReloadTime>
     <missileSpeed>Velocità Missile</missileSpeed>
-    <missileRange>Campo Missile</missileRange>
-    <missilesInAir>Missili per Volta</missilesInAir>
+    <missileRange>Gittata missile</missileRange>
+    <missilesInAir>Missili contemporanei</missilesInAir>
     <missileTrails>Scia del Missile</missileTrails>
 
     <shieldEffects>Effetti Scudo</shieldEffects>
     <invisible>Invisibile</invisible>
-    <ignored>Spettro</ignored>
+    <ignored>Fantasma</ignored>
 
     <glowAmt>Intensità Bagliore</glowAmt>
     <glowLights>Intensità Luce Bagliore</glowLights>
     <glowEmission>Emissione Bagliore</glowEmission>
     <displayLOS>Debug Linee verso le Barriere</displayLOS>
     <displayLOP>Debug Linee di Vista e Suono</displayLOP>
+    <displayCurrentPage>Mostra la pagina di programmazione corrente.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -410,11 +452,17 @@
     <showToolTips>Mostra Suggerimenti</showToolTips>
     <showHints>Mostra Indizi</showHints>
     <restoreDisabledHints>Ripristina Indizi Disabilitati</restoreDisabledHints>
-    <modalToolMenu>Gamepad Menu sempre in Primo Piano</modalToolMenu>
-    <helpLevel>Info sul numero di Overlays</helpLevel>
+    <showFramerate>Mostra FPS</showFramerate>
+    <modalToolMenu>Menu strumenti del gamepad modale</modalToolMenu>
+    <buttonIcons>Icone dei pulsanti del gamepad</buttonIcons>
+    <buttonIconsAuto>Come il controller</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Quantità di aiuto</helpLevel>
     <lowHelp>Nessuno</lowHelp>
-    <midHelp>Qualcuno</midHelp>
-    <highHelp>Tutti</highHelp>
+    <midHelp>Un po'</midHelp>
+    <highHelp>Tutto</highHelp>
+    <language>Lingua</language>
     <invertYAxis>
       Inverti Stick per Bot Su/Giù:
     </invertYAxis>
@@ -428,25 +476,28 @@
       Inverti Stick per Rotazione Telecamera:
     </invertCamX>
     <terrainSpeed>Velocità Editing Terreno</terrainSpeed>
-    <uiVolume>Volume Utente</uiVolume>
+    <uiVolume>Volume interfaccia</uiVolume>
     <foleyVolume>Volume Effetti</foleyVolume>
     <musicVolume>Volume Musica</musicVolume>
     <viewCodeOfConduct>Codice di Comportamento</viewCodeOfConduct>
     <viewPrivacyStatement>Trattamento della Privacy</viewPrivacyStatement>
     <viewEULA>Accordo di Licenza con l'Utente Finale</viewEULA>
     <viewButtonLabel>Visualizza</viewButtonLabel>
-    <showTutorialDebug>Mostra la guida su come individuare gli errori.</showTutorialDebug>
+    <showTutorialDebug>Mostra info di debug del tutorial.</showTutorialDebug>
+    <changeLanguageMessage>Per cambiare lingua devi chiudere e riavviare Kodu.  Vuoi uscire da Kodu?</changeLanguageMessage>
+    <noContinue>No, continua</noContinue>
+    <yesQuitKodu>Sì, esci da Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
     <edit>Modifica questo Mondo</edit>
-    <browse>Menu Principale</browse>
+    <browse>Menu Home</browse>
     <restart>Riavvia il Mondo</restart>
     <team>Team</team>
   </gameOver>
 
   <textDialog>
-    <saveChangesPrompt>Salvo le modifiche?</saveChangesPrompt>
+    <saveChangesPrompt>Salvare le modifiche?</saveChangesPrompt>
     <deletePrompt>Eliminare questo mondo?</deletePrompt>
     <deleteLinkedPrompt>Questo livello è collegato ad altri.  Cancellandolo verranno rimossi questi collegamenti.  Continuare?</deleteLinkedPrompt>
     <linkedLevelExport>Questo livello è collegato ad altri.  Tutti i livelli collegati verranno esportati.</linkedLevelExport>
@@ -460,7 +511,7 @@
     <cancel>Annulla</cancel>
     <discard>Scarta</discard>
     <delete>Elimina</delete>
-    <signOut>Esci</signOut>
+    <signOut>Disconnetti</signOut>
     <yes>Sì</yes>
     <no>No</no>
   </textDialog>
@@ -469,12 +520,19 @@
     <aButton>
       <alias>a</alias>
       <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
       <alias>a bottone</alias>
       <alias>bottonea</alias>
       <alias>bottone a</alias>
     </aButton>
     <bButton>
       <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
       <alias>bbottone</alias>
       <alias>b bottone</alias>
       <alias>bottoneb</alias>
@@ -482,6 +540,10 @@
     </bButton>
     <xButton>
       <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
       <alias>xbottone</alias>
       <alias>x bottone</alias>
       <alias>bottonex</alias>
@@ -489,12 +551,21 @@
     </xButton>
     <yButton>
       <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
       <alias>ybottone</alias>
       <alias>y bottone</alias>
       <alias>bottoney</alias>
       <alias>bottone y</alias>
     </yButton>
     <leftStick>
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
       <alias>ss</alias>
       <alias>sx stick</alias>
       <alias>sxstick</alias>
@@ -502,6 +573,11 @@
       <alias>stick sinistro</alias>
     </leftStick>
     <rightStick>
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
       <alias>ds</alias>
       <alias>dx stick</alias>
       <alias>dxstick</alias>
@@ -509,6 +585,15 @@
       <alias>stick destro</alias>
     </rightStick>
     <leftShoulder>
+      <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
       <alias>sb</alias>
       <alias>sx shoulder</alias>
       <alias>sxshoulder</alias>
@@ -520,6 +605,15 @@
       <alias>bumper sinistro</alias>
     </leftShoulder>
     <rightShoulder>
+      <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
       <alias>db</alias>
       <alias>dx shoulder</alias>
       <alias>dxshoulder</alias>
@@ -531,6 +625,11 @@
       <alias>bumper destro</alias>
     </rightShoulder>
     <leftTrigger>
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
       <alias>st</alias>
       <alias>sx trigger</alias>
       <alias>sxtrigger</alias>
@@ -538,6 +637,11 @@
       <alias>trigger sinistro</alias>
     </leftTrigger>
     <rightTrigger>
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
       <alias>dt</alias>
       <alias>dx trigger</alias>
       <alias>dxtrigger</alias>
@@ -545,38 +649,58 @@
       <alias>trigger destro</alias>
     </rightTrigger>
     <dpadUpDown>
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
       <alias>dpadsugiù</alias>
       <alias>dpad su giù</alias>
       <alias>dpadverticale</alias>
       <alias>dpad verticale</alias>
     </dpadUpDown>
     <dpadUp>
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
       <alias>dpadsu</alias>
       <alias>dpad su</alias>
     </dpadUp>
     <dpadDown>
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
       <alias>dpadgiù</alias>
       <alias>dpad giù</alias>
     </dpadDown>
     <dpadRightLeft>
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
       <alias>dpaddxsx</alias>
       <alias>dpad dx sx</alias>
       <alias>dpadorizzontale</alias>
       <alias>dpad orizzontale</alias>
     </dpadRightLeft>
     <dpadRight>
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
       <alias>dpaddx</alias>
       <alias>dpad dx</alias>
     </dpadRight>
     <dpadLeft>
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
       <alias>dpadsx</alias>
       <alias>dpad sx</alias>
     </dpadLeft>
     <start>
+      <alias>start</alias>
+      <alias>start button</alias>
       <alias>avvia</alias>
       <alias>bottone avvio</alias>
     </start>
     <back>
+      <alias>back</alias>
+      <alias>back button</alias>
       <alias>indietro</alias>
       <alias>bottone indietro</alias>
     </back>
@@ -586,21 +710,31 @@
 
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
       <alias>mela</alias>
       <alias>frutto</alias>
     </apple>
     <ball>
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
       <alias>palla</alias>
       <alias>pallone</alias>
     </ball>
     <balloon>
+      <alias>balloon</alias>
       <alias>mongolfiera</alias>
     </balloon>
     <blimp>
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
       <alias>dirigibile</alias>
       <alias>aerostato</alias>
     </blimp>
     <boat>
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
       <alias>barca</alias>
       <alias>nave</alias>
       <alias>robot flottante</alias>
@@ -609,77 +743,136 @@
       <alias>kodu</alias>
     </boku>
     <bullet>
+      <alias>bullet</alias>
       <alias>proiettile</alias>
     </bullet>
     <castle>
+      <alias>castle</alias>
       <alias>castello</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>vongola</alias>
+    </clam>
     <cloud>
+      <alias>cloud</alias>
       <alias>nuvola</alias>
     </cloud>
     <coin>
+      <alias>coin</alias>
       <alias>moneta</alias>
     </coin>
     <cursor>
+      <alias>cursor</alias>
       <alias>cursore</alias>
     </cursor>
     <drum>
+      <alias>drum</alias>
       <alias>tamburo</alias>
     </drum>
     <factory>
+      <alias>factory</alias>
       <alias>fabbrica</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>ventilatore</alias>
+    </fan>
     <fastbot>
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
       <alias>robot veloce</alias>
       <alias>monociclo</alias>
     </fastbot>
     <flyfish>
+      <alias>flyfish</alias>
       <alias>pesce volante</alias>
     </flyfish>
     <heart>
+      <alias>heart</alias>
       <alias>cuore</alias>
     </heart>
     <hut>
+      <alias>hut</alias>
       <alias>capanna</alias>
     </hut>
     <iceBerg>
+      <alias>iceBerg</alias>
       <alias>iceberg</alias>
     </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>inchiostro</alias>
+      <alias>spruzzo d'inchiostro</alias>
+    </inkjet>
     <jet>
       <alias>jet</alias>
     </jet>
     <light>
+      <alias>light</alias>
       <alias>luce</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>ninfea</alias>
+    </lilypad>
     <mine>
+      <alias>mine</alias>
       <alias>mina</alias>
     </mine>
     <missile>
+      <alias>ammo</alias>
+      <alias>missile</alias>
       <alias>munizione</alias>
     </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>piovra</alias>
+      <alias>polpo</alias>
+    </octopus>
     <pad>
       <alias>pad</alias>
       <alias>pushpad</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>tubo</alias>
+    </pipe>
     <puck>
       <alias>puck</alias>
     </puck>
     <rock>
+      <alias>rock</alias>
       <alias>sasso</alias>
     </rock>
     <rockLowValue>
+      <alias>rockLowValue</alias>
       <alias>roccia basso valore</alias>
     </rockLowValue>
     <rockHighValue>
+      <alias>rockHighValue</alias>
       <alias>roccia alto valore</alias>
     </rockHighValue>
     <rockLowValueUnknown>
+      <alias>rockLowValueUnknown</alias>
       <alias>roccia basso valore sconosciuta</alias>
     </rockLowValueUnknown>
     <rockHighValueUnknown>
+      <alias>rockHighValueUnknown</alias>
       <alias>roccia alto valore sconosciuta</alias>
     </rockHighValueUnknown>
     <rockUnknown>
+      <alias>rockUnknown</alias>
       <alias>roccia sconosciuta</alias>
     </rockUnknown>
     <satellite>
@@ -687,31 +880,52 @@
       <alias>sputnik</alias>
     </satellite>
     <saucer>
+      <alias>saucer</alias>
       <alias>disco volante</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>alga</alias>
+      <alias>alghe</alias>
+    </seagrass>
     <star>
+      <alias>star</alias>
       <alias>stella</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>stella marina</alias>
+    </starfish>
     <stick>
       <alias>stick</alias>
       <alias>stickboy</alias>
     </stick>
     <sub>
       <alias>sub</alias>
+      <alias>subbot</alias>
       <alias>robot subacqueo</alias>
+      <alias>sottomarino</alias>
     </sub>
     <swimfish>
-      <alias>pesce</alias>
       <!--<alias>swimfish</alias>-->
+      <alias>fish</alias>
+      <alias>swimfish</alias>
+      <alias>pesce</alias>
     </swimfish>
     <terracannon>
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
       <alias>cannone</alias>
       <alias>cannone terra-terra</alias>
     </terracannon>
     <tree>
+      <alias>tree</alias>
       <alias>albero</alias>
     </tree>
     <turtle>
+      <alias>turtle</alias>
       <alias>tartaruga</alias>
     </turtle>
     <rover>
@@ -720,183 +934,258 @@
     <wisp>
       <alias>wisp</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
+      <alias>play</alias>
       <alias>gioca</alias>
     </play>
     <homeMenu>
+      <alias>homeMenu</alias>
       <alias>menu principale</alias>
+      <alias>menu home</alias>
     </homeMenu>
     <cameraMove>
+      <alias>cameraMove</alias>
       <alias>muovi telecamera</alias>
     </cameraMove>
     <objectEdit>
+      <alias>objectEdit</alias>
       <alias>edit oggetto</alias>
     </objectEdit>
     <objectSettings>
+      <alias>objectSettings</alias>
       <alias>impostazioni oggetto</alias>
     </objectSettings>
     <paths>
+      <alias>paths</alias>
       <alias>percorsi</alias>
     </paths>
     <terrainPaint>
+      <alias>terrainPaint</alias>
       <alias>dipintura terreno</alias>
     </terrainPaint>
     <terrainUpDown>
+      <alias>terrainUpDown</alias>
       <alias>terreno su/giù</alias>
     </terrainUpDown>
     <terrainSmoothLevel>
+      <alias>terrainSmoothLevel</alias>
       <alias>liscia terreno</alias>
     </terrainSmoothLevel>
     <terrainSpikeyHilly>
+      <alias>terrainSpikeyHilly</alias>
       <alias>terreno collinoso</alias>
     </terrainSpikeyHilly>
     <deleteObjects>
+      <alias>deleteObjects</alias>
       <alias>rimuovi oggetti</alias>
     </deleteObjects>
     <water>
+      <alias>water</alias>
       <alias>acqua</alias>
     </water>
     <worldSettings>
+      <alias>worldSettings</alias>
       <alias>impostazioni mondo</alias>
     </worldSettings>
     <waterType>
+      <alias>waterType</alias>
       <alias>tipo acqua</alias>
     </waterType>
     <materialType>
+      <alias>materialType</alias>
       <alias>tipo materiale</alias>
     </materialType>
     <brushType>
+      <alias>brushType</alias>
       <alias>tipo pennello</alias>
     </brushType>
 
     <heartIcon>
+      <alias>heartIcon</alias>
       <alias>icona cuore</alias>
     </heartIcon>
     <brokenHeartIcon>
+      <alias>brokenHeartIcon</alias>
       <alias>icona cuore spezzato</alias>
     </brokenHeartIcon>
     <reportAbuseIcon>
+      <alias>reportAbuseIcon</alias>
       <alias>icona riporta abusi</alias>
     </reportAbuseIcon>
     <reportAbuseGreyIcon>
+      <alias>reportAbuseGreyIcon</alias>
       <alias>icona grigia riporta abusi</alias>
     </reportAbuseGreyIcon>
 
     <scoreblack>
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
       <alias>punteggio nero</alias>
       <alias>punteggionero</alias>
     </scoreblack>
     <scorewhite>
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
       <alias>punteggio bianco</alias>
       <alias>punteggiobianco</alias>
     </scorewhite>
     <scoregrey>
-      <alias>punteggio grigio</alias>
-      <alias>punteggiogrigio</alias>
       <!--<alias>punteggio gray</alias>
       <alias>punteggiogray</alias>-->
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
+      <alias>punteggio grigio</alias>
+      <alias>punteggiogrigio</alias>
     </scoregrey>
     <scorered>
+      <alias>score red</alias>
+      <alias>scorered</alias>
       <alias>punteggio rosso</alias>
       <alias>punteggiorosso</alias>
     </scorered>
     <scoregreen>
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
       <alias>punteggio verde</alias>
       <alias>punteggioverde</alias>
     </scoregreen>
     <scoreblue>
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
       <alias>punteggio blu</alias>
       <alias>punteggioblu</alias>
     </scoreblue>
     <scoreorange>
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
       <alias>punteggio arancio</alias>
       <alias>punteggioarancio</alias>
+      <alias>punteggio arancione</alias>
     </scoreorange>
     <scorepurple>
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
       <alias>punteggio porpora</alias>
       <alias>punteggioporpora</alias>
+      <alias>punteggio viola</alias>
+      <alias>punteggioviola</alias>
     </scorepurple>
     <scoreyellow>
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
       <alias>punteggio giallo</alias>
       <alias>punteggiogiallo</alias>
     </scoreyellow>
     <scorebrown>
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
       <alias>punteggio marrone</alias>
       <alias>punteggiomarrone</alias>
     </scorebrown>
     <scorepink>
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
       <alias>punteggio rosa</alias>
       <alias>punteggiorosa</alias>
     </scorepink>
 
     <arrowleft>
+      <alias>leftarrow</alias>
+      <alias>left</alias>
       <alias>freccia sinistra</alias>
       <alias>sinistra</alias>
     </arrowleft>
     <arrowright>
+      <alias>rightarrow</alias>
+      <alias>right</alias>
       <alias>freccia destra</alias>
       <alias>destra</alias>
     </arrowright>
     <arrowup>
+      <alias>uparrow</alias>
+      <alias>up</alias>
       <alias>freccia su</alias>
       <alias>su</alias>
     </arrowup>
     <arrowdown>
+      <alias>downarrow</alias>
+      <alias>down</alias>
       <alias>freccia giù</alias>
       <alias>giù</alias>
     </arrowdown>
 
     <keyboard>
+      <alias>keyboard</alias>
       <alias>tastiera</alias>
     </keyboard>
     <mouse>
       <alias>mouse</alias>
     </mouse>
     <leftmouse>
+      <alias>leftmouse</alias>
       <alias>mouse tasto sinistro</alias>
     </leftmouse>
     <middlemouse>
+      <alias>middlemouse</alias>
       <alias>mouse tasto centrale</alias>
     </middlemouse>
     <rightmouse>
+      <alias>rightmouse</alias>
       <alias>mouse tasto destro</alias>
     </rightmouse>
 
     <drag>
+      <alias>drag</alias>
       <alias>trascina</alias>
     </drag>
     <doubleDrag>
+      <alias>doubleDrag</alias>
       <alias>doppio trascinamento</alias>
     </doubleDrag>
     <rotate>
+      <alias>rotate</alias>
       <alias>ruota</alias>
     </rotate>
     <pinch>
+      <alias>pinch</alias>
       <alias>pizzica</alias>
     </pinch>
     <tap>
+      <alias>tap</alias>
       <alias>tocca</alias>
     </tap>
     <doubleTap>
+      <alias>doubleTap</alias>
       <alias>tocco doppio</alias>
     </doubleTap>
     <touchHold>
+      <alias>touchHold</alias>
       <alias>tocca e trattieni</alias>
     </touchHold>
 
     <brushBigger>
+      <alias>brushBigger</alias>
       <alias>pennello più grande</alias>
     </brushBigger>
     <brushSmaller>
+      <alias>brushSmaller</alias>
       <alias>pennello più piccolo</alias>
     </brushSmaller>
 
     <undo>
+      <alias>undo</alias>
       <alias>annulla</alias>
     </undo>
     <redo>
+      <alias>redo</alias>
       <alias>ripeti</alias>
     </redo>
   </buttonAliasStrings>
@@ -907,7 +1196,7 @@
     <insert>Aggiungi Esempio</insert>
     <noDescription><![CDATA[Premi <a> per aggiungere un tassello.]]></noDescription>
     <noLabel>Vuoto</noLabel>
-    <create>Crea un Personaggio Esemplare</create>
+    <create>Crea un personaggio di esempio</create>
     <choose>Scegli</choose>
   </helpCard>
 
@@ -915,11 +1204,11 @@
     <examples>Esempi</examples>
     <change>Modifica</change>
     <add>Aggiungi</add>
-    <group>raggruppa</group>
+    <group>gruppo</group>
     <groupDesc><![CDATA[Premi <a> per altro...]]></groupDesc>
 
     <pageHandleLabel>gestione pagina</pageHandleLabel>
-    <pageHandleDesc><![CDATA[Il tuo programma può avere fino a 12 pagine.  Usa l'azione SWITCH per cambiare pagina.]]></pageHandleDesc>
+    <pageHandleDesc>Il tuo programma può avere fino a 12 pagine.  Usa l'azione CAMBIA per cambiare pagina.</pageHandleDesc>
     <rowHandleLabel>gestione riga</rowHandleLabel>
     <rowHandleDesc><![CDATA[Usa <lt> per tagliare e <rt> per incollare le righe.  La numerazione indica la priorità delle regole.]]></rowHandleDesc>
   </toolTips>
@@ -931,13 +1220,14 @@
     <name>Nome : </name>
     <description>Descrizione : </description>
     <version>v</version>
-    <tags>Tags :</tags>
-    <noTags>Nessuna</noTags>
+    <tags>Tag :</tags>
+    <noTags>Nessuno</noTags>
 
     <overwriteWarning>Attenzione: stai per sovrascrivere un file già esistente.</overwriteWarning>
     <overwrite>Salva</overwrite>
     <back>Indietro</back>
     <incrementVersion>Incrementa &amp; Salva</incrementVersion>
+    <safetyWarning>Per la tua sicurezza online non usare il tuo nome, l'indirizzo email o indirizzi web nel nome o nella descrizione del mondo.</safetyWarning>
 
   </saveLevelDialog>
 
@@ -947,7 +1237,7 @@
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>Uno o più livelli che hai importato sono stati creati con una versione di Kodu più recente.  Non sarai in grado di vederli finchè non esegui l'aggiornamento del programma.</text>
+    <text>Uno o più livelli che hai importato sono stati creati con una versione di Kodu più recente.  Non sarai in grado di vederli finché non esegui l'aggiornamento del programma.</text>
     <action> Continua</action>
   </newerVersionDialog>
 
@@ -957,7 +1247,7 @@
   </undoStack>
 
   <toast>
-    <yButtonMore>Ancora</yButtonMore>
+    <yButtonMore>Altro</yButtonMore>
 
     <continue>Continua</continue>
     <dismiss>Non mostrare più</dismiss>
@@ -969,22 +1259,22 @@
 
     <resourceMeterToast>Troppa roba!</resourceMeterToast>
     <resourceMeterModal>
-      Il livello del termometro nella parte destra dello schermo indica che hai usato quasi tutte le risorse del mondo.  Questo può causare un lento refresh video, con animazioni poco fluide.
-      Sia il terreno che i personaggi nel mondo usano troppe risorse, riducendo le quali migliorerai le prestazioni del tuo gioco.
+      Il termometro sul lato destro dello schermo indica che hai usato quasi tutte le risorse del mondo.  Questo può rallentare il gioco e rendere l'animazione a scatti.
+      Sia il terreno sia i personaggi del mondo consumano risorse, quindi riducendo uno dei due migliorerai le prestazioni del tuo gioco.
     </resourceMeterModal>
 
     <fullResourceToast>Raggiunto il livello massimo di risorse.</fullResourceToast>
     <fullResourceModal>
-      Il suono del buzzer and il livello del termometro nella parte destra dello schermo indicano che hai usato tutte le risorse disponibili per il mondo.
-      A questo punto non ti è permesso aggiungere ulteriore terreno o altri personaggi al tuo gioco.
-      Sia il terreno che i personaggi nel mondo usano troppe risorse, riducendo le quali migliorerai le prestazioni del tuo gioco.
+      Il fastidioso ronzio e il termometro sul lato destro dello schermo indicano che hai usato tutte le risorse disponibili per il mondo.
+      Ora non puoi più aggiungere terreno o personaggi al tuo gioco.
+      Sia il terreno sia i personaggi del mondo consumano risorse, quindi riducendo uno dei due migliorerai le prestazioni del tuo gioco.
     </fullResourceModal>
 
     <noControllerToast>Questo livello richiede un controller.</noControllerToast>
     <noControllerModal>
-      Per giocare questo livello è necessario disporre di un controller Gamepad.
-      Non ne risulta collegato nessuno nel tuo sistema.
-      Puoi comunque continuare a giocare, ma probabilmente dovrai modificare il gioco per poter utilizzare la tastiera.
+      Per giocare a questo livello sembra necessario un controller gamepad.
+      Non ne risulta collegato nessuno al tuo sistema.
+      Puoi comunque giocare, ma probabilmente dovrai modificare la programmazione per usare la tastiera.
     </noControllerModal>
 
     <quietMainMenuToast>Prova a scegliere 'Carica Mondo'</quietMainMenuToast>
@@ -993,12 +1283,12 @@
       Questo ti permette di caricare un livello già pronto, per giocarci immediatamente.
     </quietMainMenuModal>
 
-    <waterTerrainToast>Flusso dell'Acqua.</waterTerrainToast>
+    <waterTerrainToast>L'acqua scorre.</waterTerrainToast>
     <waterTerrainModal>
-      Quando aggiungi l'acqua al tuo mondo, questa tenderà ad occupare quanto più spazio possibile.
-      Se desideri che l'acqua resti confinata, devi utilizzare lo strumento per l'editing del terreno per rialzare dei bordi che serviranno per contenerla.
+      Quando aggiungi acqua al mondo, questa si espande per occupare più spazio possibile.
+      Se vuoi contenerla, usa gli strumenti del terreno per alzare la terra intorno alla zona da riempire.
 
-      "Libera la tua mente, sii senza forma, senza figura - come l'acqua. Se metti l'acqua in una tazza, questa diventa la tazza, se metti l'acqua in una bottiglia, diventa la bottiglia, se la metti in una teiera, diventa la teiera. L'acqua può fluire o rompersi. Sii acqua, amico mio."
+      "Libera la tua mente, sii senza forma, senza figura - come l'acqua. Se metti l'acqua in una tazza, questa diventa la tazza, se metti l'acqua in una bottiglia, diventa la bottiglia, se la metti in una teiera, diventa la teiera. L'acqua può fluire o può schiantarsi. Sii acqua, amico mio."
       Bruce Lee
     </waterTerrainModal>
 
@@ -1012,16 +1302,16 @@
     
     <gamepadNoFilterToast>Hai programmato l'uso del gamepad senza specificare nessun pulsante o stick.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      Quando programmi il tuo personaggio affinchè risponda al tuo gamepad, devi specificare quale stick o pulsante lo deve controllare.
+      Quando programmi il tuo personaggio perché risponda al gamepad, devi anche specificare quale stick o pulsante controllare.
       Per esempio:
-      Quando <![CDATA[<gamepad><leftstick>]]> Fai Mossa
-      Quando <![CDATA[<gamepad><abutton>]]> Fai Sparo
+      Quando &lt;gamepad&gt;&lt;leftstick&gt; Fai Muoviti
+      Quando &lt;gamepad&gt;&lt;abutton&gt; Fai Spara
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>Hai programmato uno switch senza aver specificato qual è la pagina di destinazione.</switchNoTargetToast>
+    <switchNoTargetToast>Hai programmato un cambio pagina senza indicare a quale pagina passare.</switchNoTargetToast>
     <switchNoTargetModal>
-      Quando usi il tassello Switch &lt;actuator.switchtask&gt; devi anche dire al sistema qual è la pagina alla quale saltare.
-
+      Quando usi il tassello Cambia &lt;actuator.switchtask&gt; devi anche indicare a quale pagina passare.
+      
       Per esempio: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
     </switchNoTargetModal>
     
@@ -1029,9 +1319,9 @@
 
   <warning>
     <noncomplianttouch_title>Compatibilità Windows 8</noncomplianttouch_title>
-    <noncomplianttouch>E' stato rilevato un sensore touch non compatibile con Windows 8 e potrebbe non riconoscere correttamente tutte le funzioni del tocco di Kodu.
+    <noncomplianttouch>Il dispositivo touch rilevato non è compatibile con Windows 8 e potrebbe non riconoscere bene tutti i gesti di Kodu.
 
-Si prega di usare un sensore compatibile o si ripristini il sistema ad altri metodi di input se il tocco non dovesse funzionare correttamente.</noncomplianttouch>
+Se il dispositivo non risponde bene ai gesti, usa un dispositivo compatibile o un altro metodo di input.</noncomplianttouch>
   </warning>
 
   <genres>
@@ -1047,7 +1337,7 @@ Si prega di usare un sensore compatibile o si ripristini il sistema ad altri met
     <multiplayer>Multiplayer</multiplayer>
     <favorite>Preferiti</favorite>
     <keyboard>Tastiera/Mouse</keyboard>
-    <controller>Xbox Controller</controller>
+    <controller>Controller Xbox</controller>
     <touch>Tocco</touch>
 
     <lessons>Lezioni</lessons>
@@ -1056,7 +1346,7 @@ Si prega di usare un sensore compatibile o si ripristini il sistema ad altri met
     <finishedWorlds>Terminati</finishedWorlds>
 
     <builtInWorlds>Mondi Inclusi</builtInWorlds>
-    <myWorlds>Miei Mondi</myWorlds>
+    <myWorlds>I miei mondi</myWorlds>
     <downloads>Scaricati</downloads>
   </genres>
 

@@ -1,9 +1,9 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
     <ExamplePage>
-      <description>Když uvidím jablko, přesunu se k němu.</description>
+      <description>Když uvidím jablko, jdu k němu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -17,7 +17,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když narazím do jablka, sním jej.</description>
+      <description>Když narazím do jablka, sním ho.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -45,7 +45,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když uslyším Kodu, přesunu se k němu.</description>
+      <description>Když uslyším Kodu, jdu za ním.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -59,7 +59,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když mám jablko, sním jej.</description>
+      <description>Když získám jablko, sním ho.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -72,7 +72,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když narazím do červeného jablka, sním jej.</description>
+      <description>Když narazím do červeného jablka, sním ho.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když dosáhnu ve skóre 100 bodů, vyhraji hru.</description>
+      <description>Když získám 100 bodů, vyhraji hru.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -99,7 +99,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když úroveň života spadne na 0, hra končí.</description>
+      <description>Když mám 0 bodů zdraví, hra skončí.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když držím balón, začervenat se.</description>
+      <description>Když mě drží vzducholoď, obarvím se na červeno.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Když hráč 1 stiskne tlačítko A, vystřelí přímo růžovou raketu.</description>
+      <description>Když hráč 1 stiskne tlačítko A, vystřelím růžovou raketu přímo nahoru.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při přesunu na určitý terén, přidat 10 bodů ke zdraví.</description>
+      <description>Když stojím na určitém terénu, přidám si 10 bodů zdraví.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud neuvidím žádného Kodu, ukončit hru.</description>
+      <description>Když nevidím žádného Kodu, hra skončí.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cokoli uvidím, vyhnu se tomu.</description>
+      <description>Když cokoli uvidím, vyhnu se tomu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při přesunu na vodu, skočit. Pouze pro postavy, které mohou skákat.</description>
+      <description>Když jsem na určitém druhu vody, jednou vyskočím.  Skákat umí jen některé postavy.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když uvidím naštvaný podšálek, vyhnu se mu.</description>
+      <description>Když uvidím naštvanou plošinu, vyhnu se jí.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud je jablko blízko mě, jít k němu.</description>
+      <description>Když je jablko poblíž, jdu k němu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud uvidím minu, půjdu pryč!</description>
+      <description>Když uvidím hodně min, uteču od nich!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Něco mezi 0 a 5 sekundami, upustit skálu.</description>
+      <description>Za 0 až 5 sekund vystřelím skálu do vzduchu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Něco mezi 5 a 10 sekundami, upustit minci.</description>
+      <description>Za 5 až 10 sekund vystřelím minci do vzduchu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud mé skóre přesáhne 20 bodů, vyhrál jsem.</description>
+      <description>Když mám víc než 20 bodů, vyhraji hru.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když uvidím Kodu blízko mě, něco řeknu.</description>
+      <description>Když uvidím poblíž Kodu, něco řeknu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -303,7 +303,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud nic neuvidím, budu smutný.</description>
+      <description>Když nic nevidím, tvářím se smutně.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -317,7 +317,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud uvidím Kodu, budu šťastný.</description>
+      <description>Když uvidím Kodu, tvářím se šťastně.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud uvidím mrak, rychle uteču.</description>
+      <description>Když uvidím mrak, rychle kolem něj kroužím.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -347,7 +347,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud neuvidím Kodu, zářit červeně.</description>
+      <description>Když nevidím Kodu, zářím červeně.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Každých 10 sekund vytvořit skálu.</description>
+      <description>Každých 10 sekund vytvořím skálu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vždy přehrát zvuk.</description>
+      <description>Pořád přehrávám zvuk.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vždy zůstat zavřený. Funguje pouze u některých postav.</description>
+      <description>Pořád zůstanu zavřený.  Funguje jen u některých postav.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vždy zůstat otevřený. Funguje pouze u některých postav.</description>
+      <description>Pořád zůstanu otevřený.  Funguje jen u některých postav.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud uvidím naštvaného Kodu, zastavit přehrávání zvuků.</description>
+      <description>Když uvidím naštvaného Kodu, ztiším zvuky.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud seberu hvězdu, přepnout na stránku 2.</description>
+      <description>Když seberu hvězdu, přepnu na stránku 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud má střela zasáhne postavu, omráčit.</description>
+      <description>Když moje střela zasáhne jakoukoli postavu, omráčím ji.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud má střela zasáhne bludičku, zemře.</description>
+      <description>Když moje střela zasáhne bludičku, vyřadím ji.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud má střela zasáhne minu, explodovat.</description>
+      <description>Když moje střela zasáhne minu, nechám ji vybuchnout.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud mě zasáhne mina, vypařím se.</description>
+      <description>Když moje střela zasáhne družici, nechám ji zmizet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -497,7 +497,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když narazím do jablka, seberu jej.</description>
+      <description>Když narazím do jablka, vezmu ho.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -510,7 +510,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když dojdu na určitý typ terénu, upustím vše, co držím.</description>
+      <description>Když jsem na určitém druhu terénu, pustím, co nesu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -523,7 +523,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když do něčeho narazím, upustit co nesu.</description>
+      <description>Když do něčeho narazím, dám mu, co nesu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -536,7 +536,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud klesne život na 0, resetovat hru.</description>
+      <description>Když mám zdraví 0, hra začne znovu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud má střela zasáhne loď, odečíst bod.</description>
+      <description>Když moje střela zasáhne loď, odečtu bod.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka A, mě bude kamera následovat.</description>
+      <description>Po stisku tlačítka A mě kamera sleduje.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka B, mě bude kamera ignorovat.</description>
+      <description>Po stisku tlačítka B si mě kamera nevšímá.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -589,7 +589,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka X, přepnout do pohledu první osoby.</description>
+      <description>Po stisku tlačítka X přepnu na pohled z první osoby.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku levé analog. páčky, letět nahoru nebo dolů.</description>
+      <description>Když se hýbe levou páčkou, letím nahoru nebo dolů.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku levé analog. páčky, zahnout vpravo.</description>
+      <description>Když se hýbe levou páčkou, zatočím doprava.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud moje raketa zasáhne žlutého Kodu, odebrat 5 bodů zdraví.</description>
+      <description>Když moje raketa zasáhne žlutého Kodu, ubere mu 5 bodů zdraví.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisknu pravé analogové páčky, jít na jih nebo server.</description>
+      <description>Když se hýbe pravou páčkou, jdu po přímce sever–jih.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisknu pravé analogové páčky, jít na východ nebo západ.</description>
+      <description>Když se hýbe pravou páčkou, jdu po přímce východ–západ.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka Y, jít na sever.</description>
+      <description>Po stisku tlačítka Y jdu na sever.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka B, jít na východ.</description>
+      <description>Po stisku tlačítka B jdu na východ.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka A, jít na jih.</description>
+      <description>Po stisku tlačítka A jdu na jih.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku tlačítka X, jít na západ.</description>
+      <description>Po stisku tlačítka X jdu na západ.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku levé spouště, jít pomalu vpřed.</description>
+      <description>Po stisku levé spouště jdu pomalu vpřed.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při stisku pravé spouště, jít rychle vpřed.</description>
+      <description>Po stisku pravé spouště jdu rychle vpřed.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když uslyším zvuk arény, vypustit srdce.</description>
+      <description>Když uslyším zvuk arény, silně vystřelím srdce do vzduchu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Když moje raketa zasáhne zeleného Kodu, přidat mi 5 bodů ke skóre.</description>
+      <description>Když moje raketa zasáhne zeleného Kodu, přičtu 5 bodů k červenému skóre.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Vystřelit jednu raketu.</description>
+      <description>Jednou vystřelím raketu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Rychle projít celý svět.</description>
+      <description>Rychle se toulám po světě.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Pokud narazím do skály, 1 bod pro modrý tým.</description>
+      <description>Když narazím do skály, přičtu 1 bod modrému týmu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Při pohybu levé analog. páčky, pohybovat mojí postavou.</description>
+      <description>Když se hýbe levou páčkou, moje postava se pohybuje.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -846,7 +846,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Projít celý svět.</description>
+      <description>Toulám se po světě.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,20 +870,20 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu je malý, pomalý a má problémy s prudkými kopci.
+            Kodu je trochu pomalý a těžko leze do prudkých kopců.
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit Kodu, které nachází a jí jablka.
+                Vytvoř Kodu, který hledá a jí jablka.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit Kodu, kterého můžete ovládat. Levá analogová počka pro pohyb a tlačítko A pro výskok.
+                Vytvoř Kodu, kterého můžeš řídit.  Levou páčkou se pohybuje a tlačítkem A skáče.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit Kodu, který bude následovat červené cesty.
+                Vytvoř Kodu, který chodí po červených cestách.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,7 +967,7 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit Kodu, který používá stránky pro přepnutí mezi dvěma styly chování. Stiskněte tlačítko A pro přepnutí mezi červeném září na modrou září.
+                Vytvoř Kodu, který pomocí stránek střídá dvě chování.  Tlačítkem A přepínáš mezi červenou a modrou září.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1027,18 +1027,18 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            Škeble je postava, která se umí otevřít a zavřít.
+            Škeble je postava, která se umí otevírat a zavírat.
           </description>
 
           <programs>
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Vytvořit škebli, která se umí otevírat a zavírat.</description>
+              <description>Vytvoř škebli, která se otevírá a zavírá.</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
 
                 <ExamplePage>
-                  <description>Otevřít a Zavřít</description>
+                  <description>Otevřít a zavřít</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Hvězdice žije na souši nebo ve vodě.</description>
+          <description>Hvězdice žijí na souši i ve vodě.</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Po leknínech můžete skákat.</description>
+          <description>Po leknínech se zábavně skáče.</description>
 
           <programs>
           </programs>
@@ -1127,7 +1127,7 @@
       <value>
         <ActorHelp>
           <upid>filter.seagrasssingle</upid>
-          <description>Mořské řasy se hýbou ve větru nebo ve vodě.</description>
+          <description>Mořské řasy se vlní ve větru nebo ve vodních proudech.</description>
 
           <programs>
           </programs>
@@ -1144,7 +1144,7 @@
         <ActorHelp>
 
           <upid>filter.seagrass</upid>
-          <description>Trs mořských řas</description>
+          <description>Trs mořských řas.</description>
 
           <programs>
           </programs>
@@ -1161,7 +1161,7 @@
         <ActorHelp>
 
           <upid>filter.pipeStraight</upid>
-          <description>Kus přímé trubky, kterou můžete napojit na ostatní.</description>
+          <description>Rovný díl trubky, který se dá spojit s dalšími trubkami.</description>
 
           <programs>
           </programs>
@@ -1177,7 +1177,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCorner</upid>
-          <description>Koleno “L” trubky, které můžete napojit na ostatní.</description>
+          <description>Díl trubky ve tvaru „L“, který se dá spojit s dalšími trubkami.</description>
 
           <programs>
           </programs>
@@ -1193,7 +1193,7 @@
         <ActorHelp>
 
           <upid>filter.pipeCross</upid>
-          <description>Křížení trubek, které můžete napojit na ostatní.</description>
+          <description>Křížový díl trubky, který se dá spojit s dalšími trubkami.</description>
 
           <programs>
           </programs>
@@ -1210,7 +1210,7 @@
         <ActorHelp>
 
           <upid>filter.inkjet</upid>
-          <description>Černý mrak, který můžete použít na tajemné věci.</description>
+          <description>Inkoustově černý mrak, kterým můžeš něco schovat.</description>
 
           <programs>
           </programs>
@@ -1225,20 +1225,20 @@
       <value>
         <ActorHelp>
           <description>
-            Kanon je velký a pomalý, ale velmi účinný.
+            Kanón je velký a pomalý, ale velmi silný.
           </description>
           <upid>filter.terracannon</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit kanón, který najde a sní jablka.
+                Vytvoř kanón, který hledá a jí jablka.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1269,13 +1269,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit kanoń, který můžete ovládat. Levá analogová páčka pro pohyb a tlačítko A pro výskok.
+                Vytvoř kanón, který můžeš řídit.  Levou páčkou se pohybuje a tlačítkem A skáče.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1299,13 +1299,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit kanón, který bude následovat cesty.
+                Vytvoř kanón, který jezdí po červených cestách.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1322,7 +1322,7 @@
 
             <ExampleProgram>
               <description>
-				Vytvořit kanón, který používá stránky pro přepnutí mezi dvěma styly chování. Stiskněte tlačítko A pro přepnutí mezi červeném září na modrou září.
+				Vytvoř kanón, který pomocí stránek střídá dvě chování.  Tlačítkem A přepínáš mezi červenou a modrou září.
                      </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1380,20 +1380,20 @@
       <value>
         <ActorHelp>
           <description>
-            Létající ryba se pohybuje a zatáčí rychle - dobré pro rychlou akci.
+            Létající ryba se vznáší a rychle zatáčí - skvělá pro svižnou akci.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit létající rybu, která najde a sní jablka.
+                Vytvoř létající rybu, která hledá a jí jablka.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1424,13 +1424,13 @@
 
             <ExampleProgram>
               <description>
-                Vytořit létající rybu, kterou můžete ovládat. Levá analogová páčka pro pohyb a tlačítko A pro výskok.
+                Vytvoř létající rybu, kterou můžeš řídit.  Pohybuješ s ní levou páčkou.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1447,13 +1447,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit létající rybu, která bude následovat cesty.
+                Vytvoř létající rybu, která létá po červených cestách.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1470,7 +1470,7 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit létající rybu, který používá stránky pro přepnutí mezi dvěma styly chování. Stiskněte tlačítko A pro přepnutí mezi červeném září na modrou září.
+                Vytvoř létající rybu, která pomocí stránek střídá dvě chování.  Tlačítkem A přepínáš mezi červenou a modrou září.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1528,20 +1528,20 @@
       <value>
         <ActorHelp>
           <description>
-            Letadlo standardně krouží blízko nad zemí, ale můžete jej naprogramovat pro pohyb nahoru a dolů.
+            Tryskáč běžně létá nízko nad zemí, ale můžeš ho naprogramovat, aby létal nahoru a dolů.
           </description>
           <upid>filter.jet</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit letadlo, které najde a sní jablka.
+                Vytvoř tryskáč, který hledá a jí jablka.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1572,13 +1572,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit letadlo, které můžete ovládat. Levá analogová páčka pro pohyb a tlačítko A pro výskok.
+                Vytvoř tryskáč, který můžeš řídit.  Pohybuješ s ním levou páčkou.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1595,13 +1595,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit letadlo, který bude následovat cesty.
+                Vytvoř tryskáč, který létá po zelených cestách.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1618,7 +1618,7 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit letadlo, které používá stránky pro přepnutí mezi dvěma styly chování. Stiskněte tlačítko A pro přepnutí mezi červeném září na modrou září.
+                Vytvoř tryskáč, který pomocí stránek střídá dvě chování.  Tlačítkem A přepínáš mezi červenou a modrou září.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
@@ -1676,20 +1676,20 @@
       <value>
         <ActorHelp>
           <description>
-            Loď může plout po vodě, ale nemůže se pohybovat po souši.
+            Loď pluje po hladině, ale po souši se pohybovat neumí.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit loď, který můžete ovládat. Levá analogová páčka pro pohyb a tlačítko A pro výskok.
+                Vytvoř loď, kterou můžeš řídit.  Pohybuješ s ní levou páčkou.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1706,13 +1706,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit loď, která každých 10 sekund cestuje kolem vytvořeného jablka.
+                Vytvoř loď, která se toulá a každých 10 sekund vytvoří jablko.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1753,20 +1753,20 @@
       <value>
         <ActorHelp>
           <description>
-            Kolo je rychlé, zvládne vyjet příkré kopce a může skákat.
+            Motorka je rychlá, vyjede i prudké kopce a umí skákat.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit kolo, které můžete ovládat. Levá analogová páčka pro pohyb a tlačítko A pro výskok.
+                Vytvoř motorku, kterou řídí hráč.  Levou páčkou se pohybuje a tlačítkem A skáče.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1800,20 +1800,20 @@
       <value>
         <ActorHelp>
           <description>
-            Stick se nemůže hýbat, ale může se schovat pod zem a v té chvíli je nezranitelný.
+            Špalík se nehýbe, ale když se zavře, schová se pod zem.  Zavřený je nezranitelný.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit kanń, který můžete ovládat. Tlačítka Y a A pro otevření a zavření a tlačítko B pro vystřelení rakety.
+                Vytvoř špalík, který řídí hráč.  Tlačítky Y a A se otevírá a zavírá.  Tlačítkem B střílí raketu.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1854,20 +1854,20 @@
       <value>
         <ActorHelp>
           <description>
-            Ponorka nejlépe funguje pod vodou.
+            Ponorce je nejlépe pod vodou.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit kanń, který můžete ovládat. Levá analogová páčka pro pohyb a tlačítka Y a A pro vynoření a potopení.
+                Vytvoř ponorku, kterou řídí hráč.  Levou páčkou se pohybuje.  Tlačítkem Y vyplave a tlačítkem A se potopí.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1908,19 +1908,19 @@
       <value>
         <ActorHelp>
           <description>
-            Ventilátor můžete naprogramovat tak, aby odoufnul nebo naopak přitáhl objekty.
+            Ventilátory můžeš naprogramovat, aby objekty odfukovaly nebo přitahovaly.
           </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Vytvoří světlo, které přiláká talíře.
+                Vytvoř ventilátor, který hledá a sleduje talíře.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v nápovědě objektu, ale v nápovědě programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1953,18 +1953,18 @@
       <value>
         <ActorHelp>
           <description>
-            Chobotnice je tvor, který miluje moře.
+            Chobotnice je kluzká postava, která miluje moře.
           </description>
           <upid>filter.octopus</upid>
           <programs>
             
             <!-- Enter the example program here -->
             <ExampleProgram>
-              <description>Vytvořit chobotnici, která se dokáže maskovat.</description>
+              <description>Vytvoř chobotnici, která se umí zamaskovat a zase se ukázat.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Page1</description>
+                  <description>Stránka 1</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1986,11 +1986,11 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Vytvořit chobotnici, která vypouští inkoust.</description>
+              <description>Vytvoř chobotnici, která stříká inkoust.</description>
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>CreateInk</description>
+                  <description>Vytvoř inkoust</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2019,20 +2019,20 @@
       <value>
         <ActorHelp>
           <description>
-            Světlo se pohybuje rychle a může osvítit svět.
+            Světlo se pohybuje rychle a umí osvítit svět.
           </description>
           <upid>filter.light</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit světlo, které hledá a následuje podšálky.
+                Vytvoř světlo, které hledá a sleduje talíře.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2066,20 +2066,20 @@
       <value>
         <ActorHelp>
           <description>
-            Bludička se pohybuje rychle a zanechává za sebou zář.
+            Bludička se pohybuje rychle a nechává za sebou zářivou stopu.
           </description>
           <upid>filter.wisp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit bludičku, která hledá a následuje ostatní bludičky.
+                Vytvoř bludičku, která hledá a sleduje jiné bludičky.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2113,20 +2113,20 @@
       <value>
         <ActorHelp>
           <description>
-            Podšálek je nejrychlejší postava a může měnit směr okamžitě.
+            Talíř je nejrychlejší a nejobratnější postava. Umí okamžitě změnit směr.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit podšálek, který sbírá a přemisťuje jablka. Tento příklad používá více stránek.
+                Vytvoř talíř, který bere a přenáší jablka.  Tento příklad používá víc stránek.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2162,7 +2162,7 @@
 
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2191,7 +2191,7 @@
 
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2216,13 +2216,13 @@
 
             <ExampleProgram>
               <description>
-                Vytvořit podšálek, který můžete ovládat. Levá analogová páčka pro pohyb a pravá pro výstřel.
+                Vytvoř talíř, který můžeš řídit.  Levou páčkou se pohybuje a pravou střílí.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2257,20 +2257,20 @@
       <value>
         <ActorHelp>
           <description>
-            Horkovzdušný Balón létá pomalu.
+            Vzducholoď létá pomalu.
           </description>
           <upid>filter.windblimp</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit horkovzdušný balón, který můžete ovládat. Levá analogová páčka pro pohyb.
+                Vytvoř vzducholoď, kterou řídí hráč.  Pohybuje se levou páčkou.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2297,20 +2297,20 @@
       <value>
         <ActorHelp>
           <description>
-            Balon létá pomalu a ze vzduchu sleduje vše kolem něj. To je vhodné pro pozici rohodčího ve hře.
+            Balón se pomalu vznáší a na všechno dohlíží.  Proto je z něj dobrý rozhodčí.
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit balon, který můžete ovládat. Levá analogová páčka pro pohyb a tlačítka Y a A pro let nahoru a dolů.
+                Vytvoř balón, který řídí hráč.  Levou páčkou se pohybuje.  Tlačítkem Y stoupá a tlačítkem A klesá.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2351,7 +2351,7 @@
       <value>
         <ActorHelp>
           <description>
-            Puck je skvělý pro rychlé hry, protože při letu nemá tření vzduchu a neztrácí rychlost při odrazu.
+            Puk se skvěle hodí do rychlých her: létá bez tření a při odrazu nezpomalí.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2367,7 +2367,7 @@
       <value>
         <ActorHelp>
           <description>
-            Klika je velká a silná.
+            Plošina je velká a silná.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2383,20 +2383,20 @@
       <value>
         <ActorHelp>
           <description>
-            Želva může létat a shovat se do krunýře a v té chvíli je nezranitelná.
+            Želva umí létat a pomocí akcí otevři a zavři se schová do krunýře.  Zavřená želva je nezranitelná.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Vytvořit kanń, který můžete ovládat. Levá analogová páčka pro pohyb a tlačítka A a Y pro skrytí a vylezení z krunýře.
+                Vytvoř želvu, kterou můžeš řídit.  Levou páčkou se pohybuje.  Tlačítkem A se schová do krunýře a tlačítkem Y ho otevře.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2437,7 +2437,7 @@
       <value>
         <ActorHelp>
           <description>
-            Rybě je nejlépe ve vodě.
+            Rybě je nejlépe ve vodě.  Na souši uvízne.
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2453,7 +2453,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mrak tu je na počest našeho počasí v Redmondu.
+            Mrak je tu na počest počasí v našem Redmondu.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2469,7 +2469,7 @@
       <value>
         <ActorHelp>
           <description>
-            Mina má výstupky, které mohou explodovat. Použijte centrum akcí, pro jejich zobrazení nebo skrytí.
+            Mina má ostny, které umí vysunout a zatáhnout.  Akce otevři je ukáže a akce zavři schová.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2485,7 +2485,7 @@
       <value>
         <ActorHelp>
           <description>
-            Pokud jiné postavy skočí na buben, mohou být vymrštěny do vzduchu.
+            Když jiné postavy skočí na buben, vyletí do vzduchu.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2501,7 +2501,7 @@
       <value>
         <ActorHelp>
           <description>
-            Družice je skvělým společníkem podšálku.
+            Družice je skvělý parťák pro talíř.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2517,7 +2517,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stromy lze také programovat.
+            Stromy se dají také programovat.
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2533,7 +2533,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stromy lze také programovat.
+            Stromy se dají také programovat.
           </description>
           <upid>filter.yucca1</upid>
           <programs>
@@ -2549,7 +2549,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stromy lze také programovat.
+            Stromy se dají také programovat.
           </description>
           <upid>filter.yucca3</upid>
           <programs>
@@ -2565,7 +2565,7 @@
       <value>
         <ActorHelp>
           <description>
-            Stromy lze také programovat.
+            Stromy se dají také programovat.
           </description>
           <upid>filter.yucca2</upid>
           <programs>
@@ -2581,7 +2581,7 @@
       <value>
         <ActorHelp>
           <description>
-            Jablko chutná skvěle a je s ním zábava.
+            Jablka chutnají skvěle a je zábava je vystřelovat.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2597,7 +2597,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ledovce plují na vodě.
+            Ledovce plavou na každé vodě.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2613,7 +2613,7 @@
       <value>
         <ActorHelp>
           <description>
-            Skály lze také programovat.
+            Skály se dají programovat jako všechno ostatní.
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2629,7 +2629,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ohnivá skála může být naprogramována pro interakci pouze s lunárním vozítkem.
+            Vyvřeliny můžeš naprogramovat, aby reagovaly na akce, které umí jen rover.
           </description>
           <upid>filter.rockLowValue</upid>
           <programs>
@@ -2645,7 +2645,7 @@
       <value>
         <ActorHelp>
           <description>
-            Usazená hornina skála může být naprogramována pro interakci pouze s lunárním vozítkem.
+            Usazeniny můžeš naprogramovat, aby reagovaly na akce, které umí jen rover.
           </description>
           <upid>filter.rockHighValue</upid>
           <programs>
@@ -2661,7 +2661,7 @@
       <value>
         <ActorHelp>
           <description>
-            Neznámá skála, kterou lunírní vozítko idenfiikuje jako ohnivou.
+            Neznámá skála. Když ji rover naskenuje, ukáže se, že je to vyvřelina.
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2677,7 +2677,7 @@
       <value>
         <ActorHelp>
           <description>
-            Neznámá skála, kterou lunírní vozítko idenfiikuje jako usazenou horninu. 
+            Neznámá skála. Když ji rover naskenuje, ukáže se, že je to usazenina. 
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2693,7 +2693,7 @@
       <value>
         <ActorHelp>
           <description>
-            Hvězdice lze také programovat.
+            Hvězdy se dají programovat jako všechno ostatní.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2709,7 +2709,7 @@
       <value>
         <ActorHelp>
           <description>
-            Peníze jsou nezbytné pro každou klasickou arkádovou hru.
+            Mince nesmí chybět v žádné klasické arkádové hře.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2725,7 +2725,7 @@
       <value>
         <ActorHelp>
           <description>
-            Naprogramovat nebo jen odkopnout.
+            Naprogramuj ho, nebo do něj jen kopej. Tak či tak je to zábava.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2741,19 +2741,19 @@
       <value>
         <ActorHelp>
           <description>
-            Hrad se nemůže pohybovat.
+            Hrad se moc nehýbe.
           </description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Vytvořit hrad, který se rozpadne, když do něj někdo narazí.
+                Vytvoř hrad, který vybuchne, když do něj něco narazí.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    Toto je stránka s popisem. Není použita v ActorHelp, ale používá se v nápovědě při programování.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2780,7 +2780,7 @@
       <value>
         <ActorHelp>
           <description>
-            Toto skvěle pracuje jako lékarnička.
+            Skvěle se hodí jako lékárničky.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2796,7 +2796,7 @@
       <value>
         <ActorHelp>
           <description>
-            Toto skvěle pracuje jako munice.
+            Skvěle se hodí jako balíčky munice.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2812,7 +2812,7 @@
       <value>
         <ActorHelp>
           <description>
-            ACME továrna je skvělý orientační bod pro jakoukoli hru.
+            Továrna ACME je skvělý orientační bod pro každou hru.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2828,7 +2828,7 @@
       <value>
         <ActorHelp>
           <description>
-            Chýše je skvělý orientační bod pro jakoukoli hru.
+            Chýše je skvělý orientační bod pro každou hru.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2844,7 +2844,7 @@
       <value>
         <ActorHelp>
           <description>
-            Cesty jsou velmi flexibilní. Můžete je použít pro definování cesty, kterou má objekt následovat. Cesty jsou standardně neviditelné, ale mohou být změněny na silnici nebo zdi. Při programování následování cest objektem můžete volitelně určit, jakou bvarvu cesty má následovat. Barvu cesty změníte stejně jako barvu objektu. V nastavení světa můžete zapnout možnost Ladit cestu pro zobrazení neviditelných cest a vyřešení případných problémů.
+            Cesty se dají použít na spoustu věcí.  Můžeš jimi určit, kudy má postava chodit.  Cesty jsou běžně neviditelné, ale změnou typu cesty z nich uděláš silnice nebo zdi.  Když postavu programuješ, aby šla po cestě, můžeš jí určit i barvu cesty.  Barva cesty se mění stejně jako barva postavy.  V nastavení světa můžeš zaškrtnout Ladění cest a neviditelné cesty se při hře zobrazí.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2861,7 +2861,7 @@
       <value>
         <ActorHelp>
           <description>
-            Cesty jsou velmi flexibilní. Můžete je použít pro definování cesty, kterou má objekt následovat. Cesty jsou při spuštěné hře neviditelné. Při programování následování cest objektem můžete volitelně určit, jakou bvarvu cesty má následovat. Barvu cesty změníte stejně jako barvu objektu. V nastavení světa můžete zapnout možnost Ladit cestu pro zobrazení neviditelných cest a vyřešení případných problémů.
+            Cesty se dají použít na spoustu věcí.  Můžeš jimi určit, kudy má postava chodit.  Během hry jsou cesty běžně neviditelné.  Když postavu programuješ, aby šla po cestě, můžeš jí určit i barvu cesty.  Barva cesty se mění stejně jako barva postavy.  V nastavení světa můžeš zaškrtnout Ladění cest a neviditelné cesty se při hře zobrazí.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2878,7 +2878,7 @@
       <value>
         <ActorHelp>
           <description>
-            Cesty květin, vám umožní rozvrhnout květiny po světě.
+            Květinovými cestami můžeš ve světě vysázet vzory z květin.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2895,7 +2895,7 @@
       <value>
         <ActorHelp>
           <description>
-            Tyto cesty vám umožní vytvořit silnice ve vašem světě.
+            Těmito cestami vytvoříš ve svém herním světě silnice.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2912,7 +2912,7 @@
       <value>
         <ActorHelp>
           <description>
-            Tyto cesty vám umožní vytvořit zdi ve vašem světě a je možné měnit jejich výšku.
+            Těmito cestami vytvoříš ve svém herním světě zdi.  Zvedáním a snižováním uzlů nastavíš, jak budou zdi vysoké.
           </description>
           <upid>filter.pathwall</upid>
           <programs>
@@ -2929,20 +2929,20 @@
       <value>
         <ActorHelp>
           <description>
-            Lunární vozítko může se skálou provádět mnoho interakcí.
+            Marsovské vozítko, které umí se skálami z Marsu zvláštní akce (vypal, prohlédni, odeber vzorky, vyfoť).
           </description>
           <upid>filter.rover</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Základní ovládání lunárního vozítka.
+                Základní ovládání a nastavení tlačítek pro plně funkční rover.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2987,13 +2987,13 @@
 			
 			<ExampleProgram>
               <description>
-                Vytvořit lunární vozítko, které najde a indentifikuje skály.
+                Vytvoř rover, který hledá a skenuje neznámé skály.
               </description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Toto je popis stránky.  Nepoužívá se v nápovědě k postavě, ale v nápovědě k programování.
                   </description>
                   <reflexes>
                     <reflex>

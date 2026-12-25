@@ -7,11 +7,11 @@
     <balloon>Balón</balloon>
     <bigYucca1>Strom</bigYucca1>
     <boku>Kodu</boku>
-    <bullet>Raketa</bullet>
+    <bullet>Munice</bullet>
     <cloud>Mrak</cloud>
     <castle>Hrad</castle>
     <coin>Mince</coin>
-    <cycle>Kolo</cycle>
+    <cycle>Motorka</cycle>
     <soccerBall>Míč</soccerBall>
     <daisy>Kopretina</daisy>
     <drum>Buben</drum>
@@ -21,24 +21,24 @@
     <flyFish>Létající ryba</flyFish>
     <fruit>Jablko</fruit>
     <heart>Srdce</heart>
-    <hut>Obydlí</hut>
+    <hut>Chýše</hut>
 	<iceBerg>Ledovec</iceBerg>
     <jet>Tryskáč</jet>
     <light>Světlo</light>
     <mine>Mina</mine>
     <popsy>Koník</popsy>
-    <puck>Kruh</puck>
-    <pushPad>Klika</pushPad>
+    <puck>Puk</puck>
+    <pushPad>Plošina</pushPad>
     <rock>Skála</rock>
-	<rockLowValue>Ohnivá</rockLowValue>
-    <rockHighValue>Usazená hornina</rockHighValue>
-    <rockLowValueUnknown>Neznámá (Ohnivá)</rockLowValueUnknown>
-    <rockHighValueUnknown>Neznámá (Usazená hornina)</rockHighValueUnknown>
+	<rockLowValue>Vyvřelina</rockLowValue>
+    <rockHighValue>Usazenina</rockHighValue>
+    <rockLowValueUnknown>Neznámá (vyvřelina)</rockLowValueUnknown>
+    <rockHighValueUnknown>Neznámá (usazenina)</rockHighValueUnknown>
     <rockUnknown>Neznámá skála</rockUnknown>
-    <saucer>Hvězdice</saucer>
+    <saucer>Talíř</saucer>
     <sputnik>Družice</sputnik>
     <star>Hvězda</star>
-    <stick>Robot</stick>
+    <stick>Špalík</stick>
     <sub>Ponorka</sub>
     <swimFish>Ryba</swimFish>
     <turtle>Želva</turtle>
@@ -47,15 +47,23 @@
     <windBlimp>Vzducholoď</windBlimp>
     <wisp>Bludička</wisp>
     <pipestraight>Rovná trubka</pipestraight>
-    <pipecross>Křížení trubky</pipecross>
+    <pipecross>Křížení trubek</pipecross>
     <pipecorner>Zahnutá trubka</pipecorner>
     <yucca1>Strom</yucca1>
     <yucca2>Strom</yucca2>
     <yucca3>Strom</yucca3>
-    <pathGeneric>rovina</pathGeneric>
-    <pathRoad>cesta</pathRoad>
+    <pathGeneric>obyčejná</pathGeneric>
+    <pathRoad>silnice</pathRoad>
     <pathWall>zeď</pathWall>
-    <pathVeggie>flóra</pathVeggie>
+    <pathVeggie>květiny</pathVeggie>
+    <rover>Rover</rover>
+    <clam>Škeble</clam>
+    <lilypad>Leknín</lilypad>
+    <seagrass>Mořské řasy</seagrass>
+    <octopus>Chobotnice</octopus>
+    <starfish>Hvězdice</starfish>
+    <fan>Ventilátor</fan>
+    <inkjet>Inkoustový mrak</inkjet>
   </actorNames>
 
   <colorNames>
@@ -77,15 +85,49 @@
     <back>Zpět</back>
     <exitTutorial>Opustit výuku</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Přihlášení</signInTitle>
+    <signOutTitle>Odhlášení</signOutTitle>
+    <newUserTitle>Přidat nového autora</newUserTitle>
+    
+    <creator>Autor</creator>
+    <currentlySignedInAs>Teď je přihlášen:</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>Neplatný PIN</pinError>
+    <pinTooShort>Moc krátký, musí mít 4 číslice.</pinTooShort>
+    <pinTooSimple>Moc jednoduchý.</pinTooSimple>
+
+    <keepSignedIn>Zůstat přihlášen i po ukončení Kodu.</keepSignedIn>
+
+    <ok>OK</ok>
+    <cancel>Zrušit</cancel>
+    <signOut>Odhlásit</signOut>
+
+    <helpText>Vítej na přihlašovací stránce Kodu.  Tady si můžeš vytvořit nový účet nebo se přihlásit k už existujícímu.
+
+Pro nový účet si vyber jméno autora a PIN.  Jméno autora se ukáže u světů, které vytvoříš.  Díky němu své světy najdeš v Kodu i na komunitním webu Kodu.  Pro svou bezpečnost na internetu použij jen své křestní jméno, nebo ještě lépe přezdívku.  Nepoužívej příjmení, e-mailovou adresu ani jiné údaje, podle kterých by tě někdo mohl najít, protože jméno bude vidět, když svět nahraješ na komunitní web Kodu.
+
+PIN musí mít 4 číslice.  Je to tvé tajné heslo.  Jednoduché řady jako 1111 nebo 1234 neprojdou.
+
+Když už účet máš, přihlásíš se stejným jménem autora a PINem.
+
+Účet si vytvářet nemusíš.  Stačí kliknout na 'OK' a budeš přihlášen jako host.
+
+Nový účet si můžeš vytvořit kdykoli, stačí si vybrat nové jméno autora a PIN.</helpText>
+
+    <helpTextShort>Pro svou bezpečnost na internetu použij jako jméno autora jen křestní jméno, nebo ještě lépe přezdívku.  Nepoužívej příjmení, e-mailovou adresu ani jiné údaje, podle kterých by tě někdo mohl najít.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>POKRAČOVAT</resume>
 	<new>NOVÝ SVĚT</new>
     <play>NAČÍST SVĚT</play>
+    <import>IMPORT Z PLOCHY</import>
     <options>NASTAVENÍ</options>
     <help>NÁPOVĚDA</help>
     <exit>UKONČIT KODU</exit>
+    <paused>Kodu je pozastaveno.  Pokračuj obnovením na plnou šířku.</paused>
   </mainMenu>
 
   <programming>
@@ -93,14 +135,14 @@
     <back>Zpět</back>
     <save>Uložit</save>
     <fullScreen>Celá obrazovka</fullScreen>
-    <thoughtBalloonSequential>Balón se po cestě pohybuje postupně</thoughtBalloonSequential>
-    <thoughtBalloonRandom>Balón se po cestě pohybuje náhodně</thoughtBalloonRandom>
+    <thoughtBalloonSequential>Myšlenková bublina, řádky popořadě</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Myšlenková bublina, náhodný řádek</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Rozhodnout co nejdříve po zaslechnutí.</triggerAtBeginning>
-    <triggerAtEnd>Rozhodnout po zaslechnutí.</triggerAtEnd>
+    <triggerAtBeginning>Reagovat hned, jak to uslyším.</triggerAtBeginning>
+    <triggerAtEnd>Reagovat, až to doslechnu.</triggerAtEnd>
 
-    <when>WHEN</when>
-    <do>DO</do>
+    <when>KDYŽ</when>
+    <do>DĚLEJ</do>
 
     <help>Nápověda</help>
     <cutTile>Odstranit dlaždici</cutTile>
@@ -115,7 +157,7 @@
   </programming>
 
   <miniHub>
-    <minihub>Hlavní menu</minihub>
+    <minihub>Domovské menu</minihub>
     <emptyLevel>Nový svět</emptyLevel>
     <reset>Spustit svět</reset>
     <edit>Upravit svět</edit>
@@ -126,7 +168,7 @@
   </miniHub>
 
   <toolBar>
-    <home>Hlavní menu</home>
+    <home>Domovské menu</home>
     <runGame>Spustit</runGame>
     <cameraMove>Pozice a natočení kamery</cameraMove>
     <objectEdit>Přidat, upravit nebo naprogramovat objekt</objectEdit>
@@ -134,7 +176,7 @@
     <terrainPaint>Obarvit terén</terrainPaint>
     <terrainRaiseLower>Zvýšit a snížit terén</terrainRaiseLower>
     <terrainSmoothLevel>Vyhladit a přizpůsobit terén</terrainSmoothLevel>
-    <terrainSpikeyHilly>Kopcovitý terén</terrainSpikeyHilly>
+    <terrainSpikeyHilly>Zdrsnit terén</terrainSpikeyHilly>
     <waterRaiseLower>Přidat, zvýšit nebo snížit vodu</waterRaiseLower>
     <deleteObjects>Odstranit objekt</deleteObjects>
     <worldTweak>Změnit nastavení světa</worldTweak>
@@ -145,6 +187,7 @@
     <worldTweak>Změnit nastavení světa</worldTweak>
     <paste>Vložit</paste>
     <empty>prázdný</empty>
+    <rename>Přejmenovat</rename>
 
     <program>Naprogramovat</program>
     <objectTweak>Změnit nastavení</objectTweak>
@@ -158,8 +201,8 @@
     <rotationValue>Otočení</rotationValue>
     <heightValue>Výška</heightValue>
 
-    <addNodePlain>Přidat rovinu</addNodePlain>
-    <addNodeRoad>Přidat cestu</addNodeRoad>
+    <addNodePlain>Přidat obyčejnou cestu</addNodePlain>
+    <addNodeRoad>Přidat silnici</addNodeRoad>
     <addNodeWall>Přidat zeď</addNodeWall>
     <addNodeFlora>Přidat flóru</addNodeFlora>
 
@@ -181,21 +224,21 @@
     <noMatch>Žádný svět neodpovídá výběru.</noMatch>
     <noLevels>Nebyly nalezeny žádné světy.</noLevels>
     <searching>Vyhledávání...</searching>
-    <date>Data</date>
+    <date>Datum</date>
 
     <title>NÁZEV</title>
-    <tags>Tagy</tags>
+    <tags>Štítky</tags>
     <creator>AUTOR</creator>
     <description>POPIS</description>
-    <editTags>Upravit tagy</editTags>
+    <editTags>Upravit štítky</editTags>
     <delete>Vymazat</delete>
     <sortBy>Seřadit:</sortBy>
     <authoredBy>vytvořil</authoredBy>
     <playLevel>Spustit</playLevel>
 	<editLevel>Upravit</editLevel>
     <export>Exportovat</export>
-    <exportDialogTitle>Kam chcete exportovat soubor?</exportDialogTitle>
-	<exportMultiDialogTitle>Kam chcete exportovat soubor (se všemi levely)?</exportMultiDialogTitle>
+    <exportDialogTitle>Kam chceš soubor exportovat?</exportDialogTitle>
+	<exportMultiDialogTitle>Kam chceš soubor exportovat (i se všemi připojenými úrovněmi)?</exportMultiDialogTitle>
     <videoOut>Video výstup</videoOut>
 	<attach>Připojit</attach>
     <back>Zpět</back>
@@ -209,36 +252,37 @@
     <sortDate>Datum</sortDate>
     <sortCreator>Autor</sortCreator>
     <sortTitle>Název</sortTitle>
+    <sortRank>Hodnocení</sortRank>
 
     <loadingLevelMessage>Načítání světa, prosím čekejte...</loadingLevelMessage>
     <deletingLevelMessage>Odstraňování světa, prosím čekejte...</deletingLevelMessage>
 
-	<levelNotFirstMessage>Tato úroveň odkazuje na další. Chcete nastavit jako první?</levelNotFirstMessage>
-    <levelLinksBrokenMessage>Tato úroveň je součástí celku, který obsahuje chybné odkazy - některé úroveně jsou špatně nalinkovány.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>Nemůžete odkazovat ve smyčce. Prosím, odkazujte na úroveň, která není v tomto celku.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Na tento level se již odkazuje. Pokud budete pokračovat, předchozí odkazy se odstraní.</targetAlreadyLinkedMessage>
+	<levelNotFirstMessage>Na tuto úroveň vedou odkazy z jiných.  Chceš načíst první úroveň v řadě?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Tato úroveň patří do řady, ve které jsou některé odkazy rozbité - některé úrovně nemusí být správně propojené.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Odkazy mezi úrovněmi nesmí tvořit kruh.  Vyber úroveň, která v této řadě ještě není.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Na tuto úroveň už vede odkaz.  Když budeš pokračovat, předchozí odkaz se odstraní.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Zjištěn nový název nebo verze.
-      Chcete ponechat odkazy na další úroveně?
-      Kliknutím na ‘Ne’ odebrete všechny odkazy z a na tento level.</preserveLinksMessage>
-    <brokenLevelExportMessage>Tato úroveň obsahuje chybné odkazy. Prosím upravte je nebo odstraňte před exportováním.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>Tato úroveň obsahuje chybné odkazy. Prosím upravte je nebo odstraňte před sdílením.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>Tato úroveň odkazuje na připojené úrovně. Všechny připojené úrovně budou staženy.</confirmLinkedDownloadMessage>
+      Chceš zachovat odkazy na další úrovně?
+      Volbou ‘Ne’ zrušíš všechny odkazy z této úrovně i na ni.</preserveLinksMessage>
+    <brokenLevelExportMessage>Tato úroveň obsahuje rozbité odkazy.  Před exportem ji uprav a odkazy oprav nebo odstraň.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Tato úroveň obsahuje rozbité odkazy.  Před sdílením ji uprav a odkazy oprav nebo odstraň.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>K této úrovni byly připojeny další úrovně.  Všechny byly staženy.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
   
   <inGame>
     <saveRequiredBeforeLink>Tato úroveň obsahuje neuložené změny. Uložit nyní a pokračovat?</saveRequiredBeforeLink>
-    <nextLevelNotFound>"Další úroveň" byla spuštěna, ale vlastnost pro další úroveň chybí nebo je neplatná. Prosím, aktualizujte odkaz nebo zkuste úroveň stáhnout znovu.</nextLevelNotFound>
-    <previousLevelNotFound>"Předchozí úroveň" byla spuštěna, ale na tuto úroveň nevede odkaz z žádné jiné nebo je neplatný. Prosím, aktualizujte odkaz nebo zkuste úroveň stáhnout znovu.</previousLevelNotFound>  
+    <nextLevelNotFound>Byla spuštěna dlaždice „Další úroveň“, ale další úroveň tohoto světa chybí nebo je neplatná.  Oprav odkaz nebo zkus úroveň stáhnout znovu.</nextLevelNotFound>
+    <previousLevelNotFound>Byla spuštěna dlaždice „Předchozí úroveň“, ale na tuto úroveň neodkazuje žádná jiná (nebo je odkaz neplatný).  Oprav odkaz nebo zkus úroveň stáhnout znovu.</previousLevelNotFound>  
   </inGame>
 
   <tools>
     <heightMapTool>Zvýšit/Snížit</heightMapTool>
-    <noiseTool>Hrubý/Hladký</noiseTool>
-    <levelTool>Úroveň</levelTool>
+    <noiseTool>Zdrsnit/Vyhladit</noiseTool>
+    <levelTool>Srovnat</levelTool>
     <addTool>Materiál</addTool>
     <waterAdd>Voda</waterAdd>
     <delObjTool>Vymazat věci</delObjTool>
-    <tooManyLights>Omlouváme se, ale nemůžete přidat další světlo. V jednom světě můžete mít nejvýše 8 světel.</tooManyLights>
+    <tooManyLights>Promiň, další světlo přidat nejde.  V jednom světě může být nejvýš 8 světel.</tooManyLights>
     <balloonText>
 &lt;y&gt; Naprogramovat
 &lt;a&gt; Uchopit</balloonText>
@@ -247,7 +291,7 @@
 &lt;leftmouse&gt; Táhnout</balloonTextMouse>
 <balloonTextTouch>
       &lt;rotate&gt; Otočit
-      &lt;pinch&gt; Měřítko</balloonTextTouch>
+      &lt;pinch&gt; Velikost</balloonTextTouch>
   </tools>
 
   <editWorldParams>
@@ -259,16 +303,16 @@
     <glassWallsCheckbox>Skleněné zdi</glassWallsCheckbox>
     <cameraMode>Režim kamery</cameraMode>
     <cameraModeFixedPosition>Pevná pozice</cameraModeFixedPosition>
-    <cameraModeFixedOffset>Pevný offset</cameraModeFixedOffset>
+    <cameraModeFixedOffset>Pevný odstup</cameraModeFixedOffset>
     <cameraModeFree>Volná</cameraModeFree>
     <startingCameraCheckbox>Úvodní kamera</startingCameraCheckbox>
     <setCamera>Nastavit kameru</setCamera>
-    <cameraSpringStrength>Intenzita naklánění kamery</cameraSpringStrength>
+    <cameraSpringStrength>Houpání kamery</cameraSpringStrength>
     <showCompassCheckbox>Zobrazit kompas</showCompassCheckbox>
     <showResourceMeterCheckbox>Zobrazit měřič zdrojů</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>Povolit omezení zdrojů</enableResourceLimitingCheckbox>
     <waveHeight>Výška vln</waveHeight>
-    <waterStrength>Průhlednost vody</waterStrength>
+    <waterStrength>Vlnění obrazu vodou</waterStrength>
     <skyPictureList>Obloha</skyPictureList>
     <lightRigPictureList>Osvětlení</lightRigPictureList>
     <windMin>Minimální vítr</windMin>
@@ -284,15 +328,16 @@
     <debugPathFollow>Ladění cest</debugPathFollow>
     <debugDisplayCollisions>Ladění kolizí</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Ladění zraku a sluchu</debugDisplayLinesOfPerception>
-    <foleyVolume>Úroveň efektů</foleyVolume>
+    <debugDisplayCurrentPage>Ladění stránky programu</debugDisplayCurrentPage>
+    <foleyVolume>Hlasitost efektů</foleyVolume>
     <musicVolume>Hlasitost hudby</musicVolume>
 
     <scoreVisibility>Zobrazení skóre: </scoreVisibility>
 	<scorePersistence>Stálost skóre: </scorePersistence>
-    <loudLabel>Označit veřejně</loudLabel>
-    <loud>Vysoké</loud>
-	<quietLabel>Potichu označit</quietLabel>
-    <quiet>Nízké</quiet>
+    <loudLabel>Výrazné s popiskem</loudLabel>
+    <loud>Výrazné</loud>
+	<quietLabel>Tiché s popiskem</quietLabel>
+    <quiet>Tiché</quiet>
 	<on>Zapnuto</on>
     <off>Vypnuto</off>
 	
@@ -348,6 +393,8 @@
     <back>Zpět</back>
 	<pushRange>Dosah tlačení</pushRange>
     <pushStrength>Síla tlačení</pushStrength>
+    <renameTitle>Přejmenuj tuto postavu</renameTitle>
+    <rename>Přejmenovat</rename>
     <lightrange>Dosah světla</lightrange>
     <immobile>Nepohyblivý</immobile>
     <invulnerable>Nezranitelný</invulnerable>
@@ -356,20 +403,22 @@
     <mute>Ztlumit</mute>
     <stayAboveWater>Zůstat nad vodou</stayAboveWater>
     <hearing>Naslouchání</hearing>
-    <nearByDistance>V dosahu</nearByDistance>
-    <farAwayDistance>Mimo dosah</farAwayDistance>
+    <nearByDistance>Dosah „poblíž“</nearByDistance>
+    <farAwayDistance>Dosah „daleko“</farAwayDistance>
     <showSensors>Zobrazit senzory</showSensors>
     <showHitPoints>Zobrazit zdraví</showHitPoints>
     <maxHitPoints>Maximum zdraví</maxHitPoints>
 	<camouflaged>Maskování</camouflaged>
-    <kickStrength>Sídla úderu</kickStrength>
-    <kickRate>Rychlost úderu</kickRate>
-    <reScale>Velikost měřítka</reScale>
+    <kickStrength>Síla kopu</kickStrength>
+    <kickRate>Rychlost kopání</kickRate>
+    <reScale>Velikost</reScale>
+    <holdDistance>Odstup při držení</holdDistance>
     <movementSpeedMultiplier>Násobení rychlosti vpřed</movementSpeedMultiplier>
     <turningSpeedMultiplier>Násobení rychlosti otáčení</turningSpeedMultiplier>
-    <linearAccelerationMultiplier>Násobení akcelerace vpřed</linearAccelerationMultiplier>
-    <turningAccelerationMultiplier>Násobení akcelerace otáčení</turningAccelerationMultiplier>
-    <verticalSpeedMultiplier>Násobení rychlosti vertikálního pohybu</verticalSpeedMultiplier>
+    <linearAccelerationMultiplier>Násobení zrychlení vpřed</linearAccelerationMultiplier>
+    <turningAccelerationMultiplier>Násobení zrychlení otáčení</turningAccelerationMultiplier>
+    <verticalSpeedMultiplier>Násobení svislé rychlosti</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Násobení svislého zrychlení</verticalAccelerationMultiplier>
     <bounciness>Schopnost odrážet se</bounciness>
     <friction>Tření</friction>
 
@@ -377,13 +426,13 @@
     <blipReloadTime>Doba nabíjení kulky</blipReloadTime>
     <blipSpeed>Rychlost kulky</blipSpeed>
     <blipRange>Dolet kulky</blipRange>
-    <blipsInAir>Aktivních kulek</blipsInAir>
+    <blipsInAir>Kulek najednou</blipsInAir>
 
     <missileDamage>Poškození rakety</missileDamage>
     <missileReloadTime>Doba nabíjení rakety</missileReloadTime>
     <missileSpeed>Rychlost rakety</missileSpeed>
     <missileRange>Dolet rakety</missileRange>
-    <missilesInAir>Aktivních raket</missilesInAir>
+    <missilesInAir>Raket najednou</missilesInAir>
     <missileTrails>Dým rakety</missileTrails>
 
     <shieldEffects>Efekty štítu</shieldEffects>
@@ -391,10 +440,11 @@
     <ignored>Duch</ignored>
 
     <glowAmt>Síla záření</glowAmt>
-    <glowLights>Ostrost záření</glowLights>
-    <glowEmission>Ozařovat sám sebe</glowEmission>
-    <displayLOS>Ladit cesty okolo překážek</displayLOS>
+    <glowLights>Síla osvětlení okolí</glowLights>
+    <glowEmission>Osvětlení sebe sama</glowEmission>
+    <displayLOS>Ladit překážky ve výhledu</displayLOS>
     <displayLOP>Ladit zrak a sluch</displayLOP>
+    <displayCurrentPage>Zobrazit aktuální stránku programu.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -402,29 +452,38 @@
     <showToolTips>Zobrazit nápovědu u nástrojů</showToolTips>
     <showHints>Zobrazit tipy</showHints>
     <restoreDisabledHints>Obnovit vypnuté tipy</restoreDisabledHints>
-    <modalToolMenu>Typické ovládání pro gamepad</modalToolMenu>
+    <showFramerate>Zobrazit FPS</showFramerate>
+    <modalToolMenu>Modální menu nástrojů (gamepad)</modalToolMenu>
+    <buttonIcons>Ikony tlačítek gamepadu</buttonIcons>
+    <buttonIconsAuto>Podle ovladače</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Rozsah nápovědy</helpLevel>
     <lowHelp>Žádný</lowHelp>
-    <midHelp>Nízký</midHelp>
+    <midHelp>Trochu</midHelp>
     <highHelp>Vše</highHelp>
-    <invertYAxis>Obrátit analog. páčku pro směr objektu: </invertYAxis>
-    <invertXAxis>Obrátit analog. páčku pro zatáčení objektu: </invertXAxis>
-    <invertCamY>Obrátit analog. páčku pro výšku kamery: </invertCamY>
-    <invertCamX>Obrátit analog. páčku pro pohyb kamery: </invertCamX>
-    <terrainSpeed>Rychlost přetváření povrchu</terrainSpeed>
+    <language>Jazyk</language>
+    <invertYAxis>Obrátit páčku pro pohyb nahoru/dolů: </invertYAxis>
+    <invertXAxis>Obrátit páčku pro zatáčení postavy: </invertXAxis>
+    <invertCamY>Obrátit páčku pro náklon kamery: </invertCamY>
+    <invertCamX>Obrátit páčku pro otáčení kamery: </invertCamX>
+    <terrainSpeed>Rychlost úprav terénu</terrainSpeed>
     <uiVolume>Hlasitost UI</uiVolume>
     <foleyVolume>Hlasitost efektů</foleyVolume>
     <musicVolume>Hlasitost hudby</musicVolume>
     <viewCodeOfConduct>Pravidla chování</viewCodeOfConduct>
-    <viewPrivacyStatement>Prohlášení o ochraně soukromí</viewPrivacyStatement>
+    <viewPrivacyStatement>Soukromí a cookies</viewPrivacyStatement>
     <viewEULA>Licenční smlouva pro koncové uživatele (EULA)</viewEULA>
     <viewButtonLabel>Zobrazit</viewButtonLabel>
-    <showTutorialDebug>Zobrazit výuku o ladění.</showTutorialDebug>
+    <showTutorialDebug>Zobrazit ladicí údaje výuky.</showTutorialDebug>
+    <changeLanguageMessage>Pro změnu jazyka se musí Kodu ukončit a znovu spustit.  Chceš Kodu ukončit?</changeLanguageMessage>
+    <noContinue>Ne, pokračovat</noContinue>
+    <yesQuitKodu>Ano, ukončit Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
     <edit>Upravit tento svět</edit>
-    <browse>Hlavní menu</browse>
+    <browse>Domovské menu</browse>
     <restart>Restartovat svět</restart>
     <team>Tým</team>
   </gameOver>
@@ -432,17 +491,17 @@
   <textDialog>
     <saveChangesPrompt>Uložit změny?</saveChangesPrompt>
     <deletePrompt>Vymazat tento svět?</deletePrompt>
-	<deleteLinkedPrompt>Tento svět je provázán s dalšími úrovněmi. Vymazáním se sestanou odkazy neplatné. Pokračovat?</deleteLinkedPrompt>
-    <linkedLevelExport>Tento svět je provázán s dalšími úroveněmi. Všechny související úrovně budou exportovány.</linkedLevelExport>
+	<deleteLinkedPrompt>Tento svět je propojený s dalšími úrovněmi.  Když ho smažeš, odkazy se rozbijí.  Pokračovat?</deleteLinkedPrompt>
+    <linkedLevelExport>Tento svět je propojený s dalšími úrovněmi.  Exportují se všechny propojené úrovně.</linkedLevelExport>
     <levelExported>Úroveň exportována do: </levelExported>
-    <logonPrompt>Zadejte jméno. Bude použito jako jméno 'autora' pro světy, které vytvoříte.</logonPrompt>
+    <logonPrompt>Zadej uživatelské jméno.  Použije se jako jméno autora u úrovní, které vytvoříš.</logonPrompt>
     <save>Uložit</save>
     <back>Zpět</back>
     <ok>OK</ok>
     <continue>Pokračovat</continue>
-    <accept>OK</accept>
+    <accept>Přijmout</accept>
     <cancel>Zrušit</cancel>
-    <discard>Ignorovat</discard>
+    <discard>Zahodit</discard>
     <delete>Vymazat</delete>
     <signOut>Odhlásit</signOut>
     <yes>Ano</yes>
@@ -452,6 +511,10 @@
   <buttonAliasStrings>
     <aButton>
       <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
       <alias>atlačítko</alias>
       <alias>a tlačítko</alias>
       <alias>tlačítkoa</alias>
@@ -459,6 +522,10 @@
     </aButton>
     <bButton>
       <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
       <alias>btlačítko</alias>
       <alias>b tlačítko</alias>
       <alias>tlačítkob</alias>
@@ -466,6 +533,10 @@
     </bButton>
     <xButton>
       <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
       <alias>xtlačítko</alias>
       <alias>x tlačítko</alias>
       <alias>tlačítkox</alias>
@@ -473,6 +544,10 @@
     </xButton>
     <yButton>
       <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
       <alias>ytlačítko</alias>
       <alias>y tlačítko</alias>
       <alias>tlačítkoy</alias>
@@ -480,87 +555,128 @@
     </yButton>
     <leftStick>
       <alias>ls</alias>
-      <alias>l analog. páčka</alias>
-      <alias>lanalog. páčka</alias>
-      <alias>levá analog. páčka</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
+      <alias>l páčka</alias>
+      <alias>lpáčka</alias>
+      <alias>levá páčka</alias>
       <alias>levá analog. páčka</alias>
     </leftStick>
     <rightStick>
       <alias>rs</alias>
-      <alias>p analog. páčka</alias>
-      <alias>panalog. páčka</alias>
-      <alias>pravá analog. páčka</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
+      <alias>p páčka</alias>
+      <alias>ppáčka</alias>
+      <alias>pravá páčka</alias>
       <alias>pravá analog. páčka</alias>
     </rightStick>
     <leftShoulder>
       <alias>lb</alias>
-      <alias>stisk l analog. páčky</alias>
-      <alias>stisk l analog. páčky</alias>
-      <alias>stisk levé analog. páčky</alias>
-      <alias>stisk levé analog. páčky</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
+      <alias>levé ramenní tlačítko</alias>
       <alias>l nárazník</alias>
       <alias>lnárazník</alias>
-      <alias>levý nárazník</alias>
       <alias>levý nárazník</alias>
     </leftShoulder>
     <rightShoulder>
       <alias>rb</alias>
-      <alias>stisk p analog. páčky</alias>
-      <alias>stisk p analog. páčky</alias>
-      <alias>stisk pravé analog. páčky</alias>
-      <alias>stisk pravé analog. páčky</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
+      <alias>pravé ramenní tlačítko</alias>
       <alias>p nárazník</alias>
       <alias>pnárazník</alias>
-      <alias>pravý nárazník</alias>
       <alias>pravý nárazník</alias>
     </rightShoulder>
     <leftTrigger>
       <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
       <alias>l spoušť</alias>
       <alias>lspoušť</alias>
-      <alias>levá spoušť</alias>
       <alias>levá spoušť</alias>
     </leftTrigger>
     <rightTrigger>
       <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
       <alias>p spoušť</alias>
       <alias>pspoušť</alias>
       <alias>pravá spoušť</alias>
-      <alias>pravá spoušť</alias>
     </rightTrigger>
     <dpadUpDown>
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
       <alias>dpadnahorudolů</alias>
       <alias>dpad nahoru dolů</alias>
       <alias>dpadsvisle</alias>
       <alias>dpad svisle</alias>
     </dpadUpDown>
     <dpadUp>
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
       <alias>dpadnahoru</alias>
       <alias>dpad nahoru</alias>
     </dpadUp>
     <dpadDown>
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
       <alias>dpaddolů</alias>
       <alias>dpad dolů</alias>
     </dpadDown>
     <dpadRightLeft>
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
       <alias>dpadvpravovlevo</alias>
-      <alias>dpad vpravo vlevlo</alias>
+      <alias>dpad vpravo vlevo</alias>
       <alias>dpadvodorovně</alias>
       <alias>dpad vodorovně</alias>
     </dpadRightLeft>
     <dpadRight>
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
       <alias>dpadvpravo</alias>
       <alias>dpad vpravo</alias>
     </dpadRight>
     <dpadLeft>
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
       <alias>dpadvlevo</alias>
       <alias>dpad vlevo</alias>
     </dpadLeft>
     <start>
       <alias>start</alias>
+      <alias>start button</alias>
       <alias>tlačítko start</alias>
     </start>
     <back>
+      <alias>back</alias>
+      <alias>back button</alias>
       <alias>zpět</alias>
       <alias>tlačítko zpět</alias>
     </back>
@@ -570,85 +686,148 @@
 
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
+      <alias>apple</alias>
+      <alias>fruit</alias>
       <alias>jablko</alias>
       <alias>ovoce</alias>
     </apple>
     <ball>
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
       <alias>míč</alias>
       <alias>fotbalový míč</alias>
     </ball>
     <balloon>
+      <alias>balloon</alias>
       <alias>balón</alias>
     </balloon>
     <blimp>
-      <alias>vzducholoď</alias>
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
       <alias>vzducholoď</alias>
     </blimp>
     <boat>
-      <alias>loď</alias>
-      <alias>loď</alias>
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
       <alias>loď</alias>
     </boat>
     <boku>
       <alias>kodu</alias>
     </boku>
     <bullet>
-      <alias>raketa</alias>
+      <alias>bullet</alias>
+      <alias>munice</alias>
     </bullet>
     <castle>
+      <alias>castle</alias>
       <alias>hrad</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>škeble</alias>
+    </clam>
     <cloud>
+      <alias>cloud</alias>
       <alias>mrak</alias>
     </cloud>
     <coin>
+      <alias>coin</alias>
       <alias>mince</alias>
     </coin>
     <cursor>
-      <alias>kursor</alias>
+      <alias>cursor</alias>
+      <alias>kurzor</alias>
     </cursor>
     <drum>
+      <alias>drum</alias>
       <alias>buben</alias>
     </drum>
     <factory>
+      <alias>factory</alias>
       <alias>továrna</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>ventilátor</alias>
+    </fan>
     <fastbot>
-      <alias>kolo</alias>
-      <alias>kolo</alias>
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
+      <alias>motorka</alias>
     </fastbot>
     <flyfish>
+      <alias>flyfish</alias>
       <alias>létající ryba</alias>
     </flyfish>
     <heart>
+      <alias>heart</alias>
       <alias>srdce</alias>
     </heart>
     <hut>
-      <alias>chata</alias>
+      <alias>hut</alias>
+      <alias>chýše</alias>
     </hut>
 	<iceBerg>
+      <alias>iceBerg</alias>
       <alias>ledovec</alias>
     </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>inkoust</alias>
+      <alias>inkoustový mrak</alias>
+    </inkjet>
     <jet>
+      <alias>jet</alias>
       <alias>tryskáč</alias>
     </jet>
     <light>
+      <alias>light</alias>
       <alias>světlo</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>leknín</alias>
+    </lilypad>
     <mine>
+      <alias>mine</alias>
       <alias>mina</alias>
     </mine>
     <missile>
+      <alias>ammo</alias>
+      <alias>missile</alias>
       <alias>raketa</alias>
+      <alias>munice</alias>
     </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>chobotnice</alias>
+    </octopus>
     <pad>
       <alias>pad</alias>
-      <alias>podšálek</alias>
+      <alias>pushpad</alias>
+      <alias>plošina</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>trubka</alias>
+    </pipe>
     <puck>
-      <alias>kruh</alias>
+      <alias>puck</alias>
+      <alias>puk</alias>
     </puck>
     <rock>
+      <alias>rock</alias>
       <alias>skála</alias>
     </rock>
 	<rockLowValue>
@@ -667,184 +846,255 @@
       <alias>rockUnknown</alias>
     </rockUnknown>
     <satellite>
+      <alias>satellite</alias>
+      <alias>sputnik</alias>
       <alias>satelit</alias>
       <alias>družice</alias>
     </satellite>
     <saucer>
-      <alias>hvězdice</alias>
+      <alias>saucer</alias>
+      <alias>talíř</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>mořské řasy</alias>
+    </seagrass>
     <star>
-      <alias>hvězdice</alias>
+      <alias>star</alias>
+      <alias>hvězda</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>hvězdice</alias>
+    </starfish>
     <stick>
-      <alias>robot</alias>
+      <alias>stick</alias>
       <alias>stickboy</alias>
+      <alias>špalík</alias>
     </stick>
     <sub>
-      <alias>ponorka</alias>
+      <alias>sub</alias>
+      <alias>subbot</alias>
       <alias>ponorka</alias>
     </sub>
     <swimfish>
+      <alias>fish</alias>
+      <alias>swimfish</alias>
       <alias>ryba</alias>
       <alias>plavající ryba</alias>
     </swimfish>
     <terracannon>
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
       <alias>kanón</alias>
       <alias>pozemní kanón</alias>
     </terracannon>
     <tree>
+      <alias>tree</alias>
       <alias>strom</alias>
     </tree>
     <turtle>
+      <alias>turtle</alias>
       <alias>želva</alias>
     </turtle>
 	<rover>
       <alias>rover</alias>
     </rover>
     <wisp>
+      <alias>wisp</alias>
       <alias>bludička</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
+      <alias>play</alias>
       <alias>spustit</alias>
     </play>
     <homeMenu>
+      <alias>homeMenu</alias>
       <alias>hlavní menu</alias>
     </homeMenu>
     <cameraMove>
+      <alias>cameraMove</alias>
       <alias>pohyb kamery</alias>
     </cameraMove>
     <objectEdit>
+      <alias>objectEdit</alias>
       <alias>úprava objektů</alias>
     </objectEdit>
     <objectSettings>
+      <alias>objectSettings</alias>
       <alias>nastavení objektů</alias>
     </objectSettings>
     <paths>
+      <alias>paths</alias>
       <alias>cesty</alias>
     </paths>
     <terrainPaint>
+      <alias>terrainPaint</alias>
       <alias>barva povrchu</alias>
     </terrainPaint>
     <terrainUpDown>
-      <alias>Zvýšit/snížit povrch</alias>
+      <alias>terrainUpDown</alias>
+      <alias>zvýšit/snížit terén</alias>
     </terrainUpDown>
     <terrainSmoothLevel>
+      <alias>terrainSmoothLevel</alias>
       <alias>úroveň terénu</alias>
     </terrainSmoothLevel>
     <terrainSpikeyHilly>
+      <alias>terrainSpikeyHilly</alias>
       <alias>kopcovitost terénu</alias>
     </terrainSpikeyHilly>
     <deleteObjects>
+      <alias>deleteObjects</alias>
       <alias>vymazat objekty</alias>
     </deleteObjects>
     <water>
+      <alias>water</alias>
       <alias>voda</alias>
     </water>
     <worldSettings>
+      <alias>worldSettings</alias>
       <alias>nastavení světa</alias>
     </worldSettings>
     <waterType>
+      <alias>waterType</alias>
       <alias>typ vody</alias>
     </waterType>
     <materialType>
+      <alias>materialType</alias>
       <alias>typ materiálu</alias>
     </materialType>
     <brushType>
+      <alias>brushType</alias>
       <alias>vzor</alias>
     </brushType>
 
     <heartIcon>
+      <alias>heartIcon</alias>
       <alias>ikona srdce</alias>
     </heartIcon>
     <brokenHeartIcon>
-      <alias>ikonka zlomeného srdce</alias>
+      <alias>brokenHeartIcon</alias>
+      <alias>ikona zlomeného srdce</alias>
     </brokenHeartIcon>
     <reportAbuseIcon>
-      <alias>oznámit nevhodnou ikonu</alias>
+      <alias>reportAbuseIcon</alias>
+      <alias>ikona nahlášení</alias>
     </reportAbuseIcon>
     <reportAbuseGreyIcon>
-      <alias>oznámit nevhodnout šedivou ikonu</alias>
+      <alias>reportAbuseGreyIcon</alias>
+      <alias>šedá ikona nahlášení</alias>
     </reportAbuseGreyIcon>
 
     <scoreblack>
-      <alias>černé skóre</alias>
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
       <alias>černé skóre</alias>
     </scoreblack>
     <scorewhite>
-      <alias>bílé skóre</alias>
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
       <alias>bílé skóre</alias>
     </scorewhite>
     <scoregrey>
-      <alias>šedé skóre</alias>
-      <alias>šedé skóre</alias>
-      <alias>šedé skóre</alias>
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
       <alias>šedé skóre</alias>
     </scoregrey>
     <scorered>
-      <alias>červené skóre</alias>
+      <alias>score red</alias>
+      <alias>scorered</alias>
       <alias>červené skóre</alias>
     </scorered>
     <scoregreen>
-      <alias>zelené skóre</alias>
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
       <alias>zelené skóre</alias>
     </scoregreen>
     <scoreblue>
-      <alias>modré skóre</alias>
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
       <alias>modré skóre</alias>
     </scoreblue>
     <scoreorange>
-      <alias>oranžové skóre</alias>
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
       <alias>oranžové skóre</alias>
     </scoreorange>
     <scorepurple>
-      <alias>fialové skóre</alias>
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
       <alias>fialové skóre</alias>
     </scorepurple>
     <scoreyellow>
-      <alias>žluté skóre</alias>
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
       <alias>žluté skóre</alias>
     </scoreyellow>
     <scorebrown>
-      <alias>hnědé skóre</alias>
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
       <alias>hnědé skóre</alias>
     </scorebrown>
     <scorepink>
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
       <alias>růžové skóre</alias>
-      <alias>rúžové skóre</alias>
     </scorepink>
 
     <arrowleft>
+      <alias>leftarrow</alias>
+      <alias>left</alias>
       <alias>šipka vlevo</alias>
       <alias>vlevo</alias>
     </arrowleft>
     <arrowright>
+      <alias>rightarrow</alias>
+      <alias>right</alias>
       <alias>šipka vpravo</alias>
       <alias>vpravo</alias>
     </arrowright>
     <arrowup>
+      <alias>uparrow</alias>
+      <alias>up</alias>
       <alias>šipka nahoru</alias>
       <alias>nahoru</alias>
     </arrowup>
     <arrowdown>
+      <alias>downarrow</alias>
+      <alias>down</alias>
       <alias>šipka dolů</alias>
       <alias>dolů</alias>
     </arrowdown>
 
     <keyboard>
+      <alias>keyboard</alias>
       <alias>klávesnice</alias>
     </keyboard>
     <mouse>
+      <alias>mouse</alias>
       <alias>myš</alias>
     </mouse>
     <leftmouse>
+      <alias>leftmouse</alias>
       <alias>levé tlačítko myši</alias>
     </leftmouse>
     <middlemouse>
+      <alias>middlemouse</alias>
       <alias>prostřední tlačítko myši</alias>
     </middlemouse>
     <rightmouse>
+      <alias>rightmouse</alias>
       <alias>pravé tlačítko myši</alias>
     </rightmouse>
 	
@@ -855,15 +1105,18 @@
       <alias>doubleDrag</alias>
     </doubleDrag>
     <rotate>
+      <alias>rotate</alias>
       <alias>otočit</alias>
     </rotate>
     <pinch>
       <alias>pinch</alias>
     </pinch>
     <tap>
+      <alias>tap</alias>
       <alias>klik</alias>
     </tap>
     <doubleTap>
+      <alias>doubleTap</alias>
       <alias>dvojklik</alias>
     </doubleTap>
     <touchHold>
@@ -878,9 +1131,11 @@
     </brushSmaller>
 
     <undo>
+      <alias>undo</alias>
       <alias>zpět</alias>
     </undo>
     <redo>
+      <alias>redo</alias>
       <alias>vpřed</alias>
     </redo>
   </buttonAliasStrings>
@@ -889,9 +1144,9 @@
     <back>Zpět</back>
     <examples>Ukázky</examples>
     <insert>Vložit ukázku</insert>
-    <noDescription><![CDATA[Stiskněte <a> pro přidání dlaždice.]]></noDescription>
+    <noDescription>Stiskni &lt;a&gt; a přidej dlaždici.</noDescription>
     <noLabel>Prázdný</noLabel>
-    <create>Vytvořit vzorový objekt</create>
+    <create>Vytvořit ukázkovou postavu</create>
     <choose>Vybrat</choose>
   </helpCard>
 
@@ -900,38 +1155,39 @@
     <change>Změnit</change>
     <add>Přidat</add>
     <group>skupina</group>
-    <groupDesc><![CDATA[Stiskněte <a> pro více...]]></groupDesc>
+    <groupDesc>Stiskni &lt;a&gt; pro více...</groupDesc>
 
-    <pageHandleLabel>ovládání stránek</pageHandleLabel>
-    <pageHandleDesc><![CDATA[Váš program může mít až dvanáct stránek. Použijte PŘEPÍNAČ pro změnu stránek.]]></pageHandleDesc>
-    <rowHandleLabel>ovládání řádků</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Použijte <lt> pro odstranění a <rt> vložení řádků. Číslování ukazuje prioritu pravidel.]]></rowHandleDesc>
+    <pageHandleLabel>úchyt stránky</pageHandleLabel>
+    <pageHandleDesc>Program může mít až dvanáct stránek.  Stránky měníš akcí PŘEPNI.</pageHandleDesc>
+    <rowHandleLabel>úchyt řádku</rowHandleLabel>
+    <rowHandleDesc>Řádky vyjmeš tlačítkem &lt;lt&gt; a vložíš tlačítkem &lt;rt&gt;.  Čísla ukazují prioritu pravidel.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
     <change>Změnit</change>
     <save>Uložit</save>
-    <cancel>Storno</cancel>
+    <cancel>Zrušit</cancel>
     <name>Název : </name>
     <description>Popis : </description>
     <version>v</version>
     <tags>Tagy :</tags>
     <noTags>Žádné</noTags>
 
-    <overwriteWarning>Varování: chystáš se přepsat existující soubor.</overwriteWarning>
+    <overwriteWarning>Pozor: přepíšeš existující soubor.</overwriteWarning>
     <overwrite>Přepsat</overwrite>
     <back>Zpět</back>
-    <incrementVersion>Vylepšit &amp; uložit</incrementVersion>
+    <incrementVersion>Nová verze a uložit</incrementVersion>
+    <safetyWarning>Pro svou bezpečnost na internetu nepiš do názvu ani popisu světa své jméno, e-mail ani webové adresy.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>Ovladač není připojen. Stiskněte tlačítko A až budete moci pokračovat.</unPluggedMoron>
+    <unPluggedMoron>Ovladač se odpojil. Až budeš připraven pokračovat, stiskni tlačítko A.</unPluggedMoron>
     <unPluggedAction> Pokračovat</unPluggedAction>
   </gamePadInputDialog>
   
     <newerVersionDialog>
-    <text>Jedna nebo více importovaných úrovní byla vytvořena v novější verzi Kodu. Neuvidíte je do doby, než aktualizujete svou verzi.</text>
+    <text>Některé importované úrovně byly vytvořeny v novější verzi Kodu.  Neuvidíš je, dokud si Kodu neaktualizuješ.</text>
     <action> Pokračovat</action>
   </newerVersionDialog>
 
@@ -953,58 +1209,58 @@
 
     <resourceMeterToast>Příliš mnoho věcí!</resourceMeterToast>
     <resourceMeterModal>
-      Měřič zdrojů (teploměr) na pravé straně obrazovky ukazuje, že jsi využil skoro všechny zdroje tohoto světa. To může způsobit malý počet snímků za sekundu a pomalé vykreslování.
-      Postavy i dekorace ve světě ubírají zdroje. Odebráním některých z nich zvýšíte plynulost hry.
+      Teploměr na pravé straně obrazovky ukazuje, že už jsou využité skoro všechny zdroje světa.  Obraz se pak může trhat a animace nebudou plynulé.
+      Zdroje zabírá terén i postavy, takže když ubereš jedno nebo druhé, hra poběží lépe.
     </resourceMeterModal>
 
-    <fullResourceToast>Vyčerpali jste všechny zdroje světa.</fullResourceToast>
+    <fullResourceToast>Zdroje světa jsou vyčerpané.</fullResourceToast>
     <fullResourceModal>
-      Silný bzučivý zvuk a měřič zdrojů (teploměr) na pravé straně obrazovky ukazuje, že jste využili všechny dostupné zdroje tohoto světa.
-      Nyní není možné cokoliv přidávat do hry.
-      Postavy i dekorace ve světě ubírají zdroje. Odebráním některých z nich zvýšíte plynulost hry.
+      Nepříjemné bzučení a teploměr na pravé straně obrazovky ukazují, že jsou využité všechny zdroje světa.
+      Teď už do hry nejde přidat žádný terén ani postavy.
+      Zdroje zabírá terén i postavy, takže když ubereš jedno nebo druhé, hra poběží lépe.
     </fullResourceModal>
 
-    <noControllerToast>Pro spuštění této úrovně potřebujete ovladač.</noControllerToast>
+    <noControllerToast>K hraní této úrovně potřebuješ ovladač.</noControllerToast>
     <noControllerModal>
-      Pro spuštění této úrovně potřebujete gamepad.
-      V systému nebyl detekován žádný gamepad.
-      Přesto je možné spustit hru, ale pravděpodobně budete muset přeprogramovat hru pro použití klávesnice.
+      Zdá se, že k hraní této úrovně je potřeba gamepad.
+      Žádný ale není připojený.
+      Hrát můžeš i tak, ale nejspíš budeš muset program upravit pro ovládání klávesnicí.
     </noControllerModal>
 
-    <quietMainMenuToast>Zkuste vybrat 'Načíst svět'</quietMainMenuToast>
+    <quietMainMenuToast>Zkus vybrat 'Načíst svět'</quietMainMenuToast>
     <quietMainMenuModal>
-      Vítejte. Pokud jste nový uživatel, možná budete chtít začít výběrem 'Načíst svět'.
-      Tato volba umožní načtení a spuštění již vytvořené úrovně.      
+      Vítej.  Jsi tu poprvé? Začni volbou 'Načíst svět'.
+      Tak si můžeš načíst a zahrát už hotovou úroveň.      
     </quietMainMenuModal>
 
-    <waterTerrainToast>Voda nedrží tvar.</waterTerrainToast>
+    <waterTerrainToast>Voda teče.</waterTerrainToast>
     <waterTerrainModal>
-      Když přidáte vodu do světa, rozleje se do prostoru, kudy to jen půjde.
-      Pokud budete chtít vodu zadržet, musíte použít nástroje pro úpravu povrchu ke zvýšení země obklopující plochu, kterou chcete zaplnit vodou.
-      
-      "Empty your mind, be formless, shapeless - like water. Now you put water into a cup, it becomes the cup, you put water into a bottle, it becomes the bottle, you put it in a teapot, it becomes the teapot. Now water can flow or it can crash. Be water, my friend."
+      Když do světa přidáš vodu, rozteče se a zaplní co nejvíc místa.
+      Když ji chceš udržet na místě, zvyš nástroji pro úpravu terénu zem kolem plochy, kterou chceš zaplnit vodou.
+
+      „Vyprázdni svou mysl, buď bez tvaru a beze formy jako voda. Naliješ vodu do šálku a stane se šálkem, naliješ ji do láhve a stane se lahví, naliješ ji do konvičky a stane se konvičkou. Voda umí téct i drtit. Buď jako voda, příteli.“
       Bruce Lee
     </waterTerrainModal>
 
-    <waterNoTerrainToast>Voda musí mít podklad.</waterNoTerrainToast>
-    <waterNoTerrainModal>Voda může být umístěna pouze na nějakém podkladu. Zvyšte plochu země nebo najeďte kurzorem nad nějakou existující, než přidáte vodu.</waterNoTerrainModal>
+    <waterNoTerrainToast>Voda musí být na terénu.</waterNoTerrainToast>
+    <waterNoTerrainModal>Vodu můžeš přidat jen na terén.  Buď přidej kus země, nebo před přidáním vody najeď kurzorem nad nějakou zem.</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>Nejdříve přidejte nějakou zemi. &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>Nejdřív přidej terén Štětcem terénu &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-      Dříve než začnete budovat kopce, potřebujete zem. &lt;terrainpaint&gt;.
+      Než začneš zvedat kopce, musíš přidat terén Štětcem terénu &lt;terrainpaint&gt;.
     </noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>Naprogramoval jste hru pomocí gamepadu bez nastavení tlačítek pro ovládání.</gamepadNoFilterToast>
+    <gamepadNoFilterToast>V programu je gamepad, ale chybí tlačítko nebo páčka.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      Když programujete objekt tak, aby reagoval na gamepad, musíte také definovat tlačítka, která chcete pro ovládání použít.
-      Například:      
-      Když <![CDATA[<gamepad><leftstick>]]>, hýbej se
-      Když <![CDATA[<gamepad><abutton>]]>, střílej
+      Když má postava reagovat na gamepad, musíš také určit, kterou páčku nebo tlačítko má sledovat.
+      Například:
+      KDYŽ &lt;gamepad&gt;&lt;leftstick&gt; DĚLEJ jdi
+      KDYŽ &lt;gamepad&gt;&lt;abutton&gt; DĚLEJ vystřel
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>Naprogramoval jste Přepínač bez nastavení přepnutí stránky.</switchNoTargetToast>
+    <switchNoTargetToast>V programu je přepni, ale chybí, na kterou stránku.</switchNoTargetToast>
     <switchNoTargetModal>
-      Když používáš Přepínač, musíte definovat, na kterou stránku se chcete přepnout.
+      Když použiješ dlaždici přepni &lt;actuator.switchtask&gt;, musíš také určit, na kterou stránku se má přepnout.
       
       Například: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
     </switchNoTargetModal>
@@ -1012,10 +1268,10 @@
   </toast>
   
   <warning>
-    <noncomplianttouch_title>Nekompatibilita Windows 8</noncomplianttouch_title>
-    <noncomplianttouch>Detekováno dotykové zařízení, které není kompatibilitní s Windows 8. Proto nemusí být rozpoznány všechna gesta.
+    <noncomplianttouch_title>Kompatibilita s Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>Dotykové zařízení není plně kompatibilní s Windows 8 a nemusí správně rozpoznat všechna dotyková gesta v Kodu.
 
-Prosím, použijte kompatibilní zařízení nebo změňte režim interakce, pokud dotyková gesta nebudou rozpoznána správně.</noncomplianttouch>
+Když na gesta nereaguje správně, použij kompatibilní zařízení nebo jiný způsob ovládání.</noncomplianttouch>
   </warning>
 
   <genres>
@@ -1031,7 +1287,7 @@ Prosím, použijte kompatibilní zařízení nebo změňte režim interakce, pok
     <multiplayer>Multiplayer</multiplayer>
     <favorite>Oblíbené</favorite>
     <keyboard>Klávesnice/Myš</keyboard>
-    <controller>Xbox ovladač</controller>
+    <controller>Ovladač Xbox</controller>
 	<touch>Dotyk</touch>
 
     <lessons>Výuka</lessons>

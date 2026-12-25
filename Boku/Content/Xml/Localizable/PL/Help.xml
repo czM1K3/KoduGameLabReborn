@@ -1,8 +1,8 @@
-﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
 <Help>
   <programmingExamples>
     <ExamplePage>
-      <description>Kiedy widzę jabłko, idź do niego.</description>
+      <description>Kiedy widzę jabłko, ruszam w jego stronę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -15,7 +15,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy zderzę się z jabłkiem, zjedz je.</description>
+      <description>Kiedy wpadnę na jabłko, zjadam je.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -27,7 +27,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzę fioletowe jabłko, omiń je.</description>
+      <description>Kiedy widzę fioletowe jabłko, omijam je.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -41,7 +41,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy słyszę Kodu, idź w jego kierunku.</description>
+      <description>Kiedy słyszę Kodu, ruszam w jego stronę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -54,7 +54,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy posiadam jabłko, zjedz je.</description>
+      <description>Kiedy mam jabłko, zjadam je.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -66,7 +66,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy zderzę się z czerwonym jabłkiem, zjedz je.</description>
+      <description>Kiedy wpadnę na czerwone jabłko, zjadam je.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -79,7 +79,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy zbiorę 100 punktów, wygram grę.</description>
+      <description>Kiedy zdobędę 100 punktów, wygrywam grę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -91,7 +91,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy posiadam 0 punktów życia, zakończ grę.</description>
+      <description>Kiedy mam 0 punktów zdrowia, kończę grę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -103,7 +103,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy trzyma mnie sterowiec, zmień mój kolor na czerwony</description>
+      <description>Kiedy trzyma mnie sterowiec, zmieniam kolor na czerwony.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -117,7 +117,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy gracz 1 naciśnie przycisk A, wystrzel różowy pocisk do góry.</description>
+      <description>Kiedy gracz 1 naciśnie przycisk A, wystrzeliwuję różową rakietę prosto w górę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -132,7 +132,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy jestem na określonym terenie, ulecz mnie dodając 10 punktów życia.</description>
+      <description>Na wybranym terenie leczę sobie 10 punktów zdrowia.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -145,7 +145,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy nie widzę żadnych KODU, zakończ grę.</description>
+      <description>Kiedy nie widzę żadnego Kodu, kończę grę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -158,7 +158,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy zobaczę cokolwiek - omiń to.</description>
+      <description>Kiedy widzę cokolwiek, omijam to.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy jestem w określonej wodzie, podskocz raz. Tylko niektóre boty mogą skakać.</description>
+      <description>Na wybranej wodzie skaczę raz.  Tylko niektóre boty umieją skakać.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -184,7 +184,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzę złego PushPad, unikaj go.</description>
+      <description>Kiedy widzę złą płytkę, omijam ją.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -198,7 +198,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy jabłko jest blisko, poruszaj się w jego kierunku.</description>
+      <description>Kiedy jabłko jest blisko, ruszam w jego stronę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -212,7 +212,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzisz wiele Kopalni, uciekaj!</description>
+      <description>Kiedy widzę dużo min, uciekam!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -226,7 +226,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedyś pomiędzy 0 a 5 sekundami wystrzel skałę.</description>
+      <description>Po losowym czasie od 0 do 5 sekund wystrzeliwuję kamień.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -240,7 +240,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedyś pomiędzy 0 a 5 sekundami wystrzel monetę.</description>
+      <description>Po losowym czasie od 5 do 10 sekund wystrzeliwuję monetę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -255,7 +255,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Jeżeli mój wynik jest powyżej 20 punktów to wygrałem grę.</description>
+      <description>Jeśli mój wynik przekroczy 20 punktów, wygrywam grę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -268,7 +268,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzę KODU blisko powiedz coś.</description>
+      <description>Kiedy widzę blisko Kodu, coś mówię.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -281,7 +281,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy nic nie widzę, wyraź smutek.</description>
+      <description>Kiedy nic nie widzę, jestem smutny.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -294,7 +294,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzę KODU, wyraź szczęście.</description>
+      <description>Kiedy widzę Kodu, cieszę się.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -307,7 +307,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzę chmurę, krąż wokół niej szybko.</description>
+      <description>Kiedy widzę chmurę, szybko krążę wokół niej.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -322,7 +322,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy nie widzisz kodu, świeć na czerwono.</description>
+      <description>Kiedy nie widzę Kodu, świecę na czerwono.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -336,7 +336,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Co każde 10 sekund, utwórz skałę.</description>
+      <description>Co 10 sekund tworzę kamień.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -349,7 +349,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Zawsze graj muzykę.</description>
+      <description>Cały czas gram dźwięk.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -361,7 +361,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Zawsze pozostań zamknięty. Działa tylko z niektórymi botami.</description>
+      <description>Cały czas jestem zamknięty.  Działa tylko z niektórymi botami.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -372,7 +372,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Zawsze pozostań otwarty. Działa tylko z niektórymi botami.</description>
+      <description>Cały czas jestem otwarty.  Działa tylko z niektórymi botami.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -383,7 +383,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Gdy widzisz wściekłego Kodu, przestań grać muzykę</description>
+      <description>Kiedy widzę złego Kodu, przestaję grać dźwięki.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -396,7 +396,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy pochwycisz gwiazdę, przejdź do strony 2.</description>
+      <description>Kiedy chwycę gwiazdę, przechodzę na stronę 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -409,7 +409,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy strzał trafi dowolny bot - paralizuj go.</description>
+      <description>Kiedy mój strzał trafi jakiegoś bota, ogłuszam go.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -422,7 +422,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy strzał trafi wstęgę, znokautuj ją.</description>
+      <description>Kiedy mój strzał trafi ognika, nokautuję go.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -435,7 +435,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy mój strzał trafi kopalnię, niech ona wybuchnie.</description>
+      <description>Kiedy mój strzał trafi minę, wysadzam ją.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -448,7 +448,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy mój strzał trafi kopalnię, niech ona zniknie.</description>
+      <description>Kiedy mój strzał trafi sputnika, sprawiam, że znika.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -461,7 +461,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy zderzę się z jabłkiem, zabierz je.</description>
+      <description>Kiedy wpadnę na jabłko, podnoszę je.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -473,7 +473,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy jestem na określonym podłożu, porzuć cokolwiek posiadam.</description>
+      <description>Na wybranym terenie upuszczam to, co niosę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -485,7 +485,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy zderzę się z czymkolwiek, przekaż zderzonemu obiektowi cokolwiek posiadam.</description>
+      <description>Kiedy na coś wpadnę, oddaję temu to, co niosę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -497,7 +497,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy moje zdrowie jest równe 0, zresetuj grę.</description>
+      <description>Kiedy moje zdrowie spadnie do 0, resetuję grę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -509,7 +509,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy mój strzał trafi statek odejmij punkt.</description>
+      <description>Kiedy mój strzał trafi statek, odejmuję punkt.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -522,7 +522,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk A jest naciśnięty, niech kamera podąża za mną.</description>
+      <description>Po naciśnięciu przycisku A kamera mnie śledzi.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -534,7 +534,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk B jest naciśnięty, niech kamera ignoruje mnie.</description>
+      <description>Po naciśnięciu przycisku B kamera mnie ignoruje.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -546,7 +546,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk X jest naciśnięty przejdź do widoku pierwszej osoby.</description>
+      <description>Po naciśnięciu przycisku X włącza się widok z pierwszej osoby.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -558,7 +558,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy lewy drążek się porusza, leć w góre i w dół.</description>
+      <description>Ruch lewego drążka: lecę w górę lub w dół.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -571,7 +571,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy lewy drążek się porusza, obróć się w prawo.</description>
+      <description>Ruch lewego drążka: skręcam w prawo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -585,7 +585,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy mój pocisk uderzy w żółte Kodu, odbierz Kodu 5 punktów życia.</description>
+      <description>Kiedy moja rakieta trafi żółtego Kodu, zabieram mu 5 punktów zdrowia.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -600,7 +600,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy prawy drążek się porusza, poruszaj się w kierunku północnej i południowej osi.</description>
+      <description>Ruch prawego drążka: poruszam się na linii północ-południe.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -613,7 +613,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy prawy drążek się porusza, poruszaj się w kierunku osi wschodniej i zachodniej.</description>
+      <description>Ruch prawego drążka: poruszam się na linii wschód-zachód.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -626,7 +626,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk Y zostanie naciśnięty poruszaj się na północ.</description>
+      <description>Po naciśnięciu przycisku Y ruszam na północ.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -639,7 +639,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk B zostanie naciśnięty poruszaj się na wschód.</description>
+      <description>Po naciśnięciu przycisku B ruszam na wschód.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -652,7 +652,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk A zostanie naciśnięty poruszaj się na południe.</description>
+      <description>Po naciśnięciu przycisku A ruszam na południe.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -665,7 +665,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy przycisk X zostanie naciśnięty poruszaj się na zachód.</description>
+      <description>Po naciśnięciu przycisku X ruszam na zachód.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -678,7 +678,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy lewy trigger zostanie naciśnięty, poruszaj się do przodu powoli.</description>
+      <description>Po naciśnięciu lewego spustu powoli jadę do przodu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -692,7 +692,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy prawy trigger zostanie naciśnięty, poruszaj się do przodu szybko.</description>
+      <description>Po naciśnięciu prawego spustu szybko jadę do przodu.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -706,7 +706,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy usłyszę Arena, wyrzuć serce mocno w powietrze.</description>
+      <description>Kiedy usłyszę dźwięk areny, mocno wystrzeliwuję serce w powietrze.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -721,7 +721,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy mój pocisk uderzy w zielone Kodu, dodaj 5 punktów do czerwonej punktacji.</description>
+      <description>Kiedy moja rakieta trafi zielonego Kodu, dodaję 5 punktów do czerwonego wyniku.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -736,7 +736,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Wystrzel pocisk raz.</description>
+      <description>Wystrzel jedną rakietę.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -747,7 +747,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Szybko wędruje po całym świecie.</description>
+      <description>Szybko wędruj po świecie.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -759,7 +759,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy uderzę w skałę, dodaj 1 punkt do drużyny niebieskich.</description>
+      <description>Kiedy wpadnę na kamień, dodaję 1 punkt drużynie niebieskich.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -773,7 +773,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Kiedy lewy drążek porusza się, poruszaj moim botem.</description>
+      <description>Ruch lewego drążka porusza moim botem.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -785,7 +785,7 @@
       </reflexes>
     </ExamplePage>
     <ExamplePage>
-      <description>Spaceruj po całym świecie.</description>
+      <description>Wędruj po świecie.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -804,15 +804,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Kodu jest trochę powolny i ma problemy z dostaniem się na strome zbocza.</description>
+          <description>Kodu jest trochę powolny i trudno mu wejść na strome zbocza.</description>
           <upid>filter.boku</upid>
           <programs>
             <ExampleProgram>
-              <description>Utworzenie Kodu, który znajduje i zjada jabłka.</description>
+              <description>Stwórz Kodu, który szuka i zjada jabłka.</description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -840,11 +840,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz Kodu którym możesz jeździć. Lewy drążek odpowiada za ruchy. Przycisk A powoduje, że Kodu podskoczy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz Kodu, którym możesz sterować.  Lewy drążek steruje ruchem.  Przycisk A sprawia, że Kodu skacze.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -865,11 +865,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz Kodu który podąża za czerwonymi ścieżkami.</description>
+              <description>Stwórz Kodu, który idzie po czerwonych ścieżkach.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -883,7 +883,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utworzenie Kodu, który używa stron do przechodzenia pomiędzy różnymi zachowaniami. Naciśnij przycisk A do przełączenia świecenia na czerwono i na niebiesko.</description>
+              <description>Stwórz Kodu, który dzięki stronom zmienia zachowanie.  Przycisk A przełącza świecenie z czerwonego na niebieskie i z powrotem.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -932,6 +932,184 @@
     </item>
     <item>
       <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>Małż to bot, który umie się otwierać i zamykać.</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Stwórz małża, który się otwiera i zamyka.</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>Otwórz i zamknij</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>Rozgwiazdy żyją na lądzie lub w wodzie.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>LilypadSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          <description>Po liściach lilii fajnie się skacze.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Grupa liści lilii.</description>
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>SeagrassSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          <description>Trawa morska kołysze się na wietrze lub w prądzie wody.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Seagrass</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          <description>Kępa trawy morskiej.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeStraight</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          <description>Prosty kawałek rury, który można łączyć z innymi rurami.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCorner</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          <description>Kawałek rury w kształcie „L”, który można łączyć z innymi rurami.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCross</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          <description>Skrzyżowanie rur, które można łączyć z innymi rurami.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>InkJet</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          <description>Czarna chmura atramentu, która może coś zasłonić.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
         <string>TerraCannon</string>
       </key>
       <value>
@@ -940,11 +1118,11 @@
           <upid>filter.terracannon</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz działo, które znajduje i zjada jabłka.</description>
+              <description>Stwórz działo, które szuka i zjada jabłka.</description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -972,11 +1150,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz działo którym możesz kierować. Lewy drążek kontroluje ruchy. Przycisk A spowoduje, że działo podskoczy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz działo, którym możesz sterować.  Lewy drążek steruje ruchem.  Przycisk A sprawia, że działo skacze.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -997,11 +1175,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz działo które podąża za czerwonymi ścieżkami.</description>
+              <description>Stwórz działo, które jedzie po czerwonych ścieżkach.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1015,7 +1193,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz działo które używa stron do przechodzenia pomiędzy różnymi zachowaniami. Naciśnij przycisk A do przełączenia świecenia na czerwono i na niebiesko.</description>
+              <description>Stwórz działo, które dzięki stronom zmienia zachowanie.  Przycisk A przełącza świecenie z czerwonego na niebieskie i z powrotem.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1068,15 +1246,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Latająca ryba unosi się i obraca szybko, idealny bot to szybkiej akcji.</description>
+          <description>Latająca ryba unosi się i szybko skręca - świetna do szybkiej akcji.</description>
           <upid>filter.flyfish</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz latajacą rybę która znajduje i zjada jabłka.</description>
+              <description>Stwórz latającą rybę, która szuka i zjada jabłka.</description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1104,11 +1282,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz latającą rybę którą możesz kierować. Lewy drążek kontroluje ruchy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz latającą rybę, którą możesz sterować.  Lewy drążek steruje ruchem.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1122,11 +1300,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz latającą rybę która podąża za czerwonymi ścieżkami.</description>
+              <description>Stwórz latającą rybę, która płynie po czerwonych ścieżkach.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1140,7 +1318,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz latająca rybę która używa stron do przechodzenia pomiędzy różnymi zachowaniami. Naciśnij przycisk A do przełączenia świecenia na czerwono i na niebiesko.</description>
+              <description>Stwórz latającą rybę, która dzięki stronom zmienia zachowanie.  Przycisk A przełącza świecenie z czerwonego na niebieskie i z powrotem.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1193,15 +1371,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Odrzutowiec normalnie przelatuje blisko ziemi, ale można go zaprogramować by poruszał się także w górę i w dół.</description>
+          <description>Samolot zwykle leci tuż nad ziemią, ale możesz go zaprogramować, by latał w górę i w dół.</description>
           <upid>filter.jet</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz odrzutowiec który znajduje i zjada jabłka.</description>
+              <description>Stwórz samolot, który szuka i zjada jabłka.</description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1229,11 +1407,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz odrzutowiec którym możesz kierować. Lewy drążek kontroluje ruchy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz samolot, którym możesz sterować.  Lewy drążek steruje ruchem.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1247,11 +1425,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz odrzutowiec który podąża za zielonymi ścieżkami.</description>
+              <description>Stwórz samolot, który leci po zielonych ścieżkach.</description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1265,7 +1443,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz odrzutowiec który używa stron do przechodzenia pomiędzy różnymi zachowaniami. Naciśnij przycisk A do przełączenia świecenia na czerwono i na niebiesko.</description>
+              <description>Stwórz samolot, który dzięki stronom zmienia zachowanie.  Przycisk A przełącza świecenie z czerwonego na niebieskie i z powrotem.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1318,15 +1496,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Statek może poruszać się po wodzie, ale nie może wjechać na ląd.</description>
+          <description>Statek pływa po wodzie, ale nie może poruszać się po lądzie.</description>
           <upid>filter.floatbot</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz stek którym możesz kierować. Lewy drążek kontroluje ruchy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz statek, którym możesz sterować.  Lewy drążek steruje ruchem.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1340,11 +1518,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz stek, który porusza się w około tworząc jabłka co 10 sekund.</description>
+              <description>Stwórz statek, który pływa wokół i co 10 sekund tworzy jabłka.</description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <reflex>
@@ -1381,15 +1559,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Rower jest szybki, może wspinać się na strome zbocza oraz może skakać.</description>
+          <description>Motor jest szybki, wjeżdża na strome wzgórza i umie skakać.</description>
           <upid>filter.fastbot</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz rower, który jest sterowany. Lewy drążek kontroluje ruchy. Przycisk A powoduje, że rower podskakuje.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz motor sterowany przez gracza.  Lewy drążek steruje ruchem.  Przycisk A sprawia, że motor skacze.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1419,15 +1597,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Patyk, nie porusza się, ale może się ukryć pod ziemią poprzez zamknięcie. Jest niezniszczalny gdy jest zamknięty.</description>
+          <description>Patyk się nie rusza, ale po zamknięciu chowa się pod ziemią.  Zamknięty jest niezniszczalny.</description>
           <upid>filter.stick</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz patyk, który jest sterowany. Przyciski Y i A otwierają i zamykają patyk. Przycisk B wystrzela rakietę.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz patyk sterowany przez gracza.  Przyciski Y i A otwierają i zamykają patyk.  Przycisk B wystrzeliwuje rakietę.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1464,15 +1642,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Okręt podwodny najlepiej zachowuje się pod wodą.</description>
+          <description>Łódź podwodna najlepiej działa pod wodą.</description>
           <upid>filter.subbot</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz okręt, który jest sterowany. Lewy drążek kontroluje ruchy. Przyciski Y i A podnoszą okręt do powierzchni lub zanurzają go.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz łódź podwodną sterowaną przez gracza.  Lewy drążek steruje ruchem.  Przyciski Y i A to wynurzanie i nurkowanie.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1505,6 +1683,107 @@
     </item>
     <item>
       <key>
+        <string>Fan</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Wentylatory można zaprogramować tak, by odpychały lub przyciągały obiekty.</description>
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              <description>Stwórz wentylator, który szuka spodków i za nimi podąża.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Octopus</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ośmiornica to śliski bot, który kocha morze.</description>
+          <upid>filter.octopus</upid>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Stwórz ośmiornicę, która umie się zamaskować i znów pokazać.</description>
+              <tileUpid>actuator.camouflage</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Strona 1</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              <description>Stwórz ośmiornicę, która strzela atramentem.</description>
+              <tileUpid>filter.inkjet</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Atrament</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
         <string>Light</string>
       </key>
       <value>
@@ -1513,11 +1792,11 @@
           <upid>filter.light</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz światło które szuka i porusza się za spodkami.</description>
+              <description>Stwórz światło, które szuka spodków i za nimi podąża.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1547,15 +1826,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Wstęga porusza się szybko pozostawiając za sobą świecące ślady.</description>
+          <description>Ognik porusza się szybko i zostawia świecące ślady.</description>
           <upid>filter.wisp</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz wstęgę która szuka i podąża za innymi wstęgami.</description>
+              <description>Stwórz ognika, który szuka innych ogników i za nimi podąża.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1585,15 +1864,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Spodek jest najszybszym i najzwinniejszym botem. Mogą nieustannie zmieniać kierunek.</description>
+          <description>Spodek to najszybszy i najzwinniejszy bot.  W mgnieniu oka zmienia kierunek.</description>
           <upid>filter.saucer</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz spodek który zbiera i przesuwa jabłka. Ten przykład używa wielu stron.</description>
+              <description>Stwórz spodek, który chwyta i przenosi jabłka.  Ten przykład używa kilku stron.</description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1626,7 +1905,7 @@
                   </reflexes>
                 </ExamplePage>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1652,7 +1931,7 @@
                   </reflexes>
                 </ExamplePage>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1673,11 +1952,11 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Utwórz spodek którym możesz kierować. Lewy drążek kontroluje ruchy, a prawy wystrzeliwuje pociski.</description>
+              <description>Stwórz spodek, którym możesz sterować.  Lewy drążek steruje ruchem, a prawy strzela.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1707,15 +1986,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Sterowiec lata wokół powoli.</description>
+          <description>Sterowiec powoli lata wokół.</description>
           <upid>filter.windblimp</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz sterowiec, który jest sterowany. Lewy drążek kontroluje ruchy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz sterowiec sterowany przez gracza.  Lewy drążek steruje ruchem.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1738,15 +2017,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Balon unosi się w powoli w powietrzu przyglądając się wszystkiemu. Dzięki temu może być stosowany jako sędzia w grze.</description>
+          <description>Balon powoli unosi się w powietrzu i na wszystko patrzy.  Dlatego dobrze sprawdza się jako sędzia w grach.</description>
           <upid>filter.balloonbot</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz balon, który jest sterowany. Lewy drążek kontroluje ruchy. Przyciski Y i A poruszają w górę i dół.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz balon sterowany przez gracza.  Lewy drążek steruje ruchem.  Przyciski Y i A to lot w górę i w dół.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1783,7 +2062,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Krążek nadaje się idealnie do szybkich gier ponieważ porusza się on bez tarcia i może odbijać się od wszystkeigo bez utraty prędkości.</description>
+          <description>Krążek świetnie nadaje się do szybkich gier, bo sunie bez tarcia i odbija się bez utraty prędkości.</description>
           <upid>filter.puck</upid>
           <programs></programs>
         </ActorHelp>
@@ -1795,7 +2074,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Przycisk jest duży i mocny.</description>
+          <description>Płytka jest duża i silna.</description>
           <upid>filter.pushpad</upid>
           <programs></programs>
         </ActorHelp>
@@ -1807,15 +2086,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Żółw może latać w powietrzu, a także może się ukryć w swojej muszli za pomocą akcji otwórz i zamknij. Kiedy żółw jest zamknięty jest odporny na ataki.</description>
+          <description>Żółw potrafi latać i chować się w skorupie akcjami otwórz i zamknij.  Zamkniętemu żółwiowi nie zaszkodzi żaden atak.</description>
           <upid>filter.turtle</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz żółwia którym możesz prowadzić. Lewy drążek kontroluje ruchy. Przycisk A powoduje, że żółw ukrywa się w muszli, natomiast przycisk Y powoduje, że żółw wychodzi z muszli.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz żółwia, którym możesz sterować.  Lewy drążek steruje ruchem.  Przycisk A chowa żółwia w skorupie, a przycisk Y ją otwiera.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1852,7 +2131,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ryby najlepiej czują się w wodzie. Na lądzie są po prostu osierocone.</description>
+          <description>Ryba najlepiej czuje się w wodzie.  Na lądzie po prostu utknie.</description>
           <upid>filter.swimfish</upid>
           <programs></programs>
         </ActorHelp>
@@ -1864,7 +2143,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Chmurka jest tutaj ze względu na pogodę w Redmond (przyp. Microsoft ma siedzibę w Redmond).</description>
+          <description>Chmura powstała na cześć pogody w Redmond.</description>
           <upid>filter.cloud</upid>
           <programs></programs>
         </ActorHelp>
@@ -1876,7 +2155,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Kopalnia posiada kolce które mogą zostać pokazane. Użyj akcji otwórz i zamknij by je pokazać lub ukryć.</description>
+          <description>Mina ma kolce, które można wysuwać i chować.  Akcja otwórz pokazuje kolce, a zamknij je chowa.</description>
           <upid>filter.mine</upid>
           <programs></programs>
         </ActorHelp>
@@ -1888,7 +2167,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Kiedy inne boty skoczą na bęben zostaną wyrzucone w powietrze.</description>
+          <description>Gdy inne boty wskoczą na bęben, wylatują w powietrze.</description>
           <upid>filter.drum</upid>
           <programs></programs>
         </ActorHelp>
@@ -1900,7 +2179,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Sputnik jest doskonałym kompanem dla spodka.</description>
+          <description>Sputnik to świetny towarzysz dla spodka.</description>
           <upid>filter.sputnik</upid>
           <programs></programs>
         </ActorHelp>
@@ -1912,7 +2191,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Drzewa także mogą być zaprogramowane.</description>
+          <description>Drzewa też można programować.</description>
           <upid>filter.bigyucca1</upid>
           <programs></programs>
         </ActorHelp>
@@ -1924,7 +2203,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Drzewa także mogą być zaprogramowane.</description>
+          <description>Drzewa też można programować.</description>
           <upid>filter.yucca1</upid>
           <programs></programs>
         </ActorHelp>
@@ -1936,7 +2215,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Drzewa także mogą być zaprogramowane.</description>
+          <description>Drzewa też można programować.</description>
           <upid>filter.yucca3</upid>
           <programs></programs>
         </ActorHelp>
@@ -1948,7 +2227,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Drzewa także mogą być zaprogramowane.</description>
+          <description>Drzewa też można programować.</description>
           <upid>filter.yucca2</upid>
           <programs></programs>
         </ActorHelp>
@@ -1960,9 +2239,22 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Jabłka doskonale smakują i zabawnym jest je wystrzeliwać.</description>
+          <description>Jabłka są pyszne i fajnie się je wystrzeliwuje.</description>
           <upid>filter.fruit</upid>
           <programs></programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>IceBerg</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Góry lodowe pływają po każdej wodzie.</description>
+          <upid>filter.iceBerg</upid>
+          <programs>
+          </programs>
         </ActorHelp>
       </value>
     </item>
@@ -1972,9 +2264,61 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Kamienie mogą zostać zaprogramowane tak jak wszystko w Kodu.</description>
+          <description>Kamienie można programować tak jak wszystko inne.</description>
           <upid>filter.rock</upid>
           <programs></programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Skały magmowe można zaprogramować, by reagowały na akcje, które umie tylko łazik.</description>
+          <upid>filter.rockLowValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Skały osadowe można zaprogramować, by reagowały na akcje, które umie tylko łazik.</description>
+          <upid>filter.rockHighValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Nieznana skała, która po zeskanowaniu przez łazik okazuje się skałą magmową.</description>
+          <upid>filter.rockLowValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Nieznana skała, która po zeskanowaniu przez łazik okazuje się skałą osadową.</description>
+          <upid>filter.rockHighValueUnknown</upid>
+          <programs>
+          </programs>
         </ActorHelp>
       </value>
     </item>
@@ -1984,7 +2328,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Gwiazdy mogą zostać zaprogramowane tak jak wszystko w Kodu.</description>
+          <description>Gwiazdy można programować tak jak wszystko inne.</description>
           <upid>filter.star</upid>
           <programs></programs>
         </ActorHelp>
@@ -1996,7 +2340,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Monety są obowiązkowe w każdej grze typu arcade.</description>
+          <description>Monety to obowiązkowa rzecz w każdej klasycznej grze zręcznościowej.</description>
           <upid>filter.coin</upid>
           <programs></programs>
         </ActorHelp>
@@ -2008,7 +2352,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Zaprogramuj je lub po prostu kop w nią, przecież to jest piłka.</description>
+          <description>Zaprogramuj ją albo po prostu kopnij.  Tak czy siak, to piłka.</description>
           <upid>filter.soccerball</upid>
           <programs></programs>
         </ActorHelp>
@@ -2020,15 +2364,15 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Zamek nie porusza się za bardzo.</description>
+          <description>Zamek raczej się nie rusza.</description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
-              <description>Utwórz zamek który wysadza wszystko co w niego uderzy.</description>
-              <tileUpid>sensor.player1</tileUpid>
+              <description>Stwórz zamek, który wybucha, gdy coś w niego uderzy.</description>
+              <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>To jest strona opisu. Nie jest użyta w pomocy bota, ale używana przy pomocy w programowaniu.</description>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2052,7 +2396,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Serca najlepiej nadają się jako paczki z energią życiową.</description>
+          <description>Świetnie nadają się na apteczki.</description>
           <upid>filter.heart</upid>
           <programs></programs>
         </ActorHelp>
@@ -2064,7 +2408,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Bardzo dobrze mogą być wykorzystane jako paczki z amunicją.</description>
+          <description>Świetnie nadają się na paczki z amunicją.</description>
           <upid>filter.bullet</upid>
           <programs></programs>
         </ActorHelp>
@@ -2076,7 +2420,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Fabryka ACME powoduje piękne widoki w każdej grze.</description>
+          <description>Fabryka ACME to świetny punkt orientacyjny w każdej grze.</description>
           <upid>filter.factory</upid>
           <programs></programs>
         </ActorHelp>
@@ -2088,7 +2432,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Dzięki chacie można wzbogacić widoki w grze.</description>
+          <description>Chata to świetny punkt orientacyjny w każdej grze.</description>
           <upid>filter.hut</upid>
           <programs></programs>
         </ActorHelp>
@@ -2100,7 +2444,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ścieżki mają różnorakie zastosowania. Można użyć ich do zdefiniowania ścieżek którymi podążą boty. Normalnie ścieżki są niewidoczne, ale można to zmienić tak by były widoczne jako drogi lub mury poprzez zmianę rodzaju ścieżki. Kolor ścieżki zmienia się w ten sam sposób co kolor dla botów. W ustawieniach świata można włączyć widoczność niewidocznych ścieżek tak by były one widoczne na czas sprawdzania zachowania się gry.</description>
+          <description>Ścieżki mają wiele zastosowań.  Możesz wyznaczyć nimi trasę, po której pójdzie bot.  Zwykle ścieżki są niewidoczne, ale zmieniając rodzaj ścieżki, można z nich zrobić drogi lub ściany.  Programując bota, możesz wskazać kolor ścieżki, po której ma iść.  Kolor ścieżki zmienia się tak samo jak kolor bota.  Aby widzieć niewidoczne ścieżki podczas gry, zaznacz w ustawieniach świata „Debuguj: podążanie ścieżką”.</description>
           <upid>selector.followwaypoints</upid>
           <programs></programs>
         </ActorHelp>
@@ -2112,7 +2456,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ścieżki mają różnorakie zastosowania. Można użyć ich do zdefiniowania ścieżek którymi podążą boty. Normalnie ścieżki są niewidoczne, ale można to zmienić tak by były widoczne jako drogi lub mury poprzez zmianę rodzaju ścieżki. Kolor ścieżki zmienia się w ten sam sposób co kolor dla botów. W ustawieniach świata można włączyć widoczność niewidocznych ścieżek tak by były one widoczne na czas sprawdzania zachowania się gry.</description>
+          <description>Ścieżki mają wiele zastosowań.  Możesz wyznaczyć nimi trasę, po której pójdzie bot.  Podczas gry ścieżki są zwykle niewidoczne.  Programując bota, możesz wskazać kolor ścieżki, po której ma iść.  Kolor ścieżki zmienia się tak samo jak kolor bota.  Aby widzieć niewidoczne ścieżki podczas gry, zaznacz w ustawieniach świata „Debuguj: podążanie ścieżką”.</description>
           <upid>filter.pathplain</upid>
           <programs></programs>
         </ActorHelp>
@@ -2124,7 +2468,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ścieżki roślinne pozwalają na ułożenie wzorów z kwiatów w tworzonym świecie.</description>
+          <description>Ścieżki z roślin pozwalają układać w świecie wzory z kwiatów.</description>
           <upid>filter.pathflora</upid>
           <programs></programs>
         </ActorHelp>
@@ -2136,7 +2480,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Te ścieżki pozwalają na tworzenie dróg w tworzonym świecie.</description>
+          <description>Te ścieżki pozwalają budować w świecie drogi.</description>
           <upid>filter.pathroad</upid>
           <programs></programs>
         </ActorHelp>
@@ -2148,9 +2492,103 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Te ścieżki pozwalają na tworzenie ścian w tworzonym świecie. Poprzez obniżanie i podwyższanie węzłów można określić wysokość ścian.</description>
+          <description>Te ścieżki pozwalają budować w świecie ściany.  Podnosząc i obniżając węzeł, ustawiasz wysokość ścian.</description>
           <upid>filter.pathwall</upid>
           <programs></programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Rover</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Łazik marsjański, który wykonuje specjalne akcje (naświetl, skanuj, zbadaj, zdjęcie) na skałach marsjańskich.</description>
+          <upid>filter.rover</upid>
+          <programs>
+
+            <ExampleProgram>
+              <description>Podstawowe sterowanie i przyciski dla w pełni działającego łazika.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.picture</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.beam</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.inspect</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+			
+			<ExampleProgram>
+              <description>Stwórz łazik, który szuka i skanuje nieznane skały.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>To opis strony.  Nie jest używany w pomocy bota, ale w pomocy programowania.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.rockUnknown</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+						<upid>filter.rockUnknown</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
         </ActorHelp>
       </value>
     </item>

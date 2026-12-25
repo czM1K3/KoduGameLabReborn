@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
     
@@ -112,7 +112,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque je suis retenu par un Blip, me teindre en rouge.</description>
+      <description>Lorsqu'un dirigeable me tient, me colorer en rouge.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque le joueur 1 appuie sur le bouton A, tirer un missile rose en l'air</description>
+      <description>Lorsque le joueur 1 appuie sur son bouton A, tirer un missile rose droit vers le haut.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsqu'une pomme est proche, se déplacer vers elle</description>
+      <description>Lorsqu'une pomme est proche, aller vers elle.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lancer un rocher dans un intervalle de 0 à 5 secondes.</description>
+      <description>À un moment entre 0 et 5 secondes, lancer un rocher.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lancer une pièce dans un intervalle de 5 à 10 secondes.</description>
+      <description>À un moment entre 5 et 10 secondes, lancer une pièce.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -362,7 +362,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Toutes les 10 secondes, créer un rocher,</description>
+      <description>Toutes les 10 secondes, créer un rocher.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Quand je vois un Kodu en colère, stopper les sons d'ambiance.</description>
+      <description>Quand je vois un Kodu en colère, arrêter de jouer des sons.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque mon tir atteint un bout, l'éliminer.</description>
+      <description>Lorsque mon tir atteint un feu follet, l'assommer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque mon tir atteint une mine, la faire disparaître.</description>
+      <description>Lorsque mon tir atteint un spoutnik, le faire disparaître.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque le joystick gauche est déplacé, tournez à droite.</description>
+      <description>Lorsque le joystick gauche est déplacé, tourner à droite.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque la gachette gauche est pressée, avancer doucement.</description>
+      <description>Lorsque la gâchette gauche est pressée, avancer doucement.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Lorsque la gachette droite est pressée, avancer rapidement.</description>
+      <description>Lorsque la gâchette droite est pressée, avancer rapidement.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Quand j'entends un son d'Arène, lancer un coeur dans les airs.</description>
+      <description>Quand j'entends un son d'arène, lancer un coeur très fort dans les airs.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -906,7 +906,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Créer un Kodu que vous pouvez piloter.  Le joystick de gauche contrôle le déplacement.  Le bouton A fait sauter Kodu</description>
+              <description>Créer un Kodu que vous pouvez piloter.  Le joystick gauche contrôle le déplacement.  Le bouton A fait sauter Kodu.</description>
               <tileUpid>sensor.player1</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1071,7 +1071,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Les nénuphars sont amusants à sauter dessus.</description>
+          <description>C'est amusant de sauter sur les nénuphars.</description>
 
           <programs>
           </programs>
@@ -1203,7 +1203,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Canon est grand et lent mais très puissant.</description>
+          <description>Le canon est grand et lent, mais très puissant.</description>
           <upid>filter.terracannon</upid>
           <programs>
             <ExampleProgram>
@@ -1239,7 +1239,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description> Le joystick de gauche contrôle le déplacement.  Le bouton A fait sauter le canon</description>
+              <description> Créer un canon que vous pouvez piloter.  Le joystick gauche contrôle le déplacement.  Le bouton A fait sauter le canon.</description>
               <tileUpid>sensor.player1</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1335,7 +1335,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le poisson volant plane et se transforme rapidement - idéal pour des actions rapides</description>
+          <description>Le poisson volant plane et tourne vite : idéal pour l'action rapide.</description>
           <upid>filter.flyfish</upid>
           <programs>
             <ExampleProgram>
@@ -1407,7 +1407,7 @@
               </pages>
             </ExampleProgram>
             <ExampleProgram>
-              <description>Créer un poisson volant qui utilise des pages pour basculer entre deux comportements différents. Le joystick de gauche contrôle la direction. Le bouton A fait sauter le poisson</description>
+              <description>Créer un poisson volant qui utilise des pages pour passer d'un comportement à un autre.  Appuyez sur le bouton A pour passer d'une lueur rouge à une lueur bleue.</description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1460,7 +1460,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le Jet se déplace normalement près de la terre, mais vous pouvez le programmer pour se déplacer vers le haut et vers le bas.</description>
+          <description>Le jet vole normalement près du sol, mais vous pouvez le programmer pour monter et descendre.</description>
           <upid>filter.jet</upid>
           <programs>
             <ExampleProgram>
@@ -1585,7 +1585,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le navire est un bateau qui peut flotter sur l'eau, mais vous ne pouvez pas le déplacer sur terre.</description>
+          <description>Le navire est un bateau qui flotte sur l'eau, mais qui ne peut pas se déplacer sur terre.</description>
           <upid>filter.floatbot</upid>
           <programs>
             <ExampleProgram>
@@ -1731,11 +1731,11 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le sous-marin fonctionne sous l'eau.</description>
+          <description>Le sous-marin fonctionne mieux sous l'eau.</description>
           <upid>filter.subbot</upid>
           <programs>
             <ExampleProgram>
-              <description>Créer un sous-marin qui est contrôlé par l'utilisateur.  Le joystick de gauche contrôle le mouvement.  Le bouton Y permet de plonger ou de faire surface.</description>
+              <description>Créer un sous-marin contrôlé par l'utilisateur.  Le joystick gauche contrôle le déplacement.  Les boutons Y et A le font remonter et plonger.</description>
               <tileUpid>sensor.player1</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1784,7 +1784,7 @@
           <programs>
             <ExampleProgram>
               <description>
-                Créer une lumière qui cherche et suit des soucoupes volantes..
+                Créer un ventilateur qui cherche et suit les soucoupes volantes.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -1926,11 +1926,11 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le Bout laisse derrière lui des trainées lumineuses.</description>
+          <description>Le feu follet se déplace vite et laisse derrière lui des traînées lumineuses.</description>
           <upid>filter.wisp</upid>
           <programs>
             <ExampleProgram>
-              <description>Créer un Bout qui recherche et suit les autres Bouts.</description>
+              <description>Créer un feu follet qui cherche et suit les autres feux follets.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1964,7 +1964,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>La soucoupe est le personnage le plus rapide et le plus agile. Il peut changer de direction instantanément.</description>
+          <description>La soucoupe est le personnage le plus rapide et le plus agile. Elle peut changer de direction instantanément.</description>
           <upid>filter.saucer</upid>
           <programs>
             <ExampleProgram>
@@ -2086,11 +2086,11 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le Blimp vole lentement tout autour.</description>
+          <description>Le dirigeable vole lentement.</description>
           <upid>filter.windblimp</upid>
           <programs>
             <ExampleProgram>
-              <description>Créer un Blimp qui est contrôlé par l'utilisateur.  Le joystick de gauche contrôle le déplacement.</description>
+              <description>Créer un dirigeable contrôlé par l'utilisateur.  Le joystick gauche contrôle le déplacement.</description>
               <tileUpid>sensor.player1</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2117,7 +2117,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le ballon flotte lentement dans l'air. Il est un bon arbitre pour les jeux.</description>
+          <description>Le ballon flotte lentement dans l'air et surveille tout.  C'est un bon arbitre pour les jeux.</description>
           <upid>filter.balloonbot</upid>
           <programs>
             <ExampleProgram>
@@ -2188,7 +2188,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>La tortue peut voler dans les airs et vous pouvez la cacher dans sa coque en utilisant les actions ouvrir et fermer.  Lorsque la tortue est repliée, elle est invulnérable.</description>
+          <description>La tortue peut voler dans les airs et se cacher dans sa carapace avec les actions Ouvrir et Fermer.  Quand elle est fermée, elle est invulnérable.</description>
           <upid>filter.turtle</upid>
           <programs>
             <ExampleProgram>
@@ -2233,7 +2233,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le poisson est mieux dans l'eau.  Sur terre, il est juste échoué.</description>
+          <description>Le poisson est à l'aise dans l'eau.  Sur terre, il reste échoué.</description>
           <upid>filter.swimfish</upid>
           <programs>
           </programs>
@@ -2246,7 +2246,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le nuage est à l'honneur à la météo de Redmond.</description>
+          <description>Le nuage rend hommage à la météo de Redmond.</description>
           <upid>filter.cloud</upid>
           <programs>
           </programs>
@@ -2259,7 +2259,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>La mine à pics qui peuvent être exposés ou retirés.  L'action Ouvrir permet d'afficher les pics et l'action Fermer de les masquer.</description>
+          <description>La mine a des pics que l'on peut sortir ou rentrer.  L'action Ouvrir montre les pics et l'action Fermer les cache.</description>
           <upid>filter.mine</upid>
           <programs>
           </programs>
@@ -2350,7 +2350,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>La pomme a bon goût et c'est amusant de la jeter.</description>
+          <description>Les pommes sont délicieuses et c'est amusant de les lancer.</description>
           <upid>filter.fruit</upid>
           <programs>
           </programs>
@@ -2472,7 +2472,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Les pièces sont un "must have" (à avoir absolument) pour les jeux d'arcade.</description>
+          <description>Les pièces sont indispensables dans tout jeu d'arcade classique.</description>
           <upid>filter.coin</upid>
           <programs>
           </programs>
@@ -2485,7 +2485,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le programmer ou le lancer. Après tout, c'est un ballon.</description>
+          <description>Programmez-la ou donnez-lui des coups de pied. De toute façon, c'est une balle.</description>
           <upid>filter.soccerball</upid>
           <programs>
           </programs>
@@ -2498,7 +2498,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Le château ne peut pas se déplacer.</description>
+          <description>Le château ne bouge pas beaucoup.</description>
           <upid>filter.castle</upid>
           <programs>
             <ExampleProgram>
@@ -2530,7 +2530,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Idéal en pack de vies</description>
+          <description>Parfaits comme trousses de santé.</description>
           <upid>filter.heart</upid>
           <programs>
           </programs>
@@ -2543,7 +2543,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Idéal en pack de munitions</description>
+          <description>Parfaits comme réserves de munitions.</description>
           <upid>filter.bullet</upid>
           <programs>
           </programs>
@@ -2569,7 +2569,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>La maison est un bon point de repère pour n'importe quel jeu.</description>
+          <description>La cabane est un bon point de repère pour n'importe quel jeu.</description>
           <upid>filter.hut</upid>
           <programs>
           </programs>
@@ -2582,7 +2582,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Les chemins sont très flexibles. Vous pouvez les utiliser pour créer un chemin suivi par un robot.  Normalement les tracés sont invisibles, mais ils peuvent être transformés en routes ou en murs en modifiant le type de chemin.  Lors de la programmation d'un robot suivant un chemin, vous pouvez lui indiquer quelle couleur de chemin suivre.  La couleur d'un chemin peut être modifiée de la même manière que la couleur des robots.  Dans les options du monde, vous pouvez cocher "Déboguer les chemins"pour afficher les chemins .</description>
+          <description>Les chemins sont très pratiques.  Vous pouvez tracer un chemin qu'un robot suivra.  Normalement, les chemins sont invisibles, mais on peut les transformer en routes ou en murs en changeant leur type.  En programmant un robot pour suivre un chemin, vous pouvez lui indiquer la couleur du chemin à suivre.  La couleur d'un chemin se change comme celle d'un robot.  Dans les paramètres du monde, cochez « Déboguer le suivi de chemin » pour voir les chemins invisibles pendant le jeu.</description>
           <upid>selector.followwaypoints</upid>
           <programs>
           </programs>
@@ -2595,7 +2595,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Les chemins sont très flexibles.  Vous pouvez les utiliser pour créer un chemin suivi par un robot.  Normalement les tracés sont invisibles lorsque le jeu est en cours d'exécution.  Lors de la programmation d'un robot, de suivre un chemin si vous le souhaitez, vous pouvez lui indiquer quelle couleur de chemin suivre.  La couleur d'un chemin peut être modifiée de la même manière que la couleur des robots peut être modifiée.  Dans les options du monde, vous pouvez cocher "Déboguer les chemins"pour afficher les chemins .</description>
+          <description>Les chemins sont très pratiques.  Vous pouvez tracer un chemin qu'un robot suivra.  Normalement, les chemins sont invisibles pendant le jeu.  En programmant un robot pour suivre un chemin, vous pouvez lui indiquer la couleur du chemin à suivre.  La couleur d'un chemin se change comme celle d'un robot.  Dans les paramètres du monde, cochez « Déboguer le suivi de chemin » pour voir les chemins invisibles pendant le jeu.</description>
           <upid>filter.pathplain</upid>
           <programs>
           </programs>
@@ -2621,7 +2621,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ces tracés permettent de créer des routes dans votre univers de jeu.</description>
+          <description>Ces chemins permettent de créer des routes dans votre monde.</description>
           <upid>filter.pathroad</upid>
           <programs>
           </programs>
@@ -2634,7 +2634,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Ces tracés permettent de créer des murs dans votre univers de jeu.  En augmentant et en diminuant le noeud, vous pouvez contrôler la hauteur des murs</description>
+          <description>Ces chemins permettent de créer des murs dans votre monde.  En montant ou en baissant les points, vous réglez la hauteur des murs.</description>
           <upid>filter.pathwall</upid>
           <programs>
           </programs>

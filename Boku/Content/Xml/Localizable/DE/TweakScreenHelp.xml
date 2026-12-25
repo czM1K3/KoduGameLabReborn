@@ -22,26 +22,29 @@ Der Wert 1,0 entspricht der Standardbeschleunigung.
     <desc>Den Bot an seiner aktuellen Position festsetzen.  Drehen ist immer noch möglich.</desc>
   </helpText>
   <helpText id="Invulnerable">
-    <desc>Bei diesem Bot kann die Lebensenergie nicht vermindert werden.</desc>
+    <desc>Macht diesen Bot unzerstörbar.</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>Wenn angeschalet, dann wird die Lebensenergie des Bots als grüner Balken über seinem Kopf angezeigt.</desc>
+    <desc>Zeigt über dem Kopf des Bots einen kleinen Balken, der anzeigt, wie viel Lebensenergie er noch hat.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Erlaubt es, einzustellen, wie viele Schadenspunkte der Bot bei anderen erzielen kann.  Diese Zahl wird durch den Schaden, den der Bot selbst nimmt, verringert, und steigt wieder, wenn der Bot sich (seine Lebensenergie) erholt.</desc>
+    <desc>Legt fest, mit wie viel Lebensenergie dieser Bot startet. Sie sinkt, wenn er Schaden nimmt, und steigt, wenn er geheilt wird.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-Wenn bei einem Bot "Erzeugbar" eingestellt ist, dann macht ihn das auf zwei Arten zu etwas Besonderem.
-Einerseits wird jede Änderung an Einstellungen und Programmierung jeden von diesem Bot erzeugten Klon-Bot betreffen.  Während des Editierens kann man das daran erkennen, dass der erzeugbare Bot und seine Klone durch eine punktierte Linie mit einander verbunden sind.
-Andererseits kann man jetzt andere Bots darauf programmieren, diese Art Bot komplett mit Programm und Einstellungen zu erzeugen.  Das ist besonders toll für Spielhallenspiele, bei denen Feide am laufenden Band erzeugt werden sollen.
-Man beachte, dass man auf diese Art die Möglichkeiten einer Welt überlasten kann, woraufhin das Erzeugen automatisch aufhört.
+Ein Bot, der als "Erzeugbar" markiert ist, wird auf zwei Arten besonders.
+Erstens: Wenn du ihn klonst, teilen sich alle Klone dasselbe Gehirn - änderst du einen, änderst du alle. Beim Bearbeiten siehst du die Verbindung als gepunktete Linien.
+Zweitens: Andere Bots kannst du jetzt so programmieren, dass sie diesen Bot samt Programm erzeugen. Das ist toll für Spielhallenspiele, in denen ständig neue Gegner kommen.
+Achtung: So kann die Welt leicht zu voll werden, dann funktioniert das Erzeugen nicht mehr.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
 Bei Erzeugbaren kann man hier eine Obergrenze festlegen, wie viele in einem Spiel höchstens gleichzeitig existieren können. Bereits während des Editierens erzeugte Klone zählen dabei nicht mit, es geht rein um die Anzahl während des laufenden Spiels zusätzlich erzeugbarer Exemplare.
     </desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>Bestimmt, wie weit weg ein "gehaltenes" Objekt getragen wird.</desc>
   </helpText>
   <helpText id="Bounciness">
     <desc>Diese Einstellung bestimmt, wie elastisch der Bot reagiert, wenn er mit dem Gelände, Wänden oder anderen Bots zusammenstößt.</desc>
@@ -51,12 +54,12 @@ Bei Erzeugbaren kann man hier eine Obergrenze festlegen, wie viele in einem Spie
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Diese Einstellung bestimmt, wie viel Schaden ein von diesem Bot verschossener Blip verursacht..</desc>
+    <desc>Bestimmt, wie viel Schaden ein Blip dieses Bots anrichtet.</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-Diese Einstellung bestimmt, wie lange der Bot nach einem Schuss braucht, bis er erneut einen Blip verschiessen kann.
-In Sekunden anzugeben.
+Bestimmt, wie lange der Bot nach einem Blip warten muss, bis er wieder schießen kann.
+In Sekunden.
     </desc>
   </helpText>
   <helpText id="BlipRange">
@@ -98,7 +101,7 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>Diese Einstellung bestimmt, ob der Schildeffekt zu sehen ist, wenn dieser Bot von etwas getroffen wir, oder mit etwas zusammenstößt.</desc>
+    <desc>Bestimmt, ob der Schildeffekt zu sehen ist, wenn dieser Bot etwas rammt oder Schaden nimmt.</desc>
   </helpText>
 
   <helpText id="Invisible">
@@ -106,32 +109,35 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Diese Einstellung bestimmt, ob der Bot gesehen und gehört werden kann, und ob andere Bots mit ihm zusammenstoßen können. Geisterbots können andere immer noch sehen und hören, aber damit zusammenstoßen können sie nicht.</desc>
+    <desc>Bestimmt, ob andere Bots diesen Bot sehen, hören und anstoßen können. Geisterbots sehen und hören andere, können sie aber nicht anstoßen.</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Alle eingebauten Toneffekte dieser Spielfigur werden abgeschaltet. Programmierte Klänge werden wiedergegeben. Beachte, dass andere Spielfiguren diese immer noch werden hören können.</desc>
+    <desc>Schaltet alle eingebauten Geräusche dieser Figur aus. Programmierte Klänge sind noch zu hören. Andere Figuren können diese Figur trotzdem hören.</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Über die Oberfläche jeden Wassertyps gleiten. Abschalten, wenn getaucht können werden soll.</desc>
+    <desc>Gleitet über jedes Wasser. Schalte das aus, damit Figuren ins Wasser hinunterfliegen können.</desc>
   </helpText>
 
   <helpText id="Hearing">
     <desc>Diese Einstellung bestimmt, bis zu welcher Entfernung andere Spielfiguren von dieser gehört werden können. Ändert nicht den Klang, der dem Spieler wiedergegeben wird.</desc>
   </helpText>
+  <helpText id="Camouflaged">
+    <desc>Andere Bots können diesen Bot nicht sehen oder hören, aber er kann noch mit Dingen zusammenstoßen.</desc>
+  </helpText>
 
   <helpText id="KickStrength">
-    <desc>Diese Einstellung bestimmt, wie starke Tritte dieser Bot anderen Objekten verpasst.  Je stärker der Tritt, desto weiter fliegt das getretene Objekt, und desto stärker ist manchmal auch der Rückstoß.</desc>
+    <desc>Bestimmt, wie fest dieser Bot Objekte tritt. Je stärker der Tritt, desto weiter fliegt das Objekt.</desc>
   </helpText>
   <helpText id="KickRate">
     <desc>Diese Einstellung bestimmt, wie kurz nach einem Tritt der Bot einen weiteren Tritt ausführen kann.</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Den Maßstab des Bots erhöhen (größer) or verringern (kleiner). Ein Wert von 1.0 ist die Standardgröße.</desc>
+    <desc>Den Maßstab des Bots erhöhen (größer) oder verringern (kleiner). Ein Wert von 1.0 ist die Standardgröße.</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Beeinflusst, wie hell der Glüheffekt für diese Spielfigur ist. Bitte zu beachten, dass dadurch andere Spielfiguren nicht beleuchtet werden.</desc>
+    <desc>Bestimmt, wie hell diese Figur glüht. Glühende Figuren beleuchten normalerweise keine anderen Figuren.</desc>
   </helpText>
   <helpText id="GlowLightStrength">
     <desc>Durch eigenes Glühen auch andere Objekte beleuchten, und einstellen, wie stark dieser Effekt ist.</desc>
@@ -144,7 +150,10 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
     <desc>Wenn Spielfiguren so programmiert sind, dass sie umherwandern, etwas umkreisen, oder sich von etwas weg bewegen sollen, dann wird durch Linien angezeigt, falls irgendwelche Hindernisse dem im Weg stehen.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
-    <desc>Falls dieser Bot Hören oder Sehen zu verwenden, wird durch Linien angezeigt, wenn andere Bots gehört oder gesehen werden.</desc>
+    <desc>Wenn dieser Bot sieht oder hört, wird angezeigt, welche Bots er sehen und hören kann.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Zeigt die aktuelle Programmierseite über dem Bot.</desc>
   </helpText>
   <helpText id="ShowSensors">
     <desc>Momentan nicht eingebaut.</desc>
@@ -155,78 +164,82 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
   <helpText id="GlassWalls">
     <desc>Erstellt eine unsichtbare Barriere rund um deine Welt.  So können Bots nicht vom Ende der Welt runterfallen.
     
-Der Ballon, die Wolke, der Jet, das Licht, das UFO, der Zeppelin, das Irrlicht und die Rakete können durch die Barriere.</desc>
+Der Ballon, die Wolke, der Jet, das Licht, das UFO, das Luftschiff, das Irrlicht und die Rakete können durch die Barriere.</desc>
   </helpText>
   <helpText id="ChangeHistory">
     <desc>Erstellt ein Protokoll der Personen, die diese Welt verändert haben.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Erlaubt es, festzulegen, wie sich die Kamera während des Spiels bewegt.
+    <desc>Bestimmt, wie sich die Kamera während des Spiels bewegt.
     
-Die Einstellung "Fixe Position" hält die Kamera an einem festen Platz, während das Spiel läuft.  Nützlich für Spielhallenspiele, die die Vogelperspektive benötigen. Man beachte, dass die Ansicht auf Breitbildschirmen anders ausfallen wird.
+"Feste Position": Die Kamera bewegt sich im Spiel gar nicht. Nützlich für Spielhallenspiele mit Blick von oben. Auf Breitbildschirmen sieht es etwas anders aus.
 
-Die Einstellung "Fixer Abstand" hält die Kamera in konstantem Abstand von, und in Blickrichtung der, Spielfigur, der die Kamera folgt.  Das kann der Cursor oder ein Bot sein.  Nützlich für Sidescroller.
+"Fester Abstand": Die Kamera behält Abstand und Richtung zu dem, dem sie folgt - dem Zeiger oder einem Bot. Nützlich für Seitwärts-Scroller.
 
-Die EInstellung "Frei" ist der Vorgabewert, und lässt die Kamera frei umherstreifen, bis ein Bot sie durch seine Programmierung anweist, auf Ich-Perspektive oder umzuschalten, oder ihm in festem Abstand zu folgen.  Wird "Fixe Position" oder "Fixer Abstand" eingestellt, bestimmt das Drücken des &lt;X&gt;-Knopfes die Position der Kamera.
+"Frei" ist die Voreinstellung: Die Kamera bewegt sich frei, außer das Programm eines Bots schaltet auf Ich-Ansicht oder lässt sie ihm folgen. Bei "Feste Position" oder "Fester Abstand" kannst du mit &lt;X&gt; die Position der Kamera festlegen.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Bestimmt, wo sich die Kamera bei Spelbeginn befindet.  Verwendung: Kamera an den bei Spielbeginn gewünschten Platz bringen, Welt Einstellungen öffnen und diese Einstellung ankreuzen.
-Wenn die Position später geändert werden soll, kann &lt;x&gt; gedrückt werden, wodurch in einen Modus gewechselt wird, der es erlaubt, die Kamera an jeder gewünschten Position zu platzieren.</desc>
+    <desc>Bestimmt, wo die Kamera beim Spielstart steht. Bewege die Kamera an die gewünschte Stelle, öffne die Welt-Einstellungen und setze das Häkchen.
+Um die Position später zu ändern, drücke &lt;x&gt;. Dann kannst du die Kamera frei ausrichten.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Bestimmt, wie stark die Kamera taumelt, wenn sie einer vom Spieler kontrollierten Spielfigur folgt.</desc>
+    <desc>Bestimmt, wie stark die Kamera hinter eine vom Spieler gesteuerte Figur schwingt.</desc>
   </helpText>
   <helpText id="ShowCompass">
-    <desc>Bestimmt, ob der Kompass, der normalerweise in der linken unteren Ecke des Bildschirmfensters zu sehen ist, ausgeblendet wird oder nicht.  Im Editiermodus wird er Kompass immer angezeigt. Er kann nur verborgen werden, während das Spiel läuft.</desc>
+    <desc>Hier kannst du den Kompass ausblenden, der normalerweise unten rechts auf dem Bildschirm ist. Beim Bearbeiten ist er immer zu sehen, ausgeblendet wird er nur im Spiel.</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>Bestimmt, ob das Ressourcenmeter (Thermometer), das normalerweise an der rechten Seite des Bildschirmfensters erscheint, angezeigt wird, oder nicht.  Im Editiermodus wird das Thermometer immer angezeigt. Es kann nur verborgen werden, während das Spiel läuft.</desc>
+    <desc>Hier kannst du die Ressourcenanzeige (Thermometer) ausblenden, die normalerweise rechts auf dem Bildschirm ist. Beim Bearbeiten ist sie immer zu sehen, ausgeblendet wird sie nur im Spiel.</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-Erlaubt es, die Ressourcenbeschränkungen, die vom Ressourcenmeter (Thermometer), das normalerweise an der rechten des Bildschirmfensters angezeigt wird, bestimmt werden, auszuschalten.  Ist diese Einstellung abgewählt, kann man so viel Gelände und so viele Objekte in die Welt einbauen, wie man will.  
-WARNUNG:  Ohne diese Beschränkung kann Kodu extrem langsam sein.  Auch kann der Systemspeicher überfordert, und so Kodu zum Abstürzen gebracht werden.
+Hier kannst du die Ressourcenbegrenzung abschalten, die das Thermometer rechts auf dem Bildschirm anzeigt. Dann kannst du so viel Gelände und so viele Objekte in deine Welt bauen, wie du willst.  
+WARNUNG: Ohne diese Grenze kann Kodu extrem langsam werden. Der Speicher deines Computers kann auch voll werden, sodass Kodu abstürzt.
   </desc>
   </helpText>
   <helpText id="WaveHeight">
-    <desc>Bestimmt die Höhe von Wellen, when es in der Welt Wasser gibt.</desc>
+    <desc>Bestimmt die Höhe der Wellen, wenn es in deiner Welt Wasser gibt.</desc>
   </helpText>
   <helpText id="WaterStrength">
     <desc>Bestimmt, wie stark Wasser die Sicht verzerrt.</desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Hintergrundfarben für die Welt bestimmen.
-Licht und Himmel Einstellungen kombinieren, um für eine Welt die passende Stimmung zu schaffen.</desc>
+    <desc>Wähle Hintergrundfarben für deine Welt.
+Mit Himmel und Beleuchtung zusammen erzeugst du die Stimmung für dein Spiel.</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Lichtverhältnisse der Welt bestimmen.  Wird eine dunkle Beleuchtungseinstellung gewählt, dann wird es nur dunkel sein, während das Spiel läuft.  Im Editiermodus wird eine hellere Beleuchtungseinstellung gewählt, sodass man seine Welt immer noch deutlich sehen kann.
-Licht und Himmel Einstellungen kombinieren, um für eine Welt die passende Stimmung zu schaffen.</desc>
+    <desc>Wähle die Beleuchtung für deine Welt. Bei dunkler Beleuchtung ist es nur im Spiel dunkel. Beim Bearbeiten ist es heller, damit du deine Welt gut siehst.
+Mit Himmel und Beleuchtung zusammen erzeugst du die Stimmung für dein Spiel.</desc>
   </helpText>
   <helpText id="MinBreeze">
-    <desc>Bestimmt die sanfteste Stärke von Briese, die durch die Bäume weht, während das Spiel läuft.</desc>
+    <desc>Bestimmt, wie sanft der Wind im Spiel mindestens durch die Bäume weht.</desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>Bestimmt die wildeste Stärke von Wind, die durch die Bäume weht, während das Spiel läuft.</desc>
+    <desc>Bestimmt, wie stark der Wind im Spiel höchstens durch die Bäume weht.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Bestimme, mit welchem Vorspann das Spiel beginnt:
-"Nichts" lässt das Spiel ganz normal, ohne Vorspann, beginnen.
-"Welt Titel" zeigt 3 Sekunden lang den Namen des Spiels, ehe es dann wirklich beginnt.
-"Welt Beschreibung" zeigt den Namen der Welt, und wartet, bis der Spieler &lt;a&gt; drückt, ehe das Spiel beginnt.  Dafür wird die beim Speichern des Spiels angegebene Beschreibung verwendet.
-"Countdown" zeigt einen 3-2-1 Countdown, ehe das Spiel beginnt.  Das eignet sich prima für Rennspiele.</desc>
+    <desc>Bestimmt, wie dein Spiel beginnt:
+"Nichts" startet das Spiel ganz normal.
+"Name der Welt" zeigt 3 Sekunden lang den Namen der Welt und startet dann.
+"Beschreibung der Welt" zeigt den Namen der Welt und wartet, bis der Spieler &lt;a&gt; drückt. Verwendet wird die Beschreibung, die du beim Speichern angibst.
+"Countdown" zählt vor dem Start 3-2-1 herunter. Toll für Rennspiele.
+"Beschreibung mit Countdown" zeigt die Beschreibung und zählt dann herunter.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
-    <desc>Wenn Spielfiguren Pfaden folgen, wird sichtbar, auf welchen Zielpunkt sich jede Spielfigur zu bewegt. Zielpunkte erscheinen als Drahtrahmen, und haben die selbe Farbe wie die Spielfigur, deren Zielpunkt sie sind.</desc>
+    <desc>Wenn Spielfiguren Pfaden folgen, wird sichtbar, auf welchen Zielpunkt sich jede Spielfigur zu bewegt. Zielpunkte erscheinen als Drahtrahmen, und haben dieselbe Farbe wie die Spielfigur, deren Zielpunkt sie sind.</desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Zeigt die Umrisse, die von Bots und anderen Objekten verwendet werden, um Zusammstöße und Geländekontakte auszulösen.</desc>
+    <desc>Zeigt die Umrisse, die von Bots und anderen Objekten verwendet werden, um Zusammenstöße und Geländekontakte auszulösen.</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
     <desc>Falls irgend ein Bot Sehen oder Hören verwendet, wird mit Linien angezeigt, welche Bots sie sehen und hören können.</desc>
   </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Zeigt bei programmierten Bots die aktuelle Programmierseite.</desc>
+  </helpText>
   <helpText id="TerrainSpeed">
-    <desc>Geschwindigkeitsfaktor für Geländeänderungen. Kleiner heißt langsamer, Größer heißt schneller.</desc>
+    <desc>Geschwindigkeitsfaktor für Geländeänderungen. Kleiner heißt langsamer, größer heißt schneller.</desc>
   </helpText>
   <helpText id="UIVolume">
     <desc>Bestimmt die Lautstärke der Klangeffekte beim Editieren, wie zum Beispiel bei Menüs und Knöpfen.</desc>
@@ -238,17 +251,43 @@ Licht und Himmel Einstellungen kombinieren, um für eine Welt die passende Stimm
     <desc>Bestimmt die Lautstärke der für das Spiel gewählten Hintergrundmusik.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Bestimmt, wie auffällig die Darstellung sein soll, wenn Punkte dieser Farbe erzielt werden.
-Aus: der Punktestand wird gar nicht angezeigt.
-Leise: der Punktestand wird in der Ecke angezeigt, aber es gibt keine zusätzlichen visuellen Effekte.
-Laut: erzielte Punkte werden auf dem Weg vom Ort des Erzielens zur Punktestandsanzeige animiert dargestellt.
+    <desc>Bestimmt, wie auffällig Punkte dieser Farbe angezeigt werden.
+Aus: Der Punktestand wird gar nicht angezeigt.
+Leise: Der Punktestand steht in der Ecke, ohne Effekte.
+Laut: Neue Punkte fliegen von ihrem Ort im Spiel zur Punktetafel.
     </desc>
+  </helpText>
+  <helpText id="ScorePersistence">
+    <desc>Bestimmt, ob ein Punktestand beim Wechsel zum nächsten oder vorigen Level erhalten bleibt.
+An: Der Punktestand bleibt beim Laden des neuen Levels gleich.
+Aus: Der Punktestand wird beim Laden des neuen Levels auf null gesetzt.</desc>
+  </helpText>
+  <helpText id="ShowVirtualController">
+    <desc>Zeigt oder versteckt den virtuellen Controller auf dem Bildschirm.</desc>
+  </helpText>
+  <helpText id="GuiButtonVisibility">
+    <desc>Bestimmt, wie die Bildschirmtasten angezeigt werden.
+      Aus: Die Taste wird gar nicht angezeigt.
+      Ohne Text: Die Taste wird ohne Beschriftung angezeigt.
+      Mit Text: Die Taste wird mit einer Beschriftung angezeigt, damit man sie besser erkennt.</desc>
+  </helpText>
+  <helpText id="NextLevel">
+    <desc>Legt fest, welches Level die Kachel "Nächstes Level" lädt. Außerdem funktioniert dann in jenem Level die Kachel "Voriges Level", die hierher zurückführt.</desc>
+  </helpText>
+  <helpText id="WaterRaise">
+    <desc>Hebt das Wasser unter diesem Objekt an.</desc>
+  </helpText>
+  <helpText id="WaterLower">
+    <desc>Senkt das Wasser unter diesem Objekt ab.</desc>
+  </helpText>
+  <helpText id="SetWater">
+    <desc>Setzt die Wasserart unter diesem Objekt.</desc>
   </helpText>
 
   <!-- Help for USer Options Tweak Screen-->
 
   <helpText id="ShowToolTips">
-    <desc>Erlaubt das Abschalten der Sprechblasenhilfe.</desc>
+    <desc>Hier kannst du die Kurzhilfe abschalten.</desc>
   </helpText>
 
   <helpText id="ShowHints">
@@ -257,32 +296,43 @@ Wird ein Hinweis angezeigt, kann er für die Zukunft abgeschaltet werden.</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Normalerweise wird der Hintergrund unscharf, wenn das Gamepad Werkzeug Menü aktiv ist, und die Kamera kann nich tbewegt werden.  Wird diese Einstellung ausgeschaltet, bleibt die Kamera steuerbar.  Dennoch muss immer noch ein Werkzeug gewählt weden, ehe mit der Welt gearbeitet werdn kann.
-Das auszuschalten heißt auch, dass dann der linke Steuerknüppel die Kamera bewegt, sodass das DPad oder die Abzugtasten verwendet werden müssen, um das gewünschte Werkzeug auszuwählen.</desc>
+    <desc>Normalerweise ist bei offenem Gamepad-Werkzeugmenü der Hintergrund unscharf und du kannst die Kamera nicht bewegen. Schaltest du das aus, bleibt die Kamera steuerbar. Du musst aber trotzdem erst ein Werkzeug wählen, bevor du etwas in der Welt tust.
+Dann steuert der linke Stick die Kamera, und du wählst das Werkzeug mit dem Steuerkreuz oder den Triggern.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Wählt die Tastenbilder in der Hilfe und in den Hinweisen.
+"Wie Controller" zeigt die Tasten des zuletzt benutzten Controllers, sie ändern sich also, wenn du einen anderen nimmst. Xbox zeigt immer A, B, X und Y. PlayStation zeigt immer Kreuz, Kreis, Quadrat und Dreieck.
+Die Tasten funktionieren immer gleich: Kreuz ist A, Kreis ist B, Quadrat ist X und Dreieck ist Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>Hiermit wird das 'nicht wieder zeigen' Kennzeichen bei all jenen Hinweisen gelöscht, bei denen es bislang gesetzt worden war, sodass alle erneut angezeigt werden werden.</desc>
+    <desc>Alle Hinweise, die du abgeschaltet hast, werden wieder angezeigt.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Zeigt unten links auf dem Bildschirm die Bildrate (FPS) an.</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
-    <desc>Bestimmt, wie viel Platz die Anzeige von Hilfetext in der linken oberen Ecke des Bildschirmfensters einnehmen darf.</desc>
+    <desc>Bestimmt, wie viel Hilfetext links oben auf dem Bildschirm angezeigt wird.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Bestimmt die Sprache. Die Übersetzungen von Kodu macht unsere Community. Wenn du helfen willst, Kodu in deine Sprache zu übersetzen, schreib an KoduSupport@microsoft.com.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Den Steuerknüppel zu drücken, lässt den Bot sich abwärts bewegen.</desc>
+    <desc>Stick nach oben bewegt den Bot nach unten.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Den Steuerknüppel nach links zu drücken, lässt den Bot sich nach rechts bewegen.</desc>
+    <desc>Stick nach links dreht den Bot nach rechts.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Den Steuerknüppel nach vorn zu drücken, lässt die Kamera nach oben schwenken.</desc>
+    <desc>Stick nach vorne neigt die Kamera nach oben.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Den Steuerknüppel nach links zu drücken, lässt die Kamera sich nach rechts drehen.</desc>
+    <desc>Stick nach links dreht die Kamera nach rechts.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -291,6 +341,18 @@ Das auszuschalten heißt auch, dass dann der linke Steuerknüppel die Kamera bew
 
   <helpText id="FarAwayDistance">
     <desc>Die Reichweite, die für den 'Weit weg'-Filter, der von den Seh- und Hörsensoren benutzt wird, gelten soll. Die Maßeinheit ist Meter. Bezugsgröße: eine Geländekachel ist einen halben Meter breit.</desc>
+  </helpText>
+  <helpText id="ShowTutorialDebug">
+    <desc>Eine Hilfe für alle, die eigene Lernkurse erstellen. Ist sie an, werden beim Spielen eines Lernkurses Debug-Informationen auf dem Bildschirm eingeblendet.</desc>
+  </helpText>
+  <helpText id="PushRange">
+    <desc>Bestimmt, in welchem Umkreis Objekte weggeschoben werden. Hängt auch von der Objektgröße ab.</desc>
+  </helpText>
+  <helpText id="PushStrength">
+    <desc>Bestimmt, mit wie viel Kraft Objekte geschoben werden. Stärke-Kacheln ändern das.</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>Gib dieser Figur einen neuen Namen.</desc>
   </helpText>
 
 </XmlHelpTextData>

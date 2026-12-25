@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando estoy sostenido por un Zepelín, me coloreo de rojo</description>
+      <description>Cuando estoy sostenido por un Zepelín, me coloreo de rojo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando el jugador 1 presiona su botón A, disparar un misil rosado derecho.</description>
+      <description>Cuando el jugador 1 presiona su botón A, disparo un misil rosado hacia arriba.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando sobre cierto tipo de agua, salta una vez. Solo ciertos personajes pueden saltar.</description>
+      <description>Cuando estoy sobre cierto tipo de agua, salto una vez. Solo algunos personajes pueden saltar.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando una Manzana esté cerca, desplazarse hacia ella.</description>
+      <description>Cuando una manzana está cerca, me muevo hacia ella.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando veo Minas, ¡me alejo!</description>
+      <description>Cuando veo muchas Minas, ¡me alejo!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Algunas veces, entre 0 y 5 segundos, lanzar una Roca.</description>
+      <description>En algún momento entre 0 y 5 segundos, lanzo una Roca.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Algunas veces, entre 0 y 5 segundos, lanzar una Moneda.</description>
+      <description>En algún momento entre 5 y 10 segundos, lanzo una Moneda.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando mi disparo golpea una Mina, la hace desaparecer.</description>
+      <description>Cuando mi disparo golpea un Sputnik, lo hace desaparecer.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando mi misil golpea un Kodu amarillo, daña el Kodu por 5 puntos de salud.</description>
+      <description>Cuando mi misil golpea un Kodu amarillo, le quito 5 puntos de salud.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando el joystick derecho se mueve, se mueve sobre el eje de norte y sur.</description>
+      <description>Cuando el joystick derecho se mueve, me muevo en línea norte-sur.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando el joystick derecho se mueve, se mueve sobre el eje de Este y Oeste.</description>
+      <description>Cuando el joystick derecho se mueve, me muevo en línea este-oeste.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando el Gatillo Izquierdo es presionado, se mueve despacio hacia adelante.</description>
+      <description>Cuando se presiona el disparador izquierdo, avanzo despacio.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando el Gatillo Derecho es presionado, se mueve rápido hacia adelante.</description>
+      <description>Cuando se presiona el disparador derecho, avanzo rápido.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando escucho un Estadio, lanzo un corazón fuertemente por el aire.</description>
+      <description>Cuando escucho el sonido de arena, lanzo un corazón con fuerza por el aire.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando mi misil le pega a un Kodu verde, adiciona 5 puntos al puntaje rojo.</description>
+      <description>Cuando mi misil le pega a un Kodu verde, sumo 5 puntos al puntaje rojo.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Cuando me choco con una Roca, le da 1 punto al equipo azul.</description>
+      <description>Cuando choco con una Roca, doy 1 punto al equipo azul.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,7 +870,7 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu está un poco lento y tiene problemas para levantarse laderas escarpadas.
+            Kodu es un poco lento y le cuesta subir pendientes empinadas.
           </description>
           <upid>filter.boku</upid>
           <programs>
@@ -914,7 +914,7 @@
 
             <ExampleProgram>
               <description>
-                Crear un Kodu que pueda manejar. El joystick izquierdo controla el movimiento. El botón A causa que Kodu salte.
+                Crear un Kodu que puedas manejar. El joystick izquierdo controla el movimiento. El botón A hace que Kodu salte.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1027,7 +1027,7 @@
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>
-            Almeja es un personaje que se puede abrir y cerrar.
+            La Almeja es un personaje que se puede abrir y cerrar.
           </description>
 
           <programs>
@@ -1073,7 +1073,7 @@
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>Estrella de mar vive en el suelo y en el agua.</description>
+          <description>Las estrellas de mar viven en tierra o en el agua.</description>
 
           <programs>
           </programs>
@@ -1092,7 +1092,7 @@
         <ActorHelp>
 
           <upid>filter.lilypadsingle</upid>
-          <description>Es divertido saltar sobre nenúfar.</description>
+          <description>Es divertido saltar sobre los nenúfares.</description>
 
           <programs>
           </programs>
@@ -1111,7 +1111,7 @@
         <ActorHelp>
 
           <upid>filter.lilypad</upid>
-          <description>Mucho nenúfar.</description>
+          <description>Un grupo de nenúfares.</description>
           <programs>
           </programs>
 
@@ -1226,7 +1226,7 @@
       <value>
         <ActorHelp>
           <description>
-		    Cañón es grande y lento pero muy poderoso.
+		    El Cañón es grande y lento, pero muy poderoso.
 		  </description>
           <upid>filter.terracannon</upid>
           <programs>
@@ -1529,7 +1529,7 @@
       <value>
         <ActorHelp>
           <description>
-            Jet normalmente cruza cerca al suelo, pero lo puedes programar para Moverse Arriba y Abajo.
+            Jet normalmente vuela cerca del suelo, pero puedes programarlo para Moverse Arriba y Abajo.
           </description>
           <upid>filter.jet</upid>
           <programs>
@@ -1677,7 +1677,7 @@
       <value>
         <ActorHelp>
           <description>
-            Barco puede flotar sobre el agua, pero no se puede mover en la tierra.
+            El Barco puede flotar sobre el agua, pero no se puede mover en tierra.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
@@ -1754,14 +1754,14 @@
       <value>
         <ActorHelp>
           <description>
-            Ciclo es rápida, puede subir colinas empinadas y puede saltar.
+            La Moto es rápida, puede subir colinas empinadas y puede saltar.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Crear una Motocicleta que es controlada por el usuario. El joystick izquierdo controla el movimiento. El botón A ocasiona que Mobiko salte.
+                Crear una Moto controlada por el usuario. El joystick izquierdo controla el movimiento. El botón A hace que la Moto salte.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
@@ -1855,7 +1855,7 @@
       <value>
         <ActorHelp>
           <description>
-            Sub trabaja mejor debajo del agua.
+            El Sub funciona mejor debajo del agua.
           </description>
           <upid>filter.subbot</upid>
           <programs>
@@ -1909,13 +1909,13 @@
       <value>
         <ActorHelp>
           <description>
-            Ventilador puede ser programado para empujar objetos lejos o atraerlos.
+            Los Ventiladores se pueden programar para alejar objetos o atraerlos.
           </description>
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
               <description>
-                Crear una luz que mira y sigue platillos.
+                Crear un Ventilador que busque y siga platillos.
               </description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
@@ -1992,7 +1992,7 @@
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>CreateInk</description>
+                  <description>Crear Tinta</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -2115,14 +2115,14 @@
       <value>
         <ActorHelp>
           <description>
-            Platillo es el personaje más rápido y ágil. Pueden cambiar de dirección inmediatamente.
+            Platillo es el personaje más rápido y ágil. Puede cambiar de dirección al instante.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Crear un Platillo que recoja y mueva manzanas.  Esto muestra el uso de múltiples páginas.
+                Crear un Platillo que recoja y mueva manzanas.  Este ejemplo usa varias páginas.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
@@ -2487,7 +2487,7 @@
       <value>
         <ActorHelp>
           <description>
-            Cuando otros personajes saltan sobre Drum, son lanzados al aire.
+            Cuando otros personajes saltan sobre el tambor, salen lanzados por el aire.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2583,7 +2583,7 @@
       <value>
         <ActorHelp>
           <description>
-            La Manzana sabe delicioso y es divertido lanzarla.
+            Las manzanas saben deliciosas y es divertido lanzarlas.
           </description>
           <upid>filter.fruit</upid>
           <programs>
@@ -2599,7 +2599,7 @@
       <value>
         <ActorHelp>
           <description>
-            Ice Bergs float in any water.
+            Los icebergs flotan en cualquier agua.
           </description>
           <upid>filter.iceBerg</upid>
           <programs>
@@ -2615,7 +2615,7 @@
       <value>
         <ActorHelp>
           <description>
-            Las Rocas pueden ser programadas como casi cualquier otra cosa.
+            Las Rocas se pueden programar como todo lo demás.
           </description>
           <upid>filter.rock</upid>
           <programs>
@@ -2663,7 +2663,7 @@
       <value>
         <ActorHelp>
           <description>
-            Una roca desconocida que puede ser escaneada por un Rover es revelada como roca ígnea.  
+            Una roca desconocida que, cuando un Rover la escanea, resulta ser ígnea.  
           </description>
           <upid>filter.rockLowValueUnknown</upid>
           <programs>
@@ -2679,7 +2679,7 @@
       <value>
         <ActorHelp>
           <description>
-            Una roca desconocida que puede ser escaneada por un Rover es revelada como roca sedimentaria.  
+            Una roca desconocida que, cuando un Rover la escanea, resulta ser sedimentaria.  
           </description>
           <upid>filter.rockHighValueUnknown</upid>
           <programs>
@@ -2695,7 +2695,7 @@
       <value>
         <ActorHelp>
           <description>
-            Las Estrellas pueden ser programadas como casi cualquier otra cosa.
+            Las Estrellas se pueden programar como todo lo demás.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2711,7 +2711,7 @@
       <value>
         <ActorHelp>
           <description>
-            Las Monedas son "obligatorias" en casi cada juego clásico de arcade.
+            Las Monedas son "obligatorias" en todo juego clásico de arcade.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2783,7 +2783,7 @@
       <value>
         <ActorHelp>
           <description>
-            Estos funcionan perfecto para paquetes de salud.
+            Estos funcionan perfecto como paquetes de salud.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2799,7 +2799,7 @@
       <value>
         <ActorHelp>
           <description>
-            Estos funcionan perfecto para paquetes de ammo.
+            Estos funcionan perfecto como paquetes de munición.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2847,7 +2847,7 @@
       <value>
         <ActorHelp>
           <description>
-            Las Rutas son muy flexibles. Las puedes usar para definir un camino para que lo siga el bot. Normalmente las rutas son invisibles, pero pueden convertirse en caminos o paredes cambiando el Tipo de Ruta. Cuando estés programando un bot para seguir una Ruta, puedes opcionalmente decirle cual color de Ruta seguir. El color de una Ruta puede ser cambiado, de la misma forma que el color de los bots puede ser cambiado. En Opciones del Mundo puedes marcar Depurar Ruta Siguiente, para mostrar las rutas que normalmente son invisibles, mientras ejecutas tu mundo.
+            Las Rutas son muy flexibles. Puedes usarlas para definir un camino que siga un bot. Normalmente las rutas son invisibles, pero pueden convertirse en caminos o paredes cambiando el Tipo de Ruta. Al programar un bot para seguir una Ruta, puedes decirle qué color de Ruta seguir. El color de una Ruta se cambia igual que el color de los bots. En Configuración del Mundo puedes marcar Depurar Seguimiento de Ruta para mostrar las rutas, que normalmente son invisibles, mientras juegas tu mundo.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2864,7 +2864,7 @@
       <value>
         <ActorHelp>
           <description>
-            Las Rutas son muy flexibles. Las puedes usar para definir un camino para que lo siga siga el bot. Normalmente las rutas son invisibles cuando el juego está corriendo. Cuando estés programando un bot para seguir una Ruta, puedes opcionalmente decirle cual color de Ruta seguir. El color de una Ruta puede ser cambiado, de la misma forma que el color de los bots puede ser cambiado. En Opciones del Mundo puedes marcar Depurar Ruta Siguiente, para mostrar las rutas que normalmente son invisibles, mientras corres tu mundo.
+            Las Rutas son muy flexibles. Puedes usarlas para definir un camino que siga un bot. Normalmente las rutas son invisibles cuando el juego está corriendo. Al programar un bot para seguir una Ruta, puedes decirle qué color de Ruta seguir. El color de una Ruta se cambia igual que el color de los bots. En Configuración del Mundo puedes marcar Depurar Seguimiento de Ruta para mostrar las rutas, que normalmente son invisibles, mientras juegas tu mundo.
           </description>
           <upid>filter.pathplain</upid>
           <programs>

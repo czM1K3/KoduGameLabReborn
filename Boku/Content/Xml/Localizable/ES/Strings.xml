@@ -9,7 +9,7 @@
     <cloud>Nube</cloud>
     <castle>Castillo</castle>
     <coin>Moneda</coin>
-    <cycle>Ciclo</cycle>
+    <cycle>Moto</cycle>
     <soccerBall>Balón</soccerBall>
     <daisy>Margarita</daisy>
     <drum>Tambor</drum>
@@ -29,7 +29,7 @@
     <pushPad>Push Pad</pushPad>
     <rock>Roca</rock>
     <rockLowValue>Ígnea</rockLowValue>
-    <rockHighValue>Sedimento</rockHighValue>
+    <rockHighValue>Sedimentaria</rockHighValue>
     <rockLowValueUnknown>Desconocida (Ígnea)</rockLowValueUnknown>
     <rockHighValueUnknown>Desconocida (Sedimentaria)</rockHighValueUnknown>
     <rockUnknown>Roca Desconocida</rockUnknown>
@@ -45,13 +45,13 @@
     <windBlimp>Zepelín</windBlimp>
     <wisp>Wisp</wisp>
     <pipestraight>Tubo Recto</pipestraight>
-    <pipecross>Tubo cruz</pipecross>
-    <pipecorner>Tubo esquina</pipecorner>
+    <pipecross>Tubo Cruz</pipecross>
+    <pipecorner>Tubo Esquina</pipecorner>
     <yucca1>Árbol</yucca1>
     <yucca2>Árbol</yucca2>
     <yucca3>Árbol</yucca3>
     <pathGeneric>plano</pathGeneric>
-    <pathRoad>ruta</pathRoad>
+    <pathRoad>camino</pathRoad>
     <pathWall>pared</pathWall>
     <pathVeggie>flora</pathVeggie>
     <rover>Rover</rover>
@@ -59,7 +59,7 @@
     <lilypad>Nenúfar</lilypad>
     <seagrass>Algas</seagrass>
     <octopus>Pulpo</octopus>
-    <starfish>Estrella</starfish>
+    <starfish>Estrella de Mar</starfish>
     <fan>Ventilador</fan>
     <inkjet>Tinta</inkjet>
   </actorNames>
@@ -81,7 +81,7 @@
   <tutorial>
     <continue>Continuar</continue>
     <back>Atrás</back>
-    <exitTutorial>Salir de Tutorial</exitTutorial>
+    <exitTutorial>Salir del Tutorial</exitTutorial>
   </tutorial>
   
   <auth>
@@ -102,9 +102,9 @@
     <cancel>Cancelar</cancel>
     <signOut>Salir</signOut>
 
-    <helpText>Bienvenido a la página de ingreso de Kodu.  Este diálogo le permite crear una cuenta nueva o ingresar a une existente.
+    <helpText>Bienvenido a la página de ingreso de Kodu.  Este diálogo te permite crear una cuenta nueva o ingresar a una existente.
 
-Para crear una cuenta nueva, escoge un nombre de Creador y un número de Pin. El nombre de Creador se mostrará en los mundos que creas.  Esto te permitirá encontrar tus mundos tanto en Kodu como en el sitio de la comunidad.  Por tu seguridad en línea escoge un nombre de creador que sea solo tu primer nombre o mejor aún, un sobre nombre.  No utilices tu apellido, dirección de email u otra información que te pueda identificar en línea ya que este nombre será visible si decides subir tus mundos al sitio de la comunidad de Kodu.
+Para crear una cuenta nueva, escoge un nombre de Creador y un número de Pin. El nombre de Creador se mostrará en los mundos que crees.  Esto te permitirá encontrar tus mundos tanto en Kodu como en el sitio de la comunidad.  Por tu seguridad en línea escoge un nombre de Creador que sea solo tu primer nombre o, mejor aún, un sobrenombre.  No utilices tu apellido, dirección de email u otra información que te pueda identificar en línea, ya que este nombre será visible si decides subir tus mundos al sitio de la comunidad de Kodu.
 
 El número Pin debe tener 4 dígitos.  Este actúa como tu clave privada.  Patrones simples como 1111 o 1234 no serán aceptados.
 
@@ -115,7 +115,7 @@ Puedes escoger no crear una cuenta.  En ese caso, solo presiona 'Aceptar' e ingr
 En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo nombre de Creador y número Pin.
 </helpText>
 
-    <helpTextShort>Por tu seguridad en línea escoge un nombre de creador que sea solo tu primer nombre o mejor aún, un sobre nombre.  No utilices tu apellido, dirección de email u otra información que te pueda identificar.</helpTextShort>
+    <helpTextShort>Por tu seguridad en línea escoge un nombre de Creador que sea solo tu primer nombre o, mejor aún, un sobrenombre.  No utilices tu apellido, dirección de email u otra información que te pueda identificar en línea.</helpTextShort>
   </auth>
 
   <mainMenu>
@@ -138,11 +138,11 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <thoughtBalloonSequential>Globo, elegir la línea secuencialmente</thoughtBalloonSequential>
     <thoughtBalloonRandom>Globo, elegir la línea aleatoriamente</thoughtBalloonRandom>
 	
-	<triggerAtBeginning>Empareja tan pronto como escuche.</triggerAtBeginning>
-    <triggerAtEnd>Empareja luego de escuchar.</triggerAtEnd>
+	<triggerAtBeginning>Activar en cuanto lo oiga.</triggerAtBeginning>
+    <triggerAtEnd>Activar después de oírlo.</triggerAtEnd>
 	
     <when>CUANDO</when>
-    <do>HAGA</do>
+    <do>HAZ</do>
 	
     <help>Ayuda</help>
     <cutTile>Cortar Mosaico</cutTile>
@@ -159,12 +159,12 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   <miniHub>
     <minihub>Menú Inicio</minihub>
     <emptyLevel>Nuevo mundo</emptyLevel>
-    <reset>Reproducir mundo</reset>
+    <reset>Jugar mundo</reset>
     <edit>Editar mundo</edit>
     <save>Guardar mi mundo</save>
     <load>Cargar mundo</load>
     <print>Imprimir kódigo para el nivel</print>
-    <quit>Salir a menú principal</quit>
+    <quit>Salir al menú principal</quit>
 
   </miniHub>
   
@@ -203,7 +203,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <heightValue>Altura</heightValue>
 	
     <addNodePlain>Añadir Ruta Plana</addNodePlain>
-    <addNodeRoad>Añadir Ruta</addNodeRoad>
+    <addNodeRoad>Añadir Camino</addNodeRoad>
     <addNodeWall>Añadir Pared</addNodeWall>
     <addNodeFlora>Añadir Flora</addNodeFlora>
 	
@@ -239,7 +239,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <editLevel>Editar</editLevel>
     <export>Exportar</export>
     <exportDialogTitle>¿A dónde te gustaría exportar el archivo?</exportDialogTitle>
-    <exportMultiDialogTitle>¿A dónde te gustaría exportar el archivo (incluido todos los niveles adjuntados)?</exportMultiDialogTitle>
+    <exportMultiDialogTitle>¿A dónde te gustaría exportar el archivo (incluidos todos los niveles adjuntos)?</exportMultiDialogTitle>
     <videoOut>Salida de Video</videoOut>
     <attach>Adjuntar</attach>
     <back>Atrás</back>
@@ -258,10 +258,10 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <loadingLevelMessage>Cargando mundo, por favor espera...</loadingLevelMessage>
     <deletingLevelMessage>Borrando mundo, por favor espera...</deletingLevelMessage>
 	
-    <levelNotFirstMessage>Este nivel tiene otros niveles vinculándolo.  ¿Te gustaría cargar el primer nivel de la cadena?</levelNotFirstMessage>
+    <levelNotFirstMessage>Hay otros niveles vinculados a este.  ¿Te gustaría cargar el primer nivel de la cadena?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Este nivel es parte de una cadena que contiene algunos vínculos rotos - algunos niveles no se vincularán apropiadamente.</levelLinksBrokenMessage>
     <levelChainHasCycleMessage>No puedes crear vínculos de nivel circulares.  Por favor vincula a otro nivel que no esté ya en la cadena.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Este nivel ya está vinculado.  Si procede, el vínculo previo será removido.</targetAlreadyLinkedMessage>
+    <targetAlreadyLinkedMessage>Este nivel ya está vinculado.  Si continúas, se quitará el vínculo anterior.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Nuevo Nombre o Versión detectado.
       ¿Deseas mantener los vínculos a otros niveles?
       Seleccionar ‘No’ eliminará todos los vínculos desde y hasta este nivel.</preserveLinksMessage>
@@ -271,7 +271,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>Este nivel contiene cambios no guardados.  Guardar ahora y continuar?</saveRequiredBeforeLink>
+    <saveRequiredBeforeLink>Este nivel contiene cambios no guardados.  ¿Guardar ahora y continuar?</saveRequiredBeforeLink>
     <nextLevelNotFound>Un mosaico "Nivel Siguiente" se ha ejecutado, pero falta la propiedad de siguiente nivel para este mundo o es inválida.  Por favor actualiza el vínculo o trata de descargar de nuevo el nivel.</nextLevelNotFound>
     <previousLevelNotFound>Un mosaico "Nivel Anterior" se ha ejecutado, pero este nivel no está vinculado desde otro (o ese vínculo es inválido).  Por favor actualiza el vínculo o trata de descargar de nuevo el nivel.</previousLevelNotFound>  
   </inGame>
@@ -283,7 +283,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <addTool>Material</addTool>
     <waterAdd>Agua</waterAdd>
     <delObjTool>Borrar Cosas</delObjTool>
-    <tooManyLights>Lo Siento, no puedes añadir otra luz. Solo puedes tener 8 luces por mundo.</tooManyLights>
+    <tooManyLights>Lo siento, no puedes añadir otra luz. Solo puedes tener 8 luces por mundo.</tooManyLights>
     <balloonText>
 &lt;y&gt; Programar
 &lt;a&gt; Recoger</balloonText>
@@ -296,23 +296,23 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   </tools>
   
   <editWorldParams>
-    <changeHistoryTitle>Cambiar Historia</changeHistoryTitle>
+    <changeHistoryTitle>Historial de Cambios</changeHistoryTitle>
     <viewHistory>Ver</viewHistory>
     <clearHistory>Borrar Todo</clearHistory>
-    <noHistory>No hay historia para éste mundo.</noHistory>
+    <noHistory>No hay historial para este mundo.</noHistory>
 	
     <glassWallsCheckbox>Paredes de Vidrio</glassWallsCheckbox>
     <cameraMode>Modo Cámara</cameraMode>
     <cameraModeFixedPosition>Posición Fija</cameraModeFixedPosition>
-    <cameraModeFixedOffset>Compensación Fija</cameraModeFixedOffset>
+    <cameraModeFixedOffset>Desplazamiento Fijo</cameraModeFixedOffset>
     <cameraModeFree>Libre</cameraModeFree>
-    <startingCameraCheckbox>Iniciando Cámara</startingCameraCheckbox>
+    <startingCameraCheckbox>Cámara Inicial</startingCameraCheckbox>
     <setCamera>Colocar Cámara</setCamera>
-    <cameraSpringStrength>Balance de la Cámara</cameraSpringStrength>
+    <cameraSpringStrength>Fuerza del Resorte de Cámara</cameraSpringStrength>
     <showCompassCheckbox>Mostrar Brújula</showCompassCheckbox>
     <showResourceMeterCheckbox>Mostrar Medidor de Recursos</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>Habilitar Limitación de Recursos</enableResourceLimitingCheckbox>
-    <waveHeight>Altura de la Onda</waveHeight>
+    <waveHeight>Altura de las Olas</waveHeight>
     <waterStrength>Fuerza del Agua</waterStrength>
     <skyPictureList>Cielo</skyPictureList>
     <lightRigPictureList>Iluminación</lightRigPictureList>
@@ -326,8 +326,8 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <levelTitle>Título del Mundo</levelTitle>
     <levelDesc>Descripción del Mundo</levelDesc>
 	
-    <debugPathFollow>Depurar Ruta</debugPathFollow>
-    <debugDisplayCollisions>Depurar Datos de Colisión de Pantalla</debugDisplayCollisions>
+    <debugPathFollow>Depurar Seguimiento de Ruta</debugPathFollow>
+    <debugDisplayCollisions>Depurar Datos de Colisión</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Depurar Líneas de Vista y Sonido</debugDisplayLinesOfPerception>
     <debugDisplayCurrentPage>Depurar Página de Programación Actual</debugDisplayCurrentPage>
     <foleyVolume>Volumen de los Efectos</foleyVolume>
@@ -400,19 +400,19 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <invulnerable>Invulnerable</invulnerable>
     <creatable>Creable</creatable>
     <maxCreated>Max Creado</maxCreated>
-    <mute>Silencio</mute>
+    <mute>Silenciar</mute>
     <stayAboveWater>Permanecer Sobre el Agua</stayAboveWater>
     <hearing>Audición</hearing>
     <nearByDistance>Rango de Cercanía</nearByDistance>
     <farAwayDistance>Rango de Lejanía</farAwayDistance>
     <showSensors>Mostrar Sensores</showSensors>
-    <showHitPoints>Mostrar Puntos</showHitPoints>
-    <maxHitPoints>Max Puntos de Golpe</maxHitPoints>
+    <showHitPoints>Mostrar Puntos de Salud</showHitPoints>
+    <maxHitPoints>Máx. Puntos de Salud</maxHitPoints>
     <camouflaged>Camuflaje</camouflaged>
     <kickStrength>Fuerza de la Patada</kickStrength>
     <kickRate>Frecuencia de la Patada</kickRate>
     <reScale>Escala de Tamaño</reScale>
-    <holdDistance>Distancia de Objecto Sostenido</holdDistance>
+    <holdDistance>Distancia de Objeto Sostenido</holdDistance>
     <movementSpeedMultiplier>Multiplicador de Velocidad hacia Adelante</movementSpeedMultiplier>
     <turningSpeedMultiplier>Multiplicador de Velocidad de Giro</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Multiplicador de Aceleración hacia Adelante</linearAccelerationMultiplier>
@@ -454,6 +454,10 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <restoreDisabledHints>Restaurar Sugerencias Deshabilitadas</restoreDisabledHints>
     <showFramerate>Mostrar Cuadros por Segundo</showFramerate>
     <modalToolMenu>Hacer la Barra de Herramientas del Gamepad Modal</modalToolMenu>
+    <buttonIcons>Iconos de Botones del Control</buttonIcons>
+    <buttonIconsAuto>Según el Control</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Nivel de Ayuda</helpLevel>
     <lowHelp>Nada</lowHelp>
     <midHelp>Algo</midHelp>
@@ -472,7 +476,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <foleyVolume>Volumen de los Efectos</foleyVolume>
     <musicVolume>Volumen de la Música</musicVolume>
     <viewCodeOfConduct>Código de Conducta</viewCodeOfConduct>
-    <viewPrivacyStatement>Cláusula de Privacidad</viewPrivacyStatement>
+    <viewPrivacyStatement>Privacidad y Cookies</viewPrivacyStatement>
     <viewEULA>Acuerdo de Licencia de Usuario Final</viewEULA>
     <viewButtonLabel>Ver</viewButtonLabel>
     <showTutorialDebug>Mostrar información de depuración de tutoriales.</showTutorialDebug>
@@ -482,7 +486,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   </optionsParams>
   
   <gameOver>
-    <edit>Editar Éste Mundo</edit>
+    <edit>Editar Este Mundo</edit>
     <browse>Menú Inicio</browse>
     <restart>Reiniciar Mundo</restart>
     <team>Equipo</team>
@@ -490,8 +494,8 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   
   <textDialog>
     <saveChangesPrompt>¿Guardar Cambios?</saveChangesPrompt>
-    <deletePrompt>¿Borrar éste mundo?</deletePrompt>
-    <deleteLinkedPrompt>Este mundo está vinculado a otros niveles.  Borrarlo romperá esos vínculos.  Continuar?</deleteLinkedPrompt>
+    <deletePrompt>¿Borrar este mundo?</deletePrompt>
+    <deleteLinkedPrompt>Este mundo está vinculado a otros niveles.  Borrarlo romperá esos vínculos.  ¿Continuar?</deleteLinkedPrompt>
     <linkedLevelExport>Este mundo está vinculado a otros niveles.  Todos los niveles vinculados serán exportados.</linkedLevelExport>
     <levelExported>Nivel exportado a :</levelExported>
     <logonPrompt>Ingresa tu nombre de usuario. Este será usado como el nombre del 'Creador' para los niveles que construyas.</logonPrompt>
@@ -625,28 +629,37 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     </back>
     <gamepad>
       <alias>gamepad</alias>
+      <alias>control</alias>
+      <alias>mando</alias>
     </gamepad>
 	
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
       <alias>apple</alias>
       <alias>fruit</alias>
+      <alias>manzana</alias>
     </apple>
     <ball>
       <alias>ball</alias>
       <alias>soccer ball</alias>
+      <alias>balón</alias>
+      <alias>balon</alias>
     </ball>
     <balloon>
       <alias>balloon</alias>
+      <alias>globo</alias>
     </balloon>
     <blimp>
       <alias>blimp</alias>
       <alias>windblimp</alias>
+      <alias>zepelín</alias>
+      <alias>zepelin</alias>
     </blimp>
     <boat>
       <alias>boat</alias>
       <alias>ship</alias>
       <alias>floatbot</alias>
+      <alias>barco</alias>
     </boat>
     <boku>
       <alias>kodu</alias>
@@ -656,40 +669,52 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     </bullet>
     <castle>
       <alias>castle</alias>
+      <alias>castillo</alias>
     </castle>
     <clam>
       <alias>clam</alias>
+      <alias>almeja</alias>
     </clam>
     <cloud>
       <alias>cloud</alias>
+      <alias>nube</alias>
     </cloud>
     <coin>
       <alias>coin</alias>
+      <alias>moneda</alias>
     </coin>
     <cursor>
       <alias>cursor</alias>
     </cursor>
     <drum>
       <alias>drum</alias>
+      <alias>tambor</alias>
     </drum>
     <factory>
       <alias>factory</alias>
+      <alias>fábrica</alias>
+      <alias>fabrica</alias>
     </factory>
     <fan>
       <alias>fan</alias>
+      <alias>ventilador</alias>
     </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
+      <alias>moto</alias>
     </fastbot>
     <flyfish>
       <alias>flyfish</alias>
     </flyfish>
     <heart>
       <alias>heart</alias>
+      <alias>corazón</alias>
+      <alias>corazon</alias>
     </heart>
     <hut>
       <alias>hut</alias>
+      <alias>cabaña</alias>
     </hut>
     <iceBerg>
       <alias>iceBerg</alias>
@@ -703,20 +728,25 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     </jet>
     <light>
       <alias>light</alias>
+      <alias>luz</alias>
     </light>
     <lilypad>
       <alias>lilypad</alias>
     </lilypad>
     <mine>
       <alias>mine</alias>
+      <alias>mina</alias>
     </mine>
     <missile>
       <alias>ammo</alias>
       <alias>missile</alias>
+      <alias>misil</alias>
+      <alias>munición</alias>
     </missile>
     <octopus>
       <alias>octo</alias>
       <alias>octopus</alias>
+      <alias>pulpo</alias>
     </octopus>
     <pad>
       <alias>pad</alias>
@@ -730,6 +760,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     </puck>
     <rock>
       <alias>rock</alias>
+      <alias>roca</alias>
     </rock>
     <rockLowValue>
       <alias>rockLowValue</alias>
@@ -752,12 +783,14 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     </satellite>
     <saucer>
       <alias>saucer</alias>
+      <alias>platillo</alias>
     </saucer>
     <seagrass>
       <alias>seagrass</alias>
     </seagrass>
     <star>
       <alias>star</alias>
+      <alias>estrella</alias>
     </star>
     <starfish>
       <alias>starfish</alias>
@@ -773,16 +806,21 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <swimfish>
       <alias>fish</alias>
       <alias>swimfish</alias>
+      <alias>pez</alias>
     </swimfish>
     <terracannon>
       <alias>cannon</alias>
       <alias>terracannon</alias>
+      <alias>cañón</alias>
     </terracannon>
     <tree>
       <alias>tree</alias>
+      <alias>árbol</alias>
+      <alias>arbol</alias>
     </tree>
     <turtle>
       <alias>turtle</alias>
+      <alias>tortuga</alias>
     </turtle>
     <rover>
       <alias>rover</alias>
@@ -923,9 +961,12 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
 	
     <keyboard>
       <alias>keyboard</alias>
+      <alias>teclado</alias>
     </keyboard>
     <mouse>
       <alias>mouse</alias>
+      <alias>ratón</alias>
+      <alias>raton</alias>
     </mouse>
     <leftmouse>
       <alias>leftmouse</alias>
@@ -994,7 +1035,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <pageHandleLabel>identificador de página</pageHandleLabel>
     <pageHandleDesc>Tu programa puede tener hasta doce páginas. Usa la acción CAMBIAR para cambiar de páginas.</pageHandleDesc>
     <rowHandleLabel>identificador de fila</rowHandleLabel>
-    <rowHandleDesc>Usa &lt;lt&gt; para cortar y &lt;rt&gt; parta pegar filas.  La numeración indica la prioridad de las reglas.</rowHandleDesc>
+    <rowHandleDesc>Usa &lt;lt&gt; para cortar y &lt;rt&gt; para pegar filas.  La numeración indica la prioridad de las reglas.</rowHandleDesc>
   </toolTips>
   
   <saveLevelDialog>
@@ -1012,7 +1053,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
     <back>Atrás</back>
     <incrementVersion>Incr. &amp; Guardar</incrementVersion>
 	
-    <safetyWarning>Por tu seguridad en línea no utilices tu nombre, dirección de email o dirección web como nombre de mundo o descripción.</safetyWarning>
+    <safetyWarning>Por tu seguridad en línea no pongas tu nombre, dirección de email ni direcciones web en el nombre o la descripción del mundo.</safetyWarning>
   </saveLevelDialog>
   
   <gamePadInputDialog>
@@ -1021,7 +1062,7 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>Uno o más de los niveles importados fueron creados con una nueva version de Kodu.  No podrás verlos hasta que actualices.</text>
+    <text>Uno o más de los niveles importados fueron creados con una versión más nueva de Kodu.  No podrás verlos hasta que actualices.</text>
     <action> Continuar</action>
   </newerVersionDialog>
 
@@ -1043,15 +1084,15 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
 	
     <resourceMeterToast>¡Demasiadas cosas!</resourceMeterToast>
     <resourceMeterModal>
-      El termómetro a la derecha de la pantalla indica que has usado casi todos los recursos del mundo. Esto puede ocasionar una velocidad baja, haciendo que la animación parezca pesada.
-      Tanto el terreno cómo los personajes que usas en el mundo, consumen recursos. Si los reduces, tu juego tendrá mejor desempeño.
+      El termómetro a la derecha de la pantalla indica que has usado casi todos los recursos del mundo. Esto puede ocasionar una velocidad de cuadros baja, haciendo que la animación se vea entrecortada.
+      Tanto el terreno como los personajes que usas en el mundo consumen recursos. Si los reduces, tu juego tendrá mejor desempeño.
     </resourceMeterModal>
 	
     <fullResourceToast>Se alcanzó el límite máximo de recursos.</fullResourceToast>
     <fullResourceModal>
       El zumbido y el termómetro a la derecha de la pantalla indican que has usado todos los recursos disponibles para el mundo.
-      En este punto, no tienes permitido añadir más terreno ni personales a tu juego.
-      Tanto el terreno cómo los personajes que usas en el mundo, consumen recursos. Si los reduces, tu juego tendrá mejor desempeño.
+      En este punto, no puedes añadir más terreno ni personajes a tu juego.
+      Tanto el terreno como los personajes que usas en el mundo consumen recursos. Si los reduces, tu juego tendrá mejor desempeño.
     </fullResourceModal>
 	
     <noControllerToast>Este nivel requiere un controlador para jugar.</noControllerToast>
@@ -1061,18 +1102,18 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
       Todavía puedes jugar el juego, pero seguramente tendrás que modificar la programación para permitir control con el teclado.
     </noControllerModal>
 	
-    <quietMainMenuToast>Trata seleccionando 'Cargar Mundo'</quietMainMenuToast>
+    <quietMainMenuToast>Prueba seleccionar 'Cargar Mundo'</quietMainMenuToast>
     <quietMainMenuModal>
       Bienvenido(a).  Si eres un nuevo usuario tal vez quieras empezar seleccionando 'Cargar Mundo'.
       Esto te permitirá cargar y jugar un nivel ya construido.
     </quietMainMenuModal>
 	
-    <waterTerrainToast>Corrientes de Agua.</waterTerrainToast>
+    <waterTerrainToast>El agua fluye.</waterTerrainToast>
     <waterTerrainModal>
-      Cuando añades agua a tu mundo, ésta correrá para llenar el mayor espacio posible.
-      Si quieres contener el agua, necesitas usar las herramientas de edición de terreno, para levantar la tierra alrededor del área que quieras llenar con el agua.
+      Cuando añades agua a tu mundo, esta correrá para llenar el mayor espacio posible.
+      Si quieres contener el agua, necesitas usar las herramientas de edición de terreno para levantar la tierra alrededor del área que quieras llenar de agua.
 
-      "Desocupa tu mente, se sin forma, sin figura - cómo el agua. Ahora, pon agua en una copa, el agua se convierte en copa; pon agua en una botella, el agua se convierte en botella; pon agua en una tetera, el agua se convierte en tetera. Ahora, el agua puede fluir, o se puede romper. Se agua, mi amigo."
+      "Vacía tu mente, sé sin forma, sin figura - como el agua. Ahora, pon agua en una copa, el agua se convierte en copa; pon agua en una botella, el agua se convierte en botella; pon agua en una tetera, el agua se convierte en tetera. Ahora, el agua puede fluir o puede golpear. Sé agua, amigo mío."
       Bruce Lee
     </waterTerrainModal>
 	
@@ -1084,12 +1125,12 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
       Antes de que puedas levantar colinas, necesitas añadir terreno con la Brocha de Suelo &lt;terrainpaint&gt;.
     </noTerrainToRaiseModal>
 	
-    <gamepadNoFilterToast>Programaste usando un gamepad, sin especificar ningún botón o joystick para chequear.</gamepadNoFilterToast>
+    <gamepadNoFilterToast>Programaste usando un gamepad sin especificar ningún botón o joystick que revisar.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      Cuando esté programando un personaje para responder al gamepad, también debes especificar con cual joystick o botón probarlo.
+      Cuando programes un personaje para responder al gamepad, también debes especificar qué joystick o botón revisar.
       Por ejemplo:
-      Cuando <![CDATA[<gamepad><leftstick>]]> Haga Mover
-      Cuando <![CDATA[<gamepad><abutton>]]> Haga Disparar
+      Cuando &lt;gamepad&gt;&lt;leftstick&gt; Haz Mover
+      Cuando &lt;gamepad&gt;&lt;abutton&gt; Haz Disparar
     </gamepadNoFilterModal>
 	
     <switchNoTargetToast>Has programado un cambio sin decir a cuál página cambiar.</switchNoTargetToast>
@@ -1102,10 +1143,10 @@ En cualquier momento, si lo deseas, puedes crear una cuenta escogiendo un nuevo 
   </toast>
   
   <warning>
-    <noncomplianttouch_title>Conformidad con Windows 8</noncomplianttouch_title>
-    <noncomplianttouch>El dispositivo Touch detectado no es de conformidad con Windows 8 y podría no ser capaz de reconocer todos los gestos touch de Kodu.
+    <noncomplianttouch_title>Compatibilidad con Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>El dispositivo táctil detectado no es compatible con Windows 8 y podría no reconocer bien todos los gestos táctiles de Kodu.
 
-Por favor utiliza un dispositivo compatible o utiliza otro método de ingreso si tu dispositivo no está respondiendo a los gestos correctamente.</noncomplianttouch>
+Por favor utiliza un dispositivo compatible u otro método de entrada si tu dispositivo no responde bien a los gestos.</noncomplianttouch>
   </warning>
   
   <genres>
@@ -1122,12 +1163,12 @@ Por favor utiliza un dispositivo compatible o utiliza otro método de ingreso si
     <favorite>Favorito</favorite>
     <keyboard>Teclado/Ratón</keyboard>
     <controller>Controlador Xbox</controller>
-    <touch>Touch</touch>
+    <touch>Táctil</touch>
 	
     <lessons>Lecciones</lessons>
     <sampleWorlds>Mundos de Ejemplo</sampleWorlds>
     <starterWorlds>Mundos Iniciales</starterWorlds>
-    <finishedWorlds>Finalizado</finishedWorlds>
+    <finishedWorlds>Terminados</finishedWorlds>
 	
     <builtInWorlds>Mundos pre-construidos</builtInWorlds>
     <myWorlds>Mis Mundos</myWorlds>

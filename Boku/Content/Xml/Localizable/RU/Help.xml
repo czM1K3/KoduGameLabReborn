@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <programmingExamples>
 
@@ -30,7 +30,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу пурпурное яблоко, избегать его.</description>
+      <description>Когда я вижу фиолетовое яблоко, избегать его.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -86,7 +86,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я наберу 100 очков, игра выиграна.</description>
+      <description>Когда я наберу 100 очков, победить в игре.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -99,7 +99,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда у меня окажется 0 очков, закончить игру.</description>
+      <description>Когда у меня 0 единиц здоровья, закончить игру.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я подобран Аэростатом, покрасить меня в красный цвет</description>
+      <description>Когда меня держит аэростат, покраситься в красный.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Когда игрок 1 нажимает кнопку А, стрелять розовой ракетой прямо</description>
+      <description>Когда игрок 1 нажимает кнопку A, выстрелить розовой ракетой прямо вверх.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нахожусь на территории заданного типа, добавить моей жизни 10 очков. </description>
+      <description>Когда я на земле заданного типа, вылечить себя на 10 единиц. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -157,7 +157,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я не вижу Kodu, закончить игру</description>
+      <description>Когда я не вижу ни одного Kodu, закончить игру.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -171,7 +171,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу что-то, избегать это.</description>
+      <description>Когда я вижу что-нибудь, избегать этого.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нахожусь на воде заданного типа, прыгнуть 1 раз. Только некоторые персонажи могут прыгать.</description>
+      <description>Когда я на воде заданного типа, прыгнуть один раз. Прыгать умеют не все персонажи.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -199,7 +199,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу сердитую тумбу, избегать её.</description>
+      <description>Когда я вижу сердитую тумбу, избегать ее.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -214,7 +214,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда яблоко рядом, двигаться к нему</description>
+      <description>Когда яблоко рядом, двигаться к нему.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу много мин, двигаться прочь!</description>
+      <description>Когда я вижу много мин, бежать прочь!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -244,7 +244,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>В какой-момент между 0 и 5 секунд, запустить камень</description>
+      <description>Через случайное время от 0 до 5 секунд запустить камень.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -259,7 +259,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>В какой-то момент между 5 и 10 секундами, запустить монету</description>
+      <description>Через случайное время от 5 до 10 секунд запустить монету.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -275,7 +275,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Если мой счет больше 20 очков, игра выиграна</description>
+      <description>Если мой счет больше 20 очков, победить в игре.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -289,7 +289,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу Kodu рядом, сказать что-то.</description>
+      <description>Когда я вижу Kodu рядом, что-то сказать.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -303,7 +303,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я ничего не вижу, выразить грусть.</description>
+      <description>Когда я ничего не вижу, грустить.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -317,7 +317,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу Kodu, выразить радость.</description>
+      <description>Когда я вижу Kodu, радоваться.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу облако, двигаться быстро по кругу</description>
+      <description>Когда я вижу облако, быстро кружить вокруг него.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -347,7 +347,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я не вижу Kodu, сиять красным.</description>
+      <description>Когда я не вижу Kodu, светиться красным.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -376,7 +376,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Всегда издавать звук. </description>
+      <description>Всегда играть звук. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -389,7 +389,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Всегда быть закрытым. Работает лишь для некоторых персонажей</description>
+      <description>Всегда быть закрытым. Работает только у некоторых персонажей.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -401,7 +401,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Всегда быть открытым. Работает лишь для некоторых персонажей</description>
+      <description>Всегда быть открытым. Работает только у некоторых персонажей.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -413,7 +413,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я вижу сердитого Kodu, перестать издавать звуки.</description>
+      <description>Когда я вижу сердитого Kodu, перестать играть звуки.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -427,7 +427,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я получу звезду, перейти на страницу 2.</description>
+      <description>Когда я возьму звезду, перейти на страницу 2.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -441,7 +441,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мой выстрел настигнет любого бота, оглушить его. </description>
+      <description>Когда мой выстрел попадает в любого бота, оглушить его. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -455,7 +455,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мой выстрел настигнет Плазму, послать ее в нокаут</description>
+      <description>Когда мой выстрел попадает в плазму, отправить ее в нокаут.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мой выстрел поразит мину, взорвать ее. </description>
+      <description>Когда мой выстрел попадает в мину, взорвать ее. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мой выстрел поразит мину, она пропадает. </description>
+      <description>Когда мой выстрел попадает в спутник, пусть он исчезнет. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -497,7 +497,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я коснусь яблока, взять его. </description>
+      <description>Когда я касаюсь яблока, взять его. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -510,7 +510,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я нахожусь над территорией определенного типа, уронить все, что есть у меня в руках. </description>
+      <description>Когда я на земле заданного типа, уронить то, что я несу. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -523,7 +523,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я касаюсь чего-либо, отдать ему то, что я несу в руках. </description>
+      <description>Когда я чего-то касаюсь, отдать ему то, что я несу. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -536,7 +536,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мое здоровье (жизнь) равна нулю, начать игру заново.</description>
+      <description>Когда мое здоровье равно 0, начать игру заново.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -549,7 +549,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда мой выстрел поразит корабль, вычесть очко. </description>
+      <description>Когда мой выстрел попадает в корабль, вычесть очко. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -563,7 +563,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка А, камера начинает следовать за мной. </description>
+      <description>Когда нажата кнопка A, камера следит за мной. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -576,7 +576,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка В, камера игнорирует меня. </description>
+      <description>Когда нажата кнопка B, камера не следит за мной. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -589,7 +589,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка Х, камера показывает мир глазами первого персонажа</description>
+      <description>Когда нажата кнопка X, включить вид от первого лица.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -602,7 +602,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда левый джойстик двигается, лететь вверх или вниз. </description>
+      <description>Когда двигают левый стик, лететь вверх или вниз. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -616,7 +616,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда левый джойстик двигается, поворачиваться вправо или влево</description>
+      <description>Когда двигают левый стик, поворачивать вправо.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда моя ракета настигла желтого Kodu, уменьшить его здоровье на 5 очков. </description>
+      <description>Когда моя ракета попадает в желтого Kodu, отнять у него 5 единиц здоровья. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -647,7 +647,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда правый джойстик двигается, перемещаться на север или юг. </description>
+      <description>Когда двигают правый стик, перемещаться по линии север-юг. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -661,7 +661,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда правый джойстик двигается, перемещаться на запад или восток. </description>
+      <description>Когда двигают правый стик, перемещаться по линии запад-восток. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -675,7 +675,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда кнопка Y нажата, двигаться на север. </description>
+      <description>Когда нажата кнопка Y, двигаться на север. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -689,7 +689,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка B, двигаться на Восток</description>
+      <description>Когда нажата кнопка B, двигаться на восток.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -703,7 +703,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка А, двигаться на юг. </description>
+      <description>Когда нажата кнопка A, двигаться на юг. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -717,7 +717,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажата кнопка Х, двигаться на запад. </description>
+      <description>Когда нажата кнопка X, двигаться на запад. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -731,7 +731,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажат левый триггер, двигаться вперед медленно. </description>
+      <description>Когда нажат левый триггер, медленно двигаться вперед. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -746,7 +746,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда нажат правый триггер, двигаться вперед быстро.</description>
+      <description>Когда нажат правый триггер, быстро двигаться вперед.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я слышу звук стадиона, запустить сердце высоко в воздух с большой силой. </description>
+      <description>Когда я слышу звук стадиона, с силой запустить сердце высоко в воздух. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда орудие попадет в зеленого Kodu, добавить 5 баллов к красному счету.</description>
+      <description>Когда моя ракета попадает в зеленого Kodu, добавить 5 очков к красному счету.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -793,7 +793,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Выстрелить орудием один раз. </description>
+      <description>Выстрелить ракетой один раз. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -805,7 +805,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Носиться по миру, причем быстро. </description>
+      <description>Быстро бродить по миру. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -818,7 +818,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда я наталкиваюсь на камень, добавить 1 балл синей команде. </description>
+      <description>Когда я натыкаюсь на камень, добавить 1 очко синей команде. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -833,7 +833,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Когда двигается левый джойстик, переместить мой персонаж.</description>
+      <description>Когда двигают левый стик, перемещать моего персонажа.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -846,7 +846,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Путешествует по миру. </description>
+      <description>Бродить по миру. </description>
       <reflexes>
         <reflex>
           <upids>
@@ -870,20 +870,20 @@
       <value>
         <ActorHelp>
           <description>
-            Kodu не очень тороплив, а также ему трудно подниматься на крутые холмы.
+            Kodu не очень быстрый и с трудом взбирается по крутым склонам.
           </description>
           <upid>filter.boku</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать Kodu, который ищет и есть яблоки.
+                Создать Kodu, который ищет и ест яблоки.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -914,13 +914,13 @@
 
             <ExampleProgram>
               <description>
-                Создать Kodu, которым вы можете управлять. Левый джойстик управляет движением. Кнопка A заставляет Kodu прыгать.
+                Создать Kodu, которым можно управлять. Левый стик управляет движением, кнопка A заставляет Kodu прыгать.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -944,13 +944,13 @@
 
             <ExampleProgram>
               <description>
-                Создать Kodu, который двигается по красным путям.
+                Создать Kodu, который ходит по красным путям.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -967,12 +967,12 @@
 
             <ExampleProgram>
               <description>
-                Создать Kodu, который использует разные страницы для разных манер поведения. Нажмите кнопку A для переключения между красным и синим сиянием.
+                Создать Kodu, который с помощью страниц меняет поведение. Нажимайте кнопку A, чтобы переключать красное и синее свечение.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Сиять красным.</description>
+                  <description>Светиться красным.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -992,7 +992,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Сиять синим.</description>
+                  <description>Светиться синим.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1017,6 +1017,184 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>Ракушка — персонаж, который может открываться и закрываться.</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Создать ракушку, которая открывается и закрывается.</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>Открыть и закрыть</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>Морские звезды живут на суше или в воде.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>LilypadSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          <description>По кувшинкам весело прыгать.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Несколько кувшинок.</description>
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>SeagrassSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          <description>Водоросли колышутся от ветра или течения.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Seagrass</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          <description>Пучок водорослей.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeStraight</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          <description>Прямой кусок трубы, который соединяется с другими трубами.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCorner</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          <description>Кусок трубы в форме буквы «Г», который соединяется с другими трубами.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCross</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          <description>Крестовина, которая соединяется с другими трубами.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>InkJet</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          <description>Чернильно-черное облако, которым можно что-нибудь спрятать.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 
     <item>
       <key>
@@ -1032,13 +1210,13 @@
 
             <ExampleProgram>
               <description>
-                Создать Пушку, которая находит и ест яблоки.
+                Создать пушку, которая находит и ест яблоки.
               </description>
               <tileUpid>filter.fruit</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1069,13 +1247,13 @@
 
             <ExampleProgram>
               <description>
-                Создать пушку, которую вы можете двигать. Левый джойстик контролирует движение. Кнопка вынуждает пушку прыгать.
+                Создать пушку, которой можно управлять. Левый стик управляет движением, кнопка A заставляет пушку прыгать.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1099,13 +1277,13 @@
 
             <ExampleProgram>
               <description>
-                Создать пушку, которая двигается по красным путям.
+                Создать пушку, которая ездит по красным путям.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1122,12 +1300,12 @@
 
             <ExampleProgram>
               <description>
-                Создать пушку, которая использует переключение между страницами, чтобы менять поведение. Нажмите кнопку А для переключения между синим и красным сияниями.
+                Создать пушку, которая переходит между страницами и меняет поведение. Нажимайте кнопку A, чтобы переключать красное и синее свечение.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Сиять красным</description>
+                  <description>Светиться красным.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1147,7 +1325,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Сиять синим</description>
+                  <description>Светиться синим.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1180,7 +1358,7 @@
       <value>
         <ActorHelp>
           <description>
-            Летучая рыба плавает и поворачивает быстро - отличный герой для внезапных действий!
+            Летучая рыба парит и быстро поворачивает — отлично подходит для бойких игр.
           </description>
           <upid>filter.flyfish</upid>
           <programs>
@@ -1193,7 +1371,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1224,13 +1402,13 @@
 
             <ExampleProgram>
               <description>
-                Создать летучую рыбу, которой вы можете управлять. Левый джойстик управляет движением
+                Создать летучую рыбу, которой можно управлять. Левый стик управляет движением.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1247,13 +1425,13 @@
 
             <ExampleProgram>
               <description>
-                Создать летучую рыбу, которая двигается по красным путям.
+                Создать летучую рыбу, которая летает по красным путям.
               </description>
               <tileUpid>selector.followwaypoints</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1270,12 +1448,12 @@
 
             <ExampleProgram>
               <description>
-                Создать летучую рыбу, которая использует разные страницы, чтобы переключаться между разным поведением. Нажмите кнопку А для переключения между синим и красным сиянием
+                Создать летучую рыбу, которая с помощью страниц меняет поведение. Нажимайте кнопку A, чтобы переключать красное и синее свечение.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Сиять красным.</description>
+                  <description>Светиться красным.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1295,7 +1473,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Сиять синим.</description>
+                  <description>Светиться синим.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1328,7 +1506,7 @@
       <value>
         <ActorHelp>
           <description>
-            Самолет обычно летает параллельно земле, но вы можете заставить его менять высоту. 
+            Самолет обычно летает низко над землей, но его можно запрограммировать подниматься и опускаться. 
           </description>
           <upid>filter.jet</upid>
           <programs>
@@ -1341,7 +1519,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1372,13 +1550,13 @@
 
             <ExampleProgram>
               <description>
-                Создать самолет, которым вы можете управлять. Левый джойстик управляет движением
+                Создать самолет, которым можно управлять. Левый стик управляет движением.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1401,7 +1579,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1418,12 +1596,12 @@
 
             <ExampleProgram>
               <description>
-                Создать самолет, который использует разные страницы, чтобы переключаться между разным поведением. Нажмите кнопку А для переключения между синим и красным сиянием
+                Создать самолет, который с помощью страниц меняет поведение. Нажимайте кнопку A, чтобы переключать красное и синее свечение.
               </description>
               <tileUpid>actuator.switchtask</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>Сиять красным</description>
+                  <description>Светиться красным.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1443,7 +1621,7 @@
                 </ExamplePage>
 
                 <ExamplePage>
-                  <description>Сиять синим.</description>
+                  <description>Светиться синим.</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1476,20 +1654,20 @@
       <value>
         <ActorHelp>
           <description>
-            Корабль может плавать по воде, но не может двигаться по суще.
+            Корабль может плавать по воде, но не может двигаться по суше.
           </description>
           <upid>filter.floatbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать корабль, которым вы можете управлять. Левый джойстик управляет движением.
+                Создать корабль, которым можно управлять. Левый стик управляет движением.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1506,13 +1684,13 @@
 
             <ExampleProgram>
               <description>
-                Создать корабль, который плавает вокруг и создает яблоки каждые 10 секунд.
+                Создать корабль, который плавает повсюду и каждые 10 секунд создает яблоки.
               </description>
               <tileUpid>selector.wander</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1553,20 +1731,20 @@
       <value>
         <ActorHelp>
           <description>
-            Байкер быстро двигается, может взбираться на крутые холмы и может прыгать.
+            Байкер быстрый, взбирается на крутые холмы и умеет прыгать.
           </description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать байкера, который управляется пользователем. Левый джойстик управляет движением. Кнопка А заставляет Мобико прыгать. 
+                Создать байкера, которым управляет игрок. Левый стик управляет движением, кнопка A заставляет байкера прыгать. 
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1600,20 +1778,20 @@
       <value>
         <ActorHelp>
           <description>
-            Задвижка не перемещается, но может прятаться под землю, когда ее закрывают, и в этом случае она становится неуязвимой.
+            Столбик не двигается, но может закрыться и спрятаться под землю. Закрытый он неуязвим.
           </description>
           <upid>filter.stick</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать задвижку, которая управляется пользователем. Кнопки Y и A открывают и закрывают задвижку.  Кнопка B стреляет ракетой.
+                Создать столбик, которым управляет игрок. Кнопки Y и A открывают и закрывают его, кнопка B стреляет ракетой.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1654,20 +1832,20 @@
       <value>
         <ActorHelp>
           <description>
-            Подлодка лучше всего работает под водой.
+            Подлодке лучше всего под водой.
           </description>
           <upid>filter.subbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать подлодку, управляемую пользователем. Левый джойстик управляет движением. Кнопки Y и A регулируют всплытие и погружение.
+                Создать подлодку, которой управляет игрок. Левый стик управляет движением, кнопки Y и A — всплытие и погружение.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1700,6 +1878,107 @@
         </ActorHelp>
       </value>
     </item>
+    <item>
+      <key>
+        <string>Fan</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Вентиляторы можно запрограммировать отталкивать или притягивать объекты.</description>
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              <description>Создать вентилятор, который ищет летающие тарелки и следует за ними.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Octopus</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Осьминог — скользкий персонаж, который любит море.</description>
+          <upid>filter.octopus</upid>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Создать осьминога, который умеет маскироваться и снова становиться видимым.</description>
+              <tileUpid>actuator.camouflage</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Страница 1</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              <description>Создать осьминога, который стреляет чернилами.</description>
+              <tileUpid>filter.inkjet</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Создать чернила</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 
     <item>
       <key>
@@ -1721,7 +2000,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1755,7 +2034,7 @@
       <value>
         <ActorHelp>
           <description>
-            Плазма быстро двигается и оставляет за собой светящиеся следы.
+            Плазма быстро двигается и оставляет за собой светящийся след.
           </description>
           <upid>filter.wisp</upid>
           <programs>
@@ -1768,7 +2047,7 @@
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1802,20 +2081,20 @@
       <value>
         <ActorHelp>
           <description>
-            Летающая тарелка - быстрее и шустрее всех. Может менять направления движения моментально.
+            Летающая тарелка — самый быстрый и ловкий персонаж. Она мгновенно меняет направление.
           </description>
           <upid>filter.saucer</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать тарелку, которая хватает и двигает яблоки. В этом примере используется несколько страниц.
+                Создать тарелку, которая хватает и переносит яблоки. В этом примере несколько страниц.
               </description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1851,7 +2130,7 @@
 
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1880,7 +2159,7 @@
 
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1905,13 +2184,13 @@
 
             <ExampleProgram>
               <description>
-                Создать тарелку, которой вы можете управлять.  Левый джойстик  управляет движением, правый - стреляет. 
+                Создать тарелку, которой можно управлять. Левый стик управляет движением, а правый стреляет. 
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1953,13 +2232,13 @@
 
             <ExampleProgram>
               <description>
-                Создать аэростат, которым вы управляете.  Левый джойстик управляет движением.
+                Создать аэростат, которым управляет игрок. Левый стик управляет движением.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -1986,20 +2265,20 @@
       <value>
         <ActorHelp>
           <description>
-            Воздушный шар медленно летает в воздухе и осматривает окрестности. Что делает его хорошим судьей в играх. 
+            Воздушный шар медленно парит в воздухе и за всем наблюдает. Из него получается хороший судья для игр. 
           </description>
           <upid>filter.balloonbot</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать шар, которым вы управляете. Левый джойстик управляет движением. Кнопки Y и A направляют его вверх и вниз.
+                Создать шар, которым управляет игрок. Левый стик управляет движением, кнопки Y и A поднимают и опускают его.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2040,7 +2319,7 @@
       <value>
         <ActorHelp>
           <description>
-            Шайба - отличный персонаж для быстрых игр, т.к. она летает по округе без трения, и может отскакивать от других объектов без потери скорости.
+            Шайба отлично подходит для быстрых игр: она летает без трения и отскакивает, не теряя скорости.
           </description>
           <upid>filter.puck</upid>
           <programs>
@@ -2056,7 +2335,7 @@
       <value>
         <ActorHelp>
           <description>
-            Тумба - большая и сильная.
+            Тумба большая и сильная.
           </description>
           <upid>filter.pushpad</upid>
           <programs>
@@ -2072,20 +2351,20 @@
       <value>
         <ActorHelp>
           <description>
-            Черепаха может летать в воздухе и может прятаться в своем панцире при помощи команд Открыть и Закрыть. Когда черепаха закрыта, то она неуязвима для атак.
+            Черепаха умеет летать и прятаться в панцирь с помощью действий «открыть» и «закрыть». Закрытая черепаха неуязвима.
           </description>
           <upid>filter.turtle</upid>
           <programs>
 
             <ExampleProgram>
               <description>
-                Создать черепаху, которой вы можете управлять. Левый джойстик управляет движением. Кнопка A заставляет черепаху прятаться в панцирь, а кнопка Y  - вылезти из него.
+                Создать черепаху, которой можно управлять. Левый стик управляет движением, кнопка A прячет черепаху в панцирь, а кнопка Y открывает его.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2126,7 +2405,7 @@
       <value>
         <ActorHelp>
           <description>
-            Рыба лучше всего чувствует себя в воде. На суше ей плохо. 
+            Рыбе лучше всего в воде. На суше она беспомощна. 
           </description>
           <upid>filter.swimfish</upid>
           <programs>
@@ -2142,7 +2421,7 @@
       <value>
         <ActorHelp>
           <description>
-            Облако добавлено в честь погоды в городе Редмонд, где расположен Microsoft (там всегда дождливо).
+            Облако добавлено в честь погоды в нашем Редмонде.
           </description>
           <upid>filter.cloud</upid>
           <programs>
@@ -2158,7 +2437,7 @@
       <value>
         <ActorHelp>
           <description>
-            У мины есть шипы, которые могут высовываться или же сворачиваться. Используйте действие Открыть, чтобы показать шипы, и Закрыть, чтобы их убрать.
+            У мины есть шипы, которые можно выпускать и прятать. Действие «открыть» показывает шипы, а «закрыть» — прячет.
           </description>
           <upid>filter.mine</upid>
           <programs>
@@ -2174,7 +2453,7 @@
       <value>
         <ActorHelp>
           <description>
-            Когда другие персонажи прыгают на батут, то их подбрасывает в воздух.
+            Когда другие персонажи прыгают на барабан, их подбрасывает в воздух.
           </description>
           <upid>filter.drum</upid>
           <programs>
@@ -2190,7 +2469,7 @@
       <value>
         <ActorHelp>
           <description>
-            Спутник составляет хорошую компанию летающей тарелке.
+            Спутник — отличный приятель для летающей тарелки.
           </description>
           <upid>filter.sputnik</upid>
           <programs>
@@ -2206,7 +2485,7 @@
       <value>
         <ActorHelp>
           <description>
-            Деревья тоже можно запрограммировать.
+            Деревья тоже можно программировать.
           </description>
           <upid>filter.bigyucca1</upid>
           <programs>
@@ -2222,7 +2501,7 @@
       <value>
         <ActorHelp>
           <description>
-            Деревья тоже можно запрограммировать.
+            Деревья тоже можно программировать.
           </description>
           <upid>filter.yucca1</upid>
           <programs>
@@ -2238,7 +2517,7 @@
       <value>
         <ActorHelp>
           <description>
-            Деревья тоже можно запрограммировать.
+            Деревья тоже можно программировать.
           </description>
           <upid>filter.yucca3</upid>
           <programs>
@@ -2254,7 +2533,7 @@
       <value>
         <ActorHelp>
           <description>
-            Деревья тоже можно запрограммировать.
+            Деревья тоже можно программировать.
           </description>
           <upid>filter.yucca2</upid>
           <programs>
@@ -2270,9 +2549,22 @@
       <value>
         <ActorHelp>
           <description>
-            Яблоко - вкусное, и его здорово запускать в воздух.
+            Яблоки очень вкусные, и их весело запускать.
           </description>
           <upid>filter.fruit</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>IceBerg</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Айсберги плавают в любой воде.</description>
+          <upid>filter.iceBerg</upid>
           <programs>
           </programs>
         </ActorHelp>
@@ -2286,9 +2578,61 @@
       <value>
         <ActorHelp>
           <description>
-            Камни можно программировать, как и все другие объекты.
+            Камни можно программировать, как и все остальное.
           </description>
           <upid>filter.rock</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Магматические камни можно запрограммировать реагировать на действия, доступные только роверу.</description>
+          <upid>filter.rockLowValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Осадочные камни можно запрограммировать реагировать на действия, доступные только роверу.</description>
+          <upid>filter.rockHighValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Неизвестный камень: когда ровер его просканирует, окажется, что он магматический.</description>
+          <upid>filter.rockLowValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Неизвестный камень: когда ровер его просканирует, окажется, что он осадочный.</description>
+          <upid>filter.rockHighValueUnknown</upid>
           <programs>
           </programs>
         </ActorHelp>
@@ -2302,7 +2646,7 @@
       <value>
         <ActorHelp>
           <description>
-            Звезды можно программировать, как и все другие объекты.
+            Звезды можно программировать, как и все остальное.
           </description>
           <upid>filter.star</upid>
           <programs>
@@ -2318,7 +2662,7 @@
       <value>
         <ActorHelp>
           <description>
-            Монеты просто необходимы в любой аркадной игре.
+            Без монет не обходится ни одна классическая аркада.
           </description>
           <upid>filter.coin</upid>
           <programs>
@@ -2334,7 +2678,7 @@
       <value>
         <ActorHelp>
           <description>
-            Запрограммируйте его, или просто пните. Это же мяч!
+            Запрограммируйте его или просто пинайте. В любом случае это мяч.
           </description>
           <upid>filter.soccerball</upid>
           <programs>
@@ -2356,13 +2700,13 @@
           <programs>
             <ExampleProgram>
               <description>
-                Создать замок, который взрывается, если что-то в него врезалось.
+                Создать замок, который взрывается, когда в него что-то врезается.
               </description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>
-                    This is the page description.  Not used in ActorHelp but used in programming help.
+                    Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.
                   </description>
                   <reflexes>
                     <reflex>
@@ -2389,7 +2733,7 @@
       <value>
         <ActorHelp>
           <description>
-            Они отлично подходят для увеличения жизни и здоровья.
+            Из них получаются отличные аптечки.
           </description>
           <upid>filter.heart</upid>
           <programs>
@@ -2405,7 +2749,7 @@
       <value>
         <ActorHelp>
           <description>
-            Отлично подходят для комплекта амуниции.
+            Из них получаются отличные наборы патронов.
           </description>
           <upid>filter.bullet</upid>
           <programs>
@@ -2421,7 +2765,7 @@
       <value>
         <ActorHelp>
           <description>
-            Завод создает неповторимый ландшафт в игре.
+            Завод ACME — отличный ориентир для любой игры.
           </description>
           <upid>filter.factory</upid>
           <programs>
@@ -2437,7 +2781,7 @@
       <value>
         <ActorHelp>
           <description>
-            Хижина создает неповторимый ландшафт в игре.
+            Хижина — отличный ориентир для любой игры.
           </description>
           <upid>filter.hut</upid>
           <programs>
@@ -2453,7 +2797,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible but they can be changed into roads or walls by changing the Path Type.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Пути очень удобны. С их помощью можно задать маршрут для бота. Обычно пути невидимы, но, сменив тип пути, их можно превратить в дороги или стены. Программируя бота ходить по пути, можно указать, по пути какого цвета. Цвет пути меняется так же, как цвет ботов. В Параметрах мира можно отметить «Отладка: пути», чтобы видеть невидимые пути во время игры.
           </description>
           <upid>selector.followwaypoints</upid>
           <programs>
@@ -2470,7 +2814,7 @@
       <value>
         <ActorHelp>
           <description>
-            Paths are very flexible.  You can use them to define a path for a bot to follow.  Normally Paths are invisible when the game is running.  When programming a bot to follow a Path you can optionally tell it what color of Path to follow.  The color of a Path can be changed the same way the color of bots can be changed.  In the World Options you can check Debug Path Following to display the normally invisible paths while running your world.
+            Пути очень удобны. С их помощью можно задать маршрут для бота. Обычно во время игры пути невидимы. Программируя бота ходить по пути, можно указать, по пути какого цвета. Цвет пути меняется так же, как цвет ботов. В Параметрах мира можно отметить «Отладка: пути», чтобы видеть невидимые пути во время игры.
           </description>
           <upid>filter.pathplain</upid>
           <programs>
@@ -2487,7 +2831,7 @@
       <value>
         <ActorHelp>
           <description>
-            Пути с флорой позволяют вам посадить цветы в вашем мире.
+            С путями из растений можно выкладывать в мире узоры из цветов.
           </description>
           <upid>filter.pathflora</upid>
           <programs>
@@ -2504,7 +2848,7 @@
       <value>
         <ActorHelp>
           <description>
-            Этот тип пути позволяет вам создавать дороги.
+            С такими путями можно строить дороги в игровом мире.
           </description>
           <upid>filter.pathroad</upid>
           <programs>
@@ -2521,10 +2865,103 @@
       <value>
         <ActorHelp>
           <description>
-            Эти пути позволяют вам создавать стены. Поднимая или опуская узел, вы  управляете высотой стены.
-\</description>
+            С такими путями можно строить стены в игровом мире. Поднимая и опуская узлы, вы меняете высоту стен.</description>
           <upid>filter.pathwall</upid>
           <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Rover</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Марсоход, который умеет выполнять особые действия (луч, сканировать, изучить, фото) с марсианскими камнями.</description>
+          <upid>filter.rover</upid>
+          <programs>
+
+            <ExampleProgram>
+              <description>Основное управление и кнопки для ровера со всеми возможностями.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.picture</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.beam</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.inspect</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+			
+			<ExampleProgram>
+              <description>Создать ровер, который находит и сканирует неизвестные камни.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Это описание страницы. Не используется в справке о персонажах, только в справке о программировании.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.rockUnknown</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+						<upid>filter.rockUnknown</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
 
           </programs>
         </ActorHelp>

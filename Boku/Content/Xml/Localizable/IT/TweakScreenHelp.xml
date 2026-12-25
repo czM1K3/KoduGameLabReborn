@@ -10,6 +10,9 @@
   <helpText id="PushStrength">
     <desc>Controlla con quanta forza spingere gli oggetti. Viene alterato dai modificatori di forza.</desc>
   </helpText>
+  <helpText id="Rename">
+    <desc>Rinomina questo personaggio.</desc>
+  </helpText>
   
   <helpText id="LightRange">
     <desc>Imposta quanto distante illumina questa luce (disponibile solo per le luci).</desc>
@@ -27,7 +30,7 @@ Un valore pari a 1.0 coincide con l'accelerazione di default.
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Blocca la posizione di robot volante cosicchè non si può più muovere.  Può comunque ruotare.</desc>
+    <desc>Blocca la posizione di questo robot, così non può muoversi in nessuna direzione.  Può comunque ruotare.</desc>
   </helpText>
   <helpText id="Invulnerable">
     <desc>Rendi questo robot indistruttibile.</desc>
@@ -36,7 +39,7 @@ Un valore pari a 1.0 coincide con l'accelerazione di default.
     <desc>Se configurata, appare una piccola barra al di sopra di questo robot, indicando quanta salute gli rimane.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Questo ti permette di controllare il numero iniziale di integrità del robot.  Questo numero diminuisce quando viene danneggiato ed aumenta se guadagna salute.</desc>
+    <desc>Permette di impostare i punti salute iniziali di questo robot.  I punti diminuiscono quando il robot viene danneggiato e aumentano quando viene guarito.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
@@ -51,37 +54,40 @@ Nota che questo può facilmente portare ad un'esagerata richiesta di risorse e l
 Per i creabili questo limita il numero di istanze che possono essere create durante il gioco. I cloni che tu dissemini durante l'editing non contano, è solo un limite per ciò che viene creato durante il gioco.
     </desc>
   </helpText>
+  <helpText id="HoldDistance">
+    <desc>Determina a che distanza viene trasportato un oggetto "tenuto".</desc>
+  </helpText>
   <helpText id="Bounciness">
-    <desc>Controlla quanto il robot rimbalza quando collide con il terreno, pareti o altri robots.</desc>
+    <desc>Controlla quanto il robot rimbalza quando collide con il terreno, pareti o altri robot.</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>Controlla quanto il robot scivola quando collide con il terreno, pareti o altri robots.</desc>
+    <desc>Controlla quanto il robot scivola quando collide con il terreno, pareti o altri robot.</desc>
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Controlla quanto viene danneggiato un dirigibile quando questo robot gli spara.</desc>
+    <desc>Controlla quanto danno causa un blip sparato da questo robot.</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-Il tempo di ricarica del dirigibile indica quanto deve trascorrere tra uno sparo del robot ed il successivo.
-Questo è misurato in secondi.
+Il tempo di ricarica dei blip indica quanto deve aspettare il robot tra uno sparo e il successivo.
+È misurato in secondi.
     </desc>
   </helpText>
   <helpText id="BlipRange">
-    <desc>Determina quanto distante possono viaggiare i dirigibili prima che scompaiano.</desc>
+    <desc>Determina quanto lontano possono arrivare i blip prima di scomparire.</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Determina quanto veloce possono viaggiare i dirigibili quando questo robot spara loro.</desc>
+    <desc>Determina la velocità dei blip sparati da questo robot.</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Controlla quanti dirigibili possono esserci in aria, per volta.
-Una volta che il robot ha sparato questo numero di volte, non può sparare ancora finchè qualche dirigibile colpisce qualcosa o arriva alla sua distanza massima.
+Controlla quanti blip di questo robot possono essere in aria contemporaneamente.
+Raggiunto questo numero, il robot non può più sparare finché qualche blip non colpisce qualcosa o arriva alla distanza massima.
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Indica quanti punti di danneggiamento sono associati al missile quando viene colpito l'obiettivo.</desc>
+    <desc>Indica quanti punti salute toglie un missile di questo robot quando colpisce il bersaglio.</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
@@ -97,8 +103,8 @@ Questo è misurato in secondi.
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Controlla quanti missili può avere in aria per volta questo robot.
-Una volta che il roboto ha sparato questo numero di missili, non può sparare ancora finchè qualche missile colpisce qualcosa o rappinge la sua massima distanza.
+Controlla quanti missili di questo robot possono essere in aria contemporaneamente.
+Raggiunto questo numero, il robot non può più sparare finché qualche missile non colpisce qualcosa o arriva alla distanza massima.
     </desc>
   </helpText>
   <helpText id="MissileSmoke">
@@ -114,7 +120,7 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Controlla se questo robot può essere visto, sentito o urtato da altri robots. I robot fantasma possono sempre vedere e sentire gli altri, ma non possono urtarli.</desc>
+    <desc>Controlla se questo robot può essere visto, sentito o urtato da altri robot. I robot fantasma possono sempre vedere e sentire gli altri, ma non possono urtarli.</desc>
   </helpText>
 
   <helpText id="Mute">
@@ -122,15 +128,15 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Plana sulla superficie dell'acqua. Disabilitando questa opzione si farà in modo che i personaggi cadranno dentro in acqua.</desc>
+    <desc>Scivola sulla superficie dell'acqua. Disattiva questa opzione per permettere ai personaggi di volare giù nell'acqua.</desc>
   </helpText>
 
   <helpText id="Hearing">
-    <desc>Determina quanto distante un personaggio riesce a sentirne un altro. Questo non cambia l'attuale suono che il giocatore sente.</desc>
+    <desc>Determina a che distanza questo personaggio riesce a sentire gli altri. Non cambia i suoni che sente il giocatore.</desc>
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Vero, se il robot è invisibile ma può ancora collidere con l'ambiente circostante.</desc>
+    <desc>Gli altri robot non possono vedere né sentire questo robot, ma lui può comunque urtare le cose.</desc>
   </helpText>
   
   <helpText id="KickStrength">
@@ -153,10 +159,13 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>Quando il personaggio è programmato per girovagare o allontanarsi da qualcosa, questo visualizza qualunque barriera che frappone sul suo percorso.</desc>
+    <desc>Quando i personaggi sono programmati per vagare, girare in cerchio o allontanarsi da qualcosa, mostra le barriere che ostacolano il loro percorso.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>Se questo robot sfrutta la vista o l'udito, mostra quali robot può vedere e sentire.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Mostra la pagina di programmazione corrente sopra il robot.</desc>
   </helpText>
   <helpText id="ShowSensors">
     <desc>Attualmente non implementato.</desc>
@@ -173,18 +182,18 @@ Mongolfiera, nuvole, jet, luce, disco volante, dirigibile, wisp e missile posson
     <desc>Visualizza la cronologia delle persone che hanno modificato questo mondo.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Permette di controllare come la telecamera si muove quando il gioco sta funzionando.
+    <desc>Permette di controllare come si muove la telecamera durante il gioco.
     
-L'opzione 'Posizione fissa' impedisce alla telecamera di muoversi durante il gioco.  Adatto per giochi di tipo 'arcade' che richiedono una panoramica. Nota che il risultato è differente su schermi wide.
+L'opzione 'Posizione fissa' impedisce alla telecamera di muoversi durante il gioco.  Adatta per giochi 'arcade' che richiedono una visuale dall'alto. Nota che la vista è diversa sugli schermi wide.
 
-L'opzione 'Offset fisso' costringe la telecamera ad una distanza e direzione fisse da ciò che questa sta seguendo.  Questo potrebbe essere un cursore od un robot.  Adatto per giochi a scorrimento.
+L'opzione 'Offset fisso' tiene la telecamera a distanza e direzione fisse dall'oggetto che sta seguendo, che può essere il cursore o un robot.  Adatta per giochi a scorrimento.
 
-L'opzione 'Libera' è quella di default che permette alla telecamera di muoversi liberamente, a meno che la programmazione di un robot indichi che sia in prima persona o di seguirlo.  Se stai usando la telecamera fissa, premendo il pulsante &lt;X&gt; hai la possibilità di impostare la posizione della telecamera.
+L'opzione 'Libera' è quella predefinita e lascia la telecamera libera di muoversi, a meno che la programmazione di un robot non le dica di usare la prima persona o di seguirlo.  Se usi la telecamera fissa o con offset, premendo il pulsante &lt;X&gt; puoi impostarne la posizione.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Controlla dov'è posizionata la telecamera quando il tuo gioco parte.  Per muovere la telecamera dove vuoi, apri le 'Impostazioni Mondo' e seleziona la casella.
-Più tardi, se vuoi modificare ancora la posizione, puoi premere &lt;x&gt;, che ti permette di allineare la telecamera in qualunque modo credi opportuno.</desc>
+    <desc>Controlla dove si trova la telecamera quando il gioco parte.  Per usarla, sposta la telecamera dove vuoi che sia all'avvio, apri le 'Impostazioni del mondo' e seleziona la casella.
+Se poi vuoi cambiare la posizione, premi &lt;x&gt;: entrerai in una modalità che ti permette di sistemare liberamente la telecamera.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
     <desc>Determina quanto deve oscillare la telecamera per seguire un personaggio controllato dall'utente. </desc>
@@ -208,12 +217,12 @@ ATTENZIONE:  Senza questo limitatore, puoi arrivare ad avere Kodu estremamente l
     <desc>Controlla quanto viene distorta l'immagine dall'acqua.</desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Scegli una combinazione di colori di sfondo per il tuo mondo.
-Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo gioco.</desc>
+    <desc>Scegli i colori di sfondo per il tuo mondo.
+Combina le impostazioni di cielo e luci per creare l'atmosfera del tuo gioco.</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Scegli un insieme di luci per il tuo mondo.  Se scegli un modello di luci scure, questo produrrà solo un'atmosfera cupa durante il gioco.  Durante l'editing verranno usate delle luci più brillanti, così puoi vedere chiaramente il tuo mondo.
-Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo gioco.</desc>
+    <desc>Scegli le luci per il tuo mondo.  Se scegli luci scure, sarà buio solo durante il gioco.  Durante le modifiche vengono usate luci più chiare, così puoi vedere bene il tuo mondo.
+Combina le impostazioni di cielo e luci per creare l'atmosfera del tuo gioco.</desc>
   </helpText>
   <helpText id="MinBreeze">
     <desc>Indica qual è la brezza più leggera che soffia sugli alberi durante il gioco.</desc>
@@ -222,40 +231,43 @@ Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo 
     <desc>Indica qual è il vento più forte che soffia sugli alberi durante il gioco.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Controlla come deve partire il gioco quando lo avvii:
+    <desc>Controlla come parte il gioco quando lo avvii:
 "Nulla" avvia il gioco normalmente, senza effetti.
-"Titolo del mondo" visualizza il titolo per 3 secondi, poi il gioco parte.
-"Descrizione del mondo" visualizza il titolo ed aspetta che l'utente prema &lt;a&gt; per avviare il gioco.  Viene usata la descrizione che hai indicato quando hai salvato il gioco.
-"Countdown" visualizza un conteggio 3-2-1 prima che si avvii il gioco.  Questo è adatto per giochi di corse.
-"Descrizione con countdown" mostra il titolo ed il countdown.
+"Titolo del Mondo" mostra il nome del mondo per 3 secondi, poi il gioco parte.
+"Descrizione del Mondo" mostra il nome del mondo e chiede di premere &lt;a&gt; per giocare.  Usa la descrizione che hai scritto quando hai salvato il gioco.
+"Countdown" mostra un conteggio 3-2-1 prima dell'inizio.  Ottimo per le gare.
+"Descrizione con Countdown" mostra la descrizione del mondo e poi il countdown.
 </desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>Quando i personaggi stanno seguendo un percorso, questo mostra quali sono i punti verso i quali questi si muovono. Le destinazioni sono visualizzate come wireframes e sono colorate come il personaggio che le deve raggiungere.</desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Mostra le figure che sono usate dai robots ed altri oggetti quando urtano tra di loro ed il terreno.</desc>
+    <desc>Mostra le figure che sono usate dai robot ed altri oggetti quando urtano tra di loro ed il terreno.</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
     <desc>Se qualche robot sta usando la vista o l'udito, mostra quali robot può vedere e sentire.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Mostra la pagina di programmazione corrente dei robot programmati.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
     <desc>Coefficiente di velocità per l'editing del terreno. Piccolo è lento, mentre grande è veloce.</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Controlla il volume degli effetti sonori della grafica, come menu e bottoni.</desc>
+    <desc>Controlla il volume degli effetti sonori dell'interfaccia, come menu e pulsanti.</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Controlla il volume degli effetti nel tuo gioco.  Questo comprende esplosioni, collisioni ed i suoni che il robot emette.</desc>
+    <desc>Controlla il volume degli effetti nel tuo gioco, come esplosioni, urti e suoni dei robot.</desc>
   </helpText>
   <helpText id="MusicVolume">
     <desc>Controlla il volume della musica di sottofondo che hai scelto per il tuo gioco.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Determina quanto evidente dev'essere la visualizzazione del punteggio per questo colore.
-"Nessuno": il punteggio non viene mai visualizzato.
-"Semplice": il punteggio verrà mostrato nell'angolo, ma senza alcun effetto.
-"Animato": il punteggio verrà animato dalla posizione nel gioco, verso il totalizzatore.
+    <desc>Determina quanto si nota il punteggio di questo colore.
+Spento: il punteggio non viene mostrato.
+Semplice: il punteggio viene mostrato nell'angolo, senza effetti.
+Animato: i punti si muovono dalla loro posizione nel gioco fino al tabellone.
     </desc>
   </helpText>
 
@@ -272,10 +284,10 @@ Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo 
 
   <helpText id="GuiButtonVisibility">
     <desc>
-      Controlla come i pulsanti a video vengono visualizzati.
-      "Spento": i pulsanti non vengono visualizzati.
-      "Nessun titolo": i pulsanti vengono visualizzati, ma senza testo.
-      "Titolo": i pulsanti vengono visualizzati con il testo in modo da identificarli meglio.
+      Controlla come vengono mostrati i pulsanti a video.
+      Spento: il pulsante non viene mostrato.
+      Senza testo: il pulsante viene mostrato senza testo.
+      Con testo: il pulsante viene mostrato con un testo per riconoscerlo meglio.
     </desc>
   </helpText>
 
@@ -300,7 +312,7 @@ Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo 
   
   <helpText id="SetWater">
     <desc>
-      Imposta il livello dell'acqua sotto a questo oggetto.
+      Imposta il tipo di acqua sotto a questo oggetto.
     </desc>
   </helpText>
 
@@ -316,16 +328,27 @@ Quando un suggerimento viene visualizzato, ti viene data la possibilità di disa
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Normalmente, quando il menu strumenti del gamepad è attivo, lo sfondo è sfuocato e non puoi muovere la telecamera in giro.  Disabilitando quest'opzione, la telecamera sarà abilitata.  In ogni caso, devi scegliere uno strumento per poter interagire col tuo mondo.
-Inoltre, spegnendo quest'opzione, lo stick sinistro controlla la telecamera, sicchè devi usare il DPad o i Triggers per selezionare l'oggetto che vuoi.</desc>
+    <desc>Di solito, quando il menu strumenti del gamepad è attivo, lo sfondo è sfocato e non puoi muovere la telecamera.  Disattivando quest'opzione la telecamera resta attiva.  Devi comunque scegliere uno strumento per interagire con il mondo.
+Inoltre, lo stick sinistro controllerà la telecamera, quindi per scegliere lo strumento devi usare il DPad o i grilletti.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Sceglie le immagini dei pulsanti mostrate nell'aiuto e nei suggerimenti a schermo.
+'Come il controller' mostra i pulsanti dell'ultimo controller usato, quindi cambiano se ne prendi un altro.  Xbox mostra sempre A, B, X e Y.  PlayStation mostra sempre Croce, Cerchio, Quadrato e Triangolo.
+I pulsanti funzionano allo stesso modo: Croce è A, Cerchio è B, Quadrato è X e Triangolo è Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>Questo annulla la disabilitazione per ogni suggerimento che hai deciso di escludere, sicchè questi appariranno di nuovo.</desc>
+    <desc>Questo annulla la disabilitazione per ogni suggerimento che hai deciso di escludere, sicché questi appariranno di nuovo.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Se attivata, mostra la frequenza dei fotogrammi (FPS) nell'angolo in basso a sinistra dello schermo.</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
     <desc>Determina la quantità di testo di aiuto visualizzato nell'angolo in alto a sinistra dello schermo.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Sceglie la lingua usata.  Le traduzioni di Kodu sono fatte dalla nostra comunità.  Se vuoi aiutare a tradurre Kodu nella tua lingua, scrivi a KoduSupport@microsoft.com per maggiori informazioni.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">
@@ -333,7 +356,7 @@ Inoltre, spegnendo quest'opzione, lo stick sinistro controlla la telecamera, sic
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Fa sì che spostando lo stick verso sinistra il robot si muova verso destra.</desc>
+    <desc>Fa sì che spostando lo stick verso sinistra il robot giri verso destra.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
@@ -341,15 +364,15 @@ Inoltre, spegnendo quest'opzione, lo stick sinistro controlla la telecamera, sic
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Fa sì che spostando lo stick verso sinistra la telecamera si sposti verso destra.</desc>
+    <desc>Fa sì che spostando lo stick verso sinistra la telecamera ruoti verso destra.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>Il campo usato dal filtro 'Vicino a' viene usato dai sensori di visione ed udito. L'unità è il metro. Come riferimento, un tassello di terreno è largo mezzo metro.</desc>
+    <desc>La distanza usata dal filtro 'vicino' con i sensori di vista e udito. L'unità è il metro. Per riferimento, un tassello di terreno è largo mezzo metro.</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>Il campo usato dal filtro 'Lontano da' viene usato dai sensori di visione ed udito. L'unità è il metro. Come riferimento, un tassello di terreno è largo mezzo metro.</desc>
+    <desc>La distanza usata dal filtro 'lontano' con i sensori di vista e udito. L'unità è il metro. Per riferimento, un tassello di terreno è largo mezzo metro.</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">

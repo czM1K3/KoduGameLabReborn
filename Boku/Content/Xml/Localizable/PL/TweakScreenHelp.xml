@@ -4,292 +4,354 @@
   <!-- Help for Object Edit Tweak Screen-->
 
   <helpText id="LightRange">
-    <desc>Określ jak daleko światło świeci (dostępne tylko dla świateł).</desc>
+    <desc>Ustaw, jak daleko sięga to światło (tylko dla świateł).</desc>
   </helpText>
   <helpText id="SpeedMultiplier">
     <desc>
-Dostosuj prędkość tego bota. 
-Wartość 1.0 odpowiada domyślnej prędkości.
+Dostrój prędkość tego bota.
+Wartość 1.0 to prędkość domyślna.
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-Dostosuj przyspieszenie dla tego bota. 
-Wartość 1.0 określa wartość domyślną przyspieszenia.
+Dostrój przyspieszenie tego bota.
+Wartość 1.0 to przyspieszenie domyślne.
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Blokuje pozycję tego bota tak, że nie może zostać poruszony. Można go nadal obrócić.</desc>
+    <desc>Blokuje pozycję tego bota, więc nie może się nigdzie ruszyć.  Nadal może się obracać.</desc>
   </helpText>
   <helpText id="Invulnerable">
-    <desc>Powoduje, że bot jest niezniszczalny.</desc>
+    <desc>Sprawia, że tego bota nie da się zniszczyć.</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>Kiedy jest ustawiony, mały pasek pokaże się nad tym botem. Pasek będzie wskazywał jak dużo zdrowia zostało dla tego bota.</desc>
+    <desc>Po włączeniu nad głową bota widać mały pasek pokazujący, ile zdrowia mu zostało.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Ta opcja pozwala kontrolować początkową liczbę punków bota. Liczba punków uderzeń zmniejszy się gdy bot jest niszczony, a zwiększy się gdy bot jest leczony.</desc>
+    <desc>Ustawia, ile punktów zdrowia bot ma na początku.  Gdy bot obrywa, punktów ubywa, a gdy jest leczony, przybywa.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-Kiedy bot jest ustawiony jako "Do tworzenia" otrzymuje specjalne dwie właściwości. 
-Pierwsza, gdy bot jest klonowany to wszystkie klony dzielą ten sam mózg. Zmiany jednego wpływają na wszystkie. Połączenia pomiędzy botami sklonowanymi widoczne są jako przerywane linie (podczas edycji). 
-Druga, możesz zaprogramować inne boty by tworzyły tego bota (razem z programem). Idealnie sprawuje się to w grach w których tworzeni są przeciwnicy w sposób ciągły. 
-Uważać należy na to, że takie tworzenie może przekroczyć wielkość bufora. Przekroczenie bufora powoduje, że dalsze tworzenie przestaje działać.
+Bot oznaczony jako „Do utworzenia” staje się wyjątkowy na dwa sposoby.
+Po pierwsze, gdy go sklonujesz, wszystkie klony mają wspólny mózg - zmiana w jednym zmienia wszystkie.  Podczas edycji połączenia między nimi widać jako przerywane linie.
+Po drugie, możesz zaprogramować inne boty, aby tworzyły tego bota razem z jego programem.  Świetne w grach zręcznościowych, w których ciągle pojawiają się przeciwnicy.
+Uważaj: łatwo w ten sposób przekroczyć limit zasobów świata, a wtedy tworzenie przestanie działać.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-Dla botów ustawionych jako "do tworzenia" określa liczbę limitującą jaka może zostać osiągnięta liczba tworzonych botów podczas gry. Klony jakie powielasz na planszy nie jest wliczana do tego limitu. Ten limit określa tylko i wyłącznie liczbę botów jaka jest tworzona przez inne boty podczas grania.
+Dla botów „Do utworzenia” ogranicza, ile ich może powstać podczas gry. Klony rozstawione w edytorze się nie liczą - limit dotyczy tylko botów tworzonych przez inne boty kafelkiem „utwórz”.
     </desc>
   </helpText>
+  <helpText id="HoldDistance">
+    <desc>Ustawia, jak daleko od bota niesiony jest „trzymany” obiekt.</desc>
+  </helpText>
   <helpText id="Bounciness">
-    <desc>Ustawienie jak bot będzie się odbijał od przeszkód gdy będą zderzać się z podłożem, ścianą lub innymi botami.</desc>
+    <desc>Ustawia, jak mocno bot odbija się od terenu, ścian i innych botów.</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>Ustawia jak bardzo bot przesuwa się przy zderzeniu z ziemią, ścianami, lub innymi botami.</desc>
+    <desc>Ustawia, jak bardzo bot ślizga się przy zderzeniu z terenem, ścianami i innymi botami.</desc>
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Określa jak dużo szkody powoduje wstrzelony punkt.</desc>
+    <desc>Ustawia obrażenia zadawane przez pocisk tego bota.</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-Długość czasu przeładowania punktów po każdym wystrzelonym punkcie (jak długo czeka się na następny wystrzał).
-Czas mierzony jest w sekundach.
+Czas przeładowania: ile bot musi czekać po wystrzeleniu pocisku, zanim strzeli znowu.
+Czas jest w sekundach.
     </desc>
   </helpText>
   <helpText id="BlipRange">
-    <desc>Kontroluje jak daleko lecą punkty przed tym jak znikną.</desc>
+    <desc>Ustawia, jak daleko lecą pociski, zanim znikną.</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Określa jak szybko punkt jest wystrzelany.</desc>
+    <desc>Ustawia, jak szybko lecą pociski tego bota.</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Określa jak dużo wystrzelonych punktów bot może posiadać jednocześnie. 
-Kiedy bot wystrzeli taką liczbę puktów, nie może wystrzelić więcej dopóki któryś z punktów zniknie.
+Ustawia, ile pocisków tego bota może lecieć naraz.
+Gdy wystrzeli tyle, nie strzeli ponownie, dopóki któryś w coś nie trafi lub nie doleci do końca zasięgu.
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Określa jak dużo Punktów trafienia odejmuje wystrzelony pocisk, gdy trafi w cel.</desc>
+    <desc>Ustawia, ile punktów zdrowia zabiera celowi trafienie rakietą tego bota.</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-Określa jak długo bot musi oczekiwać na następną możliwość wystrzału. 
-Wartość mierzona w sekundach.
+Ustawia, ile bot musi czekać między wystrzeleniem rakiet.
+Czas jest w sekundach.
     </desc>
   </helpText>
   <helpText id="MissileRange">
-    <desc>Określa jak długo pociski mogą podróżować aż znikną.</desc>
+    <desc>Ustawia, jak daleko lecą rakiety, zanim znikną.</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>Określa jak szybko podróżują pociski wystrzelane przez tego bot-a.</desc>
+    <desc>Ustawia, jak szybko lecą rakiety tego bota.</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Określa jak dużo pocisków na raz może wystrzelić ten bot. 
-Kiedy bot wystrzeli taką liczbę pocisków, nie może wystrzelić ich więcej aż któryś z nich zniknie.    
+Ustawia, ile rakiet tego bota może lecieć naraz.
+Gdy wystrzeli tyle, nie strzeli ponownie, dopóki któraś w coś nie trafi lub nie doleci do końca zasięgu.    
     </desc>
   </helpText>
   <helpText id="MissileSmoke">
-    <desc>Określa kiedy wystrzelony pocisk emituje za sobą dym. Pociski bez dymu, mniej obciążają komputer.</desc>
+    <desc>Ustawia, czy rakiety tego bota zostawiają dym. Rakiety bez dymu mniej obciążają komputer.</desc>
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>Kontroluje kiedy efekty wizualne tarczy są pokazywane i kiedy bot uderza w coś lub otrzymuje uderzenie.</desc>
+    <desc>Ustawia, czy widać efekt tarczy, gdy bot w coś uderzy lub oberwie.</desc>
   </helpText>
 
   <helpText id="Invisible">
-    <desc>Określa czy bot ten będzie w ogóle pokazywany. Mimo wszystko bot może być słyszany i widziany przez inne boty.</desc>
+    <desc>Ustawia, czy bot w ogóle jest wyświetlany. Inne boty nadal mogą go widzieć i słyszeć.</desc>
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Określa czy bot będzie widziany, słyszany i podlegał kolizji z innymi botami. Boty duchy mogą widzieć inne boty ale nie mogą się z nimi zderzać.</desc>
+    <desc>Ustawia, czy inne boty mogą tego bota widzieć, słyszeć i się z nim zderzać. Boty-duchy widzą i słyszą inne, ale nie mogą się z nimi zderzać.</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Wyłącza wszystkie dźwięki dla tego bot-a. Uwaga: wszystkie inne boty mogą wykryć obecność tego bota poprzez nasłuch.</desc>
+    <desc>Wyłącza wszystkie wbudowane dźwięki tego bota. Zaprogramowane dźwięki nadal działają. Inne boty wciąż mogą go usłyszeć.</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Pozostaje ponad powierzchnią każdej wody. Wyłącz tą opcję gdy chcesz by obiekty zanurzały się w wodzie.</desc>
+    <desc>Bot sunie nad powierzchnią wody. Wyłącz, aby boty mogły zlatywać pod wodę.</desc>
   </helpText>
 
   <helpText id="Hearing">
-    <desc>Określa jak daleko sięga słuch tego bot-a. Nie zmienia poziom głośności jaki słyszy gracz kontrolujący bota.</desc>
+    <desc>Ustawia, z jak daleka ten bot słyszy inne boty. Nie zmienia tego, co słyszy gracz.</desc>
+  </helpText>
+  <helpText id="Camouflaged">
+    <desc>Inne boty nie widzą i nie słyszą tego bota, ale może on nadal na coś wpaść.</desc>
   </helpText>
 
   <helpText id="KickStrength">
-    <desc>Określa jak mocno ten bot kopie inne obiekty. Mocniejszy kopniak spowoduje, że obiekt poleci dalej.</desc>
+    <desc>Ustawia, jak mocno ten bot kopie obiekty.  Po mocniejszym kopniaku obiekt leci dalej.</desc>
   </helpText>
   <helpText id="KickRate">
-    <desc>Określa jak szybko ten bot może kopnąć następny obiekt zaraz po kopnięciu poprzedniego.</desc>
+    <desc>Ustawia, jak szybko bot może kopnąć kolejny obiekt po poprzednim.</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Skaluje obiekt w górę lub w dół. Skala 1.0 jest normalną wielkością.</desc>
+    <desc>Powiększa lub zmniejsza bota. Skala 1.0 to normalna wielkość.</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Wpływa na to jak jasno świeci ten bot. Uwaga - świecące boty normalnie nie przenoszą świecenia na pozostałe boty.</desc>
+    <desc>Ustawia jasność poświaty tego bota. Świecące boty zwykle nie oświetlają innych.</desc>
   </helpText>
   <helpText id="GlowLightStrength">
-    <desc>Powoduje, że ten obiekt przenosi swoje światło podczas świecenia na inne obiekty. Określa jak mocno przenosi się światło.</desc>
+    <desc>Sprawia, że świecący obiekt naprawdę oświetla inne, i ustawia siłę tego efektu.</desc>
   </helpText>
   <helpText id="GlowEmission">
-    <desc>Określa jak dużo światła emituje ten bot podczas świecenia.</desc>
+    <desc>Ustawia, jak mocno poświata bota rozjaśnia jego samego.</desc>
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>Pokazuje jak bot widzi inne boty i kiedy jego pole widzenia jest blokowane przez ściany i powierzchnię.</desc>
+    <desc>Gdy boty są zaprogramowane, by wędrować, krążyć lub się oddalać, pokazuje przeszkody, które stoją im na drodze.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
-    <desc>Kiedy ten bot używa wzroku lub słuchu, ta opcja pokazuje jak ten bot widzi inne boty.</desc>
+    <desc>Jeśli bot używa wzroku lub słuchu, pokazuje, które boty widzi i słyszy.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Pokazuje nad botem bieżącą stronę programu.</desc>
   </helpText>
   <helpText id="ShowSensors">
-    <desc>Aktualnie nie zaimplementowane.</desc>
+    <desc>Jeszcze niedostępne.</desc>
   </helpText>
 
   <!-- Help for World Edit Tweak Screen-->
 
   <helpText id="GlassWalls">
-    <desc>Tworzy niewidzialna barierę wokół krawędzi tego świata. Zabezpieczy to boty by wypadały poza granice tego świata.
-        
-Balon, chmura, samolot, światło, spodek, sterowiec, wstęga i pocisk mogą przenikać przez szklane ściany.</desc>
+    <desc>Tworzy niewidzialną barierę wokół brzegów świata, dzięki czemu boty nie spadną poza krawędź.
+    
+Balon, chmura, samolot, światło, spodek, sterowiec, ognik i rakieta mogą przez nią przelatywać.</desc>
   </helpText>
   <helpText id="ChangeHistory">
-    <desc>Wyświetla historię ludzi którzy zmieniali ten świat.</desc>
+    <desc>Pokazuje historię osób, które zmieniały ten świat.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Pozwala na kontrolę jak kamera przesuwa się podczas gry. 
+    <desc>Ustawia, jak porusza się kamera podczas gry.
     
-Pozycja stała zatrzymuje kamerę w jednym miejscu. Ta opcja przydaje się w grach arkadowych gdy potrzebne jest całościowe spojrzenie na planszę. Proszę zwrócić uwagę, że obszar widzenia będzie inny w szerokątnych wyświetlaczach. 
+Pozycja stała: kamera w ogóle się nie rusza.  Przydatne w grach zręcznościowych z widokiem z góry. Na ekranach panoramicznych widok będzie inny.
 
-Opcja stały odstęp kamery utrzymuje kamerę w stałym odstępie i kierunku od obiektu za którym kamera podąża. Obiektem może być kursor lub bot. Użyteczne dla gier w których obraz się przesuwa. 
+Stały odstęp: kamera zachowuje stałą odległość i kierunek od obiektu, za którym podąża (kursora lub bota).  Przydatne w grach z przewijanym ekranem.
 
-Opcja wolnej kamery jest domyślna i pozwala kamerze na własne spojrzenie na obszar gry, aż do momentu gdy oprogramowanie bota powie kamerze by kamera zwróciła na niego uwagę. Gdy wybierzesz jedną z ustalonych opcji odstęp lub pozycja jest ustalana na podstawie pozycji początkowej kamery (takiej jaką otrzymała kamera przy wejściu do świata). Gdy naciśniesz &lt;x&gt; zostaniesz przeniesiony w tryb pracy kamery, który pozwoli na dowolne określanie pozycji kamery.    
+Wolny (domyślny): kamera porusza się swobodnie, chyba że program bota każe jej przejść do widoku z pierwszej osoby lub go śledzić.  Przy kamerze stałej lub ze stałym odstępem przycisk &lt;X&gt; pozwala ustawić jej pozycję.    
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Określa gdzie kamera jest umiejscowiona na początku gry. Wykonuje się to w ten sposób, że umieszcza się kamerę w miejscu które chcesz by było w momencie uruchomienia gry, następnie otwierasz Opcje świata i zaznaczasz tą opcję. 
-Gdy później istnieje potrzeba zmiany pozycji startowej naciska się &lt;x&gt;, który to przeniesie w tryb pracy umożliwiający dowolne ustalenie pozycji kamery.</desc>
+    <desc>Ustawia, gdzie jest kamera na początku gry.  Ustaw kamerę tak, jak ma być na starcie, otwórz ustawienia świata i zaznacz pole.
+Aby później zmienić tę pozycję, naciśnij &lt;x&gt;: włączy się tryb swobodnego ustawiania kamery.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Określa jak mocno kamera reaguje na kontrolowanego bota przez użytkownika.</desc>
+    <desc>Ustawia, jak mocno kamera wychyla się, by być za botem sterowanym przez gracza.</desc>
   </helpText>
   <helpText id="ShowCompass">
-    <desc>Pozwala na ukrycie Kompasu, który normalnie pojawia się w dolnym prawym rogu ekranu. Kompas zawsze jest widoczny podczas edycji gry i może być ukryty tylko podczas gry.</desc>
+    <desc>Pozwala ukryć kompas, który zwykle jest w prawym dolnym rogu ekranu.  Podczas edycji kompas jest zawsze widoczny i znika tylko podczas gry.</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>Pozwala na ukrycie licznika zasobów (termometru) który normalnie pojawia sie z prawej strony ekranu. Licznik zasobów pokazuje sie zawsze podczas edycji i jest ukryty gdy uruchomiono grę.</desc>
+    <desc>Pozwala ukryć miernik zasobów (termometr), który zwykle jest po prawej stronie ekranu.  Podczas edycji miernik jest zawsze widoczny i znika tylko podczas gry.</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-Pozwala na wyłączenie limitu zasobów, który pokazuje się poprzez Zasobometr (termometr) w prawym rogu ekranu. Z tą opcją wyłączoną możesz dodać tak dużo obszarów i obiektów do Twojego świata jak tylko zechcesz.
-UWAGA: Bez tego limitu można spowodować, że Kodu będzie działać baaardzo wolno. Można też przekroczyć wielkość pamięci systemu i spowodować wyłączenie się Kodu bez ostrzeżenia.  
+Pozwala wyłączyć limit zasobów pokazywany przez miernik zasobów (termometr) po prawej stronie ekranu.  Po wyłączeniu możesz dodać tyle terenu i obiektów, ile chcesz.
+UWAGA: Bez limitu Kodu może działać bardzo wolno.  Może też zabraknąć pamięci w komputerze i Kodu się zawiesi.  
   </desc>
   </helpText>
   <helpText id="WaveHeight">
-    <desc>Określa wysokość fali gdy woda została umieszczona w planszy świata.</desc>
+    <desc>Ustawia wysokość fal, gdy w świecie jest woda.</desc>
   </helpText>
   <helpText id="WaterStrength">
-    <desc>Siła wody.</desc>
+    <desc>Ustawia, jak mocno woda zniekształca widok.</desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Wybierz zestaw kolorów tła dla świata. 
-Połączenie ustawień Nieba i Oświetlenia pozwala na utworzenie własnego rodzaju gry.</desc>
+    <desc>Wybierz kolory tła swojego świata.
+Połącz ustawienia Nieba i Oświetlenia, aby stworzyć nastrój gry.</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Wybierz zestaw oświetleń dla świata. Jeżeli wybierzesz ciemne oświetlenie, wtedy będzie tylko ciemno w Twojej grze. Podczas edycji będzie użyte jaśniejsze oświetlenie tak byś mógł bez problemowo edytować świat. 
-Połączenie ustawień Nieba i Oświetlenia pozwala na utworzenie własnego rodzaju gry.</desc>  
+    <desc>Wybierz oświetlenie swojego świata.  Jeśli wybierzesz ciemne, ciemno będzie tylko podczas gry.  Podczas edycji światło jest jaśniejsze, żeby wszystko było dobrze widać.
+Połącz ustawienia Nieba i Oświetlenia, aby stworzyć nastrój gry.</desc>  
   </helpText>
   <helpText id="MinBreeze">
-    <desc>Określa minimalną prędkość wiatru w grze.</desc>
+    <desc>Ustawia, jak słabo może wiać wiatr poruszający drzewami.</desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>Określa maksymalną prędkość wiatru w grze.</desc>
+    <desc>Ustawia, jak mocno może wiać wiatr poruszający drzewami.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Określa jaki rodzaj efektu rozpoczyna grę: 
-"Żaden" tylko uruchamia grę bez efektu. 
-"Tytuł poziomu" wyświetla nazwę poziomu i prosi gracza o naciśnięcie &lt;a&gt; by rozpocząć grę. 
-"Opis poziomu" wyświetla nazwę poziomu i prosi gracza o naciśnięcie &lt;a&gt; by rozpocząć grę. Do wyświetlenia użyty jest opis podany przy zapisie gry. 
-"Odliczanie" wyświetla odliczanie 3-2-1 przed rozpoczęciem gry. Doskonale nadaje się do gier z wyścigami.</desc>
+    <desc>Ustawia początek gry:
+„Nic” - gra zaczyna się od razu, bez efektów.
+„Tytuł świata” - przez 3 sekundy widać nazwę świata, potem zaczyna się gra.
+„Opis świata” - widać nazwę świata i prośbę o naciśnięcie &lt;a&gt;, aby zacząć. Używany jest opis podany przy zapisie gry.
+„Odliczanie” - przed grą widać odliczanie 3-2-1.  Świetne do wyścigów.
+„Opis z odliczaniem” - widać opis świata, a potem odliczanie.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
-    <desc>Gry bot podąża za ścieżką ta opcja pokazuje za którymi punktami ścieżki podąża który bot. Cele ścieżki pokazane są jako siatki pokolorowane w taki sam sposób jak bot dla którego przeznaczona jest ścieżka.</desc>
+    <desc>Gdy boty idą po ścieżkach, pokazuje, do którego punktu zmierza każdy z nich. Cele widać jako siatki w kolorze bota, który do nich idzie.</desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Pokazuje kształty jakie używane są przez boty i obiekty przy uderzeniu w siebie nawzajem lub ziemię.</desc>
+    <desc>Pokazuje kształty, którymi boty i obiekty zderzają się ze sobą i z ziemią.</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
-    <desc>Jeżeli któryś z botów używa wzroku lub słuchu, pokazuje które boty mogą one widzieć lub słyszeć.</desc>
+    <desc>Jeśli któryś bot używa wzroku lub słuchu, pokazuje, które boty widzi i słyszy.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Pokazuje bieżącą stronę programu zaprogramowanych botów.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
-    <desc>Mnożnik przyspieszenia edycji dla ziemi. Mniejsze zmniejsza prędkość, większy przyspiesza.</desc>
+    <desc>Szybkość edycji terenu. Mniej - wolniej, więcej - szybciej.</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Określa głośność interfejsu użytkownika to jest menu i przycisków.</desc>
+    <desc>Ustawia głośność dźwięków interfejsu, np. menu i przycisków.</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Określa głośność efektów w grze. Dotyczy to eksplozji, kolizji oraz dźwięków wydawanych przez bot-a.</desc>
+    <desc>Ustawia głośność efektów w grze: wybuchów, zderzeń i dźwięków botów.</desc>
   </helpText>
   <helpText id="MusicVolume">
-    <desc>Określa głośność wybranej muzyki odgrywanej w tle.</desc>
+    <desc>Ustawia głośność muzyki w tle wybranej dla gry.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Określa widoczność wyników w tym kolorze. 
-Wyłączony: wynik nie będzie wogóle wyświetlany. 
-Cichy: wynik będzie wyświetlany w rogu ekranu bez efektów dodatkowych. 
-Głośny: zdarzenia związane z wynikiem będą animowane z miejsca powstania wyniku do tablicy wyników.</desc>
+    <desc>Ustawia, jak wyraźnie pokazywane są punkty w tym kolorze.
+Wył.: wynik w ogóle nie jest widoczny.
+Słaba: wynik widać w rogu, bez efektów.
+Mocna: punkty lecą animacją z miejsca w grze na tablicę wyników.</desc>
+  </helpText>
+  <helpText id="ScorePersistence">
+    <desc>Ustawia, czy wynik zostaje po przejściu do następnego lub poprzedniego świata.
+Wł.: wynik zostaje i ma tę samą wartość po wczytaniu nowego świata.
+Wył.: wynik jest zerowany po wczytaniu nowego świata.</desc>
+  </helpText>
+  <helpText id="ShowVirtualController">
+    <desc>Pokazuje lub ukrywa wirtualny kontroler na ekranie.</desc>
+  </helpText>
+  <helpText id="GuiButtonVisibility">
+    <desc>Ustawia wygląd przycisków na ekranie.
+      Wył.: przycisk w ogóle nie jest widoczny.
+      Bez podpisu: przycisk jest widoczny, ale bez tekstu.
+      Z podpisem: przycisk ma tekst, który pomaga go rozpoznać.</desc>
+  </helpText>
+  <helpText id="NextLevel">
+    <desc>Ustawia świat wczytywany kafelkiem „następny świat”.  Włącza też w tamtym świecie kafelek „Poprzedni świat”, który wraca do obecnego.</desc>
+  </helpText>
+  <helpText id="WaterRaise">
+    <desc>Podnosi wodę pod tym obiektem.</desc>
+  </helpText>
+  <helpText id="WaterLower">
+    <desc>Obniża wodę pod tym obiektem.</desc>
+  </helpText>
+  <helpText id="SetWater">
+    <desc>Ustawia rodzaj wody pod tym obiektem.</desc>
   </helpText>
 
   <!-- Help for USer Options Tweak Screen-->
 
   <helpText id="ShowToolTips">
-    <desc>Pozwala na wyłączenie chmurek z podpowiedziami.</desc>
+    <desc>Pozwala wyłączyć podpowiedzi w dymkach.</desc>
   </helpText>
 
   <helpText id="ShowHints">
-    <desc>Pozwala na wyłączenie podpowiedzi systemowych. Podpowiedzi wyświetlane są zawsze gdy system wykryje sytuację która może spowodowac problem.
-Kiedy podpowiedź jest wyświetlana, otrzymasz możliwość wyłączenia takiej podpowiedzi w przyszłości.</desc>
+    <desc>Pozwala wyłączyć podpowiedzi systemowe.  Pojawiają się, gdy program zauważy coś, co może powodować problem.
+Przy każdej podpowiedzi możesz ją wyłączyć.</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Normalnie gdy menu narzędziowe kontrolera jest aktywne, tło jest rozmyte i nie można poruszać kamerą. Przez wyłączenie tej opcji kamera ciągle może działać, jednakże ciągle musisz wybrać jedno z narzędzi zanim zaczniesz zmieniać świat.
-Wyłączenie tej opcji powowduje, że lewy drążek służy do kontrolowania kamerą i należy używać DPada lub spustów do wyboru narzędzia.</desc>
+    <desc>Zwykle, gdy otwarte jest menu narzędzi pada, tło jest rozmyte i nie można ruszać kamerą.  Po wyłączeniu tej opcji kamera nadal działa.  Mimo to trzeba wybrać narzędzie, zanim zaczniesz zmieniać świat.
+Wyłączenie oznacza też, że lewy drążek steruje kamerą, więc narzędzie wybierasz D-padem lub spustami.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Wybiera obrazki przycisków w pomocy i podpowiedziach na ekranie.
+„Jak kontroler” pokazuje przyciski ostatnio używanego kontrolera, więc zmieniają się, gdy weźmiesz inny.  Xbox zawsze pokazuje A, B, X i Y.  PlayStation zawsze pokazuje krzyżyk, kółko, kwadrat i trójkąt.
+Przyciski działają tak samo: krzyżyk to A, kółko to B, kwadrat to X, a trójkąt to Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>Ta opcja czyści flagę wyłączenia podpowiedzi systemowych gdy poprzednio wybrano wyłączenie podpowiedzi (tak by nie pojawiała się ponownie).</desc>
+    <desc>Włącza ponownie wszystkie podpowiedzi, które wcześniej wyłączono.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Po włączeniu w lewym dolnym rogu ekranu widać liczbę klatek na sekundę (FPS).</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
-    <desc>Określa ilość tekstu pomocy wyświetlanej w lewym górnym rogu ekranu.</desc>
+    <desc>Ustawia, ile tekstu pomocy widać w lewym górnym rogu ekranu.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Wybiera język.  Tłumaczenia Kodu robi nasza społeczność.  Jeśli chcesz pomóc tłumaczyć Kodu na swój język, napisz na KoduSupport@microsoft.com.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Odwraca ruch gracza w osi Y (góra/dół)</desc>
+    <desc>Wychylenie drążka w górę przesuwa bota w dół.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Odwraca ruch gracza w osi X (lewo/prawo)</desc>
+    <desc>Wychylenie drążka w lewo skręca bota w prawo.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Przesuwając drążek powoduje zmianę położenia kamery.</desc>
+    <desc>Wychylenie drążka do przodu podnosi kamerę.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Przesuwając drążek w lewo powoduje obrót kamery w prawo.</desc>
+    <desc>Wychylenie drążka w lewo obraca kamerę w prawo.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>Zasięg użyty przez filtr blisko, używany przez sensory widoczności i słuchu. Jednostki przedstawione w metrach. Jako wzór można posłużyć się tym, że pojedyncza kostka z lądem ma pół metra.</desc>
+    <desc>Zasięg filtra „blisko” dla wzroku i słuchu, w metrach. Dla porównania: kostka terenu ma pół metra.</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>Zasięg użyty dla filtru daleko, używany przez sensory widoczności i słuchu. Jednostki przedstawione w metrach. Jako wzór można posłużyć się tym, że pojedyncza kostka z lądem ma pół metra.</desc>
+    <desc>Zasięg filtra „daleko” dla wzroku i słuchu, w metrach. Dla porównania: kostka terenu ma pół metra.</desc>
+  </helpText>
+  <helpText id="ShowTutorialDebug">
+    <desc>Pomoc dla osób tworzących własne lekcje.  Po włączeniu, podczas lekcji na ekranie widać informacje do debugowania.</desc>
+  </helpText>
+  <helpText id="PushRange">
+    <desc>Ustawia, z jakiej odległości obiekty są odpychane. Zależy też od wielkości obiektu.</desc>
+  </helpText>
+  <helpText id="PushStrength">
+    <desc>Ustawia, z jaką siłą pchane są obiekty. Zmieniają ją kafelki siły.</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>Zmień nazwę tego bota.</desc>
   </helpText>
 
 </XmlHelpTextData>

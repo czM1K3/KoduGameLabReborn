@@ -4,354 +4,378 @@
   <!-- Help for Object Edit Tweak Screen-->
   
     <helpText id="PushRange">
-    <desc>Nastavte vzdálenost od objektu, pro možnost tlačení objektu. Může být ovlivněna také velikostí objektu.</desc>
+    <desc>Určuje, na jakou vzdálenost se objekty odtlačují.  Záleží také na velikosti objektu.</desc>
   </helpText>
 
   <helpText id="PushStrength">
-    <desc>Nastavte, jakou silu budou objekty tlačeny pomocí modifikátorů síly.</desc>
+    <desc>Určuje, jakou silou se objekty odtlačují.  Mění ji dlaždice síly.</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>Přejmenuj tuto postavu.</desc>
   </helpText>
 
   <helpText id="LightRange">
-    <desc>Nastavte vzdálenost světla (dostupné pouze pro světla).</desc>
+    <desc>Nastav, jak daleko toto světlo svítí (jen pro světla).</desc>
   </helpText>
   <helpText id="SpeedMultiplier">
     <desc>
-Nastavte rychlost tohoto objektu.
-Hodnota 1.0 odpovídá výchozí rychlosti.
+Dolaď rychlost této postavy.
+Hodnota 1.0 je výchozí rychlost.
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-Nastavte zrychlení tohoto objektu.
-Hodnota 1.0 odpovídá výchozímu zrychlení.
+Dolaď zrychlení této postavy.
+Hodnota 1.0 je výchozí zrychlení.
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Zamknutím pozice tohoto objektu se nebude moci hýbat, pouze otáčet.</desc>
+    <desc>Zamkne pozici postavy, takže se nemůže nikam pohnout.  Otáčet se ale může.</desc>
   </helpText>
   <helpText id="Invulnerable">
-    <desc>Učiní tento objekt nezničitelný.</desc>
+    <desc>Postavu nepůjde zničit.</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>Po aktivování této možnosti se nad každým objektem zobrazí indikátor se zbývajícím stavem zdraví.</desc>
+    <desc>Nad hlavou postavy se zobrazí proužek, který ukazuje, kolik zdraví jí zbývá.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Toto vám umožní spravovat počáteční hodnotu života objektu. Při poškození se snižuje a při uzdravení zvyšuje.</desc>
+    <desc>Nastaví počáteční počet bodů zdraví postavy.  Při zranění se snižuje a při léčení roste.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-Pokud objekt nastavíte jako "Klonovatelný získá dvě vlastnosti.
-Zaprvé, pokud naklonujete tento objekt, všechny klony budou sdílet "stejný mozek" - změny na jednom objektu se aplikují automaticky na všechny. Mezi originálním objektem objekty a jejich kopiemi uvidíte tečkovanou čáru (při editaci.)
-Zadruhé, můžete programovat ostatní objekty naklonováním již naprogramovaného objektu. To oceníte při tvorbě arkádových her, kdy požadujete neustále generovat nepřátele.
-Mějte na paměti, že snadno můžete vyčerpat dostupné zdroje světa a klonování v té chvíli přestane fungovat.
+Postava označená jako „Klonovatelná“ je zvláštní dvěma způsoby.
+Za prvé: když ji naklonuješ, všechny klony sdílejí stejný mozek - změna u jednoho se projeví u všech.  Spojení mezi originálem a klony uvidíš při úpravách jako tečkované čáry.
+Za druhé: ostatní postavy můžeš naprogramovat, aby tuto postavu vytvářely i s jejím programem.  To se hodí v arkádových hrách, kde chceš pořád nové nepřátele.
+Pozor, tak se dají snadno vyčerpat zdroje světa a vytváření pak přestane fungovat.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-Počet naklonovaných objektů, které lze během hraní vytvořit je omezený. Klony, které vytvoříte při editaci, se nepočítají, limit je pouze na objekty, které vytvoří jiné objekty při spuštěné hře.
+U klonovatelných postav omezuje, kolik jich může vzniknout během hry.  Klony, které rozmístíš při úpravách, se nepočítají - limit platí jen pro ty, které jiné postavy vytvoří při hře.
     </desc>
   </helpText>
+  <helpText id="HoldDistance">
+    <desc>Určuje, jak daleko od sebe se nese „držený“ objekt.</desc>
+  </helpText>
   <helpText id="Bounciness">
-    <desc>Tímto nastavíte úroveň odražení objektu při kolizi s terénem, zdí nebo jiným objektem.</desc>
+    <desc>Určuje, jak moc se postava odráží při nárazu do terénu, zdí nebo jiných postav.</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>Tímto nastavíte úroveň skluzu objektu při kolizi s terénem, zdí nebo jiným objektem.</desc>
+    <desc>Určuje, jak moc postava klouže při nárazu do terénu, zdí nebo jiných postav.</desc>
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Nastavte úroveň poškození, kterou objekt výstřelem způsobí.</desc>
+    <desc>Určuje, jaké poškození způsobí kulka od této postavy.</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-Doba nabití určuje čas, po jehož uplynutí bude moci objekt znovu vystřelit.
-Měřeno v sekundách.
+Doba nabíjení určuje, za jak dlouho po výstřelu kulky může postava znovu vystřelit.
+Měří se v sekundách.
     </desc>
   </helpText>
   <helpText id="BlipRange">
-    <desc>Nastavíte vzdálenost, kam kulka doletí, než zmizí.</desc>
+    <desc>Určuje, jak daleko kulky doletí, než zmizí.</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Nastavíte rychlost kulky.</desc>
+    <desc>Určuje, jak rychle letí kulky od této postavy.</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Nastavíte, kolik kulek může objekt zároveň vystřelit.
-Každý objekt má omezený počet výstřelů a nemůže vystřelit znovu, dokud některá kulka něco nezasáhne nebo nezmizí.
+Určuje, kolik kulek této postavy může být najednou ve vzduchu.
+Když je vystřelí, nemůže střílet znovu, dokud některá něco nezasáhne nebo nedoletí na konec.
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Nastavíte úroveň poškození, které způsobí raketa při zásahu cíle.</desc>
+    <desc>Určuje, kolik bodů zdraví ubere cíli raketa od této postavy.</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-Doba nabití určuje čas, po jehož uplynutí bude moci objekt znovu vystřelit.
-Měřeno v sekundách.
+Určuje, jak dlouho musí postava čekat mezi výstřely raket.
+Měří se v sekundách.
     </desc>
   </helpText>
   <helpText id="MissileRange">
-    <desc>Nastavíte vzdálenost, kam raketa doletí, než zmizí.</desc>
+    <desc>Určuje, jak daleko rakety doletí, než zmizí.</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>Nastavíte rychlost rakety.</desc>
+    <desc>Určuje, jak rychle letí rakety od této postavy.</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Nastavíte, kolik raket může objekt zároveň vystřelit.
-Každý objekt má omezený počet výstřelů a nemůže vystřelit znovu, dokud některá raketa něco nezasáhne nebo nezmizí.
+Určuje, kolik raket této postavy může být najednou ve vzduchu.
+Když je vystřelí, nemůže střílet znovu, dokud některá něco nezasáhne nebo nedoletí na konec.
     </desc>
   </helpText>
   <helpText id="MissileSmoke">
-    <desc>Nastavíte, kolik kouře raketa při vystřelení vypustí. Rakety bez kouře se vykreslují rychleji.</desc>
+    <desc>Určuje, jestli z raket této postavy jde kouř.  Rakety bez kouře se vykreslují rychleji.</desc>
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>Nastavíte, zda se zobrazí vizuální efekty štítu, pokud objekt něco zasáhne nebo poškodí.</desc>
+    <desc>Určuje, jestli se zobrazí efekt štítu, když postava do něčeho narazí nebo je zraněna.</desc>
   </helpText>
 
   <helpText id="Invisible">
-    <desc>Nastavíte, zda se objekt zobrazí všem ostatním. Může být vidět nebo slyšen ostatními objekty.</desc>
+    <desc>Určuje, jestli je postava vůbec vidět na obrazovce.  Ostatní postavy ji ale pořád vidí a slyší.</desc>
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Nastavíte, zda může být tento objekt viděn, slyšen a může se srazit s ostatními objekty. Neviditelné objekty mohou objet vidět a slyšet, ale nemohou do něj narazit.</desc>
+    <desc>Určuje, jestli ostatní postavy mohou tuto postavu vidět, slyšet a narážet do ní.  Duchové ostatní vidí a slyší, ale nemohou do nich narazit.</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Vypne všechny výchozí zvuky této postavy, ale naprogramované zvuky se přehrají. Mějte na paměti, že ostatní postavy ji uslyší a budou moci zjistit její přítomnost.</desc>
+    <desc>Vypne všechny vestavěné zvuky této postavy.  Naprogramované zvuky budou hrát dál.  Ostatní postavy ji pořád mohou zaslechnout.</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Chodit po vodě. Vypnutí této možnosti způsobí, že se postavy potopí.</desc>
+    <desc>Postava klouže po hladině vody.  Když to vypneš, postavy mohou letět i pod vodu.</desc>
   </helpText>
 
   <helpText id="Hearing">
-    <desc>Nastavíte vzdálenost, na kterou mohou postavy slyšet jiné. Nezmění schopnost slyšet aktuální postavy.</desc>
+    <desc>Určuje, jak daleko tato postava slyší ostatní.  Zvuk, který slyší hráč, se nemění.</desc>
   </helpText>
   
   <helpText id="Camouflaged">
-    <desc>Objekt se stane neviditelným, ale nebude moci pricházet objekty.</desc>
+    <desc>Ostatní postavy ji nevidí ani neslyší, ale pořád může do věcí narážet.</desc>
   </helpText>
 
   <helpText id="KickStrength">
-    <desc>Nastavíte sílu, kterou objekt udeří do ostatních. Silnější úder odhodí objekt dál.</desc>
+    <desc>Určuje, jak silně postava kope do objektů.  Silnější kop pošle objekt dál.</desc>
   </helpText>
   <helpText id="KickRate">
-    <desc>Nastavíte dobu, po které bude moci znovu udeřit do stejného objektu.</desc>
+    <desc>Určuje, jak rychle může postava po jednom kopu kopnout do dalšího objektu.</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Zvětšíte nebo zmenšíte velikost. Hodnota 1.0 na měřítku odpovídá normální velikosti.</desc>
+    <desc>Zvětši nebo zmenši postavu.  Hodnota 1.0 je normální velikost.</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Ovlivníte intenzitu vyzářeného světla touto postavou. Mějte na paměti, že nelze osvítit jiné postavy.</desc>
+    <desc>Určuje, jak jasně postava září.  Zářící postavy běžně neosvětlují ostatní.</desc>
   </helpText>
   <helpText id="GlowLightStrength">
-    <desc>Nastavíte objekt tak, aby vrhal světlo na ostatní a sílu efektu.</desc>
+    <desc>Zařídí, že zářící objekt opravdu osvětluje okolí, a nastaví sílu efektu.</desc>
   </helpText>
   <helpText id="GlowEmission">
-    <desc>Nastavíte vzdálenost, kam světlo dosvítí.</desc>
+    <desc>Nastav, jak moc záře této postavy osvětluje ji samotnou.</desc>
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>Pokud je postava naprogramována k procházení se, chození dokola nebo vzdálení se od něčeho, tímto zobrazíte překážky v jeho cestě.</desc>
+    <desc>Když se postavy toulají, krouží nebo od něčeho utíkají, ukáže překážky, které jim stojí v cestě.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
-    <desc>Pokud objekt používá zrak nebo sluch, zobrazí se objekty, které může vidět a slyšet.</desc>
+    <desc>Když postava používá zrak nebo sluch, ukáže, které postavy vidí a slyší.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Ukáže nad postavou aktuální stránku programu.</desc>
   </helpText>
   <helpText id="ShowSensors">
-    <desc>Aktuálně neimplementováno.</desc>
+    <desc>Zatím nefunguje.</desc>
   </helpText>
 
   <!-- Help for World Edit Tweak Screen-->
 
   <helpText id="GlassWalls">
-    <desc>Vytvoří neviditelné překážky kolem hranic vašeho světa a tím zabráníte pádu.
+    <desc>Vytvoří neviditelnou bariéru kolem okrajů světa.  Postavy tak ze světa nespadnou.
     
-Míč, Mrak, Letadlo, Světlo, Podšálek, Balón, Bludička a Raketa mohou projít touto překážkou.</desc>
+Balón, mrak, tryskáč, světlo, talíř, vzducholoď, bludička a raketa mohou skleněnou zdí projít.</desc>
   </helpText>
   <helpText id="ChangeHistory">
-    <desc>Zobrazí historii lidí, kteří upravili tento svět.</desc>
+    <desc>Zobrazí historii lidí, kteří tento svět upravovali.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Umožní vám nastavit chování kamery při spuštěné hře.
+    <desc>Nastaví, jak se pohybuje kamera během hry.
     
-Možnost "Pevná pozice" zabrání pohybu kamery při spuštěné hře. Užitečné pro arkádové hry, které vyžadují pohled shora. Mějte na paměti, že zobrazení bude na širokoúhlých monitorech jiné.
+Pevná pozice: kamera se při hře vůbec nehýbe.  Hodí se pro arkádové hry s pohledem shora.  Na širokoúhlém monitoru bude pohled jiný.
 
-Možnost "Pevný offset" zajisté pevnou vzdálenost a směr od objektu, který kamera sleduje. Užitečné pro side-scrolling hry.
+Pevný odstup: kamera drží stálou vzdálenost a směr od toho, co sleduje.  Může to být kurzor nebo postava.  Hodí se pro hry s posunem do strany.
 
-Možnost "Volná" je výchozí ponechá kameře volnost, pokud není naprogramovaná v objektu.  Pokud používáte pevnou kameru nebo pevný offset, při stisku tlačítka &lt;X&gt; nastavíte pozici kamery.
+Volná: výchozí možnost, kamera se pohybuje volně, pokud jí program některé postavy neřekne, aby ji sledovala nebo se dívala jejíma očima.  U pevné pozice a pevného odstupu nastavíš polohu kamery tlačítkem &lt;X&gt;.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Nastavíte pozici kamery při spuštění hry. Pro použití, přesuňte kameru na místo, kde ji při spuštění hry chcete mít, otevřete Nastavení světa a zaškrtněte políčko.
-Pokud chcete pozici změnit později, stisknutím &lt;x&gt; se přepnete do režimu, ve kterém upravíte pozici kamery.</desc>
+    <desc>Určuje, kde bude kamera na začátku hry.  Přesuň kameru tam, kde ji chceš mít, otevři Nastavení světa a zaškrtni políčko.
+Když budeš chtít polohu později změnit, stiskni &lt;x&gt; a v tomto režimu kameru volně nastavíš, jak potřebuješ.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Nastavíte intenzitu houpání kamery při sledování uživatelem ovládané postavy.</desc>
+    <desc>Určuje, jak silně se kamera stáčí za postavu, kterou řídí hráč.</desc>
   </helpText>
   <helpText id="ShowCompass">
-    <desc>Umožní vám skrýt kompas, který se běžně zobrazuje v pravém dolním rohu obrazovky. Při editaci se zobrazí vždy a skryje se pouze při spuštění hry.</desc>
+    <desc>Umožní skrýt kompas, který je běžně vpravo dole.  Při úpravách je vidět vždy a skryje se jen při hře.</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>Umožní vám skrýt Měřič zdrojů (teploměr), který se běžně zobrazuje na pravé straně obrazovky. Při editaci se zobrazí vždy a skryje se pouze při spuštění hry.</desc>
+    <desc>Umožní skrýt měřič zdrojů (teploměr), který je běžně na pravé straně obrazovky.  Při úpravách je vidět vždy a skryje se jen při hře.</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-Umožní vám vypnout limit zdrojů, který je zobrazen jako Měřič zdrojů na pravé straně obrazovky. Vypnutím této možnosti bude moci přidat další terén a objekty.  
-VAROVÁNÍ: Bez tohoto limu může Kodu běžet extrémně pomalu a při překročení systémové paměti může spadnout.
+Umožní vypnout omezení zdrojů, které ukazuje měřič zdrojů (teploměr) na pravé straně obrazovky.  Když ho vypneš, můžeš do světa přidávat kolik chceš terénu a objektů.  
+POZOR:  Bez omezení může Kodu běžet extrémně pomalu.  Může mu také dojít paměť počítače a spadne.
   </desc>
   </helpText>
   <helpText id="WaveHeight">
-    <desc>Nastavíte výšku vln, pokud máte ve světě vodu.</desc>
+    <desc>Určuje výšku vln, pokud máš ve světě vodu.</desc>
   </helpText>
   <helpText id="WaterStrength">
-    <desc>Nastavíte intenzitu zkreslení způsobené vodou.</desc>
+    <desc>Určuje, jak moc voda zkresluje obraz.</desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Vyberte barvu pozadí vašeho světa.
-Kombinace nastavení Světla a Oblohy vám pomůže docílit lepší atmosféry.</desc>
+    <desc>Vyber barvy pozadí svého světa.
+Náladu hry vytvoříš kombinací oblohy a osvětlení.</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Vyberte světla pro váš svět. Pokud vyberete tmavé nastavení, po spuštění hry bude tma. Během editace bude použito světlejší nasvícení a uvidíte tak svůj svět jasněji.
-Kombinace nastavení Světla a Oblohy vám pomůže docílit lepší atmosféry.</desc>
+    <desc>Vyber osvětlení svého světa.  Když zvolíš tmavé, tma bude jen při hře.  Při úpravách se použije světlejší, abys svět dobře viděl.
+Náladu hry vytvoříš kombinací oblohy a osvětlení.</desc>
   </helpText>
   <helpText id="MinBreeze">
-    <desc>Nastavíte slabší vánek.</desc>
+    <desc>Určuje nejslabší vánek, který ve hře pohybuje stromy.</desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>Nastavíte silnější vánek.</desc>
+    <desc>Určuje nejsilnější vánek, který ve hře pohybuje stromy.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Nastavíte, jak hra po spuštění začne:
-Možnost "Nic" běžně spustí hru.
-Vybráním "Název světa" se zobrazí název po dobu tří sekund a poté se spustí hra.
-Vybráním "Popis světa" se zobrazí popis a si hru spustí sám po uživatel po stisku &lt;a&gt;. Použit je popis, který jste zadali při uložení hry.
-Možnost "Odpočítávání" zobrazí odpočítávání 3-2-1 před spuštěním hry. Ideální pro závodní hry.</desc>
+    <desc>Určuje, jak hra po spuštění začne:
+„Ničím“: hra začne rovnou, bez efektu.
+„Názvem světa“: na 3 sekundy se ukáže název světa a pak hra začne.
+„Popisem světa“: ukáže se název světa a hráč spustí hru tlačítkem &lt;a&gt;.  Použije se popis, který zadáš při ukládání hry.
+„Odpočítáváním“: před hrou proběhne odpočet 3-2-1.  Skvělé pro závodní hry.
+„Popisem a odpočítáváním“: ukáže se popis světa a potom proběhne odpočet.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
-    <desc>Pokud postavy následující cesty, tímto zobrazíte waypointy. Cíl se zobrazuje jako drátový model a stejnou barvou jako postava, která k němu směřuje.</desc>
+    <desc>Když postavy chodí po cestách, ukáže, ke kterému bodu cesty každá míří.  Cíle se zobrazí jako drátěné modely v barvě postavy, která k nim míří</desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Zobrazí tvary, které jsou použity pro postavy a další objekty při nárazu.</desc>
+    <desc>Zobrazí tvary, pomocí kterých do sebe postavy a objekty narážejí.</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
-    <desc>Pokud některá postava používá zrak nebo sluch, zobrazí se postavy, které mohou vidět a slyšet.</desc>
+    <desc>Když některá postava používá zrak nebo sluch, ukáže, které postavy vidí a slyší.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Ukáže aktuální stránku programu u naprogramovaných postav.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
-    <desc>Faktor rychlosti pro úpravu terénu. Při nižším je úprava pomalejší, a při vyšším je rychlejší.</desc>
+    <desc>Rychlost úprav terénu.  Menší číslo je pomalejší, větší rychlejší.</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Nastavíte hlasitost zvukových efektů UI, jako jsou menu a tlačítka.</desc>
+    <desc>Určuje hlasitost zvuků rozhraní, třeba v menu a u tlačítek.</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Nastavíte hlasitost efektů ve vaší hře. Včetně explozí, nárazů a zvuků, které objekty vydávají.</desc>
+    <desc>Určuje hlasitost efektů ve hře.  Patří sem výbuchy, nárazy a zvuky postav.</desc>
   </helpText>
   <helpText id="MusicVolume">
-    <desc>Nastavíte hlasitost hudby na pozadí ve vaší hře.</desc>
+    <desc>Určuje hlasitost hudby na pozadí, kterou pro hru vybereš.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Nastavíte důležitost zobrazení skóre.
-Vybráním "Vypnuto" se nezobrazí nic.
-Možnost "Nízké" zobrazí skóre v rohu, ale nepřehraje žádný zvuk.
-Nastavením "Vysoké" animuje událost v tabulce výsledků.
+    <desc>Určuje, jak výrazně se bude ukazovat skóre této barvy.
+Vypnuto: skóre se vůbec nezobrazí.
+Tiché: skóre je v rohu, ale bez efektů.
+Výrazné: při získání bodů přeletí animace z místa ve hře do tabulky skóre.
     </desc>
   </helpText>
   
   <helpText id="ScorePersistence">
-    <desc>Nastavíte, zda bude skóre ochováváno při přechodu do dalšího/předchozího levelu.
-Zapnuto: skore zůstané stejné při načtení nového levelu
-Vypnuto: skóre se vynuluje při načtení nového levelu
+    <desc>Určuje, jestli se skóre přenese při přechodu na další nebo předchozí úroveň.
+Zapnuto: skóre zůstane po načtení nové úrovně stejné
+Vypnuto: skóre se po načtení nové úrovně vynuluje
     </desc>
   </helpText>
 
   <helpText id="ShowVirtualController">
-    <desc>Zobrazí/Skryje virtuální ovladač.</desc>
+    <desc>Zobrazí nebo skryje virtuální ovladač na obrazovce.</desc>
   </helpText>
 
   <helpText id="GuiButtonVisibility">
     <desc>
-      Nastavíte, zda budou na ozbrazovce zobrazy ovládací prvky.
-      Vypnuto: nezobrí se žádná tlačítka.
-      Bez popisků: tlačítka se zobrazí, ale bez popisku.
-      S popisky: tlačítka se zobrazí a společně s nimi text pro lepší identifikování funkce.
+      Určuje, jak se zobrazí tlačítka na obrazovce.
+      Vypnuto: tlačítko se vůbec nezobrazí.
+      Bez popisku: tlačítko se zobrazí bez textu.
+      S popiskem: tlačítko se zobrazí s textem, abys ho lépe poznal.
     </desc>
   </helpText>
 
   <helpText id="NextLevel">
     <desc>
-      Nastaví úroveň, která se načte při kliknutí na tlačítko "Další level". Umožní vrátit se do předchozí úroveně pomocí tlačítka "Předchozí level".
+      Nastaví úroveň, kterou načte dlaždice „Další úroveň“.  V ní pak funguje dlaždice „Předchozí úroveň“, která hráče vrátí sem.
     </desc>
   </helpText>
 
   <helpText id="WaterRaise">
     <desc>
-      Zvýší úroveň vody po tento objekt.
+      Zvýší hladinu vody pod tímto objektem.
     </desc>
   </helpText>
 
   <helpText id="WaterLower">
     <desc>
-      Sníží úroveň vody po tento objekt.
+      Sníží hladinu vody pod tímto objektem.
     </desc>
   </helpText>
   
   
   <helpText id="SetWater">
     <desc>
-      Nastaví typ vody pro tento objekt.
+      Nastaví druh vody pod tímto objektem.
     </desc>
   </helpText>
 
   <!-- Help for USer Options Tweak Screen-->
 
   <helpText id="ShowToolTips">
-    <desc>Umožní vypnutí bublinových nápověd.</desc>
+    <desc>Umožní vypnout nápovědu u nástrojů.</desc>
   </helpText>
 
   <helpText id="ShowHints">
-    <desc>Umožní vypnutí tipů. Tipy jsou zobrazovány ve chvíli, kdy systém detekuje situaci, která by mohla způsobit problém.
-Při zobrazení tipu dostanete možnost jeho vypnutí.</desc>
+    <desc>Umožní vypnout tipy.  Tipy se ukazují, když systém zjistí situaci, která by mohla dělat potíže.
+U každého tipu si můžeš vybrat, že ho vypneš.</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Když je aktivní menu nástroje gamepadu, rozmaže se pozadí a nemůže hýbat kamerou. Vypnutím této možnosti budete moci s kamerou hýbat. Ačkoli pro interakci se světem je nutné vybrat nástroj.
-Vypnutí dále způsobí, že levá analogová páčka bude sloužit pro ovládání kamery a pro výběr nástroje musíte použít směrový kříž nebo spouštěč.</desc>
+    <desc>Běžně je při otevřeném menu nástrojů na gamepadu pozadí rozmazané a kamerou nejde hýbat.  Když tuto volbu vypneš, kamera zůstane „živá“.  Před prací se světem ale pořád musíš vybrat nástroj.
+Levá páčka pak ovládá kameru, takže nástroj vyber křížovým ovladačem nebo spouštěmi.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Vybere obrázky tlačítek v nápovědě a tipech na obrazovce.
+Podle ovladače ukazuje tlačítka ovladače, který jsi použil naposledy, takže se mění, když vezmeš jiný.  Xbox vždy ukazuje A, B, X a Y.  PlayStation vždy křížek, kolečko, čtverec a trojúhelník.
+Tlačítka fungují stejně: křížek je A, kolečko B, čtverec X a trojúhelník Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>Tímto zajistíte obnovení dříve vypnutých tipů a znovu se budou zobrazovat.</desc>
+    <desc>Obnoví všechny tipy, které jsi dřív vypnul, takže se budou znovu ukazovat.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Po zapnutí se v levém dolním rohu obrazovky ukazuje počet snímků za sekundu (FPS).</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
-    <desc>Nastavíte množství zobrazené nápovědy v levém horním rohu obrazovky.</desc>
+    <desc>Určuje, kolik textu nápovědy se zobrazuje v levém horním rohu obrazovky.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Určuje používaný jazyk.  Překlady Kodu dělá naše komunita.  Chceš-li pomoct s překladem Kodu do svého jazyka, napiš na KoduSupport@microsoft.com.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Stisk analogové páčky nahoru pro pohyb dolů.</desc>
+    <desc>Páčkou nahoru se postava pohybuje dolů.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Stisk analogové páčky vlevo pro pohyb vpravo.</desc>
+    <desc>Páčkou doleva se postava otáčí doprava.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Stisk analogové páčky nahoru pro pohyb kamery nahoru.</desc>
+    <desc>Páčkou dopředu se kamera naklání nahoru.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Stisk analogové páčky vlevo pro pohyb kamery vpravo.</desc>
+    <desc>Páčkou doleva se kamera otáčí doprava.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>Rozsah použitý pro "Filtr na blízko" používaný pro senzory zraku a sluchu. Jednotky jsou v metrech. Příklad: Dlaždice terénu má úhlopříčně půl metru.</desc>
+    <desc>Dosah filtru poblíž pro zrak a sluch.  Udává se v metrech.  Pro srovnání: jedna kostka terénu je široká půl metru.</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>Rozsah použitý pro "Filtr na dálku" používaný pro senzory zraku a sluchu. Jednotky jsou v metrech. Příklad: Dlaždice terénu má úhlopříčně půl metru.</desc>
+    <desc>Dosah filtru daleko pro zrak a sluch.  Udává se v metrech.  Pro srovnání: jedna kostka terénu je široká půl metru.</desc>
   </helpText>
   
   <helpText id="ShowTutorialDebug">
-    <desc>Toto je pomůcka pro ty, kteří vytvářejí vlastní výukové lekce. Zapnutím této možnosti se po spuštění výukové lekce zobrazí informace o ladění.</desc>
+    <desc>Pomůcka pro ty, kdo si tvoří vlastní výukové úrovně.  Po zapnutí se při hraní výukové úrovně zobrazují na obrazovce ladicí údaje.</desc>
   </helpText>
 
 </XmlHelpTextData>

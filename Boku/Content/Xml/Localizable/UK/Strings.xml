@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <foo>Рядок foo</foo>
+
+  <actorNames>
+    <balloon>Кулька</balloon>
+    <bigYucca1>Дерево</bigYucca1>
+    <boku>Kodu</boku>
+    <bullet>Набої</bullet>
+    <cloud>Хмара</cloud>
+    <castle>Замок</castle>
+    <coin>Монета</coin>
+    <cycle>Байк</cycle>
+    <soccerBall>М'яч</soccerBall>
+    <daisy>Ромашка</daisy>
+    <drum>Барабан</drum>
+    <factory>Фабрика</factory>
+    <floatBot>Корабель</floatBot>
+    <flower>Квітка</flower>
+    <flyFish>Летюча риба</flyFish>
+    <fruit>Яблуко</fruit>
+    <heart>Серце</heart>
+    <hut>Хатинка</hut>
+    <iceBerg>Айсберг</iceBerg>
+    <jet>Літак</jet>
+    <light>Світило</light>
+    <mine>Міна</mine>
+    <popsy>Popsy</popsy>
+    <puck>Шайба</puck>
+    <pushPad>Штовхач</pushPad>
+    <rock>Камінь</rock>
+    <rockLowValue>Магматичний</rockLowValue>
+    <rockHighValue>Осадовий</rockHighValue>
+    <rockLowValueUnknown>Невідомий (магматичний)</rockLowValueUnknown>
+    <rockHighValueUnknown>Невідомий (осадовий)</rockHighValueUnknown>
+    <rockUnknown>Невідомий камінь</rockUnknown>
+    <saucer>Тарілка</saucer>
+    <sputnik>Супутник</sputnik>
+    <star>Зірка</star>
+    <stick>Паличка</stick>
+    <sub>Субмарина</sub>
+    <swimFish>Риба</swimFish>
+    <turtle>Черепаха</turtle>
+    <terraCannon>Гармата</terraCannon>
+    <wayPoint>Шлях</wayPoint>
+    <windBlimp>Дирижабль</windBlimp>
+    <wisp>Вогник</wisp>
+    <pipestraight>Пряма труба</pipestraight>
+    <pipecross>Хрестоподібна труба</pipecross>
+    <pipecorner>Кутова труба</pipecorner>
+    <yucca1>Дерево</yucca1>
+    <yucca2>Дерево</yucca2>
+    <yucca3>Дерево</yucca3>
+    <pathGeneric>звичайний</pathGeneric>
+    <pathRoad>дорога</pathRoad>
+    <pathWall>стіна</pathWall>
+    <pathVeggie>рослини</pathVeggie>
+    <rover>Марсохід</rover>
+    <clam>Молюск</clam>
+    <lilypad>Латаття</lilypad>
+    <seagrass>Морська трава</seagrass>
+    <octopus>Восьминіг</octopus>
+    <starfish>Морська зірка</starfish>
+    <fan>Вентилятор</fan>
+    <inkjet>Чорнильна хмара</inkjet>
+  </actorNames>
+
+  <colorNames>
+    <white>Білий</white>
+    <black>Чорний</black>
+    <grey>Сірий</grey>
+    <red>Червоний</red>
+    <green>Зелений</green>
+    <blue>Синій</blue>
+    <orange>Оранжевий</orange>
+    <yellow>Жовтий</yellow>
+    <purple>Фіолетовий</purple>
+    <pink>Рожевий</pink>
+    <brown>Коричневий</brown>
+  </colorNames>
+
+  <tutorial>
+    <continue>Далі</continue>
+    <back>Назад</back>
+    <exitTutorial>Вийти з уроку</exitTutorial>
+  </tutorial>
+
+  <auth>
+    <signInTitle>Вхід</signInTitle>
+    <signOutTitle>Вихід</signOutTitle>
+    <newUserTitle>Новий автор</newUserTitle>
+    
+    <creator>Автор</creator>
+    <currentlySignedInAs>Зараз увійшли як :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>Неправильний PIN</pinError>
+    <pinTooShort>Закороткий: треба 4 цифри.</pinTooShort>
+    <pinTooSimple>Занадто простий.</pinTooSimple>
+
+    <keepSignedIn>Не виходити з облікового запису після закриття Kodu.</keepSignedIn>
+
+    <ok>OK</ok>
+    <cancel>Скасувати</cancel>
+    <signOut>Вийти</signOut>
+
+    <helpText>Вітаємо на сторінці входу Kodu.  Тут можна створити новий обліковий запис або увійти в наявний.
+
+Щоб створити новий, вибери ім'я автора та PIN-код.  Ім'я автора буде видно у світах, які ти створиш.  Так ти зможеш знаходити свої світи і в Kodu, і на сайті спільноти Kodu.  Заради безпеки в інтернеті візьми за ім'я автора лише своє ім'я, а ще краще - прізвисько.  Не пиши прізвище, адресу електронної пошти чи щось інше, за чим тебе можна впізнати, бо це ім'я буде видно, якщо ти викладеш свої світи на сайт спільноти Kodu.
+
+PIN-код має складатися з 4 цифр.  Це твій особистий пароль.  Прості комбінації, як-от 1111 чи 1234, не підійдуть.
+
+Коли запис створено, входь з тим самим ім'ям автора і PIN.
+
+Можна й не створювати запис.  Тоді просто натисни «OK», і ти ввійдеш як Гість.
+
+А новий запис можна створити будь-коли: просто вибери нове ім'я автора й PIN.</helpText>
+
+    <helpTextShort>Заради безпеки в інтернеті візьми за ім'я автора лише своє ім'я, а ще краще - прізвисько.  Не пиши прізвище, адресу електронної пошти чи щось інше, за чим тебе можна впізнати.</helpTextShort>
+  </auth>
+  
+  <mainMenu>
+    <mainMenu></mainMenu>
+    <resume>ПРОДОВЖИТИ</resume>
+    <new>НОВИЙ СВІТ</new>
+    <play>ВІДКРИТИ СВІТ</play>
+    <import>ІМПОРТ З РОБ. СТОЛУ</import>
+    <options>НАЛАШТУВАННЯ</options>
+    <help>ДОВІДКА</help>
+    <exit>ВИЙТИ З KODU</exit>
+    <paused>Kodu на паузі.  Розгорни на всю ширину, щоб продовжити.</paused>
+  </mainMenu>
+
+  <programming>
+    <page>Сторінка</page>
+    <back>Назад</back>
+    <save>Зберегти</save>
+    <fullScreen>На весь екран</fullScreen>
+    <thoughtBalloonSequential>Бульбашка думок: рядки по черзі</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Бульбашка думок: випадковий рядок</thoughtBalloonRandom>
+
+    <triggerAtBeginning>Спрацювати, щойно почую.</triggerAtBeginning>
+    <triggerAtEnd>Спрацювати, коли дослухаю.</triggerAtEnd>
+
+    <when>КОЛИ</when>
+    <do>ДІЯ</do>
+
+    <help>Довідка</help>
+    <cutTile>Вирізати плитку</cutTile>
+    <copyTile>Копіювати плитку</copyTile>
+    <pasteTile>Вставити плитку</pasteTile>
+    <cutRow>Вирізати рядок</cutRow>
+    <copyRow>Копіювати рядок</copyRow>
+    <pasteRow>Вставити рядок</pasteRow>
+    <cutPage>Вирізати сторінку</cutPage>
+    <copyPage>Копіювати сторінку</copyPage>
+    <pastePage>Вставити сторінку</pastePage>
+  </programming>
+
+  <miniHub>
+    <minihub>Домашнє меню</minihub>
+    <emptyLevel>Новий світ</emptyLevel>
+    <reset>Грати у світі</reset>
+    <edit>Редагувати світ</edit>
+    <save>Зберегти мій світ</save>
+    <load>Відкрити світ</load>
+    <print>Друкувати код рівня</print>
+    <quit>Вийти в головне меню</quit>
+
+  </miniHub>
+
+  <toolBar>
+    <home>Домашнє меню</home>
+    <runGame>Грати</runGame>
+    <cameraMove>Рухати й повертати камеру</cameraMove>
+    <objectEdit>Додати, змінити й запрограмувати предмет</objectEdit>
+    <paths>Додати й змінити шляхи</paths>
+    <terrainPaint>Малювати матеріалом землі</terrainPaint>
+    <terrainRaiseLower>Підняти чи опустити землю</terrainRaiseLower>
+    <terrainSmoothLevel>Згладити й вирівняти землю</terrainSmoothLevel>
+    <terrainSpikeyHilly>Зробити землю нерівною</terrainSpikeyHilly>
+    <waterRaiseLower>Додати, підняти чи опустити воду</waterRaiseLower>
+    <deleteObjects>Видалити предмет</deleteObjects>
+    <worldTweak>Налаштування світу</worldTweak>
+  </toolBar>
+
+  <mouseEdit>
+    <addObject>Додати предмет</addObject>
+    <worldTweak>Налаштування світу</worldTweak>
+    <paste>Вставити</paste>
+    <empty>порожньо</empty>
+
+    <rename>Перейменувати</rename>
+    <program>Програма</program>
+    <objectTweak>Змінити параметри</objectTweak>
+    <cut>Вирізати</cut>
+    <copy>Копіювати</copy>
+    <size>Змінити розмір</size>
+    <rotate>Повернути</rotate>
+    <height>Змінити висоту</height>
+
+    <sizeValue>Розмір</sizeValue>
+    <rotationValue>Поворот</rotationValue>
+    <heightValue>Висота</heightValue>
+
+    <addNodePlain>Додати звичайний шлях</addNodePlain>
+    <addNodeRoad>Додати дорогу</addNodeRoad>
+    <addNodeWall>Додати стіну</addNodeWall>
+    <addNodeFlora>Додати рослини</addNodeFlora>
+
+    <addMore>Додати ще вузли</addMore>
+    <type>Змінити вид</type>
+    <delete>Видалити</delete>
+    <directions>Змінити напрямок</directions>
+    <split>Розділити</split>
+
+  </mouseEdit>
+
+  <shareHub>
+    <appName>Kodu Game Lab</appName>
+  </shareHub>
+
+  <loadLevelMenu>
+    <localTitle>МОЇ ФАЙЛИ</localTitle>
+
+    <noMatch>Жоден світ не відповідає пошуку</noMatch>
+    <noLevels>Світів не знайдено</noLevels>
+    <searching>Пошук...</searching>
+    <date>Дата</date>
+
+    <title>НАЗВА</title>
+    <tags>Мітки</tags>
+    <creator>АВТОР</creator>
+    <description>ОПИС</description>
+    <editTags>Змінити мітки</editTags>
+    <delete>Видалити</delete>
+    <sortBy>Порядок:</sortBy>
+    <authoredBy>автор</authoredBy>
+    <playLevel>Грати</playLevel>
+    <editLevel>Редагувати</editLevel>
+    <export>Експорт</export>
+    <exportDialogTitle>Куди експортувати твій файл?</exportDialogTitle>
+    <exportMultiDialogTitle>Куди експортувати твій файл (разом з усіма приєднаними рівнями)?</exportMultiDialogTitle>
+    <videoOut>Відеовихід</videoOut>
+    <attach>Приєднати</attach>
+    <back>Назад</back>
+    <showMyWorlds>Мої світи</showMyWorlds>
+    <showDownloads>Завантажені</showDownloads>
+    <showLessons>Уроки</showLessons>
+    <showSamples>Приклади</showSamples>
+    <showStarterWorlds>Стартові</showStarterWorlds>
+    <showAll>Усі</showAll>
+
+    <sortDate>Дата</sortDate>
+    <sortCreator>Автор</sortCreator>
+    <sortTitle>Назва</sortTitle>
+    <sortRank>Рейтинг</sortRank>
+
+    <loadingLevelMessage>Відкриваємо світ, зачекай...</loadingLevelMessage>
+    <deletingLevelMessage>Видаляємо світ, зачекай...</deletingLevelMessage>
+
+    <levelNotFirstMessage>На цей рівень посилаються інші рівні.  Відкрити перший рівень ланцюжка?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Цей рівень входить у ланцюжок, де є зламані посилання - деякі рівні можуть не з'єднатися як слід.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Не можна з'єднувати рівні по колу.  Вибери рівень, якого ще немає в цьому ланцюжку.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>На цей рівень уже є посилання.  Якщо продовжиш, те посилання буде видалено.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Виявлено нову назву чи версію.
+      Зберегти посилання на інші рівні?
+      Якщо вибрати «Ні», усі посилання на цей рівень і з нього буде стерто.</preserveLinksMessage>
+    <brokenLevelExportMessage>У цьому рівні є зламані посилання.  Перед експортом відкрий рівень і виправ або прибери їх.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>У цьому рівні є зламані посилання.  Перед тим як ділитися, відкрий рівень і виправ або прибери їх.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>До цього рівня приєднані інші.  Усі приєднані рівні завантажено.</confirmLinkedDownloadMessage>
+  </loadLevelMenu>
+
+  <inGame>
+    <saveRequiredBeforeLink>У рівні є незбережені зміни.  Зберегти й продовжити?</saveRequiredBeforeLink>
+    <nextLevelNotFound>Спрацювала плитка «Наступний рівень», але наступний рівень для цього світу не задано або він недійсний.  Онови посилання чи спробуй завантажити рівень ще раз.</nextLevelNotFound>
+    <previousLevelNotFound>Спрацювала плитка «Попередній рівень», але на цей рівень не посилається інший рівень (або посилання недійсне).  Онови посилання чи спробуй завантажити рівень ще раз.</previousLevelNotFound>  
+  </inGame>
+
+  <tools>
+    <heightMapTool>Підняти/Опустити</heightMapTool>
+    <noiseTool>Нерівно/Гладко</noiseTool>
+    <levelTool>Вирівняти</levelTool>
+    <addTool>Матеріал</addTool>
+    <waterAdd>Вода</waterAdd>
+    <delObjTool>Видалити речі</delObjTool>
+    <tooManyLights>Вибач, ще одне світило додати не можна.  У світі може бути лише 8 світил.</tooManyLights>
+    <balloonText>&lt;y&gt; Програма
+&lt;a&gt; Узяти</balloonText>
+    <balloonTextMouse>&lt;rightmouse&gt; Програма
+&lt;leftmouse&gt; Тягнути</balloonTextMouse>
+    <balloonTextTouch>&lt;rotate&gt; Повернути
+      &lt;pinch&gt; Розмір</balloonTextTouch>
+  </tools>
+
+  <editWorldParams>
+    <changeHistoryTitle>Історія змін</changeHistoryTitle>
+    <viewHistory>Переглянути</viewHistory>
+    <clearHistory>Стерти все</clearHistory>
+    <noHistory>У цього світу немає історії.</noHistory>
+
+    <glassWallsCheckbox>Скляні стіни</glassWallsCheckbox>
+    <cameraMode>Режим камери</cameraMode>
+    <cameraModeFixedPosition>Нерухома</cameraModeFixedPosition>
+    <cameraModeFixedOffset>Сталий відступ</cameraModeFixedOffset>
+    <cameraModeFree>Вільна</cameraModeFree>
+    <startingCameraCheckbox>Початкова камера</startingCameraCheckbox>
+    <setCamera>Задати камеру</setCamera>
+    <cameraSpringStrength>Пружність камери</cameraSpringStrength>
+    <showCompassCheckbox>Показувати компас</showCompassCheckbox>
+    <showResourceMeterCheckbox>Показувати ресурси</showResourceMeterCheckbox>
+    <enableResourceLimitingCheckbox>Обмежувати ресурси</enableResourceLimitingCheckbox>
+    <waveHeight>Висота хвиль</waveHeight>
+    <waterStrength>Сила води</waterStrength>
+    <skyPictureList>Небо</skyPictureList>
+    <lightRigPictureList>Освітлення</lightRigPictureList>
+    <windMin>Найслабший вітер</windMin>
+    <windMax>Найсильніший вітер</windMax>
+
+    <preGame>Перед грою:</preGame>
+    <nothing>Нічого</nothing>
+    <countdown>Відлік</countdown>
+    <countdownWithDesc>Опис і відлік</countdownWithDesc>
+    <levelTitle>Назва світу</levelTitle>
+    <levelDesc>Опис світу</levelDesc>
+
+    <debugPathFollow>Налагодження: рух шляхом</debugPathFollow>
+    <debugDisplayCollisions>Налагодження: зіткнення</debugDisplayCollisions>
+    <debugDisplayLinesOfPerception>Налагодження: лінії зору й слуху</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Налагодження: поточна сторінка</debugDisplayCurrentPage>
+    <foleyVolume>Гучність ефектів</foleyVolume>
+    <musicVolume>Гучність музики</musicVolume>
+
+    <scoreVisibility>Видимість рахунку:</scoreVisibility>
+    <scorePersistence>Збереження рахунку:</scorePersistence>
+    <loudLabel>Видно з підписом</loudLabel>
+    <loud>Видно</loud>
+    <quietLabel>Тихо з підписом</quietLabel>
+    <quiet>Тихо</quiet>
+    <on>Увімк.</on>
+    <off>Вимк.</off>
+
+    <guiButtonVisibility>Видимість екранних кнопок:</guiButtonVisibility>
+    <labeledButton>З підписом</labeledButton>
+    <solidButton>Без підпису</solidButton>
+    
+    <showVirtualController>Показати віртуальний геймпад</showVirtualController>
+
+    <nextLevel>Наступний рівень</nextLevel>
+    <noLevelSelected>Рівень не вибрано</noLevelSelected>
+    <clearNextLevel>Прибрати</clearNextLevel>
+  </editWorldParams>
+
+  <skyGradientNames>
+    <grassAndSky>1</grassAndSky>
+    <space>2</space>
+    <rampBW>3</rampBW>
+    <pink>4</pink>
+    <venus>5</venus>
+    <sunset>6</sunset>
+    <mars>7</mars>
+    <blues>8</blues>
+    <mars2>9</mars2>
+    <twilight>10</twilight>
+    <G1>11</G1>
+    <G2>12</G2>
+    <G3>13</G3>
+    <G4>14</G4>
+    <G5>15</G5>
+    <G6>16</G6>
+    <G7>17</G7>
+    <G8>18</G8>
+    <G9>19</G9>
+    <G10>20</G10>
+    <G11>21</G11>
+  </skyGradientNames>
+
+  <lightRigNames>
+    <day>День</day>
+    <night>Ніч</night>
+    <space>Космос</space>
+    <dream>Мрія</dream>
+    <venus>Венера</venus>
+    <mars>Марс</mars>
+    <dark>Темно</dark>
+    <realdark>Дуже темно</realdark>
+  </lightRigNames>
+
+  <editObjectParams>
+    <help>Довідка</help>
+    <back>Назад</back>
+    <pushRange>Дальність поштовху</pushRange>
+    <pushStrength>Сила поштовху</pushStrength>
+    <renameTitle>Перейменуй персонажа</renameTitle>
+    <rename>Перейменувати</rename>
+    <lightrange>Дальність світла</lightrange>
+    <immobile>Нерухомий</immobile>
+    <invulnerable>Невразливий</invulnerable>
+    <creatable>Можна створити</creatable>
+    <maxCreated>Макс. створених</maxCreated>
+    <mute>Без звуку</mute>
+    <stayAboveWater>Триматися над водою</stayAboveWater>
+    <hearing>Слух</hearing>
+    <nearByDistance>Відстань «поруч»</nearByDistance>
+    <farAwayDistance>Відстань «далеко»</farAwayDistance>
+    <showSensors>Показувати датчики</showSensors>
+    <showHitPoints>Показувати здоров'я</showHitPoints>
+    <maxHitPoints>Макс. здоров'я</maxHitPoints>
+    <camouflaged>Маскування</camouflaged>
+    <kickStrength>Сила удару ногою</kickStrength>
+    <kickRate>Частота ударів</kickRate>
+    <reScale>Масштаб</reScale>
+    <holdDistance>Відстань тримання</holdDistance>
+    <movementSpeedMultiplier>Множник швидкості вперед</movementSpeedMultiplier>
+    <turningSpeedMultiplier>Множник швидкості повороту</turningSpeedMultiplier>
+    <linearAccelerationMultiplier>Множник розгону вперед</linearAccelerationMultiplier>
+    <turningAccelerationMultiplier>Множник розгону повороту</turningAccelerationMultiplier>
+    <verticalSpeedMultiplier>Множник швидкості вгору-вниз</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Множник розгону вгору-вниз</verticalAccelerationMultiplier>
+    <bounciness>Стрибучість</bounciness>
+    <friction>Тертя</friction>
+
+    <blipDamage>Шкода кулі</blipDamage>
+    <blipReloadTime>Перезарядка куль</blipReloadTime>
+    <blipSpeed>Швидкість куль</blipSpeed>
+    <blipRange>Дальність куль</blipRange>
+    <blipsInAir>Куль одночасно</blipsInAir>
+
+    <missileDamage>Шкода ракети</missileDamage>
+    <missileReloadTime>Перезарядка ракет</missileReloadTime>
+    <missileSpeed>Швидкість ракет</missileSpeed>
+    <missileRange>Дальність ракет</missileRange>
+    <missilesInAir>Ракет одночасно</missilesInAir>
+    <missileTrails>Дим від ракет</missileTrails>
+
+    <shieldEffects>Ефекти щита</shieldEffects>
+    <invisible>Невидимий</invisible>
+    <ignored>Привид</ignored>
+
+    <glowAmt>Сила сяйва</glowAmt>
+    <glowLights>Сила світла від сяйва</glowLights>
+    <glowEmission>Власне свічення</glowEmission>
+    <displayLOS>Налагодження: лінії до перешкод</displayLOS>
+    <displayLOP>Налагодження: лінії зору й слуху</displayLOP>
+    <displayCurrentPage>Показувати поточну сторінку програми.</displayCurrentPage>
+
+  </editObjectParams>
+
+  <optionsParams>
+    <showToolTips>Показувати підказки</showToolTips>
+    <showHints>Показувати поради</showHints>
+    <restoreDisabledHints>Повернути вимкнені поради</restoreDisabledHints>
+    <showFramerate>Показувати частоту кадрів</showFramerate>
+    <modalToolMenu>Модальне меню інструментів</modalToolMenu>
+    <buttonIcons>Значки кнопок геймпада</buttonIcons>
+    <buttonIconsAuto>Як на геймпаді</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Кількість підказок</helpLevel>
+    <lowHelp>Немає</lowHelp>
+    <midHelp>Трохи</midHelp>
+    <highHelp>Усі</highHelp>
+    <language>Мова</language>
+    <invertYAxis>Інвертувати стік (бот угору/вниз):</invertYAxis>
+    <invertXAxis>Інвертувати стік (поворот бота):</invertXAxis>
+    <invertCamY>Інвертувати стік (нахил камери):</invertCamY>
+    <invertCamX>Інвертувати стік (поворот камери):</invertCamX>
+    <terrainSpeed>Швидкість зміни землі</terrainSpeed>
+    <uiVolume>Гучність меню</uiVolume>
+    <foleyVolume>Гучність ефектів</foleyVolume>
+    <musicVolume>Гучність музики</musicVolume>
+    <viewCodeOfConduct>Правила поведінки</viewCodeOfConduct>
+    <viewPrivacyStatement>Конфіденційність і cookie</viewPrivacyStatement>
+    <viewEULA>Ліцензійна угода</viewEULA>
+    <viewButtonLabel>Відкрити</viewButtonLabel>
+    <showTutorialDebug>Показувати дані налагодження уроків.</showTutorialDebug>
+    <changeLanguageMessage>Щоб змінити мову, треба закрити й знову запустити Kodu.  Вийти з Kodu?</changeLanguageMessage>
+    <noContinue>Ні, продовжити</noContinue>
+    <yesQuitKodu>Так, вийти</yesQuitKodu>
+  </optionsParams>
+
+  <gameOver>
+    <edit>Редагувати світ</edit>
+    <browse>Домашнє меню</browse>
+    <restart>Почати світ знову</restart>
+    <team>Команда</team>
+  </gameOver>
+
+  <textDialog>
+    <saveChangesPrompt>Зберегти зміни?</saveChangesPrompt>
+    <deletePrompt>Видалити цей світ?</deletePrompt>
+    <deleteLinkedPrompt>Цей світ пов'язаний з іншими рівнями.  Якщо видалити його, зв'язки порвуться.  Продовжити?</deleteLinkedPrompt>
+    <linkedLevelExport>Цей світ пов'язаний з іншими рівнями.  Усі пов'язані рівні буде експортовано.</linkedLevelExport>
+    <levelExported>Рівень експортовано в :</levelExported>
+    <logonPrompt>Введи своє ім'я користувача.  Воно буде ім'ям автора на рівнях, які ти створиш.</logonPrompt>
+    <save>Зберегти</save>
+    <back>Назад</back>
+    <ok>OK</ok>
+    <continue>Далі</continue>
+    <accept>Прийняти</accept>
+    <cancel>Скасувати</cancel>
+    <discard>Не зберігати</discard>
+    <delete>Видалити</delete>
+    <signOut>Вийти</signOut>
+    <yes>Так</yes>
+    <no>Ні</no>
+  </textDialog>
+
+  <buttonAliasStrings>
+    <aButton>
+      
+      
+      
+      
+      
+      <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
+      <alias>кнопка a</alias>
+    </aButton>
+    <bButton>
+      
+      
+      
+      
+      
+      <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
+      <alias>кнопка b</alias>
+    </bButton>
+    <xButton>
+      
+      
+      
+      
+      
+      <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
+      <alias>кнопка x</alias>
+    </xButton>
+    <yButton>
+      
+      
+      
+      
+      
+      <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
+      <alias>кнопка y</alias>
+    </yButton>
+    <leftStick>
+      
+      
+      
+      
+      
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
+      <alias>лівий стік</alias>
+    </leftStick>
+    <rightStick>
+      
+      
+      
+      
+      
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
+      <alias>правий стік</alias>
+    </rightStick>
+    <leftShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <alias>lb</alias>
+      <alias>l shoulder</alias>
+      <alias>lshoulder</alias>
+      <alias>left shoulder</alias>
+      <alias>leftshoulder</alias>
+      <alias>l bumper</alias>
+      <alias>lbumper</alias>
+      <alias>left bumper</alias>
+      <alias>leftbumper</alias>
+      <alias>лівий бампер</alias>
+    </leftShoulder>
+    <rightShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <alias>rb</alias>
+      <alias>r shoulder</alias>
+      <alias>rshoulder</alias>
+      <alias>right shoulder</alias>
+      <alias>rightshoulder</alias>
+      <alias>r bumper</alias>
+      <alias>rbumper</alias>
+      <alias>right bumper</alias>
+      <alias>rightbumper</alias>
+      <alias>правий бампер</alias>
+    </rightShoulder>
+    <leftTrigger>
+      
+      
+      
+      
+      
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
+      <alias>лівий тригер</alias>
+    </leftTrigger>
+    <rightTrigger>
+      
+      
+      
+      
+      
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
+      <alias>правий тригер</alias>
+    </rightTrigger>
+    <dpadUpDown>
+      
+      
+      
+      
+      <alias>dpadupdown</alias>
+      <alias>dpad up down</alias>
+      <alias>dpadvertical</alias>
+      <alias>dpad vertical</alias>
+      <alias>хрестовина вгору вниз</alias>
+    </dpadUpDown>
+    <dpadUp>
+      
+      
+      <alias>dpadup</alias>
+      <alias>dpad up</alias>
+      <alias>хрестовина вгору</alias>
+    </dpadUp>
+    <dpadDown>
+      
+      
+      <alias>dpaddown</alias>
+      <alias>dpad down</alias>
+      <alias>хрестовина вниз</alias>
+    </dpadDown>
+    <dpadRightLeft>
+      
+      
+      
+      
+      <alias>dpadrightleft</alias>
+      <alias>dpad right left</alias>
+      <alias>dpadhorizontal</alias>
+      <alias>dpad horizontal</alias>
+      <alias>хрестовина вправо вліво</alias>
+    </dpadRightLeft>
+    <dpadRight>
+      
+      
+      <alias>dpadright</alias>
+      <alias>dpad right</alias>
+      <alias>хрестовина вправо</alias>
+    </dpadRight>
+    <dpadLeft>
+      
+      
+      <alias>dpadleft</alias>
+      <alias>dpad left</alias>
+      <alias>хрестовина вліво</alias>
+    </dpadLeft>
+    <start>
+      
+      
+      <alias>start</alias>
+      <alias>start button</alias>
+      <alias>старт</alias>
+    </start>
+    <back>
+      
+      
+      <alias>back</alias>
+      <alias>back button</alias>
+      <alias>назад</alias>
+    </back>
+    <gamepad>
+      
+      <alias>gamepad</alias>
+      <alias>геймпад</alias>
+    </gamepad>
+
+    <!-- GLYPH SUBSTITUTIONS -->
+    <apple>
+      
+      
+      <alias>apple</alias>
+      <alias>fruit</alias>
+      <alias>яблуко</alias>
+      <alias>фрукт</alias>
+    </apple>
+    <ball>
+      
+      
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
+      <alias>м'яч</alias>
+    </ball>
+    <balloon>
+      
+      <alias>balloon</alias>
+      <alias>кулька</alias>
+    </balloon>
+    <blimp>
+      
+      
+      <alias>blimp</alias>
+      <alias>windblimp</alias>
+      <alias>дирижабль</alias>
+    </blimp>
+    <boat>
+      
+      
+      
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
+      <alias>корабель</alias>
+      <alias>човен</alias>
+    </boat>
+    <boku>
+      
+      <alias>kodu</alias>
+    </boku>
+    <bullet>
+      
+      <alias>bullet</alias>
+      <alias>куля</alias>
+    </bullet>
+    <castle>
+      
+      <alias>castle</alias>
+      <alias>замок</alias>
+    </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>молюск</alias>
+    </clam>
+    <cloud>
+      
+      <alias>cloud</alias>
+      <alias>хмара</alias>
+    </cloud>
+    <coin>
+      
+      <alias>coin</alias>
+      <alias>монета</alias>
+    </coin>
+    <cursor>
+      
+      <alias>cursor</alias>
+      <alias>курсор</alias>
+    </cursor>
+    <drum>
+      
+      <alias>drum</alias>
+      <alias>барабан</alias>
+    </drum>
+    <factory>
+      
+      <alias>factory</alias>
+      <alias>фабрика</alias>
+    </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>вентилятор</alias>
+    </fan>
+    <fastbot>
+      
+      
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
+      <alias>байк</alias>
+    </fastbot>
+    <flyfish>
+      
+      <alias>flyfish</alias>
+      <alias>летюча риба</alias>
+    </flyfish>
+    <heart>
+      
+      <alias>heart</alias>
+      <alias>серце</alias>
+    </heart>
+    <hut>
+      
+      <alias>hut</alias>
+      <alias>хатинка</alias>
+    </hut>
+    <iceBerg>
+      
+      <alias>iceBerg</alias>
+      <alias>айсберг</alias>
+    </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>чорнило</alias>
+    </inkjet>
+    <jet>
+      
+      <alias>jet</alias>
+      <alias>літак</alias>
+    </jet>
+    <light>
+      
+      <alias>light</alias>
+      <alias>світило</alias>
+    </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>латаття</alias>
+    </lilypad>
+    <mine>
+      
+      <alias>mine</alias>
+      <alias>міна</alias>
+    </mine>
+    <missile>
+      
+      
+      <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>набої</alias>
+      <alias>ракета</alias>
+    </missile>
+    <octopus>
+      
+      
+      <alias>octo</alias>
+      <alias>octopus</alias>
+      <alias>восьминіг</alias>
+    </octopus>
+    <pad>
+      
+      
+      <alias>pad</alias>
+      <alias>pushpad</alias>
+      <alias>штовхач</alias>
+    </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>труба</alias>
+    </pipe>
+    <puck>
+      
+      <alias>puck</alias>
+      <alias>шайба</alias>
+    </puck>
+    <rock>
+      
+      <alias>rock</alias>
+      <alias>камінь</alias>
+    </rock>
+    <rockLowValue>
+      
+      <alias>rockLowValue</alias>
+      <alias>магматичний</alias>
+    </rockLowValue>
+    <rockHighValue>
+      
+      <alias>rockHighValue</alias>
+      <alias>осадовий</alias>
+    </rockHighValue>
+    <rockLowValueUnknown>
+      
+      <alias>rockLowValueUnknown</alias>
+    </rockLowValueUnknown>
+    <rockHighValueUnknown>
+      
+      <alias>rockHighValueUnknown</alias>
+    </rockHighValueUnknown>
+    <rockUnknown>
+      
+      <alias>rockUnknown</alias>
+      <alias>невідомий камінь</alias>
+    </rockUnknown>
+    <satellite>
+      
+      
+      <alias>satellite</alias>
+      <alias>sputnik</alias>
+      <alias>супутник</alias>
+    </satellite>
+    <saucer>
+      
+      <alias>saucer</alias>
+      <alias>тарілка</alias>
+    </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>водорості</alias>
+    </seagrass>
+    <star>
+      
+      <alias>star</alias>
+      <alias>зірка</alias>
+    </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>морська зірка</alias>
+    </starfish>
+    <stick>
+      
+      
+      <alias>stick</alias>
+      <alias>stickboy</alias>
+      <alias>паличка</alias>
+    </stick>
+    <sub>
+      
+      
+      <alias>sub</alias>
+      <alias>subbot</alias>
+      <alias>субмарина</alias>
+    </sub>
+    <swimfish>
+      
+      
+      <alias>fish</alias>
+      <alias>swimfish</alias>
+      <alias>риба</alias>
+    </swimfish>
+    <terracannon>
+      
+      
+      <alias>cannon</alias>
+      <alias>terracannon</alias>
+      <alias>гармата</alias>
+    </terracannon>
+    <tree>
+      
+      <alias>tree</alias>
+      <alias>дерево</alias>
+    </tree>
+    <turtle>
+      
+      <alias>turtle</alias>
+      <alias>черепаха</alias>
+    </turtle>
+    <rover>
+      
+      <alias>rover</alias>
+      <alias>марсохід</alias>
+    </rover>
+    <wisp>
+      
+      <alias>wisp</alias>
+      <alias>вогник</alias>
+    </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
+
+    <!-- Tools -->
+    <play>
+      
+      <alias>play</alias>
+      <alias>грати</alias>
+    </play>
+    <homeMenu>
+      
+      <alias>homeMenu</alias>
+      
+      <alias>домашнє меню</alias>
+    </homeMenu>
+    <cameraMove>
+      
+      <alias>cameraMove</alias>
+    </cameraMove>
+    <objectEdit>
+      
+      <alias>objectEdit</alias>
+    </objectEdit>
+    <objectSettings>
+      
+      <alias>objectSettings</alias>
+    </objectSettings>
+    <paths>
+      
+      <alias>paths</alias>
+    </paths>
+    <terrainPaint>
+      
+      <alias>terrainPaint</alias>
+    </terrainPaint>
+    <terrainUpDown>
+      
+      <alias>terrainUpDown</alias>
+    </terrainUpDown>
+    <terrainSmoothLevel>
+      
+      <alias>terrainSmoothLevel</alias>
+    </terrainSmoothLevel>
+    <terrainSpikeyHilly>
+      
+      <alias>terrainSpikeyHilly</alias>
+    </terrainSpikeyHilly>
+    <deleteObjects>
+      
+      <alias>deleteObjects</alias>
+    </deleteObjects>
+    <water>
+      
+      <alias>water</alias>
+      <alias>вода</alias>
+    </water>
+    <worldSettings>
+      
+      <alias>worldSettings</alias>
+    </worldSettings>
+    <waterType>
+      
+      <alias>waterType</alias>
+    </waterType>
+    <materialType>
+      
+      <alias>materialType</alias>
+    </materialType>
+    <brushType>
+      
+      <alias>brushType</alias>
+    </brushType>
+
+    <heartIcon>
+      
+      <alias>heartIcon</alias>
+    </heartIcon>
+    <brokenHeartIcon>
+      
+      <alias>brokenHeartIcon</alias>
+    </brokenHeartIcon>
+    <reportAbuseIcon>
+      
+      <alias>reportAbuseIcon</alias>
+    </reportAbuseIcon>
+    <reportAbuseGreyIcon>
+      
+      <alias>reportAbuseGreyIcon</alias>
+    </reportAbuseGreyIcon>
+
+    <scoreblack>
+      
+      
+      <alias>score black</alias>
+      <alias>scoreblack</alias>
+      <alias>рахунок чорний</alias>
+    </scoreblack>
+    <scorewhite>
+      
+      
+      <alias>score white</alias>
+      <alias>scorewhite</alias>
+      <alias>рахунок білий</alias>
+    </scorewhite>
+    <scoregrey>
+      
+      
+      
+      
+      <alias>score grey</alias>
+      <alias>scoregrey</alias>
+      <alias>score gray</alias>
+      <alias>scoregray</alias>
+      <alias>рахунок сірий</alias>
+    </scoregrey>
+    <scorered>
+      
+      
+      <alias>score red</alias>
+      <alias>scorered</alias>
+      <alias>рахунок червоний</alias>
+    </scorered>
+    <scoregreen>
+      
+      
+      <alias>score green</alias>
+      <alias>scoregreen</alias>
+      <alias>рахунок зелений</alias>
+    </scoregreen>
+    <scoreblue>
+      
+      
+      <alias>score blue</alias>
+      <alias>scoreblue</alias>
+      <alias>рахунок синій</alias>
+    </scoreblue>
+    <scoreorange>
+      
+      
+      <alias>score orange</alias>
+      <alias>scoreorange</alias>
+      <alias>рахунок оранжевий</alias>
+    </scoreorange>
+    <scorepurple>
+      
+      
+      <alias>score purple</alias>
+      <alias>scorepurple</alias>
+      <alias>рахунок фіолетовий</alias>
+    </scorepurple>
+    <scoreyellow>
+      
+      
+      <alias>score yellow</alias>
+      <alias>scoreyellow</alias>
+      <alias>рахунок жовтий</alias>
+    </scoreyellow>
+    <scorebrown>
+      
+      
+      <alias>score brown</alias>
+      <alias>scorebrown</alias>
+      <alias>рахунок коричневий</alias>
+    </scorebrown>
+    <scorepink>
+      
+      
+      <alias>score pink</alias>
+      <alias>scorepink</alias>
+      <alias>рахунок рожевий</alias>
+    </scorepink>
+
+    <arrowleft>
+      
+      
+      <alias>leftarrow</alias>
+      <alias>left</alias>
+      <alias>вліво</alias>
+    </arrowleft>
+    <arrowright>
+      
+      
+      <alias>rightarrow</alias>
+      <alias>right</alias>
+      <alias>вправо</alias>
+    </arrowright>
+    <arrowup>
+      
+      
+      <alias>uparrow</alias>
+      <alias>up</alias>
+      <alias>вгору</alias>
+    </arrowup>
+    <arrowdown>
+      
+      
+      <alias>downarrow</alias>
+      <alias>down</alias>
+      <alias>вниз</alias>
+    </arrowdown>
+
+    <keyboard>
+      
+      <alias>keyboard</alias>
+      <alias>клавіатура</alias>
+    </keyboard>
+    <mouse>
+      
+      <alias>mouse</alias>
+      <alias>миша</alias>
+    </mouse>
+    <leftmouse>
+      
+      <alias>leftmouse</alias>
+    </leftmouse>
+    <middlemouse>
+      
+      <alias>middlemouse</alias>
+    </middlemouse>
+    <rightmouse>
+      
+      <alias>rightmouse</alias>
+    </rightmouse>
+
+    <drag>
+      
+      <alias>drag</alias>
+    </drag>
+    <doubleDrag>
+      
+      <alias>doubleDrag</alias>
+    </doubleDrag>
+    <rotate>
+      
+      <alias>rotate</alias>
+    </rotate>
+    <pinch>
+      
+      <alias>pinch</alias>
+    </pinch>
+    <tap>
+      
+      <alias>tap</alias>
+    </tap>
+    <doubleTap>
+      
+      <alias>doubleTap</alias>
+    </doubleTap>
+    <touchHold>
+      
+      <alias>touchHold</alias>
+    </touchHold>
+
+    <brushBigger>
+      
+      <alias>brushBigger</alias>
+    </brushBigger>
+    <brushSmaller>
+      
+      <alias>brushSmaller</alias>
+    </brushSmaller>
+
+    <undo>
+      
+      <alias>undo</alias>
+      <alias>скасувати</alias>
+    </undo>
+    <redo>
+      
+      <alias>redo</alias>
+      <alias>повторити</alias>
+    </redo>
+  </buttonAliasStrings>
+
+  <helpCard>
+    <back>Назад</back>
+    <examples>Приклади</examples>
+    <insert>Вставити приклад</insert>
+    <noDescription>Натисни &lt;a&gt;, щоб додати плитку.</noDescription>
+    <noLabel>Порожньо</noLabel>
+    <create>Створити персонажа-приклад</create>
+    <choose>Вибрати</choose>
+  </helpCard>
+
+  <toolTips>
+    <examples>Приклади</examples>
+    <change>Змінити</change>
+    <add>Додати</add>
+    <group>група</group>
+    <groupDesc>Натисни &lt;a&gt;, щоб побачити більше...</groupDesc>
+
+    <pageHandleLabel>ручка сторінки</pageHandleLabel>
+    <pageHandleDesc>У програмі може бути до дванадцяти сторінок.  Щоб переходити між ними, використовуй дію «Перейти».</pageHandleDesc>
+    <rowHandleLabel>ручка рядка</rowHandleLabel>
+    <rowHandleDesc>&lt;lt&gt; - вирізати рядок, &lt;rt&gt; - вставити.  Номери показують пріоритет правил.</rowHandleDesc>
+  </toolTips>
+
+  <saveLevelDialog>
+    <change>Змінити</change>
+    <save>Зберегти</save>
+    <cancel>Скасувати</cancel>
+    <name>Назва :</name>
+    <description>Опис :</description>
+    <version>v</version>
+    <tags>Мітки :</tags>
+    <noTags>Немає</noTags>
+
+    <overwriteWarning>Увага: ти зараз перезапишеш наявний файл.</overwriteWarning>
+    <overwrite>Зберегти</overwrite>
+    <back>Назад</back>
+    <incrementVersion>Зберегти нову версію</incrementVersion>
+
+    <safetyWarning>Заради безпеки в інтернеті не пиши в назві чи описі світу своє ім'я, електронну пошту чи адреси сайтів.</safetyWarning>
+  </saveLevelDialog>
+
+  <gamePadInputDialog>
+    <unPluggedMoron>Геймпад від'єднався. Коли будеш готовий продовжити, натисни кнопку A.</unPluggedMoron>
+    <unPluggedAction>Далі</unPluggedAction>
+  </gamePadInputDialog>
+
+  <newerVersionDialog>
+    <text>Деякі з імпортованих рівнів створено в новішій версії Kodu.  Ти побачиш їх лише після оновлення.</text>
+    <action>Далі</action>
+  </newerVersionDialog>
+
+  <undoStack>
+    <undo>Скасувати</undo>
+    <redo>Повторити</redo>
+  </undoStack>
+
+  <toast>
+    <yButtonMore>Більше</yButtonMore>
+
+    <continue>Далі</continue>
+    <dismiss>Більше не показувати</dismiss>
+
+    <!--
+      The *Toast strings are the short version which is displayed in the toast pop-up.
+      The *Modal strings are the longer strings displayed in the modal help dialog.
+    -->
+
+    <resourceMeterToast>Забагато всього!</resourceMeterToast>
+    <resourceMeterModal>Термометр праворуч на екрані показує, що ти вже використав майже всі ресурси світу.  Через це може падати частота кадрів і анімація стане уривчастою.
+      Ресурси забирають і земля, і персонажі, тож якщо прибрати щось із них, гра працюватиме краще.</resourceMeterModal>
+
+    <fullResourceToast>Досягнуто межі ресурсів.</fullResourceToast>
+    <fullResourceModal>Сердите дзижчання і термометр праворуч на екрані показують, що ти використав усі ресурси світу.
+      Тепер не можна додавати ні землю, ні персонажів.
+      Ресурси забирають і земля, і персонажі, тож якщо прибрати щось із них, гра працюватиме краще.</fullResourceModal>
+
+    <noControllerToast>Для цього рівня потрібен геймпад.</noControllerToast>
+    <noControllerModal>Схоже, щоб грати на цьому рівні, потрібен геймпад.
+      У твоїй системі його не видно.
+      Грати все одно можна, але, мабуть, доведеться змінити програму, щоб керувати з клавіатури.</noControllerModal>
+
+    <quietMainMenuToast>Спробуй «Відкрити світ»</quietMainMenuToast>
+    <quietMainMenuModal>Вітаємо.  Якщо ти тут уперше, почни з «Відкрити світ».
+      Так можна відкрити й зіграти вже готовий рівень.</quietMainMenuModal>
+
+    <waterTerrainToast>Вода тече.</waterTerrainToast>
+    <waterTerrainModal>Коли ти додаєш воду у світ, вона розтікається й заповнює якомога більше місця.
+      Щоб утримати воду, інструментами землі підніми землю навколо місця, яке хочеш заповнити.
+
+      «Звільни свій розум, стань безформним, безликим - як вода. Наллєш воду в чашку - вона стане чашкою, наллєш у пляшку - стане пляшкою, наллєш у чайник - стане чайником. Вода може текти, а може й руйнувати. Будь водою, друже мій».
+      Брюс Лі</waterTerrainModal>
+
+    <waterNoTerrainToast>Вода має бути на землі.</waterNoTerrainToast>
+    <waterNoTerrainModal>Воду можна додати лише поверх землі.  Додай землю або наведи курсор на наявну, а тоді додавай воду.</waterNoTerrainModal>
+
+    <noTerrainToRaiseToast>Спочатку додай землю пензлем землі &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseModal>Щоб піднімати пагорби, спершу додай землю пензлем землі &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
+    
+    <gamepadNoFilterToast>Ти запрограмував геймпад, але не вказав кнопок чи стіків.</gamepadNoFilterToast>
+    <gamepadNoFilterModal>Коли програмуєш персонажа реагувати на геймпад, треба також вказати, який стік чи кнопку перевіряти.
+      Наприклад:
+      Коли &lt;gamepad&gt;&lt;leftstick&gt; Дія Рухатися
+      Коли &lt;gamepad&gt;&lt;abutton&gt; Дія Стріляти</gamepadNoFilterModal>
+
+    <switchNoTargetToast>Ти запрограмував перехід, але не вказав сторінку.</switchNoTargetToast>
+    <switchNoTargetModal>Коли використовуєш плитку «Перейти» &lt;actuator.switchtask&gt;, треба також сказати системі, на яку сторінку переходити.
+      
+      Наприклад: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
+    
+  </toast>
+
+  <warning>
+    <noncomplianttouch_title>Сумісність із Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>Знайдений сенсорний пристрій не відповідає вимогам Windows 8 і може неточно розпізнавати всі жести Kodu.
+
+Якщо пристрій неправильно реагує на жести, скористайся сумісним пристроєм або іншим способом керування.</noncomplianttouch>
+  </warning>
+
+  <genres>
+    <all>Усі</all>
+    <action>Бойовики</action>
+    <adventure>Пригоди</adventure>
+    <puzzle>Головоломки</puzzle>
+    <racing>Перегони</racing>
+    <rpg>Рольові</rpg>
+    <shooter>Стрілялки</shooter>
+    <sports>Спорт</sports>
+    <strategy>Стратегії</strategy>
+    <multiplayer>Для кількох гравців</multiplayer>
+    <favorite>Улюблені</favorite>
+    <keyboard>Клавіатура/миша</keyboard>
+    <controller>Геймпад Xbox</controller>
+    <touch>Сенсорні</touch>
+
+    <lessons>Уроки</lessons>
+    <sampleWorlds>Приклади світів</sampleWorlds>
+    <starterWorlds>Стартові світи</starterWorlds>
+    <finishedWorlds>Готові</finishedWorlds>
+
+    <builtInWorlds>Вбудовані світи</builtInWorlds>
+    <myWorlds>Мої світи</myWorlds>
+    <downloads>Завантажені</downloads>
+  </genres>
+
+</Strings>
