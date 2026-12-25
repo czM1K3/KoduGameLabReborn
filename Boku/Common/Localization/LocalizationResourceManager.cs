@@ -100,6 +100,7 @@ namespace Boku.Common.Localization
                         locs.Add(new Locale("PT", "Portuguese", "Português", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("RU", "Russian", "ру́сский язы́к", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("TR", "Turkish", "Türkçe", new DateTime(2017, 2, 22)));
+                        locs.Add(new Locale("UK", "Ukrainian", "Українська", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("VN", "Vietnamese", "Tiếng Việt", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("ZH-TW", "Chinese (trad)", "繁體中文", new DateTime(2017, 2, 22)));
                         locs.Add(new Locale("ZH-CN", "Chinese (simp)", "简体中文", new DateTime(2017, 2, 22)));
