@@ -136,6 +136,18 @@ namespace Boku.SimWorld.Collision
         private List<CollInfo> hits = new List<CollInfo>();
 
         private static CollSys Sys = new CollSys();
+
+        // PORT: broad phase. Box i of a grid belongs to things[i] / movers[i].
+        private const float kCellSize = 4.0f;
+        /// Covers float error in the narrow phase tests.
+        private const float kMargin = 0.1f;
+        private readonly SpatialGrid thingGrid = new SpatialGrid(kCellSize);
+        private readonly SpatialGrid moverGrid = new SpatialGrid(kCellSize);
+        private bool thingsDirty = true;
+        private bool moversDirty = true;
+        private int builtSquashVersion;
+        private static int squashVersion;
+        private readonly List<int> candidates = new List<int>();
         #endregion Members
 
         #region Accessors
@@ -176,6 +188,14 @@ namespace Boku.SimWorld.Collision
         public static bool TestAll(Vector3 p0, Vector3 p1, float radius, List<HitInfo> hits)
         {
             return Sys.CollisionCheck(p0, p1, new Vector3(radius), 0, true, hits);
+        }
+
+        /// <summary>
+        /// PORT: an actor's SquashScale changed, which changes the size of its mover.
+        /// </summary>
+        internal static void SquashChanged()
+        {
+            ++squashVersion;
         }
 
         /// <summary>
@@ -240,14 +260,73 @@ namespace Boku.SimWorld.Collision
         {
             foreach (CollisionPrimitive prim in things)
             {
-                prim.UpdateTransforms();
+                if (prim.UpdateTransforms())
+                {
+                    thingsDirty = true;
+                }
             }
 
             foreach (Mover mover in movers)
             {
                 mover.UpdateTransforms();
             }
+            moversDirty = true;
         }
+
+        #region Broad phase
+        private void BuildThingGrid()
+        {
+            thingGrid.Clear();
+            for (int i = 0; i < things.Count; ++i)
+            {
+                Vector3 min = new Vector3(float.NegativeInfinity);
+                Vector3 max = new Vector3(float.PositiveInfinity);
+                // Compound.Collide() rejects anything further than this from its bounding sphere.
+                if (things[i] is Compound)
+                {
+                    BoundingSphere sphere = things[i].WorldSphere;
+                    SpatialGrid.SweptBox(sphere.Center, sphere.Center, new Vector3(sphere.Radius), kMargin, out min, out max);
+                }
+                thingGrid.Add(min, max);
+            }
+            thingsDirty = false;
+        }
+
+        private static void MoverBox(Mover mover, out Vector3 min, out Vector3 max)
+        {
+            SpatialGrid.SweptBox(mover.Center, mover.Center + mover.Delta,
+                mover.Radius * mover.Owner.SquashScale, kMargin, out min, out max);
+        }
+
+        private void BuildMoverGrid()
+        {
+            builtSquashVersion = squashVersion;
+            moverGrid.Clear();
+            for (int i = 0; i < movers.Count; ++i)
+            {
+                movers[i].Index = i;
+                Vector3 min, max;
+                MoverBox(movers[i], out min, out max);
+                moverGrid.Add(min, max);
+            }
+            moversDirty = false;
+        }
+
+        /// <summary>
+        /// A collision response changed where this mover is heading.
+        /// </summary>
+        private void MoverChanged(Mover mover)
+        {
+            int index = mover.Index;
+            if (!moversDirty && index < movers.Count && movers[index] == mover)
+            {
+                Vector3 min, max;
+                MoverBox(mover, out min, out max);
+                moverGrid.Update(index, min, max);
+            }
+        }
+        #endregion Broad phase
+
         private Vector3 MakeOffset(HitInfo hitInfo, float radius)
         {
             if (Vector3.DistanceSquared(hitInfo.Center, hitInfo.Contact) 
@@ -304,6 +383,7 @@ namespace Boku.SimWorld.Collision
                             Vector3 endPosition = hitInfo.Center + hitInfo.Offset;
 
                             mover.Delta = endPosition - mover.Center;
+                            MoverChanged(mover);
 
                             owner.Movement.Position += mover.Delta;
                         }
@@ -503,11 +583,31 @@ namespace Boku.SimWorld.Collision
             best.DistSq = Single.MaxValue;
             bool hit = false;
 
-            // Test the current swept ellipsoid against all the non-moving things.
-            List<CollisionPrimitive> relevants = things;
-            for (int ithing = 0; ithing < relevants.Count; ++ithing)
+            // PORT: the grids only leave out what is too far away to be hit, and keep the list order,
+            // so the hits are the same as when testing against everything.
+            if (thingsDirty)
             {
-                CollisionPrimitive thing = relevants[ithing];
+                BuildThingGrid();
+            }
+            if (moversDirty || builtSquashVersion != squashVersion)
+            {
+                BuildMoverGrid();
+            }
+            float length = Vector3.Distance(startPos0, endPos0);
+            float margin = kMargin + length * 0.001f;
+            // The whole sweep, taken before hitting a thing shortens it.
+            Vector3 moverMin, moverMax;
+            SpatialGrid.SweptBox(startPos0, endPos0, radii0, margin, out moverMin, out moverMax);
+            // Compound.Collide() takes a sphere around the middle of the sweep, so use the same.
+            Vector3 middle = (startPos0 + endPos0) * 0.5f;
+            Vector3 thingMin, thingMax;
+            SpatialGrid.SweptBox(middle, middle, new Vector3(length * 0.5f + Math.Abs(radii0.Z)), margin, out thingMin, out thingMax);
+
+            // Test the current swept ellipsoid against the nearby non-moving things.
+            thingGrid.Query(thingMin, thingMax, 0, candidates);
+            for (int ithing = 0; ithing < candidates.Count; ++ithing)
+            {
+                CollisionPrimitive thing = things[candidates[ithing]];
 
                 if (thing.Owner.Ignored)
                 {
@@ -552,8 +652,10 @@ namespace Boku.SimWorld.Collision
             {
                 first = 0;
             }
-            for (int second = first; second < movers.Count; ++second)
+            moverGrid.Query(moverMin, moverMax, Math.Max(first, 0), candidates);
+            for (int icandidate = 0; icandidate < candidates.Count; ++icandidate)
             {
+                int second = candidates[icandidate];
                 Mover sphere = movers[second];
 
                 // Don't test against self.
@@ -654,11 +756,13 @@ namespace Boku.SimWorld.Collision
         private void Register(Mover mover)
         {
             movers.Add(mover);
+            moversDirty = true;
         }
 
         private void Register(CollisionPrimitive prim)
         {
             things.Add(prim);
+            thingsDirty = true;
         }
 
         private void Register(List<CollisionPrimitive> prims)
@@ -678,6 +782,7 @@ namespace Boku.SimWorld.Collision
                     if (movers[i].Owner == owner)
                     {
                         movers.RemoveAt(i);
+                        moversDirty = true;
                     }
                 }
             }
@@ -688,6 +793,7 @@ namespace Boku.SimWorld.Collision
                     if (things[i].Owner == owner)
                     {
                         things.RemoveAt(i);
+                        thingsDirty = true;
                     }
                 }
             }
@@ -701,6 +807,7 @@ namespace Boku.SimWorld.Collision
                 {
                     m.Radius = owner.CollisionRadius;
                     m.UpdateTransforms();
+                    moversDirty = true;
                 }
             }
         }

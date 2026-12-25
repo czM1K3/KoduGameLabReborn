@@ -86,14 +86,15 @@ namespace Boku.SimWorld.Collision
         /// Update cached transforms based on the owning game thing and
         /// any controlling bones.
         /// </summary>
-        public override void UpdateTransforms()
+        public override bool UpdateTransforms()
         {
-            base.UpdateTransforms();
+            bool changed = base.UpdateTransforms();
 
             foreach (Rectangle rect in sides)
             {
-                rect.UpdateTransforms();
+                changed |= rect.UpdateTransforms();
             }
+            return changed;
         }
 
         /// <summary>

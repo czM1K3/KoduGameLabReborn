@@ -30,6 +30,12 @@ namespace Boku.SimWorld.Collision
 
         private float worldToLocalRadius = 1.0f;
 
+        // PORT: inputs of the cached transforms, to skip recomputing them for things which don't move.
+        private bool transformsValid;
+        private Matrix cachedRootToWorld;
+        private Matrix cachedBone;
+        private float cachedReScale;
+
         private BoundingSphere localSphere;
         private BoundingSphere worldSphere; /// cached localSphere transformed
                                             /// 
@@ -141,6 +147,7 @@ namespace Boku.SimWorld.Collision
             int lod = Math.Max(0, owner.Animators.Count - 1);
             this.animator = owner.Animators[lod];
 
+            transformsValid = false;
             UpdateTransforms();
         }
         /// <summary>
@@ -153,24 +160,46 @@ namespace Boku.SimWorld.Collision
             this.parentBone = parentBone;
             this.animator = animator;
 
+            transformsValid = false;
             UpdateTransforms();
         }
         /// <summary>
         /// Update cached transforms based on the owning game thing and
         /// any controlling bones.
         /// </summary>
-        public virtual void UpdateTransforms()
+        /// <returns>PORT: true if anything changed since the last call.</returns>
+        public virtual bool UpdateTransforms()
         {
-            Matrix rootToWorld = Owner != null 
-                ? Owner.Movement.LocalMatrix 
+            Matrix rootToWorld = Owner != null
+                ? Owner.Movement.LocalMatrix
                 : Matrix.Identity;
+
+            Matrix bone = Matrix.Identity;
+            if (parentBone != null)
+            {
+                bone = animator != null
+                    ? animator.LocalToWorld(parentBone.Index)
+                    : parentBone.Transform;
+            }
+            float reScale = Owner != null ? Owner.ReScale : 1.0f;
+
+            if (transformsValid
+                && reScale == cachedReScale
+                && rootToWorld == cachedRootToWorld
+                && bone == cachedBone)
+            {
+                return false;
+            }
+            transformsValid = true;
+            cachedRootToWorld = rootToWorld;
+            cachedBone = bone;
+            cachedReScale = reScale;
+
             Matrix worldToRoot = Matrix.Invert(rootToWorld);
 
             if (parentBone != null)
             {
-                Matrix localToRoot = animator != null
-                    ? animator.LocalToWorld(parentBone.Index)
-                    : parentBone.Transform;
+                Matrix localToRoot = bone;
 
                 if (Owner != null)
                 {
@@ -201,6 +230,7 @@ namespace Boku.SimWorld.Collision
             }
             worldSphere.Radius = localSphere.Radius / worldToLocalRadius;
             worldSphere.Center = Vector3.Transform(localSphere.Center, LocalToWorld);
+            return true;
         }
 
         public float WorldToLocalRadius(float worldRadius)
