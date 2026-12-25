@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Unit tests for the port's own code. No window, GL device or game content needed. -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <!-- Don't copy the game's content (hundreds of MB) next to the tests (with the target below). -->
+    <MSBuildCopyContentTransitively>false</MSBuildCopyContentTransitively>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Boku\Boku.csproj" />
+    <ProjectReference Include="..\..\BokuShared\BokuShared.csproj" />
+    <ProjectReference Include="..\..\Boku.ContentPipeline\Boku.ContentPipeline.csproj" />
+  </ItemGroup>
+  <!-- MSBuildCopyContentTransitively does not cover the game's raw files (RawContent.props), so drop them from the copy list. -->
+  <Target Name="SkipGameContent" AfterTargets="GetCopyToOutputDirectoryItems" BeforeTargets="_CopyOutOfDateSourceItemsToOutputDirectory;_CopySourceItemsToOutputDirectory">
+    <ItemGroup>
+      <_GameContent Include="@(_SourceItemsToCopyToOutputDirectory)" Condition="$([System.String]::new('%(TargetPath)').StartsWith('Content'))" />
+      <_SourceItemsToCopyToOutputDirectory Remove="@(_GameContent)" />
+      <_GameContentAlways Include="@(_SourceItemsToCopyToOutputDirectoryAlways)" Condition="$([System.String]::new('%(TargetPath)').StartsWith('Content'))" />
+      <_SourceItemsToCopyToOutputDirectoryAlways Remove="@(_GameContentAlways)" />
+    </ItemGroup>
+  </Target>
+</Project>

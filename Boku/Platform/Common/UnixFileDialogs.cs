@@ -121,13 +121,13 @@ namespace Boku.Platform
 
         #region Filters
 
-        class Filter
+        internal class Filter
         {
             public string Name;
             public List<string> Patterns = new List<string>();
         }
 
-        static List<Filter> ParseFilter(string filter)
+        internal static List<Filter> ParseFilter(string filter)
         {
             List<Filter> result = new List<Filter>();
             if (string.IsNullOrEmpty(filter))
@@ -151,7 +151,7 @@ namespace Boku.Platform
         }
 
         /// <summary>"*.Kodu2" → "*.[kK][oO][dD][uU]2": file names on Linux are case-sensitive, Windows filters are not.</summary>
-        static string CaseInsensitiveGlob(string pattern)
+        internal static string CaseInsensitiveGlob(string pattern)
         {
             StringBuilder sb = new StringBuilder();
             foreach (char c in pattern)
@@ -169,7 +169,7 @@ namespace Boku.Platform
         }
 
         /// <summary>"kodu2" from "*.Kodu2", or null for "*.*" and other patterns without a plain extension.</summary>
-        static string Extension(string pattern)
+        internal static string Extension(string pattern)
         {
             if (pattern.StartsWith("*.", StringComparison.Ordinal) && pattern.Length > 2 && pattern.IndexOfAny(new[] { '*', '?', '[' }, 2) < 0)
             {

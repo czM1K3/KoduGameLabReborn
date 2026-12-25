@@ -12,6 +12,7 @@ Port of Kodu Game Lab (XNA 4.0) to MonoGame 3.8.6.1 / .NET 9.
 ```
 dotnet build KoduGameLabReborn.slnx            # whole solution
 dotnet build Boku/Boku.csproj                  # game only; also builds the pipeline extension and all content (~50 s clean)
+dotnet test tests/Kodu.Tests/Kodu.Tests.csproj # unit tests for the port's own code (no window or content needed)
 dotnet tool restore                            # inside Boku/ if mgcb is missing
 dotnet mgcb /@:Content/Content.mgcb            # inside Boku/, content only (add /platform:DesktopGL /outputDir:... to run by hand)
 powershell -File tools/Generate-Mgcb.ps1       # regenerate the .mgcb/.props files after changing mapping rules

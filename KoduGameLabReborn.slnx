@@ -1,5 +1,6 @@
 ﻿<Solution>
   <Project Path="Boku/Boku.csproj" />
+  <Project Path="tests/Kodu.Tests/Kodu.Tests.csproj" />
   <Project Path="Boku.ContentPipeline/Boku.ContentPipeline.csproj" />
   <Project Path="BokuShared/BokuShared.csproj" />
   <Project Path="BokuSettings/BokuSettings.csproj" />
