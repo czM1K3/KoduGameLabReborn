@@ -504,7 +504,6 @@ namespace Boku.Common.Localization
         public static readonly Resource HelpResource = new Resource("Help.xml");
         public static readonly Resource HelpOverlaysResource = new Resource("HelpOverlays.xml");
         public static readonly Resource StringsResource = new Resource("Strings.xml");
-        public static readonly Resource TutorialCrumbsResource = new Resource("TutorialCrumbs.xml");
         public static readonly Resource TutorialStringsResource = new Resource("TutorialStrings.xml");
         public static readonly Resource TweakScreenHelpResource = new Resource("TweakScreenHelp.xml");
 
@@ -514,7 +513,6 @@ namespace Boku.Common.Localization
             HelpResource,
             HelpOverlaysResource,
             StringsResource,
-            TutorialCrumbsResource, 
             TutorialStringsResource, 
             TweakScreenHelpResource
         };

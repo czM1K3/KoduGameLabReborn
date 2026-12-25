@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -49,13 +49,6 @@ Nodwch bod hwn yn gallu gwneud e'n hawdd i oresgyn gyllideb y byd ar y pwynt byd
   <helpText id="MaxCreated">
     <desc>
 Ar gyfer 'creatables', mae'r cyfri y ffin o'r rhifau sy'n gallu cal i greu yn ystod chwarae'r gem. Nid yw Clonnau byddwch yn gwasgaru allan tra addasu  yn cyfri, mae hwn yn cyfyngu'r rhif sydd yn medru cal ei spawned gan gychod eraill gyda creu tra chwarae.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Rheoli sut mae'r camera yn ymateb gyda ystyriaeth I'r bot yma. Fel arfer bydd y camera yn dilyn unrhyw fot sydd yn cael ei rheoli gan chwaraewr.
-Os ydych yn setio hwn i Wastad yna bydd y camera yma wastad yn dilyn y bot. Os oes ganddych chi mwy na un bot gyda'r set yma yna bydd y camera yn cisio i gadw'r cyfan ar y sgin.
-Os ydych yn setio hwn i Byth, yna bydd y camera yn anwybyddu y bot yma hydyn od os maen cal i roli g chwaraewr.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -131,10 +124,6 @@ Unwaith mae'r bot wedi tanio y rhif, mae'n methu tanio eto heblaw bod rhai tafle
     <desc>Llithrwch ar ben arwyneb unrhyw ddwr.  Trowch hwn i ffwrdd i ganiatau cymeriadau i hedfan lawr i'r dwr.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Yn rheoli pa mor bell mae cymeriadau eraill yn gallu bod i glywed y cymeriad.  Dydy e ddim yn newid y synnau mae'r chwaraewr yn clywed.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Yn rheoli pa mor bell mae cymeriadau eraill yn gallu bod i glywed y cymeriad.  Dydy e ddim yn newid y synnau mae'r chwaraewr yn clywed.</desc>
   </helpText>
@@ -151,9 +140,6 @@ Unwaith mae'r bot wedi tanio y rhif, mae'n methu tanio eto heblaw bod rhai tafle
   </helpText>
   <helpText id="ReScale">
     <desc>Graddio'r bot i fyny (yn fwy) neu i lawr (yn llai).  Graddfa o 1.0 yw'r maint arferol.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Pan fyddwch yn gweld rhywbeth, rydych yn ei gofio am ychydig eiliadau fel pe gallwch ddal i weld.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Yn effeithio pa mor llachar mae'r effaith tywynnu am y cymeriad.  Nodwch fod cymeriadau tywynnu ddim fel arfer yn adlewyrchu golau ar gymeriadau eraill.</desc>
@@ -349,22 +335,6 @@ Wrth ddiffodd hwn, mae'n golygu bod y ffon chwith yn cael ei ddefnyddio i reoli'
   <helpText id="InvertCamX">
     <desc>Cylchdrowch y camera i'r dde wrth wthio'r ffon i'r chwith.</desc>
   </helpText>
-  
-  <helpText id="Overscan">
-    <desc>Mae'r term "troscan" yn cyfeirio at swm y ddelwedd rendro sy'n cael ei dorri i ffwrdd ar ymylon yr arddangosfa. Mae'r swm yn dibynnu ar y ddyfais arddangos a'r cysylltiad at y ddyfais. Y llithrydd s'yn caniatau i chi reoli pa mor bell i mewn i ganol y sgrin mae'r arddangosfeydd cymorth yn cael eu gosod. Os ydynt yn cael eu torri i ffwrdd ar eich arddangosfa, yna gwnewch y gwerth hwn yn fwy. Ar setiau teledu tiwb 20% sy'n gweithio orau fel arfer. Ar fonitorau cyfrifiaduron mae 0 neu 5% fel arfer yn ffigwr addas. Arbrofwch a defnyddiwch beth sy'n edrych orau ar eich cyfer chi.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Os gosodwyd, gall ddefnyddwyr eraill ychwanegu bydoedd i'ch ciw lawrlwytho.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Os gosodwyd, bydd bydoedd sydd wedi'u llawrlwytho oddi wrth chwaraewyr arall yn cael eu marcio wedi'u rhannu, yn eu gwneud nhw ar gael i lawrlwytho mewn sesiynau rhannu eraill.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Mewn sesiynau rhannu, lawrlwythwch y bydoedd wedi'i marcio gyda "Hoff" yn awtomatig.</desc>
-  </helpText>
 
   <helpText id="NearByDistance">
     <desc>Mae'r amrediad sy'n cael ei ddefnyddio gan y ffilter Cyfagos, defnyddio gan y synwyryddion sain a golwg. Mae unedau mewn metrau. Gyda llaw: Mae teilsen o dir hanner metr ar draws.</desc>
@@ -374,24 +344,9 @@ Wrth ddiffodd hwn, mae'n golygu bod y ffon chwith yn cael ei ddefnyddio i reoli'
     <desc>Mae'r amrediad sy'n cael ei ddefnyddio gan y ffilter Pell i Ffwrdd, defnyddio gan y synwyryddion sain a golwg. Mae unedau mewn metrau. Gyda llaw: Mae teilsen tir hanner metr ar draws. </desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Os gosodwyd, yn ystod cychwyn y rhaglen, fe fydd Kodu yn gwirio i weld os oes fersiwn newydd wedi'i ryddhau.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Os gosodwyd, bydd Kodu yn anfon gwybodaeth dienw i Microsoft, yn son am sut yr ydych yn defnyddio Kodu. Bydd y gwybodaeth yma'n ein help i wella Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Os gosodwyd, y tro nesaf y bydd Kodu'n cael ei agor, bydd fideo rhagarweiniol yn cael ei chwarae.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Fel arfer, bydd eich gwybodaeth ar gyfer mewngofnodi i'r wefan Cymuned Kodu yn cael ei ddileu pan rydych yn gadael Kodu. Os hoffech chi gadw'r wybodaeth yma, ar gyfer cofnodi i mewn i'r wefan yn hawdd dewiswch y botwm ymlaen.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Mae hwn yn gymorth ar gyfer pobl sydd eisiau gwneud eu tiwtorial eu hun. Pan rydych yn ei droi ymlaen a defnyddio'r lefel tiwtorial, fe fydd yn arddangos y wybodaeth ddadfygio ar y sgrin.</desc>
   </helpText>
 
 </XmlHelpTextData>
+

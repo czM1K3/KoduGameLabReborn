@@ -662,25 +662,6 @@
   [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
-		<!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-		<id>ObjectEditSelected</id>
-		<y></y>
-		<x>Ρυθμίσεις</x>
-		<a>Βάλτε εδώ</a>
-		<leftTrigger>Αποκοπή</leftTrigger>
-		<rightTrigger>Κλωνοποίηση</rightTrigger>
-		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<dpadVertical>Μετακίνηση πάνω/κάτω</dpadVertical>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
-		<rightStick>Τροχιά Κάμερας</rightStick>
-		<leftShoulder>Σμίκρυνση</leftShoulder>
-		<rightShoulder>Μεγέθυνση</rightShoulder>
-		<bottom></bottom>
-	</overlay>
-	<overlay>
 		<!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
 		<id>ObjectEditSelectedProgrammable</id>
 		<y>Προγραμματισμός</y>
@@ -690,26 +671,6 @@
 		<rightTrigger>Κλωνοποίηση</rightTrigger>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<dpadVertical>Μετακίνηση πάνω/κάτω</dpadVertical>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
-		<rightStick>Τροχιά Κάμερας</rightStick>
-		<leftShoulder>Σμίκρυνση</leftShoulder>
-		<rightShoulder>Μεγέθυνση</rightShoulder>
-		<bottom></bottom>
-	</overlay>
-	<overlay>
-		<!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-		<id>ObjectEditFocus</id>
-		<y></y>
-		<x>Ρυθμίσεις</x>
-		<b>Μενού Εργαλείων</b>
-		<a>Σηκώστε</a>
-		<leftTrigger>Αποκοπή</leftTrigger>
-		<rightTrigger>Κλωνοποίηση</rightTrigger>
-		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<dpadVertical>Αλλαγή μεγέθους</dpadVertical>
 		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
@@ -1718,22 +1679,6 @@
   [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
 	</overlay>
 	<overlay>
-		<id>TopLevelPaletteEditWorldParameters</id>
-		<y></y>
-		<x></x>
-		<b></b>
-		<a></a>
-		<bottom>Επεξεργασία ρυθμίσεων Κόσμου</bottom>
-	</overlay>
-	<overlay>
-		<id>TopLevelPaletteEditObjectParameters</id>
-		<y></y>
-		<x></x>
-		<b></b>
-		<a></a>
-		<bottom>Επεξεργασία ρυθμίσεων Αντικειμένου</bottom>
-	</overlay>
-	<overlay>
 		<id>EditWorldParameters</id>
 		<y></y>
 		<x></x>
@@ -1755,16 +1700,6 @@
 		<x></x>
 		<b>Έξοδος</b>
 		<a>Αλλαγή</a>
-		<dpadVertical>Αλλαγή Ιδιότητας</dpadVertical>
-		<bottom></bottom>
-	</overlay>
-	<overlay>
-		<id>UIGridSlider</id>
-		<y></y>
-		<x></x>
-		<b>Έξοδος</b>
-		<a></a>
-		<dpadHorizontal>Αριστερά/Δεξιά για αλλαγή</dpadHorizontal>
 		<dpadVertical>Αλλαγή Ιδιότητας</dpadVertical>
 		<bottom></bottom>
 	</overlay>

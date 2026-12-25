@@ -16,9 +16,9 @@
     <terrain label="földön">Különböző talajtípusokra reagál.</terrain>
     <water label="vízen">Különböző víztípusokra reagál.</water>
     <beamed label="megvilágított">Reagál, ha egy Mars típusú kőzetet megvilágít.</beamed>
-    <inspected  label="megvizsgált">Reagál, ha egy Mars típusú kőzetet megvizsgál.</inspected>
+    <inspected label="megvizsgált">Reagál, ha egy Mars típusú kőzetet megvizsgál.</inspected>
     <scanned label="beolvasott">Reagál, ha egy ismeretlen kőzetet beolvas a felfedés érdekében.</scanned>
-    <endofpath  label="út vége">Reagál, ha elérte az út végét.</endofpath>
+    <endofpath label="út vége">Reagál, ha elérte az út végét.</endofpath>
     <always label="mindig">Mindig valamit csinál. Opcionális.</always>
   </sensor>
   <filter>
@@ -184,10 +184,7 @@
         <Purple label="lila">Reagál a HUD LILA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Purple>
         <Pink label="rózsaszín">Reagál a HUD RÓZSASZÍN gombjára. (A módosításhoz nézd meg a világ beállításokat)</Pink>
         <Brown label="barna">Reagál a HUD BARNA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Brown>
-      </guiButton><!-- Virtual Controller --><controllerButton_X label="X gomb">Reagál a képernyőn található X gomb megérintésére.</controllerButton_X>
-      <controllerButton_Y label="Y gomb">Reagál a képernyőn található Y gomb megérintésére.</controllerButton_Y>
-      <controllerButton_A label="A gomb">Reagál a képernyőn található A gomb megérintésére.</controllerButton_A>
-      <controllerButton_B label="B gomb">Reagál a képernyőn található B gomb megérintésére.</controllerButton_B>
+      </guiButton><!-- Virtual Controller -->
 
     </touch>
     
@@ -726,7 +723,6 @@
         <any label="vegyes">Bármilyen vegyes hang.</any>
         <countdown_beep label="visszaszámlálás">Sípoló visszaszámlálás hang.</countdown_beep>
         <countdown_alarm label="riasztás visszaszámlálás">Sürgős sípoló visszaszámlálás.</countdown_alarm>
-        <epic_stinger label="hősies ütés">Hősies ütés hangja.</epic_stinger>
         <epic_stinger_a label="hősies ütés a">Hősies ütés hangja.</epic_stinger_a>
         <epic_stinger_b label="hősies ütés b">Hősies ütés hangja.</epic_stinger_b>
         <firepoof label="tűzgyújtás">Tűzgyújtás hangja.</firepoof>
@@ -749,7 +745,6 @@
         <whistlereferee label="fütty">Játékvezető füttyszó hangja.</whistlereferee>
       </misc>
       <tower>
-        <any label="torony">A toronyvédelem játékhoz hozzáadott hangok.</any>
         <air_raid_siren label="légriadó sziréna">Légiriadó sziréna hangja.</air_raid_siren>
         <bomb_fall label="bomba lezuhanás">Lezuhanó bomba hangja.</bomb_fall>
         <stun_fire label="kábító lövés">Lövegtorony kábító lövés hangja.</stun_fire>
@@ -859,7 +854,6 @@
     <switchtask label="átvált">Másik oldalra vált. Csak az aktuális oldalon lévő szabályok alkalmazhatók. Az oldalak készek a viselkedés módosítására.</switchtask>
     <inlinetask label="beágyazott">Futás közben minden másik oldalról származó programot tartalmaz.  Hasznos olyan kódok esetén, amelyet több oldalon szeretnél használni, egyszer beírod és beilleszted, ahová szeretnéd.</inlinetask>
     <nextlevel label="következő szint">Betölti a következő szintet. Több szinttel rendelkező játékok esetén hasznos!</nextlevel>
-    <prevlevel label="előző szint">Betölti az előző szintet. Több szinttel rendelkező játékok esetén hasznos!</prevlevel>
     <waterraise label="vízszint emelése">A tárgy alatt megemeli a vízszintet.</waterraise>
     <waterlower label="vízszint csökkentése">A tárgy alatt csökkenti a vízszintet.</waterlower>
     <setwater label="víz beállítása">Beállítja a víz típusát a tárgy alatt.</setwater>
@@ -944,7 +938,6 @@
     <directions label="irány" />
     <filters>
       <directions label="irány" />
-      <touchbuttons label="gombok" />
       <touchGuiButtons label="Gombok" />
       <gestures label="kézmozdulatok" />
     </filters>
@@ -977,7 +970,6 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

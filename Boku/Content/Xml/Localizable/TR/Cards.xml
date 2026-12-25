@@ -16,9 +16,9 @@
     <terrain label="karada">Değişik zemin türlerine tepki ver.</terrain>
     <water label="su üstünde">Değişik su türlerine tepki ver.</water>
     <beamed label="ışınlandı">Bir Mars kayasına ışın sıkıldığında tepki ver.</beamed>
-    <inspected  label="incelendi">Bir Mars kayası incelendiğinde tepki ver.</inspected>
+    <inspected label="incelendi">Bir Mars kayası incelendiğinde tepki ver.</inspected>
     <scanned label="tarandı">Bilinmeyen bir kayanın türünü anlamak için tarama yapıldığında tepki ver.</scanned>
-    <endofpath  label="patikanın sonu">Bir patikanın sonuna ulaştığında tepki ver</endofpath>
+    <endofpath label="patikanın sonu">Bir patikanın sonuna ulaştığında tepki ver</endofpath>
     <always label="hep">Bir şeyi hep yap. İsteğe bağlı.</always>
   </sensor>
   <filter>
@@ -187,10 +187,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X Düğmesi">Ekranda X düğmesine dokunmaya tepki ver.</controllerButton_X>
-      <controllerButton_Y label="Y Düğmesi">Ekranda Y düğmesine dokunmaya tepki ver.</controllerButton_Y>
-      <controllerButton_A label="A Düğmesi">Ekranda A düğmesine dokunmaya tepki ver.</controllerButton_A>
-      <controllerButton_B label="B Düğmesi">Ekranda B düğmesine dokunmaya tepki ver.</controllerButton_B>
 
     </touch>
     
@@ -742,7 +738,6 @@
         <any label="çeşitli">Çeşitli seslerden bir tanesi.</any>
         <countdown_beep label="geri sayım">Bir bipli geri sayım sesi.</countdown_beep>
         <countdown_alarm label="alarm geri sayım">Acil bir bip sesli geri sayım sesi.</countdown_alarm>
-        <epic_stinger label="epik stinger">Bir epik stinger sesi.</epic_stinger>
         <epic_stinger_a label="epik stinger">Bir epik stinger sesi.</epic_stinger_a>
         <epic_stinger_b label="epik stinger">Bir epik stinger sesi.</epic_stinger_b>
         <firepoof label="ateş puf">Ateş yakma sesi.</firepoof>
@@ -765,7 +760,6 @@
         <whistlereferee label="düdük">Hakem düdüğü sesi.</whistlereferee>
       </misc>
       <tower>
-        <any label="kule">Kule savunma oyunu için eklenmiş sesler.</any>
         <air_raid_siren label="hava saldırısı sireni">Hava saldırısı siren sesi.</air_raid_siren>
         <bomb_fall label="bomba düşüşü">Bir bomba düşüş sesi.</bomb_fall>
         <stun_fire label="sersemletme atışı">Taret sersemletme atış sesi.</stun_fire>
@@ -875,7 +869,6 @@
     <switchtask label="değiştir">Başka bir sayfaya geç. Sadece şimdiki sayfanın kuralları geçerlidir. Sayfalar eylem değiştirmek için çok faydalıdır.</switchtask>
     <inlinetask label="hizada">Program çalıştığında burası bir başka sayfadaki bütün programlamayı buraya dahil edecektir. Bu bir kaç sayfada bulundurmak istediğiniz bir kod olduğunda işinize yarar. Bir kere yazarsınız sonrada nereye koymak isterseniz orada hizalarsınız.</inlinetask>
     <nextlevel label="sonraki seviye">Sonraki seviyeyi yükle. Çok seviyeli oyunlar içindir!</nextlevel>
-    <prevlevel label="önceki seviye">Önceki seviyeyi yükle. Çok seviyeli oyunlar içindir!</prevlevel>
     <waterraise label="su yükselt">Bu nesnenin altındaki suyu yükselt.</waterraise>
     <waterlower label="suyu alçalt">Bu nesnenin altındaki su seviyesini alçalt.</waterlower>
     <setwater label="su ayarı">Bu nesnenin altındaki su türünü ayarlar.</setwater>
@@ -959,7 +952,6 @@
     <directions label="yön" />
     <filters>
       <directions label="yön" />
-      <touchbuttons label="düğmeler" />
       <touchGuiButtons label="Düğmeler" />
       <gestures label="jestler" />
     </filters>
@@ -992,9 +984,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

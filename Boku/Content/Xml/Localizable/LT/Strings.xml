@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>Foo nieko nereiškia</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Balionas</balloon>
     <bigYucca1>Medis</bigYucca1>
-    <bigYucca2>Medis</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Amunicija</bullet>
     <cloud>Debesis</cloud>
@@ -47,7 +46,6 @@
     <wayPoint>Takas</wayPoint>
     <windBlimp>Cyplis</windBlimp>
     <wisp>Žaltvykslė</wisp>
-    <pipe>Vamzdis</pipe>
     <pipestraight>Tiesus vamzdis</pipestraight>
     <pipecross>Kryžius</pipecross>
     <pipecorner>Kampas</pipecorner>
@@ -93,31 +91,13 @@
     <resume>TĘSTI</resume>
     <new>NAUJAS PASAULIS</new>
     <play>ĮKELTI PASAULĮ</play>
-    <learning>MOKYMAI</learning>
-    <share>DALINTIS</share>
     <options>NUSTATYMAI</options>
     <help>PAGALBA</help>
     <exit>IŠJUNGTI KODU</exit>
-    <storageWarn>Prašome įdėti atminties bloką. Spausk A, kai būsi pasiruošęs tęsti.</storageWarn>
-    <storageAction> Tęsti</storageAction>
-    <storageFailed>
-      Įvyko atminties boko klaida.  
-      Duomenys nėra prarasti.
-      Prašau paleisti Kodu iš naujo.
-    </storageFailed>
-    <storageFailedAction>Išjungti Kodu</storageFailedAction>
-    <corruptStorageMessage>Pasirinktas atminties blokas yra sugedęs. Pasirink kitą.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu yra reikalingas atminties blokas. Pasirink vieną iš jų.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Atrodo, kad Kodu "nulūžo". Ar norėtum pabandyti atkurti savo pasaulį?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Šiuo metu prisijungęs </webSignOutMessage0>
-    <webSignOutMessage1>.  Ar norėtum atsijungti?</webSignOutMessage1>
-    <newWebSite>Ei! Mes turime naują interneto svetainę, kurioje gali dalintis savo pasauliais. Spausk čia ir išbandyk.</newWebSite>
-    <continueToMain>Spausk bet kur kitur, jei nori matyti pagrindinį meniu.</continueToMain>
   </mainMenu>
 
   <programming>
     <page>Lapas</page>
-    <defaultSayString></defaultSayString>
     <back>Atgal</back>
     <save>Išsaugoti</save>
     <fullScreen>Per visą ekraną</fullScreen>
@@ -126,9 +106,6 @@
 
     <triggerAtBeginning>Veik vos tik išgirdęs.</triggerAtBeginning>
     <triggerAtEnd>Veik po to, kai išgirdai.</triggerAtEnd>
-    
-    <titleXbox>Programavimas</titleXbox>
-    <sayStringPromptXbox>Įrašyk tekstą</sayStringPromptXbox>
 
     <when>Kai</when>
     <do>Daryk</do>
@@ -148,24 +125,12 @@
   <miniHub>
     <minihub>Pagrindinis meniu</minihub>
     <emptyLevel>Naujas pasaulis</emptyLevel>
-    <unlock>Atrakinti visą žaidimą</unlock>
     <reset>Žaisti žaidimą</reset>
     <edit>Keisti pasaulį</edit>
     <save>Išsaugoti pasaulį</save>
     <load>Įkelti pasaulį</load>
-    <sharing>Dalintis su draugais</sharing>
-    <publish>Dalintis su bendruomene</publish>
     <print>Spausdinti šio lygio kodą</print>
-    <options>Pasirinkimai</options>
     <quit>Eiti į pagrindinį meniu</quit>
-
-    <shareSuccessMessage>Jūsų pasaulis nukopijuotas į Bendruomenės svetainę. Ačiū, kad dalinatės.</shareSuccessMessage>
-    <noSharingMessage>Šiuo metu dalintis negalima.</noSharingMessage>
-    <oldBuildMessage>Jūsų Kodu programa nėra naujausia. Prašome atnaujinti savo Kodu prieš kreipiantis į Bendruomenės svetainę.</oldBuildMessage>
-    <newBuildMessage>Jūsų Kodu programa nėra naujausia. Prašome uždaryti programą ir atnaujinti savo Kodu.</newBuildMessage>
-
-    <signedInMessage>Prisijungęs: </signedInMessage>
-    <signedOutMessage>Tu dar neprisijungęs. Ar nori prisijungti prieš įkeliant duomenis?</signedOutMessage>
     
   </miniHub>
 
@@ -217,98 +182,32 @@
 
   <shareHub>
     <appName>Kodu žaidimų laboratorija</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>EITI Į DALINIMOSI KAMBARĮ</startSharing>
-    <withYourHomies>(Pirma pakviesk draugus)</withYourHomies>
-    <cmdInvite>PAKVIESTI</cmdInvite>
-    <cmdJoin>PRISIJUNGTI</cmdJoin>
-    <cmdStart>PRADĖTI</cmdStart>
-    <statusJoined>PRISIJUNGĖ</statusJoined>
-    <statusJoining>PRISIJUNGIA</statusJoining>
-    <statusJoinable>PRISIJUNK!</statusJoinable>
-    <statusInvited>PAKVIESTAS</statusInvited>
-    <statusSharing>DALINAMASI</statusSharing>
-    <statusOffline>atsijungęs</statusOffline>
-    <presenceSharing>Dalinamasi</presenceSharing>
-    <presenceInvitedYou>Pakvietė jus</presenceInvitedYou>
-    <presenceAtShareHub>Pasiruošęs dalintis</presenceAtShareHub>
-    <presenceConnectedToYou>Prisijungė prie jūsų</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Einam į dalinimosi kambarį, prašome palaukti...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Atidaromas kvietimo langas, prašome palaukti...</messageOpeningInviteGuide>
-
-    <invite>Pakviesk draugus dalintis su tavimi (arba prisijunk prie vykstančių dalybų)</invite>
-    <friend>draugas</friend>
-    <friends>draugai</friends>
-    <invited>pakviesta</invited>
-    <start>Kai būsi pasiruošęs, spausk Start &lt;start&gt; kad pradėtum dalintis.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>VIETINIS</localTitle>
-    <sharingTitle>DALINAMASI</sharingTitle>
 
     <noMatch>Nėra tokių pasaulių, kokių ieškai</noMatch>
     <noLevels>Pasaulių nerasta</noLevels>
     <searching>Ieškome...</searching>
-    <waitingForOthers>Laikiame kitų...</waitingForOthers>
-    <yourHost>Jūsų kompiuteris:</yourHost>
-    <gamerCountFmt>Dalijamasi su {0} žaidėjais</gamerCountFmt>
-
-    <myWorldsTab>Mano</myWorldsTab>
-    <starterWorldsTab>Pradiniai</starterWorldsTab>
-    <downloadsTab>Siuntiniai</downloadsTab>
-    <missionsTab>Misijos</missionsTab>
-
-    <deleteWorld>Pašalinti pasaulį</deleteWorld>
-    <oldSortBy>Rikiuoti pagal </oldSortBy>
-    <world>pasaulį</world>
-    <oldCreator>kūrėją</oldCreator>
     <date>datą</date>
-    <worldCount> pasaulis</worldCount>
-    <worldsCount> pasauliai</worldsCount>
-    <separator>|</separator>
 
     <title>ANTRAŠTĖ</title>
     <tags>Žymos</tags>
     <creator>KŪRĖJAS</creator>
     <description>APRAŠYMAS</description>
-    <rating>VERTINIMAS</rating>
-    <vote>BALSAVIMAS</vote>
-    <share>Dalintis</share>
-    <unshare>Nesidalinti</unshare>
     <editTags>Keisti žymas</editTags>
-    <sendTo>Siųsti į &gt;</sendTo>
     <delete>Pašalinti</delete>
     <sortBy>Rikiuoti:</sortBy>
-    <showOnly>Rodyti:</showOnly>
     <authoredBy>-</authoredBy>
-    <actions>Veiksmai</actions>
     <playLevel>Žaisti</playLevel>
     <editLevel>Keisti</editLevel>
     <export>Exportuoti</export>
     <exportDialogTitle>Kur norėtum eksportuoti savo failą?</exportDialogTitle>
     <exportMultiDialogTitle>Kur norėtum eksportuoti savo failą (su visais prikabintais lygiais)?</exportMultiDialogTitle>
-    <exportPackageString>[Paketas]</exportPackageString>
     <videoOut>Vaizdo išvestis</videoOut>
-    <download>Atsisiųsti</download>
-    <downloads>Siuntiniai</downloads>
     <attach>Prikabinti</attach>
     <back>Atgal</back>
-    <scroll>PERSUKTI K/D</scroll>
-    <moreLikeThis>DAUGIAU TOKIŲ</moreLikeThis>
-    <previousPage><![CDATA[< Lapas]]></previousPage>
-    <nextPage><![CDATA[Lapas >]]></nextPage>
-    <thumbsUp>Patinka &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Nepatinka &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Pranešti &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Nužymėti &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-
-    <tag>Žymė</tag>
-    <puzzle>Galvosūkis</puzzle>
-    <adventure>Nuotykis</adventure>
-    <other>Kita</other>
-
-    <showSharing>Draugai</showSharing>
     <showMyWorlds>Mano</showMyWorlds>
     <showDownloads>Siuntiniai</showDownloads>
     <showLessons>Pamokos</showLessons>
@@ -319,19 +218,12 @@
     <sortDate>Data</sortDate>
     <sortCreator>Kūrėjas</sortCreator>
     <sortTitle>Antraštė</sortTitle>
-    <sortRating>Vertinimas</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Uždaryti dalinimosi kambarį? Visi vartotojai bus išspirti.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Išeiti iš dalinimosi kambario? Visi laukiantys siuntiniai bus atšaukti.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Dalinimosi kambarys uždarytas. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Įkeliame pasaulį - prašome palaukti...</loadingLevelMessage>
     <deletingLevelMessage>Šaliname pasaulį - prašome palaukti...</deletingLevelMessage>
-    <exportingLevelMessage>Eksportuojame pasaulį - prašome palaukti...</exportingLevelMessage>
 
     <levelNotFirstMessage>Šis lygis turi kitus lygius su nuorodomis į jį. Ar norėtum įkelti pirmajį lygį visoje sekoje?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Šis lygis yra sekoje, kurioje yra neteisingų nuorodų - kai kurių lygių gali nepavykti įkelti.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Šis lygis jau yra lygių sekoje, kuri yra per ilga. Negalima pridėti daugiau lygių, nepašalinus bent vieno jau esančio sekoje.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Lygiai negali sudaryti uždaro rato. Junk šį lygį prie kito, kuris nėra šioje sekoje.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Šis lygis jau turi nuorodą į kitą lygį. Jei tęsi, ankstesnė nuoroda bus panaikinta.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Rastas naujas pavadinimas ar nauja versija.
@@ -340,11 +232,6 @@
     <brokenLevelExportMessage>Šiame lygyje yra neteisingų nuorodų. Prašome sutvarkyti lygį ir atnaujinti ar pašalinti nuorodas prieš eksportuojant duomenis.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Šiame lygyje yra neteisingų nuorodų. Prašome sutvarkyti lygį ir atnaujinti ar pašalinti nuorodas prieš dalinimąsi.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Šis lygis turi nuorodų į prikabintus lygius. Visi prikabinti lygiai buvo atsiųsti.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Šis lygis turi nuorodų į prikabintus lygius. Dalinantis šiuo lygiu, bus pasidalinta ir visais prikabintais lygiais. Tęsti?</confirmLinkedShareMessage>
-    
-    <sendToAll>Siųsti visiems</sendToAll>
-
-    <updateAvailableMessageFmt>Yra naujesnė Kodu žaidimų laboratorijos versija! Norėdamas dalintis su {0}, turi uždaryti programą ir atsisiųsti naujausią Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -353,30 +240,12 @@
     <previousLevelNotFound>Bandėme vykdyti komandą "ankstesnis lygis", bet nepavyko rasti nuorodos į ankstesnį lygį arba ta nuoroda yra neteisinga. Prašome pataisyti nuorodą ar bandyti parsisiųsti lygį iš naujo.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Pasirink pasaulį</title>
-    <attach>Prikabinti</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Sėkmingai atsijungei</clientSignedOut>
-    <hostEndedSession>Gavėjas atsijungė</hostEndedSession>
-    <removedByHost>Gavėjas tave atjungė</removedByHost>
-    <disconnected>Atsijungė</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Pavyzdys</sampleTool>
-    <paintMaterialTool>Pakeisti medžiagą</paintMaterialTool>
     <heightMapTool>Pakelti/nuleisti</heightMapTool>
-    <deleteTool>Pašalinti medžiagą</deleteTool>
     <noiseTool>Kalnuotas/lygus</noiseTool>
-    <hillTool>Kalva</hillTool>
-    <minMaxTool>Lygus</minMaxTool>
     <levelTool>Plokščias</levelTool>
     <addTool>Medžiaga</addTool>
     <waterAdd>Vanduo</waterAdd>
-    <roadTool>Lygus takas</roadTool>
     <delObjTool>Pašalinti daiktus</delObjTool>
     <tooManyLights>Deja, negalima pridėti dar vienos blyksės. Daugiausia galima turėti 8 blykstes viename pasaulyje.</tooManyLights>
     <balloonText>
@@ -484,9 +353,7 @@
 
   <editObjectParams>
     <help>Pagalba</help>
-    <ok>Gerai</ok>
     <back>Atgal</back>
-    <moreInfo>Spausk &lt;y&gt; ir matysi daugiau informacijos.</moreInfo>
     <pushRange>Stūmimo atstumas</pushRange>
     <pushStrength>Stūmimo jėga</pushStrength>
     <lightrange>Šviesos atstumas</lightrange>
@@ -496,7 +363,6 @@
     <maxCreated>Daugiausiai</maxCreated>
     <mute>Begarsis</mute>
     <stayAboveWater>Plaukia ant vandens</stayAboveWater>
-    <loudness>Garsumas</loudness>
     <hearing>Girdėjimas</hearing>
     <nearByDistance>Artimas atstumas</nearByDistance>
     <farAwayDistance>Tolimas atstumas</farAwayDistance>
@@ -514,7 +380,6 @@
     <verticalSpeedMultiplier>Vertikalaus greičio daugiklis</verticalSpeedMultiplier>
     <bounciness>Atšokimo stiprumas</bounciness>
     <friction>Trintis</friction>
-    <memoryLifetime>Atminties trukmė</memoryLifetime>
 
     <blipDamage>Sviedinio žala</blipDamage>
     <blipReloadTime>Sviedinio užtaisymo laikas</blipReloadTime>
@@ -539,11 +404,6 @@
     <displayLOS>Rodyti linijas link kliūčių</displayLOS>
     <displayLOP>Rodyti matymo ir girdėjimo linijas</displayLOP>
 
-    <cameraFollow>Kameros sekimo rezimas</cameraFollow>
-    <cameraFollowUserControlled>Tik jei valdoma žaidėjo</cameraFollowUserControlled>
-    <cameraFollowAlways>Visada</cameraFollowAlways>
-    <cameraFollowNever>Niekada</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -559,28 +419,16 @@
     <invertXAxis>Apkeisti sukimosi valdymą:</invertXAxis>
     <invertCamY>Apkeisti kameros kampo valdymą:</invertCamY>
     <invertCamX>Apkeisti kameros posūkio valdymą:</invertCamX>
-    <overscan>Ekrano sumažinimas (%)</overscan>
     <terrainSpeed>Žemės formavimo greitis</terrainSpeed>
     <uiVolume>Vartotojo sąsajos garsas</uiVolume>
     <foleyVolume>Efektų garsas</foleyVolume>
     <musicVolume>Muzikos garsas</musicVolume>
-    <acceptSentLevels>Dalinimasis: Priimti siunčiamus pasaulius</acceptSentLevels>
-    <autoReshareLevels>Dalinimasis: Automatiškai dalintis pasauliais</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Download: Automatiškai atsisiųsti mėgstamiausius</autoDownloadFavoriteLevels>
-    <checkForUpdates>Paleidžiant programą tikrinti, ar yra naujinių</checkForUpdates>
-    <sendInstrumentation>Teikti informaciją apie naudojimą</sendInstrumentation>
     <viewCodeOfConduct>Elgesio kodeksas</viewCodeOfConduct>
     <viewPrivacyStatement>Privatumo taisyklės</viewPrivacyStatement>
     <viewEULA>Vartotojo licencijos sutartis</viewEULA>
     <viewButtonLabel>Skaityti</viewButtonLabel>
-    <showIntroVideo>Rodyti video kito paleidimo metu</showIntroVideo>
-    <persistWebLogin>Atsiminti Bendruomenės svetainės prisijungimo duomenis</persistWebLogin>
     <showTutorialDebug>Rodyti pamokų derinamąją informaciją</showTutorialDebug>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Naujos užduotys buvo atsiųstos į jūsų siuntinių sritį.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Keisti šį pasaulį</edit>
@@ -590,14 +438,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Įrašyk naujo pasaulio pavadinimą:</newNamePrompt>
     <saveChangesPrompt>Išsaugoti pakeitimus?</saveChangesPrompt>
     <deletePrompt>Pašalinti šį pasaulį?</deletePrompt>
     <deleteLinkedPrompt>Šis pasaulis yra naudojamas kituose lygiuose. Pašalinus pasaulį, sąsajos nebeveiks. Tęsti?</deleteLinkedPrompt>
     <linkedLevelExport>Šis pasaulis yra naudojamas kituose lygiuose. Visi susiję lygiai bus taip pat eksportuoti.</linkedLevelExport>
     <levelExported>Lygis eksportuotas į: </levelExported>
     <logonPrompt>Įvesk savo vartotojo vardą. Šis vardas bus naudojamas kaip kūrėjo vardas tuose lygiuose, kuriuos tu sukursi.</logonPrompt>
-    <reportAbusePrompt>Ar nori pranešti, kad šis lygis pažeidžia elgesio kodeksą?</reportAbusePrompt>
     <save>Išsaugoti</save>
     <back>Atgal</back>
     <ok>Gerai</ok>
@@ -606,13 +452,7 @@
     <cancel>Atšaukti</cancel>
     <discard>Išmesti</discard>
     <delete>Pašalinti</delete>
-    <quitKodu>Išjungti Kodu</quitKodu>
-    <resume>Pratęsti</resume>
-    <upload>Nusiųsti</upload>
-    <uploadAnonymous>Anonimas</uploadAnonymous>
-    <signIn>Prisijungti</signIn>
     <signOut>Atsijungti</signOut>
-    <changeUser>Pakeisti vartotoją</changeUser>
     <yes>Taip</yes>
     <no>Ne</no>
   </textDialog>
@@ -1061,15 +901,12 @@
     <noLabel>Tuščia</noLabel>
     <create>Sukurti pavyzdinį veikėją</create>
     <choose>Pasirinkti</choose>
-    <noExamples>Šiam objektui pavyzdžių nėra.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Įterpti</insert>
     <examples>Pavyzdžiai</examples>
     <change>Keisti</change>
     <add>Pridėti</add>
-    <remove>Pašalinti</remove>
     <group>grupė</group>
     <groupDesc><![CDATA[Paspaudęs <a> matysi daugiau...]]></groupDesc>
 
@@ -1083,9 +920,7 @@
     <change>Keisti</change>
     <save>Išsaugoti</save>
     <cancel>Atšaukti</cancel>
-    <quickSave>Išsaugoti</quickSave>
     <name>Pavadinimas: </name>
-    <creator>Kūrėjas: </creator>
     <description>Aprašymas: </description>
     <version>v</version>
     <tags>Žymos:</tags>
@@ -1096,17 +931,9 @@
     <back>Atgal</back>
     <incrementVersion>Išsaugoti naują versiją</incrementVersion>
 
-    <titleXbox>Išsaugoti pasaulį</titleXbox>
-    <namePromptXbox>Įrašyk naują savo pasaulio pavadinimą.</namePromptXbox>
-    <creatorPromptXbox>Įrašyk pasaulio kūrėjo vardą.</creatorPromptXbox>
-    <descriptionPromptXbox>Įrašyk savo pasaulio aprašymą.</descriptionPromptXbox>
-    <descriptionPromptPC>Spausk čia, jei nori pasaulio aprašymą rašyti klaviatūra</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Kodu reikalingas bent vienas valdymo pultelis. Prijunk jį.</noControllerMoron>
-    <noControllerAction> Tęsti</noControllerAction>
     <unPluggedMoron>Valdymo pultelis atsijungė. Spausk A mygtuką, kai būsi pasiruošęs tęsti.</unPluggedMoron>
     <unPluggedAction> Tęsti</unPluggedAction>
   </gamePadInputDialog>
@@ -1183,23 +1010,12 @@ Pavyzdžiui: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
     
   </toast>
 
-  <error>
-    <xna2required>Kodu yra būtina XNA versija 3.0. Prašome įdiegti atnaujinimus ir pabandyti dar kartą.</xna2required>
-    <outOfDiskSpace>Klaida išsaugant. Galbūt diske trūksta vietos. Prašome atlaisvinti truputį disko vietos ir paleisti Kodu iš naujo.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Suderinamumas su Windows 8</noncomplianttouch_title>
     <noncomplianttouch>Jūsų jutiklinis įrenginys nėra suderinamas su Windows 8, todėl Kodu gali neteisingai atpažinti kai kuriuos veiksmus.
 
 Jei Kodu neatpažįsta kai kurių lietimų, prašome naudoti suderinamą įrenginį arba valdyti žaidimą kitomis priemonėmis.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>Optimizuojami duomenys - prašome palaukti</pack>
-    <unpack>Išpakuojami duomenys - prašome palaukti</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Visi</all>
@@ -1226,24 +1042,5 @@ Jei Kodu neatpažįsta kai kurių lietimų, prašome naudoti suderinamą įrengi
     <myWorlds>Mano</myWorlds>
     <downloads>Siuntiniai</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} prisijungia.</isJoiningFmt>
-    <hasJoinedFmt>{0} prisijungė.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} prisijungė naudodamas senesnę Kodu versiją ir negali dalintis su tavim.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} atsijungė.</hasLeftFmt>
-    <isDownloadingFmt>{0} siunčiasi '{1}' iš {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} baigė siųstis '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} pakviestas.</invitedFmt>
-    <noOneInvited>Nėra pakviestų draugų. Spausk &lt;B&gt; ir pakviesk juos.</noOneInvited>
-    <startedSharingFmt>{0} pradėjo dalintis '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} nustojo dalintis '{1}'.</stoppedSharingFmt>
-    <hostEntered>Kompiuteris prisijungė.</hostEntered>
-    <waitingForHost>Laukiama, kol kompiuteris prisijungs.</waitingForHost>
-    <levelSentToMeFmt>{0} atsiuntė tau '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Tu įrašei '{0}' į siuntinių eilę {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} jau turi '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Yra naujesnė Kodu versija! Atnaujink Kodu ir dalinkis su {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

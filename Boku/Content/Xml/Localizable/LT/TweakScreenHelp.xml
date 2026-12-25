@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -49,13 +49,6 @@ Tačiau nepamiršk, kad taip gali lengvai išnaudoti visus pasaulio išteklius, 
   <helpText id="MaxCreated">
     <desc>
 Sukuriamiems veikėjams šis skaičius nustato, kiek jų gali būti sukurta žaidimo metu. Klonai, kuriuos tu sukuri žaidimo programavimo metu, neįskaičiuojami. Šis nustatymas apriboja tik kitų veikėjų žaidimo metu sukuriamų objektų skaičių.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Nustato, kaip kamera elgsis šio veikėjo atžvilgiu. Paprastai kamera seka paskui bet kurį žaidėjo valdomą veikėją. 
-Jei pasirinksi "visada", tai kamera seks paskui šį veikėją. Jei šį nustatymą turės keli veikėjai, tai kamera stengsis visus juos išlaikyti ekrane.
-Jei pasirinksi "niekada", tai kamera neseks paskui šį veikėją netgi tada, kai jis bus žaidėjo valdomas.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -132,10 +125,6 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
     <desc>Sklendimas vandens paviršiumi. Jei šis pasirinkimas yra išjungtas, veikėjas gali panerti po vandeniu.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Nustato, kiek toli šio veikėjo garsai yra girdimi kitiems veikėjams. Šis nustatymas nekeičia garso, kurį girdi žaidimo žaidėjas.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Nustato, kiek toli šis veikėjas gali girdėti kitus veikėjus. Šis nustatymas nekeičia garso, kurį girdi žaidimo žaidėjas.</desc>
   </helpText>
@@ -152,9 +141,6 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
   </helpText>
   <helpText id="ReScale">
     <desc>Padidina arba sumažina veikėją. Reikšmė 1.0 atitinka normalų dydį.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Kai ką nors matai, gali kelias sekundes tai atsiminti, lyg vis dar matytum.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Nustato, kaip stipriai švyti šis veikėjas. Atminkite, kad švytintys veikėjai paprastai neapšviečia kitų veikėjų.</desc>
@@ -183,7 +169,7 @@ Kai veikėjas bus iššovęs nurodytą skaičių raketų, jis vėl galės šauti
     
 Bet Balionas, Debesis, Turbo, Blykstė, Lėkštė, Ceplius, Žaltvykslė ar Raketa gali perskristi per stiklinę sieną.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Parodo, kas anksčiau keitė šį pasaulį.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -202,7 +188,7 @@ Jei pasirenkate stovinčią vietoje ar judančią paskui kamerą, paspaudę &lt;
     <desc>Nustato, kur turi būti kamera žaidimo pradžioje. Pastatyk kamerą į norimą vietą, o tada atidaryk pasaulio nustatymus ir įjunk šią parinktį.
 Jei vėliau norėsi pakeisti pradinę kameros vietą, spausk &lt;x&gt; ir nustatyk naują kameros poziciją.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Nustato, kaip greitai kamera seka paskui žaidėjo valdomą veikėją.</desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -280,7 +266,7 @@ Išjungta: taškai vėl prasidės nuo nulio, kai bus pereita į kitą lygį.
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Rodyti ar nerodyti virtualų valdymo pultą ekrane.</desc>
   </helpText>
 
@@ -318,11 +304,11 @@ Išjungta: taškai vėl prasidės nuo nulio, kai bus pereita į kitą lygį.
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Leidžia išjungti įrankių aprašymų rodymą.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Leidžia išjunti patarimus. Patarimai rodomi tada, kai sistema nustato situaciją, galinčią sukelti problemų.
 Kai patarimas yra rodomas, kartu yra suteikiama ir galimybė jį išjungti.</desc>
   </helpText>
@@ -332,44 +318,28 @@ Kai patarimas yra rodomas, kartu yra suteikiama ir galimybė jį išjungti.</des
 Išjungus šią parinktį, kairė pultelio svirtelė bus naudojama kamerai valdyti, todėl įrankio pasirinkimui teks naudoti mygtukus ar jungiklius.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Ši parinktis leidžia išvalyti visas patarimų išjungimo žymas, kad visi patarimai būtų vėl rodomi.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Nustato, kiek pagalbos teksto bus rodoma viršutiniame kairiajame ekrano kampe.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Stumiant valdymo svirtelę aukštyn, veikėjas judės žemyn.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Stumiant valdymo svirtelę kairėn, veikėjas suksis dešinėn.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Stumiant valdymo svirtelę pirmyn, kamera kils aukštyn.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Stumiant valdymo svirtelę kairėn, kamera suksis dešinėn.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Kartais dalis vaizdo netelpa į ekraną ir lieka už jo ribų. Tai priklauso ir nuo ekrano tipo, ir nuo jo pajungimo būdo. Šis nustatymas leidžia pasirinkti, kiek toli nuo ekrano krašto bus rodomi visi pagalbos tekstai. Jei tekstas netelpa ekrane, pasirink didesnį skaičių. Televizoriaus ekranams 20% paprastai yra tinkamas pasirinkimas. Kompiuterių ekranams dažniausiai tinka 0% ar 5%. Eksperimentuok ir pasirink, kas tau geriausiai tinka.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Jei pasirinkta, kiti vartotojai galės pridėti pasaulius į tavo siuntinių eilę.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Jei pasirinkta, pasauliais, kuriuos atsisiųsi iš kitų žaidėjų, bus automatiškai leidžiama dalintis ir juos galėsi nusiųsti kitiems vartotojams.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Dalinantis pasauliais, automatiškai atsisiųsti visus pasaulius, su žyma "mėgstamiausias".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -380,25 +350,10 @@ Išjungus šią parinktį, kairė pultelio svirtelė bus naudojama kamerai valdy
     <desc>Atstumas, naudojamas tolumo apibrėžimui matymo bei girdėjimo davikliuose. Skaičiai reiškia metrus. Informacijai: žemės kvadratėlio kraštinė yra pusės metro dydžio.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Jei pasirinka, paleidimo metu Kodu tikrins, ar nėra naujesnių programos versijų.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Jei pasirinkta, programa siųs anoniminę informaciją Microsoft kompanijai apie tai, kaip tu naudoji Kodu. Ši informacija padeda mums tobulinti Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Jei pasirinkta, paleidžiant Kodu bus rodomas pradinis video filmukas.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Išjungiant Kodu, paprastai tavo Kodu bendruomenės svetainės prisijungimo informacija bus pamiršta. Jei ši parinktis bus įjungta, bandysime atsiminti prisijungimo informaciją, kad jos nereikėtų įvesti kitą kartą paleidus Kodu.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Tai pagalbinis įrankis žmonėms, kuriantiems mokomąją medžiagą. Kai ši parinktis įjungta, peržiūrint pamoką, ekrane bus rodoma ir programos derinimui reikalinga informacija.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

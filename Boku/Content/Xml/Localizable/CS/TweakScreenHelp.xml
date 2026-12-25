@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -49,13 +49,6 @@ Mějte na paměti, že snadno můžete vyčerpat dostupné zdroje světa a klono
   <helpText id="MaxCreated">
     <desc>
 Počet naklonovaných objektů, které lze během hraní vytvořit je omezený. Klony, které vytvoříte při editaci, se nepočítají, limit je pouze na objekty, které vytvoří jiné objekty při spuštěné hře.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Nastavte chování kamery v závislosti na tomto objektu. Běžně kamera sleduje objekt ovládaný hráčem.
-Pokud vyberete možnost "Vždy", kamera vždy bude následovat tento objekt. Pokud máte více objektů s tímto nastavením, kamera se bude snažit zobrazit je všechny.
-Pokud vyberete možnost "Nikdy", kamera bude ignorovat objekt ve chvíli, kdy bude ovládán hráčem.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -132,10 +125,6 @@ Každý objekt má omezený počet výstřelů a nemůže vystřelit znovu, doku
     <desc>Chodit po vodě. Vypnutí této možnosti způsobí, že se postavy potopí.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Nastavíte vzdálenost, na kterou mohou postavy slyšet jiné. Nezmění schopnost slyšet aktuální postavy.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Nastavíte vzdálenost, na kterou mohou postavy slyšet jiné. Nezmění schopnost slyšet aktuální postavy.</desc>
   </helpText>
@@ -152,9 +141,6 @@ Každý objekt má omezený počet výstřelů a nemůže vystřelit znovu, doku
   </helpText>
   <helpText id="ReScale">
     <desc>Zvětšíte nebo zmenšíte velikost. Hodnota 1.0 na měřítku odpovídá normální velikosti.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Pokud něco zahlédnete, pamatujete si to několik dalších sekund, jako kdybyste to stále viděli.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Ovlivníte intenzitu vyzářeného světla touto postavou. Mějte na paměti, že nelze osvítit jiné postavy.</desc>
@@ -183,7 +169,7 @@ Každý objekt má omezený počet výstřelů a nemůže vystřelit znovu, doku
     
 Míč, Mrak, Letadlo, Světlo, Podšálek, Balón, Bludička a Raketa mohou projít touto překážkou.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Zobrazí historii lidí, kteří upravili tento svět.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -200,7 +186,7 @@ Možnost "Volná" je výchozí ponechá kameře volnost, pokud není naprogramov
     <desc>Nastavíte pozici kamery při spuštění hry. Pro použití, přesuňte kameru na místo, kde ji při spuštění hry chcete mít, otevřete Nastavení světa a zaškrtněte políčko.
 Pokud chcete pozici změnit později, stisknutím &lt;x&gt; se přepnete do režimu, ve kterém upravíte pozici kamery.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Nastavíte intenzitu houpání kamery při sledování uživatelem ovládané postavy.</desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -278,7 +264,7 @@ Vypnuto: skóre se vynuluje při načtení nového levelu
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Zobrazí/Skryje virtuální ovladač.</desc>
   </helpText>
 
@@ -318,11 +304,11 @@ Vypnuto: skóre se vynuluje při načtení nového levelu
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Umožní vypnutí bublinových nápověd.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Umožní vypnutí tipů. Tipy jsou zobrazovány ve chvíli, kdy systém detekuje situaci, která by mohla způsobit problém.
 Při zobrazení tipu dostanete možnost jeho vypnutí.</desc>
   </helpText>
@@ -332,44 +318,28 @@ Při zobrazení tipu dostanete možnost jeho vypnutí.</desc>
 Vypnutí dále způsobí, že levá analogová páčka bude sloužit pro ovládání kamery a pro výběr nástroje musíte použít směrový kříž nebo spouštěč.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Tímto zajistíte obnovení dříve vypnutých tipů a znovu se budou zobrazovat.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Nastavíte množství zobrazené nápovědy v levém horním rohu obrazovky.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Stisk analogové páčky nahoru pro pohyb dolů.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Stisk analogové páčky vlevo pro pohyb vpravo.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Stisk analogové páčky nahoru pro pohyb kamery nahoru.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Stisk analogové páčky vlevo pro pohyb kamery vpravo.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Pojem "overscan" určuje množství oříznutého obrazu od krajů obrazovky. Množství závisí na zobrazovacím zařízení a jeho připojení. Posuvník vám umožní nastavit vzdálenost od středu obrazovky. Pokud je obraz oříznut, zkuste vyšší hodnotu. Pro skleněné TV je obecně vhodné 20 %, zatímco na PC monitorech hodnota 0 nebo 5%.  Experimentujte pro dosažení nejlepšího výsledku.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Pokud vyberete tuto možnost, další uživatelé budou moci přidat světy do vaší fronty stahování.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Pokud vyberete tuto možnost, světy, které stáhnete od ostatních hráčů, budou automaticky označeny jako sdílené a připraveny pro stažení v budoucích sdílených relacích.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Ve sdílené relaci automaticky stahovat světy označené tagem "Oblíbené".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -379,26 +349,11 @@ Vypnutí dále způsobí, že levá analogová páčka bude sloužit pro ovlád�
   <helpText id="FarAwayDistance">
     <desc>Rozsah použitý pro "Filtr na dálku" používaný pro senzory zraku a sluchu. Jednotky jsou v metrech. Příklad: Dlaždice terénu má úhlopříčně půl metru.</desc>
   </helpText>
-
-  <helpText id="CheckForUpdates">
-    <desc>Pokud vyberete tuto možnost, při spuštění Kodu dojde ke kontrole aktualizací.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Pokud vyberete tuto možnost, Kodu bude odesílat anonymní informace o používání Kodu do Microsoftu. Tyto informace pomáhají vylepšit Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Pokud vyberete tuto možnost, při příštím spuštění Kodu bude přehráno seznamovací video.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Standardně budou vaše přihlašovací údaje k webu komunity Kodu při ukončení Kodu zapomenuty. Pokud je toto nastavení zapnuto, budeme se snažit, aby vaše přihlášení bylo platné napříč všemi relacemi Kodu.</desc>
-  </helpText>
   
   <helpText id="ShowTutorialDebug">
     <desc>Toto je pomůcka pro ty, kteří vytvářejí vlastní výukové lekce. Zapnutím této možnosti se po spuštění výukové lekce zobrazí informace o ladění.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

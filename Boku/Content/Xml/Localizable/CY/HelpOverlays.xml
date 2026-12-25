@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Gwasgwch   <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol.</bottom>
+    <bottom mid="false">Gwasgwch   <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol.</bottom>
 
     <keyMouseBottom>Gwasgwch [Esc] i ddychwelyd i'r ddewislen blaenorol.</keyMouseBottom>
     <touchBottom>Tapiwch fan hyn i ddychwelyd i'r ddewislen blaenorol.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Gwasgu <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol</bottom>
+    <bottom mid="false">Gwasgu <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol</bottom>
 
     <keyMouseBottom>Gwasgwch [Esc] i ddychwelyd i'r ddewislen blaenorol.</keyMouseBottom>
     <touchBottom>Tapiwch yma i ddychwelyd i'r ddewislen flaenorol.</touchBottom>
@@ -1282,26 +1282,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Gosodiadau</x>
-    <a>Gosod Yma</a>
-    <leftTrigger>Torri</leftTrigger>
-    <rightTrigger>Clonio</rightTrigger>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <dpadVertical>Symud i fyny/i lawr</dpadVertical>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Rhaglenni</y>
@@ -1315,27 +1295,6 @@
     <rightStick>Cylchdroi'r Camera</rightStick>
     <leftShoulder>Chwyddo allan</leftShoulder>
     <rightShoulder>Chwyddo mewn</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Gosodiadau</x>
-    <b>Dewislen Teclyn</b>
-    <a>Codi i fyny</a>
-    <leftTrigger>Torri</leftTrigger>
-    <rightTrigger>Clonio</rightTrigger>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <dpadVertical>Newid Maint</dpadVertical>
-    <leftStick>Symud Cwrswr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2516,23 +2475,6 @@
       &lt;touchHold&gt; Opsiynau
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Addasu Gosodiadau Byd</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Addasu Gosodiadau Gwrthrych</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2555,16 +2497,6 @@
     <x></x>
     <b>Gadael</b>
     <a>Newid</a>
-    <dpadVertical>Newid Eiddo</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Gadael</b>
-    <a></a>
-    <dpadHorizontal>Chwith/De i Newid</dpadHorizontal>
     <dpadVertical>Newid Eiddo</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2690,3 +2622,4 @@
   </overlay>
 
 </XmlOverlayData>
+

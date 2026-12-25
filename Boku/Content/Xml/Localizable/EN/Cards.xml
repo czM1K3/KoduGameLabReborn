@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
     <gamepad label="gamepad">Allow a player to control a character.  Specify button, trigger, or stick, and optionally player.</gamepad>
@@ -18,10 +18,10 @@
     <water label="on water">React to different types of water.</water>
     <path label="on path">React when on a road or fence.</path>
     <beamed label="beamed">React to when a Mars rock type has been beamed.</beamed>
-    <inspected  label="inspected">React to when a Mars rock type has been inspected.</inspected>
+    <inspected label="inspected">React to when a Mars rock type has been inspected.</inspected>
     <scanned label="scanned">React to when an unknown rock has been scanned in order to reveal it.</scanned>
-    <endofpath  label="end of path">React to when you have reached the end of a path</endofpath>
-    <endofpathnonmover  label="end of path">React to when another character reaches the end of a path</endofpathnonmover>
+    <endofpath label="end of path">React to when you have reached the end of a path</endofpath>
+    <endofpathnonmover label="end of path">React to when another character reaches the end of a path</endofpathnonmover>
     <always label="always">Do something all the time. Optional.</always>
   </sensor>
   <filter>
@@ -197,10 +197,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X Button">React to touching on-screen button X.</controllerButton_X>
-      <controllerButton_Y label="Y Button">React to touching on-screen button Y.</controllerButton_Y>
-      <controllerButton_A label="A Button">React to touching on-screen button A.</controllerButton_A>
-      <controllerButton_B label="B Button">React to touching on-screen button B.</controllerButton_B>
 
     </touch>
     
@@ -774,7 +770,6 @@
         <any label="misc">Any miscellaneous sound.</any>
         <countdown_beep label="countdown">A beep countdown sound.</countdown_beep>
         <countdown_alarm label="alarm countdown">An urgent beep countdown.</countdown_alarm>
-        <epic_stinger label="epic stinger">An epic stinger sound.</epic_stinger>
         <epic_stinger_a label="epic stinger a">An epic stinger sound.</epic_stinger_a>
         <epic_stinger_b label="epic stinger b">An epic stinger sound.</epic_stinger_b>
         <firepoof label="fire poof">Fire ignition sound.</firepoof>
@@ -797,7 +792,6 @@
         <whistlereferee label="whistle">Referee whistle sound.</whistlereferee>
       </misc>
       <tower>
-        <any label="tower">Sounds added for tower defense gameplay.</any>
         <air_raid_siren label="air raid siren">An air raid siren sound.</air_raid_siren>
         <bomb_fall label="bomb fall">An falling bomb sound.</bomb_fall>
         <stun_fire label="stun fire">Turret stun fire sound.</stun_fire>
@@ -912,7 +906,6 @@
     <switchtask label="switch">Change to a different page. Only rules on the current page are applied. Pages are really handy for changing behavior.</switchtask>
     <inlinetask label="inline">At runtime this will include all the programming from another page here.  This is handy for kode that you want on several pages since you can type it in once, and then inline it wherever you need it.</inlinetask>
     <nextlevel label="next level">Load the next level. Useful for multi-level games!</nextlevel>
-    <prevlevel label="previous level">Load the previous level. Useful for multi-level games!</prevlevel>
     <waterraise label="raise water">Raise the water level under this object.</waterraise>
     <waterlower label="lower water">Lower the water level under this object.</waterlower>
     <setwater label="set water">Sets the water type under this object.</setwater>
@@ -1009,7 +1002,6 @@
     <directions label="direction" />
     <filters>
       <directions label="direction" />
-      <touchbuttons label="buttons" />
       <touchGuiButtons label="Buttons" />
       <gestures label="gestures" />
     </filters>
@@ -1043,7 +1035,6 @@
     
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
     <settingsfilters label="settings" />
@@ -1051,3 +1042,4 @@
   </group>
 
 </Tiles>
+

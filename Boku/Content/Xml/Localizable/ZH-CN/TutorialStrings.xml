@@ -45,27 +45,9 @@
       <mouseText>点选 [说明]。</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>选取 [分享]，然后按 &lt;a&gt;。</gamepadText>
-      <mouseText>点选 [分享]。</mouseText>
-    </Crumb>
-
 	<!--  From SharingHub -->
-	<Crumb id="SharingSession0">
-      <gamepadText>按下 &lt;start&gt; 以进入分享阶段。</gamepadText>
-      <mouseText>按下 &lt;enter&gt; 或点选开门以进入分享阶段。</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>按下 &lt;b&gt; 以回到主选单。</gamepadText>
-      <mouseText>按下 &lt;esc&gt; 以回到主选单。</mouseText>
-    </Crumb>
 
 	<!--  From SharingSession -->
-	<Crumb id="SharingHub1">
-      <gamepadText>按下 &lt;back&gt; 以退出分享阶段。</gamepadText>
-      <mouseText>按下 &lt;esc&gt; 以退出分享阶段。</mouseText>
-    </Crumb>
 
 	<!--  From OptionsMenu  -->
 	<Crumb id="MainMenu1">
@@ -96,11 +78,6 @@
     <Crumb id="HomeMenu1">
       <gamepadText>按下 &lt;b&gt; 以回到首页菜单。</gamepadText>
       <mouseText>按下 [esc] 以回到首页菜单。</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>按下 &lt;b&gt; 以回到主选单。</gamepadText>
-      <mouseText>按下 [esc] 以回到主选单。</mouseText>
     </Crumb>
 
 	<!--  ToolMenu from any tool to every other. Gamepad only.  -->
@@ -431,11 +408,6 @@
       <mouseText>单击载入世界。</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>选取与朋友分享。</gamepadText>
-      <mouseText>单击与朋友分享。</mouseText>
-    </Crumb>
-
 	<!-- Into Add Item -->
 	<Crumb id="AddItem0">
       <gamepadText>移动光标至你想增加新对象的位置，再按下 &lt;a&gt;。</gamepadText>
@@ -492,3 +464,4 @@
 
   </Crumbs>
 </CrumbList>
+

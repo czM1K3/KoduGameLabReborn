@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Ballong</balloon>
     <bigYucca1>Tre</bigYucca1>
-    <bigYucca2>Tre</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Ammunisjon</bullet>
     <cloud>Sky</cloud>
@@ -27,7 +26,6 @@
     <jet>Jet</jet>
     <light>Lys</light>
     <mine>Mine</mine>
-    <missile>Missil</missile>
     <popsy>Popsy</popsy>
     <puck>Puck</puck>
     <pushPad>Push Pad</pushPad>
@@ -45,11 +43,9 @@
     <swimFish>Fisk</swimFish>
     <turtle>Skilpadde</turtle>
     <terraCannon>Kanon</terraCannon>
-    <vlogster>Vlogster</vlogster>
     <wayPoint>Sti</wayPoint>
     <windBlimp>Luftskip</windBlimp>
     <wisp>Wisp</wisp>
-    <pipe>Rør</pipe>
     <pipestraight>Rett rør</pipestraight>
     <pipecross>Rørkryss</pipecross>
     <pipecorner>Hjørnerør</pipecorner>
@@ -96,32 +92,14 @@
     <new>NY VERDEN</new>
     <play>LAST INN VERDEN</play>
     <import>LES INN FRA SKRIVEBORD</import>
-    <importWorldsCommitButtonText>Last verdner</importWorldsCommitButtonText>
-    <learning>TRENING</learning>
-    <share>DEL</share>
     <options>ALTERNATIVER</options>
     <help>HJELP</help>
     <exit>AVSLUTT KODU</exit>
-    <storageWarn>Sett tilbake fyttbart minne og trykk A for å prøve på nytt.</storageWarn>
-    <storageAction> Fortsett</storageAction>
-    <storageFailed>
-      Flyttbart minne feilet.
-      Start Kodu på nytt.
-    </storageFailed>
-    <storageFailedAction>Avslutt Kodu</storageFailedAction>
-    <corruptStorageMessage>Valgt lagringsområde virker ikke. Velg ett annet.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu krever ett lagringsområde for å kunne kjøre. Vennligst velg ett.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Kodu har krasjet! Skal vi forsøke å gjennskape din veden?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Du er logget på som </webSignOutMessage0>
-    <webSignOutMessage1>.  Vil du logge ut?</webSignOutMessage1>
-    <newWebSite>Hei!  Vi har ett nytt nettsted hvor du kan dele dine verdner.  Klikk her for å sjekke det ut.</newWebSite>
-    <continueToMain>Klikk hvor som helst for å fortsette til hovedmenyen.</continueToMain>
     <paused>Kodu venter.  Gjennopprett til full bredde for å starte igjen.</paused>
   </mainMenu>
 
   <programming>
     <page>Side</page>
-    <defaultSayString></defaultSayString>
     <back>Tilbake</back>
     <save>Lagre</save>
     <fullScreen>Fullskjerm</fullScreen>
@@ -130,9 +108,6 @@
 
     <triggerAtBeginning>Når jeg hører.</triggerAtBeginning>
     <triggerAtEnd>Etter at jeg har hørt.</triggerAtEnd>
-    
-    <titleXbox>Programmering</titleXbox>
-    <sayStringPromptXbox>Skriv in  tekst</sayStringPromptXbox>
 
     <when>NÅR</when>
     <do>UTFØR</do>
@@ -152,28 +127,12 @@
   <miniHub>
     <minihub>"Hjem"-meny</minihub>
     <emptyLevel>Ny verden</emptyLevel>
-    <unlock>Lå opp fullversjon</unlock>
     <reset>Spill verden</reset>
     <edit>Endre verden</edit>
     <save>Lagre min verden</save>
-    <share>Del min verden</share>
     <load>Last inn verden</load>
-    <sharing>Del med venner</sharing>
-    <publish>Del på nett</publish>
     <print>Skriv ut kode for brett</print>
-    <options>Alternativer</options>
     <quit>Tilbake til hovedmeny</quit>
-
-    <shareSuccessMessage>Din verden er delt på KoduGameLab and Socl.   Gå til disse sidene og se "My Worlds" under Community for å se dine verdner.</shareSuccessMessage>
-    <noSharingMessage>Deleing er ikke tilgjengelig for øyeblikket.</noSharingMessage>
-    <oldBuildMessage>En ny versjon av Kodu er tilgjengelig.  Du må oppgradere før du kan koble det til våre nettsamfunn.</oldBuildMessage>
-    <newBuildMessage>En ny versjon av Kodu er tilgjengelig.  Lukk Kodu og installer den nye versjonen.</newBuildMessage>
-
-    <signedInMessage>Deling vil lagre til KoduGameLab og Socl.  Du er logget inn som: </signedInMessage>
-    <signedOutMessage>Deling vil lagre til KoduGameLab og Socl.  Du er ikke pålogget. Ønsker du å logge in?</signedOutMessage>
-    <signInFailedMessage>Pålogging feilet.</signInFailedMessage>
-
-    <signedOutLikeCommentMessage>"Like" og kommentarer blir lagret på KoduGameLab and Socl.  Du må logge på først.</signedOutLikeCommentMessage>
 
   </miniHub>
 
@@ -225,107 +184,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>GÅ INN INN DELINGDROM</startSharing>
-    <withYourHomies>(Inviter venner nedenfor først)</withYourHomies>
-    <cmdInvite>INVITER</cmdInvite>
-    <cmdJoin>DELTA</cmdJoin>
-    <cmdStart>START</cmdStart>
-    <statusJoined>DU DELTAR</statusJoined>
-    <statusJoining>DELTAR</statusJoining>
-    <statusJoinable>HOPP INN!</statusJoinable>
-    <statusInvited>INVITER</statusInvited>
-    <statusSharing>DELER</statusSharing>
-    <statusOffline>Ikke tilkoblet</statusOffline>
-    <presenceSharing>Deler</presenceSharing>
-    <presenceInvitedYou>Inviterte deg</presenceInvitedYou>
-    <presenceAtShareHub>På delt Hub</presenceAtShareHub>
-    <presenceConnectedToYou>Koblet til deg</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Går inn i delt rom, vennligst vent...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Åpner "invitert" skjerm, vennligst vent...</messageOpeningInviteGuide>
-
-    <invite>Inviter vennter til å dele med deg (Eller bli med i eksisterende deling)</invite>
-    <friend>venn</friend>
-    <friends>venner</friends>
-    <invited>invitert</invited>
-    <start>Trykk start &lt;start&gt; to launch your sharing session.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>LOKAL</localTitle>
-    <sharingTitle>DELING</sharingTitle>
 
     <noMatch>Du fant ingen verdner med ditt søk</noMatch>
     <noLevels>Ingen verdner funnet</noLevels>
     <searching>Søker...</searching>
-    <waitingForOthers>Venter på andre...</waitingForOthers>
-    <yourHost>Din maskin:</yourHost>
-    <gamerCountFmt>Delete med {0} spillere</gamerCountFmt>
-
-    <myWorldsTab>Mine verdner</myWorldsTab>
-    <starterWorldsTab>Starter verdner</starterWorldsTab>
-    <downloadsTab>Nedlastinger</downloadsTab>
-    <missionsTab>Oppdrag</missionsTab>
-
-    <deleteWorld>Slett verden</deleteWorld>
-    <oldSortBy>Sorter etter </oldSortBy>
-    <world>Verden</world>
-    <oldCreator>Eier</oldCreator>
     <date>Dato</date>
-    <worldCount> Verden</worldCount>
-    <worldsCount> Verdner</worldsCount>
-    <separator>|</separator>
 
     <title>TITTEL</title>
     <tags>Merkelapper</tags>
     <creator>EIER</creator>
     <description>BESKRIVELSE</description>
-    <rating>RANGERING</rating>
-    <vote>STEMME</vote>
-    <share>Dele</share>
-    <unshare>Fjern deling</unshare>
     <editTags>Endre merkelapper</editTags>
-    <sendTo>Send til &gt;</sendTo>
     <delete>Slett</delete>
-    <like>Lik</like>
-    <comments>Kommentarer</comments>
-    <signInToComment>Logg på for å kommentere</signInToComment>
-    <addAComment>Legg til en kommentar</addAComment>
-    <noComments>Bli den første til å kommentere!</noComments>
-    <commentBy>Kommentert av</commentBy>
-    <signedInAs>Logget på som</signedInAs>
     <sortBy>Sorter:</sortBy>
-    <showOnly>Vis:</showOnly>
     <authoredBy>av</authoredBy>
-    <actions>Handlinger</actions>
     <playLevel>Spill</playLevel>
     <editLevel>Endre</editLevel>
     <export>Eksporter</export>
     <exportDialogTitle>Hvor ønsker du å eksportere din fil til?</exportDialogTitle>
     <exportMultiDialogTitle>Hvor ønsker du å eksportere din fil til? (Inklusivt alle vedlagte brett)?</exportMultiDialogTitle>
-    <exportPackageString>[Pakke]</exportPackageString>
     <videoOut>Video ut</videoOut>
-    <download>Last ned</download>
-    <downloads>Nedlastinger</downloads>
     <attach>Vedlegg</attach>
     <back>Tilbake</back>
-    <scroll>Bla V/H</scroll>
-    <moreLikeThis>Mer som dette</moreLikeThis>
-    <previousPage><![CDATA[< Side]]></previousPage>
-    <nextPage><![CDATA[Side >]]></nextPage>
-    <thumbsUp>Liker &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Fjern liker &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Rapporter&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Fjern flagging &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Vis på Socl </viewOnSocl>
-    <viewOnKoduGameLab> Vis på KoduGameLab </viewOnKoduGameLab>
-
-    <tag>Merkelapp</tag>
-    <puzzle>Oppgave</puzzle>
-    <adventure>Eventyr</adventure>
-    <other>Annet</other>
-
-    <showSharing>Venner</showSharing>
     <showMyWorlds>Mine verdner</showMyWorlds>
     <showDownloads>Nedlastinger</showDownloads>
     <showLessons>Leksjoner</showLessons>
@@ -336,20 +220,13 @@
     <sortDate>Dato</sortDate>
     <sortCreator>Eier</sortCreator>
     <sortTitle>Tittel</sortTitle>
-    <sortRating>Rangering</sortRating>
     <sortRank>Brett</sortRank>
-
-    <sharingCloseSessionConfirmMessage>Lukk delt rom? Alle brukere vil bli kastet ut.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Lukk delt rom? Alle pågående nedlastinger vil bli avbrutt.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Delingsrom lukket. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Laster verden, vennligst vent...</loadingLevelMessage>
     <deletingLevelMessage>Sletter verden, vennligst vent...</deletingLevelMessage>
-    <exportingLevelMessage>Eksporterer verden, vennligst vent...</exportingLevelMessage>
 
     <levelNotFirstMessage>Dette brettet har andre brett linket til seg. Vil du åpne det første brettet i rekka?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Dette brettet er i en kjede av brett som har ødelagte linker - Ikke alle brettlinker vil fungere..</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Dette brettet er med i en kjede av brett som er for lang. Du må fjerne noen brett for å legge til nye.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Sirkulær linking mellom brett er ikke tillatt. Vennligst velg ett brett som ikke allerede er med i linke kjeden.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Dette brettet blir allerede linket til.  Ved å fortsette så slettes all tidligere linking.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Nytt navn eller versjon er oppdaget.
@@ -358,11 +235,6 @@
     <brokenLevelExportMessage>Dette brettet har ødelagte linker.  Vennligst rett feil eller fjern linking før eksportering.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Dette brettet har ødelagte linker.  Vennligst rett feil eller fjern linking før deling.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Dette brettet har vedlagte linkede brett.  Alle slike vedlegg vil bli lastet ned.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Dette brettet har vedlagte linkede brett.  Ved å dele dette brettet blir alle vedlagte brett også delt. Fortsette?</confirmLinkedShareMessage>
-    
-    <sendToAll>Send til alle</sendToAll>
-
-    <updateAvailableMessageFmt>En Kodu Game Lab uppdater er tilgjengelig! For å dele {0} må du avslutte Kodu og laste ned den nye versjonen.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -371,30 +243,12 @@
     <previousLevelNotFound>En "Forrige brett" brlikke har blitt kjørt, men "Forrige brett" egenskapen er ikke gyldig eller mangler.  Vennligs oppdater linken eller forsøk å laste med brettet på nytt.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Velg verden</title>
-    <attach>Legg ved</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Du er logget tu</clientSignedOut>
-    <hostEndedSession>Serveren avsluttet økten</hostEndedSession>
-    <removedByHost>Serveren kastet deg ut</removedByHost>
-    <disconnected>Koblet fra</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Eksempel</sampleTool>
-    <paintMaterialTool>Endre materiale</paintMaterialTool>
     <heightMapTool>Hev/Senk</heightMapTool>
-    <deleteTool>Slett materiale</deleteTool>
     <noiseTool>Ujenv/Glatt</noiseTool>
-    <hillTool>Bakketopp</hillTool>
-    <minMaxTool>Brett</minMaxTool>
     <levelTool>Brett</levelTool>
     <addTool>Materiale</addTool>
     <waterAdd>Vann</waterAdd>
-    <roadTool>Sti</roadTool>
     <delObjTool>Slett ting</delObjTool>
     <tooManyLights>Beklager, du kan ikke legge til flere lys. Maks 8 lys per verden.</tooManyLights>
     <balloonText>
@@ -503,9 +357,7 @@
 
   <editObjectParams>
     <help>Hjelp</help>
-    <ok>OK</ok>
     <back>Tilbake</back>
-    <moreInfo>Trykk &lt;y&gt; for mer informasjon.</moreInfo>
     <pushRange>Pressområde</pushRange>
     <pushStrength>Pressstyrke</pushStrength>
     <lightrange>Lysområde</lightrange>
@@ -515,7 +367,6 @@
     <maxCreated>Maks opprettet</maxCreated>
     <mute>Stille</mute>
     <stayAboveWater>Hold over vann</stayAboveWater>
-    <loudness>Lydstyrke</loudness>
     <hearing>Hørsel</hearing>
     <nearByDistance>Nærområde</nearByDistance>
     <farAwayDistance>Fjernområde</farAwayDistance>
@@ -534,7 +385,6 @@
     <verticalSpeedMultiplier>Fart sidlengs</verticalSpeedMultiplier>
     <bounciness>Sprettenhet</bounciness>
     <friction>Motstand</friction>
-    <memoryLifetime>Levetid i minne</memoryLifetime>
 
     <blipDamage>Slagskade</blipDamage>
     <blipReloadTime>"Ladetid" mellom slag</blipReloadTime>
@@ -560,11 +410,6 @@
     <displayLOP>Feilskøk synsfelt og lyd/hørsel</displayLOP>
     <displayCurrentPage>Vis gjeldende side med programmering.</displayCurrentPage>
 
-    <cameraFollow>Kamere "følg etter" modus</cameraFollow>
-    <cameraFollowUserControlled>Kun hvis kontrollert av bruker</cameraFollowUserControlled>
-    <cameraFollowAlways>Alltid</cameraFollowAlways>
-    <cameraFollowNever>Aldri</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -582,31 +427,19 @@
     <invertXAxis>Snu virkemåten for svinge-spaken for roboten til  </invertXAxis>
     <invertCamY>Snu virkemåten for kameraets Opp/Ned spak til </invertCamY>
     <invertCamX>Snu virkemåten for kamera vinkel spaken til </invertCamX>
-    <overscan>Overskanning %</overscan>
     <terrainSpeed>Terreng endringshastighet</terrainSpeed>
     <uiVolume>Volum brukergrensesnitt</uiVolume>
     <foleyVolume>Effektvolum</foleyVolume>
     <musicVolume>Musikkvolum</musicVolume>
-    <acceptSentLevels>Deling: Bekreft før sending av verden</acceptSentLevels>
-    <autoReshareLevels>Deling: Automatisk del på nytt etter endringer</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Deling: Automatisk last ned favoritter</autoDownloadFavoriteLevels>
-    <checkForUpdates>Se etter oppdateringer ved oppstart</checkForUpdates>
-    <sendInstrumentation>Samle inn brukerstatestikk</sendInstrumentation>
     <viewCodeOfConduct>Regler for god oppførlsel</viewCodeOfConduct>
     <viewPrivacyStatement>Personvern</viewPrivacyStatement>
     <viewEULA>Sluttbruker lisensavtale</viewEULA>
     <viewButtonLabel>Visning</viewButtonLabel>
-    <showIntroVideo>Vis video ved oppstart</showIntroVideo>
-    <persistWebLogin>Husk nettside pålogging</persistWebLogin>
     <showTutorialDebug>Vis feilsøkingsinfo i forbindelse med veiledninger.</showTutorialDebug>
     <changeLanguageMessage>Etter å ha endret språk må Kodu restartes. Ønsker du å restarte?</changeLanguageMessage>
     <noContinue>Nei, fortsett</noContinue>
     <yesQuitKodu>Ja, avslutt Kodu</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Nye oppdager har blitt lagt til ditt nedlastingsområde.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Endre denne verdenen</edit>
@@ -616,14 +449,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Skriv inn navnet til den nye verdenen:</newNamePrompt>
     <saveChangesPrompt>Lagre endringer?</saveChangesPrompt>
     <deletePrompt>Slett denne verdenen?</deletePrompt>
     <deleteLinkedPrompt>Denne verdenen er knyttet til andre brett. Sletter man denne vil linker også slettes. Vil du slette?</deleteLinkedPrompt>
     <linkedLevelExport>Denne verdenen er knyttet til andre brett. Alle linkede brett vil bli eksportert.</linkedLevelExport>
     <levelExported>Brettet ble eksporter til : </levelExported>
     <logonPrompt>Oppgi ditt brukernavn.  Dette kommer til å bli brukt som 'Eier' på brett du lager.</logonPrompt>
-    <reportAbusePrompt>Ønsker du å rapportere dette brettet som frastøtende?</reportAbusePrompt>
     <save>Lagre</save>
     <back>Tilbake</back>
     <ok>OK</ok>
@@ -632,13 +463,7 @@
     <cancel>Avbryt</cancel>
     <discard>Glem endringer</discard>
     <delete>Slett</delete>
-    <quitKodu>Avslutt Kodu</quitKodu>
-    <resume>Gjenoppta</resume>
-    <upload>Last opp</upload>
-    <uploadAnonymous>Anonym</uploadAnonymous>
-    <signIn>Logg inn</signIn>
     <signOut>Logg ut</signOut>
-    <changeUser>Bytt bruker</changeUser>
     <yes>Ja</yes>
     <no>Nei</no>
   </textDialog>
@@ -1117,15 +942,12 @@
     <noLabel>Blank</noLabel>
     <create>Opprett en eksempel karakter</create>
     <choose>Velg</choose>
-    <noExamples>Det er ingen eksempler for dette prosjketet.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Sett inn</insert>
     <examples>Eksempel</examples>
     <change>Endre</change>
     <add>Legg til </add>
-    <remove>Fjern</remove>
     <group>Grupper</group>
     <groupDesc><![CDATA[Trykk <a> for mer...]]></groupDesc>
 
@@ -1139,9 +961,7 @@
     <change>Endre</change>
     <save>Lagre</save>
     <cancel>Avbryt</cancel>
-    <quickSave>Lagre</quickSave>
     <name>Navn : </name>
-    <creator>Eier : </creator>
     <description>Beskrivelse : </description>
     <version>v</version>
     <tags>Merkelapper :</tags>
@@ -1152,17 +972,9 @@
     <back>Tilbake</back>
     <incrementVersion>Øk &amp; lagre</incrementVersion>
 
-    <titleXbox>Lagre verden</titleXbox>
-    <namePromptXbox>Skriv inn ett navn på din nye verden.</namePromptXbox>
-    <creatorPromptXbox>Skriv inn eieren av denne nye verdenen.</creatorPromptXbox>
-    <descriptionPromptXbox>Skriv en beskrivelse av denne verdenen.</descriptionPromptXbox>
-    <descriptionPromptPC>Klikk her og skriv en beskrivelse med ditt tastatur</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Du må ha inn minst en kontroller for å spille Kodu. Vennligst koble til en kontroller.</noControllerMoron>
-    <noControllerAction> Fortsett</noControllerAction>
     <unPluggedMoron>En kontroller ble koblet fra. Trykk A knappen når du er klar til å fortsette.</unPluggedMoron>
     <unPluggedAction> Fortsett</unPluggedAction>
   </gamePadInputDialog>
@@ -1247,23 +1059,12 @@
     
   </toast>
 
-  <error>
-    <xna2required>Kodu krever XNA version 3.0 for å kunne kjøre.  Vennligs installer oppdateringen på nytt og prøv igjen.</xna2required>
-    <outOfDiskSpace>Feil ved lagring. Disken er full.  Vennligs rydd litt på disken din og prøv igjen.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 kompabilitet</noncomplianttouch_title>
     <noncomplianttouch>Vi har oppdaget en ikke Windows 8 kompatibelt bevegelsesskjerm. Det kan forekomme at ikke alle Kodu gestures kommer til å bli i gjenkjent.
 
 Du bør bruke en annen maskin, eller skrive om programmet til å ikke bruke skjermberøring.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>Optimaliserer data - Vennligst vent</pack>
-    <unpack>Pakker ut data - Vennligst vent</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Alle</all>
@@ -1290,24 +1091,5 @@ Du bør bruke en annen maskin, eller skrive om programmet til å ikke bruke skje
     <myWorlds>Mine verdner</myWorlds>
     <downloads>Nedlastinger</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} logger inn.</isJoiningFmt>
-    <hasJoinedFmt>{0} har blitt medlemmer.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} har blitt med, men bruker eldre versjon av Kodu som ikke kan dele med deg.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} har logget ut.</hasLeftFmt>
-    <isDownloadingFmt>{0} laster ned '{1}' fra {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} er ferdig med å laste ned '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} er invitert.</invitedFmt>
-    <noOneInvited>Ingen venner er blitt invitert. Trykk &lt;B&gt; for å invitere venner.</noOneInvited>
-    <startedSharingFmt>{0} startet deling '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} stoppet deling '{1}'.</stoppedSharingFmt>
-    <hostEntered>Server har logget på.</hostEntered>
-    <waitingForHost>Venter på at server skal logge på.</waitingForHost>
-    <levelSentToMeFmt>{0} sendte deg '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Du køet '{0}' for nedlasting vha. {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} har allerede '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>En Kodu oppgradering er tilgjengelig! Last ned å instellere denne for å dele med {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

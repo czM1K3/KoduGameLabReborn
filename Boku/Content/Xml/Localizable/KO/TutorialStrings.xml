@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -45,27 +45,9 @@
       <mouseText>HELP를 클릭하세요.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>'공유'를 선택한 후 &lt;a&gt;를 누르세요.</gamepadText>
-      <mouseText>'공유'를 클릭하세요.</mouseText>
-    </Crumb>
-
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>&lt;start&gt;를 눌러 공유 세션으로 진입하세요.</gamepadText>
-      <mouseText>&lt;enter&gt;를 누르거나 오픈 도어를 클릭하여 공유 세션으로 진입하세요.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>&lt;b&gt;를 눌러 메인 메뉴로 돌아가세요.</gamepadText>
-      <mouseText>&lt;esc&gt;를 눌러 메인 메뉴로 돌아가세요.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>&lt;back&gt;을 눌러 공유 세션을 종료하세요.</gamepadText>
-      <mouseText>&lt;esc&gt;를 눌러 공유 세션을 종료하세요.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -96,11 +78,6 @@
     <Crumb id="HomeMenu1">
       <gamepadText>&lt;b&gt;를 눌러 홈 메뉴로 돌아가세요.</gamepadText>
       <mouseText>&lt;esc&gt;를 눌러 홈 메뉴로 돌아가세요.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>&lt;b&gt;를 눌러 메인 메뉴로 돌아가세요.</gamepadText>
-      <mouseText>&lt;esc&gt;를 눌러 메인 메뉴로 돌아가세요.</mouseText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
@@ -431,11 +408,6 @@
       <mouseText>월드 불러오기를 클릭하세요.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>친구와 공유하기를 선택하세요.</gamepadText>
-      <mouseText>친구와 공유하기를 클릭하세요.</mouseText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>새로운 물체를 추가하고 싶은 위치에 커서를 이동한 후 &lt;a&gt;를 누르세요.</gamepadText>
@@ -492,3 +464,4 @@
 
   </Crumbs>
 </CrumbList>
+

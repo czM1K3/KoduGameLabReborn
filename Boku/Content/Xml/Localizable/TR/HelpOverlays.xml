@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false"><![CDATA[<back>]]></bottom>
 
     <keyMouseBottom>Önceki menüye dönmek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Önceki menüye dönmek için buraya dokun.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false"><![CDATA[<back>]]></bottom>
 
     <keyMouseBottom>Önceki menüye dönmek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Önceki menüye dönmek için buraya dokun.</touchBottom>
@@ -750,12 +750,12 @@ _
     <x></x>
     <b></b>
     <a>Oyunu Başlat</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
 
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Oyunu Başlat</bottom>
 
     <keyMouse>
@@ -776,12 +776,12 @@ _
     <x></x>
     <b></b>
     <a>Ana Menü</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
 
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Ana Menü</bottom>
 
     <keyMouse>
@@ -802,11 +802,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Nesne Aracı: Karakterleri ve Nesneleri Ekle ya da Düzenle</bottom>
 
     <keyMouse>
@@ -827,11 +827,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Silme Aracı: Nesneleri Silmek için bir Fırça Kullan</bottom>
 
     <keyMouse>
@@ -852,11 +852,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Düzleştir: Zemini Yumuşak ya da Düz Hale Getir</bottom>
 
     <keyMouse>
@@ -878,11 +878,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Zemin Fırçası: zemin ekle ve kaldır</bottom>
 
     <keyMouse>
@@ -904,11 +904,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Engebelileştir: Zemini Sivri ya da Tepeli Hale Getir</bottom>
 
     <keyMouse>
@@ -930,11 +930,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Yukarı/Aşağı: Vadiler veya Tepeler Yarat</bottom>
 
     <keyMouse>
@@ -956,11 +956,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Su Aracı: Suyu Artır, Azalt, ya da Renklendir</bottom>
 
     <keyMouse>
@@ -982,11 +982,11 @@ _
     <x></x>
     <b></b>
     <a>Seçme Aracı</a>
-    <leftStick mid = "false">İmleci Hareket Ettir</leftStick>
-    <rightStick mid = "false">Yörünge Kamera</rightStick>
+    <leftStick mid="false">İmleci Hareket Ettir</leftStick>
+    <rightStick mid="false">Yörünge Kamera</rightStick>
     <dpadHorizontal>Seçimi Değiştir</dpadHorizontal>
-    <leftShoulder mid = "false">Uzaklaştır</leftShoulder>
-    <rightShoulder mid = "false">Yakınlaştır</rightShoulder>
+    <leftShoulder mid="false">Uzaklaştır</leftShoulder>
+    <rightShoulder mid="false">Yakınlaştır</rightShoulder>
     <bottom>Dünya Ayarlarını Değiştir</bottom>
 
     <keyMouse>
@@ -1242,8 +1242,8 @@ _
     <b>Araç Menüsü</b>
     <a>Ekle</a>
 
-    <leftTrigger ghosted = "true">Kes</leftTrigger>
-    <rightTrigger ghosted = "false">Yapıştır</rightTrigger>
+    <leftTrigger ghosted="true">Kes</leftTrigger>
+    <rightTrigger ghosted="false">Yapıştır</rightTrigger>
 
     <leftStick>İmleci Hareket Ettir</leftStick>
     <rightStick>Yörünge Kamera</rightStick>
@@ -1271,8 +1271,8 @@ _
     <b>Araç Menüsü</b>
     <a>Ekle</a>
 
-    <leftTrigger ghosted = "true">Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Yapıştır</rightTrigger>
+    <leftTrigger ghosted="true">Kes</leftTrigger>
+    <rightTrigger ghosted="true">Yapıştır</rightTrigger>
 
     <leftStick>İmleci Hareket Ettir</leftStick>
     <rightStick>Yörünge Kamera</rightStick>
@@ -1292,26 +1292,6 @@ _
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Ayarlar</x>
-    <a>Buraya Koy</a>
-    <leftTrigger>Kes</leftTrigger>
-    <rightTrigger>Klonla</rightTrigger>
-    <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Yukarı/Aşağı Hareket Et</dpadVertical>
-    <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
-    <leftShoulder>Uzaklaştır</leftShoulder>
-    <rightShoulder>Yakınlaştır</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programla</y>
@@ -1321,27 +1301,6 @@ _
     <rightTrigger>Klonla</rightTrigger>
     <dpadHorizontal>Renk Değiştir</dpadHorizontal>
     <dpadVertical>Yukarı/Aşağı Hareket Et</dpadVertical>
-    <leftStick>İmleci Hareket Ettir</leftStick>
-    <rightStick>Yörünge Kamera</rightStick>
-    <leftShoulder>Uzaklaştır</leftShoulder>
-    <rightShoulder>Yakınlaştır</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Ayarlar</x>
-    <b>Araç Menüsü</b>
-    <a>Topla</a>
-    <leftTrigger>Kes</leftTrigger>
-    <rightTrigger>Klonla</rightTrigger>
-    <dpadHorizontal>Renk Değiştir</dpadHorizontal>
-    <dpadVertical>Büyült/Küçült</dpadVertical>
     <leftStick>İmleci Hareket Ettir</leftStick>
     <rightStick>Yörünge Kamera</rightStick>
     <leftShoulder>Uzaklaştır</leftShoulder>
@@ -1758,7 +1717,7 @@ _
     <b>Araç Menüsü</b>
     <a>Zemin Rengini Değiştir</a>
     <leftTrigger>Zemini Sil</leftTrigger>
-    <rightTrigger ghosted = "true">Zemin Ekle</rightTrigger>
+    <rightTrigger ghosted="true">Zemin Ekle</rightTrigger>
 
     <dpadHorizontal>Fırça Boyu</dpadHorizontal>
     <dpadUp>Stil: Kübik</dpadUp>
@@ -2332,7 +2291,7 @@ _
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<back>]]></bottom>
+    <bottom mid="false"><![CDATA[<back>]]></bottom>
 
     <keyMouseBottom>Düzenlemek için [Esc] tuşuna bas.</keyMouseBottom>
     <touchBottom>Düzenlemek için buraya dokun.</touchBottom>
@@ -2344,7 +2303,7 @@ _
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"><![CDATA[<a>]]></bottom>
+    <bottom mid="false"><![CDATA[<a>]]></bottom>
 
     <keyMouseBottom>Devam etmek için [Enter] tuşuna bas.</keyMouseBottom>
     <touchBottom>Devam etmek için buraya dokun.</touchBottom>
@@ -2405,7 +2364,7 @@ _
     <b>Kapat</b>
     <a></a>
     <leftTrigger>Sayfayı Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Sayfayı Yapıştır</rightTrigger>
+    <rightTrigger ghosted="true">Sayfayı Yapıştır</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2458,7 +2417,7 @@ _
     <b>Kapat</b>
     <a>Satırı Hareket Ettir</a>
     <leftTrigger>Satırı Kes</leftTrigger>
-    <rightTrigger ghosted = "true">Satırı Yapıştır</rightTrigger>
+    <rightTrigger ghosted="true">Satırı Yapıştır</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2530,23 +2489,6 @@ _
       &lt;touchHold&gt; Seçenekler
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Dünya Ayarlarını Düzenle</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Nesne Ayarlarını Düzenle</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2570,16 +2512,6 @@ _
     <b>Çıkış</b>
     <a>Değiştir</a>
     <dpadVertical>Özelliği Değiştir</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Çıkış</b>
-    <a></a>
-    <dpadHorizontal>Değiştirmek için Sol/Sağ</dpadHorizontal>
-    <dpadVertical>Özelliği Geç</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>

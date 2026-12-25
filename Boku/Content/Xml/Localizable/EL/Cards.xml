@@ -17,11 +17,11 @@
 		<always label="πάντοτε">Κάνει κάτι όλη την ώρα. Προαιρετικό.</always>
 	</sensor>
 	<filter>
-		<nothing/>
+		<nothing />
 		<boku label="kodu">Το Kodu είναι ένας χαρακτήρας που μπορείς να προσθέσεις στο παιχνίδι σου και του οποίου η συμπεριφορά μπορεί να προγραμματιστεί.</boku>
 		<bokubot label="kodu">Το Kodu είναι ένας χαρακτήρας που μπορείς να προσθέσεις στο παιχνίδι σου και του οποίου η συμπεριφορά μπορεί να προγραμματιστεί.</bokubot>
-		<anything label="οτιδήποτε"/>
-		<me label="εμένα"/>
+		<anything label="οτιδήποτε" />
+		<me label="εμένα" />
 		<countnone label="κανέναν">Αντιδρά, όταν δεν μπορεί να δει κάτι που να ταιριάζει με την περιγραφή. Για παράδειγμα, δες - μπλε - κανέναν. Θα αντιδράσει, όταν τίποτα μπλε δεν είναι στον ορίζοντα.</countnone>
 		<flyfish label="μυγόψαρο">Το Μυγόψαρο είναι ένας χαρακτήρας που μπορείς να προσθέσεις στο παιχνίδι σου και του οποίου η συμπεριφορά μπορεί να προγραμματιστεί.</flyfish>
 		<jet label="τζετ">Το Τζετ είναι ένας χαρακτήρας που μπορείς να προσθέσεις στο παιχνίδι σου και του οποίου η συμπεριφορά μπορεί να προγραμματιστεί.</jet>
@@ -52,8 +52,8 @@
 		<rock label="βράχος">Αντίδραση σε ένα βράχο.</rock>
 		<tree label="δέντρο">Αντίδραση σε ένα δέντρο.</tree>
 		<building label="κτίριο">Αντίδραση σε ένα κτίριο.</building>
-		<flower label="λουλούδι"/>
-		<gate label="πύλη"/>
+		<flower label="λουλούδι" />
+		<gate label="πύλη" />
 		<cursor label="δρομέας">Αντίδραση στο δρομέα.</cursor>
 		<star label="αστέρι">Αντίδραση σε ένα αστέρι.</star>
 		<coin label="κέρμα">Αντίδραση σε ένα κέρμα.</coin>
@@ -71,14 +71,14 @@
 		<purple label="μωβ">Αντίδραση σε κάτι μωβ.</purple>
 		<pink label="ροζ">Αντίδραση σε κάτι ροζ.</pink>
 		<brown label="καφέ">Αντίδραση σε κάτι καφέ.</brown>
-		<pathplain label="πεδιάδα"/>
-		<pathroad label="δρόμος"/>
-		<pathwall label="τείχος"/>
-		<pathflora label="χλωρίδα"/>
-		<yucca1 label="δέντρο"/>
-		<yucca2 label="δέντρο"/>
-		<yucca3 label="δέντρο"/>
-		<bigyucca1 label="δέντρο"/>
+		<pathplain label="πεδιάδα" />
+		<pathroad label="δρόμος" />
+		<pathwall label="τείχος" />
+		<pathflora label="χλωρίδα" />
+		<yucca1 label="δέντρο" />
+		<yucca2 label="δέντρο" />
+		<yucca3 label="δέντρο" />
+		<bigyucca1 label="δέντρο" />
 		<expresshappy label="ευτυχία">Αντίδραση σε έναν ευτυχισμένο χαρακτήρα.</expresshappy>
 		<expresssad label="λύπη">Αντίδραση σε ένα λυπημένο χαρακτήρα.</expresssad>
 		<expressangry label="Θυμός">Αντίδραση σε ένα θυμωμένο χαρακτήρα.</expressangry>
@@ -101,7 +101,7 @@
 		<lineofsight label="line of sight">Αισθητήρας εμποδίου εδάφους και τοίχου.</lineofsight>
 		<countfew label="μερικά">Αντιδρά όταν βλέπει μόνο μερικά από κάτι.</countfew>
 		<countmany label="πολλά">Αντιδρά μόνο όταν βλέπει πολλά από κάτι.</countmany>
-		<countany label="κάθε"/>
+		<countany label="κάθε" />
 		<leftstick label="L μοχλός">Αντιδρά στον αριστερό μοχλό του χειριστηρίου. Καλό για μετακίνηση.</leftstick>
 		<rightstick label="R μοχλός">Αντιδρά στο δεξί μοχλό του χειριστηρίου. Καλό για σκόπευση.</rightstick>
 		<abutton label="κουμπί Α">Αντιδρά στο κουμπί Α του χειριστηρίου.</abutton>
@@ -307,12 +307,12 @@
         <z label="σκορ z">The 'z' score, which is private to this character.</z>
       </local>
     </scorebucket>
-		<scoretrigger label="σκανδάλη"/>
-		<timertrigger label="σκανδάλη"/>
-		<scoreis label="είναι"/>
+		<scoretrigger label="σκανδάλη" />
+		<timertrigger label="σκανδάλη" />
+		<scoreis label="είναι" />
 		<scoreabove label="πάνω από">Αντιδρά, όταν μια βαθμολογία πηγαίνει πάνω από έναν ορισμένο αριθμό.</scoreabove>
 		<scorebelow label="κάτω από">Αντιδρά, όταν μια βαθμολογία πηγαίνει κάτω από έναν ορισμένο αριθμό.</scorebelow>
-		<healthis label="είναι"/>
+		<healthis label="είναι" />
 		<healthabove label="πάνω από">Αντιδρά, όταν η υγεία πηγαίνει πάνω από ένα ορισμένο αριθμό.</healthabove>
 		<healthbelow label="κάτω από">Αντιδρά, όταν η υγεία πηγαίνει κάτω από ένα ορισμένο αριθμό.</healthbelow>
 		<direction>
@@ -324,18 +324,18 @@
 		<not label="δεν">Αντιδρά, όταν η συνθήκη ΟΤΑΝ δεν ταιριάζει.</not>
 	</filter>
 	<selector>
-		<closest label="πλησιέστερος"/>
-		<objectrelative label="σχετικός"/>
+		<closest label="πλησιέστερος" />
+		<objectrelative label="σχετικός" />
 		<towardclosest label="προς">Μετακινήσου προς αυτό με το οποίο αντιδράς.</towardclosest>
 		<awayfromall label="μακριά">Απομακρύνσου από αυτό με το οποίο αντιδράς.</awayfromall>
 		<avoidall label="απέφυγε">Απέφυγε αυτό με το οποίο αντιδράς, κρατώντας μια συγκεκριμένη απόσταση.</avoidall>
 		<wander label="τυχαία">Περιπλανήσου επιλέγοντας μια τυχαία κατεύθυνση. Χρήσιμο ως τελευταία γραμμή στο πρόγραμμα, έτσι ώστε ο χαρακτήρας σου να κινείται, όταν δεν επιδιώκει ενεργά κάτι.</wander>
 		<cruise label="ευθεία">Μετακινήσου προς την κατεύθυνση που αντικρύζεις.</cruise>
-		<circle label="κύκλος"/>
+		<circle label="κύκλος" />
 		<spin label="στρίψε">περιστροφή στη θέση του.</spin>
-		<forward label="εμπρός"/>
-		<hiddenturn label="στρίψε"/>
-		<escape label="στροφή μακριά"/>
+		<forward label="εμπρός" />
+		<hiddenturn label="στρίψε" />
+		<escape label="στροφή μακριά" />
 		<followwaypoints label="μονοπάτι">Μετακινήσου στην πορεία ενός συγκεκριμένου χρώματος. Η προεπιλογή είναι να μετακινηθεί σε οποιαδήποτε διαδρομή.</followwaypoints>
 		<moveupdown label="πάνω/κάτω">Μετακινήσου προς τα επάνω και προς τα κάτω.</moveupdown>
 		<moveup label="επάνω">Κινήσου προς τα πάνω.</moveup>
@@ -344,10 +344,10 @@
 	</selector>
 	<modifier>
 		<player>
-			<_1 label="Παίκτης 1"/>
-			<_2 label="Παίκτης 2"/>
-			<_3 label="Παίκτης 3"/>
-			<_4 label="Παίκτης 4"/>
+			<_1 label="Παίκτης 1" />
+			<_2 label="Παίκτης 2" />
+			<_3 label="Παίκτης 3" />
+			<_4 label="Παίκτης 4" />
 		</player>
 		<reset>
 			<world label="κόσμος">Επαναφέρει το παιχνίδι, εκτός από τον πίνακα βαθμολογιών.</world>
@@ -370,19 +370,19 @@
 			<low label="χαμηλά">Κάντο αυτό πιο αδύναμα απ' ότι συνήθως.</low>
 			<high label="υψηλά">Κάντο αυτό πιο έντονα απ' ότι συνήθως.</high>
 		</angle>
-		<turnleft label="αριστερά"/>
-		<turnright label="δεξιά"/>
-		<turntoward label="προς"/>
+		<turnleft label="αριστερά" />
+		<turnright label="δεξιά" />
+		<turntoward label="προς" />
 		<turnforward label="εμπρός">Δηλώνει ότι η κίνηση δεν θα πρέπει να καθορίζει την κατεύθυνση που αντικρίζει ο χαρακτήρας.</turnforward>
-		<pitchup label="επάνω"/>
-		<pitchdown label="κάτω"/>
+		<pitchup label="επάνω" />
+		<pitchdown label="κάτω" />
 		<forward label="εμπρός">Η κατεύθυνση που αντικρίζει ο χαρακτήρας.</forward>
-		<north label="βόρεια"/>
-		<east label="ανατολικά"/>
-		<south label="νότια"/>
-		<west label="δυτικά"/>
-		<up label="επάνω"/>
-		<down label="κάτω"/>
+		<north label="βόρεια" />
+		<east label="ανατολικά" />
+		<south label="νότια" />
+		<west label="δυτικά" />
+		<up label="επάνω" />
+		<down label="κάτω" />
 		<distance>
 			<near label="κλείσε">Κάνε το χαρακτήρα να περικυκλώσει το στόχο πιο κοντά.</near>
 			<far label="μακριά">Κάνε το χαρακτήρα να περικυκλώσει το στόχο πιο μακριά.</far>
@@ -430,35 +430,35 @@
 		<_050points label="πόντοι">50 πόντοι. Χρησιμοποίησε αρκετούς για να σχηματίσεις διαφορετικούς αριθμούς. Μπορείς, επίσης, να καθορίσεις και ένα χρώμα.</_050points>
 		<_100points label="πόντοι">100 πόντοι. Χρησιμοποίησε αρκετούς για να σχηματίσεις διαφορετικούς αριθμούς. Μπορείς, επίσης, να καθορίσεις και ένα χρώμα.</_100points>
 		<random label="τυχαίος">Πάραξε έναν τυχαίο αριθμό. Για παράδειγμα, το Τυχαίος - 5 δημιουργεί έναν τυχαίο αριθμό μεταξύ 0 και 5.</random>
-		<teama label="ομάδα Α"/>
-		<teamb label="ομάδα Β"/>
+		<teama label="ομάδα Α" />
+		<teamb label="ομάδα Β" />
 		<payloadzap label="ζάλισμα">Ζαλίζει το στόχο για λίγα δευτερόλεπτα.</payloadzap>
 		<payloadpop label="νοκ-άουτ">Βάλε το στόχο σε αναμονή μέχρι κάποιος άλλος να επαναφέρει την υγεία του.</payloadpop>
 		<payloadboom label="Μπουμ!!!">Κάνε το στόχο να εξαφανίζεται με μια έκρηξη.</payloadboom>
 		<payloadvanish label="εξαφάνιση">Κάνε το στόχο να εξαφανίζεται αθόρυβα.</payloadvanish>
-		<black label="μαύρο"/>
-		<grey label="γκρί"/>
-		<white label="λευκό"/>
-		<red label="κόκκινο"/>
-		<orange label="πορτοκάλι"/>
-		<yellow label="κίτρινο"/>
-		<green label="πράσινο"/>
-		<blue label="μπλε"/>
-		<purple label="μωβ"/>
-		<pink label="ροζ"/>
-		<brown label="καφέ"/>
+		<black label="μαύρο" />
+		<grey label="γκρί" />
+		<white label="λευκό" />
+		<red label="κόκκινο" />
+		<orange label="πορτοκάλι" />
+		<yellow label="κίτρινο" />
+		<green label="πράσινο" />
+		<blue label="μπλε" />
+		<purple label="μωβ" />
+		<pink label="ροζ" />
+		<brown label="καφέ" />
     <path>
-      <black label="μαύρο"/>
-      <grey label="γκρί"/>
-      <white label="λευκό"/>
-      <red label="κόκκινο"/>
-      <orange label="πορτοκάλι"/>
-      <yellow label="κίτρινο"/>
-      <green label="πράσινο"/>
-      <blue label="μπλε"/>
-      <purple label="μωβ"/>
-      <pink label="ροζ"/>
-      <brown label="καφέ"/>
+      <black label="μαύρο" />
+      <grey label="γκρί" />
+      <white label="λευκό" />
+      <red label="κόκκινο" />
+      <orange label="πορτοκάλι" />
+      <yellow label="κίτρινο" />
+      <green label="πράσινο" />
+      <blue label="μπλε" />
+      <purple label="μωβ" />
+      <pink label="ροζ" />
+      <brown label="καφέ" />
     </path>
 		<glowoff label="Απενεργοποίηση">Απενεργοποίησε οποιαδήποτε λάμψη.</glowoff>
 		<colorrandom label="τυχαίος">Επίλεξε ένα τυχαίο χρώμα.</colorrandom>
@@ -731,7 +731,7 @@
 		<constraint>
 			<leftright label="αριστερά / δεξιά">Μετακίνηση αριστερά και δεξιά μόνο.</leftright>
 			<fwdback label="μπρος / πίσω">Μετακίνηση προς τα εμπρός και πίσω μόνο.</fwdback>
-			<updown label="πάνω/κάτω"/>
+			<updown label="πάνω/κάτω" />
 			<northsouth label="Β / Ν">Μετακίνηση βόρεια και νότια μόνο.</northsouth>
 			<eastwest label="Α / Δ">Μετακίνηση ανατολικά και δυτικά μόνο.</eastwest>
 			<immobile label="πάγωσε">Να μην επιτρέπεται η κίνηση.</immobile>
@@ -739,7 +739,7 @@
 		<once label="μια φορά">Ο κώδικας μετά το ΠΡΑΞΕ θα τρέξει μόνο μια φορά, κάθε φορά που η συνθήκη ΟΤΑΝ ενεργοποιείται.</once>
 	</modifier>
 	<actuator>
-		<nothing label="τίποτα"/>
+		<nothing label="τίποτα" />
 		<movement label="κινήσου">Μετακινήσου σε όλο τον κόσμο. Εξερεύνησε τις επιλογές. Διαφορετικοί χαρακτήρες έχουν διαφορετικές ικανότητες κίνησης.</movement>
 		<turn label="στρίψε">Άλλαξε την κατεύθυνσή σου.</turn>
 		<eat label="φάε">Κατανάλωσε το αντικείμενο, το οποίο πρέπει να είναι κοντά.</eat>
@@ -760,7 +760,7 @@
 		<airrise label="ανέβα">Προκαλεί τους ιπτάμενους χαρακτήρες να ανέβουν στον ουρανό.</airrise>
 		<airdrop label="κατέβα">Προκαλεί τους ιπτάμενους χαρακτήρες να πετάξουν κάτω στο έδαφος.</airdrop>
 		<switchtask label="αλλαγή">Αλλαγή σε διαφορετική σελίδα. Εφαρμόζονται μόνο οι κανόνες στην τρέχουσα σελίδα. Οι σελίδες είναι πραγματικά χρήσιμες για την αλλαγή της συμπεριφοράς.</switchtask>
-		<shoot label="βολή"/>
+		<shoot label="βολή" />
 		<shoot2 label="βολή">Ρίξε ριπές ή πυραύλους.</shoot2>
 		<damage label="βλάβη">Αφαίρεσε υγεία είτε από τον εαυτό μου είτε από το χαρακτήρα-στόχο.</damage>
 		<heal label="θεραπεία">Αύξησε την υγεία για τον εαυτό μου ή για τον χαρακτήρα-στόχο.
@@ -784,75 +784,74 @@
 			<firstperson label="άμεση">Δες μέσα από τα μάτια αυτού του χαρακτήρα.</firstperson>
 		</camera>
 	</actuator>
-	<root/>
+	<root />
 	<group>
-		<colors label="χρώματα"/>
-		<game label="παιχνίδι"/>
-		<more label="άλλα"/>
-		<players label="παίκτες"/>
-		<playermods label="παίκτες"/>
-		<actions label="ενέργειες"/>
-		<combat label="μάχη"/>
-		<holding label="κατοχή"/>
-		<sounds label="ήχοι"/>
+		<colors label="χρώματα" />
+		<game label="παιχνίδι" />
+		<more label="άλλα" />
+		<players label="παίκτες" />
+		<playermods label="παίκτες" />
+		<actions label="ενέργειες" />
+		<combat label="μάχη" />
+		<holding label="κατοχή" />
+		<sounds label="ήχοι" />
 		<event label="συμβάν">
-			<explode label="έκρηξη"/>
-			<silly label="ανόητα"/>
+			<explode label="έκρηξη" />
+			<silly label="ανόητα" />
 			<musical label="μουσικά">
-				<glock label="μεταλ/κός"/>
-				<saw label="πριον/τός"/>
-				<sine label="ημίτονο"/>
-				<gong label="γκονγκ"/>
-				<square label="τετράγ."/>
-				<drums label="τύμπανα"/>
+				<glock label="μεταλ/κός" />
+				<saw label="πριον/τός" />
+				<sine label="ημίτονο" />
+				<gong label="γκονγκ" />
+				<square label="τετράγ." />
+				<drums label="τύμπανα" />
 			</musical>
-			<arcade label="arcade"/>
-			<misc label="διάφορα"/>
+			<arcade label="arcade" />
+			<misc label="διάφορα" />
 		</event>
 		<environ label="φύση">
-			<forest label="δάσος"/>
-			<arena label="αρένα"/>
+			<forest label="δάσος" />
+			<arena label="αρένα" />
 		</environ>
 		<music label="μουσική">
-			<omni label="νέο"/>
-			<mystery label="μυστήριο"/>
-			<driving label="οδήγηση"/>
-			<drama label="δράμα"/>
+			<omni label="νέο" />
+			<mystery label="μυστήριο" />
+			<driving label="οδήγηση" />
+			<drama label="δράμα" />
 		</music>
-		<constraints label="όριο"/>
-		<directions label="πορεία"/>
+		<constraints label="όριο" />
+		<directions label="πορεία" />
 		<filters>
-			<directions label="πορεία"/>
+			<directions label="πορεία" />
 		</filters>
-		<expressions label="εκφράσου"/>
-		<projectiles label="βλήμα"/>
-		<camera label="θέα"/>
-		<reset label="επαναφ."/>
-		<options label="επιλογές"/>
-		<compare label="σύγκρινε"/>
-		<points label="πόντοι"/>
-		<time label="χρόνος"/>
-		<speed label="ταχύτητα"/>
-		<strength label="δύναμη"/>
-		<angle label="γωνία"/>
-		<tracking label="εντοπισμός"/>
-		<bots label="ρομπότ Ι"/>
-		<bots2 label="ρομπότ ΙΙ"/>
-		<objects label="αντικ/να"/>
-		<tasks label="εργασίες"/>
-		<terrains label="τύποι"/>
-		<waters label="τύποι"/>
-		<creatables label="παραγόμενα"/>
+		<expressions label="εκφράσου" />
+		<projectiles label="βλήμα" />
+		<camera label="θέα" />
+		<reset label="επαναφ." />
+		<options label="επιλογές" />
+		<compare label="σύγκρινε" />
+		<points label="πόντοι" />
+		<time label="χρόνος" />
+		<speed label="ταχύτητα" />
+		<strength label="δύναμη" />
+		<angle label="γωνία" />
+		<tracking label="εντοπισμός" />
+		<bots label="ρομπότ Ι" />
+		<bots2 label="ρομπότ ΙΙ" />
+		<objects label="αντικ/να" />
+		<tasks label="εργασίες" />
+		<terrains label="τύποι" />
+		<waters label="τύποι" />
+		<creatables label="παραγόμενα" />
 		<keyboard>
-			<letters label="γράμματα"/>
-			<numbers label="αριθμοί"/>
-			<symbols label="σύμβολα"/>
-			<misc label="διάφορα"/>
+			<letters label="γράμματα" />
+			<numbers label="αριθμοί" />
+			<symbols label="σύμβολα" />
+			<misc label="διάφορα" />
 		</keyboard>
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -43,27 +43,9 @@
       <mouseText>Clicar em AJUDA.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Selecionar PARTILHA e premir &lt;a&gt;.</gamepadText>
-      <mouseText>Clicar em PARTILHA.</mouseText>
-    </Crumb>
-
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>premir &lt;start&gt; para entrar em sessão de partilha.</gamepadText>
-      <mouseText>premir &lt;enter&gt; ou clicar na porta aberta para entrar na sessão de partilha .</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>premir &lt;b&gt; para voltar ao Menu Principal.</gamepadText>
-      <mouseText>premir &lt;esc&gt; para voltar ao Mnu Principal.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>premir &lt;back&gt; para sair da sessão de partilha.</gamepadText>
-      <mouseText>premir &lt;esc&gt; para sair da sessão de partilha .</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -92,11 +74,6 @@
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>premir &lt;b&gt; para voltar ao Menu Principal.</gamepadText>
-      <mouseText>premir [esc] para voltar ao Menu Principal.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
       <gamepadText>premir &lt;b&gt; para voltar ao Menu Principal.</gamepadText>
       <mouseText>premir [esc] para voltar ao Menu Principal.</mouseText>
     </Crumb>
@@ -414,11 +391,6 @@
       <mouseText>Clicar em Carregar Mundo.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>Selecionar Partilhar com Amigos.</gamepadText>
-      <mouseText>Clicar em Partilhar com Amigos.</mouseText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Move o cursor para onde queres adicionar um novo objeto e prime &lt;a&gt;.</gamepadText>
@@ -474,4 +446,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

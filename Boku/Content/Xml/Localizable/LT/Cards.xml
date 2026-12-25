@@ -187,10 +187,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X mygtukas">Liečiamas mygtukas X ekrane.</controllerButton_X>
-      <controllerButton_Y label="Y mygtukas">Liečiamas mygtukas Y ekrane.</controllerButton_Y>
-      <controllerButton_A label="A mygtukas">Liečiamas mygtukas A ekrane.</controllerButton_A>
-      <controllerButton_B label="B mygtukas">Liečiamas mygtukas B ekrane.</controllerButton_B>
 
     </touch>
     
@@ -742,7 +738,6 @@
         <any label="kita">Bet koks kitas garsas.</any>
         <countdown_beep label="atskaita">Atbulinės atskaitos pypsėjimo garsas.</countdown_beep>
         <countdown_alarm label="pavojus">Dažno atbulinės atskaitos pypsėjimo garsas.</countdown_alarm>
-        <epic_stinger label="raketa">Raketos paleidimo garsas.</epic_stinger>
         <epic_stinger_a label="raketa a">Raketos paleidimo garsas.</epic_stinger_a>
         <epic_stinger_b label="raketa b">Raketos paleidimo garsas.</epic_stinger_b>
         <firepoof label="ugnis">Ugnies pliūpsnio garsas.</firepoof>
@@ -765,7 +760,6 @@
         <whistlereferee label="trrr!">Teisėjo švilpuko garsas.</whistlereferee>
       </misc>
       <tower>
-        <any label="bokštas">Garsai bokšto gynybos žaidimui.</any>
         <air_raid_siren label="oro pavojus">Oro pavojaus sirenos garsas.</air_raid_siren>
         <bomb_fall label="bomba">Krentančios bombos garsas.</bomb_fall>
         <stun_fire label="trenksmas">Bokštelio kurtinančio ginklo šūvio garsas.</stun_fire>
@@ -875,7 +869,6 @@
     <switchtask label="pereik">Pereik į kitą programos lapą. Veikėjams taikomos tik vieno lapo komandos. Lapai gerai tinka keisti veikėjų elgsenai.</switchtask>
     <inlinetask label="įterpk">Visos kito lapo komandos bus įterptos šioje vietoje. Labai naudinga, kai turi komandas, kurias nori panaudoti daugelyje vietų.</inlinetask>
     <nextlevel label="kitas lygis">Pakrauk kitą lygį. Tinka kelių lygių žaidimams!</nextlevel>
-    <prevlevel label="atkstesnis lygis">Pakrauk ankstesnį lygį. Tinka kelių lygių žaidimams!</prevlevel>
     <waterraise label="daugiau vandens">Padidink vandens gylį po veikėju.</waterraise>
     <waterlower label="mažiau vandens">Sumažink vandens gylį po veikėju.</waterlower>
     <setwater label="vandens lygis">Nustatyk norimą vandens lygį po veikėju.</setwater>
@@ -958,7 +951,6 @@
     <directions label="kryptis" />
     <filters>
       <directions label="kryptis" />
-      <touchbuttons label="mygtukai" />
       <touchGuiButtons label="mygtukai" />
       <gestures label="veiksmai" />
     </filters>
@@ -991,9 +983,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

@@ -183,10 +183,6 @@
         <Brown label="חום">בודק כפתור פנל חום, אשר מוצג בתצוגה עילית בברירת מחדל. (בקרו בהגדרות עולם כדי לשנות)</Brown>
       </guiButton>
       <!-- Virtual Controller -->
-      <controllerButton_X label="כפתור X">הגב למגע בכפתור X על המסך.</controllerButton_X>
-      <controllerButton_Y label="כפתור Y">הגב למגע בכפתור Y על המסך.</controllerButton_Y>
-      <controllerButton_A label="כפתור A">הגב למגע בכפתור A על המסך.</controllerButton_A>
-      <controllerButton_B label="כפתור B">הגב למגע בכפתור B על המסך.</controllerButton_B>
     </touch>
     <ArrowKeys label="חיצים">הגב למקשי החץ במקלדת</ArrowKeys>
     <WASDKeys label="WASD">הגב למקשי WASD ('שדג) במקלדת</WASDKeys>
@@ -736,7 +732,6 @@
         <any label="שונות">צליל מרשימת השונות.</any>
         <countdown_beep label="ספירה לאחור">צליל ביפ של ספירה לאחור.</countdown_beep>
         <countdown_alarm label="ספירה לאחור רועשת">צליל ביפ דחוף של ספירה לאחור.</countdown_alarm>
-        <epic_stinger label="עוקץ עלילתי">צליל עוקץ עלילתי.</epic_stinger>
         <epic_stinger_a label="עוקץ עלילתי א'">צליל עוקץ עלילתי.</epic_stinger_a>
         <epic_stinger_b label="עוקץ עלילתי ב'">צליל עוקץ עלילתי.</epic_stinger_b>
         <firepoof label="אש">צליל של הצתת אש.</firepoof>
@@ -759,7 +754,6 @@
         <whistlereferee label="שריקה">צליל של שריקת שופט.</whistlereferee>
       </misc>
       <tower>
-        <any label="מגדל">צליל של שריקת שופט.</any>
         <air_raid_siren label="אזעקה">צליל של אזעקה.</air_raid_siren>
         <bomb_fall label="נפילת פצצה">צליל של נפילת פצצה.</bomb_fall>
         <stun_fire label="יריית הלם">צליל של יריית הלם מהצריח.</stun_fire>
@@ -869,7 +863,6 @@
     <switchtask label="החלף">החלף עמוד. רק כללים בדף הנוכחי קובעים. עמודים הם שמישים מאד להחלפת התנהגות.</switchtask>
     <inlinetask label="מוכלל">בזמן ריצה זה יכלול את כל התכנות מדף אחר. זה שמיש עבור קוד קודו שתרצה לפרט על מספר דפים כי ניתן להכניסו פעם אחת ואז להכלילו היכן שתרצו.</inlinetask>
     <nextlevel label="השלב הבא">מפעיל את השלב הבא בחבילה זו. שמיש עבור משחקים מרובי שלבים!</nextlevel>
-    <prevlevel label="השלב הקודם">מפעיל את השלב הקודם בחבילה זו. שמיש עבור משחקים מרובי שלבים!</prevlevel>
     <waterraise label="העלה מפלס מים">העלה את מפלס המים תחת שחקן זה.</waterraise>
     <waterlower label="הורד מפלס מים">הורד את מפלס המים תחת שחקן זה.</waterlower>
     <setwater label="קבע סוג מים">קבע את סוג המים תחת שחקן זה.</setwater>
@@ -953,7 +946,6 @@
     <directions label="כיוון" />
     <filters>
       <directions label="כיוון" />
-      <touchbuttons label="כפתורים" />
       <touchGuiButtons label="כפתורים" />
       <gestures label="מחוות" />
     </filters>
@@ -986,7 +978,6 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

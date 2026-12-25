@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -49,13 +49,6 @@ Taktu eftir að þetta getur leitt til þess að nýting heimsins á tölvunni f
   <helpText id="MaxCreated">
     <desc>
 Fyrir smíðanlega bóta setur þessi tala hámark á fjöldann sem hægt er að búa til leik. Klónar sem þú dreifir á landið þegar leikurinn er búinn til telja ekki með, heldur aðeins þeir klónar sem aðrir bótar búa til í sjálfum leiknum.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Stjórnar því hvernig myndavélin hagar sér gagnvart þessum bóta. Venjulega fylgir myndavélin hverjum þeim bóta sem er stjórnað af spilara.
-Ef stillt er á Alltaf mun myndavélin alltaf fylgja þessum bóta eftir.  Ef fleiri en einn bóti hafa þessa stillingu reynir myndavélin að hafa þá alla í mynd í einu.
-Ef stillt er á Aldrei mun myndavélin láta eins og bótinn sé ekki til jafnvel þó honum sé stýrt af spilara.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -136,10 +129,6 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
     <desc>Svífa fyrir ofan yfirborð vatns. Slökktu á þessu til að hlutur geti kafað í vatnið.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Stjórnar því hve langt í burtu aðrir hlutir geta heyrt í þessum. Breytir ekki hljóðinu sem spilarinn heyrir.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Stjórnar því hve langt í burtu þessi hlutur getur heyrt í öðrum. Breytir ekki hljóðinu sem spilarinn heyrir.</desc>
   </helpText>
@@ -156,9 +145,6 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
   </helpText>
   <helpText id="ReScale">
     <desc>Stækkar eða minnkar bótann hlutfallslega. Hlutfallið 1.0 er eðlileg stærð.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Stjórnar hve lengi í sekúndum bótinn man það sem hann hefur séð eins og hann sjái það enn.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Hefur áhrif á hve björt glóð þessa bóta er. Taktu eftir að glóandi hlutir varpa sjálfgefið engri birtu á aðra hluti.</desc>
@@ -187,7 +173,7 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
     
 Lofbelgurinn, skýið, þotan, ljósið, diskurinn, vindbelgurinn, hnoðrinn og flugskeytið geta öll farið í gegnum glervegginn.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Sýnir feril yfir alla þá sem hafa breytt þessum heimi.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -204,7 +190,7 @@ Valkosturinn Frjáls er það sem er valið sjálfkrafa og leyfir myndavélinni 
     <desc>Stjórnar því hvar myndavélin er þegar leikurinn byrjar.  Þetta er gert með því að færa myndavélina á staðinn þar sem hún á að vera í upphafi leiks, opna síðan stillingar heimsins og merkja í reitinn.
 Ef þú vilt seinna breyta staðnum getur þú ýtt á &lt;x&gt; sem setur þig í snið þar sem þú getur stillt myndavélinni upp eins og þú vilt.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Stjórnar því hve sterklega myndavélin sveiflast til svo hún geti fylgt eftir hlut sem stjórnað af notanda. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -283,7 +269,7 @@ Af: skorið verður núllstillt þegar nýja borðinu er hlaðið inn
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Sýnir/Felur sýndarleikjastýri á skjánum.</desc>
   </helpText>
 
@@ -323,11 +309,11 @@ Af: skorið verður núllstillt þegar nýja borðinu er hlaðið inn
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Leyfir þér að slökkva á ábendingum tækja.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Leyfir þér að slökkva á vísbendingum.  Vísbendingar eru sýndar þegar kerfið nemur aðstæður sem gætu leitt til vandræða.
 Þegar vísbending er sýnd, er líka gefið sem valkostur að gera vísbendinguna óvirka.</desc>
   </helpText>
@@ -337,44 +323,28 @@ Af: skorið verður núllstillt þegar nýja borðinu er hlaðið inn
 Að slökkva á þessu þýðir líka að vinstri pinninn verður þá notaður til að stjórna myndavélinni svo þú verður að nota DPad hnappinn eða gikkina til að velja tæki.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Með þessu verða virkar allar vísbendingar sem þú hefur áður gert óvirkar svo þær munu birtast aftur.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Stjórnar hve mikill hjálpartexti er sýndur efst til vinstri á skjánum.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Snýr við virkni pinnans svo bótinn færist niður í stað upp niður ef ýtt er á pinnann.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Snýr við virkni pinnans svo bótinn snýr til hægri í stað vinstri ef ýtt er á pinnann.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Snýr við virkni pinnans svo myndavélin beinist upp í stað niður á við ef ýtt er á pinnann.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Snýr við virkni pinnans svo myndavélin beinist til hægri í stað vinstri ef ýtt er á pinnann.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Orðið "yfirskönnun" á við það hlutfall teiknaðrar myndar sem skjárinn klippir af myndinni.  Hlutfallið fer bæði eftir skjánum og hvernig hann er tengdur.  Með sleðanum getur þú stjórnað hve langt inn að miðju skjásins hjálpartextarnir eru færðir.  Ef skjárinn þinn sker af þeim ætti að hafa þessa tölu stærri.  Á lampasjónvörpum virkar 20% venjulega best.  Á tölvuskjám ætti 0 til 5% að duga.  Gerðu tilraunir og notaðu það sem gefur þér besta útkomu.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Ef þetta er valið, geta aðrir notendur bætt heimum í niðurhalsbiðröðina þína.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Ef þetta er valið, eru heimar sem þú halar niður sjálfkrafa settir í deilingu hjá þér, svo aðrir spilarar geti halað þeim niður frá þér á deilifundum síðar meir.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Á deilifundum á sjálfkrafa að hala niður heimum sem hafa merkimiðann "eftirlæti".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -385,24 +355,9 @@ Að slökkva á þessu þýðir líka að vinstri pinninn verður þá notaður 
     <desc>Vegalengdin sem sían Fjarlægt miðar við, þ.e. hvað telst vera fjarlægt, en sían er notuð með sjón og heyrn. Mælieiningin er metrar. Til samanburðar þá er einn reitur lands hálfur meter á breidd.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Ef þetta er valið mun Kodu við ræsingu athuga hvort ný útgáfa hefur verið gefin út.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Ef þetta er valið, mun Kodu senda nafnlausar upplýsingar til Microsoft um það hvernig þú notar Kodu. Þessar upplýsingar hjálpa til við að betrumbæta Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Ef þetta er valið, mun Kodu spila kynningarmyndband næst þegar það er ræst.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Venjulega gleymir Kodu innskráningarupplýsingum þínum fyrir samfélagsvefinn þegar þú hætti í Kodu. Ef kveikt er á þessari stillingu munum við reyna að láta innskráningu virka fyrir fleiri en eina Kodu keyrslu.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Þessi stilling er til stuðnings þeim sem vilja búa til eigin kennsluforrit. Þegar kveikt er á stillingunni munu kennsluforrit við keyrslu birta á skjánum upplýsingar sem nota má til að greina villur.</desc>
   </helpText>
 
 </XmlHelpTextData>
+

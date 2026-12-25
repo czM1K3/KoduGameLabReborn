@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
+    <bottom mid="false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
 
     <keyMouseBottom>Nyomd meg az [Esc] gombot az előző menübe való visszatéréshez.</keyMouseBottom>
     <touchBottom>Koppints az [Esc] gombra az előző menübe való visszatéréshez.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
+    <bottom mid="false">Nyomd meg <![CDATA[<back>]]> gombot az előző menübe való visszatéréshez.</bottom>
 
     <keyMouseBottom>Nyomd meg az [Esc] gombot az előző menübe való visszatéréshez.</keyMouseBottom>
     <touchBottom>Koppints az [Esc] gombra az előző menübe való visszatéréshez.</touchBottom>
@@ -707,12 +707,12 @@
     <x></x>
     <b></b>
     <a>Játék elindítása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
 
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Játék elindítása</bottom>
 
     <keyMouse>
@@ -732,12 +732,12 @@
     <x></x>
     <b></b>
     <a>Főmenü</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
 
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Főmenü</bottom>
 
     <keyMouse>
@@ -758,11 +758,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Tárgy eszköz: Karakterek és tárgyak hozzáadása vagy szerkesztése</bottom>
 
     <keyMouse>
@@ -783,11 +783,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Törlés eszköz: Ecset használata tárgyak eltüntetéséhez</bottom>
 
     <keyMouse>
@@ -808,11 +808,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Simítás: Talaj simává és vízszintessé tétele</bottom>
 
     <keyMouse>
@@ -834,11 +834,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Talaj ecset: talaj hozzáadása és eltávolítása</bottom>
 
     <keyMouse>
@@ -860,11 +860,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Durvává tétel: Tüskés vagy dombos talaj készítése</bottom>
 
     <keyMouse>
@@ -886,11 +886,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Fel/le: Dombok vagy völgyek létrehozása</bottom>
 
     <keyMouse>
@@ -912,11 +912,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Víz eszköz: Víz hozzáadása, eltávolítása vagy színezése</bottom>
 
     <keyMouse>
@@ -938,11 +938,11 @@
     <x></x>
     <b></b>
     <a>Eszköz kiválasztása</a>
-    <leftStick mid = "false">Kurzor mozgatása</leftStick>
-    <rightStick mid = "false">Kamera pálya</rightStick>
+    <leftStick mid="false">Kurzor mozgatása</leftStick>
+    <rightStick mid="false">Kamera pálya</rightStick>
     <dpadHorizontal>Kiválasztás módosítása</dpadHorizontal>
-    <leftShoulder mid = "false">Kicsinyítés</leftShoulder>
-    <rightShoulder mid = "false">Nagyítás</rightShoulder>
+    <leftShoulder mid="false">Kicsinyítés</leftShoulder>
+    <rightShoulder mid="false">Nagyítás</rightShoulder>
     <bottom>Világ beállítások módosítása</bottom>
 
     <keyMouse>
@@ -1193,8 +1193,8 @@
     <b>Eszköz menü</b>
     <a>Hozzáadás</a>
 
-    <leftTrigger ghosted = "true">Kivágás</leftTrigger>
-    <rightTrigger ghosted = "false">Beillesztés</rightTrigger>
+    <leftTrigger ghosted="true">Kivágás</leftTrigger>
+    <rightTrigger ghosted="false">Beillesztés</rightTrigger>
 
     <leftStick>Kurzor mozgatása</leftStick>
     <rightStick>Kamera pálya</rightStick>
@@ -1218,8 +1218,8 @@
     <b>Eszköz menü</b>
     <a>Hozzáadás</a>
 
-    <leftTrigger ghosted = "true">Kivágás</leftTrigger>
-    <rightTrigger ghosted = "true">Beillesztés</rightTrigger>
+    <leftTrigger ghosted="true">Kivágás</leftTrigger>
+    <rightTrigger ghosted="true">Beillesztés</rightTrigger>
 
     <leftStick>Kurzor mozgatása</leftStick>
     <rightStick>Kamera pálya</rightStick>
@@ -1237,26 +1237,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Beállítások</x>
-    <a>Tedd ide</a>
-    <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
-    <dpadHorizontal>Szín módosítása</dpadHorizontal>
-    <dpadVertical>Fel és le mozgatás</dpadVertical>
-    <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
-    <leftShoulder>Kicsinyítés</leftShoulder>
-    <rightShoulder>Nagyítás</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Program</y>
@@ -1266,27 +1246,6 @@
     <rightTrigger>Lemásolás</rightTrigger>
     <dpadHorizontal>Szín módosítása</dpadHorizontal>
     <dpadVertical>Fel és le mozgatás</dpadVertical>
-    <leftStick>Kurzor mozgatása</leftStick>
-    <rightStick>Kamera pálya</rightStick>
-    <leftShoulder>Kicsinyítés</leftShoulder>
-    <rightShoulder>Nagyítás</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Beállítások</x>
-    <b>Eszköz menü</b>
-    <a>Felvétel</a>
-    <leftTrigger>Kivágás</leftTrigger>
-    <rightTrigger>Lemásolás</rightTrigger>
-    <dpadHorizontal>Szín módosítása</dpadHorizontal>
-    <dpadVertical>Méret módosítása</dpadVertical>
     <leftStick>Kurzor mozgatása</leftStick>
     <rightStick>Kamera pálya</rightStick>
     <leftShoulder>Kicsinyítés</leftShoulder>
@@ -1680,7 +1639,7 @@
     <b>Eszköz menü</b>
     <a>Talajszín módosítása</a>
     <leftTrigger>Talaj törlése</leftTrigger>
-    <rightTrigger ghosted = "true">Talaj hozzáadása</rightTrigger>
+    <rightTrigger ghosted="true">Talaj hozzáadása</rightTrigger>
 
     <dpadHorizontal>Ecset mérete</dpadHorizontal>
     <dpadUp>Stílus: Szögletes</dpadUp>
@@ -2203,7 +2162,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg <![CDATA[<back>]]> gombot a szerkesztéshez.</bottom>
+    <bottom mid="false">Nyomd meg <![CDATA[<back>]]> gombot a szerkesztéshez.</bottom>
 
     <keyMouseBottom>Nyomd meg az [Esc] gombot a szerkesztéshez.</keyMouseBottom>
     <touchBottom>A szerkesztéshez koppints ide.</touchBottom>
@@ -2215,7 +2174,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Nyomd meg az <![CDATA[<a>]]> gombot a folytatáshoz.</bottom>
+    <bottom mid="false">Nyomd meg az <![CDATA[<a>]]> gombot a folytatáshoz.</bottom>
 
     <keyMouseBottom>Nyomd meg az [Enter] gombot a folytatáshoz.</keyMouseBottom>
     <touchBottom>A folytatáshoz koppints ide.</touchBottom>
@@ -2276,7 +2235,7 @@
     <b>Bezárás</b>
     <a></a>
     <leftTrigger>Oldal kivágása</leftTrigger>
-    <rightTrigger ghosted = "true">Oldal beillesztése</rightTrigger>
+    <rightTrigger ghosted="true">Oldal beillesztése</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2329,7 +2288,7 @@
     <b>Bezárás</b>
     <a>Sor mozgatása</a>
     <leftTrigger>Sor kivágása</leftTrigger>
-    <rightTrigger ghosted = "true">Sor beillesztése</rightTrigger>
+    <rightTrigger ghosted="true">Sor beillesztése</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2399,23 +2358,6 @@
       &lt;touchHold&gt; Beállítások
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Világ beállításainak szerkesztése</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Tárgy beállításainak szerkesztése</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2438,16 +2380,6 @@
     <x></x>
     <b>Kilépés</b>
     <a>Módosítás</a>
-    <dpadVertical>Tulajdonság átváltása</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Kilépés</b>
-    <a></a>
-    <dpadHorizontal>Bal/jobb a módosításhoz</dpadHorizontal>
     <dpadVertical>Tulajdonság átváltása</dpadVertical>
     <bottom></bottom>
   </overlay>

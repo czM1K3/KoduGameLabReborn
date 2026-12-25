@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
     <gamepad label="Gamepad">Erlaubt einem Spieler eine Spielfigur zu steuern. Gib den Button, Trigger oder Stick und optional den Spieler an.</gamepad>
@@ -885,7 +885,6 @@
 
     <scorebucketmodifiers label="Weltpunkte" />
     <scorebucketmodifiers.local label="Private Punkte" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

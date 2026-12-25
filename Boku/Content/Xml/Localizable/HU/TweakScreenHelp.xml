@@ -34,9 +34,6 @@
   <helpText id="MaxCreated">
     <desc>Létrehozhatók esetén ez azt jelenti, hogy korlátozza a létrehozható karakterek számát játék közben. Ez a szerkesztés közben létrehozott másolatokra nem vonatkozik, csak a játék közben Létrehozás funkcióval, a többi robotból létrehozott másolatok számát korlátozza.</desc>
   </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>Irányítja a kamera tevékenységét a robotra vonatkozóan. Normál esetben a kamera a játékos által vezérelt robotot követi. Ha ezt Mindig opcióra állítod, akkor a kamera folyamatosan követi a robotot. Ha több robot esetén is ezt állítod be, akkor a kamera megpróbálja mindegyiket a képernyőn tartani. Ha ezt Soha opcióra állítod, a kamera figyelmen kívül hagyja ezt a robotot, még akkor is, ha a játékos éppen azt vezérli.</desc>
-  </helpText>
   <helpText id="HoldDistance">
     <desc>Ez vezérli, milyen messzire lehet elvinni a „tartott” tárgyat.</desc>
   </helpText>
@@ -102,10 +99,6 @@
     <desc>Átsiklik bármely vízfelületen. Ezt kapcsold ki, hogy a karakterek lemerülhessenek a vízbe.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Azt vezérli, hogy a többi karakter milyen messziről hallja ezt a karaktert. Nem módosítja a hangot, amelyet a játékos hall.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Azt vezérli, hogy ez a karakter milyen messziről hallja a többi karaktert. Nem módosítja a hangot, amelyet a játékos hall.</desc>
   </helpText>
@@ -122,9 +115,6 @@
   </helpText>
   <helpText id="ReScale">
     <desc>Méretezd a robotot felfelé (nagyobbra) vagy lefelé (kisebbre). Az 1,0 érték a normál méret.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Ha látsz valamit, arra néhány másodpercig még emlékszel, még akkor is, ha már nem látod.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Befolyásolja a karakter ragyogás effektjének fényességét. Ne feledd, hogy a ragyogó karakterek nem világítják meg a többi karaktert.</desc>
@@ -147,7 +137,7 @@
   </helpText><!-- Help for World Edit Tweak Screen--><helpText id="GlassWalls">
     <desc>Létrehoz egy láthatatlan akadályt a világ pereme körül.  Így a robotok nem tudnak lezuhanni a világ peremén. A lufi, felhő, sugárhajtású repülő, a fény, a csészealj, a léghajó, a lidérc és a rakéta át tud menni az üvegfalon.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Megmutatja az embereket, akik módosították a világot.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -156,7 +146,7 @@
   <helpText id="StartingCameraPosition">
     <desc>Azt vezérli, hová van a kamera pozicionálva, amikor a játék elkezdődik.  A használathoz helyezd a kamerát oda, ahol szeretnéd, hogy a játék kezdetekor legyen, nyisd meg a Világ beállításait és jelöld be a négyzetet. Ha később szeretnéd a helyzetét megváltoztatni, nyomd meg az &lt;x&gt; gombot, így a rendszer egy olyan módba áll, amely lehetővé teszi, hogy a kívánt helyzetbe állítsd a kamerát.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Azt vezérli, milyen erősen ing a kamera, hogy a felhasználó által vezérelt karakter mögé kerüljön. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -218,7 +208,7 @@
     <desc>Azt vezérli, hogy a megadott eredmény állandó-e a KövetkezőSzint/ElőzőSzint műveletek esetén. Be: az eredmény állandó és ugyanaz az értéke az új szintek betöltésekor Ki: az eredmény visszaáll nullára az új szintek betöltésekor</desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Megjeleníti/elrejti a képernyőn található virtuális vezérlőt.</desc>
   </helpText>
 
@@ -241,11 +231,11 @@
   
   <helpText id="SetWater">
     <desc>Beállítja a víz típusát a tárgy alatt.</desc>
-  </helpText><!-- Help for User Options Tweak Screen--><helpText id ="ShowToolTips">
+  </helpText><!-- Help for User Options Tweak Screen--><helpText id="ShowToolTips">
     <desc>Lehetővé teszi az eszköz tippek kikapcsolását.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Lehetővé teszi a tanácsok kikapcsolását.  A tanácsok akkor jelennek meg, ha a rendszer problémát okozó helyzet kialakulását érzékeli. A tanács megjelenésekor választhatod a tanács kikapcsolása opciót.</desc>
   </helpText>
 
@@ -253,52 +243,36 @@
     <desc>Normál esetben ha a Játékvezérlő eszköz menüje aktív, a háttér elmosódik és nem tudod körbeforgatni a kamerát.  Az opció kikapcsolásával a kamera „élő” marad.  De a világgal való kapcsolatfelvétel előtt ki kell választanod egy eszközt. Ennek kikapcsolása azt jelenti, hogy a bal kar most a kamera vezérlésére használható, így a kívánt eszközt a Dlap vagy a ravaszok segítségével kell kiválasztanod.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Ez törli a „letiltott” jelölést a tanácsról, amelyet korábban letiltásra kiválasztottál, így azok újra láthatóvá válnak.</desc>
   </helpText>
 
-  <helpText id ="ShowFramerate">
+  <helpText id="ShowFramerate">
     <desc>Az engedélyezett, aktuális képkockasebesség (FPS) megjelenik a képernyő bal alsó sarkában.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Vezérli a képernyő bal felső sarkában megjelenő súgó szövegének mennyiségét.</desc>
   </helpText>
 
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>Azt vezérli, hogy melyik nyelvet használja a rendszer.  A Kodu fordításokat közösségünk végzi.  Ha szeretnél segíteni, hogy a Kodu a nyelvedre is le legyen fordítva írj nekünk a KoduSupport@microsoft.com címre további információért.</desc>
   </helpText>
 
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Nyomd le a kart a robot lefelé mozgatásához.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Nyomd a kart balra a robot jobbra fordításához.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Nyomd a kart előre a kamera felfelé fordításához.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Nyomd a kart balra a kamera jobbra fordításához.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>A „túlpásztázás” kifejezés a renderelt képmennyiségre utal, amely a kijelző szélein le van vágva.  Ez a mennyiség a kijelző eszköztől és az eszközzel való kapcsolattól függ.  A csúszkával beállíthatod, hogy a súgó a képernyő közepétől milyen messze jelenjen meg.  Ha le vannak vágva a képernyőről, állítsd az értéket nagyobbra.  Régi típusú televíziókon 20%-os beállítás a legjobb.  Számítógépes monitoron 0-5% közötti értékkel kell dolgoznod.  Tapasztald ki és használd azt, amelyik nálad jobban működik.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Ha beállítod, más felhasználók is adhatnak hozzá világokat a letöltési sorodhoz.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Ha beállítod, a más játékosoktól letöltött világok automatikusan megosztottként lesznek megjelölve, így elérhetővé válnak jövőbeli megosztási munkamenetek számára.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Megosztási munkamenetekben a „Kedvenc” címkével ellátott világok automatikusan letöltésre kerülnek.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -307,22 +281,6 @@
 
   <helpText id="FarAwayDistance">
     <desc>A távoli szűrő által használt tartományt a látás és hallás érzékelők is használják. A mértékegységek méterben vannak megadva. Referenciaként: Egy terepcsempe keresztben fél méter.</desc>
-  </helpText>
-
-  <helpText id="CheckForUpdates">
-    <desc>Ha beállítod, az indításkor Kodu ellenőrzi, hogy megjelent-e új verzió.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Ha beállítod, a Kodu névtelen információkat küld a Microsoftnak a Kodu használatáról. Ez az információ segít nekünk a Kodu fejlesztésében.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Ha beállítod, a Kodu következő indításakor a bemutatkozó videó lejátszásra kerül.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normális esetben a Kodu Közösség weboldalára való bejelentkezési adataidat a rendszer elfelejti, ha kilépsz a Koduból.  Ha beállítás be van kapcsolva, megpróbáljuk lehetővé tenni, hogy a bejelentkezésed több Kodu munkamenetben fennmaradjon.</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">

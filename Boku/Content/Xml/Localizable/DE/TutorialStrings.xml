@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -43,27 +43,9 @@
       <mouseText>Klicke auf HILFE.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Wähle TEILEN und drücke &lt;a&gt;.</gamepadText>
-      <mouseText>Klicke auf TEILEN.</mouseText>
-    </Crumb>
-
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Drücke &lt;start&gt; um das Teilen zu starten.</gamepadText>
-      <mouseText>Drücke [enter] oder klicke auf die offene Tür um das Teilen zu starten.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Drücke &lt;b&gt; um zum Hauptmenü zurückzukehren.</gamepadText>
-      <mouseText>Drücke [esc] um zum Hauptmenü zurückzukehren.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Drücke &lt;back&gt; um das Teilen zu beenden.</gamepadText>
-      <mouseText>Drücke [esc] um das Teilen zu beenden.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -92,11 +74,6 @@
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Drücke &lt;b&gt; um zum Hauptmenü zurückzukehren.</gamepadText>
-      <mouseText>Drücke [esc] um zum Hauptmenü zurückzukehren.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
       <gamepadText>Drücke &lt;b&gt; um zum Hauptmenü zurückzukehren.</gamepadText>
       <mouseText>Drücke [esc] um zum Hauptmenü zurückzukehren.</mouseText>
     </Crumb>
@@ -414,11 +391,6 @@
       <mouseText>Klicke auf Lade Welt.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>Wähle mit Freunden teilen.</gamepadText>
-      <mouseText>Klicke auf mit Freunden teilen.</mouseText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Bewege den Zeiger wohin Du ein neues Objekt einfügen möchtest und drücke &lt;a&gt;.</gamepadText>
@@ -474,4 +446,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

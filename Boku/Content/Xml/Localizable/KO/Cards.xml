@@ -16,9 +16,9 @@
     <terrain label="지형위에">React to different types of ground.</terrain>
     <water label="물위에">React to different types of water.</water>
     <beamed label="비추다">React to when a Mars rock type has been beamed.</beamed>
-    <inspected  label="조사하다">React to when a Mars rock type has been inspected.</inspected>
+    <inspected label="조사하다">React to when a Mars rock type has been inspected.</inspected>
     <scanned label="스캔하다">React to when an unknown rock has been scanned in order to reveal it.</scanned>
-    <endofpath  label="길의 마지막">React to when you have reached the end of a path</endofpath>
+    <endofpath label="길의 마지막">React to when you have reached the end of a path</endofpath>
     <always label="항상">Do something all the time. Optional.</always>
   </sensor>
   <filter>
@@ -188,10 +188,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X 버튼">React to touching on-screen button X.</controllerButton_X>
-      <controllerButton_Y label="Y 버튼">React to touching on-screen button Y.</controllerButton_Y>
-      <controllerButton_A label="A 버튼">React to touching on-screen button A.</controllerButton_A>
-      <controllerButton_B label="B 버튼">React to touching on-screen button B.</controllerButton_B>
 
     </touch>
     
@@ -744,7 +740,6 @@
         <any label="다양한 소리">Any miscellaneous sound.</any>
         <countdown_beep label="카운트다운">A beep countdown sound.</countdown_beep>
         <countdown_alarm label="카운트다운 알람">An urgent beep countdown.</countdown_alarm>
-        <epic_stinger label="에픽 스팅거">An epic stinger sound.</epic_stinger>
         <epic_stinger_a label="에픽 스팅거 a">An epic stinger sound.</epic_stinger_a>
         <epic_stinger_b label="에픽 스팅거 b">An epic stinger sound.</epic_stinger_b>
         <firepoof label="불꽃">Fire ignition sound.</firepoof>
@@ -767,7 +762,6 @@
         <whistlereferee label="호루라기">Referee whistle sound.</whistlereferee>
       </misc>
       <tower>
-        <any label="타워">Sounds added for tower defense gameplay.</any>
         <air_raid_siren label="공습경보">An air raid siren sound.</air_raid_siren>
         <bomb_fall label="폭탄 투하">An falling bomb sound.</bomb_fall>
         <stun_fire label="섬광 발사">Turret stun fire sound.</stun_fire>
@@ -879,7 +873,6 @@
     <switchtask label="전환하다">Change to a different page. Only rules on the current page are applied. Pages are really handy for changing behavior.</switchtask>
     <inlinetask label="즉시 처리하는">At runtime this will include all the programming from another page here.  This is handy for kode that you want on several pages since you can type it in once, and then inline it wherever you need it.</inlinetask>
     <nextlevel label="다음 레벨">Load the next level. Useful for multi-level games!</nextlevel>
-    <prevlevel label="이전 레벨">Loadh the previous level. Useful for multi-level games!</prevlevel>
     <waterraise label="물 채우기">Raise the water level under this object.</waterraise>
     <waterlower label="물 없애기">Lower the water level under this object.</waterlower>
     <setwater label="물 설정">Sets the water type under this object.</setwater>
@@ -965,7 +958,6 @@
     <directions label="방향" />
     <filters>
       <directions label="방향" />
-      <touchbuttons label="버튼" />
       <touchGuiButtons label="버튼" />
       <gestures label="제스처" />
     </filters>
@@ -998,9 +990,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

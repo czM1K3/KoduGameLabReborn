@@ -1493,32 +1493,6 @@
   </overlay>
   <overlay>
     
-    <id>ObjectEditSelected</id>
-    <y></y>
-    
-    <x>Cài đặt</x>
-    
-    <a>Đặt vào đây</a>
-    
-    <leftTrigger>Cắt</leftTrigger>
-    
-    <rightTrigger>Nhân đôi</rightTrigger>
-    
-    <dpadHorizontal>Đổi màu</dpadHorizontal>
-    
-    <dpadVertical>Di chuyển Lên/Xuống</dpadVertical>
-    
-    <leftStick>Di chuyển con trỏ</leftStick>
-    
-    <rightStick>Quay máy quay</rightStick>
-    
-    <leftShoulder>Thu nhỏ</leftShoulder>
-    
-    <rightShoulder>Phóng to</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    
     <id>ObjectEditSelectedProgrammable</id>
     
     <y>Lập trình</y>
@@ -1534,34 +1508,6 @@
     <dpadHorizontal>Đổi màu</dpadHorizontal>
     
     <dpadVertical>Di chuyển Lên/Xuống</dpadVertical>
-    
-    <leftStick>Di chuyển con trỏ</leftStick>
-    
-    <rightStick>Quay máy quay</rightStick>
-    
-    <leftShoulder>Thu nhỏ</leftShoulder>
-    
-    <rightShoulder>Phóng to</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    
-    <id>ObjectEditFocus</id>
-    <y></y>
-    
-    <x>Cài đặt</x>
-    
-    <b>Menu công cụ</b>
-    
-    <a>Nhặt lên</a>
-    
-    <leftTrigger>Cắt</leftTrigger>
-    
-    <rightTrigger>Nhân đôi</rightTrigger>
-    
-    <dpadHorizontal>Đổi màu</dpadHorizontal>
-    
-    <dpadVertical>Thay đổi kích cỡ</dpadVertical>
     
     <leftStick>Di chuyển con trỏ</leftStick>
     
@@ -3082,24 +3028,6 @@
     </touch>
   </overlay>
   <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    
-    <bottom>Thay đổi cài đặt Thế giới</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    
-    <bottom>Thay đổi cài đặt Vật thể</bottom>
-  </overlay>
-  <overlay>
     <id>EditWorldParameters</id>
     <y></y>
     <x></x>
@@ -3126,19 +3054,6 @@
     <b>Thoát</b>
     
     <a>Thay đổi</a>
-    
-    <dpadVertical>Chuyển thuộc tính</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    
-    <b>Exit</b>
-    <a></a>
-    
-    <dpadHorizontal>Trái/Phải để thay đổi</dpadHorizontal>
     
     <dpadVertical>Chuyển thuộc tính</dpadVertical>
     <bottom></bottom>

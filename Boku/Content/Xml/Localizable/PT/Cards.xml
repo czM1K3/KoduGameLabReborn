@@ -15,9 +15,9 @@
     <terrain label="on land">Reage a diferentes tipos de terreno.</terrain>
     <water label="on water">Reage a diferentes tipos de água.</water>
     <beamed label="beamed">Reage quando uma rocha de tipo marciano foi atingida por um raio.</beamed>
-    <inspected  label="inspected">Reage quando uma rocha de tipo marciano foi analisada.</inspected>
+    <inspected label="inspected">Reage quando uma rocha de tipo marciano foi analisada.</inspected>
     <scanned label="scanned">Reage quando uma rocha desconhecida foi detectada de modo a expô-la.</scanned>
-    <endofpath  label="end of path">Reage quando chegaste ao fim do caminho</endofpath>
+    <endofpath label="end of path">Reage quando chegaste ao fim do caminho</endofpath>
     <always label="always">Faz alguma coisa durante todo o tempo. Opcional.</always>
   </sensor>
   <filter>
@@ -677,7 +677,6 @@
         <any label="misc">Qualquer som.</any>
         <countdown_beep label="countdown">Um bip de contagem decrescente.</countdown_beep>
         <countdown_alarm label="alarm countdown">Um bip urgente de contagem decrescente .</countdown_alarm>
-        <epic_stinger label="epic stinger">Som épico curto.</epic_stinger>
         <epic_stinger_a label="epic stinger a">Som épico curto.</epic_stinger_a>
         <epic_stinger_b label="epic stinger b">Som épico curto.</epic_stinger_b>
         <firepoof label="fire poof">Som de ignição de fogo.</firepoof>
@@ -887,9 +886,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

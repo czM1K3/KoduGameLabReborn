@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -43,27 +43,9 @@
       <mouseText>Щелкните на СПРАВКА.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Выберите ПОДЕЛИТЬСЯ и нажмите &lt;a&gt;.</gamepadText>
-      <mouseText>Щелкните на ПОДЕЛИТЬСЯ.</mouseText>
-    </Crumb>
-
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Нажмите &lt;start&gt; для перехода в сессию совместного использования.</gamepadText>
-      <mouseText>Нажмите &lt;enter&gt; или щелкните на открытой двери для входа в сессию совместного использования.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите &lt;esc&gt; для возврата в Основное меню</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Нажмите &lt;back&gt; для выхода из сессии совместного использования.</gamepadText>
-      <mouseText>Нажмите &lt;esc&gt; для выхода из сессии совместного использования.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -94,11 +76,6 @@
     <Crumb id="HomeMenu1">
       <gamepadText>Нажмите &lt;b&gt; для возврата в Главное меню.</gamepadText>
       <mouseText>Нажмите [esc] для возврата в Главное меню.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Нажмите &lt;b&gt; для возврата в Основное меню.</gamepadText>
-      <mouseText>Нажмите [esc] для возврата в Основное меню.</mouseText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
@@ -414,11 +391,6 @@
       <mouseText>Щелкните на Загрузить мир.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>Выберите Поделиться с друзьями.</gamepadText>
-      <mouseText>Щелкните на Поделиться с друзьями.</mouseText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Поместите курсор туда, где вы хотите добавить новый объект, и нажмите &lt;a&gt;.</gamepadText>
@@ -474,3 +446,4 @@
 
   </Crumbs>
 </CrumbList>
+

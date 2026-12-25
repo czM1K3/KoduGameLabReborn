@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -41,13 +41,6 @@ Man beachte, dass man auf diese Art die Möglichkeiten einer Welt überlasten ka
   <helpText id="MaxCreated">
     <desc>
 Bei Erzeugbaren kann man hier eine Obergrenze festlegen, wie viele in einem Spiel höchstens gleichzeitig existieren können. Bereits während des Editierens erzeugte Klone zählen dabei nicht mit, es geht rein um die Anzahl während des laufenden Spiels zusätzlich erzeugbarer Exemplare.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Legt fest, wie sich die kamera in Bezug auf den Bot verhält.  Normalerweise folgt die Kamera jenem Bot, der von einem Spieler gesteuert wird.
-Wird hier Immer eingestellt, dann folgt die Kamera immer diesem Bot.  GIbt es mehr als einen Bot, der so eingestellt ist, dann wird die Kamera versuchen, sie alle auf dem Bildschirm zu haben.
-Wird hier Niemals eingestellt, dann wird die Kamera diesen Bot ignorieren, auch wenn er von einem Spieler gesteuert wird.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -124,10 +117,6 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
     <desc>Über die Oberfläche jeden Wassertyps gleiten. Abschalten, wenn getaucht können werden soll.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Diese Einstellung bestimmt, aus wie großer Entfernung andere Spielfiguren diese hören können. Ändert nicht den Klang, der dem Spieler wiedergegeben wird.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Diese Einstellung bestimmt, bis zu welcher Entfernung andere Spielfiguren von dieser gehört werden können. Ändert nicht den Klang, der dem Spieler wiedergegeben wird.</desc>
   </helpText>
@@ -140,9 +129,6 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
   </helpText>
   <helpText id="ReScale">
     <desc>Den Maßstab des Bots erhöhen (größer) or verringern (kleiner). Ein Wert von 1.0 ist die Standardgröße.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Wenn etwas gesehen wird, dann wird sich daran erinnert, als könnte es immer noch gesehen werden.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Beeinflusst, wie hell der Glüheffekt für diese Spielfigur ist. Bitte zu beachten, dass dadurch andere Spielfiguren nicht beleuchtet werden.</desc>
@@ -171,7 +157,7 @@ Hat der Bot diese Anzahl Raketen abgefeuert, kann er keine weitere Rakete abfeue
     
 Der Ballon, die Wolke, der Jet, das Licht, das UFO, der Zeppelin, das Irrlicht und die Rakete können durch die Barriere.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Erstellt ein Protokoll der Personen, die diese Welt verändert haben.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -188,7 +174,7 @@ Die EInstellung "Frei" ist der Vorgabewert, und lässt die Kamera frei umherstre
     <desc>Bestimmt, wo sich die Kamera bei Spelbeginn befindet.  Verwendung: Kamera an den bei Spielbeginn gewünschten Platz bringen, Welt Einstellungen öffnen und diese Einstellung ankreuzen.
 Wenn die Position später geändert werden soll, kann &lt;x&gt; gedrückt werden, wodurch in einen Modus gewechselt wird, der es erlaubt, die Kamera an jeder gewünschten Position zu platzieren.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Bestimmt, wie stark die Kamera taumelt, wenn sie einer vom Spieler kontrollierten Spielfigur folgt.</desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -261,11 +247,11 @@ Laut: erzielte Punkte werden auf dem Weg vom Ort des Erzielens zur Punktestandsa
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Erlaubt das Abschalten der Sprechblasenhilfe.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Erlaubt das Abschalten der Hinweise.  Hinweise werden immer dann angezeigt, wenn das System meint, eine möglicherweise problematische Situation erkannt zu haben.
 Wird ein Hinweis angezeigt, kann er für die Zukunft abgeschaltet werden.</desc>
   </helpText>
@@ -275,44 +261,28 @@ Wird ein Hinweis angezeigt, kann er für die Zukunft abgeschaltet werden.</desc>
 Das auszuschalten heißt auch, dass dann der linke Steuerknüppel die Kamera bewegt, sodass das DPad oder die Abzugtasten verwendet werden müssen, um das gewünschte Werkzeug auszuwählen.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Hiermit wird das 'nicht wieder zeigen' Kennzeichen bei all jenen Hinweisen gelöscht, bei denen es bislang gesetzt worden war, sodass alle erneut angezeigt werden werden.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Bestimmt, wie viel Platz die Anzeige von Hilfetext in der linken oberen Ecke des Bildschirmfensters einnehmen darf.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Den Steuerknüppel zu drücken, lässt den Bot sich abwärts bewegen.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Den Steuerknüppel nach links zu drücken, lässt den Bot sich nach rechts bewegen.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Den Steuerknüppel nach vorn zu drücken, lässt die Kamera nach oben schwenken.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Den Steuerknüppel nach links zu drücken, lässt die Kamera sich nach rechts drehen.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Der Ausdruck "Overscan" bezeichnet den Anteil des errechneten Bildes, der an den Rändern des Bildschirmfensters abgeschnitten wird.  Dieser Anteil hängt sowohl vom Bildschirm als auch von der Art des Anschlusses ab.  Der Schieberegler erlaubt es, einzustellen, wie weit von der Mitte die Hilfeanzeige angezeigt werden soll.  Erscheint sie abgeschnitten, sollte dieser Wert erhöht werden.  Bei Röhrengeräten funktioniert 20% meist am besten.  Bei Computerbildschirmen können auch 0 oder 5% ausreichend sein.  Einfach ausprobieren, bis man zufrieden ist.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Wenn angekreuzt, können andere Anwender Welten in deine Liste der herunter zu ladenden Welten eintragen.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Wenn angekreuzt, werden Welten, die von anderen Spielern heruntergeladen wurden, automatisch als geteilt gekennzeichnet, was sie in kommenden geteilten Sitzungen verfügbar macht.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>In geteilten Sitzungen automatisch heruntergeladene Welten als "Favorit" beschlagworten.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -323,17 +293,6 @@ Das auszuschalten heißt auch, dass dann der linke Steuerknüppel die Kamera bew
     <desc>Die Reichweite, die für den 'Weit weg'-Filter, der von den Seh- und Hörsensoren benutzt wird, gelten soll. Die Maßeinheit ist Meter. Bezugsgröße: eine Geländekachel ist einen halben Meter breit.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Wenn angekreuzt, wird Kodu während des Programmstarts prüfen, ob eine neuere Version bereitgestellt worden ist.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Wenn angekreuzt, wird Kodu anonymisierte Informationen über die Verwendung von Kodu an Microsoft übermitteln. Solche informationen helfen dabei, Kodu immer besser zu machen.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Wenn angekreuzt, wird ab dem nächsten Mal beim Start von Kodu das Vorspannvideo abgespielt.</desc>
-  </helpText>
-
 </XmlHelpTextData>
+
 

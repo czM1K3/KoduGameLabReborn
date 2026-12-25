@@ -4,7 +4,6 @@
   <actorNames>
     <balloon>بالون</balloon>
     <bigYucca1>شجرة</bigYucca1>
-    <bigYucca2>شجرة</bigYucca2>
     <boku>كودو</boku>
     <bullet>ذخيرة</bullet>
     <cloud>سحابة</cloud>
@@ -25,7 +24,6 @@
     <jet>طائرة</jet>
     <light>مصباح</light>
     <mine>لغم</mine>
-    <missile>صاروخ</missile>
     <popsy>بوبسي</popsy>
     <puck>قرص</puck>
     <pushPad>دافع</pushPad>
@@ -46,7 +44,6 @@
     <wayPoint>مسار</wayPoint>
     <windBlimp>منطاد</windBlimp>
     <wisp>وهاج</wisp>
-    <pipe>انبوب</pipe>
     <pipestraight>انبوب مستقيم</pipestraight>
     <pipecross>انبوب مصلب</pipecross>
     <pipecorner>انبوب ذو زاوية</pipecorner>
@@ -90,30 +87,13 @@
     <new>عالم جديد</new>
     <play>افتح عالما</play>
     <import>استورد من سطح المكتب</import>
-    <importWorldsCommitButtonText>افتح عالما (عوالم)</importWorldsCommitButtonText>
-    <learning>التعلم</learning>
-    <share>مشاركة</share>
     <options>إعدادات</options>
     <help>مساعدة</help>
     <exit>خروج</exit>
-    <storageWarn>أدخل وحدة الذاكرة ثم اضغط مفتاح ش للاستمرار.</storageWarn>
-    <storageAction>استمرار</storageAction>
-    <storageFailed>يوجد خطأ في ذاكرة التخزين.
-      لم تفقد أية بيانات.
-      فضلا أعد تشغيل كودو.</storageFailed>
-    <storageFailedAction>انهاء كودو</storageFailedAction>
-    <corruptStorageMessage>جهاز التخزين الذي اخترته مفصول أو تاف. اختر جهازًا آخر من فضلك.</corruptStorageMessage>
-    <userChoseNoStorageMessage>يتطلب كودو وجود جهاز تخزين لكي يعمل. اختر جهازا من فضلك.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>يبدو أن كودو توقف عن العمل. هل تريد محاولة استرجاع عالمك؟?</prevSessionCrashedMessage>
-    <webSignOutMessage0>تم تسجيل دخولك كـ</webSignOutMessage0>
-    <webSignOutMessage1>.  هل تريد تسجيل الخروج؟</webSignOutMessage1>
-    <newWebSite>لدينا موقع يمكنك من خلاله مشاركة عالمك. اضغط هنا لزيارته.</newWebSite>
-    <continueToMain>اضغط على أي مكان آخر للاستمرار إلى القائمة الرئيسية.</continueToMain>
     <paused>تم ايقاف كودو. ارجع للعرض الكامل للاستمرار.</paused>
   </mainMenu>
   <programming>
     <page>صفحة</page>
-    <defaultSayString></defaultSayString>
     <back>الخلف</back>
     <save>حفظ</save>
     <fullScreen>ملء الشاشة</fullScreen>
@@ -121,8 +101,6 @@
     <thoughtBalloonRandom>بالون الأفكار، اختر خطا عشوائيا</thoughtBalloonRandom>
     <triggerAtBeginning>طابق حينما أسمع.</triggerAtBeginning>
     <triggerAtEnd>طابق بعدما أسمع.</triggerAtEnd>
-    <titleXbox>البرمجة</titleXbox>
-    <sayStringPromptXbox>أكتب نصا</sayStringPromptXbox>
     <when>عندما</when>
     <do>افعل</do>
     <help>مساعدة</help>
@@ -139,28 +117,13 @@
   <miniHub>
     <minihub>القائمة الرئيسية</minihub>
     <emptyLevel>عالم جديد فارغ</emptyLevel>
-    <unlock>فتح اللعبة الكاملة</unlock>
     <reset>افتح عالم</reset>
     <edit>عدل على عالم</edit>
     <save>احفظ عالمي</save>
     
-    <share>Share my world</share>
-    
     <load>افتح العالم</load>
-    <sharing>شارك مع الأصدقاء</sharing>
-    <publish>مشاركة مع المجتمع</publish>
     <print>اطبع الكود للمرحلة</print>
-    <options>إعدادات</options>
     <quit>خروج إلى القائمة الرئيسية</quit>
-    <shareSuccessMessage>تم نسخ عالمك إلى موقع المجتمع. شكرا لك على المشاركة. قم بزيارة تلك المواقع او "عالمي" في موقع المشاركة لرؤية عالمك.</shareSuccessMessage>
-    <noSharingMessage>المشاركة غير متاحة حاليا.</noSharingMessage>
-    <oldBuildMessage>يتوفر نسخة جديدة من كودو.  فصلا قم بالترقية قبل زيارة موقع المجتمع.</oldBuildMessage>
-    <newBuildMessage>يتوفر نسخة جديدة من كودو.  أغلق كودو ثم قم بالترقية للنسخة الجديدة.</newBuildMessage>
-    <signedInMessage>سيتم المشاركة على مختبر كودو والمجتمع. تم تسجيل دخولك كـ:</signedInMessage>
-    <signedOutMessage>سيتم المشاركة على مختبر كودو والمجتمع. لم تسجل الدخول.  هل تريد تسجيل الدخول قبل الإرسال؟</signedOutMessage>
-
-    <signInFailedMessage>Sign in failed.</signInFailedMessage>
-    <signedOutLikeCommentMessage>Liking or commenting will post to KoduGameLab and Socl.  You must be signed in.</signedOutLikeCommentMessage>
 
   </miniHub>
   <toolBar>
@@ -204,101 +167,30 @@
   </mouseEdit>
   <shareHub>
     <appName>مختبر العاب كودو</appName>
-    <appPrefix>كودو</appPrefix>
-    <startSharing>أدخل إلى غرفة المشاركة</startSharing>
-    <withYourHomies>(دعوة الأصدقاء أدناه أولا)</withYourHomies>
-    <cmdInvite>دعوة</cmdInvite>
-    <cmdJoin>تسجيل</cmdJoin>
-    <cmdStart>بداية</cmdStart>
-    <statusJoined>مسجل</statusJoined>
-    <statusJoining>يسجل</statusJoining>
-    <statusJoinable>مقبول!</statusJoinable>
-    <statusInvited>تمت دعوته</statusInvited>
-    <statusSharing>مشاركة</statusSharing>
-    <statusOffline>غير متصل</statusOffline>
-    <presenceSharing>مشاركة</presenceSharing>
-    <presenceInvitedYou>دعاك</presenceInvitedYou>
-    <presenceAtShareHub>في مركز المشاركة</presenceAtShareHub>
-    <presenceConnectedToYou>متصل بك</presenceConnectedToYou>
-    <messageOpeningSharingRoom>جاري الدخول إلى غرفة المشاركة، يرجى الانتظار...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>جاري فتح شاشة الدعوة، يرجى الانتظار...</messageOpeningInviteGuide>
-    <invite>قم بدعوة أصدقائك لمشاركتك (أو انضم إلى جلسة موجودة)</invite>
-    <friend>صديق</friend>
-    <friends>أصدقاء</friends>
-    <invited>تمت دعوته</invited>
-    <start>عندما تكون مستعدا، اضغط على "بداية" &lt;start&gt; لإنشاء جلسة المشاركة الخاصة بك.</start>
   </shareHub>
   <loadLevelMenu>
     <localTitle>محلي</localTitle>
-    <sharingTitle>مشاركة</sharingTitle>
     <noMatch>لا يوجد عالم يطابق بحثك</noMatch>
     <noLevels>لم يعثر على عوالم</noLevels>
     <searching>البحث جار...</searching>
-    <waitingForOthers>بانتظار الآخرين...</waitingForOthers>
-    <yourHost>خادمك:</yourHost>
-    <gamerCountFmt>مشاركة مع {0} لاعب</gamerCountFmt>
-    <myWorldsTab>عوالمي</myWorldsTab>
-    <starterWorldsTab>عوالم المبتدئين</starterWorldsTab>
-    <downloadsTab>تحميلات</downloadsTab>
-    <missionsTab>المهام</missionsTab>
-    <deleteWorld>حذف العالم</deleteWorld>
-    <oldSortBy>فرز بحسب</oldSortBy>
-    <world>العالم</world>
-    <oldCreator>المنشئ</oldCreator>
     <date>التاريخ</date>
-    <worldCount>عالم</worldCount>
-    <worldsCount>عوالم</worldsCount>
-    <separator>|</separator>
     <title>عنوان</title>
     <tags>وسوم</tags>
     <creator>المنشئ</creator>
     <description>الوصف</description>
-    <rating>التقييم</rating>
-    <vote>التصويت</vote>
-    <share>مشاركة</share>
-    <unshare>إلغاء المشاركة</unshare>
     <editTags>تحرير الوسوم</editTags>
-    <sendTo>أرسال إلى &gt;</sendTo>
     <delete>حذف</delete>
 
-    <like>Like</like>
-    <comments>Comments</comments>
-    <signInToComment>Sign in to comment</signInToComment>
-    <addAComment>Add a comment</addAComment>
-    <noComments>Be the first to comment!</noComments>
-    <commentBy>Comment by</commentBy>
-    <signedInAs>Signed in as</signedInAs>
-
     <sortBy>فرز:</sortBy>
-    <showOnly>إظهار:</showOnly>
     <authoredBy>بواسطة</authoredBy>
-    <actions>إجراءات</actions>
     <playLevel>تشغيل</playLevel>
     <editLevel>تحرير</editLevel>
     <export>تصدير</export>
     <exportDialogTitle>إلى أين تريد تصدير ملفك؟</exportDialogTitle>
     <exportMultiDialogTitle>إلى أين تريد تصدير ملفك؟ (بما يشمل المراحل المرافق)؟</exportMultiDialogTitle>
-    <exportPackageString>سل</exportPackageString>
     <videoOut>مخرج الفيديو</videoOut>
-    <download>تحميل</download>
-    <downloads>تحميلات</downloads>
     <attach>مرفق</attach>
     <back>رجوع</back>
-    <scroll>تمرير يمين/يسار</scroll>
-    <moreLikeThis>المزيد مثل هذا</moreLikeThis>
-    <previousPage>&lt; صفحة</previousPage>
-    <nextPage>صفحة &gt;</nextPage>
-    <thumbsUp>أحب &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>لا أحب &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>بلغ&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>إلغاء البلاغ &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl>شاهد على مجتمع</viewOnSocl>
-    <viewOnKoduGameLab>شاهد على مختبر كودو</viewOnKoduGameLab>
-    <tag>وسم</tag>
-    <puzzle>أحجية</puzzle>
-    <adventure>مغامرة</adventure>
-    <other>غير ذلك</other>
-    <showSharing>أصدقاء</showSharing>
     <showMyWorlds>عوالمي</showMyWorlds>
     <showDownloads>تحميلات</showDownloads>
     <showLessons>دروس</showLessons>
@@ -308,56 +200,30 @@
     <sortDate>التاريخ</sortDate>
     <sortCreator>المنشئ</sortCreator>
     <sortTitle>العنوان</sortTitle>
-    <sortRating>التقييم</sortRating>
 
     <sortRank>Rank</sortRank>
-
-    <sharingCloseSessionConfirmMessage>هل تريد إغلاق غرفة المشاركة؟ كل المستخدمين سيطردون.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>هل تريد مغادرة غرفة المشاركة؟  سيتم إلغاء التحميلات الجارية.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>تم إغلاق غرفة المشاركة. {0}.</sharingSessionEndedMessageFmt>
     <loadingLevelMessage>يتم تحميل العالم، الرجاء الانتظار...</loadingLevelMessage>
     <deletingLevelMessage>يتم حذف العالم، الرجاء الانتظار...</deletingLevelMessage>
-    <exportingLevelMessage>يتم تصدير العالم، الرجاء الانتظار...</exportingLevelMessage>
     <levelNotFirstMessage>لهذه المرحلة مراحل اخرى مرتبطة بها. هل ترغب في تحميل المرحلة الأولة في السلسلة؟</levelNotFirstMessage>
     <levelLinksBrokenMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - قد لا تعمل بعض المراحل كما يجب</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>هذه المرحلة هي جزء من سلسلة مراحل طويلة جدا. لا يمكنك ربط المزيد من دون إزالة بعض المراحل اولا.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>لا يمكنك تكوين روابط مراحل للتعميم. يرجى الاتصال بمرحلة ليست جزء من السلسلة بعد.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>قد ارتبطتهذه المرحلة. إذا قمت بالمتابعة، سيتم إزالة الرابط السابق.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>تم التعرف على اسم او اصدار جديد. هل تريد ان تحافظ على الروابط للمراحل الاخرى. اختيار 'لا' ستادي الى ازالة جميع الروابط من والى المرحلة الحالية.</preserveLinksMessage>
     <brokenLevelExportMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - ترجى حتلنة او ازالة الروابط قبل الانهاء.</brokenLevelExportMessage>
     <brokenLevelShareMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - ترجى حتلنة او ازالة الروابط قبل المشاركة.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>هذه المرحلة مربوطة بمراحل اخرى مرفقة. قد تم تحميل كل المراحل المرفقة</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>هذه المرحلة مربوطة بمراحل اخرى مرفقة. المشاركة تعني مشاركة جميع المراحل المرفقة. هل ترغب بالاستمرار؟</confirmLinkedShareMessage>
-    <sendToAll>أرسل للكل</sendToAll>
-    <updateAvailableMessageFmt>يتوفر إصدارة حديثة من كودو! للمشاركة مع  {0}، يجب عليك إغلاق كودو ثم تحميله من جديد.</updateAvailableMessageFmt>
   </loadLevelMenu>
   <inGame>
     <saveRequiredBeforeLink>تحتوي هذه المرحلة على تغييرات غير محفوظة. هل تريد الحفظ وثم المتابعة؟</saveRequiredBeforeLink>
     <nextLevelNotFound>تم تنفيذ "المرحلة القادمة" خاصية المرحلة التالية لهذا العالم إما مفقودة أو غير متوفرة. يرجى تحديث الارتباط أو محاولة إعادة تحميل المرحلة.</nextLevelNotFound>
     <previousLevelNotFound>تم تنفيذ "المرحلة السابقة" خاصية المرحلة التالية لهذا العالم إما مفقودة أو غير متوفرة. يرجى تحديث الارتباط أو محاولة إعادة تحميل المرحلة.</previousLevelNotFound>
   </inGame>
-  <inGamePickLevelMenu>
-    <title>اختر عالما</title>
-    <attach>ارفق</attach>
-  </inGamePickLevelMenu>
-  <networkSessionEndReason>
-    <clientSignedOut>تم تسجيل خروجك</clientSignedOut>
-    <hostEndedSession>المضيف أنهى الجلسة</hostEndedSession>
-    <removedByHost>قام المضيف بإستبعادك</removedByHost>
-    <disconnected>غير متصل</disconnected>
-  </networkSessionEndReason>
   <tools>
-    <sampleTool>نموذج</sampleTool>
-    <paintMaterialTool>تغيير المادة</paintMaterialTool>
     <heightMapTool>رفع/خفض</heightMapTool>
-    <deleteTool>حذف المادة</deleteTool>
     <noiseTool>وعر/سلس</noiseTool>
-    <hillTool>هضبة</hillTool>
-    <minMaxTool>مستوي</minMaxTool>
     <levelTool>مستوي</levelTool>
     <addTool>مادة</addTool>
     <waterAdd>ماء</waterAdd>
-    <roadTool>مسار مستوي</roadTool>
     <delObjTool>حذف الأشياء</delObjTool>
     <tooManyLights>عفوا، لايمكنك إضافة إنارة أخرى.  بإمكانك إضافة 8 إنوار فقط لكل عالم.</tooManyLights>
     <balloonText>&lt;y&gt; برمجة
@@ -456,9 +322,7 @@
   </lightRigNames>
   <editObjectParams>
     <help>تعليمات</help>
-    <ok>موافق</ok>
     <back>رجوع</back>
-    <moreInfo>ل</moreInfo>
     <pushRange>مجال الدفع</pushRange>
     <pushStrength>فوة الدفع</pushStrength>
     <lightrange>مدى الضوء</lightrange>
@@ -468,7 +332,6 @@
     <maxCreated>أقصى عدد استنساخات</maxCreated>
     <mute>كتم</mute>
     <stayAboveWater>البقاء فوق الماء</stayAboveWater>
-    <loudness>قوة الصوت</loudness>
     <hearing>الاستماع</hearing>
     <nearByDistance>مسافة القريب</nearByDistance>
     <farAwayDistance>مسافة البعيد</farAwayDistance>
@@ -489,7 +352,6 @@
     <verticalSpeedMultiplier>نسبة السرعة العمودية</verticalSpeedMultiplier>
     <bounciness>النطنطة</bounciness>
     <friction>احتكاك</friction>
-    <memoryLifetime>زمن الذاكرة</memoryLifetime>
     <blipDamage>تدمير الرصاصة</blipDamage>
     <blipReloadTime>زمن تعشيق الرصاص</blipReloadTime>
     <blipSpeed>سرعة الرصاصة</blipSpeed>
@@ -511,11 +373,6 @@
     <displayLOP>تصحيح مدى الرؤية والصوت</displayLOP>
 
     <displayCurrentPage>Show the current programming page.</displayCurrentPage>
-
-    <cameraFollow>وضعية متابعة الكاميرا</cameraFollow>
-    <cameraFollowUserControlled>فقط إذا تحكم بها المستخدم</cameraFollowUserControlled>
-    <cameraFollowAlways>دائما</cameraFollowAlways>
-    <cameraFollowNever>أبدا</cameraFollowNever>
   </editObjectParams>
   <optionsParams>
     <showToolTips>أظهار التلميحات</showToolTips>
@@ -536,22 +393,14 @@
     <invertXAxis>قلب العصا لاتجاه الروبوت</invertXAxis>
     <invertCamY>قلب العصا لزاوية الكاميرا</invertCamY>
     <invertCamX>قلب العصل لاتجاه الكاميرا</invertCamX>
-    <overscan>مسح كلي</overscan>
     <terrainSpeed>سرعة تحرير الأرضية</terrainSpeed>
     <uiVolume>شدة صوت واجهة المستخدم</uiVolume>
     <foleyVolume>شدة صوت المؤثرات</foleyVolume>
     <musicVolume>شدة صوت الموسيقى</musicVolume>
-    <acceptSentLevels>المشاركة: إقبل العوالم المرسلة</acceptSentLevels>
-    <autoReshareLevels>المشاركة: إعادة مشاركة العوالم تلقائيا</autoReshareLevels>
-    <autoDownloadFavoriteLevels>المشاركة: تحميل تلقائي للمفضلات</autoDownloadFavoriteLevels>
-    <checkForUpdates>تحقق من التحديثات عند بدء التشغيل</checkForUpdates>
-    <sendInstrumentation>إرسال معلومات الاستخدام</sendInstrumentation>
     <viewCodeOfConduct>قواعد الاستخدام</viewCodeOfConduct>
     <viewPrivacyStatement>إعلان الخصوصية</viewPrivacyStatement>
     <viewEULA>اتفاقية المستخدم النهائي</viewEULA>
     <viewButtonLabel>عرض</viewButtonLabel>
-    <showIntroVideo>أظهر الفيديو عند بدء التشغيل التالي</showIntroVideo>
-    <persistWebLogin>تذكر معلومات دخول موقع الإنترنت</persistWebLogin>
     <showTutorialDebug>إظهار معلومات تصحيح أخطاء الدروس.</showTutorialDebug>
 
     <changeLanguageMessage>Changing the language requires quiting and restarting Kodu.  Do you want to quit Kodu?</changeLanguageMessage>
@@ -559,9 +408,6 @@
     <yesQuitKodu>Yes, Quit Kodu</yesQuitKodu>
 
   </optionsParams>
-  <titleScreen>
-    <challengeMessage>تم إضافة تحديات جديدة لمجلد التحميلات الخاص بك.</challengeMessage>
-  </titleScreen>
   <gameOver>
     <edit>حرر هذا العالم</edit>
     <browse>القائمة الأولى</browse>
@@ -569,14 +415,12 @@
     <team>فريق</team>
   </gameOver>
   <textDialog>
-    <newNamePrompt>أكتب اسم العالم الجديد:</newNamePrompt>
     <saveChangesPrompt>هل تريد حفظ التغييرات؟</saveChangesPrompt>
     <deletePrompt>هل تريد حذف هذا العالم؟</deletePrompt>
     <deleteLinkedPrompt>يرتبط هذا العالم بمراحل أخرى. اي عملية محي سوف تعطل الروابط. هل ترغب بالاستمرار؟</deleteLinkedPrompt>
     <linkedLevelExport>يرتبط هذا العالم بمراحل أخرى. سوف يتم تصدير جميع المراحل الاخرى.</linkedLevelExport>
     <levelExported>تصدير المرحلى الى:</levelExported>
     <logonPrompt>أدخل اسم المستخدم الخاص بك.  سيتم استخدام هذا الاسم عند تنشئ المراحل.</logonPrompt>
-    <reportAbusePrompt>هل تريد التبليغ عن هذه المرحلة بأنها جارحة؟</reportAbusePrompt>
     <save>حفظ</save>
     <back>رجوك</back>
     <ok>موافق</ok>
@@ -585,13 +429,7 @@
     <cancel>إلغاء</cancel>
     <discard>تراجع</discard>
     <delete>حذف</delete>
-    <quitKodu>إنهاء كودو</quitKodu>
-    <resume>معاودة</resume>
-    <upload>رفع</upload>
-    <uploadAnonymous>مجهول</uploadAnonymous>
-    <signIn>تسجيل الدخول</signIn>
     <signOut>تسجيل الخروج</signOut>
-    <changeUser>تبديل المستخدم</changeUser>
     <yes>نعم</yes>
     <no>لا</no>
   </textDialog>
@@ -1057,14 +895,11 @@
     <noLabel>فارغ</noLabel>
     <create>إنشاء نموذج شخصية</create>
     <choose>اختيار</choose>
-    <noExamples>ليس هنالك نماذج لهذا الكائن.</noExamples>
   </helpCard>
   <toolTips>
-    <insert>إدخال</insert>
     <examples>نماذج</examples>
     <change>تغيير</change>
     <add>إضافة</add>
-    <remove>إزالة</remove>
     <group>مجموعة</group>
     <groupDesc>اضغط على &lt;a&gt; للمزيد...</groupDesc>
     <pageHandleLabel>مقبض الصفحة</pageHandleLabel>
@@ -1076,9 +911,7 @@
     <change>تغيير</change>
     <save>حفظ</save>
     <cancel>إلغاء</cancel>
-    <quickSave>حفظ</quickSave>
     <name>الاسم :</name>
-    <creator>المنشئ :</creator>
     <description>الوصف :</description>
     <version>الإصدار</version>
     <tags>الوسوم :</tags>
@@ -1087,15 +920,8 @@
     <overwrite>حفظ</overwrite>
     <back>رجوع</back>
     <incrementVersion>زيادة &amp; حفظ</incrementVersion>
-    <titleXbox>حفظ العالم</titleXbox>
-    <namePromptXbox>اكتب اسما جديدا لعالمك.</namePromptXbox>
-    <creatorPromptXbox>اكتب اسم منشئ عالمك.</creatorPromptXbox>
-    <descriptionPromptXbox>اكتب وصفا لعالمك.</descriptionPromptXbox>
-    <descriptionPromptPC>انقر هنا و اكتب وصفا لعالمك باستخدام لوحة المفاتيح</descriptionPromptPC>
   </saveLevelDialog>
   <gamePadInputDialog>
-    <noControllerMoron>يجب أن يكون لديك عصا تحكم واحدة موصلة على الأقل لكي تشغل كودو.  فضلا قم بتوصيل عصا تحكم.</noControllerMoron>
-    <noControllerAction>استمرار</noControllerAction>
     <unPluggedMoron>انقطع توصيل عصا التحكم.  اضغط على زر A عندما تكون جاهزا للاستمرار.</unPluggedMoron>
     <unPluggedAction>استمرار</unPluggedAction>
   </gamePadInputDialog>
@@ -1150,18 +976,10 @@
       على سبيل المثال: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
 
   </toast>
-  <error>
-    <xna2required>يتطلب كودو لتشغيله حزمة XNA الإصدار 3.0.  فضلا قم بتثبيته ثم أعد المحاولة.</xna2required>
-    <outOfDiskSpace>خطأ في الحفظ،  ربما قرص التخزين ممتلئ.   فضلا تأكد من وجود مساحة تخزين كافية على القرص الصلب قبل تشغيل كودو.</outOfDiskSpace>
-  </error>
   <warning>
     <noncomplianttouch_title>الامتثال لويندوز 8</noncomplianttouch_title>
     <noncomplianttouch>تم اكتشاف جهاز لمس غير متوافق مع Windows 8 وقد لا يستطيع التعرف على جميع ايماءاة كودو. لطفا استعمال جهاز متوافق او ارتد الى استعمال اجهزة ادخال اخرى في حال عدم استجابة جهازك للاماءاة بصورة صحيحة.</noncomplianttouch>
   </warning>
-  <terrainProcess>
-    <pack>يتم معالجة البيانات  -  يرجى الانتظار</pack>
-    <unpack>يتم فك البيانات - يرجى الانتظار</unpack>
-  </terrainProcess>
   <genres>
     <all>الكل</all>
     <action>حركة</action>
@@ -1185,22 +1003,4 @@
     <myWorlds>عوالمي</myWorlds>
     <downloads>تحميلات</downloads>
   </genres>
-  <shareFeedEvent>
-    <isJoiningFmt>{0} يحاول الانضمام.</isJoiningFmt>
-    <hasJoinedFmt>{0} أتم الانضمام.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} انضم مستخدما نسخة قديمة من كودو ولن يمكنه المشاركة معك.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} قام بالمغادرة.</hasLeftFmt>
-    <isDownloadingFmt>{0} يقوم بتحميل '{1}' من {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} أكمل تحميل '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} تمت دعوتهم.</invitedFmt>
-    <noOneInvited>لم يتم دعوة أصدقاء.  اضغط على &lt;B&gt; لدعوة أصدقائك.</noOneInvited>
-    <startedSharingFmt>{0} بدأ مشاركة '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} أوقف مشاركة '{1}'.</stoppedSharingFmt>
-    <hostEntered>تم انضمام المضيف.</hostEntered>
-    <waitingForHost>بانتظار انضمام المضيف.</waitingForHost>
-    <levelSentToMeFmt>{0} أرسل لك '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>ترتيبك '{0}' من أجل تحميل بواسطة {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} حاليا لديه '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>يتوفر نسخة أحدث من كودو!  إعد تحميل كودو لكي تتشارك مع {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 </Strings>

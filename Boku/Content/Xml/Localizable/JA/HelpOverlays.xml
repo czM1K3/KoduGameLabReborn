@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
 
     <keyMouseBottom>[Esc]を、おすと前のメニューにもどるよ。</keyMouseBottom>
     <touchBottom>Tap here to return to previous menu.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
 
     <keyMouseBottom>[Esc]を、おすと前のメニューにもどるよ。</keyMouseBottom>
     <touchBottom>Tap here to return to previous menu.</touchBottom>
@@ -749,12 +749,12 @@
     <x></x>
     <b></b>
     <a>Play Game</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
 
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Play Game</bottom>
 
     <keyMouse>
@@ -775,12 +775,12 @@
     <x></x>
     <b></b>
     <a>Home Menu</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
 
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Home Menu</bottom>
 
     <keyMouse>
@@ -801,11 +801,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</bottom>
 
     <keyMouse>
@@ -826,11 +826,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>消しゴムツール: ブラシでオブジェクトを消す</bottom>
 
     <keyMouse>
@@ -851,11 +851,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Flatten: Make Ground Smooth or Level</bottom>
 
     <keyMouse>
@@ -877,11 +877,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Ground Brush: add and remove ground</bottom>
 
     <keyMouse>
@@ -903,11 +903,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>ギザギザツール: ギザギザの地形、山の地形を作る</bottom>
 
     <keyMouse>
@@ -929,11 +929,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>上下ツール:山や谷を作る</bottom>
 
     <keyMouse>
@@ -955,11 +955,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>水ツール: 水を高く、低く、色をかえる</bottom>
 
     <keyMouse>
@@ -981,11 +981,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Move Cursor</leftStick>
-    <rightStick mid = "false">カメラを回転する</rightStick>
+    <leftStick mid="false">Move Cursor</leftStick>
+    <rightStick mid="false">カメラを回転する</rightStick>
     <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>ワールドのセッテイかえる</bottom>
 
     <keyMouse>
@@ -1241,8 +1241,8 @@
     <b>ツールメニュー</b>
     <a>Add</a>
 
-    <leftTrigger ghosted = "true">カットする</leftTrigger>
-    <rightTrigger ghosted = "false">Paste</rightTrigger>
+    <leftTrigger ghosted="true">カットする</leftTrigger>
+    <rightTrigger ghosted="false">Paste</rightTrigger>
 
     <leftStick>Move Cursor</leftStick>
     <rightStick>カメラを回転する</rightStick>
@@ -1270,8 +1270,8 @@
     <b>ツールメニュー</b>
     <a>足す</a>
 
-    <leftTrigger ghosted = "true">カットする</leftTrigger>
-    <rightTrigger ghosted = "true">ペースト</rightTrigger>
+    <leftTrigger ghosted="true">カットする</leftTrigger>
+    <rightTrigger ghosted="true">ペースト</rightTrigger>
 
     <leftStick>Move Cursor</leftStick>
     <rightStick>カメラを回転する</rightStick>
@@ -1291,26 +1291,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Settings</x>
-    <a>Put Here</a>
-    <leftTrigger>カットする</leftTrigger>
-    <rightTrigger>クローンする</rightTrigger>
-    <dpadHorizontal>色をかえる</dpadHorizontal>
-    <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Program</y>
@@ -1320,27 +1300,6 @@
     <rightTrigger>クローンする</rightTrigger>
     <dpadHorizontal>色をかえる</dpadHorizontal>
     <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Settings</x>
-    <b>ツールメニュー</b>
-    <a>Pick Up</a>
-    <leftTrigger>カットする</leftTrigger>
-    <rightTrigger>クローンする</rightTrigger>
-    <dpadHorizontal>色をかえる</dpadHorizontal>
-    <dpadVertical>サイズをかえる</dpadVertical>
     <leftStick>Move Cursor</leftStick>
     <rightStick>カメラを回転する</rightStick>
     <leftShoulder>Zoom Out</leftShoulder>
@@ -1757,7 +1716,7 @@
     <b>ツールメニュー</b>
     <a>Change Ground Color</a>
     <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger ghosted = "true">Add Ground</rightTrigger>
+    <rightTrigger ghosted="true">Add Ground</rightTrigger>
 
     <dpadHorizontal>Brush Size</dpadHorizontal>
     <dpadUp>スタイル:カクカク</dpadUp>
@@ -2331,7 +2290,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<back>]]> to edit.</bottom>
+    <bottom mid="false">Press <![CDATA[<back>]]> to edit.</bottom>
 
     <keyMouseBottom>[Esc]でカイゾウできる。</keyMouseBottom>
     <touchBottom>Tap here to edit.</touchBottom>
@@ -2343,7 +2302,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Press <![CDATA[<a>]]> to continue.</bottom>
+    <bottom mid="false">Press <![CDATA[<a>]]> to continue.</bottom>
 
     <keyMouseBottom>つづけるには[Enter]をおす。</keyMouseBottom>
     <touchBottom>Tap here to continue.</touchBottom>
@@ -2404,7 +2363,7 @@
     <b>Close</b>
     <a></a>
     <leftTrigger>ページをカットする</leftTrigger>
-    <rightTrigger ghosted = "true">ページをペーストする</rightTrigger>
+    <rightTrigger ghosted="true">ページをペーストする</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2457,7 +2416,7 @@
     <b>Close</b>
     <a>Move Row</a>
     <leftTrigger>行をカットする</leftTrigger>
-    <rightTrigger ghosted = "true">行をペーストする</rightTrigger>
+    <rightTrigger ghosted="true">行をペーストする</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2528,23 +2487,6 @@
       &lt;touchHold&gt; Options
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Edit World Settings</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Edit Object Settings</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2567,16 +2509,6 @@
     <x></x>
     <b>Exit</b>
     <a>Change</a>
-    <dpadVertical>Switch Property</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Exit</b>
-    <a></a>
-    <dpadHorizontal>Left/Right to Change</dpadHorizontal>
     <dpadVertical>Switch Property</dpadVertical>
     <bottom></bottom>
   </overlay>

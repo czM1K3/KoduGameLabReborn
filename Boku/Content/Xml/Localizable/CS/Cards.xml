@@ -16,9 +16,9 @@
     <terrain label="se změní zem">Reakce na odlišný typ země.</terrain>
     <water label="se změní voda">Reakce na odlišný typ vody.</water>
 	<beamed label="odřezal">Reakce při odřezání skály z Marsu paprskem.</beamed>
-    <inspected  label="prozkoumal">Reakce po skončení zkoumání skály z Marsu.</inspected>
+    <inspected label="prozkoumal">Reakce po skončení zkoumání skály z Marsu.</inspected>
     <scanned label="prohlédl">Reakce po skončení prohlídky neznámé skály určené k dalšímu průzkumu.</scanned>
-    <endofpath  label="dojdeš na konec">Reakce při dosažení konce cesty.</endofpath>
+    <endofpath label="dojdeš na konec">Reakce při dosažení konce cesty.</endofpath>
     <always label="pořád">Neustále něco dělat. Volitelné.</always>
   </sensor>
   <filter>
@@ -187,10 +187,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X tlačítko">Reakce na dotyk tlačítka X na obrazovce.</controllerButton_X>
-      <controllerButton_Y label="Y tlačítko">Reakce na dotyk tlačítka Y na obrazovce.</controllerButton_Y>
-      <controllerButton_A label="A tlačítko">Reakce na dotyk tlačítka A na obrazovce.</controllerButton_A>
-      <controllerButton_B label="B tlačítko">Reakce na dotyk tlačítka B na obrazovce.</controllerButton_B>
 
     </touch>
 	
@@ -743,7 +739,6 @@
         <any label="misc">Jakýkoliv ostatní zvuk.</any>
 		<countdown_beep label="odpočet">Odpočítávání.</countdown_beep>
         <countdown_alarm label="alarm odpočet">Důrazné pípání při odpočítávání.</countdown_alarm>
-        <epic_stinger label="epic stinger">Zvuk epic stinger.</epic_stinger>
         <epic_stinger_a label="epic stinger a">Zvuk epic stinger a.</epic_stinger_a>
         <epic_stinger_b label="epic stinger b">Zvuk epic stinger b.</epic_stinger_b>
         <firepoof label="vznícení">Zvuk vznícení.</firepoof>
@@ -766,7 +761,6 @@
         <whistlereferee label="hvizd rozhodčího">Pískot rozhodčího.</whistlereferee>
       </misc>
 	  <tower>
-        <any label="věž">Zvuky přidané pro tower defense hru.</any>
         <air_raid_siren label="letecký poplach">Zvuk leteckého poplachu.</air_raid_siren>
         <bomb_fall label="padající bomba">Zvuk padající bomby.</bomb_fall>
         <stun_fire label="omráčení">Zvuk omráčení.</stun_fire>
@@ -876,7 +870,6 @@
     <switchtask label="přepni">Přepni na jinou stránku. Použita budou pouze pravidla na této stránce. Stránky jsou skutečně citlivé na změnu chování.</switchtask>
     <inlinetask label="inline">Spustí vybraný kód z jiné stránky. To je užitečná pomůcka ve chvíli, kdy chceš stejný kód provádět na více stránkách.</inlinetask>
 	<nextlevel label="další úroveň">Načti další úroveň. Užitečné pro hry s více úrovněmi!</nextlevel>
-    <prevlevel label="předchozí úroveň">Načti předchozí úroveň. Užitečné pro hry s více úrovněmi</prevlevel>
     <waterraise label="zvýš hladinu">Zvýš hladinu vody pod tímto objektem.</waterraise>
     <waterlower label="sníž hladinu">Sníž hladinu vody pod tímto objektem.</waterlower>
     <setwater label="nastav typ vody">Nastav typ vody pod tímto objektem.</setwater>
@@ -962,7 +955,6 @@
     <directions label="směrem" />
     <filters>
       <directions label="instrukce" />
-	  <touchbuttons label="tlačítka" />
       <touchGuiButtons label="Tlačítka" />
       <gestures label="gestá" />
     </filters>
@@ -995,7 +987,6 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

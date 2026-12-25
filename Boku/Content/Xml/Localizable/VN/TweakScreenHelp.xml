@@ -30,10 +30,6 @@ Tinh chỉnh tốc độ của đối tượng này.
 Giá trị 1.0 sẽ là tốc độ mặc định.
     </desc>
   </helpText>
-  <helpText id="Helmet">
-    
-    <desc>Thêm một chiếc mũ bảo hiểm cho nhân vật này.</desc>
-  </helpText>
   <helpText id="Immobile">
     
     <desc>Khóa vị trí của đối tượng này để nó không thể di chuyển theo bất kỳ hướng nào. Nó vẫn có thể xoay.</desc>
@@ -63,14 +59,6 @@ Lưu ý rằng điều này có thể kiến bạn dễ dàng vượt qua dung l
     
     <desc>
 Đối với các vật có thể tạo, số lượng này giới hạn số lượng có thể được tạo trong quá trình chơi trò chơi. Bản sao mà bạn tạo ra trong khi chỉnh sửa không được tính, điều này chỉ giới hạn số lượng có thể được sinh ra bởi các đối tượng khác với Tạo trong khi chơi.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    
-     <desc>
-Kiểm soát cách thức hoạt động của camera liên quan đến đối tượng này. Thông thường camera sẽ theo bất kỳ đối tượng nào được điều khiển bởi người chơi.
-Nếu bạn đặt thành "Luôn luôn" thì camera sẽ luôn theo đối tượng này. Nếu bạn có nhiều đối tượng với bộ này thì camera sẽ thử và giữ tất cả chúng trên màn hình.
-Nếu bạn đặt thành "Không bao giờ" thì camera sẽ bỏ qua bot này ngay cả khi nó do người dùng kiểm soát.
     </desc>
   </helpText>
   <helpText id="HoldDistance">
@@ -169,11 +157,6 @@ Khi đối tượng đã bắn hết số này, nó không thể bắn lại cho
     <desc>Lướt trên bề mặt của bất kỳ loại nước nào. Tắt cái này để cho phép nhân vật bay xuống nước.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    
-    <desc>Kiểm soát khoảng cách các nhân vật khác có thể nghe thấy nhân vật này. Không thay đổi âm thanh thực tế mà người chơi nghe thấy.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     
     <desc>Kiểm soát khoảng cách nhân vật này có thể nghe thấy các nhân vật khác. Không thay đổi âm thanh thực tế mà người chơi nghe thấy.</desc>
@@ -195,10 +178,6 @@ Khi đối tượng đã bắn hết số này, nó không thể bắn lại cho
   <helpText id="ReScale">
     
     <desc>Tỷ lệ đối tượng tăng (lớn hơn) hoặc giảm (nhỏ hơn). Thang đo 1.0 là kích thước bình thường.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    
-    <desc>Khi bạn nhìn thấy một cái gì đó, bạn nhớ nó trong vài giây như thể bạn vẫn có thể nhìn thấy nó.</desc>
   </helpText>
   <helpText id="GlowStrength">
     
@@ -463,26 +442,6 @@ Tắt cái này cũng có nghĩa là thanh bên trái hiện được sử dụn
     
     <desc>Thực hiện đẩy thanh bên trái xoay camera sang phải.</desc>
   </helpText>
-  
-  <helpText id="Overscan">
-    
-    <desc>Thuật ngữ "quét quá mức" chỉ số lượng hình ảnh được hiển thị bị cắt ở các cạnh của màn hình. Điều này phụ thuộc vào cả thiết bị hiển thị và kết nối với thiết bị. Thanh trượt cho phép bạn kiểm soát khoảng cách vào giữa màn hình mà màn hình trợ giúp được định vị. Nếu chúng bị cắt trên màn hình của bạn, hãy làm cho giá trị này lớn hơn. Trên tube TVs ống thường 20% hoạt động tốt nhất. Trên màn hình máy tính, bạn có thể làm việc với 0 hoặc 5%. Thử nghiệm và sử dụng cái gì đó có vẻ tốt nhất cho bạn.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    
-    <desc>Nếu được đặt, những người dùng khác sẽ có thể thêm thế giới vào hàng đợi tải xuống của bạn.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    
-    <desc>Nếu được đặt, các thế giới bạn tải xuống từ những người chơi khác sẽ tự động được đánh dấu là được chia sẻ, làm cho chúng có sẵn để tải xuống trong các phiên chia sẻ trong tương lai.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    
-    <desc>Trong các phiên chia sẻ, tự động tải xuống các thế giới được đánh dấu bằng thẻ "Yêu thích".</desc>
-  </helpText>
 
   <helpText id="NearByDistance">
     
@@ -492,27 +451,6 @@ Tắt cái này cũng có nghĩa là thanh bên trái hiện được sử dụn
   <helpText id="FarAwayDistance">
     
     <desc>Phạm vi được sử dụng bởi bộ lọc xa, được sử dụng bởi các cảm biến thị giác và thính giác. Đơn vị tính bằng mét. Để tham khảo: Một gạch địa hình có chiều ngang nửa mét.</desc>
-  </helpText>
-
-  <helpText id="CheckForUpdates">
-    
-    <desc>Nếu được đặt, trong quá trình khởi động, Kodu sẽ kiểm tra xem phiên bản mới hơn đã được phát hành chưa.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    
-    <desc>Nếu được đặt, Kodu sẽ gửi thông tin ẩn danh cho Microsoft về cách bạn sử dụng Kodu. Thông tin này giúp chúng tôi cải thiện Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    
-    <desc>Nếu được đặt, lần tiếp theo Kodu được khởi động, video giới thiệu sẽ được phát.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    
-    <desc>Thông thường, thông tin đăng nhập trang web Cộng đồng Kodu của bạn sẽ bị lãng quên khi bạn thoát Kodu. Nếu cài đặt này được bật thì chúng tôi sẽ cố gắng cho phép đăng nhập của bạn tồn tại qua nhiều phiên Kodu.
-</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">

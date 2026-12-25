@@ -51,13 +51,6 @@
 对于「可创造」的事物，这个数量会限制在游戏中可以创造的数量。你在编辑时散布的复制人不会计入此数量中，这个数量只会限制在玩游戏时，其他机器人使用「创造」所产生的复制人。
 	</desc>
   </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-控制摄影机如何拍摄此机器人的行动。一般来说，摄影机会跟着由玩家控制的机器人。
-如果你将此设为「总是」，摄影机将会一直跟这此机器人。如果有一个以上的机器人开启此设定，则摄影机会尝试让所有机器人都显示于屏幕上。
-如果你将此设为「永不」，就算玩家控制机器人，摄影机也会忽略此机器人。
-	</desc>
-  </helpText>
   <helpText id="HoldDistance">
     <desc>这会控制「被抓住」的对象会被带到多远的位置。</desc>
   </helpText>
@@ -135,10 +128,6 @@
     <desc>滑过任何水面。关闭此选项可让角色飞入水中。</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>控制其它角色可在多远的地方听见此角色。这不会变更玩家听到的实际音效。</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>控制此角色可听见多远距离的其它角色。这不会变更玩家听到的实际音效。</desc>
   </helpText>
@@ -155,9 +144,6 @@
   </helpText>
   <helpText id="ReScale">
     <desc>让机器人变大或缩小。1.0 是一般大小。</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>当你看到某物时，你可以记得它，彷佛某物仍在眼前的秒数。</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>影响此角色的光芒效果亮度。请注意，会发光的角色通常不会将光线投射到其它角色身上。</desc>
@@ -189,7 +175,7 @@
 	
 热气球、云、喷射机、光源、飞碟、飞船、鬼火，以及火箭可以穿过玻璃墙。</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>显示变更此世界人员的历程记录。</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -206,7 +192,7 @@
     <desc>控制你的游戏开始时，摄影机的摆放位置。如要使用此选项，并且移动摄影机至游戏开始时想要的摆放位置，请开启世界设定，选取复选框。
 如果你稍后想要变更位置，可以按下 &lt;x&gt; 按钮，这会进入让你能自由摆放摄影机至想要位置的模式。</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>控制摄影机在使用者控制的角色后方摆动的程度。 </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -287,7 +273,7 @@
 	</desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>显示/隐藏屏幕虚拟控制器。</desc>
   </helpText>
 
@@ -327,11 +313,11 @@
   
   <!-- Help for User Options Tweak Screen-->
   
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>允许你关闭工具秘诀。</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>允许你关闭提示。当系统侦测到可能会造成问题的状况时，就会显示提示。
 显示提示时，会有选项让你可停用提示。</desc>
   </helpText>
@@ -341,52 +327,36 @@
 关闭此选项，就能让摄影机保持「活动」状态。不过，你仍然需要在与世界互动前先选取一项工具。关闭此选项也代表左游戏杆现在用于控制摄影机，所以你必须使用箭头键或发射键选取你要使用的工具。</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>这会清除任何你先前选择停用的提示上之「停用」标示，这些提示会再度出现。</desc>
   </helpText>
 
-  <helpText id ="ShowFramerate">
+  <helpText id="ShowFramerate">
     <desc>启用目前的帧速率 (FPS) 时，会显示于屏幕左下角。</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>控制屏幕左上角显示的说明文字量。</desc>
   </helpText>
 
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>控制使用语言。Kodu 的翻译由我们的社群所完成。如果你想将 Kodu 翻译成你的语言，请传送电子邮件至 KoduSupport@microsoft.com，以便我们提供你更多信息。</desc>
   </helpText>
 
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>推动游戏杆让机器人向下移动。</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>向左推动游戏杆让机器人转向右方。</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>向前推动游戏杆让摄影机抬头。</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>向左推动游戏杆让摄影机转向右方。</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>「溢出扫描」是指可依据显示边缘剪下的渲染图像量。此数量根据显示设备及联机装置而有所不同。滑杆能让你控制说明显示的位置与屏幕中心的距离。如果你的显示屏幕会剪掉说明，请加大此数值。若你的电视为方型电视，通常 20% 会有最佳显示状态。计算机屏幕上适用 0 或 5%。实验看看，找出最适合你的显示方式。</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>若设定此选项，其他用户将可增加世界至你的下载队列。</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>若设定此选项，你从其他玩家处下载的世界会自动标示为已分享，可在未来的分享会话中下载。</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>在分享会话中，自动下载有「最爱」标签的世界。</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -395,22 +365,6 @@
 
   <helpText id="FarAwayDistance">
     <desc>此范围用于视野和听觉传感器中的「远处」筛选器。单位是公尺。参考用：地域方块的长度为半公尺。</desc>
-  </helpText>
-
-  <helpText id="CheckForUpdates">
-    <desc>若设定此选项，在启动 Kodu 时会检查是否已有更新的版本。</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>若设定此选项，Kodu 会传送你使用 Kodu 方式的匿名信息至 Microsoft。此信息可协助我们改善 Kodu。</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>若设定此选项，下次启动 Kodu 时，会播放介绍影片。</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>一般来说，在你退出 Kodu 时，我们会删除你的 Kodu 社群网站登入信息。如果你开启此设定，我们会试着让你持续地登入多个 Kodu 会话。</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">

@@ -181,7 +181,14 @@ function New-Mgcb {
         [void]$r.AppendLine('  <ItemGroup>')
         $nraw = 0
         foreach ($n in $x.SelectNodes('//m:*[m:CopyToOutputDirectory]', $ns)) {
+            if ($n.Include -like 'Xml\Localizable\*\*') { continue }   # PORT: taken from the repo, below
             [void]$r.AppendLine("    <Content Include=`"`$(KoduSourceContent)\$($n.Include)`" Link=`"Content\$($n.Include)`" CopyToOutputDirectory=`"PreserveNewest`" />")
+            $nraw++
+        }
+        # PORT: the port adds languages and drops unused files, so the translations are listed from the repo.
+        foreach ($f in (Get-ChildItem (Join-Path $SourceRoot 'Xml\Localizable\*\*.xml') -File | Sort-Object FullName)) {
+            $rel = "Xml\Localizable\$($f.Directory.Name)\$($f.Name)"
+            [void]$r.AppendLine("    <Content Include=`"`$(KoduSourceContent)\$rel`" Link=`"Content\$rel`" CopyToOutputDirectory=`"PreserveNewest`" />")
             $nraw++
         }
         foreach ($f in (Get-ChildItem (Join-Path $SourceRoot 'Audio\Win') -File | Sort-Object Name)) {

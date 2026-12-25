@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 即可回到先前的菜单。</bottom>
+    <bottom mid="false">按下<![CDATA[<back>]]> 即可回到先前的菜单。</bottom>
 
     <keyMouseBottom>按下 [Esc] 即可回到先前的菜单。</keyMouseBottom>
     <touchBottom>点选此处即可回到先前的菜单。</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 即可回到先前的菜单。</bottom>
+    <bottom mid="false">按下<![CDATA[<back>]]> 即可回到先前的菜单。</bottom>
 
     <keyMouseBottom>按下 [Esc] 即可回到先前的菜单。</keyMouseBottom>
     <touchBottom>点选此处即可回到先前的菜单。</touchBottom>
@@ -749,12 +749,12 @@
     <x></x>
     <b></b>
     <a>玩游戏</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
 
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>玩游戏</bottom>
 
     <keyMouse>
@@ -775,12 +775,12 @@
     <x></x>
     <b></b>
     <a>首页菜单</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
 
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>首页菜单</bottom>
 
     <keyMouse>
@@ -801,11 +801,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>对象工具：新增或编辑角色和对象</bottom>
 
     <keyMouse>
@@ -826,11 +826,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>删除工具：使用刷具清除对象</bottom>
 
     <keyMouse>
@@ -851,11 +851,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>变形：让地面平滑或出现高低起伏</bottom>
 
     <keyMouse>
@@ -877,11 +877,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>地面刷具：增加或移除地面</bottom>
 
     <keyMouse>
@@ -903,11 +903,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>粗糙化：创造有山尖或是山峦的地面</bottom>
 
     <keyMouse>
@@ -929,11 +929,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>上/下：创造山丘或山谷</bottom>
 
     <keyMouse>
@@ -955,11 +955,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>水工具：增加和移除水，或是为水染色</bottom>
 
     <keyMouse>
@@ -981,11 +981,11 @@
     <x></x>
     <b></b>
     <a>选取工具</a>
-    <leftStick mid = "false">移动光标</leftStick>
-    <rightStick mid = "false">轨道摄影机</rightStick>
+    <leftStick mid="false">移动光标</leftStick>
+    <rightStick mid="false">轨道摄影机</rightStick>
     <dpadHorizontal>变更选取范围</dpadHorizontal>
-    <leftShoulder mid = "false">缩小</leftShoulder>
-    <rightShoulder mid = "false">放大</rightShoulder>
+    <leftShoulder mid="false">缩小</leftShoulder>
+    <rightShoulder mid="false">放大</rightShoulder>
     <bottom>变更世界设定</bottom>
 
     <keyMouse>
@@ -1241,8 +1241,8 @@
     <b>工具选单</b>
     <a>增加</a>
 
-    <leftTrigger ghosted = "true">剪下</leftTrigger>
-    <rightTrigger ghosted = "false">贴上</rightTrigger>
+    <leftTrigger ghosted="true">剪下</leftTrigger>
+    <rightTrigger ghosted="false">贴上</rightTrigger>
 
     <leftStick>移动光标</leftStick>
     <rightStick>轨道摄影机</rightStick>
@@ -1270,8 +1270,8 @@
     <b>工具选单</b>
     <a>增加</a>
 
-    <leftTrigger ghosted = "true">剪下</leftTrigger>
-    <rightTrigger ghosted = "true">贴上</rightTrigger>
+    <leftTrigger ghosted="true">剪下</leftTrigger>
+    <rightTrigger ghosted="true">贴上</rightTrigger>
 
     <leftStick>移动光标</leftStick>
     <rightStick>轨道摄影机</rightStick>
@@ -1291,26 +1291,6 @@
   </overlay>
 
   <overlay>
-	<!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-	<id>ObjectEditSelected</id>
-    <y></y>
-    <x>设定</x>
-    <a>放在此处</a>
-    <leftTrigger>剪下</leftTrigger>
-    <rightTrigger>复制</rightTrigger>
-    <dpadHorizontal>变更颜色</dpadHorizontal>
-    <dpadVertical>向上移动/向下移动</dpadVertical>
-    <leftStick>移动光标</leftStick>
-    <rightStick>轨道摄影机</rightStick>
-    <leftShoulder>缩小</leftShoulder>
-    <rightShoulder>放大</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
 	<!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
 	<id>ObjectEditSelectedProgrammable</id>
     <y>编排程序</y>
@@ -1320,27 +1300,6 @@
     <rightTrigger>复制</rightTrigger>
     <dpadHorizontal>变更颜色</dpadHorizontal>
     <dpadVertical>向上移动/向下移动</dpadVertical>
-    <leftStick>移动光标</leftStick>
-    <rightStick>轨道摄影机</rightStick>
-    <leftShoulder>缩小</leftShoulder>
-    <rightShoulder>放大</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-	<!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-	<id>ObjectEditFocus</id>
-    <y></y>
-    <x>设定</x>
-    <b>工具选单</b>
-    <a>挑选</a>
-    <leftTrigger>剪下</leftTrigger>
-    <rightTrigger>复制</rightTrigger>
-    <dpadHorizontal>变更颜色</dpadHorizontal>
-    <dpadVertical>变更大小</dpadVertical>
     <leftStick>移动光标</leftStick>
     <rightStick>轨道摄影机</rightStick>
     <leftShoulder>缩小</leftShoulder>
@@ -1757,7 +1716,7 @@
     <b>工具选单</b>
     <a>变更地面颜色</a>
     <leftTrigger>清除地面</leftTrigger>
-    <rightTrigger ghosted = "true">增加地面</rightTrigger>
+    <rightTrigger ghosted="true">增加地面</rightTrigger>
 
     <dpadHorizontal>刷具大小</dpadHorizontal>
     <dpadUp>样式：方块</dpadUp>
@@ -2331,7 +2290,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<back>]]> 以编辑。</bottom>
+    <bottom mid="false">按下<![CDATA[<back>]]> 以编辑。</bottom>
 
     <keyMouseBottom>按下 [Esc] 以编辑。</keyMouseBottom>
     <touchBottom>点选此处以编辑。</touchBottom>
@@ -2343,7 +2302,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">按下<![CDATA[<a>]]> 以继续。</bottom>
+    <bottom mid="false">按下<![CDATA[<a>]]> 以继续。</bottom>
 
     <keyMouseBottom>按下 [Enter] 以继续。</keyMouseBottom>
     <touchBottom>点选此处以继续。</touchBottom>
@@ -2404,7 +2363,7 @@
     <b>关闭</b>
     <a></a>
     <leftTrigger>剪下整页</leftTrigger>
-    <rightTrigger ghosted = "true">贴上整页</rightTrigger>
+    <rightTrigger ghosted="true">贴上整页</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2457,7 +2416,7 @@
     <b>关闭</b>
     <a>移动整列</a>
     <leftTrigger>剪下整列</leftTrigger>
-    <rightTrigger ghosted = "true">贴上整列</rightTrigger>
+    <rightTrigger ghosted="true">贴上整列</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2528,23 +2487,6 @@
 	  &lt;touchHold&gt; 选项
 	</touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>编辑世界设定</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>编辑对象设定</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2567,16 +2509,6 @@
     <x></x>
     <b>退出</b>
     <a>变更</a>
-    <dpadVertical>切换属性</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>退出</b>
-    <a></a>
-    <dpadHorizontal>左/右以变更</dpadHorizontal>
     <dpadVertical>切换属性</dpadVertical>
     <bottom></bottom>
   </overlay>

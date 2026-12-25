@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -26,9 +26,6 @@ Définir précisément l'accélération du robot.
 La vitesse par défaut est 1.0.
     </desc>
   </helpText>
-  <helpText id="Helmet">
-    <desc>Ajoute un casque au personnage.</desc>
-  </helpText>
   <helpText id="Immobile">
     <desc>Bloque la position de ce robot de telle manière qu'il ne peut plus se déplacer dans aucune direction. Il peut toujours tourner.</desc>
   </helpText>  
@@ -52,13 +49,6 @@ Remarquez que cela peut rapidement provoquer la surcharge du monde, et empêcher
   <helpText id="MaxCreated">
     <desc>
 Pour les objets constructibles, ce nombre est le nombre d'objets maximum qui peuvent être créés durant une partie. Les clones créés durant l'édition ne sont pas comptés, ceci limite uniquement les objets créés par d'autres robots durant la partie.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Contrôle la manière dont la caméra se comporte par rapport à son robot. Normalement, la caméra va suivre tout robot contrôlé par le joueur.
-Si vous indiquez "toujours", la caméra suivra toujours le robot. Si vous avez plusieurs robots avec ce paramètre, la caméra tentera de les garder tous à l'écran.
-Si vous indiquez "jamais", la caméra ignorera ce robot, y compris si le joueur le contrôle.
     </desc>
   </helpText>
   <helpText id="HoldDistance">
@@ -138,10 +128,6 @@ Quand le robot atteint cette limite, il ne peut plus tirer tant qu'un missile n'
     <desc>Permet de marcher sur la surface de l'eau. Désactiver cette option permet au personnage de plonger sous la surface.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Permet de contrôler à quelle distance les autres personnages peuvent entendre le personnage courant. Ne change pas le volume des sons.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Contrôle jusqu'à quelle distance ce personnage peut entendre les autres. Ne change pas le volume des sons.</desc>
   </helpText>
@@ -158,9 +144,6 @@ Quand le robot atteint cette limite, il ne peut plus tirer tant qu'un missile n'
   </helpText>
   <helpText id="ReScale">
     <desc> Permet d'agrandir ou de rétrécir le robot. La taille par défaut est de 1.0.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Quand vous voyez quelque chose, vous vous en rappelez pendant quelques secondes même si vous pouvez toujours voir l'objet.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Affecte la brillance de ce personnage. Cette lumière n'est pas projetée sur les autres personnages.</desc>
@@ -192,7 +175,7 @@ Quand le robot atteint cette limite, il ne peut plus tirer tant qu'un missile n'
     
 Le ballon, les nuages, le jet, les lumières, les soucoupes volantes, les Blimps et les missiles peuvent passer au travers.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Affiche l'historique des modifications de ce monde.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -209,7 +192,7 @@ L'option libre, par défaut, permet à la caméra de se déplacer rapidement tan
     <desc>Permet de contrôler la position de départ de la caméra. Déplacer la caméra à la position souhaitée, ouvrez les paramètres du monde et cochez la case.
 Si vous voulez changer la position par la suite, vous pouvez appuyer sur la touche &lt;x&gt; ce qui vous permettra d'aligner la caméra comme vous le souhaitez.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Contrôle le balancement de la caméra suivant un personnage contrôlé par l'utilisateur.</desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -288,7 +271,7 @@ Important: les points seront animés de leur emplacement vers le tableau des sco
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Montre/Cache à l'écran le Contrôleur Virtuel.</desc>
   </helpText>
 
@@ -328,11 +311,11 @@ Important: les points seront animés de leur emplacement vers le tableau des sco
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Vous permet de désactiver les bulles d'aides.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Vous permet de désactiver les conseils. Les conseils sont affichés quand le système détecte une situation potentiellement problématique.
 Quand un conseil est affiché, vous avez la possibilité de désactiver ce conseil.</desc>
   </helpText>
@@ -344,48 +327,32 @@ Quand un conseil est affiché, vous avez la possibilité de désactiver ce conse
     </desc>
   </helpText>
   
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Réinitialise les conseils que vous aviez choisi d'ignorer afin qu'ils soient à nouveau visibles.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Contrôle la quantité d'aide affichée dans le coin haut gauche de l'écran.</desc>
   </helpText>
 
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>Contrôle quel langage est utilisé.  Les traductions de Kodu sont faites par notre Communauté. Si vous désirez nous aider à traduire Kodu dans votre langue, envoyez un mail à KoduSupport@microsoft.com pour plus d'informations.</desc>
   </helpText>
 
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Permet de déplacer le robot vers le bas lorsque le joystick est pressé.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Permet de déplacer le robot vers la droite lors que le joystick est déplacé à gauche.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Permet de déplacer la caméra vers le haut quand le joystick est déplacé vers le bas.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
   <desc>Permet de déplacer la caméra vers la droite quand le joystick est déplacé vers la gauche.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Le terme "surbalayage" correspond à la quantité d'image calculée qui est supprimée sur les bords de l'écran. Ce niveau dépend à la fois du périphérique d'affichage et de la connexion utilisée. La jauge vous permet de contrôler à quelle distance du centre les aides sont positionnées. Si elles sont coupées par votre affichage, augmentez la valeur. Sur les écrans cathodiques, une valeur de 20% est habituellement conseillée. Sur les écrans d'ordinateurs, vous devriez pouvoir sélectionner une valeur comprise entre 0 et 5%. Testez et choisissez la valeur qui vous va le mieux.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Si sélectionné, les autres utilisateurs peuvent ajouter des mondes à votre file d'attente de téléchargements.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Si sélectionné, les mondes que vous téléchargez seront automatiquements partagés, les rendant disponibles pour de futurs téléchargements.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Dans une session de partage, télécharger automatiquement les mondes marqués en tant que "Favoris".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -396,25 +363,10 @@ Quand un conseil est affiché, vous avez la possibilité de désactiver ce conse
     <desc>Distance utilisée par le filtre "loin de", utilisé par la vision et l'audition. Exprimé en mètres (une tuile est égale à 0,5 mètre).</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Si sélectionné, Kodu recherchera des mises à jour au lancement.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Si sélectionné, Kodu enverra des informations anonymes à Microsoft sur l'usage que vous faites de Kodu. Cela nous permettra d'améliorer le produit.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Si sélectionné, la prochaine fois que Kodu sera lancé, la vidéo d'introduction sera jouée.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normalement, votre login du site web de la Communauté Kodu sera oublié lorsque vous quitterez Kodu. Si ce paramètre est sur ON, nous essaierons de permettre à votre login de persister pour d'autres sessions Kodu.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Ceci est une aide pour les gens créant leurs propres tutoriels. Quand c'est en marche et qu'un tutoriel est exécuté, cela affiche une information de débogage à l'écran.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

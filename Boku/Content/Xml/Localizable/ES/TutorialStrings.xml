@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -56,28 +56,9 @@
       <touchText>Toca AYUDA.</touchText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Selecciona COMPARTIR y presiona &lt;a&gt;.</gamepadText>
-      <mouseText>Has clic en COMPARTIR.</mouseText>
-      <touchText>Toca COMPARTIR.</touchText>
-    </Crumb>
-
     <!--  From SharingHub DEPRICATED: XBOX ONLY -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Presiona &lt;start&gt; para empezar una sesión de compartir.</gamepadText>
-      <mouseText>Presiona &lt;enter&gt; o has clic en la puerta abierta para empezar una sesión de compartir.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Presiona &lt;b&gt; para retornar al Menú Principal.</gamepadText>
-      <mouseText>Presiona &lt;esc&gt; para retornar al Menú Principal.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession DEPRICATED: XBOX ONLY -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Presiona &lt;back&gt; para salir de la sesión de compartir.</gamepadText>
-      <mouseText>Presiona &lt;esc&gt; para salir de la sesión de compartir.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -112,18 +93,6 @@
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Presiona &lt;b&gt; para regresar al Menú Inicio.</gamepadText>
-      <mouseText>Presiona [esc] para regresar al Menú Inicio.</mouseText>
-      <touchText>Presiona [esc] para regresar al Menú Inicio.</touchText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Presiona &lt;b&gt; para regresar al Menú Principal.</gamepadText>
-      <mouseText>Presiona [esc] para regresar al Menú Principal.</mouseText>
-      <touchText>Presiona [esc] para regresar al Menú Principal.</touchText>
-    </Crumb>
-
-    <Crumb id="HomeMenu2">
       <gamepadText>Presiona &lt;b&gt; para regresar al Menú Inicio.</gamepadText>
       <mouseText>Presiona [esc] para regresar al Menú Inicio.</mouseText>
       <touchText>Presiona [esc] para regresar al Menú Inicio.</touchText>
@@ -626,12 +595,6 @@
       <gamepadText>Selecciona Cargar Mundo.</gamepadText>
       <mouseText>Has clic en Cargar Mundo.</mouseText>
       <touchText>Toca Cargar Mundo.</touchText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Selecciona Compartir con Amigos.</gamepadText>
-      <mouseText>Has clic en Compartir con Amigos.</mouseText>
-      <touchText>Toca Compartir con Amigos.</touchText>
     </Crumb>
 
     <!-- Into Add Item -->

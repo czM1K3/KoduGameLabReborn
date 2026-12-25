@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
     <gamepad label="controlador">Permite a un jugador controlar a un personaje. Especifica botón, disparador, o joystick y opcionalmente jugador.</gamepad>
@@ -18,10 +18,10 @@
     <water label="en agua">Reacciona a diferentes tipos de agua.</water>
     <path label="en ruta">Reacciona cuando está en una ruta o una cerca.</path>
     <beamed label="irradiada">Reacciona cuando una roca de Marte ha sido irradiada.</beamed>
-    <inspected  label="inspeccionada">Reacciona cuando una roca de Marte ha sido inspeccionada.</inspected>
+    <inspected label="inspeccionada">Reacciona cuando una roca de Marte ha sido inspeccionada.</inspected>
     <scanned label="escaneada">Reacciona cuando una roca desconocida ha sido escaneada para revelarla.</scanned>
-    <endofpath  label="fin de ruta">Reacciona cuando has llegado al final de la ruta</endofpath>
-    <endofpathnonmover  label="fin de ruta">Reacciona cuando otro personaje ha llegado al final de la ruta</endofpathnonmover>
+    <endofpath label="fin de ruta">Reacciona cuando has llegado al final de la ruta</endofpath>
+    <endofpathnonmover label="fin de ruta">Reacciona cuando otro personaje ha llegado al final de la ruta</endofpathnonmover>
     <always label="siempre">Hace algo todo el tiempo. Opcional.</always>
   </sensor>
   <filter>
@@ -197,10 +197,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="Botón X">Reacciona al botón en pantalla X.</controllerButton_X>
-      <controllerButton_Y label="Botón Y">Reacciona al botón en pantalla Y.</controllerButton_Y>
-      <controllerButton_A label="Botón A">Reacciona al botón en pantalla A.</controllerButton_A>
-      <controllerButton_B label="Botón B">Reacciona al botón en pantalla B.</controllerButton_B>
 
     </touch>
     
@@ -775,7 +771,6 @@
         <any label="misc">Cualquier sonido miscelaneo.</any>
         <countdown_beep label="conteo">Un sonido de conteo regresivo.</countdown_beep>
         <countdown_alarm label="conteo alarma">Un sonido urgente de conteo regresivo.</countdown_alarm>
-        <epic_stinger label="aguijón épico">Un sonido de aguijón épico.</epic_stinger>
         <epic_stinger_a label="aguijón épico a">Un sonido de aguijón épico.</epic_stinger_a>
         <epic_stinger_b label="aguijón épico b">Un sonido de aguijón épico.</epic_stinger_b>
         <firepoof label="ignición">Sonido de ignición.</firepoof>
@@ -798,7 +793,6 @@
         <whistlereferee label="silbido">Sonido de silbido de árbitro.</whistlereferee>
       </misc>
       <tower>
-        <any label="torre">Sonidos añadidos para juego de tower defense.</any>
         <air_raid_siren label="ataque aéreo">Un sonido de sirena de ataque aéreo.</air_raid_siren>
         <bomb_fall label="bomba cayendo">Un sonido de bomba cayendo.</bomb_fall>
         <stun_fire label="disparo aturdir">Sonido de disparo de torreta de aturdir.</stun_fire>
@@ -913,7 +907,6 @@
     <switchtask label="cambiar">Cambiar a una página diferente. Solo las reglas en la página actual son aplicadas. Las páginas son realmente útiles para cambiar el comportamiento.</switchtask>
     <inlinetask label="en línea">En tiempo de ejecución esto incluirá toda la programación de otra página aquí.  Esto es útil para kódigo que deseas esté en varias páginas ya que puedes escribirlo una sola vez, y luego ponerlo en línea cuando lo necesites.</inlinetask>
     <nextlevel label="siguiente nivel">Cargar el siguiente nivel. Útil para juegos multi-nivel!</nextlevel>
-    <prevlevel label="anterior nivel">Cargar el nivel anterior. Útil para juegos multi-nivel!</prevlevel>
     <waterraise label="subir agua">Subir el nivel del agua que está debajo de este objeto.</waterraise>
     <waterlower label="bajar agua">Bajar el nivel del agua que está debajo de este objeto.</waterlower>
     <setwater label="fijar agua">Fijar el nivel del agua que está debajo de este objeto.</setwater>
@@ -1010,7 +1003,6 @@
     <directions label="dirección" />
     <filters>
       <directions label="dirección" />
-      <touchbuttons label="botones" />
       <touchGuiButtons label="Botones" />
       <gestures label="gestos" />
     </filters>
@@ -1044,7 +1036,6 @@
     
     <scorebucketmodifiers label="puntajes de mundo" />
     <scorebucketmodifiers.local label="puntajes privados" />
-    <scorefilters label="puntajes"></scorefilters>
     <scorebucketfilters label="puntajes de mundo" />
     <scorebucketfilters.local label="puntajes privados" />
     <settingsfilters label="configuración" />

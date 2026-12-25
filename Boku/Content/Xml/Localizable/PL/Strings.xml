@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Balon</balloon>
     <bigYucca1>Drzewo</bigYucca1>
-    <bigYucca2>Drzewo</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Pocisk</bullet>
     <cloud>Chmura</cloud>
@@ -74,33 +73,18 @@
     <mainMenu></mainMenu>
     <resume>WZNÓW</resume>
     <play>WCZYTAJ GRĘ</play>
-    <learning>NAUKA</learning>
-    <share>UDZIAŁ</share>
     <options>OPCJE</options>
     <help>POMOC</help>
     <exit>WYJŚCIE</exit>
-    <storageWarn>Wprowadź kartę pamięci. Naciśnij A gdy jesteś gotowy.</storageWarn>
-    <storageAction>Kontynuuj</storageAction>
-    <storageFailed>Wystąpił błąd z dostępem do pamięci. 
-Dane nie zostały utracone. 
-Zrestartuj KODU.</storageFailed>
-    <storageFailedAction>Wyście z KODU</storageFailedAction>
-    <corruptStorageMessage>Wybrana lokalizacja przechowywania wygląda na uszkodzoną.  Proszę wybrać inną.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu wymaga urządzenia przechowującego do uruchomienia. Proszę wybrac takie urządzenie.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Wygląda na to, że Kodu niepoprawnie wyłączyło się. Czy chcesz odzyskać Twój świat?</prevSessionCrashedMessage>
   </mainMenu>
 
   <programming>
     <page>Strona</page>
-    <defaultSayString></defaultSayString>
     <back>Wstecz</back>
     <save>Zapisz</save>
     <fullScreen>Cały ekran</fullScreen>
     <thoughtBalloonSequential>Dymek, wskaż linię sekwencyjnie</thoughtBalloonSequential>
     <thoughtBalloonRandom>Dymek, wskaż linię losowo</thoughtBalloonRandom>
-
-    <titleXbox>Programowanie</titleXbox>
-    <sayStringPromptXbox>Wprowadź tekst</sayStringPromptXbox>
 
     <when>Kiedy</when>
     <do>Wykonaj</do>
@@ -120,21 +104,12 @@ Zrestartuj KODU.</storageFailed>
   <miniHub>
     <minihub>Menu początkowe</minihub>
     <emptyLevel>Nowy pusty świat</emptyLevel>
-    <unlock>Odblokuj pełną grę</unlock>
     <reset>Restart</reset>
     <edit>Edytuj świat</edit>
     <save>Zapisz mój świat</save>
     <load>Wczytaj świat</load>
-    <sharing>Współdziel z przyjaciółmi</sharing>
-    <publish>Współdziel świat</publish>
     <print>Drukuj kod dla świata</print>
-    <options>Opcje</options>
-    <quit>Wyjście do menu głównego</quit>
-    
-    <shareSuccessMessage>Twój świat został skopiowany do serwisu społecznościowego. Dziękujemy za udział w społeczności.</shareSuccessMessage>
-    <noSharingMessage>Współdzielenie aktualnie nie jest dostępne.</noSharingMessage>
-    <oldBuildMessage>Nowa wersja Kodu jest dostępna. Prosimy o aktualizację przed dostępem do serwisu społecznościowego.</oldBuildMessage>
-    <newBuildMessage>Nowa wersja Kodu jest dostępna. Prosimy wyjść z programu zaktualizować go do nowej wersji.</newBuildMessage> 
+    <quit>Wyjście do menu głównego</quit> 
   </miniHub>
 
   <toolBar>
@@ -185,83 +160,26 @@ Zrestartuj KODU.</storageFailed>
   
   <shareHub>
     <appName>Labolatorium Gier KODU</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>Wejście do współdzielonych światów</startSharing>
-    <withYourHomies>(Zaproś przyjaciół poniżej)</withYourHomies>
-    <cmdInvite>ZAPROŚ</cmdInvite>
-    <cmdJoin>DOŁĄCZ</cmdJoin>
-    <cmdStart>START</cmdStart>
-    <statusJoined>DOŁĄCZONO</statusJoined>
-    <statusJoining>ŁĄCZĘ</statusJoining>
-    <statusJoinable>DOŁĄCZ!</statusJoinable>
-    <statusInvited>ZAPROSZONY</statusInvited>
-    <statusSharing>WSPÓŁDZIELI</statusSharing>
-    <statusOffline>odłączony</statusOffline>
-    <presenceSharing>Współdzieli</presenceSharing>
-    <presenceInvitedYou>Zaprosił Ciebie</presenceInvitedYou>
-    <presenceAtShareHub>W współdzieleniu światów</presenceAtShareHub>
-    <presenceConnectedToYou>Połączony z Tobą</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Wchodzenie do współdzielenia światów, proszę czekać...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Otwieram okno zaproszeń, proszę czekać...</messageOpeningInviteGuide>
-    <invite>Zaproś przyjaciół by dzielili z Tobą światy (lub dołącz do istniejącej sesji)</invite>
-    <friend>przyjaciel</friend>
-    <friends>przyjaciele</friends>
-    <invited>zaproszony</invited>
-    <start>Kiedy będziesz gotowy, naciśnij Start &lt;start&gt; by uruchomić sesję wspólną.</start>
   </shareHub>
   <loadLevelMenu>
     <localTitle>LOKALNE</localTitle>
-    <sharingTitle>WSPÓŁDZIELONE</sharingTitle>
     <noMatch>Brak światów pasujących do filtra</noMatch>
     <noLevels>Nie odnaleziono świata</noLevels>
     <searching>Szukam...</searching>
-    <waitingForOthers>Czekam na innych...</waitingForOthers>
-    <yourHost>Twój host:</yourHost>
-    <gamerCountFmt>Współdzielone z {0} graczami</gamerCountFmt>
-    <myWorldsTab>Moje światy</myWorldsTab>
-    <starterWorldsTab>Początkowe</starterWorldsTab>
-    <downloadsTab>Pobrane</downloadsTab>
-    <missionsTab>Misje</missionsTab>
-    <deleteWorld>Usuń</deleteWorld>
-    <oldSortBy>Sortuj według</oldSortBy>
-    <world>Świat</world>
-    <oldCreator>Twórca</oldCreator>
     <date>Data</date>
-    <worldCount>świat</worldCount>
-    <worldsCount>światy</worldsCount>
-    <separator>|</separator>
     <title>TYTUŁ</title>
     <tags>Kategorie</tags>
     <creator>AUTOR</creator>
     <description>OPIS</description>
-    <rating>OCENA</rating>
-    <vote>GŁOS</vote>
-    <share>Współdziel</share>
-    <unshare>Zakończ współ.</unshare>
     <editTags>Edytuj kategorie</editTags>
-    <sendTo>Wyślij do&gt;</sendTo>
-    <reportAbuse>NADUŻYCIE</reportAbuse>
     <ban>ZABROŃ</ban>
     <delete>USUŃ</delete>
     <sortBy>Sortuj według</sortBy>
-    <showOnly>Pokaż</showOnly>
     <authoredBy>według</authoredBy>
-    <actions>Akcji</actions>
     <playLevel>Graj</playLevel>
     <export>Eksportuj</export>
     <videoOut>Wyjście wideo</videoOut>
-    <download>Pobierz</download>
     <back>Wstecz</back>
-    <scroll>PRZEWIŃ L/R</scroll>
-    <moreLikeThis>PODOBNE</moreLikeThis>
-    <previousPage><![CDATA[< strona]]></previousPage>
-    <nextPage><![CDATA[Strona >]]></nextPage>
-
-    <tag>Kat.</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Przygodowe</adventure>
-    <other>Inne</other>
-    <showSharing>Przyjaciół</showSharing>
     <showMyWorlds>Moje</showMyWorlds>
     <showDownloads>Do pobrania</showDownloads>
     <showLessons>Lekcje</showLessons>
@@ -271,36 +189,16 @@ Zrestartuj KODU.</storageFailed>
     <sortDate>Data</sortDate>
     <sortCreator>Autor</sortCreator>
     <sortTitle>Tytuł</sortTitle>
-    <sortRating>Ocena</sortRating>
-    <sharingCloseSessionConfirmMessage>Zamknąć współdzielenie? Wszyscy użytkownicy zostaną wylogowani.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Opuścić współdzielenie? Aktualne pobieranie zostanie anulowane.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Współdzielenie zamknięte. {0}.</sharingSessionEndedMessageFmt>
     <loadingLevelMessage>Wczytuje świat, proszę czekać...</loadingLevelMessage>
     <deletingLevelMessage>Usuwam świat, proszę czekać...</deletingLevelMessage>
-    <exportingLevelMessage>Eksportuje świat, proszę czekać...</exportingLevelMessage>
-    <sendToAll>Wyślij do wszystkich</sendToAll>
-    <updateAvailableMessageFmt>Aktualizacja Labolatorium gier KODU jest dostępne! By współdzielić z {0}, musisz wyjść i pobrać ponownie KODU.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
-  <networkSessionEndReason>
-    <clientSignedOut>Wylogowałeś się</clientSignedOut>
-    <hostEndedSession>Gospodarz zamknął współdzielenie</hostEndedSession>
-    <removedByHost>Gospodarz usunął Cię</removedByHost>
-    <disconnected>Rozłączony</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Przykład</sampleTool>
-    <paintMaterialTool>Zmień materiał</paintMaterialTool>
     <heightMapTool>Podnieś/Obniż</heightMapTool>
-    <deleteTool>Usuń materiał</deleteTool>
     <noiseTool>Ostry/Gładki</noiseTool>
-    <hillTool>Wzgórze</hillTool>
-    <minMaxTool>Poziom</minMaxTool>
     <levelTool>Poziom</levelTool>
     <addTool>Materiał</addTool>
     <waterAdd>Woda</waterAdd>
-    <roadTool>Ścieżka poziomu</roadTool>
     <delObjTool>Usuń</delObjTool>
     <tooManyLights>Przepraszam nie możesz dodać nowego światła, można tylko 8 świateł umieścić w jednym świecie.</tooManyLights>
     <balloonText>
@@ -385,7 +283,6 @@ Zrestartuj KODU.</storageFailed>
   </lightRigNames>
   <editObjectParams>
     <help>Pomoc</help>
-    <moreInfo>Naciśnij &lt;y&gt; by otrzymać więcej informacji.</moreInfo>
     <lightrange>Zasięg światła</lightrange>
     <immobile>Nieruchomy</immobile>
     <invulnerable>Niezniszczalny</invulnerable>
@@ -393,7 +290,6 @@ Zrestartuj KODU.</storageFailed>
     <maxCreated>Maks utworzenia</maxCreated>
     <mute>Wycisz</mute>
     <stayAboveWater>Pozostań nad wodą</stayAboveWater>
-    <loudness>Głośność</loudness>
     <hearing>Słuch</hearing>
     <nearByDistance>Bliski zasięg</nearByDistance>
     <farAwayDistance>Daleki zasięg</farAwayDistance>
@@ -410,7 +306,6 @@ Zrestartuj KODU.</storageFailed>
     <verticalSpeedMultiplier>Pionowy współczynnik prędkości</verticalSpeedMultiplier>
     <bounciness>Odbijalność</bounciness>
     <friction>Tarcie</friction>
-    <memoryLifetime>Czas życia pamięci</memoryLifetime>
     <blipDamage>Siła punktu</blipDamage>
     <blipReloadTime>Czas przeładowania punktu</blipReloadTime>
     <blipSpeed>Prędkość punktu</blipSpeed>
@@ -430,10 +325,6 @@ Zrestartuj KODU.</storageFailed>
     <glowEmission>Emisja światła</glowEmission>
     <displayLOS>Linie śledzenia dla barier</displayLOS>
     <displayLOP>Linie śledzenia widzenia i słuchu</displayLOP>
-    <cameraFollow>Tryb kamery śledzącej</cameraFollow>
-    <cameraFollowUserControlled>Tylko gdy kontrolowane przez gracza</cameraFollowUserControlled>
-    <cameraFollowAlways>Zawsze</cameraFollowAlways>
-    <cameraFollowNever>Nigdy</cameraFollowNever>
   </editObjectParams>
   <optionsParams>
     <showToolTips>Pokaż podpowiedzi w chmurkach</showToolTips>
@@ -448,24 +339,14 @@ Zrestartuj KODU.</storageFailed>
     <invertXAxis>Odwróć oś X</invertXAxis>
     <invertCamY>Odwróć oś Y dla kamery:</invertCamY>
     <invertCamX>Odwróć oś X dla kamery:</invertCamX>
-    <overscan>% okna nadmiaru</overscan>
     <terrainSpeed>Prędkość edycji terenu</terrainSpeed>
     <uiVolume>Głośność UI</uiVolume>
     <foleyVolume>Głośność efektów</foleyVolume>
     <musicVolume>Głośność muzyki</musicVolume>
-    <acceptSentLevels>Współdziel: Akceptuj wysłane światy</acceptSentLevels>
-    <autoReshareLevels>Współdziel: Automatycznie współdziel światy</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Współdziel: Automatycznie pobierz ulubione</autoDownloadFavoriteLevels>
-    <checkForUpdates>Sprawdź aktualizacje przy starcie</checkForUpdates>
-    <sendInstrumentation>Pobierz informacje użycia</sendInstrumentation>
     <viewPrivacyStatement>Ochrona prywatności</viewPrivacyStatement>
     <viewEULA>Zgoda użytkownika na pracę</viewEULA>
     <viewButtonLabel>Pokaż</viewButtonLabel>
-    <showIntroVideo>Pokaż wideo przy następnym starcie</showIntroVideo>
   </optionsParams>
-  <titleScreen>
-    <challengeMessage>Nowe wyzwania zostały dodane do katalogu pobrań.</challengeMessage>
-  </titleScreen>
   <gameOver>
     <edit>Edytuj ten świat</edit>
     <browse>Mini-Centrum</browse>
@@ -473,7 +354,6 @@ Zrestartuj KODU.</storageFailed>
     <team>Drużyna</team>
   </gameOver>
   <textDialog>
-    <newNamePrompt>Wprowadź nową nazwę poziomu:</newNamePrompt>
     <saveChangesPrompt>Zapisać zmiany?</saveChangesPrompt>
     <deletePrompt>Usunąć ten świat?</deletePrompt>
     <levelExported>Świat wyeksportowany do : </levelExported>
@@ -486,8 +366,6 @@ Zrestartuj KODU.</storageFailed>
     <cancel>Anuluj</cancel>
     <discard>Odrzuć</discard>
     <delete>Usuń</delete>
-    <quitKodu>Wyjdź z Kodu</quitKodu>
-    <resume>Wznów</resume>
   </textDialog>
   <buttonAliasStrings>
     <aButton>
@@ -785,15 +663,12 @@ Zrestartuj KODU.</storageFailed>
     <noLabel>Pusty</noLabel>
     <create>Utwórz przykładowego bota</create>
     <choose>Wybierz</choose>
-    <noExamples>Nie ma przykładów dla tego obiektu.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Wstaw</insert>
     <examples>Przykłady</examples>
     <change>Zmień</change>
     <add>Dodaj</add>
-    <remove>Usuń</remove>
     <group>Grupa</group>
     <groupDesc><![CDATA[Naciśnij <a> dla dalszych...]]></groupDesc>
 
@@ -807,7 +682,6 @@ Zrestartuj KODU.</storageFailed>
     <change>Zmień</change>
     <save>Zapisz</save>
     <cancel>Anuluj</cancel>
-    <quickSave>Zapisz</quickSave>
     <name>Nazwa :</name>
     <description>Opis :</description>
     <version>v</version>
@@ -817,14 +691,8 @@ Zrestartuj KODU.</storageFailed>
     <overwrite>Zapisz</overwrite>
     <back>Wstecz</back>
     <incrementVersion>Zwiększ i zapisz</incrementVersion>
-    <titleXbox>Zapisz poziom</titleXbox>
-    <namePromptXbox>Podaj nową nazwę dla świata.</namePromptXbox>
-    <descriptionPromptXbox>Wprowadź opis dla świata.</descriptionPromptXbox>
-    <descriptionPromptPC>Wprowadź opis dla świata przy użyciu klawiatury.</descriptionPromptPC>
   </saveLevelDialog>
   <gamePadInputDialog>
-    <noControllerMoron>Musisz posiadać co najmniej jeden działający kontroler by używać Kodu. Proszę podłączyć kontroler.</noControllerMoron>
-    <noControllerAction>Kontynuuj</noControllerAction>
     <unPluggedMoron>Kontroler został odłączony. Naciśnij A kiedy będziesz gotowy by kontynuować.</unPluggedMoron>
     <unPluggedAction>Kontynuuj</unPluggedAction>
   </gamePadInputDialog>
@@ -884,15 +752,6 @@ Kiedy <![CDATA[<gamepad><abutton>]]> Wykonaj Strzał
     </switchNoTargetModal>
     
   </toast>
-  
-  <error>
-    <xna2required>Kodu wymaga XNA w wersji 3.0 do poprawnego działania. Prosimy o aktualizację lub instalację tej wersji.</xna2required>
-    <outOfDiskSpace>Błąd w zapisie danych. Proszę wyczyścić dysk i ponownie uruchomić KODU.</outOfDiskSpace>
-  </error>
-  <terrainProcess>
-    <pack>Optymalizuje dane - Proszę czekać</pack>
-    <unpack>Rozpakowuje dane - Proszę czekać</unpack>
-  </terrainProcess>
   <genres>
     <all>Wszystkie</all>
     <action>Akcji</action>
@@ -916,24 +775,6 @@ Kiedy <![CDATA[<gamepad><abutton>]]> Wykonaj Strzał
     <myWorlds>Moje</myWorlds>
     <downloads>Pobrania</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} dołącza.</isJoiningFmt>
-    <hasJoinedFmt>{0} dołączył.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} dołączył używając starszej wersji KODU i nie może współdzielić z Tobą światów.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} opuścił.</hasLeftFmt>
-    <isDownloadingFmt>{0} pobiera '{1}' z {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} zakończył pobierać '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} jest zaproszony.</invitedFmt>
-    <noOneInvited>Żaden z przyjaciół nie został zaproszony. Naciśnij &lt;B&gt; by zaprosić przyjaciela.</noOneInvited>
-    <startedSharingFmt>{0} rozpoczął współdzielenie '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} zakończył współdzielenie '{1}'.</stoppedSharingFmt>
-    <hostEntered>Gospodarz dołączył.</hostEntered>
-    <waitingForHost>Oczekiwanie na dołączenie gospodarza.</waitingForHost>
-    <levelSentToMeFmt>{0} wysłał Ci '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Oczekujesz '{0}' na pobranie {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} już został '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Aktualizacja KODU jest dostępna! Pobierz ponownie KODU by współdzielić światy z {0}.</updateAvailableFmt>
-  </shareFeedEvent>
   
 </Strings>
+

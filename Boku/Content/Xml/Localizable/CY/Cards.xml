@@ -22,10 +22,10 @@
     <always label="always">Gwneud rhywbeth trwy'r amser. Dewisol.</always>
   </sensor>
   <filter>
-    <nothing/>
+    <nothing />
     <boku label="kodu">Mae Kodu yn cymeriad gallech ychwanegu i'r gem ac mae ei ymddygiad yn gallu cael eu rhaglennu.</boku>
     <bokubot label="kodu">Mae Kodu yn cymeriad rydych yn gallu ychwanegu I'r gem ac mae ei ymddygiad yn gallu cael eu rhaglennu.</bokubot>
-    <anything label="unrhywbeth"/>
+    <anything label="unrhywbeth" />
     <me label="me">Dim ond gwirio'r bot sy'n rhedeg y rhaglen.</me>
     <said label="said">Gwrando am gymeriad arall i ddweud rhywbeth. Teipiwch mewn beth rydych chi eisiau gwrando am.</said>
     <countnone label="none">Ymateb pan nad ydych yn gallu gweld unrhyw beth sydd yn cysylltiedig â'r ddisgrifiad. Er enghraifft, gweld - glas - dim yn ymateb pan does dim byd yn glas yn y golwg</countnone>
@@ -79,8 +79,8 @@
     <pipeCorner label="pibell cornel">Ymateb i bibell gornel.</pipeCorner>
     <underwater label="o dan dwr">Ymateb i wrthrychau o dan dwr.</underwater>
     <building label="adeilad">Ymateb i adeilad.</building>
-    <flower label="blodyn"/>
-    <gate label="giat"/>
+    <flower label="blodyn" />
+    <gate label="giat" />
     <cursor label="cyrchwr">Ymateb i cyrchwr.</cursor>
     <star label="seren">Ymateb i seren.</star>
     <coin label="darn arian">ymateb i ddarn arian.</coin>
@@ -109,14 +109,14 @@
     <PathPurple label="llwybr porffor">ymateb i lwybr porffor.</PathPurple>
     <PathPink label="llwybr pinc">Ymateb i lwybr pinc.</PathPink>
     <PathBrown label="llwybr brown">Ymateb i lwybr brown.</PathBrown>
-    <pathplain label="plaen"/>
-    <pathroad label="hewl"/>
-    <pathwall label="wal"/>
-    <pathflora label="fflora"/>
-    <yucca1 label="coeden"/>
-    <yucca2 label="coeden"/>
-    <yucca3 label="coeden"/>
-    <bigyucca1 label="coeden"/>
+    <pathplain label="plaen" />
+    <pathroad label="hewl" />
+    <pathwall label="wal" />
+    <pathflora label="fflora" />
+    <yucca1 label="coeden" />
+    <yucca2 label="coeden" />
+    <yucca3 label="coeden" />
+    <bigyucca1 label="coeden" />
     <expresshappy label="hapus">Ymateb i fot hapus.</expresshappy>
     <expresssad label="trist">Ymateb i fot anhapus.</expresssad>
     <expressangry label="BLIN">Ymateb i fot grac.</expressangry>
@@ -144,7 +144,7 @@
     <countfew label="ychydig">Ymateb pan fyddwch ond yn gweld ychydig o rywbeth.</countfew>
     <countmany label="sawl">Ymateb pan fyddwch ond yn gweld llawer o rywbeth.</countmany>
     <clustermany label="clwstwr">Ymateb pan fyddwch ond yn gweld clwstwr o rywbeth.</clustermany>
-    <countany label="unrhyw"/>
+    <countany label="unrhyw" />
     <leftstick label="ffon L">Ymateb i'r ffon chwith ar y reolwr. Yn dda ar gyfer symud.</leftstick>
     <rightstick label="ffon R">Ymateb i'r ffon dde ar y reolwr. Yn dda ar gyfer saethu.</rightstick>
     <abutton label="botwm A">Ymateb i'r botwm A ar y rheolwr.</abutton>
@@ -187,10 +187,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="bwtwm X">Ymateb i gyffyrddiad botwm X ar y sgrin .</controllerButton_X>
-      <controllerButton_Y label="Bwtwm Y">Ymateb i gyffyrddiad botwm Y ar y sgrin .</controllerButton_Y>
-      <controllerButton_A label="botwm A">Ymateb i gyffyrddiad botwm A ar y sgrin .</controllerButton_A>
-      <controllerButton_B label="botwm B">Ymateb i gyffyrddiad botwm B ar y sgrin .</controllerButton_B>
 
     </touch>
     
@@ -381,16 +377,16 @@
         <z label="sgôr z">The 'z' score, which is private to this character.</z>
       </local>
     </scorebucket>
-    <scoretrigger label="clicied"/>
-    <timertrigger label="clicied"/>
-    <scoreis label="yn"/>
+    <scoretrigger label="clicied" />
+    <timertrigger label="clicied" />
+    <scoreis label="yn" />
     <scoreequals label="yn hafal i">Ymateb pryd mae sgôr yn hafal i rif penodol.</scoreequals>
     <scorenotequals label="dimynhafal">Ymateb pan nad yw sgôr yn hafal i rif penodol.</scorenotequals>
     <scoreabove label="uwch">Ymateb pryd mae sgôr yn mynd uwch na rhif penodol.</scoreabove>
     <scorebelow label="is">Ymateb pryd mae sgôr yn mynd yn is na rhif penodol.</scorebelow>
     <scoregteq label="&gt;=">Ymateb pryd mae sgôr yn hafal i neu yn uwch na rhif penodol.</scoregteq>
     <scorelteq label="&lt;=">Ymateb pryd mae sgôr yn hafal i neu yn llai na rhif penodol.</scorelteq>
-    <healthis label="yn"/>
+    <healthis label="yn" />
     <healthabove label="uwch">Ymateb pryd mae iechyd yn mynd dros rhif penodol.</healthabove>
     <healthbelow label="is">Ymateb pryd mae rhif yn mynd yn is na rhif penodol.</healthbelow>
     <direction>
@@ -404,18 +400,18 @@
     <not label="dim">Ymateb pan nad yw cyflwr yn cyd-fynd.</not>
   </filter>
   <selector>
-    <closest label="agosaf"/>
-    <objectrelative label="perthyn"/>
+    <closest label="agosaf" />
+    <objectrelative label="perthyn" />
     <towardclosest label="tuag at">Symudwch tuag at beth bynnag rydych yn ymateb i.</towardclosest>
     <awayfromall label="i ffwrdd">Symud i ffwrdd o beth bynnag rydych yn ymateb i.</awayfromall>
     <avoidall label="osgoi">Osgoi beth bynnag rydych yn ymateb i gan cadw pellter penodol ohoni.</avoidall>
     <wander label="crwydro">Crwydro o gwmpas gan ddewis y cyfeiriad ar hap. Mae'n ddefnyddiol fel llinell olaf yn y rhaglen felly mae eich cymeriad yn symud pan nad yw'n mynd ar drywydd unrhyw beth.</wander>
     <cruise label="syth">Symud I'r cyfeiriad rydych chi'n gwynebu ar hyn o bryd.</cruise>
-    <circle label="cylch"/>
+    <circle label="cylch" />
     <spin label="troi">Troi ar yr unfan.</spin>
-    <forward label="ymlaen"/>
-    <hiddenturn label="troi"/>
-    <escape label="troi i ffwrdd"/>
+    <forward label="ymlaen" />
+    <hiddenturn label="troi" />
+    <escape label="troi i ffwrdd" />
     <followwaypoints label="ar llwybr">Symud ar llwybr sydd gyda lliw penodol.Diofyn yw i symud ar unrhyw llwybr.</followwaypoints>
     <moveupdown label="i fyny/i lawr">Symud i fyny ac i lawr.</moveupdown>
     <moveup label="i fyny">Symud i fyny.</moveup>
@@ -424,10 +420,10 @@
   </selector>
   <modifier>
     <player>
-      <_1 label="chwaraewr 1"/>
-      <_2 label="chwaraewr 2"/>
-      <_3 label="chwaraewr 3"/>
-      <_4 label="chwaraewr 4"/>
+      <_1 label="chwaraewr 1" />
+      <_2 label="chwaraewr 2" />
+      <_3 label="chwaraewr 3" />
+      <_4 label="chwaraewr 4" />
     </player>
     <reset>
       <world label="daear">Ailosod y gem, ond nid y sgôr.</world>
@@ -450,19 +446,19 @@
       <low label="isel">Gwna hwn yn wanach nag arfer.</low>
       <high label="uchel">Gwna hwn yn gryfach nag arfer.</high>
     </angle>
-    <turnleft label="chwith"/>
-    <turnright label="dde"/>
-    <turntoward label="tuag at"/>
+    <turnleft label="chwith" />
+    <turnright label="dde" />
+    <turntoward label="tuag at" />
     <turnforward label="ymlaen">Yn dangos ni ddylai'r symudiad ddewis y cyfeiriad gwynebu.</turnforward>
-    <pitchup label="I lan"/>
-    <pitchdown label="I lawr "/>
+    <pitchup label="I lan" />
+    <pitchdown label="I lawr " />
     <forward label="ymlaen">Y cyfeiriad mae'r cymeriad yn gwynebu</forward>
-    <north label="gogledd"/>
-    <east label="dwyrain"/>
-    <south label="de"/>
-    <west label="gorllewin"/>
-    <up label="i lan"/>
-    <down label="i lawr "/>
+    <north label="gogledd" />
+    <east label="dwyrain" />
+    <south label="de" />
+    <west label="gorllewin" />
+    <up label="i lan" />
+    <down label="i lawr " />
     <distance>
       <near label="agos">Gwnewch i'r cymeriad cylchu'r targed yn agosach.</near>
       <far label="pell">Gwnewch i'r cymeriad cylchu'r targed mewn cylch mwy.</far>
@@ -514,37 +510,37 @@
     <_050points label="pwyntiau">50 pwynt. Defnyddiwch sawl i'w adio at rhifau gwahanol. Gallwch nodi lliw hefyd.</_050points>
     <_100points label="pwyntiau">100 pwynt. Defnyddiwch sawl i'w adio at rhifau gwahanol. Gallwch nodi lliw hefyd.</_100points>
     <random label="ar hap">Creuwch  rhif ar hap an defnyio teilsen rhif. Er enghraifft, Ar hap -5 yn creu rhif rhwng 0 a 4.</random>
-    <teama label="tim A"/>
-    <teamb label="timB"/>
+    <teama label="tim A" />
+    <teamb label="timB" />
     <payloadzap label="stwn">Mae'n syfrdanu y targed am eiliadau.</payloadzap>
     <payloadpop label="ergyd derfynol">Rhowch y targed i cwsg tan rhywun arall yn ailosod ei iechyd.</payloadpop>
     <payloadboom label="bwm">Gwnewch darged diflannu gyda frwydriad</payloadboom>
     <payloadvanish label="diflannu">Gwneud i'r targed diflannu yn dawel</payloadvanish>
-    <black label="du"/>
-    <grey label="llwyd"/>
-    <white label="gwyn"/>
-    <red label="coch"/>
-    <orange label="oren"/>
-    <yellow label="melyn"/>
-    <green label="gwyrdd"/>
-    <blue label="glas"/>
-    <purple label="porffor"/>
-    <pink label="pinc"/>
-    <brown label="brown"/>
+    <black label="du" />
+    <grey label="llwyd" />
+    <white label="gwyn" />
+    <red label="coch" />
+    <orange label="oren" />
+    <yellow label="melyn" />
+    <green label="gwyrdd" />
+    <blue label="glas" />
+    <purple label="porffor" />
+    <pink label="pinc" />
+    <brown label="brown" />
     <glowoff label="i ffwrdd">trowch unrhyw lewyrch</glowoff>
     <colorrandom label="ar hap">Dewiswc liw ar hap </colorrandom>
     <path>
-      <black label="du"/>
-      <grey label="llwyd"/>
-      <white label="gwyn"/>
-      <red label="coch"/>
-      <orange label="oren"/>
-      <yellow label="melyn"/>
-      <green label="gwyrdd"/>
-      <blue label="glas"/>
-      <purple label="porffor"/>
-      <pink label="pinc"/>
-      <brown label="brown"/>
+      <black label="du" />
+      <grey label="llwyd" />
+      <white label="gwyn" />
+      <red label="coch" />
+      <orange label="oren" />
+      <yellow label="melyn" />
+      <green label="gwyrdd" />
+      <blue label="glas" />
+      <purple label="porffor" />
+      <pink label="pinc" />
+      <brown label="brown" />
     </path>
     <scorebucket>
       <color>
@@ -742,7 +738,6 @@
         <any label="amrywiol">Unrhyw sain amrywiol.</any>
         <countdown_beep label="cyfri i lawr">Sain bîp cyfri i lawr.</countdown_beep>
         <countdown_alarm label="alarwm cyfri i lawr">Bîp cyfri i lawr pwysig.</countdown_alarm>
-        <epic_stinger label="pigiad epig">Sain pigiad epig.</epic_stinger>
         <epic_stinger_a label="pigiad epig a">Sain stinger epig.</epic_stinger_a>
         <epic_stinger_b label="pigiad epig b">Sain pigiad epig.</epic_stinger_b>
         <firepoof label="poof tân">Sain taniad tân.</firepoof>
@@ -765,7 +760,6 @@
         <whistlereferee label="chwiban">sain chwiban dyfarnwr</whistlereferee>
       </misc>
       <tower>
-        <any label="t?r">Sain wedi ychwannegu ar gyfer chwarae amddyffyn t?r</any>
         <air_raid_siren label="seiren ymosodiad aer">Sain seiren ymosodiad aer</air_raid_siren>
         <bomb_fall label="cwymp bom">Sain bom yn cwympo</bomb_fall>
         <stun_fire label="saethiad tan">Swn tyred saethiad tan</stun_fire>
@@ -839,7 +833,7 @@
     <constraint>
       <leftright label="chwith/dde">Symudwch I'r chwith a'r dde yn unig</leftright>
       <fwdback label="ymlaen/ynol">symudwch ymlaen ac yn ol yn unig</fwdback>
-      <updown label="Ifyny/ilawr"/>
+      <updown label="Ifyny/ilawr" />
       <northsouth label="G/D">Symudwch I'r gogledd a'r De yn unig</northsouth>
       <eastwest label="D/G">Symudwch I'r Dwyrain a'r Gorllewin yn unig.</eastwest>
       <immobile label="Rhewi">Peidiwch gadael symudiad, hyd yn oed pryd mae'n cael ei fwmpio</immobile>
@@ -848,7 +842,7 @@
     <watertype label="Math o ddwr">osod y fath o ddwr</watertype>
   </modifier>
   <actuator>
-    <nothing label="dim byd"/>
+    <nothing label="dim byd" />
     <movement label="symud">Teithwch o gwmpas  byd. Ymchwiliwch yr opsiynau. Mae gan wahanol cymeriadau'r gallu i symud gwahanol.</movement>
     <turn label="troi">newidwch eich cyfeiriad gwynebu</turn>
     <eat label="bwyta">treuliwch y gwrthrych anelu, sydd angen fod ar gau</eat>
@@ -875,7 +869,6 @@
     <switchtask label="newid">Newidwch i dudalen arall. Dim ond rheolau sydd ar y dudalen presennol. Mae tudalennau yn ddefnyddiol iawn am newid ymddygiad.</switchtask>
     <inlinetask label="mewnlinell">Yn amser rhedeg fe fydd hyn yn cynnwys yr holl rhaglenni o dudalen arall fan hyn. Mae hyn yn ddefnyddiol am kode rydych eisiau ar sawl dudalen oherwydd gallech deipio hi i fewn unwaith, ac yna mewnlinellwch hi pryd bynnag rydych ei hangen.</inlinetask>
     <nextlevel label="lefel nesaf">Llwythych y lefel nesaf. Mae'n ddefnyddiol i gemau aml-lefelau!</nextlevel>
-    <prevlevel label="lefel blaenorol">Llwythwch y lefel blaenorol. Mae'n ddefnyddio ar gyfer gemau aml-lefelau!</prevlevel>
     <waterraise label="codwch y dwr">Codwch lefel y dwr o dan y gwrthrych hon.</waterraise>
     <waterlower label="gostyngwch y dwr">Gostyngwch lefel y dwr o dan y gwrthrych hon.</waterlower>
     <setwater label="gosodwch y dwr">Mae'n gosod y fath o ddwr o dan y gwrthrych hon.</setwater>
@@ -887,7 +880,7 @@
     <worldlightingchangeinstant label="goleuadu (yn syth)">Mae'n gosod goleuadu'r byd yn llyfn ac yn syth.</worldlightingchangeinstant>
     <worldskychange label="awyr">Mae'n gosod awyr y byd yn lyfn.</worldskychange>
     <worldskychangeinstant label="awyr (yn syth)">Mae'n gosod goleuadu awr y byd yn syth.</worldskychangeinstant>
-    <shoot label="saethu"/>
+    <shoot label="saethu" />
     <shoot2 label="saethu">Saethwch blipiau neu saethynau.</shoot2>
     <beam label="pelydryn">Mae'n saethu pelydriad laser at math o garreg Mawrth i unieuthu a nodweddion y garreg.</beam>
     <inspect label="arolgu">Yn drillio i fewn i fath o garreg Mawrth, yn cynaeafu samplau ar gyfer adolygiad pellach.</inspect>
@@ -915,85 +908,84 @@
       <firstperson label="person 1af ">Gweld trwy lygaid y cymeriad.</firstperson>
     </camera>
   </actuator>
-  <root/>
+  <root />
   <group>
-    <colors label="lliwiau"/>
-    <pathcolors label="lliwiau llwybrau"/>
-    <game label="gem"/>
-    <more label="mwy"/>
-    <players label="chwaraewyr"/>
-    <playermods label="chwaraewyr"/>
-    <actions label="gweithredau"/>
-    <settings label="gosodiadau"/>
-    <combat label="brwydr"/>
-    <rover label="crwydryn"/>
-    <holding label="yn dal"/>
-    <sounds label="synnau"/>
+    <colors label="lliwiau" />
+    <pathcolors label="lliwiau llwybrau" />
+    <game label="gem" />
+    <more label="mwy" />
+    <players label="chwaraewyr" />
+    <playermods label="chwaraewyr" />
+    <actions label="gweithredau" />
+    <settings label="gosodiadau" />
+    <combat label="brwydr" />
+    <rover label="crwydryn" />
+    <holding label="yn dal" />
+    <sounds label="synnau" />
     <event label="digwyddiad">
-      <explode label="ffrwydro"/>
-      <silly label="sili"/>
+      <explode label="ffrwydro" />
+      <silly label="sili" />
       <musical label="cerddorol">
-        <glock label="gloc"/>
-        <saw label="llif"/>
-        <sine label="sein"/>
-        <gong label="gong"/>
-        <square label="sgwar"/>
-        <drums label="drymiau"/>
+        <glock label="gloc" />
+        <saw label="llif" />
+        <sine label="sein" />
+        <gong label="gong" />
+        <square label="sgwar" />
+        <drums label="drymiau" />
       </musical>
-      <arcade label="arced"/>
-      <misc label="misc"/>
-      <tower label="twr"/>
+      <arcade label="arced" />
+      <misc label="misc" />
+      <tower label="twr" />
     </event>
     <environ label="amgylchedd">
-      <forest label="coedwig"/>
-      <arena label="ymrynsofa"/>
+      <forest label="coedwig" />
+      <arena label="ymrynsofa" />
     </environ>
     <music label="cerddoriaeth">
-      <omni label="newydd"/>
-      <mystery label="dirgelwch"/>
-      <driving label="gyrru"/>
-      <drama label="drama"/>
+      <omni label="newydd" />
+      <mystery label="dirgelwch" />
+      <driving label="gyrru" />
+      <drama label="drama" />
     </music>
-    <constraints label="terfan"/>
-    <directions label="cyfeirad"/>
+    <constraints label="terfan" />
+    <directions label="cyfeirad" />
     <filters>
-      <directions label="cyfeirad"/>
-      <touchbuttons label="botymau"/>
-      <touchGuiButtons label="Botymau"/>
-      <gestures label="ystymiau"/>
+      <directions label="cyfeirad" />
+      <touchGuiButtons label="Botymau" />
+      <gestures label="ystymiau" />
     </filters>
-    <expressions label="mynegi"/>
-    <projectiles label="teflyn"/>
-    <camera label="golwg"/>
-    <reset label="ailosod"/>
-    <options label="opsiynnau"/>
-    <compare label="cymharu"/>
-    <points label="pwyntiau"/>
-    <time label="amser"/>
-    <speed label="buanedd"/>
-    <strength label="cryfder"/>
-    <angle label="oriel"/>
-    <tracking label="llwybro"/>
-    <bots label="botiau I"/>
-    <bots2 label="botiau II"/>
-    <objects label="gwrthrychau"/>
-    <tasks label="tasg"/>
-    <terrains label="mathau"/>
-    <waters label="mathau"/>
-    <setwater label="mathau o ddwr"/>
-    <creatables label="gwrthrychau creu"/>
+    <expressions label="mynegi" />
+    <projectiles label="teflyn" />
+    <camera label="golwg" />
+    <reset label="ailosod" />
+    <options label="opsiynnau" />
+    <compare label="cymharu" />
+    <points label="pwyntiau" />
+    <time label="amser" />
+    <speed label="buanedd" />
+    <strength label="cryfder" />
+    <angle label="oriel" />
+    <tracking label="llwybro" />
+    <bots label="botiau I" />
+    <bots2 label="botiau II" />
+    <objects label="gwrthrychau" />
+    <tasks label="tasg" />
+    <terrains label="mathau" />
+    <waters label="mathau" />
+    <setwater label="mathau o ddwr" />
+    <creatables label="gwrthrychau creu" />
     <keyboard>
-      <letters label="llythrennau"/>
-      <numbers label="rhifau"/>
-      <symbols label="symbolau"/>
-      <misc label="amrywiol"/>
+      <letters label="llythrennau" />
+      <numbers label="rhifau" />
+      <symbols label="symbolau" />
+      <misc label="amrywiol" />
     </keyboard>
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"> Ýttu á <![CDATA[<back>]]> til að fara til baka í fyrri valmynd.</bottom>
+    <bottom mid="false"> Ýttu á <![CDATA[<back>]]> til að fara til baka í fyrri valmynd.</bottom>
 
     <keyMouseBottom>Ýttu á [Esc] til að fara til baka í fyrri valmynd.</keyMouseBottom>
     <touchBottom>Snertu hér til að fara til baka í fyrri valmynd.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false"> Ýttu á <![CDATA[<back>]]> til að fara til baka í fyrri valmynd.</bottom>
+    <bottom mid="false"> Ýttu á <![CDATA[<back>]]> til að fara til baka í fyrri valmynd.</bottom>
 
     <keyMouseBottom>Ýttu á [Esc] til að fara til baka í fyrri valmynd.</keyMouseBottom>
     <touchBottom>Snertu hér til að fara til baka í fyrri valmynd.</touchBottom>
@@ -749,12 +749,12 @@
     <x></x>
     <b></b>
     <a>Spila leik</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
 
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Spila leik</bottom>
 
     <keyMouse>
@@ -775,12 +775,12 @@
     <x></x>
     <b></b>
     <a>Heimavalmynd</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
 
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Heimavalmynd</bottom>
 
     <keyMouse>
@@ -801,11 +801,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Hlutatæki: Búa til eða breyta hlutum</bottom>
 
     <keyMouse>
@@ -826,11 +826,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Eyðingartæki: Pensill til að eyða hlutum</bottom>
 
     <keyMouse>
@@ -851,11 +851,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Jafna: Gera landið jafnt eða flatt</bottom>
 
     <keyMouse>
@@ -877,11 +877,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Landpensill: Mála, búa til og eyða landi</bottom>
 
     <keyMouse>
@@ -903,11 +903,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Grófgera: Búa til tindótt eða hæðótt land</bottom>
 
     <keyMouse>
@@ -929,11 +929,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Upp/niður: Búa til hæðir eða dali</bottom>
 
     <keyMouse>
@@ -955,11 +955,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Vatnstæki: Búa til, fjarlægja eða lita vatn</bottom>
 
     <keyMouse>
@@ -981,11 +981,11 @@
     <x></x>
     <b></b>
     <a>Velja tæki</a>
-    <leftStick mid = "false">Hreyfa bendil</leftStick>
-    <rightStick mid = "false">Hringsóla með myndavél</rightStick>
+    <leftStick mid="false">Hreyfa bendil</leftStick>
+    <rightStick mid="false">Hringsóla með myndavél</rightStick>
     <dpadHorizontal>Breyta vali</dpadHorizontal>
-    <leftShoulder mid = "false">Draga fjær</leftShoulder>
-    <rightShoulder mid = "false">Draga nær</rightShoulder>
+    <leftShoulder mid="false">Draga fjær</leftShoulder>
+    <rightShoulder mid="false">Draga nær</rightShoulder>
     <bottom>Breyta stillingum heims</bottom>
 
     <keyMouse>
@@ -1241,8 +1241,8 @@
     <b>Tækjavalmynd</b>
     <a>Bæta við</a>
 
-    <leftTrigger ghosted = "true">Klippa</leftTrigger>
-    <rightTrigger ghosted = "false">Líma</rightTrigger>
+    <leftTrigger ghosted="true">Klippa</leftTrigger>
+    <rightTrigger ghosted="false">Líma</rightTrigger>
 
     <leftStick>Hreyfa bendil</leftStick>
     <rightStick>Hringsóla með myndavél</rightStick>
@@ -1270,8 +1270,8 @@
     <b>Tækjavalmynd</b>
     <a>Bæta við</a>
 
-    <leftTrigger ghosted = "true">Klippa</leftTrigger>
-    <rightTrigger ghosted = "true">Líma</rightTrigger>
+    <leftTrigger ghosted="true">Klippa</leftTrigger>
+    <rightTrigger ghosted="true">Líma</rightTrigger>
 
     <leftStick>Hreyfa bendil</leftStick>
     <rightStick>Hringsóla með myndavél</rightStick>
@@ -1291,26 +1291,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Stillingar</x>
-    <a>Setja hér</a>
-    <leftTrigger>Klippa</leftTrigger>
-    <rightTrigger>Klóna</rightTrigger>
-    <dpadHorizontal>Skipta um lit</dpadHorizontal>
-    <dpadVertical>Færa upp/niður</dpadVertical>
-    <leftStick>Hreyfa bendil</leftStick>
-    <rightStick>Hringsóla með myndavél</rightStick>
-    <leftShoulder>Draga fjær</leftShoulder>
-    <rightShoulder>Draga nær</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Forrita</y>
@@ -1320,27 +1300,6 @@
     <rightTrigger>Klóna</rightTrigger>
     <dpadHorizontal>Skipta um lit</dpadHorizontal>
     <dpadVertical>Færa upp/niður</dpadVertical>
-    <leftStick>Hreyfa bendil</leftStick>
-    <rightStick>Hringsóla með myndavél</rightStick>
-    <leftShoulder>Draga fjær</leftShoulder>
-    <rightShoulder>Draga nær</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Stillingar</x>
-    <b>Tækjavalmynd</b>
-    <a>Taka upp</a>
-    <leftTrigger>Klippa</leftTrigger>
-    <rightTrigger>Klóna</rightTrigger>
-    <dpadHorizontal>Skipta um lit</dpadHorizontal>
-    <dpadVertical>Breyta stærð</dpadVertical>
     <leftStick>Hreyfa bendil</leftStick>
     <rightStick>Hringsóla með myndavél</rightStick>
     <leftShoulder>Draga fjær</leftShoulder>
@@ -1757,7 +1716,7 @@
     <b>Tækjavalmynd</b>
     <a>Skipta um lit lands</a>
     <leftTrigger>Eyða landi</leftTrigger>
-    <rightTrigger ghosted = "true">Bæta við landi</rightTrigger>
+    <rightTrigger ghosted="true">Bæta við landi</rightTrigger>
 
     <dpadHorizontal>Stærð pensils</dpadHorizontal>
     <dpadUp>Snið: Kantað</dpadUp>
@@ -2331,7 +2290,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Ýttu á <![CDATA[<back>]]> til að breyta.</bottom>
+    <bottom mid="false">Ýttu á <![CDATA[<back>]]> til að breyta.</bottom>
 
     <keyMouseBottom>Ýttu á [Esc] til að breyta.</keyMouseBottom>
     <touchBottom>Snertisópaðu upp til að breyta.</touchBottom>
@@ -2343,7 +2302,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Ýttu á <![CDATA[<a>]]> til að halda áfram.</bottom>
+    <bottom mid="false">Ýttu á <![CDATA[<a>]]> til að halda áfram.</bottom>
 
     <keyMouseBottom>Ýttu á [Enter] til að halda áfram.</keyMouseBottom>
     <touchBottom>Snertu hér til að halda áfram.</touchBottom>
@@ -2404,7 +2363,7 @@
     <b>Loka</b>
     <a></a>
     <leftTrigger>Klippa blað</leftTrigger>
-    <rightTrigger ghosted = "true">Líma blað</rightTrigger>
+    <rightTrigger ghosted="true">Líma blað</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2457,7 +2416,7 @@
     <b>Loka</b>
     <a>Færa röð</a>
     <leftTrigger>Klippa röð</leftTrigger>
-    <rightTrigger ghosted = "true">Líma röð</rightTrigger>
+    <rightTrigger ghosted="true">Líma röð</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2528,23 +2487,6 @@
       &lt;touchHold&gt; Valkostir
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Breyta stillingum heims</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Breyta stillingum hlutar</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2567,16 +2509,6 @@
     <x></x>
     <b>Hætta</b>
     <a>Breyta</a>
-    <dpadVertical>Skipta um eiginleika</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Hætta</b>
-    <a></a>
-    <dpadHorizontal>Vinstri/hægri til að breyta</dpadHorizontal>
     <dpadVertical>Skipta um eiginleika</dpadVertical>
     <bottom></bottom>
   </overlay>
@@ -2704,3 +2636,4 @@
   </overlay>
 
 </XmlOverlayData>
+

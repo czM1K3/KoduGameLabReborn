@@ -43,27 +43,9 @@
       <mouseText>Klik op Help.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Selecteer Delen en druk op &lt;a&gt;.</gamepadText>
-      <mouseText>Klik op Delen.</mouseText>
-    </Crumb>
-
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Druk op &lt;start&gt; om te beginnen met delen.</gamepadText>
-      <mouseText>Druk op &lt;enter&gt; of klik op de geopende deur om te beginnen met delen.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op &lt;esc&gt; om naar het Hoofdmenu te gaan.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Druk op &lt;start&gt; om te stoppen met delen.</gamepadText>
-      <mouseText>Druk op &lt;esc&gt; om te stoppen met delen.</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -91,11 +73,6 @@
     <Crumb id="HomeMenu1">
       <gamepadText>Druk op &lt;b&gt; om naar het Startmenu te gaan.</gamepadText>
       <mouseText>Druk op [esc] om naar het Startmenu te gaan.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Druk op &lt;b&gt; om naar het Hoofdmenu te gaan.</gamepadText>
-      <mouseText>Druk op [esc] om naar het Hoofdmenu te gaan.</mouseText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
@@ -411,11 +388,6 @@
       <mouseText>Klik op Wereld laden.</mouseText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>Delen met vrienden selecteren.</gamepadText>
-      <mouseText>Klik op Delen met vrienden.</mouseText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Verplaats de cursor naar waar je een nieuw object wilt toevoegen en druk op &lt;a&gt;.</gamepadText>
@@ -471,4 +443,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

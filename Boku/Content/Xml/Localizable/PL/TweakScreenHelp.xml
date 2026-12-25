@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -41,13 +41,6 @@ Uważać należy na to, że takie tworzenie może przekroczyć wielkość bufora
   <helpText id="MaxCreated">
     <desc>
 Dla botów ustawionych jako "do tworzenia" określa liczbę limitującą jaka może zostać osiągnięta liczba tworzonych botów podczas gry. Klony jakie powielasz na planszy nie jest wliczana do tego limitu. Ten limit określa tylko i wyłącznie liczbę botów jaka jest tworzona przez inne boty podczas grania.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Kontroluje jak kamera współpracuje z tym botem. Normalnie kamera będzie podążała za botem kontrolowanym przez gracza. 
-Jeżeli ustawisz na Zawsze, to kamera będzie zawsze podążała za botem. Jeżeli posiadasz więcej niż jednego bota z takim ustawieniem kamera będzie starała się zmieścić je w ekranie.
-Jeżeli ustawisz wartość na Nigdy, to kamera będzie ignorowała tego bota nawet gdy kontrolowany jest przez użytkownika.    
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -124,10 +117,6 @@ Kiedy bot wystrzeli taką liczbę pocisków, nie może wystrzelić ich więcej a
     <desc>Pozostaje ponad powierzchnią każdej wody. Wyłącz tą opcję gdy chcesz by obiekty zanurzały się w wodzie.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Określa jak daleko słyszalny jest ten bot. Nie zmienia poziom głośności jaki słyszy gracz kontrolujący bota.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Określa jak daleko sięga słuch tego bot-a. Nie zmienia poziom głośności jaki słyszy gracz kontrolujący bota.</desc>
   </helpText>
@@ -140,9 +129,6 @@ Kiedy bot wystrzeli taką liczbę pocisków, nie może wystrzelić ich więcej a
   </helpText>
   <helpText id="ReScale">
     <desc>Skaluje obiekt w górę lub w dół. Skala 1.0 jest normalną wielkością.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Kiedy zobaczysz coś zapamiętujesz to na parę sekund pomimo, że nadal to widzisz.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Wpływa na to jak jasno świeci ten bot. Uwaga - świecące boty normalnie nie przenoszą świecenia na pozostałe boty.</desc>
@@ -171,7 +157,7 @@ Kiedy bot wystrzeli taką liczbę pocisków, nie może wystrzelić ich więcej a
         
 Balon, chmura, samolot, światło, spodek, sterowiec, wstęga i pocisk mogą przenikać przez szklane ściany.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Wyświetla historię ludzi którzy zmieniali ten świat.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -188,7 +174,7 @@ Opcja wolnej kamery jest domyślna i pozwala kamerze na własne spojrzenie na ob
     <desc>Określa gdzie kamera jest umiejscowiona na początku gry. Wykonuje się to w ten sposób, że umieszcza się kamerę w miejscu które chcesz by było w momencie uruchomienia gry, następnie otwierasz Opcje świata i zaznaczasz tą opcję. 
 Gdy później istnieje potrzeba zmiany pozycji startowej naciska się &lt;x&gt;, który to przeniesie w tryb pracy umożliwiający dowolne ustalenie pozycji kamery.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Określa jak mocno kamera reaguje na kontrolowanego bota przez użytkownika.</desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -260,11 +246,11 @@ Głośny: zdarzenia związane z wynikiem będą animowane z miejsca powstania wy
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Pozwala na wyłączenie chmurek z podpowiedziami.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Pozwala na wyłączenie podpowiedzi systemowych. Podpowiedzi wyświetlane są zawsze gdy system wykryje sytuację która może spowodowac problem.
 Kiedy podpowiedź jest wyświetlana, otrzymasz możliwość wyłączenia takiej podpowiedzi w przyszłości.</desc>
   </helpText>
@@ -274,44 +260,28 @@ Kiedy podpowiedź jest wyświetlana, otrzymasz możliwość wyłączenia takiej 
 Wyłączenie tej opcji powowduje, że lewy drążek służy do kontrolowania kamerą i należy używać DPada lub spustów do wyboru narzędzia.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Ta opcja czyści flagę wyłączenia podpowiedzi systemowych gdy poprzednio wybrano wyłączenie podpowiedzi (tak by nie pojawiała się ponownie).</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Określa ilość tekstu pomocy wyświetlanej w lewym górnym rogu ekranu.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Odwraca ruch gracza w osi Y (góra/dół)</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Odwraca ruch gracza w osi X (lewo/prawo)</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Przesuwając drążek powoduje zmianę położenia kamery.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Przesuwając drążek w lewo powoduje obrót kamery w prawo.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Określenie "overscan" mówi o ilości renderowanych obrazów które są obcinane na krawędziach ekranu. Liczba ta zależy od urządzenia wyświetlającego jak i połączenia do urządzenia. Suwak pozwala na kontrolowanie jak bardzo w środku ekranu pomocniki wyświetlania są wypozycjonowane. W telewizorach TV zwykle 20% daje najlepsze wyniki. Na monitorach komputerowych można pracować spokojnie z wartościami 0 lub 5%. Eksperymentuj i użyj wartości które najlepsze są dla Ciebie.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Kiedy jest ustawione inni użytkownicy będą mogli dodawać światy do Twojej kolejki wczytywanych światów.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Jeżeli jest ustawione, światy które wczytujesz od innych użytkowników będą automatycznie ustawione jako współdzielone, powodując, że w przyszłych sesjach współdzielonych będą dostępne do pobrania.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>W sesjach współdzielonych, automatycznie pobieraj światy oznaczone jako "ulubione".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -322,17 +292,6 @@ Wyłączenie tej opcji powowduje, że lewy drążek służy do kontrolowania kam
     <desc>Zasięg użyty dla filtru daleko, używany przez sensory widoczności i słuchu. Jednostki przedstawione w metrach. Jako wzór można posłużyć się tym, że pojedyncza kostka z lądem ma pół metra.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Jeżeli jest zaznaczony, podczas startu KODU będzie sprawdzało czy są dostępne nowe wersje programu.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Jeżeli jest zaznaczone KODU będzie wysyło anonimowe informacje do Microsoft o tym jak używane jest KODU. Ta inforamcja pomoże w rozwoju KODU.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Jeżeli zaznaczono, podczas następnego uruchomienia KODU film wideo zostanie odtworzony (w języku angielskim).</desc>
-  </helpText>
-
 </XmlHelpTextData>
+
 

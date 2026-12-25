@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -307,12 +307,12 @@
     <x></x>
     <b></b>
     <a>Spielen</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
 
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Spielen</bottom>
 
     <keyMouse>
@@ -333,11 +333,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Objekt-Werkzeug: Hinzufügen oder Ändern von Spielfiguren und Objekten</bottom>
 
     <keyMouse>
@@ -357,11 +357,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Lösch-Werkzeug: Benutze einen Pinsel, um Objekte zu löschen</bottom>
 
     <keyMouse>
@@ -381,11 +381,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Einebnen: Mache den Boden glatt oder flach</bottom>
 
     <keyMouse>
@@ -405,11 +405,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Boden Pinsel: Hinzufügen, ändern und entfernen von Boden</bottom>
 
     <keyMouse>
@@ -429,11 +429,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Aufrauhen: Erstelle gezackten oder rauhen Untergrund</bottom>
 
     <keyMouse>
@@ -453,11 +453,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Hoch/Runter: Erstelle Hügel oder Täler</bottom>
 
     <keyMouse>
@@ -477,11 +477,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Wasser-Werkzeug: Hinzufügen, Löschen, oder Umfärben von Wasser</bottom>
 
     <keyMouse>
@@ -501,11 +501,11 @@
     <x></x>
     <b></b>
     <a>Wähle Werkzeug</a>
-    <leftStick mid = "false">Bewege Zeiger</leftStick>
-    <rightStick mid = "false">Kamera drehen</rightStick>
+    <leftStick mid="false">Bewege Zeiger</leftStick>
+    <rightStick mid="false">Kamera drehen</rightStick>
     <dpadHorizontal>Auswahl ändern</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom raus</leftShoulder>
-    <rightShoulder mid = "false">Zoom rein</rightShoulder>
+    <leftShoulder mid="false">Zoom raus</leftShoulder>
+    <rightShoulder mid="false">Zoom rein</rightShoulder>
     <bottom>Ändere Welt Einstellungen</bottom>
 
     <keyMouse>
@@ -663,8 +663,8 @@
     <b>Werkzeugmenü</b>
     <a>Hinzufügen</a>
 
-    <leftTrigger ghosted = "true">Löschen</leftTrigger>
-    <rightTrigger ghosted = "false">Einfügen</rightTrigger>
+    <leftTrigger ghosted="true">Löschen</leftTrigger>
+    <rightTrigger ghosted="false">Einfügen</rightTrigger>
 
     <leftStick>Bewege Zeiger</leftStick>
     <rightStick>Kamera drehen</rightStick>
@@ -692,8 +692,8 @@
     <b>Werkzeugmenü</b>
     <a>Hinzufügen</a>
 
-    <leftTrigger ghosted = "true">Ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Einfügen</rightTrigger>
+    <leftTrigger ghosted="true">Ausschneiden</leftTrigger>
+    <rightTrigger ghosted="true">Einfügen</rightTrigger>
 
     <leftStick>Bewege Zeiger</leftStick>
     <rightStick>Kamera drehen</rightStick>
@@ -713,26 +713,6 @@
   </overlay>
   
   <overlay>
-    <!-- Something Selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Einstellungen</x>
-    <a>Hier hin tun</a>
-    <leftTrigger>Löschen</leftTrigger>
-    <rightTrigger>Klonen</rightTrigger>
-    <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Bewege hoch/runter</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
-    <rightStick>Kamera drehen</rightStick>
-    <leftShoulder>Zoom raus</leftShoulder>
-    <rightShoulder>Zoom rein</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
     <!-- Something Selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programmieren</y>
@@ -742,27 +722,6 @@
     <rightTrigger>Klonen</rightTrigger>
     <dpadHorizontal>Farbe ändern</dpadHorizontal>
     <dpadVertical>Bewege hoch/runter</dpadVertical>
-    <leftStick>Bewege Zeiger</leftStick>
-    <rightStick>Kamera drehen</rightStick>
-    <leftShoulder>Zoom raus</leftShoulder>
-    <rightShoulder>Zoom rein</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Einstellungen</x>
-    <b>Werkzeugmenü</b>
-    <a>Aufnehmen</a>
-    <leftTrigger>Löschen</leftTrigger>
-    <rightTrigger>Klonen</rightTrigger>
-    <dpadHorizontal>Farbe ändern</dpadHorizontal>
-    <dpadVertical>Größe ändern</dpadVertical>
     <leftStick>Bewege Zeiger</leftStick>
     <rightStick>Kamera drehen</rightStick>
     <leftShoulder>Zoom raus</leftShoulder>
@@ -1174,7 +1133,7 @@
     <b>Werkzeugmenü</b>
     <a>Ändere Boden Typ</a>
     <leftTrigger>Boden löschen</leftTrigger>
-    <rightTrigger ghosted = "true">Boden hinzufügen</rightTrigger>
+    <rightTrigger ghosted="true">Boden hinzufügen</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Pinsel Größe</dpadHorizontal>
@@ -1745,7 +1704,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Drücke <![CDATA[<back>]]> zum Verändern.</bottom>
+    <bottom mid="false">Drücke <![CDATA[<back>]]> zum Verändern.</bottom>
 
     <keyMouseBottom>Drücke [esc] zum Verändern.</keyMouseBottom>
   </overlay>
@@ -1756,7 +1715,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Drücke <![CDATA[<a>]]> zum Fortsetzen.</bottom>
+    <bottom mid="false">Drücke <![CDATA[<a>]]> zum Fortsetzen.</bottom>
 
     <keyMouseBottom>Drücke [enter] zum Fortsetzen.</keyMouseBottom>
   </overlay>
@@ -1809,7 +1768,7 @@
     <b>Schließen</b>
     <a></a>
     <leftTrigger>Seite ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Seite einfügen</rightTrigger>
+    <rightTrigger ghosted="true">Seite einfügen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1847,7 +1806,7 @@
     <b>Schließen</b>
     <a>Zeile bewegen</a>
     <leftTrigger>Zeile Ausschneiden</leftTrigger>
-    <rightTrigger ghosted = "true">Zeile einfügen</rightTrigger>
+    <rightTrigger ghosted="true">Zeile einfügen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1896,23 +1855,6 @@
     [esc] Zurück
   </keyMouse>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ändere Welt Einstellungen</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ändere Objekt Einstellungen</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -1935,16 +1877,6 @@
     <x></x>
     <b>Zurück</b>
     <a>Ändern</a>
-    <dpadVertical>Schalter Eigenschaft</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Zurück</b>
-    <a></a>
-    <dpadHorizontal>links/rechts zum Ändern</dpadHorizontal>
     <dpadVertical>Schalter Eigenschaft</dpadVertical>
     <bottom></bottom>
   </overlay>

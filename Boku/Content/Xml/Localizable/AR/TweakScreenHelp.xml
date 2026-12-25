@@ -39,11 +39,6 @@
   <helpText id="MaxCreated">
     <desc>لما هو قابل للإنشاء،  يعمل هذا على تقييد عدد الإنشاءات خلال تشغيل اللعبة. النسخ التي أضفتها في وقت التحرير لا تحسب, هذا فقط يقيد العدد الممكن للروبوتات توليده بواسطة الإنشاء في وقت اللعب.</desc>
   </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>التحكم بكيفية ظهور الكاميرا بالنسبة لهذا الروبوت.   عادة تتبع الكاميرا أي روبوت يتحكم به اللاعب.
-إن كنت قد ضبطت هذا على "دائما" فإن الكاميرا ستتبع هذا الروبوت دائما.  إن كان لديك أكثر من روبوت مضبوطة بهذه الطريقة فستحاول الكاميرا إبقائهم جميعا  معروضين على الشاشة.
-إن كنت قد ضبطت هذا على "أبدا" فإن الكاميرا ستتجاهل هذا الروبوت حتى ولو كان متحكما به من قبل المستخدم.</desc>
-  </helpText>
 
   <helpText id="HoldDistance">
     <desc>This controls how far away a "held" object is carried.</desc>
@@ -107,9 +102,6 @@
   <helpText id="StayAboveWater">
     <desc>التزلج على سطح الماء. قم بإغلاقها لتمكين الشخصية من الغوص في الماء.</desc>
   </helpText>
-  <helpText id="Loudness">
-    <desc>يتحكم في مدى المسافة الذي تستطيع فيه للشخصيات سماع هذه الشخصية.   هذا لا يغير الصوت الحالي الذي يسمعه اللاعب.</desc>
-  </helpText>
   <helpText id="Hearing">
     <desc>يتحكم في مدى المسافة الذي تستطيع فيه هذه الشخصية السماع للشخصيات الاخرى.   هذا لا يغير الصوت الحالي الذي يسمعه اللاعب.</desc>
   </helpText>
@@ -124,9 +116,6 @@
   </helpText>
   <helpText id="ReScale">
     <desc>تحجيم هذا الروبوت (أكبر) أو (أصغر). الحجم 1 هو المقاس الافتراضي.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>عندما ترى شيئا،  فتذكره لثواني معدوده وكأنك لازلت تراه.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>يؤثر على مقدار إشعاع تأثير التوهج لهذه الشخصية.  لاحظ أن الشخصية المتوهجة عادة لا تنير الشخصيات الأخرى.</desc>
@@ -287,7 +276,7 @@
     <desc>سيلغي تعطيل أي إيحاءات قمت بتعطيلها سابقا وسيجعلها تظهر مرة أخرى.</desc>
   </helpText>
 
-  <helpText id ="ShowFramerate">
+  <helpText id="ShowFramerate">
     <desc>When enabled the current framerate (FPS) is shown in the lower left-hand corner of the screen.</desc>
   </helpText>
 
@@ -295,7 +284,7 @@
     <desc>يتحكم في مقدار نصوص المساعدة المعروضة في الركن العلوي الأسير من الشاشة.</desc>
   </helpText>
 
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>Controls which language is used.  Kodu's translations are done by our community.  If you'd like to help translate Kodu into your language please email KoduSupport@microsoft.com for more information.</desc>
   </helpText>
 
@@ -311,35 +300,11 @@
   <helpText id="InvertCamX">
     <desc>يجعل الضغط على العصا إلى اليسار يدور الكاميرا إلى اليمين.</desc>
   </helpText>
-  <helpText id="Overscan">
-    <desc>المصطلح "overscan" يشير إلى الصورة المعالجة والتي قطعت أطرافها فلا تظهر على جهاز العرض.  هذه القيمة تعتمد على جهاز العرض وعلى الوصلة للجهاز.  شريط التمرير هذا يمكنك من التحكم في مقدار بعد موضع عرض التعليمات عن وسط الشاشة.  إذا كانت تظهر مقطوعة في جهاز العرض الخاص بك،  فاجعل هذه القيمة أكبر.  قيمة %02 تعمل بشكل أفضل مع شاشات التلفاز.  على شاشات الكمبيوتر قد تتمكن من العمل مع 0 أو 5%.  جرب واستخدم ما نراه الأفضل لك.</desc>
-  </helpText>
-  <helpText id="AcceptSentLevels">
-    <desc>إن تم اختيارها،   فسيمكن للمستخدمين الآخرين إضافة عوالم إلى قائمة تحميلاتك.</desc>
-  </helpText>
-  <helpText id="AutoReshareLevels">
-    <desc>إن تم اختيارها،   ستؤشر العوالم التي قمت بتحميلها من مستخدمين آخرين على أنها مشتركة،  وهذا سيجعلها متاحة للتحميل في جلسات المشاركة المستقبلية.</desc>
-  </helpText>
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>في جلسات المشاركة, ستؤشر العوالم المحملة تلقائيا بإشارة "المفضلة".</desc>
-  </helpText>
   <helpText id="NearByDistance">
     <desc>المدى الذي استخدم في فلتر "قريب", واستخدمته مستشعرات الرؤية والسماع. وحدة القياس هي المتر. للعلم:  بلاطة الأرضية الواحدة طولها نصف متر.</desc>
   </helpText>
   <helpText id="FarAwayDistance">
     <desc>المدى الذي استخدم في فلتر "بعيد", واستخدمته مستشعرات الرؤية والسماع. وحدة القياس هي المتر. للعلم:  بلاطة الأرضية الواحدة طولها نصف متر.</desc>
-  </helpText>
-  <helpText id="CheckForUpdates">
-    <desc>إن تم اختياره،   سيتم التحقق من وجود إصدارة أحدث من كودو كلما تم بدء التشغيل.</desc>
-  </helpText>
-  <helpText id="SendInstrumentation">
-    <desc>إن تم اختياره،   سيرسل كودو معلومات (مجهولة المصدر) لمايكروسوفت عن طريقة استخدامك لكودو. هه المعلومات تساعد على تطوير كودو.</desc>
-  </helpText>
-  <helpText id="ShowIntroVideo">
-    <desc>إن تم اختياره،   سيتم تشغيل مقطع الفيديو التعريفي عندما يبدأ عمل كودو في المرة القادمة.</desc>
-  </helpText>
-  <helpText id="PersistWebLogin">
-    <desc>عادة،  بيانات دخولك لموقع المشاركة لن يحتفظ بها عند إغلاقك كودو.  إذا تم تفعيل هذا الإعداد فسنحاول إبقاء معلومات تسيل الدخول الخاصة بك محفوظة لعدة جلسات قادمة.</desc>
   </helpText>
   <helpText id="ShowTutorialDebug">
     <desc>هذه مساعدة للأشخاص الذين يعملون دروسهم الخاصة.  إذا تم تفعيل هذا الإعداد على درس مرحلة يعمل فإنه يسعرض معلومات تصحيح الأخطاء على الشاشة.</desc>

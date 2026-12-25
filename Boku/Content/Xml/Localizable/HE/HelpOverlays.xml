@@ -1002,25 +1002,6 @@
       [Esc] תפריט כלים</keyMouse>
   </overlay>
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>הגדרות</x>
-    <a>הנח כאן</a>
-    <leftTrigger>גזור</leftTrigger>
-    <rightTrigger>שכפל</rightTrigger>
-    <dpadHorizontal>שנה צבע</dpadHorizontal>
-    <dpadVertical>הזז למעלה/למטה</dpadVertical>
-    <leftStick>הזז סמן</leftStick>
-    <rightStick>סובב מצלמה</rightStick>
-    <leftShoulder>הקטן זום</leftShoulder>
-    <rightShoulder>הגדל זום</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>תכנת</y>
@@ -1030,26 +1011,6 @@
     <rightTrigger>שכפל</rightTrigger>
     <dpadHorizontal>שנה צבע</dpadHorizontal>
     <dpadVertical>הזז למעלה/למטה</dpadVertical>
-    <leftStick>הזז סמן</leftStick>
-    <rightStick>סובב מצלמה</rightStick>
-    <leftShoulder>הקטן זום</leftShoulder>
-    <rightShoulder>הגדל זום</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>הגדרות</x>
-    <b>תפריט כלים</b>
-    <a>הרם</a>
-    <leftTrigger>גזור</leftTrigger>
-    <rightTrigger>שכפל</rightTrigger>
-    <dpadHorizontal>שנה צבע</dpadHorizontal>
-    <dpadVertical>שנה גודל</dpadVertical>
     <leftStick>הזז סמן</leftStick>
     <rightStick>סובב מצלמה</rightStick>
     <leftShoulder>הקטן זום</leftShoulder>
@@ -2079,22 +2040,6 @@
       &lt;touchHold&gt; אפשרויות</touch>
   </overlay>
   <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ערוך הגדרות עולם</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>ערוך הגדרות עצמים</bottom>
-  </overlay>
-  <overlay>
     <id>EditWorldParameters</id>
     <y></y>
     <x></x>
@@ -2116,16 +2061,6 @@
     <x></x>
     <b>יציאה</b>
     <a>שנה</a>
-    <dpadVertical>החלף תכונה</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>יציאה</b>
-    <a></a>
-    <dpadHorizontal>שמאל/ימין כדי לשנות</dpadHorizontal>
     <dpadVertical>החלף תכונה</dpadVertical>
     <bottom></bottom>
   </overlay>

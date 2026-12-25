@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>La chaîne foo</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Bulle</balloon>
     <bigYucca1>Arbre</bigYucca1>
-    <bigYucca2>Arbre</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Missile</bullet>
     <cloud>Nuage</cloud>
@@ -27,7 +26,6 @@
     <jet>Jet</jet>
     <light>Lumière</light>
     <mine>Mine</mine>
-    <missile>Missile</missile>
     <popsy>Popsy</popsy>
     <puck>Palet</puck>
     <pushPad>Pushpad</pushPad>
@@ -45,11 +43,9 @@
     <swimFish>Poisson</swimFish>
     <turtle>Tortue</turtle>
     <terraCannon>Canon</terraCannon>
-    <vlogster>Vlogster</vlogster>
     <wayPoint>Chemin</wayPoint>
     <windBlimp>Blimp</windBlimp>
     <wisp>Bout</wisp>
-    <pipe>Tuyau</pipe>
     <pipestraight>Tuyau Droit</pipestraight>
     <pipecross>Tuyau en croix</pipecross>
     <pipecorner>Tuyau en coin</pipecorner>
@@ -106,7 +102,6 @@
 
     <ok>OK</ok>
     <cancel>Annuler</cancel>
-    <continue>Continuer</continue>
     <signOut>Se connecter</signOut>
 
     <helpText>Bienvenue sur la page de connexion de Kodu. Ce dialogue vous permet de créer un nouveau compte ou de vous connecter à un compte existant.
@@ -132,29 +127,14 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <new>NOUVEAU MONDE</new>
     <play>OUVRIR UN MONDE</play>
     <import>IMPORTER DE L'ORDINATEUR</import>
-    <importWorldsCommitButtonText>Charger un Monde</importWorldsCommitButtonText>
-    <learning>APPRENDRE</learning>
-    <share>PARTAGER</share>
     <options>OPTIONS</options>
     <help>AIDE</help>
     <exit>QUITTER KODU</exit>
-    <storageWarn>Appuyez sur A pour continuer.</storageWarn>
-    <storageAction>Continuer</storageAction>
-    <storageFailed>Une erreur est survenue dans la mémoire de stockage. Aucune donnée n'a été perdue. Veuillez redémarrer Kodu.</storageFailed>
-    <storageFailedAction>Quitter Kodu</storageFailedAction>
-	    <corruptStorageMessage>Le périphérique de stockage que vous avez choisi semble cassé ou corrompu. Veuillez en choisir un nouveau.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu a besoin d'un périphérique de stockage pour démarrer. Veuillez en choisir un.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Il semblerait que Kodu ait planté. Voulez-vous tenter de récupérer votre monde ?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Vous êtes actuellement connecté sous </webSignOutMessage0>
-    <webSignOutMessage1>.  Voulez-vous vous déconnecter?</webSignOutMessage1>
-    <newWebSite>Hé ! Nous avons un nouveau site web où vous pouvez partager vos mondes. Cliquez ici pour voir.</newWebSite>
-    <continueToMain>Cliquez n'importe où pour continuer vers le Menu Principal.</continueToMain>
     <paused>Kodu en pause. Restaurer en plein écran pour reprendre.</paused>
   </mainMenu>
 
   <programming>
     <page>Page</page>
-    <defaultSayString></defaultSayString>
     <back>Retour</back>
     <save>Enregistrer</save>
     <fullScreen>Plein écran</fullScreen>
@@ -162,9 +142,6 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <thoughtBalloonRandom>Depuis la bulle, prendre une ligne au hasard</thoughtBalloonRandom>
     <triggerAtBeginning>Correspond dès que j'entends.</triggerAtBeginning>
     <triggerAtEnd>Correspond après avoir entendu.</triggerAtEnd>
-
-    <titleXbox>Programmation</titleXbox>
-    <sayStringPromptXbox>Entrer du texte</sayStringPromptXbox>
 
     <when>Quand</when>
     <do>Faire</do>
@@ -184,25 +161,12 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
   <miniHub>
     <minihub>Menu Accueil</minihub>
     <emptyLevel>Nouveau monde</emptyLevel>
-    <unlock>Déverrouiller le jeu complet</unlock>
     <reset>Redémarrer le monde</reset>
     <edit>Modifier le monde</edit>
     <save>Enregistrer mon monde</save>
-    <share>Partager mon monde</share>
     <load>Ouvrir un monde</load>
-    <sharing>Partagez avec vos amis</sharing>
-    <publish>Partager avec la Communauté</publish>
 	<print>Imprimer le code pour le niveau</print>
-    <options>Options</options>
     <quit>Retour au menu principal</quit>
-    <shareSuccessMessage>Votre monde a été copié sur le site de la Communauté.  Merci de partager votre monde.</shareSuccessMessage>
-    <noSharingMessage>La fonctionnalité de partage n'est pas disponible pour le moment.</noSharingMessage>
-    <oldBuildMessage>Une nouvelle version de Kodu est disponible.  Veuillez mettre à jour avant d'accéder au site de la Communauté.</oldBuildMessage>
-    <newBuildMessage>Une nouvelle version de Kodu est disponible.  Veuillez quitter et mettre à jour vers la version actuelle.</newBuildMessage>
-    <signedInMessage>Partager postera sur KoduGameLab.com.  Vous êtes connecté sous: </signedInMessage>
-    <signedOutMessage>Partager postera sur KoduGameLab.com.  Vous n'êtes pas connecté. Voulez-vous vous connecter?</signedOutMessage>
-    <signInFailedMessage>Connexion invalide.</signInFailedMessage>
-    <signedOutLikeCommentMessage>Faire un Like ou commenter postera sur KoduGameLab.com.  Vous devez être connecté.</signedOutLikeCommentMessage>
   </miniHub>
 
   <toolBar>
@@ -255,100 +219,30 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
 
   <shareHub>
     <appName>Laboratoire de jeu Kodu</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>ENTRER DANS LA ZONE DE PARTAGE</startSharing>
-    <withYourHomies>(Inviter tout d'abord les amis ci-dessous)</withYourHomies>
-    <cmdInvite>INVITER</cmdInvite>
-    <cmdJoin>JOINDRE</cmdJoin>
-    <cmdStart>DÉBUT</cmdStart>
-    <statusJoined>REJOINT</statusJoined>
-    <statusJoining>REJOINDRE</statusJoining>
-    <statusJoinable>SAUTER DANS !</statusJoinable>
-    <statusInvited>INVITÉ</statusInvited>
-    <statusSharing>PARTAGER</statusSharing>
-    <statusOffline>Hors ligne</statusOffline>
-    <presenceSharing>Partage</presenceSharing>
-    <presenceInvitedYou>vous a invité</presenceInvitedYou>
-    <presenceAtShareHub>Dans le hub de partage</presenceAtShareHub>
-    <presenceConnectedToYou>Lié à vous</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Entrée dans la zone de partage, veuillez patienter...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Ouverture de l'écran d'invitation, veuillez patienter...</messageOpeningInviteGuide>
-    <invite>Invitez vos amis à partager avec vous (ou rejoindre une session existante)</invite>
-    <friend>ami</friend>
-    <friends>amis</friends>
-    <invited>invités</invited>
-    <start>Lorsque vous êtes prêt, appuyez sur Start &lt;start&gt; pour lancer votre session de partage.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>LOCAL</localTitle>
-    <sharingTitle>PARTAGE</sharingTitle>
     <noMatch>Aucun monde correspondant à votre recherche.</noMatch>
     <noLevels>Aucun monde n'a été trouvé.</noLevels>
     <searching>Recherche...</searching>
-    <waitingForOthers>En attente des autres participants...</waitingForOthers>
-    <yourHost>Votre hôte :</yourHost>
-    <gamerCountFmt>Partage avec {0} joueurs </gamerCountFmt>
-    <myWorldsTab>Mes mondes</myWorldsTab>
-    <starterWorldsTab>Mondes de démarrage</starterWorldsTab>
-    <downloadsTab>Téléchargés</downloadsTab>
-    <missionsTab>Missions</missionsTab>
-    <deleteWorld>Supprimer le monde</deleteWorld>
-    <oldSortBy>Trier par</oldSortBy>
-    <world>Monde</world>
-    <oldCreator>Créateur</oldCreator>
     <date>Date</date>
-    <worldCount>Monde</worldCount>
-    <worldsCount>Mondes</worldsCount>
-    <separator>|</separator>
     <title>TITRE</title>
     <tags>Tags</tags>
     <creator>CRÉATEUR</creator>
     <description>DESCRIPTION</description>
-    <rating>NOTATION</rating>
-    <vote>VOTE</vote>
-    <share>Partager</share>
-    <unshare>Annuler le partage</unshare>
     <editTags>Modifier les tags</editTags>
-    <sendTo>Envoyer à &gt;</sendTo>
     <delete>Supprimer</delete>
-    <like>Like</like>
-    <comments>Commentaires</comments>
-    <signInToComment>Se connecter pour commenter</signInToComment>
-    <addAComment>Ajouter un commentaire</addAComment>
-    <noComments>Soyez le premier à commenter!</noComments>
-    <commentBy>Commentaire de</commentBy>
-    <signedInAs>Connecté sous</signedInAs>
     <sortBy>Tri:</sortBy>
-    <showOnly>Montre:</showOnly>
     <authoredBy>par</authoredBy>
-    <actions>Actions</actions>
     <playLevel>Jouer</playLevel>
     <editLevel>Editer</editLevel>
     <export>Exporter</export>
     <exportDialogTitle>Où voudriez-vous exporter votre fichier?</exportDialogTitle>
     <exportMultiDialogTitle>Où voudriez-vous exporter votre fichier (tous les niveaux attachés inclus)?</exportMultiDialogTitle>
-    <exportPackageString>[Package]</exportPackageString>
     <videoOut>Vidéo</videoOut>
-    <download>Téléchargement</download>
-    <downloads>Téléchargements</downloads>
     <attach>Attachement</attach>
     <back>Retour</back>
-    <scroll>Défilement G/D</scroll>
-    <moreLikeThis>PLUS COMME ÇA</moreLikeThis>
-    <previousPage><![CDATA[< Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <thumbsUp>Like &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Unlike &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>SIGNALER UN ABUS</reportAbuse>
-    <unReportAbuse>Abus &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Vue sur Socl </viewOnSocl>
-    <viewOnKoduGameLab> Vue sur KoduGameLab </viewOnKoduGameLab>
-    <tag>Tag</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Aventure</adventure>
-    <other>Autre</other>
-    <showSharing>Amis</showSharing>
     <showMyWorlds>Mes Mondes</showMyWorlds>
     <showDownloads>Téléchargements</showDownloads>
     <showLessons>Leçons</showLessons>
@@ -358,17 +252,11 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <sortDate>Date</sortDate>
     <sortCreator>Créateur</sortCreator>
     <sortTitle>Titre</sortTitle>
-    <sortRating>Notation</sortRating>
     <sortRank>Rang</sortRank>
-    <sharingCloseSessionConfirmMessage>Fermer l'espace de partage? Tous les utilisateurs seront enlevés.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Quitter l'espace de partage? Tous les téléchargements en cours seront annulés.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Espace de partage fermé. {0}.</sharingSessionEndedMessageFmt>
     <loadingLevelMessage>Chargement du monde, attendez un moment...</loadingLevelMessage>
     <deletingLevelMessage>Suppression du monde, attendez un moment...</deletingLevelMessage>
-    <exportingLevelMessage>Exportation du monde, attendez un moment...</exportingLevelMessage>
     <levelNotFirstMessage>Ce monde a d'autres niveaux liés.  Voudriez-vous charger le premier niveau d'abord dans la chaîne?</levelNotFirstMessage>
     <levelLinksBrokenMessage>ce monde fait partie d'une chaîne qui contient des liens brisés - Certains niveaux ne sont pas liés proprement.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Ce niveau fait déjà partie d'une chaîne de niveaux liés trop longue. Vous ne pouvez plus en joindre sans effacer d'abord certains niveaux.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Vous ne pouvez pas faire de niveaux circulaires. Lier à un niveau qui n'est pas déjà dans cette chaîne.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Ce niveau est déjà lié.  Si vous procédez, le niveau précédent sera supprimé.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Nouveau nom ou nouvelle version détecté(e).
@@ -377,29 +265,14 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <brokenLevelExportMessage>Ce niveau contient des liens brisés.  Editer ce niveau et le mettre à jour ou supprimer les liens avant l'exportation.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Ce niveau contient des liens brisés. Editer ce niveau et le mettre à jour ou  supprimer les liens avant de partager.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Ce niveau avait des niveaux liés attachés. Tous les niveaux attachés ont été téléchargés.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Ce niveau a des niveaux liés attachés.  Le partager partagera tous les niveaux attachés. Continuer?</confirmLinkedShareMessage>
-    <sendToAll>Envoyer à tous</sendToAll>
-    <updateAvailableMessageFmt>Une mise à jour de Kodu Game Lab est disponible! Pour la partager avec {0}, vous devez quitter et retélécharger Kodu.</updateAvailableMessageFmt>
     <ban>BANNIR</ban>
     <delete>Supprimer</delete>
     <sortBy>Tri :</sortBy>
-    <showOnly>Afficher :</showOnly>
     <authoredBy>par</authoredBy>
-    <actions>Actions</actions>
     <playLevel>Jouer</playLevel>
     <export>Exporter</export>
     <videoOut>Vidéo</videoOut>
-    <download>Télécharger</download>
     <back>Précédent</back>
-    <scroll>DÉFILEMENT G/D</scroll>
-    <moreLikeThis>PLUS COMME CELA</moreLikeThis>
-    <previousPage><![CDATA[< Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <tag>Tag</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Aventure</adventure>
-    <other>Autre</other>
-    <showSharing>Amis</showSharing>
     <showMyWorlds>Mes mondes</showMyWorlds>
     <showDownloads>Téléchargés</showDownloads>
     <showLessons>Leçons</showLessons>
@@ -409,15 +282,8 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <sortDate>Date</sortDate>
     <sortCreator>Créateur</sortCreator>
     <sortTitle>Titre</sortTitle>
-    <sortRating>Notation</sortRating>
-    <sharingCloseSessionConfirmMessage>Fermer l'espace de partage ? Tous les utilisateurs vont être déconnectés.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Quitter l'espace de partage ? Tous les téléchargements en cours seront annulés.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Espace de partage fermé. {0}.</sharingSessionEndedMessageFmt>
     <loadingLevelMessage>Chargement du monde, veuillez patienter...</loadingLevelMessage>
     <deletingLevelMessage>Suppression du monde, veuillez patienter...</deletingLevelMessage>
-    <exportingLevelMessage>Exportation du monde, veuillez patienter...</exportingLevelMessage>
-    <sendToAll>Envoyer à tout le monde</sendToAll>
-    <updateAvailableMessageFmt>Une mise à jour du laboratoire de jeu Kodu est disponible ! Pour partager avec {0}, vous devez quitter et retélécharger Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -426,30 +292,12 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <previousLevelNotFound>Une partie "Niveau Précédent" a été exécutée, mais ce niveau n'est pas lié à une autre niveau (ou le lien est invalide).  Mettre à jour le lien ou essayer de retélécharger le niveau.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Choisir le Monde</title>
-    <attach>Attachement</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Vous êtes déconnecté</clientSignedOut>
-    <hostEndedSession>Session hôte terminée</hostEndedSession>
-    <removedByHost>L'hôte vous a déconnecté</removedByHost>
-    <disconnected>Déconnecté</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Exemple</sampleTool>
-    <paintMaterialTool>Changement de matières</paintMaterialTool>
     <heightMapTool>Augmenter/Diminuer</heightMapTool>
-    <deleteTool>Supprimer les matières</deleteTool>
     <noiseTool>Rugueux/Lisse.</noiseTool>
-    <hillTool>Pente</hillTool>
-    <minMaxTool>Niveau</minMaxTool>
     <levelTool>Niveau</levelTool>
     <addTool>Matériau</addTool>
     <waterAdd>Eau</waterAdd>
-    <roadTool>Chemin</roadTool>
     <delObjTool>Supprimer les éléments</delObjTool>
     <tooManyLights>Désolé, vous ne pouvez pas ajouter une autre lumière.  Vous pouvez uniquement avoir 8 lumières par monde.</tooManyLights>
     <balloonText>
@@ -552,10 +400,7 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
 
   <editObjectParams>
     <help>Aide</help>
-    <ok>OK</ok>
     <back>Retour</back>
-    <moreInfo>Appuyer sur &lt;y&gt; pour plus d'informations.</moreInfo>
-    <helmet>Casque</helmet>
     <pushRange>Pousser la Gamme</pushRange>
     <pushStrength>Pousser la Force</pushStrength>
     <lightrange>Plage de lumière</lightrange>
@@ -565,7 +410,6 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <maxCreated>Max créé</maxCreated>
     <mute>Silence</mute>
     <stayAboveWater>Rester au-dessus de l'eau</stayAboveWater>
-    <loudness>Niveau sonore</loudness>
     <hearing>Ecouter</hearing>
     <nearByDistance>Proche de l'échelle</nearByDistance>
     <farAwayDistance>Loin de l'échelle</farAwayDistance>
@@ -584,7 +428,6 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <verticalSpeedMultiplier>Multiplicateur de vitesse vertical</verticalSpeedMultiplier>	
     <bounciness>Niveau de rebond</bounciness>
     <friction>Friction</friction>
-    <memoryLifetime>Temps de Vie en mémoire</memoryLifetime>
     <blipDamage>Dommages de Blip</blipDamage>
     <blipReloadTime>Temps de rechargement de Blip</blipReloadTime>
     <blipSpeed>Vitesse du Blip</blipSpeed>
@@ -605,10 +448,6 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <displayLOS>Lignes d'obstacles de débogage.</displayLOS>
     <displayLOP>Déboguer des lignes de vue et son</displayLOP>
     <displayCurrentPage>Montrer la Page de Programmation Actuelle.</displayCurrentPage>
-    <cameraFollow>Mode de suivi de la caméra</cameraFollow>
-    <cameraFollowUserControlled>Uniquement si utilisateur contrôlé</cameraFollowUserControlled>
-    <cameraFollowAlways>Toujours</cameraFollowAlways>
-    <cameraFollowNever>Jamais</cameraFollowNever>
   </editObjectParams>
 
   <optionsParams>
@@ -626,31 +465,19 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <invertXAxis>Inverser le Stick de rotation pour le robot  :</invertXAxis>
     <invertCamY>Inverser le Stick pour le pas de la caméra :</invertCamY>
     <invertCamX>Inverser le Stick pour la rotation de la caméra :</invertCamX>
-    <overscan>% De surbalayage</overscan>
     <terrainSpeed>Vitesse de modification du Terrain</terrainSpeed>
     <uiVolume>Volume de l'interface utilisateur</uiVolume>
     <foleyVolume>Volume des effets</foleyVolume>
     <musicVolume>Volume de la musique</musicVolume>
-    <acceptSentLevels>Partage : Accepter les mondes envoyés</acceptSentLevels>
-    <autoReshareLevels>Partage : repartager automatiquement les mondes</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Partage : télécharger automatiquement les favoris</autoDownloadFavoriteLevels>
-    <checkForUpdates>Vérifier des mises à jour au démarrage</checkForUpdates>
-    <sendInstrumentation>Collecter des informations sur l'utilisation</sendInstrumentation>
     <viewCodeOfConduct>Code de Conduite</viewCodeOfConduct>
     <viewPrivacyStatement>Déclaration de confidentialité</viewPrivacyStatement>
     <viewEULA>Contrat de licence utilisateur final</viewEULA>
     <viewButtonLabel>Vue</viewButtonLabel>
-<showIntroVideo>Voir la vidéo au prochain démarrage</showIntroVideo>
-    <persistWebLogin>Se souvenir du login du site web</persistWebLogin>
     <showTutorialDebug>Montrer l'info de débogage du tutoriel.</showTutorialDebug>
     <changeLanguageMessage>Changer le langage implique de quitter Kodu et de le redémarrer.  Voulez-vous quitter Kodu?</changeLanguageMessage>
     <noContinue>Non, continuer</noContinue>
     <yesQuitKodu>Oui, quitter Kodu</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>De nouveaux défis ont été ajoutés à votre répertoire de téléchargements.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Modifier ce monde</edit>
@@ -660,14 +487,12 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Entrez le nouveau nom du monde :</newNamePrompt>
     <saveChangesPrompt>Enregistrer les modifications ?</saveChangesPrompt>
     <deletePrompt>Supprimer ce monde ?</deletePrompt>
     <deleteLinkedPrompt>Ce monde est lié à d'autres niveaux.  L'effacer brisera ces liens.  Continuer?</deleteLinkedPrompt>
     <linkedLevelExport>Ce monde est lié à d'autres niveaux.  Tous les niveaux liés seront exportés.</linkedLevelExport>
 	<levelExported>Niveau exporté vers : </levelExported>
     <logonPrompt>Entrez votre nom d'utilisateur :</logonPrompt>
-    <reportAbusePrompt>Voulez-vous reporter ce monde comme offensant?</reportAbusePrompt>
     <save>Enregistrer</save>
     <back>Précédent</back>
     <ok>Bien</ok>
@@ -676,13 +501,7 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <cancel>Annuler</cancel>
     <discard>Ignorer</discard>
     <delete>Supprimer</delete>
-	<quitKodu>Quitter Kodu</quitKodu>
-    <resume>Reprendre</resume>
-    <upload>Chargement</upload>
-    <uploadAnonymous>Anonyme</uploadAnonymous>
-    <signIn>Se connecter</signIn>
     <signOut>Se déconnecter</signOut>
-    <changeUser>Changer d'Utilisateur</changeUser>
     <yes>Oui</yes>
     <no>Non</no>
   </textDialog>
@@ -1156,15 +975,12 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <noLabel>Vide</noLabel>
     <create>Créer un personnage d'exemple</create>
     <choose>Choisir</choose>
-    <noExamples>Il n'y a aucun exemple pour cet objet.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Insérer</insert>
     <examples>Exemples</examples>
     <change>Changer</change>
     <add>Ajouter</add>
-    <remove>Supprimer</remove>
     <group>Grouper</group>
     <groupDesc><![CDATA[Appuyer sur <a>pour en savoir plus...]]></groupDesc>
     <pageHandleLabel>page handle</pageHandleLabel>
@@ -1177,9 +993,7 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <change>Changer</change>
     <save>Enregistrer</save>
     <cancel>Annuler</cancel>
-    <quickSave>Enregistrer</quickSave>
     <name>Nom :</name>
-    <creator>Créateur : </creator>
     <description>Description :</description>
     <version>v</version>
     <tags>Tags :</tags>
@@ -1188,16 +1002,9 @@ A tout moment, si vous désirez créer un compte, vous pouvez le faire en ajouta
     <overwrite>Enregistrer</overwrite>
     <back>Précédent</back>
     <incrementVersion>Incrémenter et enregistrer</incrementVersion>
-    <titleXbox>Enregistrer le monde</titleXbox>
-    <namePromptXbox>Entrer un nouveau nom pour votre monde.</namePromptXbox>
-    <creatorPromptXbox>Entrer le nom du Créateur pour votre monde.</creatorPromptXbox>
-    <descriptionPromptXbox>Entrer une description de votre monde.</descriptionPromptXbox>
-	<descriptionPromptPC>Cliquer ici et entrer une description de votre monde avec le clavier.</descriptionPromptPC>
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Vous devez avoir au moins un contrôleur branché pour jouer à Kodu. Veuillez connecter un contrôleur.</noControllerMoron>
-    <noControllerAction>Continuer</noControllerAction>
     <unPluggedMoron>Un contrôleur a été débranché. Appuyez sur A lorsque vous êtes prêt à continuer.</unPluggedMoron>
     <unPluggedAction>Continuer</unPluggedAction>
   </gamePadInputDialog>
@@ -1253,23 +1060,12 @@ Cela vous permet de charger et de jouer un niveau déjà existant.</quietMainMen
     </switchNoTargetModal>
   </toast>
 
-  <error>
-    <xna2required>Kodu nécessite XNA 3.0 afin de s'exécuter.  Veuillez installer la mise à jour et essayez à nouveau.</xna2required>
-    <outOfDiskSpace>Erreur lors de l'enregistrement, avez-vous de l'espace disque libre ? Veuillez libérer de l'espace disque avant de redémarrer Kodu.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Compatibilité Windows 8</noncomplianttouch_title>
     <noncomplianttouch>L'écran tactile n'est pas compatible Windows 8 et ne pourra pas reconnaître pour l'instant les gestes Kodu.
 
 S'il vous plaît, utilisez un écran compatible ou utilisez d'autres méthodes d'entrées si votre écran ne réagit pas correctement à vos gestes.</noncomplianttouch>
   </warning>
-
-
-  <terrainProcess>
-    <pack>Optimisation des données - Veuillez patienter</pack>
-    <unpack>Décompression des données - Veuillez patienter</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Tous</all>
@@ -1294,34 +1090,6 @@ S'il vous plaît, utilisez un écran compatible ou utilisez d'autres méthodes d
     <myWorlds>Mes mondes</myWorlds>
     <downloads>Téléchargés</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} est prêt à rejoindre.</isJoiningFmt>
-    <hasJoinedFmt>{0} a rejoint.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} a rejoint avec une version plus ancienne de Kodu et ne peut pas partager avec vous.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} a quitté.</hasLeftFmt>
-    <isDownloadingFmt>{0} est télécharge '{1}' depuis {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} a terminé le téléchargement de '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} est invité.</invitedFmt>
-    <noOneInvited>Aucun ami. Appuyez sur &lt;B&gt; pour inviter vos amis.</noOneInvited>
-    <startedSharingFmt>{0} a démarré le partage '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} a interrompu le partage '{1}'.</stoppedSharingFmt>
-    <hostEntered>Hôte a rejoint.</hostEntered>
-    <waitingForHost>En attente d'hôte à rejoindre.</waitingForHost>
-    <levelSentToMeFmt>{0} vous a envoyé '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>'{0}' a été mis en attente de téléchargement par {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} a déjà '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Une mise à jour de Kodu est disponible ! Retéléchargez Kodu pour partager avec {0}.</updateAvailableFmt>
-  </shareFeedEvent>
-  <Update>
-    <FormTitle>Mise à jour Kodu Disponible</FormTitle>
-    <UpdateMessage>Une nouvelle version de ^Kodu Game Lab^ est disponible!</UpdateMessage>
-    <ReleaseNotesMessage>Pour plus de détails, voir les ^notes^</ReleaseNotesMessage>
-    <CurrentVersion>Version Actuelle</CurrentVersion>
-    <LatestVersion>Dernière Version</LatestVersion>
-    <UpdateButtonText>Mettre à jour maintenant</UpdateButtonText>
-    <IgnoreButtonText>Ignorer cette mise à jour</IgnoreButtonText>
-    <RemindButtonText>Me rappeler plus tard</RemindButtonText>
-  </Update>
 </Strings>
+
 

@@ -361,16 +361,6 @@
         
         <Brown label="màu nâu "> Phản ứng với nút NÂU trên HUD. (Truy cập cài đặt thế giới để thay đổi)</Brown>
       </guiButton>
-      
-      
-      
-      <controllerButton_X label="Nút X">Phản ứng khi chạm vào nút trên X màn hình.</controllerButton_X>
-      
-      <controllerButton_Y label="Nút Y">Phản ứng khi chạm vào nút Y trên màn hình.</controllerButton_Y>
-      
-      <controllerButton_A label="Nút A">Phản ứng khi chạm vào nút A trên màn hình.</controllerButton_A>
-      
-      <controllerButton_B label="Nút B">Phản ứng khi chạm vào nút B trên màn hình.</controllerButton_B>
 
     </touch>
     
@@ -754,7 +744,7 @@
     
     <scorebelow label="bên dưới"> Phản ứng khi điểm dưới một số nhất định.</scorebelow>
     
-    <scoregteq label=">=">Phản ứng khi điểm bằng hoặc vượt quá một số nhất định.</scoregteq>
+    <scoregteq label="&gt;=">Phản ứng khi điểm bằng hoặc vượt quá một số nhất định.</scoregteq>
     
     <scorelteq label="&lt;=">Phản ứng khi điểm bằng hoặc đi dưới một số nhất định.</scorelteq>
     
@@ -1416,8 +1406,6 @@
         
         <countdown_alarm label="đếm ngược báo thức"> đếm ngược tiếng bíp khẩn cấp.</countdown_alarm>
         
-        <epic_stinger label="giới thiệu">Một âm thanh giới thiệu ngầu.</epic_stinger>
-        
         <epic_stinger_a label="giới thiệu a">Một âm thanh giới thiệu ngầu.</epic_stinger_a>
         
         <epic_stinger_b label="giới thiệu b">Một âm thanh giới thiệu ngầu.</epic_stinger_b>
@@ -1459,8 +1447,6 @@
         <whistlereferee label="còi">Tiếng còi của trọng tài.</whistlereferee>
       </misc>
       <tower>
-        
-        <any label="tower"> Âm thanh được thêm vào cho trò chơi phòng thủ tháp.</any>
         
         <air_raid_siren label="còi báo động không kích"> Một tiếng còi báo động không kích.</air_raid_siren>
         
@@ -1662,8 +1648,6 @@
     
     <nextlevel label="cấp độ tiếp theo">Tải cấp độ tiếp theo. Hữu ích cho các trò chơi đa cấp!</nextlevel>
     
-    <prevlevel label="cấp trước ">Tải cấp trước. Hữu ích cho các trò chơi đa cấp!</prevlevel>
-    
     <waterraise label="tăng nước">Tăng mực nước dưới vật này.</waterraise>
     
     <waterlower label="hạ nước">Hạ thấp mực nước dưới vật này..</waterlower>
@@ -1824,8 +1808,6 @@
       
       <directions label="phương hướng"></directions>
       
-      <touchbuttons label="nút"></touchbuttons>
-      
       <touchGuiButtons label="nút"></touchGuiButtons>
       
       <gestures label="cử chỉ"></gestures>
@@ -1884,8 +1866,6 @@
     <scorebucketmodifiers label="điểm chính"></scorebucketmodifiers>
     
     <scorebucketmodifiers.local label="điểm cá nhân"></scorebucketmodifiers.local>
-    
-    <scorefilters label="điểm"></scorefilters>
     
     <scorebucketfilters label="điểm chính"></scorebucketfilters>
     

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -30,9 +30,6 @@ Fine tune the acceleration of this bot.
 A value of 1.0 will match the default acceleration.
     </desc>
   </helpText>
-  <helpText id="Helmet">
-    <desc>Add a helmet to this character.</desc>
-  </helpText>
   <helpText id="Immobile">
     <desc>Lock this bot's position so it can't move in any direction.  It can still rotate.</desc>
   </helpText>
@@ -56,13 +53,6 @@ Note that this can make it easy to overrun the world's budget at which point Cre
   <helpText id="MaxCreated">
     <desc>
 For creatables, this count limits the number that can be created during gameplay. Clones that you spread about while editing don't count, this just limits the number that can be spawned by other bots with Create while playing.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Controls how the camera acts with regard to this bot.  Normally the camera will follow any bot that is controlled by a player.
-If you set this to Always then the camera will always follow this bot.  If you have more than one bot with this set then the camera will try and keep them all on screen.
-If you set this to Never then the camera will ignore this bot even if it is user controlled.
     </desc>
   </helpText>
   <helpText id="HoldDistance">
@@ -142,10 +132,6 @@ Once the bot has fired this number, it can't fire again until some missiles eith
     <desc>Glide over the surface of any water. Turn this off to allow characters to fly down into the water.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Controls how far away other characters can hear this character. Doesn't change the actual sound the player hears.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Controls how far away this character can hear other characters. Doesn't change the actual sound the player hears.</desc>
   </helpText>
@@ -162,9 +148,6 @@ Once the bot has fired this number, it can't fire again until some missiles eith
   </helpText>
   <helpText id="ReScale">
     <desc>Scale the bot up (larger) or down (smaller). A scale of 1.0 is normal size.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>When you see something, you remember it for a few seconds as though you can still see it.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Affects how bright the glow effect is for this character. Note that glowing characters do not normally cast light on other characters.</desc>
@@ -196,7 +179,7 @@ Once the bot has fired this number, it can't fire again until some missiles eith
     
 The Balloon, Cloud, Jet, Light, Saucer, Blimp, Wisp and Missile can go through the glass wall.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Displays a history of the people who have changed this world.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -213,7 +196,7 @@ The Free option is the default and lets the camera roam free unless a bot's prog
     <desc>Controls where the camera is positioned when your game starts.  To use, move the camera to where you want it to be when the game starts, open World Settings and check the box.
 If you later want to change the position you can press &lt;x&gt; which will be put into a mode which will let you freely align the camera to whatever position you need.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Controls how strongly the camera swings to be behind a user-controlled character. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -294,7 +277,7 @@ Off: the score will be reset to zero when the new level loads
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Shows/Hides on screen virtual controller.</desc>
   </helpText>
 
@@ -334,11 +317,11 @@ Off: the score will be reset to zero when the new level loads
 
   <!-- Help for User Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Allows you to turn off tool tips.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Allows you to turn off hints.  Hints are displayed whenever the system detects a situation that might be causing a problem.
 When a hint is displayed, you are given the option of choosing to disable the hint.</desc>
   </helpText>
@@ -354,52 +337,36 @@ Match Controller shows the buttons of the controller you used last, so they chan
 The buttons work the same either way: Cross is A, Circle is B, Square is X and Triangle is Y.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>This clears the 'disabled' flag on any hints you've previously chosen to disable so that they will appear again.</desc>
   </helpText>
 
-  <helpText id ="ShowFramerate">
+  <helpText id="ShowFramerate">
     <desc>When enabled the current framerate (FPS) is shown in the lower left-hand corner of the screen.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Controls the amount of help text displayed in the upper left-hand corner of the screen.</desc>
   </helpText>
 
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>Controls which language is used.  Kodu's translations are done by our community.  If you'd like to help translate Kodu into your language please email KoduSupport@microsoft.com for more information.</desc>
   </helpText>
 
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Make pushing the stick move the bot down.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Make pushing the stick left turn the bot toward the right.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Make pushing the stick forward pitch the camera up.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Make pushing the stick left rotate the camera to the right.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>The term "overscan" refers to the amount of the rendered image that is cut off at the edges of the display.  This amount depends on both the display device and the connection to the device.  The slider allows you to control how far into the center of the screen the help displays are positioned.  If they're being cut off on your display, make this value larger.  On tube TVs usually 20% works best.  On computer monitors you may be able to work with 0 or 5%.  Experiment and use what looks best for you.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>If set, other users will be able to add worlds to your download queue.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>If set, worlds you download from other players will automatically be marked as shared, making them available for download in future sharing sessions.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>In sharing sessions, automatically download worlds marked with the "Favorite" tag.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -410,25 +377,10 @@ The buttons work the same either way: Cross is A, Circle is B, Square is X and T
     <desc>The range used by the Far Away filter, used by the sight and hearing sensors. Units are in meters. For reference: A terrain tile is a half meter across.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>If set, during startup Kodu will check to see if a newer version has been released.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>If set, Kodu will send anonymous information to Microsoft about how you use Kodu. This information helps us improve Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>If set, the next time Kodu is started, the introduction video will be played.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normally, your Kodu Community web site login information will be forgotten when you exit Kodu.  If this setting is turned on then we will try to allow your login to persist over multiple Kodu sessions.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>This is an aid for people creating their own tutorials.  When turned on and running a tutorial level this will display debug information overlayed on the screen.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

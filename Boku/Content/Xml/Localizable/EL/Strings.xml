@@ -4,7 +4,6 @@
 	<actorNames>
 		<balloon>Μπαλόνι</balloon>
 		<bigYucca1>Δέντρο</bigYucca1>
-		<bigYucca2>Δέντρο</bigYucca2>
 		<boku>Kodu</boku>
 		<bullet>Πύραυλοι</bullet>
 		<cloud>Σύννεφο</cloud>
@@ -69,31 +68,17 @@
 		<mainMenu></mainMenu>
 		<resume>ΣΥΝΕΧΕΙΑ</resume>
 		<play>O ΚΟΣΜΟΣ ΤΟΥ KODU</play>
-		<learning>ΕΚΠΑΙΔΕΥΣΗ</learning>
-		<share>ΜΟΙΡΑΣΟΥ</share>
 		<options>ΕΠΙΛΟΓΕΣ</options>
 		<help>ΒΟΗΘΕΙΑ</help>
 		<exit>ΕΞΟΔΟΣ ΑΠΟ ΤΟ KODU</exit>
-		<storageWarn>Τοποθέτησε ξανά τη μονάδα μνήμης. Πάτα A, όταν είναι έτοιμο, για να συνεχίσεις.</storageWarn>
-		<storageAction>Συνεχίστε</storageAction>
-		<storageFailed>Υπήρξε μια αποτυχία στην υποκείμενη μνήμη αποθήκευσης.
- Δεν έχουν χαθεί δεδομένα. 
-Παρακαλώ κάνε επανεκκίνηση στο Kodu.</storageFailed>
-		<storageFailedAction>Έξοδος από το Kodu</storageFailedAction>
-		<corruptStorageMessage>Η συσκευή αποθήκευσης που έχεις επιλέξει εμφανίζεται να είναι προβληματική. Επίλεξε μια άλλη.</corruptStorageMessage>
-		<userChoseNoStorageMessage>Το Kodu απαιτεί μια συσκευή αποθήκευσης για να τρέξει. Επίλεξε μία.</userChoseNoStorageMessage>
-		<prevSessionCrashedMessage>Φαίνεται ότι το Kodu συνετρίβη. Θα ήθελες να δοκιμάσεις να ανακτήσεις τον κόσμο σου;</prevSessionCrashedMessage>
 	</mainMenu>
 	<programming>
 		<page>Σελίδα</page>
-		<defaultSayString></defaultSayString>
 		<back>Πίσω</back>
 		<save>ΟΚ</save>
 		<fullScreen>Πλήρης Οθόνη</fullScreen>
 		<thoughtBalloonSequential>Συννεφάκι σκέψης, επίλεξε διαδοχικά τη γραμμή</thoughtBalloonSequential>
 		<thoughtBalloonRandom>Συννεφάκι σκέψης, επίλεξε τη γραμμή τυχαία</thoughtBalloonRandom>
-		<titleXbox>Προγραμματισμός</titleXbox>
-		<sayStringPromptXbox>Εισαγωγή κειμένου</sayStringPromptXbox>
 		<when>ΟΤΑΝ</when>
 		<do>ΠΡΑΞΕ</do>
 		<help>Βοήθεια</help>
@@ -110,20 +95,12 @@
 	<miniHub>
 		<minihub>Αρχικό Μενού</minihub>
 		<emptyLevel>Νέος κενός κόσμος</emptyLevel>
-		<unlock>Ξεκλείδωσε το πλήρες παιχνίδι</unlock>
 		<reset>Παίξε σ' έναν νέο κόσμο</reset>
 		<edit>Επεξεργασία κόσμου</edit>
 		<save>Αποθήκευση του κόσμου μου</save>
 		<load>Φόρτωσε νέο κόσμο</load>
-		<sharing>Μοιράσου τον με τους φίλους σου</sharing>
-		<publish>Μοιράσου με την κοινότητα</publish>
 		<print>Εκτύπωση Κώδικα για το Επίπεδο</print>
-		<options>Επιλογές</options>
 		<quit>Έξοδος στο Κύριο Μενού</quit>
-		<shareSuccessMessage>Ο κόσμος σας έχει αντιγραφεί στην περιοχή της Κοινότητας. Σας ευχαριστούμε για το διαμοιρασμό.</shareSuccessMessage>
-		<noSharingMessage>Ο διαμοιρασμός δεν είναι διαθέσιμος αυτή τη στιγμή.</noSharingMessage>
-		<oldBuildMessage>Μια νέα έκδοση του Kodu είναι διαθέσιμη. Παρακαλείσθε να αναβαθμίσετε πριν από την πρόσβαση στην ιστοσελίδα της Κοινότητας.</oldBuildMessage>
-		<newBuildMessage>Μια νέα έκδοση του Kodu είναι διαθέσιμη. Παρακαλώ πραγματοποιήστε έξοδο και ενημέρωση στην τρέχουσα έκδοση.</newBuildMessage>
 	</miniHub>
 	<toolBar>
 		<home>Αρχικό Μενού</home>
@@ -166,86 +143,26 @@
 	</mouseEdit>
 	<shareHub>
 		<appName>Kodu Game Lab</appName>
-		<appPrefix>Kodu</appPrefix>
-		<startSharing>ΕΙΣΟΔΟΣ ΣΤΟ ΧΩΡΟ ΔΙΑΜΟΙΡΑΣΜΟΥ</startSharing>
-		<withYourHomies>(Αρχικά προσκαλέστε τους φίλους σας από κάτω)</withYourHomies>
-		<cmdInvite>ΠΡΟΣΚΛΗΣΗ</cmdInvite>
-		<cmdJoin>ΣΥΜΜΕΤΟΧΗ</cmdJoin>
-		<cmdStart>ΕΝΑΡΞΗ</cmdStart>
-		<statusJoined>ΟΛΟΚΛΗΡΩΣΗ ΣΥΜΜΕΤΟΧΗΣ</statusJoined>
-		<statusJoining>ΑΝΑΜΟΝΗ ΣΥΜΜΕΤΟΧΗΣ</statusJoining>
-		<statusJoinable>ΜΠΕΙΤΕ!</statusJoinable>
-		<statusInvited>ΠΡΟΣΚΕΚΛΗΜΕΝΟΣ</statusInvited>
-		<statusSharing>ΔΙΑΜΟΙΡΑΣΜΟΣ</statusSharing>
-		<statusOffline>χωρίς σύνδεση</statusOffline>
-		<presenceSharing>Διαμοιρασμός</presenceSharing>
-		<presenceInvitedYou>Σας προσκαλεί</presenceInvitedYou>
-		<presenceAtShareHub>Στο χώρο διαμοιρασμού</presenceAtShareHub>
-		<presenceConnectedToYou>Συνδέεται με εσάς</presenceConnectedToYou>
-		<messageOpeningSharingRoom>Είσοδος στο δωμάτιο διαμοιρασμού, παρακαλώ περιμένετε ...</messageOpeningSharingRoom>
-		<messageOpeningInviteGuide>Άνοιγμα οθόνης καλωσορίσματος, παρακαλώ περιμένετε ...</messageOpeningInviteGuide>
-		<invite>Προσκαλέστε φίλους, για να μοιραστούν μαζί σας  (ή για να συμμετάσχετε σε μια υπάρχουσα συνεδρία)</invite>
-		<friend>φίλος</friend>
-		<friends>φίλοι</friends>
-		<invited>καλεσμένοι</invited>
-		<start>Όταν είστε έτοιμοι, πατήστε Έναρξη &lt;start&gt; για να ξεκινήσει ο διαμοιρασμός.</start>
 	</shareHub>
 	<loadLevelMenu>
 		<localTitle>ΤΟΠΙΚΑ</localTitle>
-		<sharingTitle>ΔΙΑΜΟΙΡΑΣΜΟΣ</sharingTitle>
 		<noMatch>Δεν αντιστοιχούν κόσμοι στην αναζήτησή σας</noMatch>
 		<noLevels>Δε βρέθηκαν κόσμοι</noLevels>
 		<searching>Αναζήτηση ...</searching>
-		<waitingForOthers>Αναμονή για τους άλλους ...</waitingForOthers>
-		<yourHost>Ο Υπολογιστής σας:</yourHost>
-		<gamerCountFmt>Κοινή χρήση με {0} παίκτες</gamerCountFmt>
-		<myWorldsTab>Οι κόσμοι μου</myWorldsTab>
-		<starterWorldsTab>Κόσμοι για αρχάριους</starterWorldsTab>
-		<downloadsTab>Λήψεις</downloadsTab>
-		<missionsTab>Αποστολές</missionsTab>
-		<deleteWorld>Διαγραφή κόσμου</deleteWorld>
-		<oldSortBy>Ταξινόμηση κατά</oldSortBy>
-		<world>Κόσμος</world>
-		<oldCreator>Δημιουργός</oldCreator>
 		<date>Ημερομηνία</date>
-		<worldCount>Κόσμος</worldCount>
-		<worldsCount>Κόσμοι</worldsCount>
-		<separator>|</separator>
 		<title>ΤΙΤΛΟΣ</title>
 		<tags>Ετικέτες</tags>
 		<creator>ΔΗΜΙΟΥΡΓΟΣ</creator>
 		<description>ΠΕΡΙΓΡΑΦΗ</description>
-		<rating>ΑΞΙΟΛΟΓΗΣΗ</rating>
-		<vote>ΨΗΦΟΦΟΡΙΑ</vote>
-		<share>Μοιράσου</share>
-		<unshare>Κατάργηση διαμοιρασμού</unshare>
 		<editTags>Ετικέτες</editTags>
-		<sendTo>Αποστολή προς &gt;</sendTo>
 		<delete>Διαγραφή</delete>
 		<sortBy>Ταξινόμηση:</sortBy>
-		<showOnly>Προβολή:</showOnly>
 		<authoredBy>από</authoredBy>
-		<actions>Ενέργειες</actions>
 		<playLevel>Έναρξη</playLevel>
 		<export>Εξαγωγή</export>
 		<exportDialogTitle>Πού θα θέλατε να εξαγάγετε το αρχείο σας;</exportDialogTitle>
 		<videoOut>Έξοδος βίντεο</videoOut>
-		<download>Λήψη</download>
-		<downloads>Λήψεις</downloads>
 		<back>Πίσω</back>
-		<scroll>ΚΥΛΙΣΗ Α/Δ</scroll>
-		<moreLikeThis>ΠΕΡΙΣΣΟΤΕΡΑ ΣΑΝ ΑΥΤΟ</moreLikeThis>
-		<previousPage><![CDATA[< Σελίδα]]></previousPage>
-		<nextPage><![CDATA[Σελίδα >]]></nextPage>
-		<thumbsUp>Σαν &lt;HeartIcon&gt;</thumbsUp>
-		<thumbsDown>Σε αντίθεση με &lt;BrokenHeartIcon&gt;</thumbsDown>
-		<reportAbuse>Κατάχρηση &lt;ReportAbuseIcon&gt;</reportAbuse>
-		<unReportAbuse>Αναίρεση &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-		<tag>Ετικέτα</tag>
-		<puzzle>Παζλ</puzzle>
-		<adventure>Περιπέτεια</adventure>
-		<other>Άλλο</other>
-		<showSharing>Φίλοι</showSharing>
 		<showMyWorlds>Κόσμοι μου</showMyWorlds>
 		<showDownloads>Λήψεις</showDownloads>
 		<showLessons>Μαθήματα</showLessons>
@@ -255,34 +172,15 @@
 		<sortDate>Ημερομηνία</sortDate>
 		<sortCreator>Δημιουργός</sortCreator>
 		<sortTitle>Τίτλος</sortTitle>
-		<sortRating>Εκτίμηση</sortRating>
-		<sharingCloseSessionConfirmMessage>Κλείσιμο χώρου διαμοιρασμού; Όλοι οι χρήστες θα αποσυνδεθούν.</sharingCloseSessionConfirmMessage>
-		<sharingLeaveSessionConfirmMessage>Έξοδος από χώρο διαμοιρασμού; Τυχόν εκκρεμείς λήψεις θα ακυρωθούν.</sharingLeaveSessionConfirmMessage>
-		<sharingSessionEndedMessageFmt>Ο χώρος διαμοιρασμού έκλεισε.   {0}.</sharingSessionEndedMessageFmt>
 		<loadingLevelMessage>Φόρτωση Κόσμου, παρακαλώ περιμένετε ...</loadingLevelMessage>
 		<deletingLevelMessage>Διαγραφή Κόσμου, παρακαλώ περιμένετε ...</deletingLevelMessage>
-		<exportingLevelMessage>Εξαγωγή Κόσμου, παρακαλώ περιμένετε ...</exportingLevelMessage>
-		<sendToAll>Στείλτε το σε όλους</sendToAll>
-		<updateAvailableMessageFmt>Μια ενημέρωση του Kodu Game Lab είναι διαθέσιμη! Για να μοιραστείτε με {0}, θα πρέπει να βγείτε και να κάνετε πάλι λήψη του Kodu.</updateAvailableMessageFmt>
 	</loadLevelMenu>
-	<networkSessionEndReason>
-		<clientSignedOut>Έχετε αποχωρήσει</clientSignedOut>
-		<hostEndedSession>Ο οικοδεσπότης έληξε τη συνεδρία</hostEndedSession>
-		<removedByHost>Ο οικοδεσπότης σας αφαίρεσε</removedByHost>
-		<disconnected>Αποσυνδέθηκε</disconnected>
-	</networkSessionEndReason>
 	<tools>
-		<sampleTool>Δείγμα</sampleTool>
-		<paintMaterialTool>Αλλαγή Υλικού</paintMaterialTool>
 		<heightMapTool>Σήκωσε / Κατέβασε</heightMapTool>
-		<deleteTool>Διαγραφή Υλικού</deleteTool>
 		<noiseTool>Τράχυνση / Λείανση</noiseTool>
-		<hillTool>Λόφος</hillTool>
-		<minMaxTool>Επίπεδο</minMaxTool>
 		<levelTool>Επίπεδο</levelTool>
 		<addTool>Υλικό</addTool>
 		<waterAdd>Νερό</waterAdd>
-		<roadTool>Επίπεδο Δρόμου</roadTool>
 		<delObjTool>Διαγραφή πραγμάτων</delObjTool>
 		<tooManyLights>Λυπούμαστε, αλλά δεν μπορείς να προσθέσεις και άλλο φως. Μπορείς να έχεις μέχρι 8 φώτα ανά κόσμο.</tooManyLights>
 		<balloonText>
@@ -365,7 +263,6 @@
 	</lightRigNames>
 	<editObjectParams>
 		<help>Βοήθεια</help>
-		<moreInfo>Πίεσε το πλήκτρο &lt;y&gt; για περισσότερες πληροφορίες.</moreInfo>
 		<lightrange>Εύρος φωτός</lightrange>
 		<immobile>Ακινητοποιημένος</immobile>
 		<invulnerable>Άτρωτος</invulnerable>
@@ -373,7 +270,6 @@
 		<maxCreated>Μέγιστος αριθμός παραγόμενων</maxCreated>
 		<mute>Σιγή</mute>
 		<stayAboveWater>Παραμονή πάνω από το νερό</stayAboveWater>
-		<loudness>Θόρυβος</loudness>
 		<hearing>Ακοή</hearing>
 		<nearByDistance>Κοντινό Εύρος</nearByDistance>
 		<farAwayDistance>Μακρινό Εύρος</farAwayDistance>
@@ -390,7 +286,6 @@
 		<verticalSpeedMultiplier>Αύξηση Κατακόρυφης Ταχύτητας</verticalSpeedMultiplier>
 		<bounciness>Αναπήδηση</bounciness>
 		<friction>Τριβή</friction>
-		<memoryLifetime>Διάρκεια ζωής μνήμης</memoryLifetime>
 		<blipDamage>Ζημιές Ριπής</blipDamage>
 		<blipReloadTime>Χρόνος Ανανέωσης Ριπής</blipReloadTime>
 		<blipSpeed>Ταχύτητα Ριπής</blipSpeed>
@@ -410,10 +305,6 @@
 		<glowEmission>Αυτοφωτισμός Λάμψης</glowEmission>
 		<displayLOS>Εντοπισμός σφαλμάτων σε γραμμές εμποδίων</displayLOS>
 		<displayLOP>Εντοπισμός σφαλμάτων σε γραμμές θέασης και ήχου</displayLOP>
-		<cameraFollow>Κάμερα σε Λειτουργία Ακολούθησης</cameraFollow>
-		<cameraFollowUserControlled>Μόνο εάν ελέγχεται από χρήστη</cameraFollowUserControlled>
-		<cameraFollowAlways>Πάντοτε</cameraFollowAlways>
-		<cameraFollowNever>Ποτέ</cameraFollowNever>
 	</editObjectParams>
 	<optionsParams>
 		<showToolTips>Εμφάνιση Συμβουλών Εργαλείων</showToolTips>
@@ -428,25 +319,15 @@
 		<invertXAxis>Αντιστροφή Μοχλού για Στροφή Χαρακτήρα:</invertXAxis>
 		<invertCamY>Αντιστροφή Μοχλού για Κλίση Κάμερας:</invertCamY>
 		<invertCamX>Αντιστροφή Μοχλού για Στροφή Κάμερας:</invertCamX>
-		<overscan>Υπερσάρωση %</overscan>
 		<terrainSpeed>Ταχύτητα Επεξεργασίας Εδάφους</terrainSpeed>
 		<uiVolume>Ένταση Ήχου Περιβάλλοντος Εργασίας</uiVolume>
 		<foleyVolume>Ένταση των Εφέ</foleyVolume>
 		<musicVolume>Έντασης της Μουσικής</musicVolume>
-		<acceptSentLevels>Διαμοιρασμός: Αποδοχή Απεσταλμένων Κόσμων</acceptSentLevels>
-		<autoReshareLevels>Διαμοιρασμός: Αυτόματος Διαμοιρασμός Κόσμων</autoReshareLevels>
-		<autoDownloadFavoriteLevels>Κοινή χρήση: Αυτόματη Λήψη Αγαπημένων</autoDownloadFavoriteLevels>
-		<checkForUpdates>Έλεγχος για Ενημερώσεις κατά την Εκκίνηση</checkForUpdates>
-		<sendInstrumentation>Συγκέντρωση Πληροφορίων Χρήσης</sendInstrumentation>
 		<viewCodeOfConduct>Κώδικας Δεοντολογίας</viewCodeOfConduct>
 		<viewPrivacyStatement>Δήλωση Προστασίας Προσωπικών Δεδομένων</viewPrivacyStatement>
 		<viewEULA>Άδεια Χρήσης Τελικού Χρήστη</viewEULA>
 		<viewButtonLabel>Ανασκόπηση</viewButtonLabel>
-		<showIntroVideo>Εμφάνιση Βίντεο κατά την Επόμενη Εκκίνηση</showIntroVideo>
 	</optionsParams>
-	<titleScreen>
-		<challengeMessage>Έχουν προστεθεί νέες προκλήσεις στον κατάλογο λήψεων.</challengeMessage>
-	</titleScreen>
 	<gameOver>
 		<edit>Επεξεργασία αυτού του κόσμου</edit>
 		<browse>Αρχικό Μενού</browse>
@@ -454,12 +335,10 @@
 		<team>Ομάδα</team>
 	</gameOver>
 	<textDialog>
-		<newNamePrompt>Πληκτρολόγησε το όνομα του νέου κόσμου:</newNamePrompt>
 		<saveChangesPrompt>Αποθήκευσε τις αλλαγές;</saveChangesPrompt>
 		<deletePrompt>Διαγραφή αυτού του κόσμου;</deletePrompt>
 		<levelExported>Εξαγωγή επιπέδου σε:</levelExported>
 		<logonPrompt>Εισαγωγή του ονόματος του χρήστη σας. Αυτό θα χρησιμοποιηθεί ως το όνομα του «Δημιουργού» για τα επίπεδα που κατασκευάζεις.</logonPrompt>
-		<reportAbusePrompt>Θέλεις να αναφέρεις αυτό το επίπεδο ως προσβλητικό;</reportAbusePrompt>
 		<save>ΟΚ</save>
 		<back>Πίσω</back>
 		<ok>OK</ok>
@@ -468,8 +347,6 @@
 		<cancel>Ακύρωση</cancel>
 		<discard>Απόρριψη</discard>
 		<delete>Διαγραφή</delete>
-		<quitKodu>Έξοδος από το Kodu</quitKodu>
-		<resume>Συνέχεια</resume>
 	</textDialog>
 	<buttonAliasStrings>
 		<aButton>
@@ -857,14 +734,11 @@
 		<noLabel>Κενό</noLabel>
 		<create>Δημιούργησε ένα Χαρακτήρα-Παράδειγμα</create>
 		<choose>Επίλεξε</choose>
-		<noExamples>Δεν υπάρχουν παραδείγματα για αυτό το αντικείμενο.</noExamples>
 	</helpCard>
 	<toolTips>
-		<insert>Εισαγωγή</insert>
 		<examples>Παράδειγμα</examples>
 		<change>Αλλαγή</change>
 		<add>Προσθήκη</add>
-		<remove>Κατάργηση</remove>
 		<group>ομάδα</group>
 		<groupDesc><![CDATA[Πάτησε <a> για περισσότερα...]]></groupDesc>
 		<pageHandleLabel>λαβή σελίδα</pageHandleLabel>
@@ -876,9 +750,7 @@
 		<change>Αλλαγή</change>
 		<save>ΟΚ</save>
 		<cancel>Ακύρωση</cancel>
-		<quickSave>ΟΚ</quickSave>
 		<name>Όνομα:</name>
-		<creator>Δημιουργός:</creator>
 		<description>Περιγραφή:</description>
 		<version>v</version>
 		<tags>Ετικέτες:</tags>
@@ -887,15 +759,8 @@
 		<overwrite>ΟΚ</overwrite>
 		<back>Πίσω</back>
 		<incrementVersion>Προσαύξηση &amp; Αποθήκ.</incrementVersion>
-		<titleXbox>Αποθήκευση Κόσμου</titleXbox>
-		<namePromptXbox>Πληκτρολόγησε ένα νέο όνομα για τον κόσμο σου.</namePromptXbox>
-		<creatorPromptXbox>Πληκτρολόγησε το όνομα του δημιουργού του κόσμου σου.</creatorPromptXbox>
-		<descriptionPromptXbox>Εισήγαγε μια περιγραφή για τον κόσμο σου.</descriptionPromptXbox>
-		<descriptionPromptPC>Κάνε κλικ εδώ και πληκτρολόγησε μια περιγραφή για τον κόσμο σου.</descriptionPromptPC>
 	</saveLevelDialog>
 	<gamePadInputDialog>
-		<noControllerMoron>Πρέπει να έχεις τουλάχιστον ένα χειριστήριο συνδεδεμένο, για να παίξεις το Kodu. Παρακαλώ συνέδεσε ένα χειριστήριο.</noControllerMoron>
-		<noControllerAction>Συνέχισε</noControllerAction>
 		<unPluggedMoron>Ένα χειριστήριο δεν έχει συνδεθεί. Πάτησε το κουμπί Α, όταν είσαι έτοιμος να συνεχίσεις.</unPluggedMoron>
 		<unPluggedAction>Συνέχισε</unPluggedAction>
 	</gamePadInputDialog>
@@ -944,14 +809,6 @@
 
  Για παράδειγμα: &lt;actuator.switchtask&gt;&lt;modifier.taskb&gt;</switchNoTargetModal>
 	</toast>
-	<error>
-		<xna2required>Το Kodu απαιτεί το XNA έκδοση 3.0, για να εκτελεστεί.  Παρακαλώ εγκαταστήστε το και προσπαθήστε ξανά.</xna2required>
-		<outOfDiskSpace>Σφάλμα κατά την αποθήκευση, μπορεί να μην έχετε χώρο στο δίσκο. Παρακαλούμε απελευθερώσετε χώρο στο δίσκο πριν από την επανεκκίνηση του Kodu.</outOfDiskSpace>
-	</error>
-	<terrainProcess>
-		<pack>Βελτιστοποίηση Δεδομένων - Παρακαλώ περιμένετε</pack>
-		<unpack>Αποσυσκευασία Δεδομένων - Παρακαλώ περιμένετε</unpack>
-	</terrainProcess>
 	<genres>
 		<all>Όλα</all>
 		<action>Δράση</action>
@@ -974,22 +831,5 @@
 		<myWorlds>Κόσμοι μου</myWorlds>
 		<downloads>Λήψεις</downloads>
 	</genres>
-	<shareFeedEvent>
-		<isJoiningFmt>{0} συνδέεται.</isJoiningFmt>
-		<hasJoinedFmt>{0} συνδέθηκε.</hasJoinedFmt>
-		<olderVersionHasJoinedFmt>{0} έχει συνδεθεί με μια παλαιότερη έκδοση του Kodu και δεν μπορεί να διαμοιραστεί μαζί σας.</olderVersionHasJoinedFmt>
-		<hasLeftFmt>{0} έχει φύγει.</hasLeftFmt>
-		<isDownloadingFmt>{0} κάνει λήψη '{1}' από {2}.</isDownloadingFmt>
-		<finishedDownloadingFmt>{0} ολοκληρώθηκε η λήψη '{1}'.</finishedDownloadingFmt>
-		<invitedFmt>{0} έχει προσκληθεί.</invitedFmt>
-		<noOneInvited>Δεν έχουν προσκληθεί φίλοι. Πατήστε &lt;B&gt;για να προσκαλέσετε τους φίλους σας.</noOneInvited>
-		<startedSharingFmt>{0} ξεκίνησε διαμοιρασμό '{1}'.</startedSharingFmt>
-		<stoppedSharingFmt>{0} διέκοψε την κοινή χρήση '{1}'.</stoppedSharingFmt>
-		<hostEntered>Ο σταθμός συνδέθηκε</hostEntered>
-		<waitingForHost>Αναμονή για να συνδεθεί ο σταθμός.</waitingForHost>
-		<levelSentToMeFmt>{0} σας έστειλε '{1}'.</levelSentToMeFmt>
-		<levelSendAcceptedFmt>Βάλατε σε ουρά '{0}' για λήψη από  {1}.</levelSendAcceptedFmt>
-		<levelSendRejectedFmt>{1} έχει ήδη '{0}'.</levelSendRejectedFmt>
-		<updateAvailableFmt>Μια ενημερωμένη έκδοση του Kodu είναι διαθέσιμη! Ξανακάντε λήψη του Kodu για κοινή χρήση με {0}.</updateAvailableFmt>
-	</shareFeedEvent>
 </Strings>
+

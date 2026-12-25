@@ -3,29 +3,23 @@
 
   <foo>Foo</foo>
   
-  <actorNames><balloon>Ballon</balloon> <bigYucca1>Boom</bigYucca1> <bigYucca2>Boom</bigYucca2> <boku>Kodu</boku> <bullet>Kogel</bullet> <cloud>Wolk</cloud> <castle>Kasteel</castle> <coin>Munt</coin> <cycle>Motor</cycle> <soccerBall>Bal</soccerBall> <daisy>Boterbloem</daisy> <drum>Drum</drum> <factory>Fabriek</factory> <floatBot>Schip</floatBot> <flower>Bloem</flower> <flyFish>Vliegende vis</flyFish> <fruit>Appel</fruit> <heart>Hart</heart> <hut>Hut</hut> <jet>Jet</jet> <light>Licht</light> <mine>Mijn</mine> <popsy>Popsy</popsy> <puck>Puck</puck> <pushPad>Push Pad</pushPad> <rock>Rots</rock> <saucer>Schotel</saucer> <sputnik>Spoetnik</sputnik> <star>Ster</star> <stick>Stick</stick> <sub>Onderzeeër</sub> <swimFish>Vis</swimFish> <turtle>Schildpad</turtle> <terraCannon>Kanon</terraCannon> <wayPoint>Pad</wayPoint> <windBlimp>Zeppelin</windBlimp> <wisp>Zoeklicht</wisp> <yucca1>Boom</yucca1> <yucca2>Boom</yucca2> <yucca3>Boom</yucca3> <pathGeneric>gewoon</pathGeneric> <pathRoad>weg</pathRoad> <pathWall>muur</pathWall> <pathVeggie>planten</pathVeggie></actorNames>
+  <actorNames><balloon>Ballon</balloon> <bigYucca1>Boom</bigYucca1> <boku>Kodu</boku> <bullet>Kogel</bullet> <cloud>Wolk</cloud> <castle>Kasteel</castle> <coin>Munt</coin> <cycle>Motor</cycle> <soccerBall>Bal</soccerBall> <daisy>Boterbloem</daisy> <drum>Drum</drum> <factory>Fabriek</factory> <floatBot>Schip</floatBot> <flower>Bloem</flower> <flyFish>Vliegende vis</flyFish> <fruit>Appel</fruit> <heart>Hart</heart> <hut>Hut</hut> <jet>Jet</jet> <light>Licht</light> <mine>Mijn</mine> <popsy>Popsy</popsy> <puck>Puck</puck> <pushPad>Push Pad</pushPad> <rock>Rots</rock> <saucer>Schotel</saucer> <sputnik>Spoetnik</sputnik> <star>Ster</star> <stick>Stick</stick> <sub>Onderzeeër</sub> <swimFish>Vis</swimFish> <turtle>Schildpad</turtle> <terraCannon>Kanon</terraCannon> <wayPoint>Pad</wayPoint> <windBlimp>Zeppelin</windBlimp> <wisp>Zoeklicht</wisp> <yucca1>Boom</yucca1> <yucca2>Boom</yucca2> <yucca3>Boom</yucca3> <pathGeneric>gewoon</pathGeneric> <pathRoad>weg</pathRoad> <pathWall>muur</pathWall> <pathVeggie>planten</pathVeggie></actorNames>
 
   <colorNames><white>Wit</white> <black>Zwart</black> <grey>Grijs</grey> <red>Rood</red> <green>Groen</green> <blue>Blauw</blue> <orange>Oranje</orange> <yellow>Geel</yellow> <purple>Paars</purple> <pink>Roze</pink> <brown>Bruin</brown></colorNames>
 
   <tutorial><continue>Doorgaan</continue> <back>Terug</back> <exitTutorial>Handleiding afsluiten</exitTutorial></tutorial>
 
-  <mainMenu><mainMenu></mainMenu> <resume>DOORGAAN</resume> <play>WERELD LADEN</play> <learning>LEREN</learning> <share>DELEN</share> <options>OPTIES</options> <help>HELP</help> <exit>KODU AFSLUITEN</exit> <storageWarn>Plaats de geheugeneenheid opnieuw.  Druk op A als je wilt doorgaan.</storageWarn> <storageAction> Doorgaan</storageAction> <storageFailed>Er is een fout opgetreden in de onderliggende geheugenopslag. Er zijn geen gegevens verloren gegaan. Start Kodu opnieuw.</storageFailed> <storageFailedAction>Kodu afsluiten</storageFailedAction> <corruptStorageMessage>Het gekozen opslagapparaat is kapot of beschadigd.  Kies een ander opslagapparaat.</corruptStorageMessage> <userChoseNoStorageMessage>Je moet een opslagapparaat hebben om Kodu te kunnen gebruiken.  Kies een ander opslagapparaat.</userChoseNoStorageMessage> <prevSessionCrashedMessage>Het lijkt erop alsof Kodu is gecrasht.  Wil je proberen om je wereld te herstellen?</prevSessionCrashedMessage> <webSignOutMessage0>Je bent momenteel aangemeld als </webSignOutMessage0> <webSignOutMessage1>.  Wil je je afmelden?</webSignOutMessage1> <newWebSite>Hoi!  We hebben een nieuwe website waar je jouw werelden kan delen.  Klik hier om naar de website te gaan.</newWebSite> <continueToMain>Klik ergens anders om naar het hoofdmenu te gaan.</continueToMain></mainMenu>
+  <mainMenu><mainMenu></mainMenu> <resume>DOORGAAN</resume> <play>WERELD LADEN</play> <options>OPTIES</options> <help>HELP</help> <exit>KODU AFSLUITEN</exit></mainMenu>
 
-  <programming><page>Pagina</page> <defaultSayString></defaultSayString> <back>Terug</back> <save>Opslaan</save> <fullScreen>Volledig scherm</fullScreen> <thoughtBalloonSequential>Denkballon, kies een lijn op volgorde</thoughtBalloonSequential> <thoughtBalloonRandom>Denkballon, kies een willekeurige lijn</thoughtBalloonRandom>
+  <programming><page>Pagina</page> <back>Terug</back> <save>Opslaan</save> <fullScreen>Volledig scherm</fullScreen> <thoughtBalloonSequential>Denkballon, kies een lijn op volgorde</thoughtBalloonSequential> <thoughtBalloonRandom>Denkballon, kies een willekeurige lijn</thoughtBalloonRandom>
 
     <triggerAtBeginning>Overeenkomst gelijk als ik iets hoor.</triggerAtBeginning> <triggerAtEnd>Overeenkomst nadat ik iets heb gehoord.</triggerAtEnd>
-    
-    <titleXbox>Programmeren</titleXbox> <sayStringPromptXbox>Tekst invoeren</sayStringPromptXbox>
 
     <when>Als</when> <do>Doe</do>
 
     <help>Help</help> <cutTile>Tegel knippen</cutTile> <copyTile>Tegel kopiëren</copyTile> <pasteTile>Tegel plakken</pasteTile> <cutRow>Rij knippen</cutRow> <copyRow>Rij kopiëren</copyRow> <pasteRow>Rij plakken</pasteRow> <cutPage>Pagina knippen</cutPage> <copyPage>Pagina kopiëren</copyPage> <pastePage>Pagina plakken</pastePage></programming>
 
-  <miniHub><minihub>Thuismenu</minihub> <emptyLevel>Nieuwe lege wereld</emptyLevel> <unlock>Volledig spel ontgrendelen</unlock> <reset>Wereld spelen</reset> <edit>Wereld bewerken</edit> <save>Mijn wereld opslaan</save> <load>Wereld laden</load> <sharing>Delen met vrienden</sharing> <publish>Delen met gemeenschap</publish> <print>Code voor niveau afdrukken</print> <options>Opties</options> <quit>Naar hoofdmenu gaan</quit>
-
-    <shareSuccessMessage>Jouw wereld is naar de Gemeenschapssite gekopieerd.  Bedankt voor het delen.</shareSuccessMessage> <noSharingMessage>Je kunt momenteel niet delen.</noSharingMessage> <oldBuildMessage>Een nieuwe versie van Kodu is beschikbaar.  Upgrade Kodu voordat je naar de gemeenschapssite gaat.</oldBuildMessage> <newBuildMessage>Een nieuwe versie van Kodu is beschikbaar.  Sluit Kodu af en upgrade naar de nieuwste versie.</newBuildMessage>
-
-    <signedInMessage>Je bent momenteel aangemeld als: </signedInMessage> <signedOutMessage>Je bent niet aangemeld. Wil je je aanmelden voordat je de wereld uploadt?</signedOutMessage>
+  <miniHub><minihub>Thuismenu</minihub> <emptyLevel>Nieuwe lege wereld</emptyLevel> <reset>Wereld spelen</reset> <edit>Wereld bewerken</edit> <save>Mijn wereld opslaan</save> <load>Wereld laden</load> <print>Code voor niveau afdrukken</print> <quit>Naar hoofdmenu gaan</quit>
     
   </miniHub>
 
@@ -43,38 +37,20 @@
 
   </mouseEdit>
 
-  <shareHub><appName>Kodu-spellenlaboratorium</appName> <appPrefix>Kodu</appPrefix> <startSharing>DEELRUIMTE BINNENGAAN</startSharing> <withYourHomies>(Nodig de vrienden hieronder eerst uit)</withYourHomies> <cmdInvite>UITNODIGEN</cmdInvite> <cmdJoin>DEELNEMEN</cmdJoin> <cmdStart>STARTEN</cmdStart> <statusJoined>DEELGENOMEN</statusJoined> <statusJoining>GAAT DEELNEMEN</statusJoining> <statusJoinable>START NU!</statusJoinable> <statusInvited>UITGENODIGD</statusInvited> <statusSharing>DEELT</statusSharing> <statusOffline>offline</statusOffline> <presenceSharing>deelt</presenceSharing> <presenceInvitedYou>heeft je uitgenodigd</presenceInvitedYou> <presenceAtShareHub>is in deelhub</presenceAtShareHub> <presenceConnectedToYou>verbonden met jou</presenceConnectedToYou> <messageOpeningSharingRoom>komt de deelruimte binnen, wacht eventjes...</messageOpeningSharingRoom> <messageOpeningInviteGuide>Uitnodigingsscherm wordt geopend, wacht eventjes...</messageOpeningInviteGuide>
+  <shareHub><appName>Kodu-spellenlaboratorium</appName></shareHub>
 
-    <invite>Nodig je vrienden uit om met jou te delen (of om deel te nemen aan een bestaande sessie)</invite> <friend>vriend</friend> <friends>vrienden</friends> <invited>uitgenodigd</invited> <start>Klik Start &lt;start&gt; om je deelsessie te starten als je zover bent.</start></shareHub>
+  <loadLevelMenu><localTitle>LOKAAL</localTitle>
 
-  <loadLevelMenu><localTitle>LOKAAL</localTitle> <sharingTitle>DELEN</sharingTitle>
-
-    <noMatch>Je zoekopdracht heeft geen werelden opgeleverd</noMatch> <noLevels>Er zijn geen werelden gevonden</noLevels> <searching>Zoeken...</searching> <waitingForOthers>Wachten op anderen...</waitingForOthers> <yourHost>Jouw gastheer is:</yourHost> <gamerCountFmt>Delen met {0} spelers</gamerCountFmt>
-
-    <myWorldsTab>Mijn werelden</myWorldsTab> <starterWorldsTab>Startwerelden</starterWorldsTab> <downloadsTab>Downloads</downloadsTab> <missionsTab>Missies</missionsTab>
-
-    <deleteWorld>Wereld verwijderen</deleteWorld> <oldSortBy>Sorteren op </oldSortBy> <world>wereld</world> <oldCreator>maker</oldCreator> <date>datum</date> <worldCount> wereld</worldCount> <worldsCount> werelden</worldsCount> <separator>|</separator>
+    <noMatch>Je zoekopdracht heeft geen werelden opgeleverd</noMatch> <noLevels>Er zijn geen werelden gevonden</noLevels> <searching>Zoeken...</searching> <date>datum</date>
 
     <title>TITEL</title>
-    <tags>Labels</tags> <creator>MAKER</creator> <description>BESCHRIJVING</description> <rating>BEOORDELING</rating> <vote>STEMMEN</vote> <share>Delen</share> <unshare>Niet meer delen</unshare> <editTags>Labels bewerken</editTags> <sendTo>Verzenden aan &gt;</sendTo> <delete>Verwijderen</delete> <sortBy>Sorteren:</sortBy> <showOnly>Weergeven:</showOnly> <authoredBy>door</authoredBy> <actions>Acties</actions> <playLevel>Spelen</playLevel> <export>Exporteren</export> <exportDialogTitle>Waar wil je jouw bestand naar exporteren?</exportDialogTitle> <videoOut>Video-uit</videoOut> <download>Download</download> <downloads>Downloads</downloads> <back>Terug</back> <scroll>L/R SCHUIVEN</scroll> <moreLikeThis>MEER ZOALS DIT</moreLikeThis> <previousPage><![CDATA[< Pagina]]></previousPage> <nextPage><![CDATA[Pagina >]]></nextPage> <thumbsUp>Vind ik leuk &lt;HeartIcon&gt;</thumbsUp> <thumbsDown>Vind ik niet leuk &lt;BrokenHeartIcon&gt;</thumbsDown> <reportAbuse>Rapporteren&lt;ReportAbuseIcon&gt;</reportAbuse> <unReportAbuse>Niet meer rapporteren &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
+    <tags>Labels</tags> <creator>MAKER</creator> <description>BESCHRIJVING</description> <editTags>Labels bewerken</editTags> <delete>Verwijderen</delete> <sortBy>Sorteren:</sortBy> <authoredBy>door</authoredBy> <playLevel>Spelen</playLevel> <export>Exporteren</export> <exportDialogTitle>Waar wil je jouw bestand naar exporteren?</exportDialogTitle> <videoOut>Video-uit</videoOut> <back>Terug</back> <showMyWorlds>Mijn werelden</showMyWorlds> <showDownloads>Downloads</showDownloads> <showLessons>Lessen</showLessons> <showSamples>Voorbeelden</showSamples> <showStarterWorlds>Starters</showStarterWorlds> <showAll>Alles</showAll>
 
-    <tag>Label</tag> <puzzle>Puzzel</puzzle> <adventure>Avontuur</adventure> <other>Ander</other>
+    <sortDate>Datum</sortDate> <sortCreator>Maker</sortCreator> <sortTitle>Titel</sortTitle>
 
-    <showSharing>Vrienden</showSharing> <showMyWorlds>Mijn werelden</showMyWorlds> <showDownloads>Downloads</showDownloads> <showLessons>Lessen</showLessons> <showSamples>Voorbeelden</showSamples> <showStarterWorlds>Starters</showStarterWorlds> <showAll>Alles</showAll>
+    <loadingLevelMessage>Wereld wordt geladen, wacht eventjes...</loadingLevelMessage> <deletingLevelMessage>Wereld wordt verwijderd, wacht eventjes...</deletingLevelMessage></loadLevelMenu>
 
-    <sortDate>Datum</sortDate> <sortCreator>Maker</sortCreator> <sortTitle>Titel</sortTitle> <sortRating>Beoordeling</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Deelruimte sluiten? Alle gebruikers worden uit de deelruimte verwijderd.</sharingCloseSessionConfirmMessage> <sharingLeaveSessionConfirmMessage>Deelruimte verlaten? Alle uitstaande downloads worden geannuleerd.</sharingLeaveSessionConfirmMessage> <sharingSessionEndedMessageFmt>Deelruimte is gesloten. {0}.</sharingSessionEndedMessageFmt>
-
-    <loadingLevelMessage>Wereld wordt geladen, wacht eventjes...</loadingLevelMessage> <deletingLevelMessage>Wereld wordt verwijderd, wacht eventjes...</deletingLevelMessage> <exportingLevelMessage>Wereld wordt geëxporteerd, wacht eventjes...</exportingLevelMessage>
-
-    <sendToAll>Aan iedereen verzenden</sendToAll>
-
-    <updateAvailableMessageFmt>Er is een update voor Kodu-spellenlaboratorium beschikbaar! Als je met {0} wilt delen, moet je Kodu afsluiten en opnieuw downloaden.</updateAvailableMessageFmt></loadLevelMenu>
-
-  <networkSessionEndReason><clientSignedOut>Je bent afgemeld</clientSignedOut> <hostEndedSession>De gastheer heeft de sessie beëindigd</hostEndedSession> <removedByHost>De gastheer heeft je verwijderd</removedByHost> <disconnected>Verbinding verbroken</disconnected></networkSessionEndReason>
-
-  <tools><sampleTool>Voorbeeld</sampleTool> <paintMaterialTool>Ander materiaal</paintMaterialTool> <heightMapTool>Verhogen/verlagen</heightMapTool> <deleteTool>Materiaal verwijderen</deleteTool> <noiseTool>Ruw/vlak</noiseTool> <hillTool>Heuvel</hillTool> <minMaxTool>Niveau</minMaxTool> <levelTool>Waterpas</levelTool> <addTool>Materiaal</addTool> <waterAdd>Water</waterAdd> <roadTool>Pad waterpas maken</roadTool> <delObjTool>Dingen verwijderen</delObjTool> <tooManyLights>Sorry, je kunt geen licht meer toevoegen.  Je kunt maar 8 lichten per wereld hebben.</tooManyLights> 
+  <tools> <heightMapTool>Verhogen/verlagen</heightMapTool> <noiseTool>Ruw/vlak</noiseTool> <levelTool>Waterpas</levelTool> <addTool>Materiaal</addTool> <waterAdd>Water</waterAdd> <delObjTool>Dingen verwijderen</delObjTool> <tooManyLights>Sorry, je kunt geen licht meer toevoegen.  Je kunt maar 8 lichten per wereld hebben.</tooManyLights> 
   <balloonText>&lt;y&gt; Programmeren &lt;a&gt; Oppakken</balloonText> 
   <balloonTextMouse>
       &lt;rechtermuisknop&gt; Programmeren &lt;
@@ -97,7 +73,7 @@
 
   <lightRigNames><day>Dag</day> <night>Nacht</night> <space>Ruimte</space> <dream>Droom</dream> <venus>Venus</venus> <mars>Mars</mars> <dark>Donker</dark> <realdark>Heel erg donker</realdark></lightRigNames>
 
-  <editObjectParams><help>Help</help> <moreInfo>Druk op &lt;y&gt; voor meer informatie.</moreInfo> <lightrange>Lichtbereik</lightrange> <immobile>Onverplaatsbaar</immobile> <invulnerable>Onverwoestbaar</invulnerable> <creatable>Maakbaar</creatable> <maxCreated>Max. aantal gemaakt</maxCreated> <mute>Gedempt</mute> <stayAboveWater>Boven water blijven</stayAboveWater> <loudness>Geluidssterkte</loudness> <hearing>Gehoor</hearing> <nearByDistance>Dicht in de buurt</nearByDistance> <farAwayDistance>Ver weg</farAwayDistance> <showSensors>Sensoren weergeven</showSensors> <showHitPoints>Trefferpunten weergeven</showHitPoints> <maxHitPoints>Max. aantal trefferpunten</maxHitPoints> <kickStrength>Schotsterkte</kickStrength> <kickRate>Schotfrequentie</kickRate> <reScale>Schaalgrootte</reScale> <movementSpeedMultiplier>Vermenigvuldiging van voorwaartse snelheid</movementSpeedMultiplier> <turningSpeedMultiplier>Vermenigvuldiging van draaisnelheid</turningSpeedMultiplier> <linearAccelerationMultiplier>Vermenigvuldiging van voorwaartse versnelling</linearAccelerationMultiplier> <turningAccelerationMultiplier>Vermenigvuldiging van draaiversnelling</turningAccelerationMultiplier> <verticalSpeedMultiplier>Vermenigvuldiging van verticale snelheid</verticalSpeedMultiplier> <bounciness>Botskracht</bounciness> <friction>Wrijving</friction> <memoryLifetime>Levensduur van geheugen</memoryLifetime>
+  <editObjectParams><help>Help</help> <lightrange>Lichtbereik</lightrange> <immobile>Onverplaatsbaar</immobile> <invulnerable>Onverwoestbaar</invulnerable> <creatable>Maakbaar</creatable> <maxCreated>Max. aantal gemaakt</maxCreated> <mute>Gedempt</mute> <stayAboveWater>Boven water blijven</stayAboveWater> <hearing>Gehoor</hearing> <nearByDistance>Dicht in de buurt</nearByDistance> <farAwayDistance>Ver weg</farAwayDistance> <showSensors>Sensoren weergeven</showSensors> <showHitPoints>Trefferpunten weergeven</showHitPoints> <maxHitPoints>Max. aantal trefferpunten</maxHitPoints> <kickStrength>Schotsterkte</kickStrength> <kickRate>Schotfrequentie</kickRate> <reScale>Schaalgrootte</reScale> <movementSpeedMultiplier>Vermenigvuldiging van voorwaartse snelheid</movementSpeedMultiplier> <turningSpeedMultiplier>Vermenigvuldiging van draaisnelheid</turningSpeedMultiplier> <linearAccelerationMultiplier>Vermenigvuldiging van voorwaartse versnelling</linearAccelerationMultiplier> <turningAccelerationMultiplier>Vermenigvuldiging van draaiversnelling</turningAccelerationMultiplier> <verticalSpeedMultiplier>Vermenigvuldiging van verticale snelheid</verticalSpeedMultiplier> <bounciness>Botskracht</bounciness> <friction>Wrijving</friction>
 
     <blipDamage>Blipschade</blipDamage> <blipReloadTime>Tijd om blips opnieuw te laden</blipReloadTime> <blipSpeed>Blipsnelheid</blipSpeed> <blipRange>Blipbereik</blipRange> <blipsInAir>Blips tegelijkertijd</blipsInAir>
 
@@ -107,17 +83,13 @@
 
     <glowAmt>Gloeisterkte</glowAmt> <glowLights>Gloeilichtsterkte</glowLights> <glowEmission>Zelfbelichting door gloeien</glowEmission> <displayLOS>Lijnen naar grenzen debuggen</displayLOS> <displayLOP>Zicht- en geluidslijnen debuggen</displayLOP>
 
-    <cameraFollow>Volgmodus van camera</cameraFollow> <cameraFollowUserControlled>Alleen als bestuurd door gebruiker</cameraFollowUserControlled> <cameraFollowAlways>Altijd</cameraFollowAlways> <cameraFollowNever>Nooit</cameraFollowNever>
-
   </editObjectParams>
 
-  <optionsParams><showToolTips>Knopinfo weergeven</showToolTips> <showHints>Hints weergeven</showHints> <restoreDisabledHints>Uitgeschakelde hints herstellen</restoreDisabledHints> <modalToolMenu>Gamepad-gereedschapsmenu modaal maken</modalToolMenu> <helpLevel>Dekkingsniveau van Help</helpLevel> <lowHelp>Geen</lowHelp> <midHelp>Een beetje</midHelp> <highHelp>Volledig</highHelp> <invertYAxis>Stickbeweging omdraaien voor bot omhoog/omlaag:</invertYAxis> <invertXAxis>Stickbeweging omdraaien voor draaien van bot:</invertXAxis> <invertCamY>Stickbeweging omdraaien voor camerahoogte:</invertCamY> <invertCamX>Stickbeweging omdraaien voor draaien van camera:</invertCamX> <overscan>Overscanpercentage</overscan> <terrainSpeed>Snelheid van terreinbewerking</terrainSpeed> <uiVolume>Volume van gebruikersinterface</uiVolume> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume> <acceptSentLevels>Delen: Verzonden werelden accepteren</acceptSentLevels> <autoReshareLevels>Delen: Werelden automatisch opnieuw delen</autoReshareLevels> <autoDownloadFavoriteLevels>Delen: Favorieten automatisch downloaden</autoDownloadFavoriteLevels> <checkForUpdates>Zoeken naar updates tijdens starten</checkForUpdates> <sendInstrumentation>Gebruiksinformatie verzamelen</sendInstrumentation> <viewCodeOfConduct>Gedragscode</viewCodeOfConduct> <viewPrivacyStatement>Privacyverklaring</viewPrivacyStatement> <viewEULA>Eindgebruikers-licentieovereenkomst</viewEULA> <viewButtonLabel>Weergeven</viewButtonLabel> <showIntroVideo>Video tijdens starten opnieuw weergeven</showIntroVideo> <persistWebLogin>Aanmelden bij website herinnneren</persistWebLogin> <showTutorialDebug>Debuginformatie van handleiding weergeven</showTutorialDebug></optionsParams>
-
-  <titleScreen><challengeMessage>Er zijn nieuwe uitdagingen aan je Downloads-map toegevoegd.</challengeMessage></titleScreen>
+  <optionsParams><showToolTips>Knopinfo weergeven</showToolTips> <showHints>Hints weergeven</showHints> <restoreDisabledHints>Uitgeschakelde hints herstellen</restoreDisabledHints> <modalToolMenu>Gamepad-gereedschapsmenu modaal maken</modalToolMenu> <helpLevel>Dekkingsniveau van Help</helpLevel> <lowHelp>Geen</lowHelp> <midHelp>Een beetje</midHelp> <highHelp>Volledig</highHelp> <invertYAxis>Stickbeweging omdraaien voor bot omhoog/omlaag:</invertYAxis> <invertXAxis>Stickbeweging omdraaien voor draaien van bot:</invertXAxis> <invertCamY>Stickbeweging omdraaien voor camerahoogte:</invertCamY> <invertCamX>Stickbeweging omdraaien voor draaien van camera:</invertCamX> <terrainSpeed>Snelheid van terreinbewerking</terrainSpeed> <uiVolume>Volume van gebruikersinterface</uiVolume> <foleyVolume>Effectenvolume</foleyVolume> <musicVolume>Muziekvolume</musicVolume> <viewCodeOfConduct>Gedragscode</viewCodeOfConduct> <viewPrivacyStatement>Privacyverklaring</viewPrivacyStatement> <viewEULA>Eindgebruikers-licentieovereenkomst</viewEULA> <viewButtonLabel>Weergeven</viewButtonLabel> <showTutorialDebug>Debuginformatie van handleiding weergeven</showTutorialDebug></optionsParams>
 
   <gameOver><edit>Deze wereld bewerken</edit> <browse>Thuismenu</browse> <restart>Wereld opnieuw starten</restart> <team>Team</team></gameOver>
 
-  <textDialog><newNamePrompt>Geef de naam van de nieuwe wereld op:</newNamePrompt> <saveChangesPrompt>Wijzigingen opslaan?</saveChangesPrompt> <deletePrompt>Deze wereld verwijderen?</deletePrompt> <levelExported>Niveau geëxporteerd naar: </levelExported> <logonPrompt>Geef je gebruikersnaam op.  Deze naam wordt gebruikt als de 'Maker'-naam voor de niveaus die je bouwt.</logonPrompt> <reportAbusePrompt>Wil je dit niveau als aanstootgevend rapporteren?</reportAbusePrompt> <save>Opslaan</save> <back>Terug</back> <ok>OK</ok> <continue>Doorgaan</continue> <accept>Accepteren</accept> <cancel>Annuleren</cancel> <discard>Negeren</discard> <delete>Verwijderen</delete> <quitKodu>Kodu afsluiten</quitKodu> <resume>Doorgaan</resume> <upload>Uploaden</upload> <uploadAnonymous>Anoniem</uploadAnonymous> <signIn>Aanmelden</signIn> <signOut>Afmelden</signOut> <changeUser>Andere gebruiker</changeUser> <yes>Ja</yes> <no>Nee</no></textDialog>
+  <textDialog> <saveChangesPrompt>Wijzigingen opslaan?</saveChangesPrompt> <deletePrompt>Deze wereld verwijderen?</deletePrompt> <levelExported>Niveau geëxporteerd naar: </levelExported> <logonPrompt>Geef je gebruikersnaam op.  Deze naam wordt gebruikt als de 'Maker'-naam voor de niveaus die je bouwt.</logonPrompt> <save>Opslaan</save> <back>Terug</back> <ok>OK</ok> <continue>Doorgaan</continue> <accept>Accepteren</accept> <cancel>Annuleren</cancel> <discard>Negeren</discard> <delete>Verwijderen</delete> <signOut>Afmelden</signOut> <yes>Ja</yes> <no>Nee</no></textDialog>
 
   <buttonAliasStrings><aButton><alias>a</alias> <alias>abutton</alias> <alias>a-knop</alias> <alias>buttona</alias> <alias>knop a</alias></aButton> <bButton><alias>b</alias> <alias>bbutton</alias> <alias>b-knop</alias> <alias>buttonb</alias> <alias>knop b</alias></bButton> <xButton><alias>x</alias> <alias>xbutton</alias> <alias>x-knop</alias> <alias>buttonx</alias> <alias>knop x</alias></xButton> <yButton><alias>y</alias> <alias>ybutton</alias> <alias>y-knop</alias> <alias>buttony</alias> <alias>knop y</alias></yButton> <leftStick><alias>ls</alias> <alias>l-stick</alias> <alias>lstick</alias> <alias>linkerstick</alias> <alias>leftstick</alias></leftStick> <rightStick><alias>rs</alias> <alias>r-stick</alias> <alias>rstick</alias> <alias>rechterstick</alias> <alias>rightstick</alias></rightStick> <leftShoulder><alias>lb</alias> <alias>l-schouder</alias> <alias>lshoulder</alias> <alias>linkerschouder</alias> <alias>leftshoulder</alias> <alias>l-bumper</alias> <alias>lbumper</alias> <alias>linkerbumper</alias> <alias>leftbumper</alias></leftShoulder> <rightShoulder><alias>rb</alias> <alias>r-schouder</alias> <alias>rshoulder</alias> <alias>rechterschouder</alias> <alias>rightshoulder</alias> <alias>r-bumper</alias> <alias>rbumper</alias> <alias>rechterbumper</alias> <alias>rightbumper</alias></rightShoulder> <leftTrigger><alias>lt</alias> <alias>l-trekker</alias> <alias>ltrigger</alias> <alias>linkertrekker</alias> <alias>lefttrigger</alias></leftTrigger> <rightTrigger><alias>rt</alias> <alias>r-trekker</alias> <alias>rtrigger</alias> <alias>rechtertrekker</alias> <alias>righttrigger</alias></rightTrigger> <dpadUpDown><alias>dpadupdown</alias> <alias>dpad omhoog/omlaag</alias> <alias>dpadvertical</alias> <alias>dpad verticaal</alias></dpadUpDown> <dpadUp><alias>dpadup</alias> <alias>dpad omhoog</alias></dpadUp> <dpadDown><alias>dpaddown</alias> <alias>dpad omlaag</alias></dpadDown> <dpadRightLeft><alias>dpadrightleft</alias> <alias>dpad rechts/links</alias> <alias>dpadhorizontal</alias> <alias>dpad horizontaal</alias></dpadRightLeft> <dpadRight><alias>dpadright</alias> <alias>dpad rechts</alias></dpadRight> <dpadLeft><alias>dpadleft</alias> <alias>dpad links</alias></dpadLeft> <start><alias>start</alias> <alias>startknop</alias></start> <back><alias>terug</alias> <alias>terug-knop</alias></back> <gamepad><alias>gamepad</alias></gamepad>
 
@@ -135,21 +107,19 @@
 
     <undo><alias>ongedaan maken</alias></undo> <redo><alias>opnieuw</alias></redo></buttonAliasStrings>
 
-  <helpCard><back>Terug</back> <examples>Voorbeelden</examples> <insert>Voorbeeld invoegen</insert> <noDescription><![CDATA[Druk op <a> om een tegel toe te voegen.]]></noDescription> <noLabel>Leeg</noLabel> <create>Maak een voorbeeldkarakter</create> <choose>Kiezen</choose> <noExamples>Er zijn geen voorbeelden voor dit object.</noExamples></helpCard>
+  <helpCard><back>Terug</back> <examples>Voorbeelden</examples> <insert>Voorbeeld invoegen</insert> <noDescription><![CDATA[Druk op <a> om een tegel toe te voegen.]]></noDescription> <noLabel>Leeg</noLabel> <create>Maak een voorbeeldkarakter</create> <choose>Kiezen</choose></helpCard>
 
-  <toolTips><insert>Invoegen</insert> <examples>Voorbeelden</examples> <change>Wijzigen</change> <add>Toevoegen</add> <remove>Verwijderen</remove> <group>groep</group> <groupDesc><![CDATA[Druk op <a> voor meer...]]></groupDesc>
+  <toolTips> <examples>Voorbeelden</examples> <change>Wijzigen</change> <add>Toevoegen</add> <group>groep</group> <groupDesc><![CDATA[Druk op <a> voor meer...]]></groupDesc>
 
     <pageHandleLabel>pagina-ingang</pageHandleLabel> <pageHandleDesc><![CDATA[Jouw programma kan twaalf pagina's hebben.  Gebruik de OVERSCHAKELEN-actie om pagina's te wijzigen.]]></pageHandleDesc> <rowHandleLabel>rij-ingang</rowHandleLabel> <rowHandleDesc><![CDATA[Gebruik <linkertrekker> om rijen te knippen en <rechtertrekker> om rijen te plakken.  De getallen geven de prioriteit van de regels aan.]]></rowHandleDesc></toolTips>
 
-  <saveLevelDialog><change>Wijzigen</change> <save>Opslaan</save> <cancel>Annuleren</cancel> <quickSave>Opslaan</quickSave> <name>Naam: </name> <creator>Maker: </creator> <description>Beschrijving: </description> <version>v</version> <tags>Labels:</tags> <noTags>Geen</noTags>
+  <saveLevelDialog><change>Wijzigen</change> <save>Opslaan</save> <cancel>Annuleren</cancel> <name>Naam: </name> <description>Beschrijving: </description> <version>v</version> <tags>Labels:</tags> <noTags>Geen</noTags>
 
     <overwriteWarning>Waarschuwing: je gaat een bestaand bestand overschrijven.</overwriteWarning> <overwrite>Opslaan</overwrite> <back>Terug</back> <incrementVersion>Nieuwe versie maken en opslaan</incrementVersion>
 
-    <titleXbox>Wereld opslaan</titleXbox> <namePromptXbox>Geef een nieuwe naam voor jouw wereld op.</namePromptXbox> <creatorPromptXbox>Geef de makersnaam voor jouw wereld op.</creatorPromptXbox> <descriptionPromptXbox>Geef een beschrijving voor jouw wereld op.</descriptionPromptXbox> <descriptionPromptPC>Klik hier en geef een beschrijving voor jouw wereld met het toetsenbord op</descriptionPromptPC>
-
   </saveLevelDialog>
 
-  <gamePadInputDialog><noControllerMoron>Je moet ten minste 1 controller hebben aangesloten om Kodu te kunnen spelen. Sluit een controller aan.</noControllerMoron> <noControllerAction> Doorgaan</noControllerAction> <unPluggedMoron>Een controller is losgekoppeld. Druk op de knop A als je wilt doorgaan.</unPluggedMoron> <unPluggedAction> Doorgaan</unPluggedAction></gamePadInputDialog>
+  <gamePadInputDialog> <unPluggedMoron>Een controller is losgekoppeld. Druk op de knop A als je wilt doorgaan.</unPluggedMoron> <unPluggedAction> Doorgaan</unPluggedAction></gamePadInputDialog>
 
   <newerVersionDialog><text>Een of meer van de geïmporteerde niveaus zijn met een nieuwere versie van Kodu gemaakt.  Je kunt deze niet zien totdat je een upgrade van Kodu uitvoert.</text> <action> Doorgaan</action></newerVersionDialog>
 
@@ -171,7 +141,7 @@
 
     <waterTerrainToast>Water stroomt.</waterTerrainToast> <waterTerrainModal>Als je water aan de wereld toevoegt, stroomt het water uit over zoveel mogelijk terrein. Als je het water wilt beheersen, moet je de gereedschappen voor terreinbewerking gebruiken om het land te verhogen rond het gebied waar je water wilt hebben.
 
-      &quot;Maak je gedachten leeg, wordt vormloos - net als water. Als je water in een beker schenkt, wordt het de beker. Als je water in een fles schenkt, wordt het de fles. Als je water in een theepot schenkt, wordt het de theepot. Water kan stromen of het kan crashen. Wees water, mijn vriend.&quot; Bruce Lee</waterTerrainModal>
+      "Maak je gedachten leeg, wordt vormloos - net als water. Als je water in een beker schenkt, wordt het de beker. Als je water in een fles schenkt, wordt het de fles. Als je water in een theepot schenkt, wordt het de theepot. Water kan stromen of het kan crashen. Wees water, mijn vriend." Bruce Lee</waterTerrainModal>
 
     <waterNoTerrainToast>Water moet over terrein stromen.</waterNoTerrainToast> <waterNoTerrainModal>Water kan alleen boven op terrein worden toegevoegd.  Voeg wat terrein toe of verplaats de cursor over bestaand terrein voordat je water toevoegt.</waterNoTerrainModal>
 
@@ -185,16 +155,10 @@
     
   </toast>
 
-  <error><xna2required>Voor Kodu is XNA versie 3.0 vereist.  Installeer de update en probeer het opnieuw.</xna2required> <outOfDiskSpace>Fout tijdens opslaan, er is mogelijk geen schijfruimte meer beschikbaar.  Maak wat schijfruimte vrij voordat je Kodu opnieuw start.</outOfDiskSpace></error>
-
-  <terrainProcess><pack>Gegevens worden geoptimaliseerd - wacht eventjes</pack> <unpack>Gegevens worden gedecomprimeerd - wacht eventjes</unpack></terrainProcess>
-
   <genres><all>Alles</all> <action>Actie</action> <adventure>Avontuur</adventure> <puzzle>Puzzel</puzzle> <racing>Racespel</racing> <rpg>RPG</rpg> <shooter>Shooter</shooter> <sports>Sport</sports> <strategy>Strategie</strategy> <multiplayer>Multiplayer</multiplayer> <favorite>Favoriet</favorite> <keyboard>Toetsenbord/muis</keyboard> <controller>Xbox-controller</controller>
 
     <lessons>Lessen</lessons> <sampleWorlds>Voorbeeldwerelden</sampleWorlds> <starterWorlds>Starterwerelden</starterWorlds> <finishedWorlds>Voltooid</finishedWorlds>
 
     <builtInWorlds>Meegeleverde werelden</builtInWorlds> <myWorlds>Mijn werelden</myWorlds> <downloads>Downloads</downloads></genres>
-
-  <shareFeedEvent><isJoiningFmt>{0} gaat deelnemen.</isJoiningFmt> <hasJoinedFmt>{0} neemt deel.</hasJoinedFmt> <olderVersionHasJoinedFmt>{0} neemt deel met een oudere versie van Kodu en kan niets met jou delen.</olderVersionHasJoinedFmt> <hasLeftFmt>{0} neemt niet meer deel.</hasLeftFmt> <isDownloadingFmt>{0} downloadt '{1}' van {2}.</isDownloadingFmt> <finishedDownloadingFmt>{0} heeft '{1}' gedownload.</finishedDownloadingFmt> <invitedFmt>{0} is uitgenodigd.</invitedFmt> <noOneInvited>Er zijn geen vrienden uitgenodigd. Druk op &lt;B&gt; om je vrienden uit te nodigen.</noOneInvited> <startedSharingFmt>{0} deelt '{1}'.</startedSharingFmt> <stoppedSharingFmt>{0} deelt '{1}' niet meer.</stoppedSharingFmt> <hostEntered>De gastheer neemt deel.</hostEntered> <waitingForHost>Wachten totdat de gastheer deelneemt.</waitingForHost> <levelSentToMeFmt>{0} heeft je '{1}' gestuurd.</levelSentToMeFmt> <levelSendAcceptedFmt>Je hebt '{0}' in de wachtrij gezet om te worden gedownload door {1}.</levelSendAcceptedFmt> <levelSendRejectedFmt>{1} heeft '{0}' al.</levelSendRejectedFmt> <updateAvailableFmt>Er is een update voor Kodu beschikbaar! Download Kodu opnieuw om te kunnen delen met {0}.</updateAvailableFmt></shareFeedEvent>
 
 </Strings>

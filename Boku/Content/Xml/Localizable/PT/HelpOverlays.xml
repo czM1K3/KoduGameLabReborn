@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -335,12 +335,12 @@
     <x></x>
     <b></b>
     <a>Jogar Jogo</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
 
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Jogar</bottom>
 
     <keyMouse>
@@ -360,12 +360,12 @@
     <x></x>
     <b></b>
     <a>Menu Home</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
 
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Menu Home</bottom>
 
     <keyMouse>
@@ -385,11 +385,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Ferramenta de Objeto: Adiciona ou Edita Personagens ou Objetos</bottom>
 
     <keyMouse>
@@ -408,11 +408,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Ferramenta Apagar: Usar um Pincel para Apagar Objetos</bottom>
 
     <keyMouse>
@@ -431,11 +431,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Aplanar: Suaviza o Terreno e nivela-o</bottom>
 
     <keyMouse>
@@ -454,11 +454,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta Selecionar</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Pincel de Terreno: adiciona ou remove Terreno</bottom>
 
     <keyMouse>
@@ -477,11 +477,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Enrugar: Cria Terreno acidentado ou montanhoso</bottom>
 
     <keyMouse>
@@ -500,11 +500,11 @@
     <x></x>
     <b></b>
     <a>Select Tool</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Up/Down: Cria Montanhas e Vales</bottom>
 
     <keyMouse>
@@ -523,11 +523,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Ferramenta de Água: Adiciona, Remove ou Matiza a Água</bottom>
 
     <keyMouse>
@@ -546,11 +546,11 @@
     <x></x>
     <b></b>
     <a>Ferramenta de Seleção</a>
-    <leftStick mid = "false">Mover Cursor</leftStick>
-    <rightStick mid = "false">Orbitar Câmara</rightStick>
+    <leftStick mid="false">Mover Cursor</leftStick>
+    <rightStick mid="false">Orbitar Câmara</rightStick>
     <dpadHorizontal>Alterar Seleção</dpadHorizontal>
-    <leftShoulder mid = "false">Zoom Out</leftShoulder>
-    <rightShoulder mid = "false">Zoom In</rightShoulder>
+    <leftShoulder mid="false">Zoom Out</leftShoulder>
+    <rightShoulder mid="false">Zoom In</rightShoulder>
     <bottom>Alterar Definições do Mundo</bottom>
 
     <keyMouse>
@@ -762,8 +762,8 @@
     <b>Menu Ferramentas</b>
     <a>Adicionar</a>
 
-    <leftTrigger ghosted = "true">Cortar</leftTrigger>
-    <rightTrigger ghosted = "false">Colar</rightTrigger>
+    <leftTrigger ghosted="true">Cortar</leftTrigger>
+    <rightTrigger ghosted="false">Colar</rightTrigger>
 
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Câmara</rightStick>
@@ -791,8 +791,8 @@
     <b>Menu Ferramentas</b>
     <a>Adicionar</a>
 
-    <leftTrigger ghosted = "true">Cortar</leftTrigger>
-    <rightTrigger ghosted = "true">Colar</rightTrigger>
+    <leftTrigger ghosted="true">Cortar</leftTrigger>
+    <rightTrigger ghosted="true">Colar</rightTrigger>
 
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Câmara</rightStick>
@@ -812,26 +812,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Definições</x>
-    <a>Colocar Aqui</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Alterar Cor</dpadHorizontal>
-    <dpadVertical>Mover Cima/Baixo</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Câmara</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programa</y>
@@ -841,27 +821,6 @@
     <rightTrigger>Clonar</rightTrigger>
     <dpadHorizontal>Alterar Cor</dpadHorizontal>
     <dpadVertical>Mover Cima/Baixo</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Câmara</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Definições</x>
-    <b>Menu Ferramentas</b>
-    <a>Apanhar</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Alterar Cor</dpadHorizontal>
-    <dpadVertical>Alterar Tamanho</dpadVertical>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Câmara</rightStick>
     <leftShoulder>Zoom Out</leftShoulder>
@@ -1278,7 +1237,7 @@
     <b>Menu de Ferramentas</b>
     <a>Alterar a Cor do Terreno</a>
     <leftTrigger>Apagar Terreno</leftTrigger>
-    <rightTrigger ghosted = "true">Adicionar Terreno</rightTrigger>
+    <rightTrigger ghosted="true">Adicionar Terreno</rightTrigger>
 
     <dpadHorizontal>Tamanho do Pincel</dpadHorizontal>
     <dpadUp>Estilo: Cúbico</dpadUp>
@@ -1852,7 +1811,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premir <![CDATA[<back>]]> para editar.</bottom>
+    <bottom mid="false">Premir <![CDATA[<back>]]> para editar.</bottom>
 
     <keyMouseBottom>Premir [Esc] para editar.</keyMouseBottom>
   </overlay>
@@ -1863,7 +1822,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Premir <![CDATA[<a>]]> para continuar.</bottom>
+    <bottom mid="false">Premir <![CDATA[<a>]]> para continuar.</bottom>
 
     <keyMouseBottom>Premir [Enter] para continuar.</keyMouseBottom>
   </overlay>
@@ -1917,7 +1876,7 @@
     <b>Fechar</b>
     <a></a>
     <leftTrigger>Cortar Página</leftTrigger>
-    <rightTrigger ghosted = "true">Colar Página</rightTrigger>
+    <rightTrigger ghosted="true">Colar Página</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1957,7 +1916,7 @@
     <b>Fechar</b>
     <a>Mover Linha</a>
     <leftTrigger>Cortar Linha</leftTrigger>
-    <rightTrigger ghosted = "true">Colar Linha</rightTrigger>
+    <rightTrigger ghosted="true">Colar Linha</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2009,23 +1968,6 @@
       [Ctrl-P] Imprimir Kode
     </keyMouse>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Definições do Mundo</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Definições de Objeto</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2048,16 +1990,6 @@
     <x></x>
     <b>Sair</b>
     <a>Alterar</a>
-    <dpadVertical>Mudar Propriedade</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>air</b>
-    <a></a>
-    <dpadHorizontal>Esquerda/Direita para Alterar</dpadHorizontal>
     <dpadVertical>Mudar Propriedade</dpadVertical>
     <bottom></bottom>
   </overlay>

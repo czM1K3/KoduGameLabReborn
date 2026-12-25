@@ -30,9 +30,6 @@ Afinar la aceleración de éste bot.
 Un valor de 1.0 igualará la aceleración por omisión.
 </desc>
   </helpText>
-  <helpText id="Helmet">
-    <desc>Añadir un casco a este personaje.</desc>
-  </helpText>
   <helpText id="Immobile">
     <desc>Bloquea la posición de éste bot, para que no pueda moverse en ninguna dirección. Aún puede rotar.</desc>
   </helpText>
@@ -56,13 +53,6 @@ Nota que esto puede hacer fácil sobrepasar el presupuesto del mundo, momento en
   <helpText id="MaxCreated">
     <desc>
 Para los creables, esta cuenta limita el número que puede ser creado durante el tiempo de juego. Los clones que propagas cuando estás editando no cuentan, esto solo limita el número que puede ser generado por otros bots, con Crear, mientras juegas.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Controla cómo actúa la cámara en relación con éste bot. Normalmente la cámara seguirá cualquier bot que es controlado por un jugador.
-Si pones esto en Siempre, la cámara siempre seguirá este bot. Si tienes más de un bot con esta condición puesta, la cámara tratará de mantenerlos a todos en la pantalla.
-Si pones la condición en Nunca, la cámara ignorará a este bot, aun cuando esté controlado por un usuario.
     </desc>
   </helpText>
   <helpText id="HoldDistance">
@@ -142,10 +132,6 @@ Una vez el bot ha disparado este número, no puede disparar de nuevo hasta que a
     <desc>Se desliza sobre la superficie de cualquier agua. Apágalo para permitir al personaje volar hacia abajo y dentro del agua.</desc>
   </helpText>
   
-  <helpText id="Loudness">
-    <desc>Controla qué tan lejos otros personajes pueden escuchar a éste personaje. No cambia el sonido que el jugador escucha.</desc>
-  </helpText>
-  
   <helpText id="Hearing">
     <desc>Controla qué tan lejos éste personaje puede escuchar a otros personajes. No cambia el sonido que el jugador escucha.</desc>
   </helpText>
@@ -162,9 +148,6 @@ Una vez el bot ha disparado este número, no puede disparar de nuevo hasta que a
   </helpText>
   <helpText id="ReScale">
     <desc>Hace el bot más grande o más pequeño. Una escala de 1.0 es el tamaño normal.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Cuando ves algo, lo recuerdas por unos pocos segundos como si aún pudieras verlo.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Afecta cuán brillante es el efecto de brillo para éste personaje. Nota que los personajes brillantes normalmente no alumbran a otros personajes.</desc>
@@ -294,7 +277,7 @@ Apagado: el puntaje será reiniciado a cero cuando el siguiente nivel sea cargad
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Muestra/Esconde el controlador de pantalla virtual.</desc>
   </helpText>
 
@@ -352,7 +335,7 @@ Apagar esto también significa que el joystick izquierdo ahora es usado para con
     <desc>Limpia la bandera de 'deshabilitado' de las sugerencias que previamente hayas escogido deshabilitar, así que aparecerán de nuevo.</desc>
   </helpText>
   
-  <helpText id ="ShowFramerate">
+  <helpText id="ShowFramerate">
     <desc>Cuando está habilitado muestra los cuadros por segundo (FPS) en la esquina inferior izquierda de la pantalla.</desc>
   </helpText>
 
@@ -360,7 +343,7 @@ Apagar esto también significa que el joystick izquierdo ahora es usado para con
     <desc>Controla la cantidad de texto de ayuda que se muestra en la esquina superior izquierda de la pantalla.</desc>
   </helpText>
   
-  <helpText id ="Language">
+  <helpText id="Language">
     <desc>Controla que idioma es usado.  Las traducciones de Kodu's son hechas por nuestra comunidad.  Si quieres ayudar a traducir Kodu a tu idioma por favor envía un email a KoduSupport@microsoft.com para más información.</desc>
   </helpText>
   
@@ -380,44 +363,12 @@ Apagar esto también significa que el joystick izquierdo ahora es usado para con
     <desc>Hace que presionar el joystick hacia la izquierda rote la cámara hacia la derecha.</desc>
   </helpText>
   
-  <helpText id="Overscan">
-    <desc>El término "sobre-explorar" se refiere a la cantidad de imagen generada que es cortada en los bordes de la pantalla. Esta cantidad depende tanto de la pantalla del dispositivo, como de la conexión al dispositivo. El deslizador te permite controlar que tan lejos dentro del centro de la pantalla se posicionan las ayudas. Si son cortadas en la pantalla, haz éste valor más grande. En televisores de tubo usualmente 20% trabaja bien. En monitores de computador debes poder trabajar con 0 ó 5%. Experimenta y usa la que mejor se acomode contigo.</desc>
-  </helpText>
-  
-  <helpText id="AcceptSentLevels">
-    <desc>Si se activa, otros usuarios podrán adicionar mundos a tu cola de descarga.</desc>
-  </helpText>
-  
-  <helpText id="AutoReshareLevels">
-    <desc>Si se pone, los mundos que descargues de otros jugadores automáticamente se marcarán cómo compartidos, haciéndolos disponibles para descargas en futuras sesiones de compartir.</desc>
-  </helpText>
-  
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>En sesiones de compartir, automáticamente descarga los mundos marcados con la etiqueta "Favorito".</desc>
-  </helpText>
-  
   <helpText id="NearByDistance">
     <desc>El rango usado por el filtro Cercanía, usado por los sensores de vista y audición. Las unidades están en metros. Para referencia: un mosaico de terreno tiene medio metro.</desc>
   </helpText>
   
   <helpText id="FarAwayDistance">
     <desc>El rango usado por el filtro Lejanía, usado por los sensores de vista y audición. Las unidades están en metros. Para referencia: un mosaico de terreno tiene medio metro.</desc>
-  </helpText>
-  
-  <helpText id="CheckForUpdates">
-    <desc>Si está activado, al iniciarse Kodu se chequeará si se ha liberado una versión más nueva.</desc>
-  </helpText>
-  
-  <helpText id="SendInstrumentation">
-    <desc>Si está activado, Kodu enviará información anónima a Microsoft sobre cómo usas Kodu. Esta información nos ayudará a mejorar Kodu.</desc>
-  </helpText>
-  
-  <helpText id="ShowIntroVideo">
-    <desc>Si está activado, la próxima vez que inicies Kodu, se mostrará el video de introducción.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normalmente, la información de ingreso a tu página de comunidad de Kodu será olvidada cuando salgas de Kodu.  Si esta activado intentaremos persistir tu información de ingreso a través de múltiples sesiones de Kodu.</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">

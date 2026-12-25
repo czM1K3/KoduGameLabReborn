@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Шарик</balloon>
     <bigYucca1>Дерево</bigYucca1>
-    <bigYucca2>Дерево</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Ammo</bullet>
     <cloud>Облако</cloud>
@@ -74,35 +73,18 @@
     <mainMenu></mainMenu>
     <resume>ВОЗОБНОВИТЬ</resume>
     <play>ЗАГРУЗИТЬ МИР</play>
-    <learning>ОБУЧЕНИЕ</learning>
-    <share>ПОДЕЛИТЬСЯ</share>
     <options>ПАРАМЕТРЫ</options>
     <help>ПОМОЩЬ</help>
     <exit>ВЫЙТИ</exit>
-    <storageWarn>Пожалуйста, вставьте память. Нажмите А после этого</storageWarn>
-    <storageAction>Продолжить</storageAction>
-    <storageFailed>
-      Был сбой в устройстве хранения.
-      Данные не потеряны.
-      Пожалуйста, запустите Kodu еще раз.
-    </storageFailed>
-    <storageFailedAction>Выйти из Kodu</storageFailedAction>
-    <corruptStorageMessage>Устройство хранения повреждено. Пожалуйста, выберите другое устройство.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu требует устройство хранения. Пожалуйста, выберите его. </userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Похоже, Kodu перестал работать. Вы хотите попробовать восстановить ваш мир?</prevSessionCrashedMessage>
   </mainMenu>
 
   <programming>
     <page>Страница</page>
-    <defaultSayString></defaultSayString>
     <back>Назад</back>
     <save>Сохранить</save>
     <fullScreen>Полный экран</fullScreen>
     <thoughtBalloonSequential>В облачке, выбирать строки последовательно</thoughtBalloonSequential>
     <thoughtBalloonRandom>В облачке, выбирать строки произвольно</thoughtBalloonRandom>
-
-    <titleXbox>Программирование</titleXbox>
-    <sayStringPromptXbox>Введите текст</sayStringPromptXbox>
 
     <when>Когда</when>
     <do>Делать</do>
@@ -122,21 +104,12 @@
   <miniHub>
     <minihub>Главное меню</minihub>
     <emptyLevel>Новый пустой мир</emptyLevel>
-    <unlock>Разблокировать всю игру</unlock>
     <reset>Запустить мир</reset>
     <edit>Редактировать мир</edit>
     <save>Сохранить мой мир</save>
     <load>Загрузить мир</load>
-    <sharing>Поделиться с друзьями</sharing>
-    <publish>Поделиться с сообществом</publish>
     <print>Печать кода этого мира</print>
-    <options>Параметры</options>
     <quit>Выйти в основное меню</quit>
-
-    <shareSuccessMessage>Ваш мир был скопирован на сайт сообщества. Спасибо за то, что поделились с нами!</shareSuccessMessage>
-    <noSharingMessage>Поделиться с друзьями - в данный момент это не работает. </noSharingMessage>
-    <oldBuildMessage>Новая версия Kodu доступна. Пожалуйста, обновите ее прежде чем идти на сайт сообщества. </oldBuildMessage>
-    <newBuildMessage>Новая версия Kodu доступна. Пожалуйста, выйдите и обновите вашу версию. </newBuildMessage>
   </miniHub>
 
   <toolBar>
@@ -187,94 +160,29 @@
 
   <shareHub>
     <appName>Kodu - лаборатория игр</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>ENTER SHARING ROOM</startSharing>
-    <withYourHomies>(добавить друзей из списка ниже)</withYourHomies>
-    <cmdInvite>ДОБАВИТЬ</cmdInvite>
-    <cmdJoin>ПРИСОЕДИНИТЬСЯ</cmdJoin>
-    <cmdStart>СТАРТ</cmdStart>
-    <statusJoined>ПРИСОЕДИНИЛИСЬ</statusJoined>
-    <statusJoining>ПРИСОЕДИНЯЕМСЯ</statusJoining>
-    <statusJoinable>ВХОДИ!</statusJoinable>
-    <statusInvited>ПРИГЛАШЕННЫЕ</statusInvited>
-    <statusSharing>ПОДЕЛИТЬСЯ</statusSharing>
-    <statusOffline>офлайн</statusOffline>
-    <presenceSharing>поделиться</presenceSharing>
-    <presenceInvitedYou>Пригласили вас .</presenceInvitedYou>
-    <presenceAtShareHub>At Share Hub</presenceAtShareHub>
-    <presenceConnectedToYou>Connected to You</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Entering sharing room, please wait...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Opening invite screen, please wait...</messageOpeningInviteGuide>
-
-    <invite>Invite your friends to share with you (or join an existing session)</invite>
-    <friend>friend</friend>
-    <friends>friends</friends>
-    <invited>invited</invited>
-    <start>When you're ready, hit Start &lt;start&gt; to launch your sharing session.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>ЛОКАЛЬНО</localTitle>
-    <sharingTitle>СОВМЕСТНО ИСПОЛЬЗОВАТЬ</sharingTitle>
 
     <noMatch>Нет ни одного мира, подходящего под критерии поиска</noMatch>
     <noLevels>Не найдено ни одного мира</noLevels>
     <searching>Поиск...</searching>
-    <waitingForOthers>Ожидая других...</waitingForOthers>
-    <yourHost>Ваш хост:</yourHost>
-    <gamerCountFmt>Sharing with {0} gamers</gamerCountFmt>
-
-    <myWorldsTab>Мои миры</myWorldsTab>
-    <starterWorldsTab>Миры начинающих</starterWorldsTab>
-    <downloadsTab>Загрузка</downloadsTab>
-    <missionsTab>Миссия</missionsTab>
-
-    <deleteWorld>Удалить мир</deleteWorld>
-    <oldSortBy>Сортировка</oldSortBy>
-    <world>Мир</world>
-    <oldCreator>Создатель</oldCreator>
     <date>Дата</date>
-    <worldCount>Мир</worldCount>
-    <worldsCount>Миры</worldsCount>
-    <separator>|</separator>
 
     <title>НАЗВАНИЕ</title>
     <tags>Теги</tags>
     <creator>СОЗДАТЕЛЬ</creator>
     <description>ОПИСАНИЕ</description>
-    <rating>РЕЙТИНГ</rating>
-    <vote>ГОЛОСОВАНИЕ</vote>
-    <share>Поделиться</share>
-    <unshare>Не делиться</unshare>
     <editTags>Править теги</editTags>
-    <sendTo>Отправить &gt;</sendTo>
     <delete>Удалить</delete>
     <sortBy>Сортировать: </sortBy>
-    <showOnly>Показать</showOnly>
     <authoredBy>автор: </authoredBy>
-    <actions>Действия</actions>
     <playLevel>Играть</playLevel>
     <export>Экспорт</export>
     <exportDialogTitle>Куда вы хотите экспортировать ваш файл? </exportDialogTitle>
     <videoOut>Видео</videoOut>
-    <download>Загрузка</download>
-    <downloads>Загрузки </downloads>
     <back>Назад</back>
-    <scroll>SCROLL L/R</scroll>
-    <moreLikeThis>ЕЩЕ ТАКИЕ ЖЕ</moreLikeThis>
-    <previousPage><![CDATA[<Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <thumbsUp>Нравится &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Не нравится &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Поставить флаг Abuse&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Отменить флаг &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-
-    <tag>Тег</tag>
-    <puzzle>Задача</puzzle>
-    <adventure>Приключение</adventure>
-    <other>Другое</other>
-
-    <showSharing>Друзья</showSharing>
     <showMyWorlds>Мой мир</showMyWorlds>
     <showDownloads>Загрузки</showDownloads>
     <showLessons>Уроки</showLessons>
@@ -285,40 +193,17 @@
     <sortDate>Дата</sortDate>
     <sortCreator>Создатель</sortCreator>
     <sortTitle>Название</sortTitle>
-    <sortRating>Рейтинг</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Закрыть общую комнату? </sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Покинуть общую комнату? Все загрузки будут отменены</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Общая комната закрыта. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Загрузка мира, подождите, пожалуйста...</loadingLevelMessage>
     <deletingLevelMessage>Удаление мира, подождите, пожалуйста...</deletingLevelMessage>
-    <exportingLevelMessage>Экспорт мира, подождите, пожалуйста...</exportingLevelMessage>
-
-    <sendToAll>Отправить всем</sendToAll>
-
-    <updateAvailableMessageFmt>A Kodu Game Lab update is available! To share with {0}, you must exit and re-download Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
-  <networkSessionEndReason>
-    <clientSignedOut>Вы вышли</clientSignedOut>
-    <hostEndedSession>Хост закончил сессию</hostEndedSession>
-    <removedByHost>Хост удалил вас</removedByHost>
-    <disconnected>Отключено</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Пример</sampleTool>
-    <paintMaterialTool>Изменить материал</paintMaterialTool>
     <heightMapTool>Поднять/Опустить</heightMapTool>
-    <deleteTool>Удалить материал</deleteTool>
     <noiseTool>Неровная / сглаженная</noiseTool>
-    <hillTool>Холмы</hillTool>
-    <minMaxTool>Ровно </minMaxTool>
     <levelTool>Ровно </levelTool>
     <addTool>Материал</addTool>
     <waterAdd>Вода</waterAdd>
-    <roadTool>Путь</roadTool>
     <delObjTool>Удалить объекты</delObjTool>
     <tooManyLights>Извините, вы не можете добавить еще один Свет. Вы можете добавлять только 8 объектов Свет. </tooManyLights>
     <balloonText>
@@ -410,7 +295,6 @@
 
   <editObjectParams>
     <help>Справка</help>
-    <moreInfo>Нажмите &lt;y&gt; для дополнительной информации.</moreInfo>
     <lightrange>Дальность света</lightrange>
     <immobile>Обездвиженный</immobile>
     <invulnerable>Неуязвимый</invulnerable>
@@ -418,7 +302,6 @@
     <maxCreated>Сколько можно создать</maxCreated>
     <mute>Приглушить</mute>
     <stayAboveWater>Находиться над водой</stayAboveWater>
-    <loudness>Громкость</loudness>
     <hearing>Слух</hearing>
     <nearByDistance>Рядом</nearByDistance>
     <farAwayDistance>Далеко</farAwayDistance>
@@ -435,7 +318,6 @@
     <verticalSpeedMultiplier>Вертикальная скорость</verticalSpeedMultiplier>
     <bounciness>Сила отлета</bounciness>
     <friction>Скольжение</friction>
-    <memoryLifetime>Продолжительность памяти</memoryLifetime>
 
     <blipDamage>Ущерб от пулек</blipDamage>
     <blipReloadTime>Время перезарядки пульками</blipReloadTime>
@@ -460,11 +342,6 @@
     <displayLOS>Отладка: линии  барьеров</displayLOS>
     <displayLOP>Отладка: траектории звука и зрения</displayLOP>
 
-    <cameraFollow>Режим слежения камеры</cameraFollow>
-    <cameraFollowUserControlled>Только если управляется пользователем</cameraFollowUserControlled>
-    <cameraFollowAlways>Всегда</cameraFollowAlways>
-    <cameraFollowNever>Никогда </cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -488,26 +365,15 @@
     <invertCamX>
       Влево-Вправо для камеры:
     </invertCamX>
-    <overscan>Вне экрана (overscan)%</overscan>
     <terrainSpeed>Скорость правки территории </terrainSpeed>
     <uiVolume>Звук интерфейса</uiVolume>
     <foleyVolume>Уровень звука эффектов</foleyVolume>
     <musicVolume>Уровень музыки</musicVolume>
-    <acceptSentLevels>Поделиться: принимать присланные миры</acceptSentLevels>
-    <autoReshareLevels>Поделиться: тем, что мне прислали</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Поделиться: автомат. скачивать миры</autoDownloadFavoriteLevels>
-    <checkForUpdates>Проверять обновления при запуске</checkForUpdates>
-    <sendInstrumentation>Собирать инфо об использовании </sendInstrumentation>
     <viewCodeOfConduct>Правила поведения</viewCodeOfConduct>
     <viewPrivacyStatement>Заявление о конфиденциальности </viewPrivacyStatement>
     <viewEULA>Лицензионное соглашение</viewEULA>
     <viewButtonLabel>Просмотр</viewButtonLabel>
-    <showIntroVideo>Показать видео при след. запуске</showIntroVideo>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Новые игры были добавлены в папку ваших загрузок. </challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Редактировать этот мир</edit>
@@ -517,12 +383,10 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Введите имя мира:</newNamePrompt>
     <saveChangesPrompt>Сохранить?</saveChangesPrompt>
     <deletePrompt>Удалить этот мир?</deletePrompt>
     <levelExported>Экспорт уровня: </levelExported>
     <logonPrompt>Введите ваше имя. Оно будет отображаться в графе Создатель для всех построенных вами миров</logonPrompt>
-    <reportAbusePrompt>Вы хотите сообщить об этом мире как об оскорбительном?</reportAbusePrompt>
     <save>Сохранить</save>
     <back>Назад</back>
     <ok>Ок</ok>
@@ -531,8 +395,6 @@
     <cancel>Отмена</cancel>
     <discard>Отменить</discard>
     <delete>Удалить</delete>
-    <quitKodu>Выйти из Kodu</quitKodu>
-    <resume>Возобновить</resume>
   </textDialog>
 
   <buttonAliasStrings>
@@ -929,15 +791,12 @@
     <noLabel>Пусто</noLabel>
     <create>Создать персонаж из этого примера</create>
     <choose>Выбрать</choose>
-    <noExamples>Для этого  объекта нет примеров. </noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Вставить</insert>
     <examples>Примеры</examples>
     <change>Изменить</change>
     <add>Добавить</add>
-    <remove>Удалить</remove>
     <group>группа</group>
     <groupDesc><![CDATA[Нажмите <a> для доп. опций...]]></groupDesc>
 
@@ -951,9 +810,7 @@
     <change>Изменить</change>
     <save>Сохранить</save>
     <cancel>Отмена</cancel>
-    <quickSave>Сохранить</quickSave>
     <name>Имя : </name>
-    <creator>Создатель : </creator>
     <description>Описание : </description>
     <version>в</version>
     <tags>Теги :</tags>
@@ -964,17 +821,9 @@
     <back>Назад</back>
     <incrementVersion>Увеличить &amp; сохр</incrementVersion>
 
-    <titleXbox>Сохранить мир</titleXbox>
-    <namePromptXbox>Введите имя для вашего мира. </namePromptXbox>
-    <creatorPromptXbox>Введите имя создателя. </creatorPromptXbox>
-    <descriptionPromptXbox>Введите описание. </descriptionPromptXbox>
-    <descriptionPromptPC>Щелкните и введите с клавиатуры описание мира. </descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>У вас должен быть подключен хотя бы один контроллер, чтобы вы могли играть с Kodu. Подключите контроллер. </noControllerMoron>
-    <noControllerAction>Продолжить</noControllerAction>
     <unPluggedMoron>Контроллер не подключен. Нажмите кнопку А, когда вы готовы продолжить.</unPluggedMoron>
     <unPluggedAction>Продолжить</unPluggedAction>
   </gamePadInputDialog>
@@ -1055,16 +904,6 @@
     
   </toast>
 
-  <error>
-    <xna2required>Kodu требует XNA версии 3.0.  Пожалуйста, установите обновления и попробуйте еще раз. </xna2required>
-    <outOfDiskSpace>Ошибка записи, может быть, недостаточно места на диске. Пожалуйста, очистите место на диске, прежде чем перезапустите Kodu.</outOfDiskSpace>
-  </error>
-
-  <terrainProcess>
-    <pack>Оптимизация  - подождите, пожалуйста</pack>
-    <unpack>Распаковка - подождите, пожалуйста</unpack>
-  </terrainProcess>
-
   <genres>
     <all>Все</all>
     <action>Акшн</action>
@@ -1090,23 +929,5 @@
     <downloads>Загрузки</downloads>
   </genres>
 
-  <shareFeedEvent>
-    <isJoiningFmt>{0} is joining.</isJoiningFmt>
-    <hasJoinedFmt>{0} has joined.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} has joined using an older version of Kodu and cannot share with you.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} has left.</hasLeftFmt>
-    <isDownloadingFmt>{0} is downloading '{1}' from {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} finished downloading '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} is invited.</invitedFmt>
-    <noOneInvited>No friends have been invited. Press &lt;B&gt; to invite your friends.</noOneInvited>
-    <startedSharingFmt>{0} started sharing '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} stopped sharing '{1}'.</stoppedSharingFmt>
-    <hostEntered>Host has joined.</hostEntered>
-    <waitingForHost>Waiting for host to join.</waitingForHost>
-    <levelSentToMeFmt>{0} sent you '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>You queued '{0}' for download by {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} already has '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>A Kodu update is available! Re-download Kodu to share with {0}.</updateAvailableFmt>
-  </shareFeedEvent>
-
 </Strings>
+

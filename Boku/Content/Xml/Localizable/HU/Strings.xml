@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Lufi</balloon>
     <bigYucca1>Fa</bigYucca1>
-    <bigYucca2>Fa</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Lőszer</bullet>
     <cloud>Felhő</cloud>
@@ -27,7 +26,6 @@
     <jet>Sugárhajtású repülő</jet>
     <light>Fény</light>
     <mine>Bánya</mine>
-    <missile>Rakéta</missile>
     <popsy>Popsy</popsy>
     <puck>Korong</puck>
     <pushPad>Nyomólap</pushPad>
@@ -48,7 +46,6 @@
     <wayPoint>Út</wayPoint>
     <windBlimp>Léghajó</windBlimp>
     <wisp>Lidérc</wisp>
-    <pipe>Cső</pipe>
     <pipestraight>Egyenes cső</pipestraight>
     <pipecross>Keresztcső</pipecross>
     <pipecorner>Sarokcső</pipecorner>
@@ -95,29 +92,14 @@
     <new>ÚJ VILÁG</new>
     <play>VILÁG BETÖLTÉSE</play>
     <import>IMPORTÁLÁS AZ ASZTALRÓL</import>
-    <importWorldsCommitButtonText>Világ(ok) betöltése</importWorldsCommitButtonText>
-    <learning>TANULÁS</learning>
-    <share>MEGOSZTÁS</share>
     <options>BEÁLLÍTÁSOK</options>
     <help>SÚGÓ</help>
     <exit>KILÉPÉS A KODUBÓL</exit>
-    <storageWarn>Kérjük, helyezd be újra a Memóriaegységet.  Nyomd meg az A gombot, ha a rendszer folytatásra kész.</storageWarn>
-    <storageAction> Folytatás</storageAction>
-    <storageFailed>Hiba az alap memóriatárolóban. Nem veszett el adat. Indítsd újra a Kodut.</storageFailed>
-    <storageFailedAction>Kilépés a Koduból</storageFailedAction>
-    <corruptStorageMessage>A kiválasztott tárolóeszköz töröttnek vagy sérültnek tűnik.  Kérjük, válassz másikat.</corruptStorageMessage>
-    <userChoseNoStorageMessage>A Kodunak szüksége van egy tárolóeszközre a futtatáshoz.  Kérjük, válassz egyet.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Úgy tűnik, a Kodu összeomlott.  Szeretnéd megpróbálni visszaállítani a világodat?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Jelenleg az alábbi felhasználóként vagy bejelentkezve: </webSignOutMessage0>
-    <webSignOutMessage1>.  Szeretnél kijelentkezni?</webSignOutMessage1>
-    <newWebSite>Helló!  Van egy új weboldalunk, ahol megoszthatod a világaidat.  Ha szeretnéd megnézni, kattints ide.</newWebSite>
-    <continueToMain>Kattints bárhova máshova, ha szeretnél a Főmenübe lépni.</continueToMain>
     <paused>Kodu szünteltetve.  Állítsd vissza a teljes szélességre a folytatáshoz.</paused>
   </mainMenu>
 
   <programming>
     <page>Oldal</page>
-    <defaultSayString></defaultSayString>
     <back>Vissza</back>
     <save>Mentés</save>
     <fullScreen>Teljes képernyő</fullScreen>
@@ -126,9 +108,6 @@
 
     <triggerAtBeginning>Illesztés meghallás közben.</triggerAtBeginning>
     <triggerAtEnd>Illesztés meghallás után.</triggerAtEnd>
-    
-    <titleXbox>Programozás</titleXbox>
-    <sayStringPromptXbox>Szöveg megadása</sayStringPromptXbox>
 
     <when>HA</when>
     <do>CSINÁLJA</do>
@@ -148,26 +127,12 @@
   <miniHub>
     <minihub>Főmenü</minihub>
     <emptyLevel>Új világ</emptyLevel>
-    <unlock>Teljes játék feloldása</unlock>
     <reset>Világ indítása</reset>
     <edit>Világ szerkesztése</edit>
     <save>Világom mentése</save>
     <load>Világ betöltése</load>
-    <sharing>Megosztás barátokkal</sharing>
-    <publish>Megosztás közösséggel</publish>
     <print>Szint kódjának nyomtatása</print>
-    <options>Beállítások</options>
     <quit>Kilépés a Főmenüből</quit>
-
-    <shareSuccessMessage>A világodat megosztottad a KoduGameLab és Socl. oldalakkal.   Lépj ezekre a weboldalakra, vagy a Közösség opciónál a „Világaim” lehetőségre a megosztott világok megtekintéséhez.</shareSuccessMessage>
-    <noSharingMessage>A megosztás jelenleg nem elérhető.</noSharingMessage>
-    <oldBuildMessage>A Kodu új verziója elérhető.  Kérjük, végezd el a frissítést, mielőtt a Közösség oldalra lépnél.</oldBuildMessage>
-    <newBuildMessage>A Kodu új verziója elérhető.  Kérjük, lépj ki és frissíts a jelenlegi verzióra.</newBuildMessage>
-
-    <signedInMessage>A megosztás a KoduGameLab és Socl. oldalon lesz közzé téve.  Az alábbi felhasználóként vagy bejelentkezve: </signedInMessage>
-    <signedOutMessage>A megosztás a KoduGameLab és Socl. oldalon lesz közzé téve.  Nem vagy bejelentkezve. Szeretnél bejelentkezni?</signedOutMessage>
-
-    <signedOutLikeCommentMessage>A kedvelések és hozzászólások a KoduGameLab és Socl. oldalon lesznek közzé téve.  Be kell jelentkezned.</signedOutLikeCommentMessage>
 
   </miniHub>
 
@@ -219,107 +184,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>BELÉPÉS A MEGOSZTÁSI SZOBÁBA</startSharing>
-    <withYourHomies>(először alul hívj meg barátokat)</withYourHomies>
-    <cmdInvite>MEGHÍVÁS</cmdInvite>
-    <cmdJoin>CSATLAKOZÁS</cmdJoin>
-    <cmdStart>INDÍTÁS</cmdStart>
-    <statusJoined>CSATLAKOZOTT</statusJoined>
-    <statusJoining>CSATLAKOZÁS...</statusJoining>
-    <statusJoinable>UGORJ BE!</statusJoinable>
-    <statusInvited>MEGHÍVOTT</statusInvited>
-    <statusSharing>MEGOSZTÁS</statusSharing>
-    <statusOffline>nem elérhető</statusOffline>
-    <presenceSharing>Megosztás</presenceSharing>
-    <presenceInvitedYou>Meghívott téged</presenceInvitedYou>
-    <presenceAtShareHub>A megosztási hubon</presenceAtShareHub>
-    <presenceConnectedToYou>Csatlakozott hozzád</presenceConnectedToYou>
-    <messageOpeningSharingRoom>A megosztási szobába belépés folyamatban, kérjük várj...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Meghívási képernyő megnyitása folyamatban, kérjük várj...</messageOpeningInviteGuide>
-
-    <invite>Hívd meg a barátaidat, hogy ők is osszanak meg tartalmakat veled (vagy csatlakozz egy már létező munkamenethez)</invite>
-    <friend>barát</friend>
-    <friends>barátok</friends>
-    <invited>meghívott</invited>
-    <start>Ha kész vagy kattints a &lt;start&gt; gombra a megosztási munkamenet indításához.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>HELYI</localTitle>
-    <sharingTitle>MEGOSZTÁS</sharingTitle>
 
     <noMatch>Egy világ sem felel meg a keresésednek</noMatch>
     <noLevels>Nincs világ találat</noLevels>
     <searching>Keresés...</searching>
-    <waitingForOthers>Várakozás a többiekre...</waitingForOthers>
-    <yourHost>A te állomásod:</yourHost>
-    <gamerCountFmt>Megosztás {0} játékossal</gamerCountFmt>
-
-    <myWorldsTab>Világaim</myWorldsTab>
-    <starterWorldsTab>Induló világok</starterWorldsTab>
-    <downloadsTab>Letöltések</downloadsTab>
-    <missionsTab>Küldetések</missionsTab>
-
-    <deleteWorld>Világ törlése</deleteWorld>
-    <oldSortBy>Rendezés </oldSortBy>
-    <world>Világ</world>
-    <oldCreator>Létrehozó</oldCreator>
     <date>Dátum</date>
-    <worldCount> Világ</worldCount>
-    <worldsCount> Világok</worldsCount>
-    <separator>|</separator>
 
     <title>CÍM</title>
     <tags>Címkék</tags>
     <creator>LÉTREHOZÓ</creator>
     <description>LEÍRÁS</description>
-    <rating>ÉRTÉKELÉS</rating>
-    <vote>SZAVAZÁS</vote>
-    <share>Megosztás</share>
-    <unshare>Megosztás megszüntetése</unshare>
     <editTags>Címkék szerkesztése</editTags>
-    <sendTo>Küldés neki &gt;</sendTo>
     <delete>Törlés</delete>
-    <like>Tetszik</like>
-    <comments>Hozzászólások</comments>
-    <signInToComment>Bejelentkezés hozzászóláshoz</signInToComment>
-    <addAComment>Hozzászólás hozzáadása</addAComment>
-    <noComments>Legyél az első hozzászóló!</noComments>
-    <commentBy>Hozzászólást írta:</commentBy>
-    <signedInAs>Bejelentkezve mint:</signedInAs>
     <sortBy>Rendezés:</sortBy>
-    <showOnly>Mutat:</showOnly>
     <authoredBy>szerző:</authoredBy>
-    <actions>Műveletek</actions>
     <playLevel>Játék</playLevel>
     <editLevel>Szerkesztés</editLevel>
     <export>Exportálás</export>
     <exportDialogTitle>Hová szeretnéd exportálni a fájlt?</exportDialogTitle>
     <exportMultiDialogTitle>Hová szeretnéd exportálni a fájlt (az összes csatolt szintet beleértve)?</exportMultiDialogTitle>
-    <exportPackageString>[Csomag]</exportPackageString>
     <videoOut>Videó kimenet</videoOut>
-    <download>Letöltés</download>
-    <downloads>Letöltések</downloads>
     <attach>Csatolás</attach>
     <back>Vissza</back>
-    <scroll>GÖRGETÉS B/J</scroll>
-    <moreLikeThis>TÖBB ILYET</moreLikeThis>
-    <previousPage><![CDATA[< Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <thumbsUp>Tetszik &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Nem tetszik &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Jelentés &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Jelölés megszüntetése &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Megtekintés Socl-on </viewOnSocl>
-    <viewOnKoduGameLab> Megtekintés KoduGameLab-on </viewOnKoduGameLab>
-
-    <tag>Címke</tag>
-    <puzzle>Kirakójáték</puzzle>
-    <adventure>Kaland</adventure>
-    <other>Egyéb</other>
-
-    <showSharing>Barátok</showSharing>
     <showMyWorlds>Világaim</showMyWorlds>
     <showDownloads>Letöltések</showDownloads>
     <showLessons>Feladatok</showLessons>
@@ -330,30 +220,18 @@
     <sortDate>Dátum</sortDate>
     <sortCreator>Létrehozó</sortCreator>
     <sortTitle>Cím</sortTitle>
-    <sortRating>Értékelés</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Bezárod a megosztási szobát? Az összes felhasználó el fog indulni.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Elhagyod a megosztási szobát? A függőben lévő letöltések törlésre kerülnek.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>A megosztási szoba be van zárva. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Világ betöltése folyamatban, kérjük várj...</loadingLevelMessage>
     <deletingLevelMessage>Világ törlése folyamatban, kérjük várj...</deletingLevelMessage>
-    <exportingLevelMessage>Világ exportálása folyamatban, kérjük várj...</exportingLevelMessage>
 
     <levelNotFirstMessage>Ez a szint más hozzá kapcsolódó szinteket is tartalmaz.  Szeretnéd betölteni a lánc első szintjét?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Ez a szint egy olyan lánc része, amely tartalmaz néhány hibás hivatkozást - néhány szintnél lehetséges, hogy a hivatkozás nem működik megfelelően.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Ez a szint már egy túl hosszú, kapcsolódó szintű lánc része.  Továbbiak nem kapcsolhatók hozzá, először el kell távolítani néhány szintet.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Nem lehet körkörös szintű kapcsolatokat létrehozni.  Kérjük, a hivatkozást egy olyan szintre add meg, amely még nincs ebben a láncban.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Ez a szint már rendelkezik hivatkozással.  Ha folytatod, a korábbi hivatkozás törlésre kerül.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>A rendszer új nevet vagy verziót észlelt. Szeretnéd megtartani a hivatkozásokat más szintekhez? A „Nem” opció kiválasztásával törlésre kerül minden a szintre mutató és as szintről induló hivatkozás.</preserveLinksMessage>
     <brokenLevelExportMessage>Ez a szint hibás hivatkozásokat tartalmaz.  Kérjük, az exportálás előtt szerkeszd a szintet és frissítsd vagy távolítsd el a hivatkozásokat.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Ez a szint hibás hivatkozásokat tartalmaz.  Kérjük, megosztás előtt szerkeszd a szintet és frissítsd vagy távolítsd el a hivatkozásokat.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Ez a szint már hozzá van kapcsolva csatolt szintekhez.  Az összes csatolt szint letöltve.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Ez a szint hozzá van kapcsolva csatolt szintekhez.  A megosztással az összes csatolt szint is megosztásra kerül. Folytatod?</confirmLinkedShareMessage>
-    
-    <sendToAll>Elküldés mindenkinek</sendToAll>
-
-    <updateAvailableMessageFmt>Kodu Game Lab frissítés elérhető! A {0}-val való megosztáshoz ki kell lépned és újra le kell töltened a Kodut.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -362,30 +240,12 @@
     <previousLevelNotFound>Az „Előző szint” csempe végrehajtásra került, de a szintre nem mutat hivatkozás egy másik szintről (vagy a hivatkozás érvénytelen).  Kérjük, frissítsd a hivatkozást vagy próbáld meg újra letölteni a szintet.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Világ kiválasztása</title>
-    <attach>Csatolás</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Kijelentkeztél</clientSignedOut>
-    <hostEndedSession>Az állomás befejezte a munkamenetet</hostEndedSession>
-    <removedByHost>Az állomás eltávolított téged</removedByHost>
-    <disconnected>Leválasztva</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Példa</sampleTool>
-    <paintMaterialTool>Anyag módosítása</paintMaterialTool>
     <heightMapTool>Emel/csökkent</heightMapTool>
-    <deleteTool>Anyag törlése</deleteTool>
     <noiseTool>Durva/sima</noiseTool>
-    <hillTool>Domb</hillTool>
-    <minMaxTool>Vízszintes</minMaxTool>
     <levelTool>Vízszintes</levelTool>
     <addTool>Anyag</addTool>
     <waterAdd>Víz</waterAdd>
-    <roadTool>Vízszintes út</roadTool>
     <delObjTool>Dolgok törlése</delObjTool>
     <tooManyLights>Nem adhatsz hozzá másik fényt.  Csak 8 fényed lehet világonként.</tooManyLights>
     <balloonText>&lt;y&gt; Program &lt;a&gt; Felvétel</balloonText>
@@ -487,9 +347,7 @@
 
   <editObjectParams>
     <help>Súgó</help>
-    <ok>OK</ok>
     <back>Vissza</back>
-    <moreInfo>További információért nyomd meg az &lt;y&gt; gombot.</moreInfo>
     <pushRange>Nyomd meg a Tartomány gombot</pushRange>
     <pushStrength>Nyomd meg az Erősség gombot</pushStrength>
     <lightrange>Fénytartomány</lightrange>
@@ -499,7 +357,6 @@
     <maxCreated>Max. létrehozott</maxCreated>
     <mute>Néma</mute>
     <stayAboveWater>Víz felett marad</stayAboveWater>
-    <loudness>Hangosság</loudness>
     <hearing>Hallás</hearing>
     <nearByDistance>Bezárás tartományonként</nearByDistance>
     <farAwayDistance>Messzi tartomány</farAwayDistance>
@@ -518,7 +375,6 @@
     <verticalSpeedMultiplier>Függőleges sebesség szorzója</verticalSpeedMultiplier>
     <bounciness>Visszapattanási képesség</bounciness>
     <friction>Súrlódás</friction>
-    <memoryLifetime>Memória élettartama</memoryLifetime>
 
     <blipDamage>Lövedék sérülése</blipDamage>
     <blipReloadTime>Lövedék újratöltési ideje</blipReloadTime>
@@ -543,11 +399,6 @@
     <displayLOS>Hibakeresés vonalaktól az akadályokig</displayLOS>
     <displayLOP>Kép és hang vonalak hibakeresése</displayLOP>
 
-    <cameraFollow>Kamera követési mód</cameraFollow>
-    <cameraFollowUserControlled>Csak ha a felhasználó vezérli</cameraFollowUserControlled>
-    <cameraFollowAlways>Mindig</cameraFollowAlways>
-    <cameraFollowNever>Soha</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -565,31 +416,19 @@
     <invertXAxis>Kar átakakítása a robot forgatásához:</invertXAxis>
     <invertCamY>Kar átalakítása a kamera elforgatásához:</invertCamY>
     <invertCamX>Kar átalakítása a kamera fordításához:</invertCamX>
-    <overscan>Túlpásztázás %</overscan>
     <terrainSpeed>Terep szerkesztési sebessége</terrainSpeed>
     <uiVolume>Felhasználói felület hangereje</uiVolume>
     <foleyVolume>Effektek hangereje</foleyVolume>
     <musicVolume>Zene hangereje</musicVolume>
-    <acceptSentLevels>Megosztás: Elküldött világok elfogadása</acceptSentLevels>
-    <autoReshareLevels>Megosztás: Világok automatikus újra megosztása</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Megosztás: Kedvencek automatikus letöltése</autoDownloadFavoriteLevels>
-    <checkForUpdates>Frissítések keresése indításkor</checkForUpdates>
-    <sendInstrumentation>Felhasználói információk összegyűjtése</sendInstrumentation>
     <viewCodeOfConduct>Magatartási kódex</viewCodeOfConduct>
     <viewPrivacyStatement>Adatvédelmi nyilatkozat</viewPrivacyStatement>
     <viewEULA>Végfelhasználói licenc megállapodás</viewEULA>
     <viewButtonLabel>Nézet</viewButtonLabel>
-    <showIntroVideo>Videó megjelenítése a következő indításnál</showIntroVideo>
-    <persistWebLogin>Weboldalra való bejelentkezés megjegyzése</persistWebLogin>
     <showTutorialDebug>Oktatóprogram hibakeresési információinak mutatása</showTutorialDebug>
     <changeLanguageMessage>A nyelv módosításához ki kell lépni és a Kodut újra kell indítani.  Szeretnél kilépni a Koduból?</changeLanguageMessage>
     <noContinue>Nem, folytatom</noContinue>
     <yesQuitKodu>Igen, kilépek a Koduból</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Új kihívások kerültek hozzáadásra a Letöltések mappádhoz.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>A világ szerkesztése</edit>
@@ -599,14 +438,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Add meg az új világ nevét:</newNamePrompt>
     <saveChangesPrompt>Mented a módosításokat?</saveChangesPrompt>
     <deletePrompt>Törlöd a világot?</deletePrompt>
     <deleteLinkedPrompt>Ez a világ más szintekhez van kapcsolva.  A törlés megszünteti ezeket a hivatkozásokat.  Folytatod?</deleteLinkedPrompt>
     <linkedLevelExport>Ez a világ más szintekhez van kapcsolva.  Az összes kapcsolódó szint exportálásra kerül.</linkedLevelExport>
     <levelExported>Szint exportálva ide: </levelExported>
     <logonPrompt>Add meg a felhasználóneved.  Ez mint „Létrehozó” lesz megadva a szinteken.</logonPrompt>
-    <reportAbusePrompt>Szeretnéd ezt a szintet nem kívántként jelenteni?</reportAbusePrompt>
     <save>Mentés</save>
     <back>Vissza</back>
     <ok>OK</ok>
@@ -615,13 +452,7 @@
     <cancel>Mégsem</cancel>
     <discard>Elvetés</discard>
     <delete>Törlés</delete>
-    <quitKodu>Kilépés a Koduból</quitKodu>
-    <resume>Folytatás</resume>
-    <upload>Feltöltés</upload>
-    <uploadAnonymous>Névtelen</uploadAnonymous>
-    <signIn>Bejelentkezés</signIn>
     <signOut>Kijelentkezés</signOut>
-    <changeUser>Felhasználóváltás</changeUser>
     <yes>Igen</yes>
     <no>Nem</no>
   </textDialog>
@@ -1091,15 +922,12 @@
     <noLabel>Üres</noLabel>
     <create>Példa karakter létre létrehozása</create>
     <choose>Választás</choose>
-    <noExamples>Nincs példa ehhez a tárgyhoz.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Beillesztés</insert>
     <examples>Példák</examples>
     <change>Módosítás</change>
     <add>Hozzáadás</add>
-    <remove>Eltávolítás</remove>
     <group>csoport</group>
     <groupDesc><![CDATA[Nyomd meg az <a> gombot további...]]></groupDesc>
 
@@ -1113,9 +941,7 @@
     <change>Módosítás</change>
     <save>Mentés</save>
     <cancel>Mégsem</cancel>
-    <quickSave>Mentés</quickSave>
     <name>Név: </name>
-    <creator>Létrehozó: </creator>
     <description>Leírás: </description>
     <version>v</version>
     <tags>Címkék:</tags>
@@ -1126,17 +952,9 @@
     <back>Vissza</back>
     <incrementVersion>Növelés és mentés</incrementVersion>
 
-    <titleXbox>Világ mentése</titleXbox>
-    <namePromptXbox>Adj új nevet a világodnak.</namePromptXbox>
-    <creatorPromptXbox>Add meg a világod létrehozójának nevét.</creatorPromptXbox>
-    <descriptionPromptXbox>Adj meg leírást a világodhoz.</descriptionPromptXbox>
-    <descriptionPromptPC>Kattints ide és a billentyűzet segítségével írj leírást a világodhoz.</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>A Kodu játék indításához legalább egy vezérlőt csatlakoztatni kell. Kérjük, csatlakoztass egy vezérlőt.</noControllerMoron>
-    <noControllerAction> Folytatás</noControllerAction>
     <unPluggedMoron>A vezérlő kihúzódott. A folytatáshoz nyomd meg az A gombot.</unPluggedMoron>
     <unPluggedAction> Folytatás</unPluggedAction>
   </gamePadInputDialog>
@@ -1187,21 +1005,10 @@
     
   </toast>
 
-  <error>
-    <xna2required>Az XNA 3.0 verziójú Kodu szükséges a futtatáshoz.  Kérjük, telepítsd a frissítést és próbáld újra.</xna2required>
-    <outOfDiskSpace>Hiba a mentéskor, lehetséges, hogy kevés hely van a lemezen.  A Kodu újraindítása előtt törléssel szabadíts fel helyet a lemezen.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 megfelelőség</noncomplianttouch_title>
     <noncomplianttouch>Az észlelt érintőképernyős eszköz nem kompatibilis a Windows 8 rendszerrel, ezért lehetséges, hogy nem pontosan fogja felismerni a Kodu érintéses kézmozdulatait. Kérjük, kompatibilis eszközt használj, vagy térj vissza más beviteli módszerre, ha az eszköz nem megfelelően reagál az érintéses kézmozdulatokra.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>Adatok optimalizálása - Kérjük várj</pack>
-    <unpack>Adatok kicsomagolása - Kérjük várj</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Összes</all>
@@ -1228,24 +1035,5 @@
     <myWorlds>Világaim</myWorlds>
     <downloads>Letöltések</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} csatlakozása folyamatban.</isJoiningFmt>
-    <hasJoinedFmt>{0} csatlakozott.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} csatlakozott, de a Kodu régebbi verzióját használja, nem tud semmit megosztani veled.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} elhagyta a csoportot.</hasLeftFmt>
-    <isDownloadingFmt>{0} az alábbit tölti le &apos;{1}&apos; innen {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} befejezte a(z) &apos;{1}&apos; letöltését.</finishedDownloadingFmt>
-    <invitedFmt>{0} meghívót kapott.</invitedFmt>
-    <noOneInvited>Nem hívtál meg barátokat. Barátok meghívásához nyomd meg a &lt;B&gt; gombot.</noOneInvited>
-    <startedSharingFmt>{0} elkezdte a(z) &apos;{1}&apos; megosztását.</startedSharingFmt>
-    <stoppedSharingFmt>{0} leállította a(z) &apos;{1}&apos; megosztását.</stoppedSharingFmt>
-    <hostEntered>Az állomás csatlakozott.</hostEntered>
-    <waitingForHost>Várakozás az állomás csatlakozására.</waitingForHost>
-    <levelSentToMeFmt>{0} ezt küldte neked: &apos;{1}&apos;.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>A(z) &apos;{0}&apos; sorba állítottad az {1} általi letöltésre.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} már rendelkezik ezzel: &apos;{0}&apos;.</levelSendRejectedFmt>
-    <updateAvailableFmt>Kodu frissítés elérhető! Töltsd le újra a Kodut, hogy megosztasd vele: {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

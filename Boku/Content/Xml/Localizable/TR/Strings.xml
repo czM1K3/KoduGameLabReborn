@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Balon</balloon>
     <bigYucca1>Ağaç</bigYucca1>
-    <bigYucca2>Ağaç</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Cephane</bullet>
     <cloud>Bulut</cloud>
@@ -27,7 +26,6 @@
     <jet>Jet</jet>
     <light>Işık</light>
     <mine>Mayın</mine>
-    <missile>Füze</missile>
     <popsy>Cici</popsy>
     <puck>Disk</puck>
     <pushPad>Böcek</pushPad>
@@ -48,7 +46,6 @@
     <wayPoint>Patika</wayPoint>
     <windBlimp>Zeplin</windBlimp>
     <wisp>Ufaklık</wisp>
-    <pipe>Boru</pipe>
     <pipestraight>Düz Boru</pipestraight>
     <pipecross>Kesişen Boru</pipecross>
     <pipecorner>Dirsek Boru</pipecorner>
@@ -95,31 +92,14 @@
     <new>YENİ DÜNYA</new>
     <play>DÜNYA YÜKLE</play>
     <import>MASA ÜSTÜNDEN İTHAL ET</import>
-    <importWorldsCommitButtonText>Dünya(lar) Yükle</importWorldsCommitButtonText>
-    <learning>ÖĞRENME</learning>
-    <share>PAYLAŞ</share>
     <options>SEÇENEKLER</options>
     <help>YARDIM</help>
     <exit>KAPAT</exit>
-    <storageWarn>Lütfen bellek birimini yeniden tak. Hazır olduğunda devam etmek için A tuşuna bas.</storageWarn>
-    <storageAction> Devam Et</storageAction>
-    <storageFailed>
-      Temel bellek depolama içinde bir hata oluştu. Veri kaybı olmadı. Lütfen Kodu'yu yeniden başlat.
-    </storageFailed>
-    <storageFailedAction>Kodu'dan Çık</storageFailedAction>
-    <corruptStorageMessage>Seçtiğiniz depolama aygıtı bozuk gibi görünüyor. Lütfen başka bir tane seçin.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu çalışmak için bir depolama aygıtına ihtiyaç duymaktadır. Lütfen bir tane seç.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Görünüşe göre Kodu çöktü. Yarattığın dünyayı kurtarmak istermisin?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Şu kişi olarak giriş yaptın: </webSignOutMessage0>
-    <webSignOutMessage1>. Çıkış yapmak ister misin?</webSignOutMessage1>
-    <newWebSite>Hey! Dünyanı paylaşabileceğin yeni bir web sitemiz var. Ziyaret etmek için burayı tıkla.</newWebSite>
-    <continueToMain>Ana Menü'ye gitmek için herhangi bir yeri tıkla.</continueToMain>
     <paused>Kodu duraklatıldı. Devam etmek için tam genişliğe geri yükle.</paused>
   </mainMenu>
 
   <programming>
     <page>Sayfa</page>
-    <defaultSayString></defaultSayString>
     <back>Geri</back>
     <save>Kaydet</save>
     <fullScreen>Tam ekran</fullScreen>
@@ -128,9 +108,6 @@
 
     <triggerAtBeginning>Duyar duymaz denkleştir.</triggerAtBeginning>
     <triggerAtEnd>Ben duyduktan sonra denkleştir.</triggerAtEnd>
-    
-    <titleXbox>Programlama</titleXbox>
-    <sayStringPromptXbox>Metin Gir</sayStringPromptXbox>
 
     <when>EĞER</when>
     <do>YAP</do>
@@ -150,24 +127,12 @@
   <miniHub>
     <minihub>Ana Menü</minihub>
     <emptyLevel>Yeni Dünya</emptyLevel>
-    <unlock>Oyunun tamamının kilidini aç</unlock>
     <reset>Dünyayı Oyna</reset>
     <edit>Dünyayı Düzenle</edit>
     <save>Dünyayı Kaydet</save>
     <load>Dünyayı Yükle</load>
-    <sharing>Arkadaşlarınla paylaş</sharing>
-    <publish>Topluluk ile paylaş</publish>
     <print>Seviye için kod yazdır.</print>
-    <options>Seçenekler</options>
     <quit>Ana Menüye Dön</quit>
-
-    <shareSuccessMessage>Dünyan KoduGameLab ve Socl'da paylaşıldı. Bu websitelerine ya da Topluluk altındaki "Benim Dünyalarım" kısmına gidip paylaştığın dünyaları görebilirsin.</shareSuccessMessage>
-    <noSharingMessage>Paylaşım şu anda kullanılamaz.</noSharingMessage>
-    <oldBuildMessage>Kodu'nun yeni bir versiyonu çıktı.Topluluk sitesine giriş yapmadan önce Kodu'yu yükselt.</oldBuildMessage>
-    <newBuildMessage>Kodu'nun yeni bir versiyonu mevcuttur. Lütfen çıkış yapıp yeni versiyona yükselt.</newBuildMessage>
-
-    <signedInMessage>Paylaşım KoduGameLab ve Socl'a yayınlayacak. Şu olarak oturmu açtın:  </signedInMessage>
-    <signedOutMessage>Paylaşım KoduGameLab ve Socl'a yayınlanacak. Giriş yapmadın. Giriş yapmak ister misin?</signedOutMessage>
     
   </miniHub>
 
@@ -219,100 +184,32 @@
 
   <shareHub>
     <appName>Kodu Oyun Laboratuarı</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>PAYLAŞIM ODASINA GİR</startSharing>
-    <withYourHomies>(Önce aşağıdaki arkadaşlarını davet et)</withYourHomies>
-    <cmdInvite>DAVET ET</cmdInvite>
-    <cmdJoin>KATIL</cmdJoin>
-    <cmdStart>BAŞLAT</cmdStart>
-    <statusJoined>KATILDI</statusJoined>
-    <statusJoining>KATILIYOR</statusJoining>
-    <statusJoinable>İÇERİ ATLA!</statusJoinable>
-    <statusInvited>DAVET EDİLDİ</statusInvited>
-    <statusSharing>PAYLAŞIYOR</statusSharing>
-    <statusOffline>çevrimdışı</statusOffline>
-    <presenceSharing>Paylaşıyor</presenceSharing>
-    <presenceInvitedYou>Seni Davet Etti</presenceInvitedYou>
-    <presenceAtShareHub>Share Hub üzerinde</presenceAtShareHub>
-    <presenceConnectedToYou>Sana Bağlandı</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Paylaşım odasına giriliyor, lütfen bekle...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Davet ekranı açılıyor, lütfen bekle...</messageOpeningInviteGuide>
-
-    <invite>Seninle paylaşmaları için (ya da mevcut oturuma katılmaları için) arkadaşlarını davet et</invite>
-    <friend>arkadaş</friend>
-    <friends>arkadaşlar</friends>
-    <invited>davet etti</invited>
-    <start>Hazır olduğunda, paylaşım oturumunu başlatmak için Start'a &lt;start&gt; bas.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>YEREL</localTitle>
-    <sharingTitle>PAYLAŞIYOR</sharingTitle>
 
     <noMatch>Aramanda eşleşen bir dünya yok</noMatch>
     <noLevels>Hiç dünya bulunmadı</noLevels>
     <searching>Aranıyor...</searching>
-    <waitingForOthers>Başkaları bekleniyor...</waitingForOthers>
-    <yourHost>Ev sahibin:</yourHost>
-    <gamerCountFmt>{0} adet oyuncuyla paylaşılıyor</gamerCountFmt>
-
-    <myWorldsTab>Benim Dünyalarım</myWorldsTab>
-    <starterWorldsTab>Başlangıç Dünyaları</starterWorldsTab>
-    <downloadsTab>İndirme Sayısı</downloadsTab>
-    <missionsTab>Görevler</missionsTab>
-
-    <deleteWorld>Dünyayı Sil</deleteWorld>
-    <oldSortBy>Şuna göre sırala </oldSortBy>
-    <world>Dünya</world>
-    <oldCreator>Yaratıcı</oldCreator>
     <date>Tarih</date>
-    <worldCount> Dünya</worldCount>
-    <worldsCount> Dünyalar</worldsCount>
-    <separator>|</separator>
 
     <title>BAŞLIK</title>
     <tags>Etiketler</tags>
     <creator>YARATICI</creator>
     <description>AÇIKLAMA</description>
-    <rating>DEĞERLENDİRME</rating>
-    <vote>OY VER</vote>
-    <share>Paylaş</share>
-    <unshare>Paylaşımı Kaldır</unshare>
     <editTags>Etiketleri Düzenle</editTags>
-    <sendTo>Şuna Gönder &gt;</sendTo>
     <delete>Sil</delete>
     <sortBy>Sırala:</sortBy>
-    <showOnly>Göster:</showOnly>
     <authoredBy>tarafından</authoredBy>
-    <actions>Eylemler</actions>
     <playLevel>Oyna</playLevel>
     <editLevel>Düzenle</editLevel>
     <export>Dışa Aktar</export>
     <exportDialogTitle>Dosyalarını nereye aktarmak istersin?</exportDialogTitle>
     <exportMultiDialogTitle>Dosyanı nereye aktarmak istersin(tüm bağlı düzeyler dahil)?</exportMultiDialogTitle>
-    <exportPackageString>[Paket]</exportPackageString>
     <videoOut>Video Çıkışı</videoOut>
-    <download>İndir</download>
-    <downloads>İndirme Sayısı</downloads>
     <attach>Ekle</attach>
     <back>Geri</back>
-    <scroll>KAYDIR SOL/SAĞ</scroll>
-    <moreLikeThis>BUNUN GİBİ BAŞKA</moreLikeThis>
-    <previousPage><![CDATA[< Sayfa]]></previousPage>
-    <nextPage><![CDATA[Sayfa >]]></nextPage>
-    <thumbsUp>Beğen &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Beğenme &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Bildir&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>İşaretlemeyi Kaldır &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Socl'da görüntüle </viewOnSocl>
-    <viewOnKoduGameLab> KoduGameLab'da gör </viewOnKoduGameLab>
-
-    <tag>Etiket</tag>
-    <puzzle>Bulmaca</puzzle>
-    <adventure>Macera</adventure>
-    <other>Diğer</other>
-
-    <showSharing>Arkadaşlar</showSharing>
     <showMyWorlds>Benim Dünyalarım</showMyWorlds>
     <showDownloads>İndirim Sayısı</showDownloads>
     <showLessons>Dersler</showLessons>
@@ -323,19 +220,12 @@
     <sortDate>Tarih</sortDate>
     <sortCreator>Yaratıcı</sortCreator>
     <sortTitle>Başlık</sortTitle>
-    <sortRating>Oy ver</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Paylaşım odası kapansın mı? Tüm kullanıcılar çıkarılacak.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Paylaşım odasından ayrılıyor musun? Devam eden bütün indirmeler iptal olacak.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Paylaşım odası kapatıldı. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Dünya Yükleniyor, Lütfen Bekle...</loadingLevelMessage>
     <deletingLevelMessage>Dünya Siliniyor, Lütfen Bekle...</deletingLevelMessage>
-    <exportingLevelMessage>Dünya Dışa Aktarılıyor, Lütfen Bekle...</exportingLevelMessage>
 
     <levelNotFirstMessage>Bu seviyede ona bağlanan başka seviyeler var. Sıradaki ilk seviyeyi eklemek ister misin?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Bu seviye bazı bozuk linkler barındıran bir zincirin parçası-bazı seviyeler düzgün şekilde bağlanamayabilir.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Bu seviye zaten bir çok uzun bir bağlantılı seviye zincirinin parçasıdır. Bazı seviyeleri silmeden daha fazla bağlantı yapamazsın.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Dairesel seviyede bağlantı yapamazsın. Lütfen bu zincirde bulunmayan bir seviyeye bağlantı yap.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Bu seviyeye bağlantı yapılmış. Devam edersen önceki seviye kaldırılacak.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Yeni İsim veya Versiyon tespit edildi.
@@ -344,11 +234,6 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <brokenLevelExportMessage>Bu seviye kırık linkler barındırıyor. Lütfen dışarı aktarmadan önce seviyeyi düzenle ve bağlantıları güncelle ve seviyeyi düzenle.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Bu seviye kırık linkler barındırıyor. Lütfen paylaşmadan önce seviyeyi düzenle ve bağlantıları güncelle ve seviyeyi düzenle.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Bu seviye bağlı linkler bulunduruyordu. Bütün bağlı seviyeler indirildi.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Bu seviye bağlantılı seviyeler bulunduruyordu. Bu seviye paylaşmak ona bağlantılı bütün seviyeleri de paylaşacak. Devam edilsin mi?</confirmLinkedShareMessage>
-    
-    <sendToAll>Herkese Gönder</sendToAll>
-
-    <updateAvailableMessageFmt>Kodu Game Lab güncellemesi kullanıma hazır! {0} ile paylaşmak için, çıkış yapıp Kodu'yu tekrar indirmelisin.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -357,30 +242,12 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <previousLevelNotFound>Bir "Önceki Seviye" karo komutu yerine getirildi, ancak bu seviye başka bir seviyeden link almıyor(ya da link geçersiz). Lütfen linki güncelle ya da seviyeyi tekrar indirmeyi dene.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Dünya Seç</title>
-    <attach>Ekle</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Oturum kapatıldı</clientSignedOut>
-    <hostEndedSession>Oturum karşı taraf tarafından sona erdirildi</hostEndedSession>
-    <removedByHost>Karşı taraf seni uzaklaştırdı</removedByHost>
-    <disconnected>Bağlantı kesildi</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Örnek</sampleTool>
-    <paintMaterialTool>Malzeme Değiştir</paintMaterialTool>
     <heightMapTool>Kaldır/İndir</heightMapTool>
-    <deleteTool>Malzemeyi Sil</deleteTool>
     <noiseTool>Sert/Yumuşak</noiseTool>
-    <hillTool>Tepe</hillTool>
-    <minMaxTool>Seviye</minMaxTool>
     <levelTool>Seviye</levelTool>
     <addTool>Malzeme</addTool>
     <waterAdd>Su</waterAdd>
-    <roadTool>Patikayı Düzle</roadTool>
     <delObjTool>Nesneleri Sil</delObjTool>
     <tooManyLights>Üzgünüz, ama başka ışık ekleyemezsin. Dünya başına sadece 8 ışık koyabilirsin.</tooManyLights>
     <balloonText>
@@ -488,9 +355,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
 
   <editObjectParams>
     <help>Yardım</help>
-    <ok>Tamam</ok>
     <back>Geri</back>
-    <moreInfo>Daha fazla bilgi için &lt;y&gt; tuşuna bas.</moreInfo>
     <pushRange>İtme Menzili</pushRange>
     <pushStrength>İtme Gücü</pushStrength>
     <lightrange>Işık Menzili</lightrange>
@@ -500,7 +365,6 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <maxCreated>En Fazla Hazırlandı</maxCreated>
     <mute>Sesi Kapat</mute>
     <stayAboveWater>Suyun Üstünde Kal</stayAboveWater>
-    <loudness>Ses gücü</loudness>
     <hearing>İşitme</hearing>
     <nearByDistance>Yakın Mesafe</nearByDistance>
     <farAwayDistance>Uzak Mesafe</farAwayDistance>
@@ -518,7 +382,6 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <verticalSpeedMultiplier>Dikey Hız Çarpanı</verticalSpeedMultiplier>
     <bounciness>Zıplama Oranı</bounciness>
     <friction>Sürtünme</friction>
-    <memoryLifetime>Bellek Ömrü</memoryLifetime>
 
     <blipDamage>Fişek Hasarı</blipDamage>
     <blipReloadTime>Fişek Yükleme Zamanı</blipReloadTime>
@@ -543,11 +406,6 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <displayLOS>Satırlardan Engellere Hata Ayıkla</displayLOS>
     <displayLOP>Işık ve Ses Satırlarında Hata Ayıkla</displayLOP>
 
-    <cameraFollow>Kamera Takip Modu</cameraFollow>
-    <cameraFollowUserControlled>Sadece Kullanıcı Kontrolündeyse</cameraFollowUserControlled>
-    <cameraFollowAlways>Her Zaman</cameraFollowAlways>
-    <cameraFollowNever>Asla</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -571,28 +429,16 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <invertCamX>
       Kamera Çevirme Çubuğunu Ters Çevir:
     </invertCamX>
-    <overscan>Üst Tarama %</overscan>
     <terrainSpeed>Arazi Düzenleme Hızı</terrainSpeed>
     <uiVolume>Kullanıcı Arayüz Hızı</uiVolume>
     <foleyVolume>Efektler Ses Ayarı</foleyVolume>
     <musicVolume>Müzik Ses Ayarı</musicVolume>
-    <acceptSentLevels>Paylaşım: Gönderilen Dünyaları Kabul Et</acceptSentLevels>
-    <autoReshareLevels>Paylaşım: Dünyaları Kendiliğinden Paylaş</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Paylaşım: Favorileri Kendiliğinden İndir</autoDownloadFavoriteLevels>
-    <checkForUpdates>Başlangıçta Güncelleştirmeleri Denetle</checkForUpdates>
-    <sendInstrumentation>Kullanıcı Bilgisi Topla</sendInstrumentation>
     <viewCodeOfConduct>Kullanım Kuralları</viewCodeOfConduct>
     <viewPrivacyStatement>Gizlilik Bildirimi</viewPrivacyStatement>
     <viewEULA>Son Kullanıcı Lisans Sözleşmesi</viewEULA>
     <viewButtonLabel>Görünüm</viewButtonLabel>
-    <showIntroVideo>Bir Sonraki Başlangıçta Video Göster</showIntroVideo>
-    <persistWebLogin>Web sitesi girişini hatırla</persistWebLogin>
     <showTutorialDebug>Eğitim hata ayıklama bilgilerini yükle.</showTutorialDebug>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>İndirilenler klasörüne yeni davetler eklenmiştir.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Bu Dünyayı Düzenle</edit>
@@ -602,14 +448,12 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Yeni dünya ismini gir:</newNamePrompt>
     <saveChangesPrompt>Değişiklikleri Kaydet?</saveChangesPrompt>
     <deletePrompt>Bu dünyayı sil?</deletePrompt>
     <deleteLinkedPrompt>Bu dünya diğer seviyelere bağlıdır. Bu dünyayı silmek bağlantıları bozacaktır. Devam edilsin mi?</deleteLinkedPrompt>
     <linkedLevelExport>Bu dünya diğer seviyelere bağlıdır. Bütün linkli seviyeler dışarı aktarılacaktır.</linkedLevelExport>
     <levelExported>Seviye şuraya aktarıldı: </levelExported>
     <logonPrompt>Kullanıcı adını gir. Bu oluşturduğun seviyelerde 'Yaratıcı' ismi olarak kullanılacaktır.</logonPrompt>
-    <reportAbusePrompt>Bu seviyeyi şikayet etmek istiyor musun?</reportAbusePrompt>
     <save>Kaydet</save>
     <back>Geri</back>
     <ok>Tamam</ok>
@@ -618,13 +462,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <cancel>İptal</cancel>
     <discard>İptal</discard>
     <delete>Sil</delete>
-    <quitKodu>Kodu'dan Çık</quitKodu>
-    <resume>Devam Et</resume>
-    <upload>Yükle</upload>
-    <uploadAnonymous>Anonim</uploadAnonymous>
-    <signIn>Oturum Aç</signIn>
     <signOut>Oturumu Kapat</signOut>
-    <changeUser>Kullanıcıyı Değiştir</changeUser>
     <yes>Evet</yes>
     <no>Hayır</no>
   </textDialog>
@@ -1100,15 +938,12 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <noLabel>Boş</noLabel>
     <create>Örnek bir Karakter Yarat</create>
     <choose>Seç</choose>
-    <noExamples>Bu nesne için hiç örnek yok.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Ekle</insert>
     <examples>Örnekler</examples>
     <change>Değiştir</change>
     <add>Ekle</add>
-    <remove>Kaldır</remove>
     <group>Grup</group>
     <groupDesc><![CDATA[Daha fazlası için <a> tuşuna bas...]]></groupDesc>
 
@@ -1122,9 +957,7 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <change>Değiştir</change>
     <save>Kaydet</save>
     <cancel>İptal</cancel>
-    <quickSave>Kaydet</quickSave>
     <name>İsim : </name>
-    <creator>Yaratıcı : </creator>
     <description>Açıklama : </description>
     <version>v</version>
     <tags>Etiketler :</tags>
@@ -1135,17 +968,9 @@ Linkleri diğer seviyelere bağlamak istiyor musun?
     <back>Geri</back>
     <incrementVersion>Artırım &amp; Kaydet</incrementVersion>
 
-    <titleXbox>Dünyayı Kaydet</titleXbox>
-    <namePromptXbox>Dünyan için yeni bir isim gir.</namePromptXbox>
-    <creatorPromptXbox>Dünyan için bir yaratıcı ismi gir.</creatorPromptXbox>
-    <descriptionPromptXbox>Dünyan için bir tanım gir.</descriptionPromptXbox>
-    <descriptionPromptPC>Buraya tıkla ve dünyan için bir klavyeyi kullanarak bir tanım gir</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Kodu'yu oynamak için en azından bir oyun kolunun takılı olması gerekir. Lütfen bir oyun kolu tak.</noControllerMoron>
-    <noControllerAction> Devam Et</noControllerAction>
     <unPluggedMoron>Bir oyun kolunun fişi çekildi. Hazır olunca A düğmesine bas.</unPluggedMoron>
     <unPluggedAction> Devam Et</unPluggedAction>
   </gamePadInputDialog>
@@ -1227,23 +1052,12 @@ Bruce Lee
     
   </toast>
 
-  <error>
-    <xna2required>Kodu çalılşmak için XNA 3.0 versiyonuna ihtiyaç duyar. Lütfen güncelleştirmeyi yükleyip tekrar dene.</xna2required>
-    <outOfDiskSpace>Kayıt hatası, disk alanı yetersiz olabilir. Kodu'yu yeniden başlatmadan önce lütfen biraz disk alanı boşalt.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 Uyumluluğu</noncomplianttouch_title>
     <noncomplianttouch>Algılanan dokunmatik aygıt Windows 8 uyumlu değildir ve tüm Kodu dokunmatik komutlarını doğru olarak algılayamayabilir.
 
 Cihazın dokunmatik komutlara doğru yanıt vermiyorsa Lütfen uyumlu bir aygıt kullan ya da diğer giriş yöntemlerine geç.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>Veri Optimize Ediliyor - Lütfen Bekle</pack>
-    <unpack>Veri Açılıyor - Lütfen Bekle</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Hepsi</all>
@@ -1270,24 +1084,5 @@ Cihazın dokunmatik komutlara doğru yanıt vermiyorsa Lütfen uyumlu bir aygıt
     <myWorlds>Benim Dünyalarım</myWorlds>
     <downloads>İndirimler</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} katılıyor.</isJoiningFmt>
-    <hasJoinedFmt>{0} katıldı.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} Kodu'nun daha eski bir versiyonuyla katıldı ve seninle paylaşamaz.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} ayrıldı.</hasLeftFmt>
-    <isDownloadingFmt>{0} {2} kaynağından '{1}'  dosyasını indiriyor.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} '{1}'i indirmeyi bitirdi.</finishedDownloadingFmt>
-    <invitedFmt>{0} davetli.</invitedFmt>
-    <noOneInvited>Hiçbir arkadaşın davetli değil. Arkadaşlarını davet etmek için  &lt;B&gt; tuşuna bas.</noOneInvited>
-    <startedSharingFmt>{0} şunu paylaşmaya başladı: '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} '{1}' paylaşımını durdurdu.</stoppedSharingFmt>
-    <hostEntered>Ev sahibi katıldı.</hostEntered>
-    <waitingForHost>Ev sahibinin katılımı bekleniyor.</waitingForHost>
-    <levelSentToMeFmt>{0} sana '{1}' gönderdi.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>{1} üzerinden {0} indirmek için sıraya girdin.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} şuna zaten sahip: '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Bir Kodu güncellemesi hazır! {0} ile paylaşmak için Kodu'yu yeniden indir.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

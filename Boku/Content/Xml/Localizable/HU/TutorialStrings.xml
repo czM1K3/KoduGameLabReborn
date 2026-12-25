@@ -42,28 +42,10 @@
       <gamepadText>Válaszd a SÚGÓ opciót, és nyomd meg az &lt;a&gt; gombot.</gamepadText>
       <mouseText>Kattints a SÚGÓ opcióra.</mouseText>
     </Crumb>
-
-    <Crumb id="SharingHub0">
-      <gamepadText>Válaszd a MEGOSZTÁS opciót, és nyomd meg az &lt;a&gt; gombot.</gamepadText>
-      <mouseText>Kattints a MEGOSZTÁS opcióra.</mouseText>
-    </Crumb>
     
     <!--  From SharingHub -->
-    <Crumb id="SharingSession0">
-      <gamepadText>A megosztási munkamenetbe való belépéshez nyomd meg a &lt;start&gt; gombot.</gamepadText>
-      <mouseText>A megosztási munkamenetbe való belépéshez nyomd meg az &lt;enter&gt; gombot vagy kattints a nyitott ajtóra.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Nyomd meg a &lt;b&gt; gombot a főmenübe való visszatéréshez.</gamepadText>
-      <mouseText>Nyomd meg az &lt;esc&gt; gombot a főmenübe való visszatéréshez.</mouseText>
-    </Crumb>
     
     <!--  From SharingSession -->
-    <Crumb id="SharingHub1">
-      <gamepadText>A megosztási munkamenetből való kilépéshez nyomd meg a &lt;back&gt; gombot.</gamepadText>
-      <mouseText>A megosztási munkamenetből való kilépéshez nyomd meg a &lt;esc&gt; gombot.</mouseText>
-    </Crumb>
     
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -81,11 +63,6 @@
     <Crumb id="MainMenu3">
       <gamepadText>Nyomd meg a &lt;b&gt; gombot a főmenübe való visszatéréshez.</gamepadText>
       <mouseText>A görgetéshez kattints a zöld nyilakra, a játék kiválasztásához pedig kattints a játék csempére. A görgetéshez használd a [leftarrow][rightarrow] gombokat, a játék kiválasztásához nyomd meg az [enter] gombot.</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Nyomd meg a &lt;b&gt; gombot a főmenübe való visszatéréshez.</gamepadText>
-      <mouseText>Nyomd meg az [esc] gombot a főmenübe való visszatéréshez.</mouseText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
@@ -423,11 +400,6 @@
       <gamepadText>Válaszd ki a világ betöltése opciót.</gamepadText>
       <mouseText>Kattints a világ betöltése opcióra.</mouseText>
     </Crumb>
-
-    <Crumb id="SharingHub2">
-      <gamepadText>Válaszd a megosztás barátokkal opciót.</gamepadText>
-      <mouseText>Kattints a megosztás barátokkal opcióra.</mouseText>
-    </Crumb>
     
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
@@ -484,3 +456,4 @@
 
   </Crumbs>
 </CrumbList>
+

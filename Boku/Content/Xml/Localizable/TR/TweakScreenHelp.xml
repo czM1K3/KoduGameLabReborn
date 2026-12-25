@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -47,13 +47,6 @@ Yalnız bu durum dünyanın bütçesinin aşılmasına sebep olacaktır ve "Yara
   <helpText id="MaxCreated">
     <desc>
 Bu sayım oyun sırasında yaratılacak Yaratılabilenler sayısını sınırlar. Düzenleme sırasında oluşturduğun klonlar bu sayıya dahil değildir. Bu sayı sadece oyun sırasında başka robotlar tarafından yaratılan robotların sayısını kısıtlar.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Bu robota göre kameranın nasıl davranacağını ayarlar.  Normalde kamera oyuncu tarafından kontrol edilen robotu takip edecektir.
-Bunu Her Zaman olarak ayarlarsan kamera her zaman bu robotu takip edecektir.  Bu ayarda birden fazla robot varsa kamera hepsini ekranda göstermeye çalışacaktır.
-Bu ayarı Asla'ya getirirsen kullanıcı tarafından kontrol edilse dahi robot kamera tarafından görmezlikten gelecektir.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -129,10 +122,6 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
     <desc>Herhangi bir su yüzeyinde yüz. Karakterlerin suya dalabilmesi için bu özelliği devre dışı bırak.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Diğer karakterlerin bu karakteri ne kadar uzaktan duyabileceklerini ayarlar. Kullanıcının duyduğu sesi değiştirmez.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Bu karakterin diğer karakterleri ne kadar uzaktan duyabileceğini ayarlar.  Kullanıcının duyduğu sesi değiştirmez.</desc>
   </helpText>
@@ -149,9 +138,6 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
   </helpText>
   <helpText id="ReScale">
     <desc>Bir robotun yukarı (daha büyük) ya da aşağı (daha küçük) oranla. 1.0 oran sayısı normal boyuttur.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Bir şey gördüğünde sanki hala görebiliyormuşsun gibi bir kaç saniye boyunca hatırlarsın.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Bu karakter için ışıldama efektinin ne kadar parlayacağını ayarlar. Parıldayan karakterler normalde diğer karakterleri aydınlatmazlar.</desc>
@@ -180,7 +166,7 @@ Bu sayıya erişildiğinde fişeklerin bazıları hedefe isabet etmeden ya da ma
     
 Balon, Bulut, Jet, Işık, Ufo, Zeplin, Ufaklık ve Füze cam duvarın içinden geçebilir.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Bu dünyayı değiştirmiş kişilerin tarihçesini görüntüler.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -197,7 +183,7 @@ Varsayılan "Serbest" seçeneğidir ve bir robot'un programı kameranın kendisi
     <desc>Oyun başladığında kameranın nerede konumlanacağını denetler.  Kullanmak için oyun başladığındakamerayı istediğin yere hareket ettir ve Dünya Ayarlarını aç ve kutuyu tıkla.
 Daha sonra pozisyonu değiştirmek istersen,  &lt;x&gt; düğmesine basman kamerayı istediğin gibi hizalamana izin verecek bir moda geçmene izin veren bir moda geçmeni sağlayacaktır.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Kamera'nın kullanıcı tarafından kontrol edilen bir karakterin arkasında ne şiddette sallandığını kontrol eder. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -273,7 +259,7 @@ Kapalı: skor yeni seviye yüklendiğinde sıfırlanacak
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Ekranda sanal denetleyiciyi Göster/Gizle.</desc>
   </helpText>
 
@@ -313,11 +299,11 @@ Kapalı: skor yeni seviye yüklendiğinde sıfırlanacak
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Araç ipuçlarını kapatmanı sağlar.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>İpuçlarını kapatmanı sağlar.  Sistem bir soruna neden olabilecek bir durum tespit ettiğinde ipuçları görüntülenir.
 Bir ipucu görüntülendiğinde, ipucunu devre dışı bırakma seçeneği de verilir.</desc>
   </helpText>
@@ -327,44 +313,28 @@ Bir ipucu görüntülendiğinde, ipucunu devre dışı bırakma seçeneği de ve
 Bunu kapatınca kamerayı sol çubuk kontrol etmeye başlar, bu durumda istediğin aracı seçmek için  ya DPadi ya da Tetikleri kullanmalısın.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Bu daha önce görüntülenmelerini engellemek için koyduğun 'devredışı' bayraklarını kaldırır ve tekrar görüntülenmelerini sağlar.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Ekranın üst sol köşesinde görüntülenen yardım metni miktarını ayarlar.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Çubuğu aşağı itmenin robotu aşağı doğru hareket ettirmesini sağla.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Çubuğu sola itmenin robotu sola doğru hareket ettirmesini sağla.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Çubuğu ileri itince kamerayı yukarı kaldır.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Çubuğu sola itmenin kamerayı sağa çevirmesini sağla.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>"aşırıTarama" deyimi resmin ekranın kenarlarından kesilme miktarını belirtir.  Bu miktar hem görüntü aygıtına hem de aygıta olan bağlantıya bağlıdır.  Kaydırıcı yardım görüntülerinin ekranın ortasına ne kadar yaklaşabileceğini ayarlamaya yarar.  Ekranına sığmıyorsa,  bu değeri yükselt.  Tüplü televizyonlarda en iyi %20 değeri çalışır.  Bilgisayar ekranlarında 0 veya % 5 ile çalışmak mümkün olabilir.  Deneme yanılmayla en iyi görüntüyü tespit et.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Ayarlandığında, başka kullanıcılar senin indirme sırana dünyalar ekleyebilecekler.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Ayarlandığında, başka oyunculardan indirdiğin dünyalar otomatik olarak paylaşıldı olarak işaretlenecek ve ilerideki paylaşım seanslarında indirilmeye uygun hale getirilecektir.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Paylaşım seanslarında, "Favori" etiketiyle işaretlenmiş dünyaları otomatik olarak indir.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -375,25 +345,10 @@ Bunu kapatınca kamerayı sol çubuk kontrol etmeye başlar, bu durumda istediğ
     <desc>Görme ve duyma sensörlerince faydalanılan Uzak filtresi tarafından kullanılan menzil. Metre olarak ölçülür. Referans açısından:  Bir arazi karosu yarım metredir.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Ayarlandığında, başlangıç sırasında Kodu yeni bir sürümün yayınlanıp yayınlanmadığını kontrol eder.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Ayarlandığında, Kodu Microsoft'a Kodu'yu nasıl kullandığına dair bilgi gönderecektir. Bu bilgi Kodu'yu geliştirmemize yarar.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Ayarlandığında, bir sonraki sefer Kodu başlatıldığında tanıtım videosu oynatılacak.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normalde, Kodu Topluluk web sitesi giriş bilgisi Kodu'dan çıktığında unutulacak.  Bu ayar açıldığında birden fazla seansta girişinin devam etmesini sağlayacağız.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>This is an aid for people creating their own tutorials.  When turned on and running a tutorial level this will display debug information overlayed on the screen.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

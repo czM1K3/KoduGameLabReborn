@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -334,12 +334,12 @@
     <x></x>
     <b></b>
     <a>Играть</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
 
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Играть</bottom>
 
     <keyMouse>
@@ -359,12 +359,12 @@
     <x></x>
     <b></b>
     <a>Главное меню</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
 
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Главное меню</bottom>
 
     <keyMouse>
@@ -384,11 +384,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Объект: Добавляет или редактирует персонажи или объекты</bottom>
 
     <keyMouse>
@@ -407,11 +407,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Удалить: используйте эту кисть для удаления объектов</bottom>
 
     <keyMouse>
@@ -430,11 +430,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Сглаживание: Делает землю более гладкой или даже ровной</bottom>
 
     <keyMouse>
@@ -453,11 +453,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Кисть для земли: Рисует, добавляет или удаляет землю</bottom>
 
     <keyMouse>
@@ -476,11 +476,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Неровности: Создает пики или холмистую местность</bottom>
 
     <keyMouse>
@@ -499,11 +499,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Вверх/Вниз: Создает холмы и долины</bottom>
 
     <keyMouse>
@@ -522,11 +522,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Вода: Создает, удаляет воду, а также волнение на воде</bottom>
 
     <keyMouse>
@@ -545,11 +545,11 @@
     <x></x>
     <b></b>
     <a>Выбрать</a>
-    <leftStick mid = "false">Переместить курсор</leftStick>
-    <rightStick mid = "false">Двигать камеру</rightStick>
+    <leftStick mid="false">Переместить курсор</leftStick>
+    <rightStick mid="false">Двигать камеру</rightStick>
     <dpadHorizontal>Изменить выбор</dpadHorizontal>
-    <leftShoulder mid = "false">Отдалить</leftShoulder>
-    <rightShoulder mid = "false">Приблизить</rightShoulder>
+    <leftShoulder mid="false">Отдалить</leftShoulder>
+    <rightShoulder mid="false">Приблизить</rightShoulder>
     <bottom>Изменить параметры мира</bottom>
 
     <keyMouse>
@@ -761,8 +761,8 @@
     <b>Меню Инструменты</b>
     <a>Добавить</a>
 
-    <leftTrigger ghosted = "true">Вырезать</leftTrigger>
-    <rightTrigger ghosted = "false">Вставить</rightTrigger>
+    <leftTrigger ghosted="true">Вырезать</leftTrigger>
+    <rightTrigger ghosted="false">Вставить</rightTrigger>
 
     <leftStick>Переместить курсор</leftStick>
     <rightStick>Двигать камеру</rightStick>
@@ -790,8 +790,8 @@
     <b>Меню Инструменты</b>
     <a>Добавить</a>
 
-    <leftTrigger ghosted = "true">Вырезать</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить</rightTrigger>
+    <leftTrigger ghosted="true">Вырезать</leftTrigger>
+    <rightTrigger ghosted="true">Вставить</rightTrigger>
 
     <leftStick>Переместить курсор</leftStick>
     <rightStick>Двигать камеру</rightStick>
@@ -811,26 +811,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't Программаmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is Программаmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Установки</x>
-    <a>Поставить здесь</a>
-    <leftTrigger>Вырезать</leftTrigger>
-    <rightTrigger>Клонировать</rightTrigger>
-    <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <dpadVertical>Переместить вверх/вниз</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
-    <leftShoulder>Отдалить</leftShoulder>
-    <rightShoulder>Приблизить</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Программа</y>
@@ -840,27 +820,6 @@
     <rightTrigger>Клонировать</rightTrigger>
     <dpadHorizontal>Изменить цвет</dpadHorizontal>
     <dpadVertical>Переместить вверх/вниз</dpadVertical>
-    <leftStick>Переместить курсор</leftStick>
-    <rightStick>Двигать камеру</rightStick>
-    <leftShoulder>Отдалить</leftShoulder>
-    <rightShoulder>Приблизить</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is Программаmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Установки</x>
-    <b>Меню Инструменты</b>
-    <a>Выбрать</a>
-    <leftTrigger>Вырезать</leftTrigger>
-    <rightTrigger>Клонировать</rightTrigger>
-    <dpadHorizontal>Изменить цвет</dpadHorizontal>
-    <dpadVertical>Изменить размер</dpadVertical>
     <leftStick>Переместить курсор</leftStick>
     <rightStick>Двигать камеру</rightStick>
     <leftShoulder>Отдалить</leftShoulder>
@@ -1277,7 +1236,7 @@
     <b>Инструменты</b>
     <a>Изменить цвет земли</a>
     <leftTrigger>Стереть землю</leftTrigger>
-    <rightTrigger ghosted = "true">Добавить землю</rightTrigger>
+    <rightTrigger ghosted="true">Добавить землю</rightTrigger>
 
     <dpadHorizontal>Размер кисти</dpadHorizontal>
     <dpadUp>Стиль: кубический</dpadUp>
@@ -1851,7 +1810,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Нажать<![CDATA[<back>]]>to edit.</bottom>
+    <bottom mid="false">Нажать<![CDATA[<back>]]>to edit.</bottom>
 
     <keyMouseBottom>Нажать [Esc] для редактирования.</keyMouseBottom>
   </overlay>
@@ -1862,7 +1821,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Нажать<![CDATA[<a>]]>to continue.</bottom>
+    <bottom mid="false">Нажать<![CDATA[<a>]]>to continue.</bottom>
 
     <keyMouseBottom>Нажать [Enter] чтобы продолжить.</keyMouseBottom>
   </overlay>
@@ -1916,7 +1875,7 @@
     <b>Закрыть</b>
     <a></a>
     <leftTrigger>Вырезать страницу</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить страницу</rightTrigger>
+    <rightTrigger ghosted="true">Вставить страницу</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1956,7 +1915,7 @@
     <b>Закрыть</b>
     <a>Переместить строчку</a>
     <leftTrigger>Вырезать строчку</leftTrigger>
-    <rightTrigger ghosted = "true">Вставить строчку</rightTrigger>
+    <rightTrigger ghosted="true">Вставить строчку</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2008,23 +1967,6 @@
       [Ctrl-P] Печать кода
     </keyMouse>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Редактировать параметры мира</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Редактировать параметры объекта</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2048,16 +1990,6 @@
     <b>Выход</b>
     <a>Изменить</a>
     <dpadVertical>Переключить свойство</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Выход</b>
-    <a></a>
-    <dpadHorizontal>Поменять местами Право/Лево</dpadHorizontal>
-    <dpadVertical>Switch Property</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2175,3 +2107,4 @@
   </overlay>
 
 </XmlOverlayData>
+

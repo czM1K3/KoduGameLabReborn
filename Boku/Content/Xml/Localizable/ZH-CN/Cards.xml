@@ -16,9 +16,9 @@
     <terrain label="在陆地上">对不同类型的地面作出反应。</terrain>
     <water label="在水中">对不同类型的水作出反应。</water>
     <beamed label="光束照射">光束照射火星岩石类型时作出反应。</beamed>
-    <inspected  label="检验">检验火星岩石类型时作出反应。</inspected>
+    <inspected label="检验">检验火星岩石类型时作出反应。</inspected>
     <scanned label="扫描">在扫描未知的岩石以了解其类型时作出反应。</scanned>
-    <endofpath  label="路径终点">当你抵达路径终点时作出反应。</endofpath>
+    <endofpath label="路径终点">当你抵达路径终点时作出反应。</endofpath>
     <always label="总是">随时随地都有动作。选择性使用。</always>
   </sensor>
   <filter>
@@ -190,10 +190,6 @@
       </guiButton>
 
 	  <!-- Virtual Controller -->
-	  <controllerButton_X label="X 按钮">触碰到屏幕上的 X 按钮时作出反应。</controllerButton_X>
-      <controllerButton_Y label="Y 按钮">触碰到屏幕上的 Y 按钮时作出反应。</controllerButton_Y>
-      <controllerButton_A label="A 按钮">触碰到屏幕上的 A 按钮时作出反应。</controllerButton_A>
-      <controllerButton_B label="B 按钮">触碰到屏幕上的 B 按钮时作出反应。</controllerButton_B>
 
     </touch>
 
@@ -747,7 +743,6 @@
         <any label="杂音">任何杂音。</any>
         <countdown_beep label="倒数">倒数哔声。</countdown_beep>
         <countdown_alarm label="闹钟倒数">急速的倒数哔声。</countdown_alarm>
-        <epic_stinger label="史诗般的刺针飞弹">史诗般的刺针飞弹音。</epic_stinger>
         <epic_stinger_a label="史诗般的刺针飞弹 a">史诗般的刺针飞弹音。</epic_stinger_a>
         <epic_stinger_b label="史诗般的刺针飞弹 b">史诗般的刺针飞弹音。</epic_stinger_b>
         <firepoof label="点火">点火音。</firepoof>
@@ -770,7 +765,6 @@
         <whistlereferee label="鸣笛">裁判鸣笛声。</whistlereferee>
       </misc>
       <tower>
-        <any label="塔防">增加塔防游戏的声音。</any>
         <air_raid_siren label="空袭警报">空袭警报的声音。</air_raid_siren>
         <bomb_fall label="炸弹掉落">炸弹掉落的声音。</bomb_fall>
         <stun_fire label="炮塔发射">炮塔发射的声音。</stun_fire>
@@ -885,7 +879,6 @@
     <switchtask label="切换">变更至不同页。只会套用目前页面的规则。页面是变更行为的好帮手。</switchtask>
     <inlinetask label="内嵌">执行时，这会在此包含所有其他页面的程序编排。这在你需要好几页的 Kode 时很有用，你只需要编排一次，就能随意内嵌至你需要的位置。</inlinetask>
     <nextlevel label="下一层">载入下一层。对多层次游戏很有帮助！</nextlevel>
-    <prevlevel label="上一层">载入上一层。对多层次游戏很有帮助！</prevlevel>
     <waterraise label="升高水面">升高水面层至此物件下方。</waterraise>
     <waterlower label="降低水面">降低水面层至此物件下方。</waterlower>
     <setwater label="设定水">在此对象下方设定水的类型。</setwater>
@@ -971,7 +964,6 @@
     <directions label="方向" />
     <filters>
       <directions label="方向" />
-      <touchbuttons label="按钮" />
       <touchGuiButtons label="按钮" />
       <gestures label="手势" />
     </filters>
@@ -1004,8 +996,8 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
   </group>
 </Tiles>
+

@@ -16,9 +16,9 @@
     <terrain label="sul terreno">Reagisce ai differenti tipi di terreno.</terrain>
     <water label="sull'acqua">Reagisce ai differenti tipi di acqua.</water>
     <beamed label="raggio">Regisce quando una roccia di Marte viene colpita dal raggio di luce.</beamed>
-    <inspected  label="ispezionata">Reagisce quando una roccia di Marte viene ispezionata.</inspected>
+    <inspected label="ispezionata">Reagisce quando una roccia di Marte viene ispezionata.</inspected>
     <scanned label="scandita">Reagisce quando una roccia sconosciuta viene scandita per poterla rilevare.</scanned>
-    <endofpath  label="fine percorso">Reagisce quando sei arrivato alla fine del percorso</endofpath>
+    <endofpath label="fine percorso">Reagisce quando sei arrivato alla fine del percorso</endofpath>
     <always label="sempre">Fa qualcosa in ogni caso. Opzionale.</always>
   </sensor>
   <filter>
@@ -187,10 +187,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="pulsante X">Reagisce toccando il pulsante a schermo X.</controllerButton_X>
-      <controllerButton_Y label="pulsante Y">Reagisce toccando il pulsante a schermo Y.</controllerButton_Y>
-      <controllerButton_A label="pulsante A">Reagisce toccando il pulsante a schermo A.</controllerButton_A>
-      <controllerButton_B label="pulsante B">Reagisce toccando il pulsante a schermo B.</controllerButton_B>
 
     </touch>
     
@@ -265,7 +261,7 @@
     <OemOpenBracketskey label="[">Reagisce al tasto '[' della tastiera.</OemOpenBracketskey>
     <OemPipekey label="|">Reagisce al tasto '|' della tastiera.</OemPipekey>
     <OemCloseBracketskey label="]">Reagisce al tasto ']' della tastiera.</OemCloseBracketskey>
-    <OemQuoteskey label="&quot;">Reagisce al tasto '&quot;' della tastiera.</OemQuoteskey>
+    <OemQuoteskey label="&quot;">Reagisce al tasto '"' della tastiera.</OemQuoteskey>
     <OemBackslashkey label="\">Reagisce al tasto '\' della tastiera.</OemBackslashkey>
     <F1key label="F1">Reagisce al tasto F1 della tastiera.</F1key>
     <F2key label="F2">Reagisce al tasto F2 della tastiera.</F2key>
@@ -742,7 +738,6 @@
         <any label="generico">Un suono generico.</any>
         <countdown_beep label="conto alla rovescia">Un suono per il conto alla rovescia.</countdown_beep>
         <countdown_alarm label="conto alla rovescia urgente">Un suono per il conto alla rovescia urgente.</countdown_alarm>
-        <epic_stinger label="memorabile">Un suono memorabile.</epic_stinger>
         <epic_stinger_a label="memorabile a">Un suono memorabile.</epic_stinger_a>
         <epic_stinger_b label="memorabile b">Un suono memorabile.</epic_stinger_b>
         <firepoof label="accensione">Suono di accensione.</firepoof>
@@ -765,7 +760,6 @@
         <whistlereferee label="fischietto">Suono di fischietto.</whistlereferee>
       </misc>
       <tower>
-        <any label="torre">Suoni aggiunti per il gioco di difesa dalla torre.</any>
         <air_raid_siren label="sirena aerea">Un suono di sirena aerea.</air_raid_siren>
         <bomb_fall label="bomba in caduta">Un suono di bomba che cade.</bomb_fall>
         <stun_fire label="storditore">Un suono di storditore.</stun_fire>
@@ -875,7 +869,6 @@
     <switchtask label="cambia">Vai a una pagina differente. Vengono applicate solo le regole della pagina corrente. Le pagine sono molto comode per gestire il comportmento dei personaggi.</switchtask>
     <inlinetask label="in linea">Durante il funzionamento includerà tutto il programma di un'altra pagina.  Questo risulta comodo per sfruttare il programma in più pagine perchè lo scrivi una volta sola, poi lo richiami dove vuoi.</inlinetask>
     <nextlevel label="livello successivo">Carica il livello successivo. Utile per giochi multi-livello!</nextlevel>
-    <prevlevel label="livello precedente">Carica il livello precedente. Utile per giochi multi-livello!</prevlevel>
     <waterraise label="alza l'acqua">Alza il livello dell'acqua sotto questo oggetto.</waterraise>
     <waterlower label="abbassa l'acqua">Abbassa il livello dell'acqua sotto questo oggetto.</waterlower>
     <setwater label="imposta l'acqua">Imposta il tipo d'acqua sotto questo oggetto.</setwater>
@@ -959,7 +952,6 @@
     <directions label="direzione" />
     <filters>
       <directions label="direzione" />
-      <touchbuttons label="pulsanti" />
       <touchGuiButtons label="Pulsanti" />
       <gestures label="gesti" />
     </filters>
@@ -992,7 +984,6 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

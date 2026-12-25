@@ -16,9 +16,9 @@
     <terrain label="地面の上">乗った地面のタイプにはんのうする。</terrain>
     <water label="水の上">乗った水のタイプにはんのうする。</water>
     <beamed label="ビーム当たる">火星の岩にビームが当たった時にはんのうする。</beamed>
-    <inspected  label="調べる">火星の岩が調べられた時にはんのうする。</inspected>
+    <inspected label="調べる">火星の岩が調べられた時にはんのうする。</inspected>
     <scanned label="スキャンする">だれも知らない岩がスキャンされた時にはんのうする。</scanned>
-    <endofpath  label="はしに着く">道すじのはしに着いたときにはんのうする。</endofpath>
+    <endofpath label="はしに着く">道すじのはしに着いたときにはんのうする。</endofpath>
     <always label="いつでも">いつでも。</always>
   </sensor>
   <filter>
@@ -188,10 +188,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="Xボタン">バーチャルゲームパッドのＸボタンにはんのうする。</controllerButton_X>
-      <controllerButton_Y label="Yボタン">バーチャルゲームパッドのＹボタンにはんのうする。</controllerButton_Y>
-      <controllerButton_A label="Aボタン">バーチャルゲームパッドのＡボタンにはんのうする。</controllerButton_A>
-      <controllerButton_B label="Bボタン">バーチャルゲームパッドのＢボタンにはんのうする。</controllerButton_B>
 
     </touch>
     
@@ -744,7 +740,6 @@
         <any label="その他">その他の音のどれか。</any>
         <countdown_beep label="カウントダウン">カウントダウンの音。</countdown_beep>
         <countdown_alarm label="アラームカウントダウン">カウントダウンの音。</countdown_alarm>
-        <epic_stinger label="エピックスティンガー">エピックスティンガー。</epic_stinger>
         <epic_stinger_a label="エピックスティンガーa">エピックスティンガー。</epic_stinger_a>
         <epic_stinger_b label="エピックスティンガーb">エピックスティンガー。</epic_stinger_b>
         <firepoof label="火">火が付くときの音。</firepoof>
@@ -767,7 +762,6 @@
         <whistlereferee label="レフリー口笛">レフリーの口笛の音。</whistlereferee>
       </misc>
       <tower>
-        <any label="タワー">タワーを守る時に使う音。</any>
         <air_raid_siren label="空からのコウゲキ">空からのコウゲキのサイレン音。</air_raid_siren>
         <bomb_fall label="バクダンが落ちる">バクダンが落ちてくる音。</bomb_fall>
         <stun_fire label="スタン">スタンをうつ音。</stun_fire>
@@ -879,7 +873,6 @@
     <switchtask label="ページ変わる">ページを変える。今のページだけが効果がある。ページはキャラクターのふるまいをかえるのにベンリだ。</switchtask>
     <inlinetask label="インライン">プログラムが走るとき、他のページのプログラムをいまのページに入れることができる。これは、同じプログラムをたくさんのページでも使いたい時にべんりだ。1回作れば、インラインして必要なページから使うことができる。</inlinetask>
     <nextlevel label="次のワールドへ">他のワールドを呼び出す。たくさんのワールドを使うゲームに良い。</nextlevel>
-    <prevlevel label="前のワールドへ">前のワールドを呼び出す。たくさんのワールドを使うゲームに良い。</prevlevel>
     <waterraise label="水を上げる">このオブジェクトの下の水の高さを上げる。</waterraise>
     <waterlower label="水を下げる">このオブジェクトの下の水の高さを下げる。</waterlower>
     <setwater label="水を置く">このオブジェクトの下の水タイプをかえる。</setwater>
@@ -964,7 +957,6 @@
     <directions label="方向" />
     <filters>
       <directions label="方向" />
-      <touchbuttons label="ボタン" />
       <touchGuiButtons label="ボタン" />
       <gestures label="ジェスチャー" />
     </filters>
@@ -997,9 +989,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

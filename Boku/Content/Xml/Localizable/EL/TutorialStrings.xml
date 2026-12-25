@@ -32,24 +32,8 @@
 			<gamepadText>Επίλεξε ΒΟΗΘΕΙΑ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
 			<mouseText>Κάνε κλικ στο ΒΟΗΘΕΙΑ.</mouseText>
 		</Crumb>
-		<Crumb id="SharingHub0">
-			<gamepadText>Επίλεξε ΜΟΙΡΑΣΟΥ και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
-			<mouseText>Κάνε κλικ στο ΜΟΙΡΑΣΟΥ.</mouseText>
-		</Crumb>
 		<!--  From SharingHub -->
-		<Crumb id="SharingSession0">
-			<gamepadText>Πάτησε &lt;start&gt; για να εισέλθεις στη σύνοδο διαμοιρασμού.</gamepadText>
-			<mouseText>Πάτησε &lt;enter&gt; ή Κάνε κλικ στην ανοιχτή πόρτα για να εισέλθεις στη σύνοδο διαμοιρασμού.</mouseText>
-		</Crumb>
-		<Crumb id="MainMenu0">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε &lt;esc&gt; για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
-		</Crumb>
 		<!--  From SharingSession -->
-		<Crumb id="SharingHub1">
-			<gamepadText>Πάτησε &lt;back&gt; για να βγεις από τη σύνοδο διαμοιρασμού.</gamepadText>
-			<mouseText>Πάτησε &lt;esc&gt; για να βγεις από τη σύνοδο διαμοιρασμού.</mouseText>
-		</Crumb>
 		<!--  From OptionsMenu  -->
 		<Crumb id="MainMenu1">
 			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
@@ -73,10 +57,6 @@
 		<Crumb id="HomeMenu1">
 			<gamepadText>Πάτησε &lt;b&gt;για να επιστρέψεις στο Αρχικό Mενού.</gamepadText>
 			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Αρχικό Mενού.</mouseText>
-		</Crumb>
-		<Crumb id="MainMenu4">
-			<gamepadText>Πάτησε &lt;b&gt; για να επιστρέψεις στο Κεντρικό Μενού.</gamepadText>
-			<mouseText>Πάτησε  [ESC] για να επιστρέψεις στο Κεντρικό Μενού.</mouseText>
 		</Crumb>
 		<!--  ToolMenu from any tool to every other. Gamepad only.  -->
 		<Crumb id="InGame1">
@@ -330,10 +310,6 @@
 			<gamepadText>Επίλεξε Φόρτωσε Κόσμο.</gamepadText>
 			<mouseText>Κάνε κλικ στο Φόρτωσε Κόσμο.</mouseText>
 		</Crumb>
-		<Crumb id="SharingHub2">
-			<gamepadText>Επίλεξε το Μοιραστείτε με Φίλους.</gamepadText>
-			<mouseText>Κάνε κλικ στο Μοιραστείτε με Φίλους.</mouseText>
-		</Crumb>
 		<!-- Into Add Item -->
 		<Crumb id="AddItem0">
 			<gamepadText>Μετακίνησε το δρομέα στο σημείο όπου θέλεις να προσθέσεις ένα νέο αντικείμενο και πάτησε το πλήκτρο &lt;a&gt;.</gamepadText>
@@ -380,4 +356,5 @@
 		</Crumb>
 	</Crumbs>
 </CrumbList>
+
 

@@ -48,10 +48,6 @@
     
     <mine>Mìn</mine>
     
-    <missile>Tên lửa</missile>
-    
-    <pipe>Ống</pipe>
-    
     <popsy>Cô gái</popsy>
     
     <puck>Vòng bay</puck>
@@ -86,15 +82,11 @@
     
     <terraCannon>Pháo</terraCannon>
     
-    <vlogster>Vlogster</vlogster>
-    
     <wayPoint>Đường</wayPoint>
     
     <windBlimp>Khinh khí cầu bầu dục</windBlimp>
     
     <wisp>Đốm sáng</wisp>
-    
-    <pipe>Ống</pipe>
     
     <pipestraight>Ống thẳng</pipestraight>
     
@@ -196,8 +188,6 @@
     
     <cancel>Bỏ qua</cancel>
     
-    <continue>Tiếp tục</continue>
-    
     <signOut>Đăng xuất</signOut>
 
     
@@ -230,43 +220,11 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <import>THÊM TRÒ CHƠI TỪ MÁY TÍNH</import>
     
-    <importWorldsCommitButtonText>Tải trò chơi</importWorldsCommitButtonText>
-    
-    <learning>HỌC</learning>
-    
-    <share>CHIA SẺ</share>
-    
     <options>TÙY CHỌN</options>
     
     <help>HỖ TRỢ</help>
     
     <exit>THOÁT</exit>
-    
-    <storageWarn>Vui lòng cài đặt lại Bộ nhớ. Nhấn A khi sẵn sàng để tiếp tục.</storageWarn>
-    
-    <storageAction>Tiếp tục</storageAction>
-    
-     <storageFailed>
-       Đã có lỗi trong bộ nhớ.
-       Không có dữ liệu nào bị mất.
-       Vui lòng khởi động lại Kodu.
-    </storageFailed>
-    
-    <storageFailedAction>Thoát khỏi Kodu</storageFailedAction>
-    
-    <corruptStorageMessage>Thiết bị lưu trữ bạn đã chọn dường như bị hỏng hoặc bị lỗi. Vui lòng chọn cái khác.</corruptStorageMessage>
-    
-    <userChoseNoStorageMessage>Kodu yêu cầu một thiết bị lưu trữ để chạy. Vui lòng chọn lấy một.</userChoseNoStorageMessage>
-    
-    <prevSessionCrashedMessage>Có vẻ như Kodu vừa bị lỗi. Bạn có muốn thử và phục hồi lại thế giới của bạn?</prevSessionCrashedMessage>
-    
-    <webSignOutMessage0>Bạn hiện đang đăng nhập với tên gọi </webSignOutMessage0>
-    
-    <webSignOutMessage1>Bạn có muốn đăng xuất?</webSignOutMessage1>
-    
-    <newWebSite>Chào! Chúng tôi có một trang web mới nơi bạn có thể chia sẻ trò chơi của mình. Nhấn vào đây để xem nó.</newWebSite>
-    
-    <continueToMain>Nhấp vào bất cứ nơi nào khác để tiếp tục vào Menu chính.</continueToMain>
     
     <paused>Kodu đang tạm dừng. Trở lại toàn màn hình để tiếp tục.</paused>
   </mainMenu>
@@ -274,7 +232,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
   <programming>
     
     <page>Trang</page>
-    <defaultSayString></defaultSayString>
     
     <back>Trở lại</back>
     
@@ -290,11 +247,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <triggerAtBeginning>Kích hoạt ngay khi tôi vừa nghe thấy.</triggerAtBeginning>
     
     <triggerAtEnd>Kích hoạt ngay khi tôi vừa nghe thấy.</triggerAtEnd>
-    
-    
-    <titleXbox>Lập trình</titleXbox>
-    
-    <sayStringPromptXbox>Nhập văn bản</sayStringPromptXbox>
 
     
     <when>KHI</when>
@@ -329,45 +281,17 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <emptyLevel>Tạo thế giới mới</emptyLevel>
     
-    <unlock>Mở hoàn toàn khóa trò chơi</unlock>
-    
     <reset>Chơi</reset>
     
     <edit>Chỉnh sửa</edit>
     
     <save>Lưu</save>
     
-    <share>Chia sẻ</share>
-    
     <load>Mở trò chơi</load>
-    
-    <sharing>Chia sẻ cho bạn bè</sharing>
-    
-    <publish>Chia sẻ cho cộng đồng</publish>
     
     <print>In</print>
     
-    <options>Tùy chọn</options>
-    
     <quit>Trở lại Trang chủ</quit>
-
-    
-    <shareSuccessMessage>Trò chơi của bạn đã được đăng. Xem nó tại KoduGameLab.com hoặc bằng cách duyệt "Thế giới của tôi" trên màn hình Cộng đồng.</shareSuccessMessage>
-    
-    <noSharingMessage>Chia sẻ không hoạt động tại thời điểm này.</noSharingMessage>
-    
-    <oldBuildMessage>Một phiên bản mới của Kodu hiện đang có sẵn. Vui lòng nâng cấp trước khi truy cập trang Cộng đồng.</oldBuildMessage>
-    
-
-    
-    <signedInMessage>Chia sẻ sẽ đăng lên KoduGameLab.com. Bạn đang được đăng nhập với tên: </signedInMessage>
-    
-    <signedOutMessage>Chia sẻ sẽ đăng lên KoduGameLab.com. Bạn đang không đăng nhập. Bạn có muốn đăng nhập không?</signedOutMessage>
-    
-    <signInFailedMessage>Đăng nhập thất bại.</signInFailedMessage>
-
-    
-    <signedOutLikeCommentMessage>Thích hoặc bình luận sẽ đăng lên KoduGameLab.com. Bạn cần phải đăng nhập để thực hiện.</signedOutLikeCommentMessage>
 
   </miniHub>
 
@@ -455,60 +379,11 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
   <shareHub>
     
     <appName>Kodu Game Lab</appName>
-    
-    <appPrefix>Kodu</appPrefix>
-    
-    <startSharing>PHÒNG CHIA SẺ</startSharing>
-    
-    <withYourHomies>(Mời bạn bè đầu tiên trước)</withYourHomies>
-    
-    <cmdInvite>MỜI</cmdInvite>
-    
-    <cmdJoin>THAM GIA</cmdJoin>
-    
-    <cmdStart>BẮT ĐẦU</cmdStart>
-    
-    <statusJoined>ĐÃ THAM GIA</statusJoined>
-    
-    <statusJoining>ĐANG THAM GIA</statusJoining>
-    
-    <statusJoinable>NHẢY VÀO!</statusJoinable>
-    
-    <statusInvited>ĐÃ MỜI</statusInvited>
-    
-    <statusSharing>ĐANG CHIA SẺ</statusSharing>
-    
-    <statusOffline>không hoạt động</statusOffline>
-    
-    <presenceSharing>Đang chia sẻ</presenceSharing>
-    
-    <presenceInvitedYou>Mời bạn</presenceInvitedYou>
-    
-    <presenceAtShareHub>Tại trung tâm chia sẻ</presenceAtShareHub>
-    
-    <presenceConnectedToYou>Kết nối với bạn</presenceConnectedToYou>
-    
-    <messageOpeningSharingRoom>Đang vào phòng chia sẻ, vui lòng đợi ...</messageOpeningSharingRoom>
-    
-    <messageOpeningInviteGuide>Đang mở màn hình mời, vui lòng đợi ...</messageOpeningInviteGuide>
-
-    
-    <invite>Mời bạn bè của bạn chia sẻ với bạn (hoặc tham gia một phiên hiện có)</invite>
-    
-    <friend>bạn</friend>
-    
-    <friends>nhiều bạn</friends>
-    
-    <invited>đã mời</invited>
-    
-    <start>Khi bạn đã sẵn sàng, nhấn Bắt đầu &lt;start&gt; để khởi chạy phiên chia sẻ của bạn.</start>
   </shareHub>
 
   <loadLevelMenu>
     
     <localTitle>MIỀN</localTitle>
-    
-    <sharingTitle>ĐANG CHIA SẺ</sharingTitle>
     
     
     <noMatch>Không có thế giới phù hợp với tìm kiếm của bạn</noMatch>
@@ -517,36 +392,7 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <searching>Đang tìm kiếm...</searching>
     
-    <waitingForOthers>Chờ đợi người khác ...</waitingForOthers>
-    
-    <yourHost>Máy chủ của bạn:</yourHost>
-    
-    <gamerCountFmt>Chia sẻ với {0} người chơi</gamerCountFmt>
-
-    
-    <myWorldsTab>Thế giới của tôi</myWorldsTab>
-    
-    <starterWorldsTab>Thế giới khởi đầu</starterWorldsTab>
-    
-    <downloadsTab>Tải xuống</downloadsTab>
-    
-    <missionsTab>Nhiệm vụ</missionsTab>
-
-    
-    <deleteWorld>Xóa thế giới</deleteWorld>
-    
-    <oldSortBy>Sắp xếp theo </oldSortBy>
-    
-    <world>Thế giới</world>
-    
-    <oldCreator>Người thực hiện</oldCreator>
-    
     <date>Ngày</date>
-    
-    <worldCount> Thế giới</worldCount>
-    
-    <worldsCount> Nhiều thế giới</worldsCount>
-    <separator>|</separator>
 
     
     <title>TIÊU ĐỀ</title>
@@ -557,41 +403,13 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <description>MÔ TẢ</description>
     
-    <rating>XÊP HẠNG</rating>
-    
-    <vote>BÌNH CHỌN</vote>
-    
-    <share>Chia sẻ</share>
-    
-    <unshare>Không chia sẻ</unshare>
-    
     <editTags>Chỉnh sửa thẻ</editTags>
-    
-    <sendTo>Gửi tới &gt;</sendTo>
     
     <delete>Xóa</delete>
     
-    <like>Thích</like>
-    
-    <comments>Bình luận</comments>
-    
-    <signInToComment>Đăng nhập để bình luận</signInToComment>
-    
-    <addAComment>Thêm một bình luận</addAComment>
-    
-    <noComments>Hãy trở thành người đầu tiên bình luận!</noComments>
-    
-    <commentBy>Bình luận bởi</commentBy>
-    
-    <signedInAs>Đăng nhập với tư cách là</signedInAs>
-    
     <sortBy>sắp xếp:</sortBy>
     
-    <showOnly>Hiện:</showOnly>
-    
     <authoredBy>bởi</authoredBy>
-    
-    <actions>Hành động</actions>
     
     <playLevel>Chơi</playLevel>
     
@@ -603,47 +421,11 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <exportMultiDialogTitle>Bạn muốn xuất tệp của mình ở đâu (bao gồm tất cả các bàn chơi đính kèm)?</exportMultiDialogTitle>
     
-    <exportPackageString>[Package]</exportPackageString>
-    
     <videoOut>Video ra</videoOut>
-    
-    <download>Tải về</download>
-    
-    <downloads>Tải xuống</downloads>
     
     <attach>Đính kèm</attach>
     
     <back>Trở lại</back>
-    
-    <scroll>PHÚT L/R</scroll>
-    
-    <moreLikeThis>XEM NHỮNG THỨ KHÁC NHƯ THẾ NÀY</moreLikeThis>
-    <previousPage>&lt; Page</previousPage>
-    <nextPage>Page &gt;</nextPage>
-    
-    <thumbsUp>Thích &lt;HeartIcon&gt;</thumbsUp>
-    
-    <thumbsDown>Không thích &lt;BrokenHeartIcon&gt;</thumbsDown>
-    
-    <reportAbuse>Báo cáo&lt;Report&gt;</reportAbuse>
-    
-    <unReportAbuse>Bỏ báo cáo&lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    
-    <viewOnSocl> Xem trên Socl </viewOnSocl>
-    
-    <viewOnKoduGameLab> Xem trên KoduGameLab </viewOnKoduGameLab>
-
-    
-    <tag>Thẻ</tag>
-    
-    <puzzle>Câu đố</puzzle>
-    
-    <adventure>Phiêu lưu</adventure>
-    
-    <other>Khác</other>
-
-    
-    <showSharing>Bạn bè</showSharing>
     
     <showMyWorlds>Thế giới của tôi</showMyWorlds>
     
@@ -664,30 +446,17 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <sortTitle>Tiêu đề</sortTitle>
     
-    <sortRating>Xếp hạng</sortRating>
-    
     <sortRank>Cấp</sortRank>
-
-    
-    <sharingCloseSessionConfirmMessage>Đóng phòng chia sẻ? Tất cả người dùng sẽ được khởi động.</sharingCloseSessionConfirmMessage>
-    
-    <sharingLeaveSessionConfirmMessage>Rời khỏi phòng chia sẻ? Mọi tải xuống đang chờ xử lý sẽ bị hủy.</sharingLeaveSessionConfirmMessage>
-    
-    <sharingSessionEndedMessageFmt>Phòng chia sẻ đóng cửa. {0}.</sharingSessionEndedMessageFmt>
 
     
     <loadingLevelMessage>Đang tải thế giới, vui lòng đợi ...</loadingLevelMessage>
     
     <deletingLevelMessage>Xóa thế giới, vui lòng đợi ...</deletingLevelMessage>
-    
-    <exportingLevelMessage>Xuất dữ liệu thế giới, vui lòng đợi ...</exportingLevelMessage>
 
     
     <levelNotFirstMessage>Màn chơi này có các màn chơi khác liên kết với nó. Bạn có muốn tải màn chơi đầu tiên trong chuỗi?</levelNotFirstMessage>
     
     <levelLinksBrokenMessage>Màn chơi này là một phần của chuỗi chứa một số liên kết bị hỏng - một số màn chơi có thể không liên kết chính xác.</levelLinksBrokenMessage>
-    
-    <levelChainTooLongMessage>Màn chơi này đã là một phần của chuỗi màn chơi được liên kết quá dài. Bạn không thể liên kết thêm mà không cần xóa một số màn chơi trước.</levelChainTooLongMessage>
     
     <levelChainHasCycleMessage>Bạn không thể tạo liên kết màn chơi vòng tròn. Vui lòng liên kết đến một màn chơi chưa có trong chuỗi này.</levelChainHasCycleMessage>
     
@@ -702,15 +471,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <brokenLevelShareMessage>Màn chơi này chứa các liên kết bị hỏng. Vui lòng chỉnh sửa màn chơi và cập nhật hoặc xóa các liên kết trước khi chia sẻ.</brokenLevelShareMessage>
     
     <confirmLinkedDownloadMessage>Màn chơi này có đính kèm các màn chơi được liên kết. Tất cả các màn chơi được đính kèm đã được tải xuống.</confirmLinkedDownloadMessage>
-    
-    <confirmLinkedShareMessage>Màn chơi này có đính kèm các màn chơi được liên kết. Chia sẻ nó sẽ đồng thời chia sẻ tất cả các màn chơi đính kèm. Tiếp tục?
-</confirmLinkedShareMessage>
-    
-    
-    <sendToAll>Gửi đến mọi người</sendToAll>
-
-    
-    <updateAvailableMessageFmt>Đã có bản cập nhật Kodu Game Lab! Để chia sẻ với {0}, bạn phải thoát và tải lại Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -722,47 +482,17 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <previousLevelNotFound>Một câu lệnh "Màn chơi trước" đã được thực thi, nhưng màn chơi này không được liên kết đến từ màn chơi khác (hoặc màn chơi đó không hợp lệ). Vui lòng cập nhật liên kết đó hoặc thử tải lại màn chơi.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    
-    <title>Chọn thế giới</title>
-    
-    <attach>Đính kèm</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    
-    <clientSignedOut>Bạn đã đăng xuất</clientSignedOut>
-    
-    <hostEndedSession>Máy chủ đã kết thúc phiên</hostEndedSession>
-    
-    <removedByHost>Máy chủ đã loại bỏ bạn</removedByHost>
-    
-    <disconnected>Ngắt kết nối</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    
-    <sampleTool>Lấy mẫu vật</sampleTool>
-    
-    <paintMaterialTool>Thay đổi vật liệu</paintMaterialTool>
     
     <heightMapTool>Nâng/Hạ</heightMapTool>
     
-    <deleteTool>Xóa vật liệu</deleteTool>
-    
     <noiseTool>Thô/Mịn</noiseTool>
-    
-    <hillTool>Đồi</hillTool>
-    
-    <minMaxTool>Làm bằng</minMaxTool>
     
     <levelTool>Làm bằng</levelTool>
     
     <addTool>Vật liệu</addTool>
     
     <waterAdd>Nước</waterAdd>
-    
-    <roadTool>Đường đi</roadTool>
     
     <delObjTool>Xóa mọi thứ</delObjTool>
     
@@ -959,13 +689,7 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <help>Hỗ trợ</help>
     
-    <ok>OK</ok>
-    
     <back>Trở lại</back>
-    
-    <moreInfo>Nhấn &lt;y&gt; để biết thêm thông tin.</moreInfo>
-    
-    <helmet>Mũ bảo hiểm</helmet>
     
     <pushRange>Phạm vi đẩy</pushRange>
     
@@ -984,8 +708,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <mute>Tắt tiếng</mute>
     
     <stayAboveWater>Ở trên mặt nước</stayAboveWater>
-    
-    <loudness>Độ ồn ào</loudness>
     
     <hearing>Thính giác</hearing>
     
@@ -1024,8 +746,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <bounciness>Độ nảy</bounciness>
     
     <friction>Ma sát</friction>
-    
-    <memoryLifetime>Thời gian ghi nhớ</memoryLifetime>
 
     
     <blipDamage>Sát thương đạn</blipDamage>
@@ -1071,15 +791,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <displayCurrentPage>Hiển thị trang lập trình hiện tại.</displayCurrentPage>
 
-    
-    <cameraFollow>Chế độ theo dõi</cameraFollow>
-    
-    <cameraFollowUserControlled>Chỉ theo dõi khi người dùng kiểm soát</cameraFollowUserControlled>
-    
-    <cameraFollowAlways>Luôn luôn</cameraFollowAlways>
-    
-    <cameraFollowNever>Không bao giờ</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -1112,8 +823,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <invertCamX>Đảo ngược điều khiển góc quay camera: </invertCamX>
     
-    <overscan>Overscan %</overscan>
-    
     <terrainSpeed>Chỉnh sửa tốc độ địa hình</terrainSpeed>
     
     <uiVolume>Âm lượng Giao diện</uiVolume>
@@ -1121,16 +830,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <foleyVolume>Âm lượng Hiệu ứng</foleyVolume>
     
     <musicVolume>Âm lượng nhạc</musicVolume>
-    
-    <acceptSentLevels>Chia sẻ: Chấp nhận thế giới đã gửi</acceptSentLevels>
-    
-    <autoReshareLevels>Chia sẻ: Tự động chia sẻ lại thế giới</autoReshareLevels>
-    
-    <autoDownloadFavoriteLevels>Chia sẻ: Tự động tải xuống yêu thích</autoDownloadFavoriteLevels>
-    
-    <checkForUpdates>Kiểm tra cập nhật khi khởi động</checkForUpdates>
-    
-    <sendInstrumentation>Thu thập thông tin sử dụng</sendInstrumentation>
     
     <viewCodeOfConduct>Quy tắc ứng xử</viewCodeOfConduct>
     
@@ -1140,10 +839,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <viewButtonLabel>Xem</viewButtonLabel>
     
-    <showIntroVideo>Hiển thị video khi khởi động lần sau</showIntroVideo>
-    
-    <persistWebLogin>Nhớ đăng nhập trang web</persistWebLogin>
-    
     <showTutorialDebug>Hiển thị thông tin gỡ lỗi hướng dẫn.</showTutorialDebug>
     
     <changeLanguageMessage>Thay đổi ngôn ngữ yêu cầu bỏ và khởi động lại Kodu. Bạn có muốn bỏ Kodu không?</changeLanguageMessage>
@@ -1152,11 +847,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <yesQuitKodu>Vâng, thoát Kodu</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    
-    <challengeMessage>Những thách thức mới đã được thêm vào thư mục Tải xuống của bạn.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     
@@ -1171,8 +861,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
 
   <textDialog>
     
-    <newNamePrompt>Nhập tên thế giới mới:</newNamePrompt>
-    
     <saveChangesPrompt>Lưu thay đổi</saveChangesPrompt>
     
     <deletePrompt>Xóa thế giới này?</deletePrompt>
@@ -1184,8 +872,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <levelExported>Xuất dữ liệu sang: </levelExported>
     
     <logonPrompt>Nhập tên người dùng của bạn. Tên này sẽ được sử dụng làm tên 'Người thực hiện' cho các màn chơi bạn xây dựng.</logonPrompt>
-    
-    <reportAbusePrompt>Bạn có muốn báo cáo màn chơi này là xúc phạm?</reportAbusePrompt>
     
     <save>Lưu</save>
     
@@ -1203,19 +889,7 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <delete>Xóa</delete>
     
-    <quitKodu>Thoát Kodu</quitKodu>
-    
-    <resume>Tiếp tục</resume>
-    
-    <upload>Tải lên</upload>
-    
-    <uploadAnonymous>Ẩn danh</uploadAnonymous>
-    
-    <signIn>Đăng nhập</signIn>
-    
     <signOut>Đăng xuất</signOut>
-    
-    <changeUser>Thay đổi người dùng</changeUser>
     
     <yes>Được</yes>
     
@@ -1703,21 +1377,15 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <create>Tạo một nhân vật mẫu</create>
     
     <choose>Chọn</choose>
-    
-    <noExamples>Không có ví dụ cho đối tượng này.</noExamples>
   </helpCard>
 
   <toolTips>
-    
-    <insert>Chèn</insert>
     
     <examples>Ví dụ</examples>
     
     <change>Sửa</change>
     
     <add>Thêm</add>
-    
-    <remove>Xoá</remove>
     
     <group>Gộp</group>
     
@@ -1741,11 +1409,7 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <cancel>Quay lại</cancel>
     
-    <quickSave>Lưu</quickSave>
-    
     <name>Tên : </name>
-    
-    <creator>Người thực hiện : </creator>
     
     <description>Mô tả : </description>
     
@@ -1765,25 +1429,10 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     <incrementVersion>Tăng &amp; Lưu</incrementVersion>
 
     
-    <titleXbox>Lưu thế giới</titleXbox>
-    
-    <namePromptXbox>Nhập một tên mới cho thế giới của bạn.</namePromptXbox>
-    
-    <creatorPromptXbox>Nhập tên Người thực hiện cho thế giới của bạn.</creatorPromptXbox>
-    
-    <descriptionPromptXbox>Nhập một mô tả cho thế giới của bạn.</descriptionPromptXbox>
-    
-    <descriptionPromptPC>Nhấn vào đây và nhập một mô tả cho thế giới của bạn với bàn phím</descriptionPromptPC>
-
-    
     <safetyWarning>Vì sự an toàn trực tuyến của bạn, không sử dụng tên, địa chỉ email hoặc bất kỳ địa chỉ web nào trong tên hoặc mô tả thế giới.</safetyWarning>
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    
-    <noControllerMoron>Bạn phải có ít nhất một bộ điều khiển được cắm để chơi Kodu. Vui lòng cắm một bộ điều khiển.</noControllerMoron>
-    
-    <noControllerAction> Tiếp tục</noControllerAction>
     
     <unPluggedMoron>Một bộ điều khiển đã được rút ra. Nhấn nút A khi sẵn sàng tiếp tục.</unPluggedMoron>
     
@@ -1897,15 +1546,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
   </toast>
 
-  <error>
-    
-    <xna2required>Kodu yêu cầu XNA phiên bản 3.0 để chạy. Vui lòng cài đặt bản cập nhật và thử lại.</xna2required>
-    
-    <outOfDiskSpace>Lỗi lưu, bạn có thể hết dung lượng đĩa. Vui lòng xóa một số dung lượng đĩa trước khi khởi động lại Kodu.
- 
-</outOfDiskSpace>
-  </error>
-
   <warning>
     
     <noncomplianttouch_title>Tương thích với Windows 8</noncomplianttouch_title>
@@ -1915,14 +1555,6 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     Vui lòng sử dụng một thiết bị tương thích hoặc sử dụng các phương thức nhập khác nếu thiết bị của bạn không phản ứng với cử chỉ chạm chính xác.
 </noncomplianttouch>
   </warning>
-
-
-  <terrainProcess>
-    
-    <pack>Tối ưu hóa dữ liệu - Vui lòng đợi</pack>
-    
-    <unpack>Giải nén dữ liệu - Vui lòng đợi</unpack>
-  </terrainProcess>
 
   <genres>
     
@@ -1970,58 +1602,5 @@ Bất cứ lúc nào, nếu bạn muốn tạo một tài khoản mới, bạn c
     
     <downloads>Tải xuống</downloads>
   </genres>
-
-  <shareFeedEvent>
-    
-    <isJoiningFmt>{0} đang tham gia.</isJoiningFmt>
-    
-    <hasJoinedFmt>{0} đã tham gia</hasJoinedFmt>
-    
-    <olderVersionHasJoinedFmt>{0} đã tham gia bằng phiên bản cũ hơn của Kodu và không thể chia sẻ với bạn.</olderVersionHasJoinedFmt>
-    
-    <hasLeftFmt>{0} đã rời đi.</hasLeftFmt>
-    
-    <isDownloadingFmt>{0} đang tải xuống '{1}' từ {2}.</isDownloadingFmt>
-    
-    <finishedDownloadingFmt>{0} đã hoàn tất tải xuống '{1}'.</finishedDownloadingFmt>
-    
-    <invitedFmt>{0} được mời</invitedFmt>
-    
-    <noOneInvited>Không có bạn bè đã được mời.Nhấn &lt;B&gt; để mời bạn bè của bạn.</noOneInvited>
-    
-    <startedSharingFmt>{0} bắt đầu chia sẻ '{1}'.</startedSharingFmt>
-    
-    <stoppedSharingFmt>{0} đã ngừng chia sẻ '{1}'.</stoppedSharingFmt>
-    
-    <hostEntered>Chủ nhà đã tham gia.</hostEntered>
-    
-    <waitingForHost>Chờ chủ nhà tham gia.</waitingForHost>
-    
-    <levelSentToMeFmt>{0} đã gửi cho bạn '{1}'.</levelSentToMeFmt>
-    
-    <levelSendAcceptedFmt>Bạn đã xếp hàng '{0}' để tải xuống bởi {1}.</levelSendAcceptedFmt>
-    
-    <levelSendRejectedFmt>{1} đã có '{0}'.</levelSendRejectedFmt>
-    
-    <updateAvailableFmt>Một bản cập nhật Kodu có sẵn! Tải xuống lại Kodu để chia sẻ với {0}.</updateAvailableFmt>
-  </shareFeedEvent>
-  <Update>
-    
-    <FormTitle>Cập nhật Kodu có sẵn</FormTitle>
-    
-    <UpdateMessage>Đã có phiên bản mới của ^ Kodu Game Lab ^!</UpdateMessage>
-    
-    <ReleaseNotesMessage>Để biết thêm chi tiết xin vui lòng xem ^ ghi chú phát hành ^</ReleaseNotesMessage>
-    
-    <CurrentVersion>Phiên bản hiện tại</CurrentVersion>
-    
-    <LatestVersion>Phiên bản mới nhất</LatestVersion>
-    
-    <UpdateButtonText>Cập nhật ngay</UpdateButtonText>
-    
-    <IgnoreButtonText>bỏ qua bản cập nhật này</IgnoreButtonText>
-    
-    <RemindButtonText>nhắc tôi sau</RemindButtonText>
-  </Update>
 
 </Strings>

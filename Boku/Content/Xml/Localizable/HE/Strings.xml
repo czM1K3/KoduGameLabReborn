@@ -4,7 +4,6 @@
   <actorNames>
     <balloon>בלון</balloon>
     <bigYucca1>עץ</bigYucca1>
-    <bigYucca2>עץ</bigYucca2>
     <boku>קודו</boku>
     <bullet>תחמושת</bullet>
     <cloud>ענן</cloud>
@@ -25,7 +24,6 @@
     <jet>סילון</jet>
     <light>אור</light>
     <mine>מוקש</mine>
-    <missile>טיל</missile>
     <popsy>Popsy</popsy>
     <puck>דיסקית</puck>
     <pushPad>דחפן</pushPad>
@@ -46,7 +44,6 @@
     <wayPoint>נתיב</wayPoint>
     <windBlimp>ספינת אוויר</windBlimp>
     <wisp>ערפילית</wisp>
-    <pipe>צינור</pipe>
     <pipestraight>צינור ישר</pipestraight>
     <pipecross>צינור מוצלב</pipecross>
     <pipecorner>צינור פינתי</pipecorner>
@@ -90,30 +87,13 @@
     <new>עולם חדש</new>
     <play>טען עולם</play>
     <import>ייבא משולחן העבודה</import>
-    <importWorldsCommitButtonText>טען עולם</importWorldsCommitButtonText>
-    <learning>לימוד</learning>
-    <share>שתף</share>
     <options>אפשרויות</options>
     <help>עזרה</help>
     <exit>יציאה</exit>
-    <storageWarn>נא הכנס מחדש את יחידת הזכרון. לחץ A כשתהיה מוכן כדי להמשיך.</storageWarn>
-    <storageAction>המשך</storageAction>
-    <storageFailed>ארעה תקלה באחסון הזכרון.
-      אף מידע לא אבד.
-      נא לאתחל את קודו.</storageFailed>
-    <storageFailedAction>צא מקודו</storageFailedAction>
-    <corruptStorageMessage>התקן האכסון שבחרת נראה מקולקל או פגוע. בבקשה בחר אחר.</corruptStorageMessage>
-    <userChoseNoStorageMessage>קודו דורש התקן אחסון כדי לרוץ. בבקשה בחר אחד.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>נראה כי קודו התרסק. האם תרצה לנסות לשחזר את עולמך?</prevSessionCrashedMessage>
-    <webSignOutMessage0>אתה מחובר כרגע בתור</webSignOutMessage0>
-    <webSignOutMessage1>.  האם תרצה להתנתק?</webSignOutMessage1>
-    <newWebSite>היי! יש לנו אתר חדש בו באפשרותך לשתף את עולמותיך. לחץ כאן כדי לבדוק.</newWebSite>
-    <continueToMain>לחץ במקום אחר כלשהו כדי להמשיך לתפריט הראשי.</continueToMain>
     <paused>קודו הופסק. שחזר לרוחב מלא כדי להמשיך.</paused>
   </mainMenu>
   <programming>
     <page>עמוד</page>
-    <defaultSayString></defaultSayString>
     <back>חזור</back>
     <save>שמור</save>
     <fullScreen>מסך מלא</fullScreen>
@@ -121,8 +101,6 @@
     <thoughtBalloonRandom>בלון מחשבה, בחר שורה באקראי</thoughtBalloonRandom>
     <triggerAtBeginning>התאם מיד כשאשמע</triggerAtBeginning>
     <triggerAtEnd>התאם אחרי ששמעתי</triggerAtEnd>
-    <titleXbox>תכנות</titleXbox>
-    <sayStringPromptXbox>הכנס טקסט</sayStringPromptXbox>
     <when>כאשר</when>
     <do>עשה</do>
     <help>עזרה</help>
@@ -139,22 +117,12 @@
   <miniHub>
     <minihub>תפריט הבית</minihub>
     <emptyLevel>עולם חדש ריק</emptyLevel>
-    <unlock>פתח משחק מלא</unlock>
     <reset>שחק עולם</reset>
     <edit>ערוך עולם</edit>
     <save>שמור עולם</save>
     <load>טען עולם</load>
-    <sharing>שתף עם חברים</sharing>
-    <publish>שתף עם הקהילה</publish>
     <print>הדפס קוד קודו לרמה זו</print>
-    <options>אפשרויות</options>
     <quit>צא לתפריט הראשי</quit>
-    <shareSuccessMessage>עולמכם הועתק לאתרים KoduGameLab וגם Socl. לכו אל אתרים אלו או אל "העולמות שלי" תחת קהילה כדי לראות את העולם המשותף שלך.</shareSuccessMessage>
-    <noSharingMessage>שיתוף אינו זמין כרגע.</noSharingMessage>
-    <oldBuildMessage>גרסה חדשה של קודו קיימת. נא לשדרג לפני גישה לאתר הקהילה.</oldBuildMessage>
-    <newBuildMessage>גרסה חדשה של קודו קיימת. נא לצאת ולשדרג לגרסה העדכנית.</newBuildMessage>
-    <signedInMessage>שיתוף יעלה אל האתרים KoduGameLab ואל Socl. אתה מחובר בתור:</signedInMessage>
-    <signedOutMessage>שיתוף יעלה אל האתרים KoduGameLab ואל Socl. אתה לא מחובר. האם תרצה להתחבר לפני העלאה?</signedOutMessage>
   </miniHub>
   <toolBar>
     <home>תפריט הבית</home>
@@ -197,92 +165,29 @@
   </mouseEdit>
   <shareHub>
     <appName>מעבדת המשחקים קודו</appName>
-    <appPrefix>קודו</appPrefix>
-    <startSharing>הכנס לחדר שיתוף</startSharing>
-    <withYourHomies>(הזמן את החברים האלו קודם)</withYourHomies>
-    <cmdInvite>הזמן</cmdInvite>
-    <cmdJoin>הצטרף</cmdJoin>
-    <cmdStart>התחל</cmdStart>
-    <statusJoined>מצורף</statusJoined>
-    <statusJoining>מצטרף</statusJoining>
-    <statusJoinable>הצטרף!</statusJoinable>
-    <statusInvited>מוזמן</statusInvited>
-    <statusSharing>שיתוף</statusSharing>
-    <statusOffline>לא מקוון</statusOffline>
-    <presenceSharing>שיתוף</presenceSharing>
-    <presenceInvitedYou>הזמין אותך</presenceInvitedYou>
-    <presenceAtShareHub>במרכז השיתוף</presenceAtShareHub>
-    <presenceConnectedToYou>מחובר אליך</presenceConnectedToYou>
-    <messageOpeningSharingRoom>נכנס לחדר שיתוף, נא להמתין...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>פותח מסך זימון, נא המתן...</messageOpeningInviteGuide>
-    <invite>הזמן את חבריך לשתף אתך (או להצטרף למפגש קיים)</invite>
-    <friend>חבר</friend>
-    <friends>חברים</friends>
-    <invited>מוזמן</invited>
-    <start>כשאתה מוכן, לחץ התחל &lt;start&gt; כדי להתחיל את מפגש השיתוף.</start>
   </shareHub>
   <loadLevelMenu>
     <localTitle>מקומי</localTitle>
-    <sharingTitle>שיתוף</sharingTitle>
     <noMatch>אין עולמות מתאימים לחיפוש שלך</noMatch>
     <noLevels>לא נמצאו עולמות</noLevels>
     <searching>מחפש...</searching>
-    <waitingForOthers>מחכה לאחרים...</waitingForOthers>
-    <yourHost>המארח שלך:</yourHost>
-    <gamerCountFmt>משתף עם {0} שחקנים</gamerCountFmt>
-    <myWorldsTab>העולמות שלי</myWorldsTab>
-    <starterWorldsTab>עולמות מתחילים</starterWorldsTab>
-    <downloadsTab>הורדות</downloadsTab>
-    <missionsTab>משימות</missionsTab>
-    <deleteWorld>מחק עולם</deleteWorld>
-    <oldSortBy>מיין לפי</oldSortBy>
-    <world>עולם</world>
-    <oldCreator>יוצר</oldCreator>
     <date>תאריך</date>
-    <worldCount>עולם</worldCount>
-    <worldsCount>עולמות</worldsCount>
-    <separator>|</separator>
     <title>כותרת</title>
     <tags>תגיות</tags>
     <creator>יוצר</creator>
     <description>תיאור</description>
-    <rating>דירוג</rating>
-    <vote>הצבע</vote>
-    <share>שתף</share>
-    <unshare>בטל שיתוף</unshare>
     <editTags>ערוך תגיות</editTags>
-    <sendTo>שלח אל &gt;</sendTo>
     <delete>מחק</delete>
     <sortBy>מיין:</sortBy>
-    <showOnly>הצג:</showOnly>
     <authoredBy>ע"י</authoredBy>
-    <actions>פעולות</actions>
     <playLevel>שחק</playLevel>
     <editLevel>ערוך</editLevel>
     <export>ייצא</export>
     <exportDialogTitle>להיכן תרצה לייצא את הקובץ?</exportDialogTitle>
     <exportMultiDialogTitle>להיכן תרצה לייצא את הקובץ (כל השלבים המצורפים כלולים)?</exportMultiDialogTitle>
-    <exportPackageString>[Package]</exportPackageString>
     <videoOut>יציאת וידאו</videoOut>
-    <download>הורדה</download>
-    <downloads>הורדות</downloads>
     <attach>צרף</attach>
     <back>אחורה</back>
-    <scroll>גלול ימין/שמאל</scroll>
-    <moreLikeThis>עוד כמו זה</moreLikeThis>
-    <previousPage>&lt; עמוד</previousPage>
-    <nextPage>עמוד &gt;</nextPage>
-    <thumbsUp>Like &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Unlike &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>דווח &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>בטל דיווח &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl>צפה באתר Socl</viewOnSocl>
-    <viewOnKoduGameLab>צפה באתר KoduGameLab</viewOnKoduGameLab>
-    <tag>תייג</tag>
-    <puzzle>חידה</puzzle>
-    <adventure>הרפתקה</adventure>
-    <other>אחר</other>
-    <showSharing>חברים</showSharing>
     <showMyWorlds>עולמות שלי</showMyWorlds>
     <showDownloads>הורדות</showDownloads>
     <showLessons>שיעורים</showLessons>
@@ -292,16 +197,10 @@
     <sortDate>תאריך</sortDate>
     <sortCreator>יוצר</sortCreator>
     <sortTitle>כותרת</sortTitle>
-    <sortRating>דירוג</sortRating>
-    <sharingCloseSessionConfirmMessage>לסגור את חדר השיתוף? כל המשתמשים יוצאו החוצה.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>לעזוב את חדר השיתוף? הורדות שלא הסתיימו יבוטלו.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>חדר שיתוף נסגר. {0}.</sharingSessionEndedMessageFmt>
     <loadingLevelMessage>טוען עולם, נא להמתין...</loadingLevelMessage>
     <deletingLevelMessage>מוחק עולם, נא להמתין...</deletingLevelMessage>
-    <exportingLevelMessage>מייצא עולם, נא להמתין...</exportingLevelMessage>
     <levelNotFirstMessage>לשלב זה מספר שלבים המקשרים אליו. האם תרצה לטעון את השלב הראשון בשרשרת?</levelNotFirstMessage>
     <levelLinksBrokenMessage>שלב זה הוא חלק משרשרת המכילה חוליות שבורות - מספר שלבים עלולים לא להיות מקושרים כהלכה.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>שלב זה הוא כבר חלק משרשרת ארוכה מדי של שלבים מקושרים. לא תוכל לקשר עוד בלי להסיר מספר שלבים קודם.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>לא ניתן ליצור קישור שלבים מעגלי. בבקשה קשר לשלב שאינו נמצא עדיין בשרשרת.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>שלב זה כבר מקושר. אם תמשיך, קישור זה יוסר.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>אותרו שם או גרסה חדשים.
@@ -310,37 +209,18 @@
     <brokenLevelExportMessage>שלב זה מכיל קישורים שבורים. נא ערוך את השלב ועדכן או הסר את הקישורים לפני ייצוא.</brokenLevelExportMessage>
     <brokenLevelShareMessage>שלב זה מכיל קישורים שבורים. נא ערוך את השלב ועדכן או הסר את הקישורים לפני שיתוף.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>לשלב זה צורפו שלבים מקושרים. כל השלבים המצורפים הורדו.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>לשלב זה צורפו שלבים מקושרים. שיתופו ישתף גם את כל השלבים המצורפים. האם להמשיך?</confirmLinkedShareMessage>
-    <sendToAll>שלח לכולם</sendToAll>
-    <updateAvailableMessageFmt>יש עדכון למעבדת המשחקים קודו! כדי לשתף עם {0}, עליך לצאת ולהוריד מחדש את קודו.</updateAvailableMessageFmt>
   </loadLevelMenu>
   <inGame>
     <saveRequiredBeforeLink>שלב זה כולל שינויים שלא נשמרו. לשמור עכשיו ולהמשיך?</saveRequiredBeforeLink>
     <nextLevelNotFound>אריח "השלב הבא" הופעל, אבל תכונת השלב הבא של עולם זה חסרה או אינה חוקית. נא עדכן את הקישור או נסה להוריד מחדש את השלב.</nextLevelNotFound>
     <previousLevelNotFound>אריח "השלב הקודם" הופעל, אבל שלב זה אינו מקושר משלב אחר או שהקישור אינו תקין. נא עדכן את הקישור או נסה להוריד מחדש את השלב.</previousLevelNotFound>
   </inGame>
-  <inGamePickLevelMenu>
-    <title>בחר עולם</title>
-    <attach>חבר</attach>
-  </inGamePickLevelMenu>
-  <networkSessionEndReason>
-    <clientSignedOut>התנתקת</clientSignedOut>
-    <hostEndedSession>המארח סיים את המפגש</hostEndedSession>
-    <removedByHost>המארח הסיר אותך</removedByHost>
-    <disconnected>מנותק</disconnected>
-  </networkSessionEndReason>
   <tools>
-    <sampleTool>דוגמה</sampleTool>
-    <paintMaterialTool>שנה חומר</paintMaterialTool>
     <heightMapTool>הגבה/הורד</heightMapTool>
-    <deleteTool>מחק חומר</deleteTool>
     <noiseTool>חספס/החלק</noiseTool>
-    <hillTool>גבעה</hillTool>
-    <minMaxTool>יישר</minMaxTool>
     <levelTool>יישר</levelTool>
     <addTool>חומר</addTool>
     <waterAdd>מים</waterAdd>
-    <roadTool>יישר מסלול</roadTool>
     <delObjTool>מחק דברים</delObjTool>
     <tooManyLights>מצטער, לא ניתן להוסיף עוד אור.  יכולים להיות רק 8 אורות בעולם.</tooManyLights>
     <balloonText>&lt;y&gt; תכנת
@@ -434,9 +314,7 @@
   </lightRigNames>
   <editObjectParams>
     <help>עזרה</help>
-    <ok>אשר</ok>
     <back>חזור</back>
-    <moreInfo>לחץ &lt;y&gt; למידע נוסף.</moreInfo>
     <pushRange>טווח דחיפה</pushRange>
     <pushStrength>עוצמת דחיפה</pushStrength>
     <lightrange>טווח אור</lightrange>
@@ -446,7 +324,6 @@
     <maxCreated>מקסימום ליצירה</maxCreated>
     <mute>השתק</mute>
     <stayAboveWater>השאר מעל המים</stayAboveWater>
-    <loudness>עוצמה</loudness>
     <hearing>שמיעה</hearing>
     <nearByDistance>טווח קרוב</nearByDistance>
     <farAwayDistance>טווח רחוק</farAwayDistance>
@@ -464,7 +341,6 @@
     <verticalSpeedMultiplier>מכפיל תנועה אנכית</verticalSpeedMultiplier>
     <bounciness>קפיציות</bounciness>
     <friction>חיכוך</friction>
-    <memoryLifetime>אורך חיי זיכרון</memoryLifetime>
     <blipDamage>נזק של בליפ</blipDamage>
     <blipReloadTime>זמן טעינה של בליפ</blipReloadTime>
     <blipSpeed>מהירות בליפ</blipSpeed>
@@ -484,10 +360,6 @@
     <glowEmission>תאורה עצמית</glowEmission>
     <displayLOS>מצא באגים: הצג קווי ראייה למחסומים</displayLOS>
     <displayLOP>מצא באגים: הצג קווי ראייה ושמע</displayLOP>
-    <cameraFollow>מצב מעקב מצלמה</cameraFollow>
-    <cameraFollowUserControlled>רק אם בשליטת משתמש</cameraFollowUserControlled>
-    <cameraFollowAlways>תמיד</cameraFollowAlways>
-    <cameraFollowNever>לעולם לא</cameraFollowNever>
   </editObjectParams>
   <optionsParams>
     <showToolTips>הצג חלוניות עזרה</showToolTips>
@@ -502,27 +374,16 @@
     <invertXAxis>היפוך ידית היגוי עבור סיבוב רובוט:</invertXAxis>
     <invertCamY>היפוך ידית היגוי עבור גובה המצלמה:</invertCamY>
     <invertCamX>היפוך ידית היגוי עבור סיבוב המצלמה:</invertCamX>
-    <overscan>סריקת יתר %</overscan>
     <terrainSpeed>מהירות עריכת שטח</terrainSpeed>
     <uiVolume>עוצמת קול מנשק משתמש</uiVolume>
     <foleyVolume>עוצמת קול אפקטים</foleyVolume>
     <musicVolume>עוצמת קול מוזיקה</musicVolume>
-    <acceptSentLevels>שיתוף: קבל עולמות שנשלחו</acceptSentLevels>
-    <autoReshareLevels>שיתוף: שתף מחדש עולמות באופן אוטומטי</autoReshareLevels>
-    <autoDownloadFavoriteLevels>שיתוף: הורד מועדפים באופן אוטומטי</autoDownloadFavoriteLevels>
-    <checkForUpdates>בדוק עדכונים בזמן התחלה</checkForUpdates>
-    <sendInstrumentation>איסוף מידע אודות שימוש</sendInstrumentation>
     <viewCodeOfConduct>קוד התנהגות</viewCodeOfConduct>
     <viewPrivacyStatement>הצהרת פרטיות</viewPrivacyStatement>
     <viewEULA>End-User License Agreement</viewEULA>
     <viewButtonLabel>הצג</viewButtonLabel>
-    <showIntroVideo>הצג ווידאו באתחול הבא</showIntroVideo>
-    <persistWebLogin>זכור כניסה לאתר</persistWebLogin>
     <showTutorialDebug>הצג מידע איתור באגים במדריך.</showTutorialDebug>
   </optionsParams>
-  <titleScreen>
-    <challengeMessage>אתגרים חדשים נוספו לספריית ההורדות שלך.</challengeMessage>
-  </titleScreen>
   <gameOver>
     <edit>ערוך עולם זה</edit>
     <browse>תפריט הבית</browse>
@@ -530,14 +391,12 @@
     <team>קבוצה</team>
   </gameOver>
   <textDialog>
-    <newNamePrompt>הכניסו שם עולם חדש:</newNamePrompt>
     <saveChangesPrompt>האם לשמור שינויים?</saveChangesPrompt>
     <deletePrompt>האם למחוק עולם זה?</deletePrompt>
     <deleteLinkedPrompt>עולם זה מקושר לשלבים אחרים. מחיקתו תשבור קשרים אלה, האם להמשיך?</deleteLinkedPrompt>
     <linkedLevelExport>עולם זה מקושר לשלבים אחרים. כל השלבים המקושרים ייוצאו.</linkedLevelExport>
     <levelExported>רמה יוצאה אל :</levelExported>
     <logonPrompt>הזן את שם המשתמש שלך. השם ישמש כשם 'יוצר' עבור הרמות שתבנה.</logonPrompt>
-    <reportAbusePrompt>האם תרצה לדווח על שלב זה כפוגעני?</reportAbusePrompt>
     <save>שמור</save>
     <back>חזור</back>
     <ok>אשר</ok>
@@ -546,13 +405,7 @@
     <cancel>בטל</cancel>
     <discard>מחק</discard>
     <delete>מחק</delete>
-    <quitKodu>צא מקודו</quitKodu>
-    <resume>המשך</resume>
-    <upload>העלה</upload>
-    <uploadAnonymous>אנונימי</uploadAnonymous>
-    <signIn>התחבר</signIn>
     <signOut>התנתק</signOut>
-    <changeUser>שנה משתמש</changeUser>
     <yes>כן</yes>
     <no>לא</no>
   </textDialog>
@@ -1017,14 +870,11 @@
     <noLabel>ריק</noLabel>
     <create>צור דמות לדוגמה</create>
     <choose>בחר</choose>
-    <noExamples>אין דוגמאות לעצם זה.</noExamples>
   </helpCard>
   <toolTips>
-    <insert>הכנס</insert>
     <examples>דוגמאות</examples>
     <change>שנה</change>
     <add>הוסף</add>
-    <remove>הסר</remove>
     <group>קבוצה</group>
     <groupDesc>לחץ &lt;a&gt; להוסיף...</groupDesc>
     <pageHandleLabel>דף</pageHandleLabel>
@@ -1036,9 +886,7 @@
     <change>שנה</change>
     <save>שמור</save>
     <cancel>בטל</cancel>
-    <quickSave>שמור</quickSave>
     <name>שם :</name>
-    <creator>יוצר :</creator>
     <description>תיאור :</description>
     <version>v</version>
     <tags>תגיות :</tags>
@@ -1047,15 +895,8 @@
     <overwrite>שמור</overwrite>
     <back>חזור</back>
     <incrementVersion>הגדל ושמור</incrementVersion>
-    <titleXbox>שמור עולם</titleXbox>
-    <namePromptXbox>הכנס שם חדש לעולמך.</namePromptXbox>
-    <creatorPromptXbox>הכנס שם יוצר לעולמך.</creatorPromptXbox>
-    <descriptionPromptXbox>הכנס תיאור לעולמך.</descriptionPromptXbox>
-    <descriptionPromptPC>לחץ כאן והכנס תיאור לעולמך באמצעות המקלדת.</descriptionPromptPC>
   </saveLevelDialog>
   <gamePadInputDialog>
-    <noControllerMoron>אתה צריך שלט אחד לפחות מחובר לפני שתוכל לשחק קודו. בבקשה חבר שלט.</noControllerMoron>
-    <noControllerAction>המשך</noControllerAction>
     <unPluggedMoron>שלט התנתק. לחץ A כשאתה מוכן להמשיך.</unPluggedMoron>
     <unPluggedAction>המשך</unPluggedAction>
   </gamePadInputDialog>
@@ -1109,20 +950,12 @@
       
       לדוגמה: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;</switchNoTargetModal>
   </toast>
-  <error>
-    <xna2required>קודו דורש XNA גרסה 3.0 כדי לרוץ. בבקשה התקן את העדכון ונסה שנית.</xna2required>
-    <outOfDiskSpace>שגיאת שמירה, ייתכן שאין די שטח דיסק. נא נקה מעט שטח דיסק לפני הפעלה מחדש של קודו.</outOfDiskSpace>
-  </error>
   <warning>
     <noncomplianttouch_title>תאימות לחלונות 8</noncomplianttouch_title>
     <noncomplianttouch>התקן המגע המזוהה אינו תואם אם חלונות 8 ועלול שלא לזהות כהלכה את כל מחוות המגע של קודו.
 
 נא השתמש בהתקן תואם או עבור לאמצעי קלט אחרים אם ההתקן אינו מגיב למחוות מגע כראוי.</noncomplianttouch>
   </warning>
-  <terrainProcess>
-    <pack>מיטוב נתונים - נא המתן</pack>
-    <unpack>פורק מידע - נא המתן</unpack>
-  </terrainProcess>
   <genres>
     <all>הכל</all>
     <action>פעולה</action>
@@ -1146,22 +979,4 @@
     <myWorlds>עולמות שלי</myWorlds>
     <downloads>הורדות</downloads>
   </genres>
-  <shareFeedEvent>
-    <isJoiningFmt>{0} מצטרף.</isJoiningFmt>
-    <hasJoinedFmt>{0} הצטרף.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} הצטרף באמצעות גרסת קודו ישנה יותר ואינו יכול לשתף איתך.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} עזב.</hasLeftFmt>
-    <isDownloadingFmt>{0} מוריד את '{1}' מ- {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} סיים להוריד '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} מוזמן.</invitedFmt>
-    <noOneInvited>לא הוזמנו חברים. לחץ &lt;B&gt; כדי להזמין את חבריך.</noOneInvited>
-    <startedSharingFmt>{0} התחיל לשתף '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} סיים לשתף '{1}'.</stoppedSharingFmt>
-    <hostEntered>המארח הצטרף.</hostEntered>
-    <waitingForHost>מחכה למארח שיצטרף.</waitingForHost>
-    <levelSentToMeFmt>{0} שלח אליך '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>הכננת את '{0}' לתור להורדה ע"י {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>ל- {1} כבר יש '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>יש עדכון לקודו! הורד מחדש את קודו כדי לשתף עם {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 </Strings>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
  <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Ballon</balloon>
     <bigYucca1>Baum groß 1</bigYucca1>
-    <bigYucca2>Baum groß 2</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Munition</bullet>
     <cloud>Wolke</cloud>
@@ -75,33 +74,17 @@
     <resume>WEITER</resume>
     <new>NEUE WELT</new>
     <play>WELT LADEN</play>
-    <learning>LERNEN</learning>
-    <share>TEILEN</share>
     <options>OPTIONEN</options>
     <help>HILFE</help>
     <exit>KODU BEENDEN</exit>
-    <storageWarn>DRÜCKE A zum FORTFAHREN</storageWarn>
-    <storageAction> Fortfahren</storageAction>
-    <storageFailed>Es gab einen Fehler im zugrunde liegenden Speicher -
-    Es gingen keine Daten verloren!
-    Bitte starte Kodu neu.
-    </storageFailed>
-    <storageFailedAction>Kodu verlassen</storageFailedAction>
-	<corruptStorageMessage>Das Speichermedium ist scheinbar defekt.  Bitte wähle ein anderes.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu benötigt ein Speichermedium.  Bitte wähle eines aus.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Kodu ist scheinbar abgestürzt.  Möchtest Du versuchen die Welt wieder herzustellen?</prevSessionCrashedMessage>
   </mainMenu>
   <programming>
     <page>Seite</page>
-    <defaultSayString></defaultSayString>
     <back>Zurück</back>
     <save>Speichern</save>
     <fullScreen>Vollbild</fullScreen>
     <thoughtBalloonSequential>Sprechblase, wähle Zeilen nacheinander</thoughtBalloonSequential>
     <thoughtBalloonRandom>Sprechblase, wähle Zeilen zufällig</thoughtBalloonRandom>
-
-    <titleXbox>Programmieren</titleXbox>
-    <sayStringPromptXbox>Text eingeben</sayStringPromptXbox>
 
     <when>Wenn</when>
     <do>Tue</do>
@@ -121,21 +104,12 @@
   <miniHub>
     <minihub>Startmenü</minihub>
     <emptyLevel>Neue leere Welt</emptyLevel>
-    <unlock>Aktiviere Vollversion</unlock>
     <reset>Welt neu starten</reset>
     <edit>Welt bearbeiten</edit>
     <save>Welt speichern</save>
     <load>Welt laden</load>
-    <sharing>Welt mit Freunden teilen</sharing>
-    <publish>Welt mit Gemeinschaft teilen</publish>
     <print>Drucke Code für Level</print>
-    <options>Optionen</options>
     <quit>Zurück zum Hauptmenü</quit>
-
-    <shareSuccessMessage>Deine Welt wurde auf die Gemeinschafts-Seite kopiert. Danke für das Hochladen.</shareSuccessMessage>
-    <noSharingMessage>Hochladen ist momentan nicht möglich.</noSharingMessage>
-    <oldBuildMessage>Eine neue Version von Kodu ist verfügbar. Bitte installiere sie bevor du die Gemeinschafts-Seite aufrufst.</oldBuildMessage>
-    <newBuildMessage>Eine neue Version von Kodu ist verfügbar. Bitte beende und spiele die aktuelle Version ein.</newBuildMessage>
   </miniHub>
 
   <toolBar>
@@ -186,91 +160,30 @@
   
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>IN DEN GEMEINSCHAFTSRAUM</startSharing>
-    <withYourHomies>(Lade zuerst Freunde von unten ein)</withYourHomies>
-    <cmdInvite>EINLADEN</cmdInvite>
-    <cmdJoin>BEITRETEN</cmdJoin>
-    <cmdStart>START</cmdStart>
-    <statusJoined>BEIGETRETEN</statusJoined>
-    <statusJoining>BEITRETEND</statusJoining>
-    <statusJoinable>KOMM REIN!</statusJoinable>
-    <statusInvited>EINGELADEN</statusInvited>
-    <statusSharing>TEILEND</statusSharing>
-    <statusOffline>nicht verbunden</statusOffline>
-    <presenceSharing>Teilend</presenceSharing>
-    <presenceInvitedYou>Du bist eingeladen</presenceInvitedYou>
-    <presenceAtShareHub>Am Teilen-Knoten</presenceAtShareHub>
-    <presenceConnectedToYou>mit dir verbunden</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Betrete Gemeinschaftsraum, bitte warten...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Öffne Einladungsseite, bitte warten...</messageOpeningInviteGuide>
-
-    <invite>Lade deine Freunde ein, mit dir zu teilen (oder schließe dich einer bestehenden Session an)</invite>
-    <friend>Freund</friend>
-    <friends>Freunde</friends>
-    <invited>eingeladen</invited>
-    <start>Wenn du bereit bist, drücke Start &lt;start&gt; um deine geteilte Session zu beginnen.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>LOKAL</localTitle>
-    <sharingTitle>GETEILT</sharingTitle>
 
     <noMatch>Keine Welt entspricht Deiner Suche</noMatch>
     <noLevels>Keine Welten gefunden</noLevels>
     <searching>Suche...</searching>
-    <waitingForOthers>Warte auf Mitspieler...</waitingForOthers>
-    <yourHost>Dein Rechner:</yourHost>
-    <gamerCountFmt>{0} Mitspieler</gamerCountFmt>
-    
-    <myWorldsTab>Meine Welten</myWorldsTab>
-    <starterWorldsTab>Startwelten</starterWorldsTab>
-    <downloadsTab>Geladen</downloadsTab>
-    <missionsTab>Missionen</missionsTab>
-
-    <deleteWorld>Lösche Welt</deleteWorld>
-    <oldSortBy>Sortiere nach </oldSortBy>
-    <world>Welt</world>
-    <oldCreator>Ersteller</oldCreator>
     <date>Datum</date>
-    <worldCount> Welt</worldCount>
-    <worldsCount> Welten</worldsCount>
-    <separator>|</separator>
 
     <title>TITEL</title>
     <tags>Stichworte</tags>
     <creator>ERSTELLER</creator>
     <description>BESCHREIBUNG</description>
-    <rating>BEWERTUNG</rating>
-    <vote>ABSTIMMEN</vote>
-    <share>Teilen</share>
-    <unshare>Nicht teilen</unshare>
     <editTags>Stichworte bearbeiten</editTags>
-    <sendTo>Senden an &gt;</sendTo>
-    <reportAbuse>MISSBRAUCH MELDEN</reportAbuse>
     <ban>SPERREN</ban>
     <delete>Löschen</delete>
     <sortBy>Sortierung:</sortBy>
-    <showOnly>Zeige:</showOnly>
     <authoredBy>von</authoredBy>
-    <actions>Aktionen</actions>
     <playLevel>Spielen</playLevel>
     <editLevel>Bearbeiten</editLevel>
     <export>Exportieren</export>
     <videoOut>Video aus</videoOut>
-    <download>Herunterladen</download>
     <back>Zurück</back>
-    <scroll>BLÄTTERN L/R</scroll>
-    <moreLikeThis>MEHR</moreLikeThis>
-    <previousPage><![CDATA[< Seite]]></previousPage>
-    <nextPage><![CDATA[Seite >]]></nextPage>
-
-    <tag>Stichwort</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Abenteuer</adventure>
-    <other>Andere</other>
-
-    <showSharing>Freunde</showSharing>
     <showMyWorlds>Meine</showMyWorlds>
     <showDownloads>Geladen</showDownloads>
     <showLessons>Kurse</showLessons>
@@ -281,40 +194,17 @@
     <sortDate>Datum</sortDate>
     <sortCreator>Ersteller</sortCreator>
     <sortTitle>Titel</sortTitle>
-    <sortRating>Bewertung</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Gemeinschaftsraum schließen? Alle Benutzer werden neu gestartet.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Gemeinschaftsraum verlassen? Alle ausstehenden Downloads werden abgebrochen.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Gemeinschaftsraum geschlossen. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Lade Welt, bitte warten...</loadingLevelMessage>
     <deletingLevelMessage>Lösche Welt, bitte warten...</deletingLevelMessage>
-    <exportingLevelMessage>Exportiere Welt, bitte warten...</exportingLevelMessage>
-
-    <sendToAll>Sende an alle</sendToAll>
-
-    <updateAvailableMessageFmt>Ein Kodu Game Lab update ist verfügbar! Um mit {0} zu teilen, musst du Kodu beenden und neu herunterladen.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
-  <networkSessionEndReason>
-    <clientSignedOut>Du hast dich abgemeldet</clientSignedOut>
-    <hostEndedSession>Der Gastgeber hat die Sitzung geschlossen</hostEndedSession>
-    <removedByHost>Der Gastgeber hat dich abgekoppelt</removedByHost>
-    <disconnected>Verbindung beendet</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Muster</sampleTool>
-    <paintMaterialTool>Material verändern</paintMaterialTool>
     <heightMapTool>Anheben/Absenken</heightMapTool>
-    <deleteTool>Material löschen</deleteTool>
     <noiseTool>Aufrauen/Glätten</noiseTool>
-    <hillTool>Hügel</hillTool>
-    <minMaxTool>Angleichen</minMaxTool>
     <levelTool>Einebnen</levelTool>
     <addTool>Material</addTool>
     <waterAdd>Wasser</waterAdd>
-    <roadTool>Pfad Werkzeug</roadTool>
     <delObjTool>Lösche Dinge</delObjTool>
     <tooManyLights>Du kannst kein weiteres Licht hinzufügen.  Es sind nur 8 Lichter je Welt möglich.</tooManyLights>
     <balloonText>
@@ -413,7 +303,6 @@
 
   <editObjectParams>
     <help>Hilfe</help>
-    <moreInfo>Drück &lt;y&gt; für mehr Info.</moreInfo>
     <lightrange>Weite des Lichts</lightrange>
 	<immobile>Unbeweglichkeit</immobile>
     <invulnerable>Unverwundbarkeit</invulnerable>
@@ -421,7 +310,6 @@
     <maxCreated>Maximale Erzeugung</maxCreated>
     <mute>Stumm</mute>
     <stayAboveWater>Bleibt über Wasser</stayAboveWater>
-    <loudness>Lautstärke</loudness>
     <hearing>Hören</hearing>
     <nearByDistance>Nähe</nearByDistance>
     <farAwayDistance>Entfernung</farAwayDistance>
@@ -439,7 +327,6 @@
     <verticalSpeedMultiplier>Vertikale Geschwindikeit-Vielfaches </verticalSpeedMultiplier>
     <bounciness>Federkraft</bounciness>
     <friction>Reibung</friction>
-    <memoryLifetime>Erinnerungs-Dauer</memoryLifetime>
 
     <blipDamage>Blip Schaden</blipDamage>
     <blipReloadTime>Blip Nachlade Verzögerung</blipReloadTime>
@@ -465,11 +352,6 @@
     <displayLOP>Fehlersuche: zeige Sehen und Hören</displayLOP>
     <displayCurrentPage>Zeige die aktuelle Programmierseite</displayCurrentPage>
 
-    <cameraFollow>Kamera Modus</cameraFollow>
-    <cameraFollowUserControlled>Nur wenn Nutzer-kontrolliert</cameraFollowUserControlled>
-    <cameraFollowAlways>Immer</cameraFollowAlways>
-    <cameraFollowNever>Niemals</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -489,25 +371,14 @@
 </invertCamY>
     <invertCamX>Umkehren der Steuerung zum drehen der Kamera:
 </invertCamX>
-    <overscan>Overscan %</overscan>
     <terrainSpeed>Terrain Editier Geschwindigkeit</terrainSpeed>
     <uiVolume>Benutzeroberflächen Lautstärke</uiVolume>
     <foleyVolume>Effekt Lautstärke</foleyVolume>
     <musicVolume>Musik Lautstärke</musicVolume>
-    <acceptSentLevels>Teilen: Akzeptiere Gesendete Welten</acceptSentLevels>
-    <autoReshareLevels>Teilen: Welten automatisch wiederteilen</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Teilen: Auto-Herunterladen Favoriten</autoDownloadFavoriteLevels>
-    <checkForUpdates>Suche Updates beim Programmstart</checkForUpdates>
-    <sendInstrumentation>Sammle Nutzungsinformationen</sendInstrumentation>
     <viewPrivacyStatement>Datenschutzerklärung</viewPrivacyStatement>
     <viewEULA>Endbenutzer Lizenz Erklärung</viewEULA>
     <viewButtonLabel>Anzeigen</viewButtonLabel>
-    <showIntroVideo>Zeige Video beim nächsten Programmstart</showIntroVideo>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Neue Herausforderungen wurden heruntergeladen.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Bearbeite diese Welt</edit>
@@ -517,7 +388,6 @@
   </gameOver>
   
   <textDialog>
-    <newNamePrompt>Namen der neuen Welt eingeben:</newNamePrompt>
     <saveChangesPrompt>Änderungen Speichern?</saveChangesPrompt>
     <deletePrompt>Lösche diese Welt?</deletePrompt>
 	<levelExported>Level exportiert nach : </levelExported>
@@ -530,8 +400,6 @@
     <cancel>Abbrechen</cancel>
     <discard>Verwerfen</discard>
     <delete>Löschen</delete>
-    <quitKodu>Verlasse Kodu</quitKodu>
-	<resume>Fortsetzen</resume>
   </textDialog>
 
   <buttonAliasStrings>
@@ -833,15 +701,12 @@
     <noLabel>Leer</noLabel>
     <create>Erstelle eine Beispiel-Spielfigur</create>
     <choose>Auswählen</choose>
-    <noExamples>Es gibt keine Beispiele für dieses Objekt.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Einfügen</insert>
     <examples>Beispiele</examples>
     <change>Ändere</change>
     <add>Hinzugügen</add>
-    <remove>Entfernen</remove>
     <group>Gruppiere</group>
     <groupDesc><![CDATA[Drücke <a> für mehr...]]></groupDesc>
 
@@ -855,7 +720,6 @@
     <change>Ändere</change>
     <save>Sichern</save>
     <cancel>Abbrechen</cancel>
-    <quickSave>Sichern</quickSave>
     <name>Name: </name>
     <description>Beschreibung: </description>
     <version>Version </version>
@@ -867,16 +731,9 @@
     <back>Zurück</back>
     <incrementVersion>Inkrem. Sichern</incrementVersion>
 
-    <titleXbox>Welt Sichern</titleXbox>
-    <namePromptXbox>Gib einen neuen Namen für deine Welt ein</namePromptXbox>
-    <descriptionPromptXbox>Gib eine Beschreibung für deine Welt ein</descriptionPromptXbox>
-    <descriptionPromptPC>Klicke hier und gib eine Beschreibung für deine Welt mit der Tastatur ein</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Du musst mindestens einen Controller anschliessen, um Kodu zu spielen.</noControllerMoron>
-    <noControllerAction> Weiter</noControllerAction>
     <unPluggedMoron>Ein Controller wurde entfernt. Drücke den A-Knopf um fortzufahren.</unPluggedMoron>
     <unPluggedAction> Weiter</unPluggedAction>
   </gamePadInputDialog>
@@ -940,16 +797,6 @@ Wenn <![CDATA[<gamepad><abutton>]]> Tue schießen
     </switchNoTargetModal>
 
     </toast>
-  
-  <error>
-    <xna2required>Kodu benötigt XNA Version 3.0.  Installiere das Update und versuche es erneut.</xna2required>
-    <outOfDiskSpace>Fehler beim speichern, möglicherweise ist die Festplatte voll.  Räume die Festplatte auf und starte Kodu neu.</outOfDiskSpace>
-  </error>
-
-  <terrainProcess>
-    <pack>Optimiere Daten - Bitte warten</pack>
-    <unpack>Entpacke Daten - Bitte warten</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Alle</all>
@@ -975,24 +822,6 @@ Wenn <![CDATA[<gamepad><abutton>]]> Tue schießen
     <myWorlds>Meine Welten</myWorlds>
     <downloads>Geladene</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} tritt bei.</isJoiningFmt>
-    <hasJoinedFmt>{0} ist beigetreten.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} ist beigetreten, verwendet aber eine frühere Version von Kodu und kann daher nicht mit dir teilen.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} hat die Gruppe verlassen.</hasLeftFmt>
-    <isDownloadingFmt>{0} lädt '{1}' von {2} herunter.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} hat das Herunterladen von '{1}' vollendet.</finishedDownloadingFmt>
-    <invitedFmt>{0} ist eingeladen.</invitedFmt>
-    <noOneInvited>Es wurden keine Freunde eingeladen. Drücke &lt;B&gt; um deine Freunde einzuladen.</noOneInvited>
-    <startedSharingFmt>{0} teilen gestartet '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} teilen gestoppt '{1}'.</stoppedSharingFmt>
-    <hostEntered>Gastgeber ist beigetreten.</hostEntered>
-    <waitingForHost>Warte auf Beitritt des Gastgebers.</waitingForHost>
-    <levelSentToMeFmt>{0} hat dir '{1}' gesendet.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Du hast dich '{0}' zum Herunterladen von {1} eingereiht.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} hat bereits '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Für Kodu ist ein Update verfügbar! Lade Kodu neu herunter, um mit {0} zu teilen.</updateAvailableFmt>
-  </shareFeedEvent>
   
 </Strings>
+

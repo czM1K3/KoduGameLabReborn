@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
+    <bottom mid="false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
 
     <keyMouseBottom>Stiskněte [Esc] pro návrat na předchozí nabídku.</keyMouseBottom>
     <touchBottom>Klikněte sem pro návrat na předchozí nabídku.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
+    <bottom mid="false">Stiskněte <![CDATA[<back>]]> pro návrat na předchozí nabídku.</bottom>
 
     <keyMouseBottom>Stiskněte [Esc] pro návrat na předchozí nabídku.</keyMouseBottom>
     <touchBottom>Klikněte sem pro návrat na předchozí nabídku.</touchBottom>
@@ -740,12 +740,12 @@
     <x></x>
     <b></b>
     <a>Spustit hru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
 
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Spustit hru</bottom>
 
     <keyMouse>
@@ -765,12 +765,12 @@
     <x></x>
     <b></b>
     <a>Hlavní menu</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
 
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Hlavní menu</bottom>
 
     <keyMouse>
@@ -791,11 +791,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Objektový nástroj: Přidat nebo upravit postavy a objekty</bottom>
 
     <keyMouse>
@@ -815,11 +815,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Vymazat objekty</bottom>
 
     <keyMouse>
@@ -839,11 +839,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Srovnat: Vyhladit nebo srovnat terén</bottom>
 
     <keyMouse>
@@ -863,11 +863,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Štětec terénu: Přidat nebo vymazat terén</bottom>
 
     <keyMouse>
@@ -887,11 +887,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Zdrsnit: Vytvořit zubatý nebo kopcovitý terén</bottom>
 
     <keyMouse>
@@ -911,11 +911,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Nahoru/Dolů: Vytvořit kopce a údolí</bottom>
 
     <keyMouse>
@@ -935,11 +935,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Nástroj vody: Přidat, odebrat nebo obarvit vodu</bottom>
 
     <keyMouse>
@@ -959,11 +959,11 @@
     <x></x>
     <b></b>
     <a>Nástroj výběru</a>
-    <leftStick mid = "false">Posunout kurzor</leftStick>
-    <rightStick mid = "false">Změnit pohled kamery</rightStick>
+    <leftStick mid="false">Posunout kurzor</leftStick>
+    <rightStick mid="false">Změnit pohled kamery</rightStick>
     <dpadHorizontal>Změnit výběr</dpadHorizontal>
-    <leftShoulder mid = "false">Oddálit</leftShoulder>
-    <rightShoulder mid = "false">Přiblížit</rightShoulder>
+    <leftShoulder mid="false">Oddálit</leftShoulder>
+    <rightShoulder mid="false">Přiblížit</rightShoulder>
     <bottom>Nastavení světa</bottom>
 
     <keyMouse>
@@ -1195,8 +1195,8 @@
     <b>Menu nástrojů</b>
     <a>Přidat</a>
 
-    <leftTrigger ghosted = "true">Vyjmout</leftTrigger>
-    <rightTrigger ghosted = "false">Vložit</rightTrigger>
+    <leftTrigger ghosted="true">Vyjmout</leftTrigger>
+    <rightTrigger ghosted="false">Vložit</rightTrigger>
 
     <leftStick>Posunout kurzor</leftStick>
     <rightStick>Změnit pohled kamery</rightStick>
@@ -1224,8 +1224,8 @@
     <b>Menu nástrojů</b>
     <a>Přidat</a>
 
-    <leftTrigger ghosted = "true">Vyjmout</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit</rightTrigger>
+    <leftTrigger ghosted="true">Vyjmout</leftTrigger>
+    <rightTrigger ghosted="true">Vložit</rightTrigger>
 
     <leftStick>Posunout kurzor</leftStick>
     <rightStick>Změnit pohled kamery</rightStick>
@@ -1245,26 +1245,6 @@
   </overlay>
 
   <overlay>
-    <!-- Something Selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Nastavení</x>
-    <a>Vložit sem</a>
-    <leftTrigger>Vyjmout</leftTrigger>
-    <rightTrigger>Klonovat</rightTrigger>
-    <dpadHorizontal>Změnit barvu</dpadHorizontal>
-    <dpadVertical>Posunout nahoru/dolů</dpadVertical>
-    <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
-    <leftShoulder>Oddálit</leftShoulder>
-    <rightShoulder>Přiblížit</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
     <!-- Something Selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Naprogramovat</y>
@@ -1274,27 +1254,6 @@
     <rightTrigger>Klonovat</rightTrigger>
     <dpadHorizontal>Změnit barvu</dpadHorizontal>
     <dpadVertical>Posunout nahoru/dolů</dpadVertical>
-    <leftStick>Posunout kurzor</leftStick>
-    <rightStick>Změnit pohled kamery</rightStick>
-    <leftShoulder>Oddálit</leftShoulder>
-    <rightShoulder>Přiblížit</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Nastavení</x>
-    <b>Menu nástrojů</b>
-    <a>Zvednout</a>
-    <leftTrigger>Vyjmout</leftTrigger>
-    <rightTrigger>Klonovat</rightTrigger>
-    <dpadHorizontal>Změnit barvu</dpadHorizontal>
-    <dpadVertical>Změnit velikost</dpadVertical>
     <leftStick>Posunout kurzor</leftStick>
     <rightStick>Změnit pohled kamery</rightStick>
     <leftShoulder>Oddálit</leftShoulder>
@@ -1711,7 +1670,7 @@
     <b>Menu nástrojů</b>
     <a>Změnit barvu terénu</a>
     <leftTrigger>Vymazat terén</leftTrigger>
-    <rightTrigger ghosted = "true">Přidat terén</rightTrigger>
+    <rightTrigger ghosted="true">Přidat terén</rightTrigger>
 
     <dpadHorizontal>Velikost štětce</dpadHorizontal>
     <dpadVertical>Styl: rychle</dpadVertical>
@@ -2285,7 +2244,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<back>]]> pro úpravu.</bottom>
+    <bottom mid="false">Stiskněte <![CDATA[<back>]]> pro úpravu.</bottom>
 
     <keyMouseBottom>Stiskněte [esc] pro úpravu.</keyMouseBottom>
 	<touchBottom>Přejeďte prstem nahoru pro úpravu.</touchBottom>
@@ -2297,7 +2256,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Stiskněte <![CDATA[<a>]]> pro pokračování.</bottom>
+    <bottom mid="false">Stiskněte <![CDATA[<a>]]> pro pokračování.</bottom>
 
     <keyMouseBottom>Stiskněte [enter] pro pokračování.</keyMouseBottom>
 	<touchBottom>Klikněte sem pro pokračování.</touchBottom>
@@ -2357,7 +2316,7 @@
     <b>Zavřít</b>
     <a></a>
     <leftTrigger>Vyjmout stránku</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit stránku</rightTrigger>
+    <rightTrigger ghosted="true">Vložit stránku</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2406,7 +2365,7 @@
     <b>Zavřít</b>
     <a>Přesunout řádek</a>
     <leftTrigger>Vyjmout řádek</leftTrigger>
-    <rightTrigger ghosted = "true">Vložit řádek</rightTrigger>
+    <rightTrigger ghosted="true">Vložit řádek</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2472,23 +2431,6 @@
       &lt;touchHold&gt; Možnosti
     </touch>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Nastavení světa</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Změnit nastavení objektu</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2511,16 +2453,6 @@
     <x></x>
     <b>Konec</b>
     <a>Změnit</a>
-    <dpadVertical>Přepnout vlastnictví</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Konec</b>
-    <a></a>
-    <dpadHorizontal>Levá/Pravá pro změnu</dpadHorizontal>
     <dpadVertical>Přepnout vlastnictví</dpadVertical>
     <bottom></bottom>
   </overlay>

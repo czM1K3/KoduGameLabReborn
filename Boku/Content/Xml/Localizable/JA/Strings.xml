@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>バルーン</balloon>
     <bigYucca1>ツリー</bigYucca1>
-    <bigYucca2>ツリー</bigYucca2>
     <boku>Kodu</boku>
     <bullet>ロケット</bullet>
     <cloud>クラウド</cloud>
@@ -27,7 +26,6 @@
     <jet>ジェット</jet>
     <light>ライト</light>
     <mine>マイン</mine>
-    <missile>ミサイル</missile>
     <popsy>Popsy</popsy>
     <puck>パック</puck>
     <pushPad>プッシュパッド</pushPad>
@@ -48,7 +46,6 @@
     <wayPoint>道すじ</wayPoint>
     <windBlimp>ひこう船</windBlimp>
     <wisp>ウィスプ</wisp>
-    <pipe>パイプ</pipe>
     <pipestraight>直線パイプ</pipestraight>
     <pipecross>十字パイプ</pipecross>
     <pipecorner>角パイプ</pipecorner>
@@ -95,33 +92,14 @@
     <new>新しいワールド作る</new>
     <play>ワールドの読みこみ</play>
     <import>ファイルから読みこみ</import>
-    <importWorldsCommitButtonText>ワールドを読みこむ</importWorldsCommitButtonText>
-    <learning>LEARNING</learning>
-    <share>シェアする</share>
     <options>オプション</options>
     <help>ヘルプ</help>
     <exit>KODUを終了</exit>
-    <storageWarn>メモリをさしなおしてください。完了したらAボタンを押して続けてください。</storageWarn>
-    <storageAction>続く</storageAction>
-    <storageFailed>
-			使用しているメモリに問題があります。
-			データは保存されます。
-			Koduを再起動してください。
-    </storageFailed>
-    <storageFailedAction>Koduを終了</storageFailedAction>
-    <corruptStorageMessage>今使っているメモリは壊れているようです。ほかのメモリを使用してください。</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu はメモリが必要です。追加してください。</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Koduが異常終了したようです。作ったワールドを復旧しますか？</prevSessionCrashedMessage>
-    <webSignOutMessage0>いまサインインしてるユーザー名は、 </webSignOutMessage0>
-    <webSignOutMessage1>です。サインアウトしますか？</webSignOutMessage1>
-    <newWebSite>こんちわ！新しいウエブサイトが公開されたよ。君のワールドもそこでシェアできるよ。これをクリックしてみてみてね。</newWebSite>
-    <continueToMain>他の場所をクリックしてメインメニューに行ってください。</continueToMain>
     <paused>Koduが一時停止しました。最大サイズにすると再開できます。</paused>
   </mainMenu>
 
   <programming>
     <page>ページ</page>
-    <defaultSayString></defaultSayString>
     <back>戻る</back>
     <save>保存</save>
     <fullScreen>画面を最大化</fullScreen>
@@ -130,9 +108,6 @@
 
     <triggerAtBeginning>Match as soon as I hear.</triggerAtBeginning>
     <triggerAtEnd>Match after I've heard.</triggerAtEnd>
-    
-    <titleXbox>プログラミング</titleXbox>
-    <sayStringPromptXbox>文字を入力してください</sayStringPromptXbox>
 
     <when>どんなとき？</when>
     <do>なにをする？</do>
@@ -152,26 +127,12 @@
   <miniHub>
     <minihub>ホーム　メニュー</minihub>
     <emptyLevel>新しいワールド</emptyLevel>
-    <unlock>Unlock full game</unlock>
     <reset>ワールドで遊ぶ</reset>
     <edit>ワールドをかいぞう</edit>
     <save>ワールドをほぞん</save>
     <load>ワールドを読みこむ</load>
-    <sharing>友達とシェア</sharing>
-    <publish>コミュニティとシェア</publish>
     <print>プログラムをプリント</print>
-    <options>オプション</options>
     <quit>終了してメインメニューに行く</quit>
-
-    <shareSuccessMessage>君のワールドは、KoduGameLab と Socl　にシェアされたよ。その２つのウェブサイトにいくか、コミュニティのメニューのマイワールドに行けば、シェアされたワールドが見られるからね。</shareSuccessMessage>
-    <noSharingMessage>シェア機能は現在使えません。</noSharingMessage>
-    <oldBuildMessage>新しいバージョンのKoduがあります。コミュニティサイトにアクセスする前にアップグレードを完了してください。</oldBuildMessage>
-    <newBuildMessage>新しいバージョンのKoduがありるよ。終了してさいしんばんにアップグレードしてください。</newBuildMessage>
-
-    <signedInMessage>Sharing will post to KoduGameLab and Socl.  You are signed in as: </signedInMessage>
-    <signedOutMessage>Sharing will post to KoduGameLab and Socl.  You aren’t signed in. Do you want to sign in?</signedOutMessage>
-
-    <signedOutLikeCommentMessage>Liking or commenting will post to KoduGameLab and Socl.  You must be signed in.</signedOutLikeCommentMessage>
 
   </miniHub>
 
@@ -223,107 +184,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>ENTER SHARING ROOM</startSharing>
-    <withYourHomies>(Invite friends below first)</withYourHomies>
-    <cmdInvite>INVITE</cmdInvite>
-    <cmdJoin>JOIN</cmdJoin>
-    <cmdStart>START</cmdStart>
-    <statusJoined>JOINED</statusJoined>
-    <statusJoining>JOINING</statusJoining>
-    <statusJoinable>JUMP IN!</statusJoinable>
-    <statusInvited>INVITED</statusInvited>
-    <statusSharing>SHARING</statusSharing>
-    <statusOffline>offline</statusOffline>
-    <presenceSharing>Sharing</presenceSharing>
-    <presenceInvitedYou>Invited You</presenceInvitedYou>
-    <presenceAtShareHub>At Share Hub</presenceAtShareHub>
-    <presenceConnectedToYou>Connected to You</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Entering sharing room, please wait...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Opening invite screen, please wait...</messageOpeningInviteGuide>
-
-    <invite>Invite your friends to share with you (or join an existing session)</invite>
-    <friend>friend</friend>
-    <friends>friends</friends>
-    <invited>invited</invited>
-    <start>When you're ready, hit Start &lt;start&gt; to launch your sharing session.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>このPCにある</localTitle>
-    <sharingTitle>SHARING</sharingTitle>
 
     <noMatch>検索条件にマッチしたワールドがありません</noMatch>
     <noLevels>ワールドが見つかりませんでした</noLevels>
     <searching>検索中...</searching>
-    <waitingForOthers>待機中...</waitingForOthers>
-    <yourHost>ホスト名:</yourHost>
-    <gamerCountFmt>{0}人のゲーマとシェアしています</gamerCountFmt>
-
-    <myWorldsTab>自分のワールド</myWorldsTab>
-    <starterWorldsTab>初心者ワールド</starterWorldsTab>
-    <downloadsTab>ダウンロード</downloadsTab>
-    <missionsTab>ミッション</missionsTab>
-
-    <deleteWorld>ワールドを消す</deleteWorld>
-    <oldSortBy>並び </oldSortBy>
-    <world>ワールド</world>
-    <oldCreator>作成者</oldCreator>
     <date>日付</date>
-    <worldCount> ワールド</worldCount>
-    <worldsCount> ワールド</worldsCount>
-    <separator>|</separator>
 
     <title>タイトル</title>
     <tags>タグ</tags>
     <creator>作者</creator>
     <description>説明</description>
-    <rating>評価する</rating>
-    <vote>投票</vote>
-    <share>シェアする</share>
-    <unshare>シェアをやめる</unshare>
     <editTags>タグ変える</editTags>
-    <sendTo>送信先 &gt;</sendTo>
     <delete>削除</delete>
-    <like>いいね</like>
-    <comments>コメント</comments>
-    <signInToComment>コメントするためにサインインする</signInToComment>
-    <addAComment>コメントの追加</addAComment>
-    <noComments>最初のコメントを書いてね！</noComments>
-    <commentBy>コメント</commentBy>
-    <signedInAs>サインイン済み</signedInAs>
     <sortBy>並び:</sortBy>
-    <showOnly>種類:</showOnly>
     <authoredBy>by</authoredBy>
-    <actions>アクション</actions>
     <playLevel>プレイする</playLevel>
     <editLevel>かいぞう</editLevel>
     <export>エクスポート</export>
     <exportDialogTitle>どこにファイルをエクスポートしますか？</exportDialogTitle>
     <exportMultiDialogTitle>どこにファイルをエクスポートしますか（関連付けられたワールドを含む）？</exportMultiDialogTitle>
-    <exportPackageString>[Package]</exportPackageString>
     <videoOut>Video Out</videoOut>
-    <download>ダウンロード</download>
-    <downloads>ダウンロード</downloads>
     <attach>つなげる</attach>
     <back>戻る</back>
-    <scroll>左右にスクロール</scroll>
-    <moreLikeThis>MORE LIKE THIS</moreLikeThis>
-    <previousPage><![CDATA[< Page]]></previousPage>
-    <nextPage><![CDATA[Page >]]></nextPage>
-    <thumbsUp>いいね &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>いいね取消 &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>報告するt&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>報告取消 &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> Soclで見る </viewOnSocl>
-    <viewOnKoduGameLab> KoduGameLabで見る </viewOnKoduGameLab>
-
-    <tag>タグ</tag>
-    <puzzle>パズル</puzzle>
-    <adventure>アドベンチャー</adventure>
-    <other>その他</other>
-
-    <showSharing>フレンド</showSharing>
     <showMyWorlds>自分のワールド</showMyWorlds>
     <showDownloads>ワールド</showDownloads>
     <showLessons>練習用</showLessons>
@@ -334,62 +220,32 @@
     <sortDate>日付</sortDate>
     <sortCreator>作者</sortCreator>
     <sortTitle>タイトル</sortTitle>
-    <sortRating>評判</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Close sharing room? All users will be booted.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Leave sharing room? Any pending downloads will be canceled.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Sharing room closed. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Loading World, Please Wait...</loadingLevelMessage>
     <deletingLevelMessage>Deleting World, Please Wait...</deletingLevelMessage>
-    <exportingLevelMessage>Exporting World, Please Wait...</exportingLevelMessage>
 
     <levelNotFirstMessage>このワールドは、ほかのワールドとリンクしているよ。つながってるワールドの一番はじめのワールドを読み込むよ。</levelNotFirstMessage>
     <levelLinksBrokenMessage>This level is part of a chain that contains some broken links - some levels may not link properly.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>This level is already part of a linked level chain that is too long.  You cannot link further without first removing some levels.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>じゅんかんするリンクはつくれないよ。いまのワールドのつながりにないワールドをリンクしてね。.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>This level is already linked to.  If you proceed, that previous link will be removed.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>ワールドに新しい名前かバージョンがつくよ。いまつながってるワールドがあるからそのつながりはそのままにしたいかな？いいえ、を選ぶとすべてのリンクをなくすことができるよ。</preserveLinksMessage>
     <brokenLevelExportMessage>This level contains broken links.  Please edit the level and update or remove the links before exporting.</brokenLevelExportMessage>
     <brokenLevelShareMessage>This level contains broken links.  Please edit the level and update or remove the links before sharing.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>This level had linked levels attached.  All attached levels have been downloaded.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>This level has linked levels attached.  Sharing it will share all attached levels as well. Continue?</confirmLinkedShareMessage>
-    
-    <sendToAll>Send to Everyone</sendToAll>
-
-    <updateAvailableMessageFmt>A Kodu Game Lab update is available! To share with {0}, you must exit and re-download Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
     <saveRequiredBeforeLink>This level contains un-saved changes.  Save now and continue?</saveRequiredBeforeLink>
     <nextLevelNotFound>A "Next Level" tile was executed, but the next level property for this world is either missing or invalid.  Please update the link or try re-downloading the level.</nextLevelNotFound>
     <previousLevelNotFound>A "Previous Level" tile was executed, but this level is not linked to from another level (or that link is invalid).  Please update the link or try re-downloading the level.</previousLevelNotFound>  
-  </inGame>
-
-  <inGamePickLevelMenu>
-    <title>Choose World</title>
-    <attach>Attach</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>You signed out</clientSignedOut>
-    <hostEndedSession>Host ended session</hostEndedSession>
-    <removedByHost>Host removed you</removedByHost>
-    <disconnected>Disconnected</disconnected>
-  </networkSessionEndReason>\
+  </inGame>\
 
   <tools>
-    <sampleTool>Sample</sampleTool>
-    <paintMaterialTool>Change Material</paintMaterialTool>
     <heightMapTool>Raise/Lower</heightMapTool>
-    <deleteTool>Delete Material</deleteTool>
     <noiseTool>Rough/Smooth</noiseTool>
-    <hillTool>Hill</hillTool>
-    <minMaxTool>Level</minMaxTool>
     <levelTool>Level</levelTool>
     <addTool>Material</addTool>
     <waterAdd>Water</waterAdd>
-    <roadTool>Level Path</roadTool>
     <delObjTool>Delete Things</delObjTool>
     <tooManyLights>Sorry, you can't add another light.  You can only have 8 lights per world.</tooManyLights>
     <balloonText>
@@ -497,9 +353,7 @@
 
   <editObjectParams>
     <help>ヘルプ</help>
-    <ok>OK</ok>
     <back>もどる</back>
-    <moreInfo>Press &lt;y&gt; for more information.</moreInfo>
     <pushRange>Push Range</pushRange>
     <pushStrength>Push Strength</pushStrength>
     <lightrange>Light Range</lightrange>
@@ -509,7 +363,6 @@
     <maxCreated>Max Created</maxCreated>
     <mute>音を消す</mute>
     <stayAboveWater>水に浮かぶ</stayAboveWater>
-    <loudness>Loudness</loudness>
     <hearing>音が聞ける遠さ</hearing>
     <nearByDistance>”近い”フィルタのきょり</nearByDistance>
     <farAwayDistance>”遠い”フィルタのきょり</farAwayDistance>
@@ -528,7 +381,6 @@
     <verticalSpeedMultiplier>上に上がる速さ</verticalSpeedMultiplier>
     <bounciness>はねかえりの強さ</bounciness>
     <friction>まさつの強さ</friction>
-    <memoryLifetime>おぼえてる時間の長さ</memoryLifetime>
 
     <blipDamage>ブリップのダメージ</blipDamage>
     <blipReloadTime>ブリップのリロードの時間</blipReloadTime>
@@ -552,11 +404,6 @@
     <glowEmission>自分への光の強さ</glowEmission>
     <displayLOS>しょうがいぶつをデバッグ</displayLOS>
     <displayLOP>見えるものと聞こえるものをデバッグ</displayLOP>
-
-    <cameraFollow>Camera Follow Mode</cameraFollow>
-    <cameraFollowUserControlled>Only If User Controlled</cameraFollowUserControlled>
-    <cameraFollowAlways>Always</cameraFollowAlways>
-    <cameraFollowNever>Never</cameraFollowNever>
 
   </editObjectParams>
 
@@ -583,31 +430,19 @@
     <invertCamX>
       レバーでの回転を反対に(カメラ):
     </invertCamX>
-    <overscan>Overscan %</overscan>
     <terrainSpeed>地形をかえる速さ</terrainSpeed>
     <uiVolume>UIの音の大きさ</uiVolume>
     <foleyVolume>こうか音の大きさ</foleyVolume>
     <musicVolume>音楽の大きさ</musicVolume>
-    <acceptSentLevels>Sharing: Accept Sent Worlds</acceptSentLevels>
-    <autoReshareLevels>Sharing: Auto Reshare Worlds</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Sharing: Auto-Download Favorites</autoDownloadFavoriteLevels>
-    <checkForUpdates>起動するときに新しいバージョンをチェック</checkForUpdates>
-    <sendInstrumentation>使用データをあつめる</sendInstrumentation>
     <viewCodeOfConduct>使用上の注意</viewCodeOfConduct>
     <viewPrivacyStatement>プライバシー保護</viewPrivacyStatement>
     <viewEULA>ユーザーライセンス同意書</viewEULA>
     <viewButtonLabel>見る</viewButtonLabel>
-    <showIntroVideo>次の起動時にビデオを見る</showIntroVideo>
-    <persistWebLogin>コミュニティサイトへのログインをおぼえる</persistWebLogin>
     <showTutorialDebug>チュートリアル用のデバッグ</showTutorialDebug>
     <changeLanguageMessage>言語を変えるには、Koduの、さいきどうがいるよ。いまKoduを終わらせていいかな？</changeLanguageMessage>
     <noContinue>いいえ, このままにする</noContinue>
     <yesQuitKodu>はい, Koduをいったん終わる</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>New challenges have been added to your Downloads directory.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>ワールドをかいぞう</edit>
@@ -617,14 +452,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Enter the new world name:</newNamePrompt>
     <saveChangesPrompt>ほぞんしますか？</saveChangesPrompt>
     <deletePrompt>このワールドを消しますか?</deletePrompt>
     <deleteLinkedPrompt>このワールドは、ほかのワールドとリンクしています。このワールドを消すとそのリンクがなくなるけどいいかな？</deleteLinkedPrompt>
     <linkedLevelExport>このワールドは、ほかのワールドにリンクしています。リンクしているすべてのワールドをエクスポートします。</linkedLevelExport>
     <levelExported>エクスポートされた : </levelExported>
     <logonPrompt>ユーザー名を入れてね。これはワールドを作った人の作者の名前になるよ。</logonPrompt>
-    <reportAbusePrompt>Do you want to report this level as offensive?</reportAbusePrompt>
     <save>ほぞん</save>
     <back>もどる</back>
     <ok>OK</ok>
@@ -633,13 +466,7 @@
     <cancel>キャンセル</cancel>
     <discard>すてる</discard>
     <delete>消す</delete>
-    <quitKodu>Koduを終了</quitKodu>
-    <resume>再開</resume>
-    <upload>アップロード</upload>
-    <uploadAnonymous>Anonymous</uploadAnonymous>
-    <signIn>Sign In</signIn>
     <signOut>Sign Out</signOut>
-    <changeUser>Change User</changeUser>
     <yes>はい</yes>
     <no>いいえ</no>
   </textDialog>
@@ -1115,15 +942,12 @@
     <noLabel>からっぽ</noLabel>
     <create>Create an Example Character</create>
     <choose>Choose</choose>
-    <noExamples>There are no examples for this object.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>入れる</insert>
     <examples>サンプルコード</examples>
     <change>かえる</change>
     <add>足す</add>
-    <remove>消す</remove>
     <group>グループ</group>
     <groupDesc><![CDATA[Press <a> for more...]]></groupDesc>
 
@@ -1137,9 +961,7 @@
     <change>へんこう</change>
     <save>ほぞん</save>
     <cancel>キャンセル</cancel>
-    <quickSave>ほぞん</quickSave>
     <name>名前 : </name>
-    <creator>作者 : </creator>
     <description>せつめい : </description>
     <version>v</version>
     <tags>タグ :</tags>
@@ -1150,17 +972,9 @@
     <back>もどる</back>
     <incrementVersion>バージョン上げる</incrementVersion>
 
-    <titleXbox>Save World</titleXbox>
-    <namePromptXbox>Enter a new name for your world.</namePromptXbox>
-    <creatorPromptXbox>Enter creator name for your world.</creatorPromptXbox>
-    <descriptionPromptXbox>Enter a description for your world.</descriptionPromptXbox>
-    <descriptionPromptPC>Click here and enter a description for your world with the keyboard</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>You must have at least one controller plugged in to play Kodu. Please plug in a controller.</noControllerMoron>
-    <noControllerAction> Continue</noControllerAction>
     <unPluggedMoron>A controller has come unplugged. Press A button when ready to continue.</unPluggedMoron>
     <unPluggedAction> Continue</unPluggedAction>
   </gamePadInputDialog>
@@ -1250,23 +1064,12 @@
     
   </toast>
 
-  <error>
-    <xna2required>Kodu requires XNA version 3.0 in order to run.  Please install the update and try again.</xna2required>
-    <outOfDiskSpace>Error saving, you may be out of disk space.  Please clear some disk space before restarting Kodu.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 Compliance</noncomplianttouch_title>
     <noncomplianttouch>The detected touch device is not Windows 8 compliant and may not be able to accurately recognize all Kodu touch gestures.
 
 Please use a compliant device or revert to other input methods if your device is not responding to touch gestures correctly.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>データの最適化中 - 少々お待ちください</pack>
-    <unpack>データを取り出し中 - 少々お待ちください</unpack>
-  </terrainProcess>
 
   <genres>
     <all>すべて</all>
@@ -1293,24 +1096,5 @@ Please use a compliant device or revert to other input methods if your device is
     <myWorlds>マイ　ワールド</myWorlds>
     <downloads>ダウンロード</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} is joining.</isJoiningFmt>
-    <hasJoinedFmt>{0} has joined.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} has joined using an older version of Kodu and cannot share with you.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} has left.</hasLeftFmt>
-    <isDownloadingFmt>{0} is downloading '{1}' from {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} finished downloading '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} is invited.</invitedFmt>
-    <noOneInvited>No friends have been invited. Press &lt;B&gt; to invite your friends.</noOneInvited>
-    <startedSharingFmt>{0} started sharing '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} stopped sharing '{1}'.</stoppedSharingFmt>
-    <hostEntered>Host has joined.</hostEntered>
-    <waitingForHost>Waiting for host to join.</waitingForHost>
-    <levelSentToMeFmt>{0} sent you '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>You queued '{0}' for download by {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} already has '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>A Kodu update is available! Re-download Kodu to share with {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <CrumbList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <Crumbs>
@@ -56,28 +56,9 @@
       <touchText>Tap on HELP.</touchText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      <gamepadText>Select SHARE and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on SHARE.</mouseText>
-      <touchText>Tap on SHARE.</touchText>
-    </Crumb>
-
     <!--  From SharingHub DEPRICATED: XBOX ONLY -->
-    <Crumb id="SharingSession0">
-      <gamepadText>Press &lt;start&gt; to enter sharing session.</gamepadText>
-      <mouseText>Press &lt;enter&gt; or click on the open door to enter sharing session .</mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      <gamepadText>Press &lt;b&gt; to return to Main Menu.</gamepadText>
-      <mouseText>Press &lt;esc&gt; to return to Main Menu.</mouseText>
-    </Crumb>
 
     <!--  From SharingSession DEPRICATED: XBOX ONLY -->
-    <Crumb id="SharingHub1">
-      <gamepadText>Press &lt;back&gt; to exit sharing session.</gamepadText>
-      <mouseText>Press &lt;esc&gt; to exit sharing session .</mouseText>
-    </Crumb>
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
@@ -112,18 +93,6 @@
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Home Menu.</mouseText>
-      <touchText>Press [esc] to return to the Home Menu.</touchText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
-      <touchText>Press [esc] to return to the Main Menu.</touchText>
-    </Crumb>
-
-    <Crumb id="HomeMenu2">
       <gamepadText>Press &lt;b&gt; to return to the Home Menu.</gamepadText>
       <mouseText>Press [esc] to return to the Home Menu.</mouseText>
       <touchText>Press [esc] to return to the Home Menu.</touchText>
@@ -628,12 +597,6 @@
       <touchText>Tap on Load World.</touchText>
     </Crumb>
 
-    <Crumb id="SharingHub2">
-      <gamepadText>Select Share with Friends.</gamepadText>
-      <mouseText>Click on Share with Friends.</mouseText>
-      <touchText>Tap on Share with Friends.</touchText>
-    </Crumb>
-
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
       <gamepadText>Move the cursor to where you want to add a new object and press &lt;a&gt;.</gamepadText>
@@ -722,4 +685,5 @@
 
   </Crumbs>
 </CrumbList>
+
 

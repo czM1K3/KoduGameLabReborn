@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
+    <bottom mid="false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
 
     <keyMouseBottom>Presiona [Esc] para regresar al menú anterior.</keyMouseBottom>
     <touchBottom>Toca aquí para regresar al menú anterior.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
+    <bottom mid="false">Presiona <![CDATA[<back>]]> para regresar al menú anterior.</bottom>
 
     <keyMouseBottom>Presiona [Esc] para regresar al menú anterior.</keyMouseBottom>
     <touchBottom>Toca aquí para regresar al menú anterior.</touchBottom>
@@ -1296,26 +1296,6 @@
   </overlay>
   
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Configuración</x>
-    <a>Poner Aquí</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Cambiar Color</dpadHorizontal>
-    <dpadVertical>Mover Arriba/Abajo</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programar</y>
@@ -1325,27 +1305,6 @@
     <rightTrigger>Clonar</rightTrigger>
     <dpadHorizontal>Cambiar Color</dpadHorizontal>
     <dpadVertical>Mover Arriba/Abajo</dpadVertical>
-    <leftStick>Mover Cursor</leftStick>
-    <rightStick>Orbitar Cámara</rightStick>
-    <leftShoulder>Zoom más pequeño</leftShoulder>
-    <rightShoulder>Zoom más grande</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Configuración</x>
-    <b>Menú Herramientas</b>
-    <a>Recoger</a>
-    <leftTrigger>Cortar</leftTrigger>
-    <rightTrigger>Clonar</rightTrigger>
-    <dpadHorizontal>Cambiar Color</dpadHorizontal>
-    <dpadVertical>Cambiar Tamaño</dpadVertical>
     <leftStick>Mover Cursor</leftStick>
     <rightStick>Orbitar Cámara</rightStick>
     <leftShoulder>Zoom más pequeño</leftShoulder>
@@ -2533,23 +2492,6 @@
       &lt;touchHold&gt; Opciones
     </touch>
   </overlay>
-  
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Configuración del Mundo</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editar Configuración del Objeto</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2572,16 +2514,6 @@
     <x></x>
     <b>Salir</b>
     <a>Cambiar</a>
-    <dpadVertical>Cambiar Propiedad</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Salir</b>
-    <a></a>
-    <dpadHorizontal>Izquierda/Derecha para Cambiar</dpadHorizontal>
     <dpadVertical>Cambiar Propiedad</dpadVertical>
     <bottom></bottom>
   </overlay>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
     <gamepad label="manette">Permettre à un joueur de contrôler un personnage.  Indiquer la gâchette ou le joystick et éventuellement le joueur.</gamepad>
@@ -17,9 +17,9 @@
     <terrain label="sur terre">Réagir aux différents types de sol.</terrain>
     <water label="sur l'eau">Réagir aux différents types d'eau.</water>
     <beamed label="rayon reçu">Réagir quand un rocher de type Mars a été touché par un rayon.</beamed>
-    <inspected  label="inspecté">Réagir quand un rocher de type Mars a été inspecté.</inspected>
+    <inspected label="inspecté">Réagir quand un rocher de type Mars a été inspecté.</inspected>
     <scanned label="scanné">Réagir quand un rocher inconnu a été scanné pour le révéler.</scanned>
-    <endofpath  label="fin du chemin">Réagir quand la fin d'un chemin est atteinte.</endofpath>
+    <endofpath label="fin du chemin">Réagir quand la fin d'un chemin est atteinte.</endofpath>
     <always label="toujours">Faire quelque chose en continu. En option.</always>
   </sensor>
   <filter>
@@ -192,10 +192,6 @@
       </guiButton>
 
       <!-- Virtual Controller -->
-      <controllerButton_X label="Bouton X">Réagir au toucher sur l'écran du bouton X.</controllerButton_X>
-      <controllerButton_Y label="Bouton Y">Réagir au toucher sur l'écran du bouton Y.</controllerButton_Y>
-      <controllerButton_A label="Bouton A">Réagir au toucher sur l'écran du bouton A.</controllerButton_A>
-      <controllerButton_B label="Bouton B">Réagir au toucher sur l'écran du bouton B.</controllerButton_B>
 
     </touch>
 	    <ArrowKeys label="Flèches">Réagir aux touches directionnelles du clavier.</ArrowKeys>
@@ -749,7 +745,6 @@
         <any label="divers">Tout son divers.</any>
         <countdown_beep label="compte à rebours">Un bip de compte à rebours.</countdown_beep>
         <countdown_alarm label="alarme de compte à rebours">Une alarme de compte à rebours.</countdown_alarm>
-        <epic_stinger label="stinger héroïque">Un son de Stinger héroïque.</epic_stinger>
         <epic_stinger_a label="stinger héroïque a">Un son de Stinger héroïque.</epic_stinger_a>
         <epic_stinger_b label="stinger héroïque b">Un son de Stinger héroïque.</epic_stinger_b>
         <firepoof label="allumage de feu">Son d'allumage de feu</firepoof>
@@ -772,7 +767,6 @@
         <whistlereferee label="sifflet d'arbitre">Sifflet d'arbitre.</whistlereferee>
       </misc>
       <tower>
-        <any label="tour">Sons ajoutés pour le jeu de Défense des tours.</any>
         <air_raid_siren label="sirène aérienne">Un son de sirène de raid aérien.</air_raid_siren>
         <bomb_fall label="bombe tombante">Un son de bombe qui tombe.</bomb_fall>
         <stun_fire label="tir de tourelle">Un son de tir de tourelle.</stun_fire>
@@ -887,7 +881,6 @@
     <switchtask label="passer à">Passer à une autre page. Seules les règles sur la page en cours sont appliquées. Les pages sont un moyen pratique pour changer de comportement.</switchtask>
     <inlinetask label="insérer">Pendant le jeu, cela va inclure ici toute la programmation d'une autre page. C'est pratique pour coder ce que vous voulez sur diférrentes pages puisque vous le tapez une seule fois et l'intégrez là où vous voulez.</inlinetask>
     <nextlevel label="niveau suivant">Passer au prochain niveau. Utile pour les jeux à multiples niveaux !</nextlevel>
-    <prevlevel label="niveau précédent">Passer au niveau précédent. Utile pour les jeux à multiples niveaux !</prevlevel>
     <waterraise label="augmenter eau">Augmenter le niveau de l'eau sous cet objet.</waterraise>
     <waterlower label="baisser eau">Baisser le niveau de l'eau sous cet objet.</waterlower>
     <setwater label="choisir eau">Choisir le type d'eau sous cet objet.</setwater>
@@ -973,7 +966,6 @@
     <directions label="direction" />
     <filters>
       <directions label="direction" />
-      <touchbuttons label="boutons" />
       <touchGuiButtons label="Boutons" />
       <gestures label="gestes" />
     </filters>
@@ -1006,12 +998,12 @@
 
     <scorebucketmodifiers label="scores du monde" />
     <scorebucketmodifiers.local label="scores privés" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="scores du monde" />
     <scorebucketfilters.local label="scores privés" />
 
   </group>
 </Tiles>
+
 
 
 

@@ -16,9 +16,9 @@
     <terrain label="á landi">Bregðast við mismunandi gerðum lands.</terrain>
     <water label="á vatni">Bregðast við mismunandi gerðum vatns.</water>
     <beamed label="geisli">Bregðast við því að leysigeisla var beint að Mars steintegund.</beamed>
-    <inspected  label="skoðun">Bregðast við því að Mars steintegund hefur verið skoðuð.</inspected>
+    <inspected label="skoðun">Bregðast við því að Mars steintegund hefur verið skoðuð.</inspected>
     <scanned label="skönnun">Bregðast við því að óþekkt steintegund hefur verið skönnuð til að greina hana.</scanned>
-    <endofpath  label="endi slóðar">Bregðast við því að hafa náð enda slóðar</endofpath>
+    <endofpath label="endi slóðar">Bregðast við því að hafa náð enda slóðar</endofpath>
     <always label="alltaf">Endurtaka valda aðgerð aftur og aftur.</always>
   </sensor>
   <filter>
@@ -187,10 +187,6 @@
       </guiButton>
 
       <!-- Virtual Controller -->
-      <controllerButton_X label="X hnappur">Bregðast við snertingu á X hnapp sýndarstýris á skjá.</controllerButton_X>
-      <controllerButton_Y label="Y hnappur">Bregðast við snertingu á Y hnapp sýndarstýris á skjá.</controllerButton_Y>
-      <controllerButton_A label="A hnappur">Bregðast við snertingu á A hnapp sýndarstýris á skjá.</controllerButton_A>
-      <controllerButton_B label="B hnappur">Bregðast við snertingu á B hnapp sýndarstýris á skjá.</controllerButton_B>
 
     </touch>
 
@@ -742,7 +738,6 @@
         <any label="ýmsa">Einhver hljóð tengd atburðum.</any>
         <countdown_beep label="niðurtalning">Píphljóð fyrir niðurtalningu.</countdown_beep>
         <countdown_alarm label="aðvarandi niðurtalning">Ákaft píphljóð fyrir niðurtalningu.</countdown_alarm>
-        <epic_stinger label="epic stinger">Hljóð Epic stinger flaugar.</epic_stinger>
         <epic_stinger_a label="epic stinger a">Hljóð Epic stinger flaugar.</epic_stinger_a>
         <epic_stinger_b label="epic stinger b">Hljóð Epic stinger flaugar.</epic_stinger_b>
         <firepoof label="blossa">Hljóð eldblossa.</firepoof>
@@ -765,7 +760,6 @@
         <whistlereferee label="flautu">Hljóð í dómaraflautu.</whistlereferee>
       </misc>
       <tower>
-        <any label="virki">Hjóð sem er bætt við fyrir virkisvarnarleiki.</any>
         <air_raid_siren label="loftvarnarsírena">Hljóð loftvarnarsírenu.</air_raid_siren>
         <bomb_fall label="fallandi sprengja">Hljóð fallandi sprengju.</bomb_fall>
         <stun_fire label="gúmmískot">Hljóð skots sem vankar eða rotar.</stun_fire>
@@ -875,7 +869,6 @@
     <switchtask label="fara á">Fara á annað blað. Aðeins reglur á völdu blaði eru notaðar. Blöð eru mjög gagnleg þegar breyta þarf hegðun.</switchtask>
     <inlinetask label="innskot">Við keyrslu forrits verður allur kóði af annarri síðu settur inn hér. Þetta er handhægt fyrir kóða sem nýtist á fleiri en einni síðu þar sem þú getur skrifað hann einu sinni og skotið honum svo inn þar sem þú vilt nota hann.</inlinetask>
     <nextlevel label="næsta borð">Hlaða næsta borði. Gagnlegt fyrir leiki með borð!</nextlevel>
-    <prevlevel label="fyrra borð">Hlaða fyrra borði. Gagnlegt fyrir leiki með borð!</prevlevel>
     <waterraise label="hækka vatn">Hækka yfirborð vatns undir þessum hlut.</waterraise>
     <waterlower label="lækka vatn">Lækka yfirborð vatns undir þessum hlut.</waterlower>
     <setwater label="gerð vatns">Stillir gerð vatns undir þessum hlut.</setwater>
@@ -959,7 +952,6 @@
     <directions label="stefna" />
     <filters>
       <directions label="stefna" />
-      <touchbuttons label="hnappar" />
       <touchGuiButtons label="hnappar" />
       <gestures label="snertibendingar" />
     </filters>
@@ -992,9 +984,9 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 
   </group>
 </Tiles>
+

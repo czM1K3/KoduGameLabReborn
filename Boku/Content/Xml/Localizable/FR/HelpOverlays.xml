@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -33,7 +33,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Appuyer sur <![CDATA[<back>]]> pour revenir au menu précédent.</bottom>
+    <bottom mid="false">Appuyer sur <![CDATA[<back>]]> pour revenir au menu précédent.</bottom>
 
     <keyMouseBottom>Appuyer sur [Esc] pour revenir au menu précédent.</keyMouseBottom>
     <touchBottom>Taper ici pour revenir au menu précédent.</touchBottom>
@@ -57,7 +57,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Appuyer sur <![CDATA[<back>]]> pour revenir au menu précédent.</bottom>
+    <bottom mid="false">Appuyer sur <![CDATA[<back>]]> pour revenir au menu précédent.</bottom>
 
     <keyMouseBottom>Appuyer sur [Esc] pour revenir au menu précédent.</keyMouseBottom>
     <touchBottom>Taper ici pour revenir au menu précédent.</touchBottom>
@@ -747,12 +747,12 @@
     <x></x>
     <b></b>
     <a>Lancer le jeu</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
 
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Play</bottom>
 
     <keyMouse>
@@ -775,12 +775,12 @@
     <x></x>
     <b></b>
     <a>Menu Principal</a>
-    <leftStick mid = "false">Déplacer Curseur</leftStick>
-    <rightStick mid = "false">Déplacer Caméra</rightStick>
+    <leftStick mid="false">Déplacer Curseur</leftStick>
+    <rightStick mid="false">Déplacer Caméra</rightStick>
 
     <dpadHorizontal>Changer Sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Menu Principal</bottom>
 
     <keyMouse>
@@ -802,11 +802,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Outil objet : modifier personnages et objets</bottom>
 
     <keyMouse>
@@ -829,11 +829,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Outil suppression : utiliser un pinceau pour faire place nette.</bottom>
 
     <keyMouse>
@@ -857,11 +857,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Aplanir : créer des zones plates et des rampes</bottom>
 
     <keyMouse>
@@ -883,11 +883,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Pinceau terrain : ajouter ou supprimer du sol</bottom>
 
     <keyMouse>
@@ -909,11 +909,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Créer des zones rugueuses</bottom>
 
     <keyMouse>
@@ -935,11 +935,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Haut/Bas: Créer des montagnes et vallons</bottom>
 
     <keyMouse>
@@ -961,11 +961,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Eau: ajouter, supprimer ou colorer l'eau</bottom>
 
     <keyMouse>
@@ -987,11 +987,11 @@
     <x></x>
     <b></b>
     <a>Choisir outil</a>
-    <leftStick mid = "false">Déplacer curseur</leftStick>
-    <rightStick mid = "false">Déplacer caméra</rightStick>
+    <leftStick mid="false">Déplacer curseur</leftStick>
+    <rightStick mid="false">Déplacer caméra</rightStick>
     <dpadHorizontal>Changer la sélection</dpadHorizontal>
-    <leftShoulder mid = "false">Dézoomer</leftShoulder>
-    <rightShoulder mid = "false">Zoomer</rightShoulder>
+    <leftShoulder mid="false">Dézoomer</leftShoulder>
+    <rightShoulder mid="false">Zoomer</rightShoulder>
     <bottom>Paramètres: options détaillées de ce monde</bottom>
 
     <keyMouse>
@@ -1125,7 +1125,7 @@
       [enter] Choisir pinceau
     </keyMouse>
     <keyMouseBottom>Brosse ronde linéaire</keyMouseBottom>
-    <touchBottom>>Brosse ronde linéaire</touchBottom>
+    <touchBottom>&gt;Brosse ronde linéaire</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
@@ -1228,8 +1228,8 @@
     <b>Outils</b>
     <a>Ajouter</a>
 
-    <leftTrigger ghosted = "true">Couper</leftTrigger>
-    <rightTrigger ghosted = "false">Coller</rightTrigger>
+    <leftTrigger ghosted="true">Couper</leftTrigger>
+    <rightTrigger ghosted="false">Coller</rightTrigger>
 
     <leftStick>Déplacer curseur</leftStick>
     <rightStick>Déplacer caméra</rightStick>
@@ -1257,8 +1257,8 @@
     <b>Menu outils</b>
     <a>Ajouter</a>
 
-    <leftTrigger ghosted = "true">Couper</leftTrigger>
-    <rightTrigger ghosted = "true">Coller</rightTrigger>
+    <leftTrigger ghosted="true">Couper</leftTrigger>
+    <rightTrigger ghosted="true">Coller</rightTrigger>
 
     <leftStick>Déplacer curseur</leftStick>
     <rightStick>Déplacer caméra</rightStick>
@@ -1278,52 +1278,11 @@
   </overlay>
   
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Options</x>
-    <a>Placer ici</a>
-    <leftTrigger>Couper</leftTrigger>
-    <rightTrigger>Cloner</rightTrigger>
-    <dpadHorizontal>Changer couleur</dpadHorizontal>
-    <dpadVertical>Déplacer haut/bas</dpadVertical>
-    <leftStick>Déplacer curseur</leftStick>
-    <rightStick>Déplacer caméra</rightStick>
-    <leftShoulder>Dézoomer</leftShoulder>
-    <rightShoulder>Zoomer</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Programme</y>
     <x>Options</x>
     <a>Placer ici</a>
-    <leftTrigger>Couper</leftTrigger>
-    <rightTrigger>Cloner</rightTrigger>
-    <dpadHorizontal>Changer couleur</dpadHorizontal>
-    <dpadVertical>Déplacer haut/bas</dpadVertical>
-    <leftStick>Déplacer curseur</leftStick>
-    <rightStick>Déplacer caméra</rightStick>
-    <leftShoulder>Dézoomer</leftShoulder>
-    <rightShoulder>Zoomer</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Options</x>
-    <b>Menu outils</b>
-    <a>Prélever</a>
     <leftTrigger>Couper</leftTrigger>
     <rightTrigger>Cloner</rightTrigger>
     <dpadHorizontal>Changer couleur</dpadHorizontal>
@@ -1741,7 +1700,7 @@
     <b>Menu outils</b>
     <a>Changer couleur sol</a>
     <leftTrigger>Supprimer sol</leftTrigger>
-    <rightTrigger ghosted = "true">Ajouter sol</rightTrigger>
+    <rightTrigger ghosted="true">Ajouter sol</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Taille pinceau</dpadHorizontal>
@@ -2314,7 +2273,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Appuyer sur <![CDATA[<back>]]> pour éditer.</bottom>
+    <bottom mid="false">Appuyer sur <![CDATA[<back>]]> pour éditer.</bottom>
 
     <keyMouseBottom>Appuyer sur [esc] pour éditer.</keyMouseBottom>
   </overlay>
@@ -2325,7 +2284,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Appuyer sur <![CDATA[<a>]]> pour continuer.</bottom>
+    <bottom mid="false">Appuyer sur <![CDATA[<a>]]> pour continuer.</bottom>
 
     <keyMouseBottom>Appuyer sur [Enter] pour Continuer.</keyMouseBottom>
     <touchBottom>Taper ici pour continuer.</touchBottom>
@@ -2385,7 +2344,7 @@
     <b>Fermer</b>
     <a></a>
     <leftTrigger>Couper page</leftTrigger>
-    <rightTrigger ghosted = "true">Coller page</rightTrigger>
+    <rightTrigger ghosted="true">Coller page</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2435,7 +2394,7 @@
     <b>Fermer</b>
     <a>Déplacer colonne</a>
     <leftTrigger>Couper colonne</leftTrigger>
-    <rightTrigger ghosted = "true">Coller colonne</rightTrigger>
+    <rightTrigger ghosted="true">Coller colonne</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -2504,23 +2463,6 @@
     </touch>
 
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editer paramètres du monde</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Editer paramètres de l'objet</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -2543,16 +2485,6 @@
     <x></x>
     <b>Quitter</b>
     <a>Changer</a>
-    <dpadVertical>Changer de propriété</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Exit</b>
-    <a></a>
-    <dpadHorizontal>Gauche/Droite pour changer</dpadHorizontal>
     <dpadVertical>Changer de propriété</dpadVertical>
     <bottom></bottom>
   </overlay>

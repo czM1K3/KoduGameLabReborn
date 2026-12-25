@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>The foo string</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Balón</balloon>
     <bigYucca1>Strom</bigYucca1>
-    <bigYucca2>Strom</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Raketa</bullet>
     <cloud>Mrak</cloud>
@@ -47,7 +46,6 @@
     <wayPoint>Cesta</wayPoint>
     <windBlimp>Vzducholoď</windBlimp>
     <wisp>Bludička</wisp>
-	<pipe>Trubka</pipe>
     <pipestraight>Rovná trubka</pipestraight>
     <pipecross>Křížení trubky</pipecross>
     <pipecorner>Zahnutá trubka</pipecorner>
@@ -85,31 +83,13 @@
     <resume>POKRAČOVAT</resume>
 	<new>NOVÝ SVĚT</new>
     <play>NAČÍST SVĚT</play>
-    <learning>VÝUKA</learning>
-    <share>SDÍLET</share>
     <options>NASTAVENÍ</options>
     <help>NÁPOVĚDA</help>
     <exit>UKONČIT KODU</exit>
-    <storageWarn>Prosím, vložte znovu paměťovou jednotku. Poté stiskněte A.</storageWarn>
-    <storageAction> Pokračovat</storageAction>
-    <storageFailed>
-      Chyba v základní paměti.
-      Neztratila se žádná data.
-      Prosím, restartujte Kodu.
-    </storageFailed>
-    <storageFailedAction>Ukončit Kodu</storageFailedAction>
-    <corruptStorageMessage>Úložiště, které bylo vybráno je zřejmě poškozené. Prosím, vyberte jiné.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu potřebuje úložiště. Prosím, vyberte nějaké.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Vypadá to, že Kodu spadnul. Chcete se pokusit o obnovení posledního světa?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Právě jste přihlášen jako </webSignOutMessage0>
-    <webSignOutMessage1>.  Chcete se odhlásit?</webSignOutMessage1>
-    <newWebSite>Hej!  Máme novou stránku, na které můžete sdílet své světy. Klikněte sem pro její zobrazení.</newWebSite>
-    <continueToMain>Klikněte kamkoli pro pokračování do hlavního menu.</continueToMain>
   </mainMenu>
 
   <programming>
     <page>Stránka</page>
-    <defaultSayString></defaultSayString>
     <back>Zpět</back>
     <save>Uložit</save>
     <fullScreen>Celá obrazovka</fullScreen>
@@ -118,9 +98,6 @@
 
     <triggerAtBeginning>Rozhodnout co nejdříve po zaslechnutí.</triggerAtBeginning>
     <triggerAtEnd>Rozhodnout po zaslechnutí.</triggerAtEnd>
-
-    <titleXbox>Programování</titleXbox>
-    <sayStringPromptXbox>Zadejte text</sayStringPromptXbox>
 
     <when>WHEN</when>
     <do>DO</do>
@@ -140,24 +117,12 @@
   <miniHub>
     <minihub>Hlavní menu</minihub>
     <emptyLevel>Nový svět</emptyLevel>
-    <unlock>Odemknout plnou hru</unlock>
     <reset>Spustit svět</reset>
     <edit>Upravit svět</edit>
     <save>Uložit svět</save>
     <load>Načíst svět</load>
-    <sharing>Sdílet s přáteli</sharing>
-    <publish>Sdílet s ostatními</publish>
     <print>Vytisknout zdrojový kód</print>
-    <options>Nastavení</options>
     <quit>Návrat do hlavního menu</quit>
-
-    <shareSuccessMessage>Váš svět byl nahrán na stránku komunity. Díky za sdílení.</shareSuccessMessage>
-    <noSharingMessage>Sdílení není momentálně dostupné.</noSharingMessage>
-    <oldBuildMessage>Je dostupná nová verze Kodu. Prosím, aktualizujte svou verzi před vstupem na stránku komunity.</oldBuildMessage>
-    <newBuildMessage>Je dostupná nová verze Kodu. Prosím, aktualizujte svou verzi.</newBuildMessage>
-
-    <signedInMessage>Jste přihlášen jako: </signedInMessage>
-    <signedOutMessage>Nejste přihlášen. Chcete se přihlásit před nahráním?</signedOutMessage>
   </miniHub>
 
   <toolBar>
@@ -208,98 +173,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>PŘIDAT MÍSTNOST PRO SDÍLENÍ</startSharing>
-    <withYourHomies>(Nejdříve pozvěte přátele)</withYourHomies>
-    <cmdInvite>POZVAT</cmdInvite>
-    <cmdJoin>PŘIPOJIT</cmdJoin>
-    <cmdStart>START</cmdStart>
-    <statusJoined>PŘIPOJEN</statusJoined>
-    <statusJoining>PŘIPOJOVÁNÍ</statusJoining>
-    <statusJoinable>PŘIPOJIT!</statusJoinable>
-    <statusInvited>POZVÁN</statusInvited>
-    <statusSharing>SDÍLENÍÍ</statusSharing>
-    <statusOffline>offline</statusOffline>
-    <presenceSharing>Sdílení</presenceSharing>
-    <presenceInvitedYou>Vás pozval</presenceInvitedYou>
-    <presenceAtShareHub>V hubu sdílení</presenceAtShareHub>
-    <presenceConnectedToYou>Je k vám připojen</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Otevírání místnosti pro sdílení, prosím čekejte...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Otevírání obrazovky s pozváním, prosím čekejte...</messageOpeningInviteGuide>
-
-    <invite>Pozvat přátele ke sdílení (nebo se přidat k již existující relaci)</invite>
-    <friend>přítel</friend>
-    <friends>přátelé</friends>
-    <invited>pozván</invited>
-    <start>Až budete připraveni, stiskněte Start &lt;start&gt; pro zahájení sdílení.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>MÍSTNÍ</localTitle>
-    <sharingTitle>SDÍLENÍ</sharingTitle>
 
     <noMatch>Žádný svět neodpovídá výběru.</noMatch>
     <noLevels>Nebyly nalezeny žádné světy.</noLevels>
     <searching>Vyhledávání...</searching>
-    <waitingForOthers>Čekání na ostatní...</waitingForOthers>
-    <yourHost>Váš host:</yourHost>
-    <gamerCountFmt>Sdíleno s {0} hráči</gamerCountFmt>
-
-    <myWorldsTab>Moje světy</myWorldsTab>
-    <starterWorldsTab>Úvodní světy</starterWorldsTab>
-    <downloadsTab>Stažené</downloadsTab>
-    <missionsTab>Mise</missionsTab>
-
-    <deleteWorld>Vymazat svět</deleteWorld>
-    <oldSortBy>Seřadit podle </oldSortBy>
-    <world>Svět</world>
-    <oldCreator>Autor</oldCreator>
     <date>Data</date>
-    <worldCount> Svět</worldCount>
-    <worldsCount> Světy</worldsCount>
-    <separator>|</separator>
 
     <title>NÁZEV</title>
     <tags>Tagy</tags>
     <creator>AUTOR</creator>
     <description>POPIS</description>
-    <rating>HODNOCENÍ</rating>
-    <vote>HLASOVAT</vote>
-    <share>Sdílet</share>
-    <unshare>Zrušit sdílení</unshare>
     <editTags>Upravit tagy</editTags>
-    <sendTo>Odeslat &gt;</sendTo>
     <delete>Vymazat</delete>
     <sortBy>Seřadit:</sortBy>
-    <showOnly>Zobrazit:</showOnly>
     <authoredBy>vytvořil</authoredBy>
-    <actions>Akce</actions>
     <playLevel>Spustit</playLevel>
 	<editLevel>Upravit</editLevel>
     <export>Exportovat</export>
     <exportDialogTitle>Kam chcete exportovat soubor?</exportDialogTitle>
 	<exportMultiDialogTitle>Kam chcete exportovat soubor (se všemi levely)?</exportMultiDialogTitle>
-    <exportPackageString>[Balíček]</exportPackageString>
     <videoOut>Video výstup</videoOut>
-    <download>stažení</download>
-    <downloads>stažení</downloads>
 	<attach>Připojit</attach>
     <back>Zpět</back>
-    <scroll>ROLOVAT P/L</scroll>
-    <moreLikeThis>DALŠÍ PODOBNÉ</moreLikeThis>
-    <previousPage><![CDATA[< Stránka]]></previousPage>
-    <nextPage><![CDATA[Stránka >]]></nextPage>
-    <thumbsUp>Líbí se mi &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Nelíbí se mi &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Nahlásit &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Zrušit nahlášení &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-
-    <tag>Tag</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Adventura</adventure>
-    <other>Ostatní</other>
-
-    <showSharing>Přátelé</showSharing>
     <showMyWorlds>Moje světy</showMyWorlds>
     <showDownloads>Stažené</showDownloads>
     <showLessons>Výuka</showLessons>
@@ -310,19 +209,12 @@
     <sortDate>Datum</sortDate>
     <sortCreator>Autor</sortCreator>
     <sortTitle>Název</sortTitle>
-    <sortRating>Hodnocení</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Uzavřít místnost pro sdílení? Všichni uživatelé budou vyhoštěni.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Uzavřít místnost pro sdílení? Všechna probíhající stahování budou zrušena.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>Místnost pro sdílení uzavřena. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Načítání světa, prosím čekejte...</loadingLevelMessage>
     <deletingLevelMessage>Odstraňování světa, prosím čekejte...</deletingLevelMessage>
-    <exportingLevelMessage>Exportování světa, prosím čekejte...</exportingLevelMessage>
 
 	<levelNotFirstMessage>Tato úroveň odkazuje na další. Chcete nastavit jako první?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Tato úroveň je součástí celku, který obsahuje chybné odkazy - některé úroveně jsou špatně nalinkovány.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Tato úroveň je součástí celku, který je příliš velký. Nemůžete odkazovat na další úrovně, nejdříve některé odeberte.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Nemůžete odkazovat ve smyčce. Prosím, odkazujte na úroveň, která není v tomto celku.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Na tento level se již odkazuje. Pokud budete pokračovat, předchozí odkazy se odstraní.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Zjištěn nový název nebo verze.
@@ -331,11 +223,6 @@
     <brokenLevelExportMessage>Tato úroveň obsahuje chybné odkazy. Prosím upravte je nebo odstraňte před exportováním.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Tato úroveň obsahuje chybné odkazy. Prosím upravte je nebo odstraňte před sdílením.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Tato úroveň odkazuje na připojené úrovně. Všechny připojené úrovně budou staženy.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>TTato úroveň odkazuje na připojené úrovně. Sdílením budete sdílet také tyto úrovně. Pokračovat?</confirmLinkedShareMessage>
-    	
-    <sendToAll>Odeslat všem</sendToAll>
-
-    <updateAvailableMessageFmt>Je dostupná aktualizace Kodu Game Lab! Pro sdílení s {0} musíte Kodu ukončit a stáhnout jej znovu.</updateAvailableMessageFmt>
   </loadLevelMenu>
   
   <inGame>
@@ -344,30 +231,12 @@
     <previousLevelNotFound>"Předchozí úroveň" byla spuštěna, ale na tuto úroveň nevede odkaz z žádné jiné nebo je neplatný. Prosím, aktualizujte odkaz nebo zkuste úroveň stáhnout znovu.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Vybrat svět</title>
-    <attach>Připojit</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Odhlásili jste se</clientSignedOut>
-    <hostEndedSession>Host ukončil relaci</hostEndedSession>
-    <removedByHost>Host vás vyhodil</removedByHost>
-    <disconnected>Odpojeno</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Ukázka</sampleTool>
-    <paintMaterialTool>Změnit materiál</paintMaterialTool>
     <heightMapTool>Zvýšit/Snížit</heightMapTool>
-    <deleteTool>Vymazat materiál</deleteTool>
     <noiseTool>Hrubý/Hladký</noiseTool>
-    <hillTool>Kopec</hillTool>
-    <minMaxTool>Úroveň</minMaxTool>
     <levelTool>Úroveň</levelTool>
     <addTool>Materiál</addTool>
     <waterAdd>Voda</waterAdd>
-    <roadTool>Cesta úrovní</roadTool>
     <delObjTool>Vymazat věci</delObjTool>
     <tooManyLights>Omlouváme se, ale nemůžete přidat další světlo. V jednom světě můžete mít nejvýše 8 světel.</tooManyLights>
     <balloonText>
@@ -476,9 +345,7 @@
 
   <editObjectParams>
     <help>Nápověda</help>
-	<ok>OK</ok>
     <back>Zpět</back>
-    <moreInfo>Stiskněte &lt;y&gt; pro více informací.</moreInfo>
 	<pushRange>Dosah tlačení</pushRange>
     <pushStrength>Síla tlačení</pushStrength>
     <lightrange>Dosah světla</lightrange>
@@ -488,7 +355,6 @@
     <maxCreated>Maximum vytvořených</maxCreated>
     <mute>Ztlumit</mute>
     <stayAboveWater>Zůstat nad vodou</stayAboveWater>
-    <loudness>Hlasitost</loudness>
     <hearing>Naslouchání</hearing>
     <nearByDistance>V dosahu</nearByDistance>
     <farAwayDistance>Mimo dosah</farAwayDistance>
@@ -506,7 +372,6 @@
     <verticalSpeedMultiplier>Násobení rychlosti vertikálního pohybu</verticalSpeedMultiplier>
     <bounciness>Schopnost odrážet se</bounciness>
     <friction>Tření</friction>
-    <memoryLifetime>Životnost paměti</memoryLifetime>
 
     <blipDamage>Poškození kulkou</blipDamage>
     <blipReloadTime>Doba nabíjení kulky</blipReloadTime>
@@ -531,11 +396,6 @@
     <displayLOS>Ladit cesty okolo překážek</displayLOS>
     <displayLOP>Ladit zrak a sluch</displayLOP>
 
-    <cameraFollow>Režim následování kamery</cameraFollow>
-    <cameraFollowUserControlled>Pouze při ovládání uživatelem</cameraFollowUserControlled>
-    <cameraFollowAlways>Vždy</cameraFollowAlways>
-    <cameraFollowNever>Nikdy</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -551,28 +411,16 @@
     <invertXAxis>Obrátit analog. páčku pro zatáčení objektu: </invertXAxis>
     <invertCamY>Obrátit analog. páčku pro výšku kamery: </invertCamY>
     <invertCamX>Obrátit analog. páčku pro pohyb kamery: </invertCamX>
-    <overscan>Overscan %</overscan>
     <terrainSpeed>Rychlost přetváření povrchu</terrainSpeed>
     <uiVolume>Hlasitost UI</uiVolume>
     <foleyVolume>Hlasitost efektů</foleyVolume>
     <musicVolume>Hlasitost hudby</musicVolume>
-    <acceptSentLevels>Sdílení: Přijmout odeslané světy</acceptSentLevels>
-    <autoReshareLevels>Sdílení: Automaticky sdílet světy</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Sdílení: Automaticky stahovat oblíbené</autoDownloadFavoriteLevels>
-    <checkForUpdates>Zkontrolovat aktualizace při startu</checkForUpdates>
-    <sendInstrumentation>Získávat informace o používání</sendInstrumentation>
     <viewCodeOfConduct>Pravidla chování</viewCodeOfConduct>
     <viewPrivacyStatement>Prohlášení o ochraně soukromí</viewPrivacyStatement>
     <viewEULA>Licenční smlouva pro koncové uživatele (EULA)</viewEULA>
     <viewButtonLabel>Zobrazit</viewButtonLabel>
-    <showIntroVideo>Spustit video při dalším spuštění</showIntroVideo>
-    <persistWebLogin>Zapamatovat přihlašovací údaje</persistWebLogin>
     <showTutorialDebug>Zobrazit výuku o ladění.</showTutorialDebug>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Nové výzvy byly přidány do adresáře pro stažené soubory.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Upravit tento svět</edit>
@@ -582,14 +430,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Zadejte název nového světa:</newNamePrompt>
     <saveChangesPrompt>Uložit změny?</saveChangesPrompt>
     <deletePrompt>Vymazat tento svět?</deletePrompt>
 	<deleteLinkedPrompt>Tento svět je provázán s dalšími úrovněmi. Vymazáním se sestanou odkazy neplatné. Pokračovat?</deleteLinkedPrompt>
     <linkedLevelExport>Tento svět je provázán s dalšími úroveněmi. Všechny související úrovně budou exportovány.</linkedLevelExport>
     <levelExported>Úroveň exportována do: </levelExported>
     <logonPrompt>Zadejte jméno. Bude použito jako jméno 'autora' pro světy, které vytvoříte.</logonPrompt>
-    <reportAbusePrompt>Chcete nahlásit tento svět?</reportAbusePrompt>
     <save>Uložit</save>
     <back>Zpět</back>
     <ok>OK</ok>
@@ -598,13 +444,7 @@
     <cancel>Zrušit</cancel>
     <discard>Ignorovat</discard>
     <delete>Vymazat</delete>
-    <quitKodu>Ukončit Kodu</quitKodu>
-    <resume>Pokračovat</resume>
-    <upload>Nahrát</upload>
-    <uploadAnonymous>Anonymní</uploadAnonymous>
-    <signIn>Přihlásit</signIn>
     <signOut>Odhlásit</signOut>
-    <changeUser>Změnit uživatele</changeUser>
     <yes>Ano</yes>
     <no>Ne</no>
   </textDialog>
@@ -1053,15 +893,12 @@
     <noLabel>Prázdný</noLabel>
     <create>Vytvořit vzorový objekt</create>
     <choose>Vybrat</choose>
-    <noExamples>Pro tento objekt nejsou žádné ukázky.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Vložit</insert>
     <examples>Ukázky</examples>
     <change>Změnit</change>
     <add>Přidat</add>
-    <remove>Odstranit</remove>
     <group>skupina</group>
     <groupDesc><![CDATA[Stiskněte <a> pro více...]]></groupDesc>
 
@@ -1075,9 +912,7 @@
     <change>Změnit</change>
     <save>Uložit</save>
     <cancel>Storno</cancel>
-    <quickSave>Uložit</quickSave>
     <name>Název : </name>
-    <creator>Autor : </creator>
     <description>Popis : </description>
     <version>v</version>
     <tags>Tagy :</tags>
@@ -1088,17 +923,9 @@
     <back>Zpět</back>
     <incrementVersion>Vylepšit &amp; uložit</incrementVersion>
 
-    <titleXbox>Uložit svět</titleXbox>
-    <namePromptXbox>Zadejte nový název světa.</namePromptXbox>
-    <creatorPromptXbox>Zadejte jméno autora.</creatorPromptXbox>
-    <descriptionPromptXbox>Zadejte popis tohoto světa.</descriptionPromptXbox>
-    <descriptionPromptPC>Klikněte sem a zadejte popis světa pomocí klávesnice</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Musíte mít připojen alespoň jeden ovladač. Prosím, připojte ovladač.</noControllerMoron>
-    <noControllerAction> Pokračovat</noControllerAction>
     <unPluggedMoron>Ovladač není připojen. Stiskněte tlačítko A až budete moci pokračovat.</unPluggedMoron>
     <unPluggedAction> Pokračovat</unPluggedAction>
   </gamePadInputDialog>
@@ -1183,11 +1010,6 @@
     </switchNoTargetModal>
     
   </toast>
-
-  <error>
-    <xna2required>Kodu vyžaduje ke spuštění XNA alespoň ve verzi 3.0. Prosím, nainstalujte aktualizaci a zkuste to znovu.</xna2required>
-    <outOfDiskSpace>Chyba při ukládání, možná máte málo místa na disku. Prosím, vyčistěte disk před spuštěním Kodu.</outOfDiskSpace>
-  </error>
   
   <warning>
     <noncomplianttouch_title>Nekompatibilita Windows 8</noncomplianttouch_title>
@@ -1195,11 +1017,6 @@
 
 Prosím, použijte kompatibilní zařízení nebo změňte režim interakce, pokud dotyková gesta nebudou rozpoznána správně.</noncomplianttouch>
   </warning>
-
-  <terrainProcess>
-    <pack>Optimalizování dat, prosím čekejte</pack>
-    <unpack>Rozbalování dat, prosím čekejte</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Vše</all>
@@ -1226,24 +1043,5 @@ Prosím, použijte kompatibilní zařízení nebo změňte režim interakce, pok
     <myWorlds>Moje světy</myWorlds>
     <downloads>Stažené</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} se připojuje.</isJoiningFmt>
-    <hasJoinedFmt>{0} se připojil.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} používající starší verzi Kodu se připojil a nemůže s tebou sdílet.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} odešel.</hasLeftFmt>
-    <isDownloadingFmt>{0} stahuje '{1}' z {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} dokončil stahování '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} je pozván.</invitedFmt>
-    <noOneInvited>Nebyli pozváni žádní přátelé. Stiskni &lt;B&gt; pro pozvání přátel.</noOneInvited>
-    <startedSharingFmt>{0} začal sdílet '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} přestal sdílet '{1}'.</stoppedSharingFmt>
-    <hostEntered>Host se připojil.</hostEntered>
-    <waitingForHost>Čekání na připojení hosta.</waitingForHost>
-    <levelSentToMeFmt>{0} ti poslal '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Čekáte '{0}' na stažení {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} již máte '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>Je dostupná aktualizace Kodu! Stáhněte Kodu znovu pro sdílení s {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

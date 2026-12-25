@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlOverlayData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <overlay>
@@ -691,26 +691,6 @@
   </overlay>
   
   <overlay>
-    <!-- Something selected (picked up, red), nothing moused.
-    Selected thing isn't programmable. This never happens any more, since everything except the cursor
-    and waypoints (handled elsewhere) is programmable.
-    -->
-    <id>ObjectEditSelected</id>
-    <y></y>
-    <x>Ustawienia</x>
-    <a>Wstaw tutaj</a>
-    <leftTrigger>Wytnij</leftTrigger>
-    <rightTrigger>Klonuj</rightTrigger>
-    <dpadHorizontal>Zmień kolor</dpadHorizontal>
-    <dpadVertical>Przesuń Góra/Dół</dpadVertical>
-    <leftStick>Przesuń kursor</leftStick>
-    <rightStick>Steruj kamerą</rightStick>
-    <leftShoulder>Oddal</leftShoulder>
-    <rightShoulder>Przybliż</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
     <y>Program</y>
@@ -720,27 +700,6 @@
     <rightTrigger>Klonuj</rightTrigger>
     <dpadHorizontal>Zmień kolor</dpadHorizontal>
     <dpadVertical>Przesuń Góra/Dół</dpadVertical>
-    <leftStick>Przesuń kursor</leftStick>
-    <rightStick>Steruj kamerą</rightStick>
-    <leftShoulder>Oddal</leftShoulder>
-    <rightShoulder>Przybliż</rightShoulder>
-    <bottom></bottom>
-  </overlay>
-  
-  <overlay>
-    <!-- Something cursored (not picked up, blue), nothing moused. Cursored thing is not a gameactor.
-    This isn't useful anymore, since everything is programmable except the cursor and
-    waypoints (handled elsewhere)
-    -->
-    <id>ObjectEditFocus</id>
-    <y></y>
-    <x>Ustawienia</x>
-    <b>Menu narzędzi</b>
-    <a>Wskaż</a>
-    <leftTrigger>Wytnij</leftTrigger>
-    <rightTrigger>Klonuj</rightTrigger>
-    <dpadHorizontal>Zmień kolor</dpadHorizontal>
-    <dpadVertical>Zmień rozmiar</dpadVertical>
     <leftStick>Przesuń kursor</leftStick>
     <rightStick>Steruj kamerą</rightStick>
     <leftShoulder>Oddal</leftShoulder>
@@ -1152,7 +1111,7 @@
     <b>Menu narzędzi</b>
     <a>Zmień kolor powierzchni</a>
     <leftTrigger>Usuń powierzchnię</leftTrigger>
-    <rightTrigger ghosted = "true">Dodaj powierzchnię</rightTrigger>
+    <rightTrigger ghosted="true">Dodaj powierzchnię</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal>Wielkość pędzla</dpadHorizontal>
@@ -1723,7 +1682,7 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid = "false">Naciśnij <![CDATA[<back>]]> w celu edycji.</bottom>
+    <bottom mid="false">Naciśnij <![CDATA[<back>]]> w celu edycji.</bottom>
 
     <keyMouseBottom>Naciśnij [esc] w celu edycji.</keyMouseBottom>
   </overlay>
@@ -1770,7 +1729,7 @@
     <b>Zamknij</b>
     <a></a>
     <leftTrigger>Wytnij stronę</leftTrigger>
-    <rightTrigger ghosted = "true">Wklej stronę</rightTrigger>
+    <rightTrigger ghosted="true">Wklej stronę</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1806,7 +1765,7 @@
     <b>Zamknij</b>
     <a>Przesuń wiersz</a>
     <leftTrigger>Wytnij wiersz</leftTrigger>
-    <rightTrigger ghosted = "true">Wklej wiersz</rightTrigger>
+    <rightTrigger ghosted="true">Wklej wiersz</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
@@ -1851,23 +1810,6 @@
       [esc] Wróć
     </keyMouse>
   </overlay>
-
-  <overlay>
-    <id>TopLevelPaletteEditWorldParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Ustawienia świata</bottom>
-  </overlay>
-  <overlay>
-    <id>TopLevelPaletteEditObjectParameters</id>
-    <y></y>
-    <x></x>
-    <b></b>
-    <a></a>
-    <bottom>Ustawienia obiektu</bottom>
-  </overlay>
   <overlay>
     <id>EditWorldParameters</id>
     <y></y>
@@ -1890,16 +1832,6 @@
     <x></x>
     <b>Exit</b>
     <a>Zmień</a>
-    <dpadVertical>Przełącz właściwość</dpadVertical>
-    <bottom></bottom>
-  </overlay>
-  <overlay>
-    <id>UIGridSlider</id>
-    <y></y>
-    <x></x>
-    <b>Exit</b>
-    <a></a>
-    <dpadHorizontal>Left/Right to Change</dpadHorizontal>
     <dpadVertical>Przełącz właściwość</dpadVertical>
     <bottom></bottom>
   </overlay>

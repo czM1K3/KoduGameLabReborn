@@ -191,10 +191,6 @@
         <Brown label="بني">الاستجابة للزر البني في HUD (اذهب للتعليملات للتغيير)</Brown>
       </guiButton>
       <!-- Virtual Controller -->
-      <controllerButton_X label="زر X">ألاستجابة للمس الزر X على الشاشة</controllerButton_X>
-      <controllerButton_Y label="زر Y">ألاستجابة للمس الزر Y على الشاشة</controllerButton_Y>
-      <controllerButton_A label="زر A">ألاستجابة للمس الزر A على الشاشة</controllerButton_A>
-      <controllerButton_B label="زر B">ألاستجابة للمس الزر B على الشاشة</controllerButton_B>
     </touch>
     <ArrowKeys label="أسهم">الاستجابة لمفاتيح الأسهم على لوحة المفاتيح.</ArrowKeys>
     <WASDKeys label="WASD">الاستجابة لمفاتيح WASD.</WASDKeys>
@@ -750,7 +746,6 @@
         <any label="منوع">أي صوت منوع.</any>
         <countdown_beep label="عد تنازلي">صوت للعد التنازلي</countdown_beep>
         <countdown_alarm label="صفارة انذار مع العد التنازلي">عد تنازلي طارئ</countdown_alarm>
-        <epic_stinger label="ستينغر">صوت ستينغر</epic_stinger>
         <epic_stinger_a label="ستينغر a">صوت ستينغر</epic_stinger_a>
         <epic_stinger_b label="ستينغر b">صوت ستينغر</epic_stinger_b>
         <firepoof label="حريق">صوت إشعال النار.</firepoof>
@@ -773,7 +768,6 @@
         <whistlereferee label="صفير">صفارة الحكم.</whistlereferee>
       </misc>
       <tower>
-        <any label="برج">اصوات مضافة للدفاع عن البرج</any>
         <air_raid_siren label="صفارات انظار من الغارات الجوية">صوت صفارات انظار</air_raid_siren>
         <bomb_fall label="القاء قنبلة">صوت القاء قنبلة</bomb_fall>
         <stun_fire label="مسدس اتوماتي">صوت اطلاق النار</stun_fire>
@@ -890,7 +884,6 @@
     <switchtask label="تبديل">بدل إلى صفحة أخرى. يتم تطبيق القواعد التي في الصفحة الحالية فقط. والصفحات مفيدة لتغيير السلوك.</switchtask>
     <inlinetask label="تضمين">في وضع التشغيل تتضمن هذه جميع البرمجة من صفحة أخرى هنا. وهذه مفيدة للكود الذي تريده في صفحات متعددة حيث يمكنك كتابته مرة واحدة، ثم تضمينه في أي مكان تريد.</inlinetask>
     <nextlevel label="المرحلة القادمة">تحميل المرحلة القادمة. مفيد لالعاب متعددة المراحل</nextlevel>
-    <prevlevel label="المرحلة الفائتة">تحميل المرحلة الفائتة. مفيد لالعاب متعددة المراحل</prevlevel>
     <waterraise label="رفع الماء">رفع كمية الماء تحت هذا الكائن</waterraise>
     <waterlower label="خفض الماء">خفض الماء تحت هذا الكائن</waterlower>
     <setwater label="وضع الماء">وضع الماء تحت هذا الكائن</setwater>
@@ -979,7 +972,6 @@
     <directions label="اتجاه" />
     <filters>
       <directions label="اتجاه" />
-      <touchbuttons label="ازرار" />
       <touchGuiButtons label="ازرار" />
       <gestures label="إشارات" />
     </filters>
@@ -1012,7 +1004,6 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
 

@@ -16,9 +16,9 @@
     <terrain label="på land">Reager på ulike typer underlag i terrenget.</terrain>
     <water label="på vann">Reager på ulike typer vann.</water>
     <beamed label="teleportert">Reager når en Mars stein har blitt teleportert.</beamed>
-    <inspected  label="undersøkt">Reager når en Mars stein er blitt undersøkt.</inspected>
+    <inspected label="undersøkt">Reager når en Mars stein er blitt undersøkt.</inspected>
     <scanned label="skannet">Reager på en at Mars stein er blitt skanner for å kunne avsløre hva det er.</scanned>
-    <endofpath  label="slutt på sti">Reager når du når enden av stien du følger</endofpath>
+    <endofpath label="slutt på sti">Reager når du når enden av stien du følger</endofpath>
     <always label="alltid">Gjør noe hele tiden</always>
   </sensor>
   <filter>
@@ -191,10 +191,6 @@
       </guiButton>
       
       <!-- Virtual Controller -->
-      <controllerButton_X label="X knappen">Reager på berøring av skjermknappen X.</controllerButton_X>
-      <controllerButton_Y label="Y knappen">Reager på berøring av skjermknappen Y.</controllerButton_Y>
-      <controllerButton_A label="A knappen">Reager på berøring av skjermknappen A.</controllerButton_A>
-      <controllerButton_B label="B knappen">Reager på berøring av skjermknappen B.</controllerButton_B>
 
     </touch>
     
@@ -750,7 +746,6 @@
         <any label="diverse">Hvilken som helst lyd.</any>
         <countdown_beep label="nedtelling">Nedtellings blippelyd.</countdown_beep>
         <countdown_alarm label="nedtellings alarm">Alarmlyd ved nedtelling.</countdown_alarm>
-        <epic_stinger label="bazooka">Lyden av an bazooka.</epic_stinger>
         <epic_stinger_a label="bazooka a">Lyden av an bazooka.</epic_stinger_a>
         <epic_stinger_b label="bazooka b">Lyden av an bazooka.</epic_stinger_b>
         <firepoof label="brann">Lyden av brann.</firepoof>
@@ -773,7 +768,6 @@
         <whistlereferee label="dommerfløyte">Lyden av en dommerfløyte.</whistlereferee>
       </misc>
       <tower>
-        <any label="tårn">Tårnforsvarslyd.</any>
         <air_raid_siren label="flysirene">Lyden av flysirene.</air_raid_siren>
         <bomb_fall label="bombe faller">Lyden av en bombe som faller.</bomb_fall>
         <stun_fire label="lammende skudd">Lyden av ett ikke dødlig, men lammende skudd.</stun_fire>
@@ -888,7 +882,6 @@
     <switchtask label="bytt side">Byt til forskjellige sider.Bare reglene på den siden du er på gjelder. Sider er veldig nyttige for å endre oppførsel.</switchtask>
     <inlinetask label="sette inn">Ved spilling vil dette inkludere all programelring fra en annen side. Dette er nyttig for kode som du vil a på flere sider siden du kan skrive det en gang, og da sette den inn hvor du vil.</inlinetask>
     <nextlevel label="Neste nivå"> Last inn neste nivå. Nyttig for et spill med flere nivåer!</nextlevel>
-    <prevlevel label="forrige nivå">Last inn forrige nivå. Nyttig for et spill med flere nivåer.</prevlevel>
     <waterraise label="hev vannstanden">Hev vannstanden under dette objektet.</waterraise>
     <waterlower label="senk vannstnden">Senk vannstanden under dette objektet.</waterlower>
     <setwater label="definer vanntype">Definer vanntype under dette objektet.</setwater>
@@ -973,7 +966,6 @@
     <directions label="vei" />
     <filters>
       <directions label="vei" />
-      <touchbuttons label="knapper" />
       <touchGuiButtons label="knapper" />
       <gestures label="berørings mønster" />
     </filters>
@@ -1006,8 +998,8 @@
 
     <scorebucketmodifiers label="world scores" />
     <scorebucketmodifiers.local label="private scores" />
-    <scorefilters label="scores"></scorefilters>
     <scorebucketfilters label="world scores" />
     <scorebucketfilters.local label="private scores" />
   </group>
 </Tiles>
+

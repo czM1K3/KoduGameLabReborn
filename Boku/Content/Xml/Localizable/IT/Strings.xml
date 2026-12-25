@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <foo>Un testo qualunque</foo>
@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>Mongolfiera</balloon>
     <bigYucca1>Albero</bigYucca1>
-    <bigYucca2>Albero</bigYucca2>
     <boku>Kodu</boku>
     <bullet>Siluro</bullet>
     <cloud>Nuvola</cloud>
@@ -47,7 +46,6 @@
     <wayPoint>Percorso</wayPoint>
     <windBlimp>Dirigibile</windBlimp>
     <wisp>Wisp</wisp>
-    <pipe>Tubo</pipe>
     <pipestraight>Tubo diritto</pipestraight>
     <pipecross>Tubo incrociato</pipecross>
     <pipecorner>Tubo angolare</pipecorner>
@@ -93,31 +91,13 @@
     <resume>RIPRENDI</resume>
     <new>NUOVO MONDO</new>
     <play>CARICA MONDO</play>
-    <learning>IMPARA</learning>
-    <share>CONDIVIDI</share>
     <options>OPZIONI</options>
     <help>AIUTO</help>
     <exit>ESCI DA KODU</exit>
-    <storageWarn>Per favore, inserire la Memory Unit.  Premi A per continuare.</storageWarn>
-    <storageAction> Continua</storageAction>
-    <storageFailed>
-      C'è stato un problema nella memoria di sistema.
-      Nessun dato è stato perduto.
-      Per favore, riavvia Kodu.
-    </storageFailed>
-    <storageFailedAction>Esci da Kodu</storageFailedAction>
-    <corruptStorageMessage>Il dispositivo di memoria che hai scelto sembra danneggiato.  Per favore scegline un altro.</corruptStorageMessage>
-    <userChoseNoStorageMessage>Kodu ha bisogno di un dispositivo di memoria per poter funzionare.  Scegline uno.</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Sembra che Kodu sia andato in crash.  Vorresti provare a riprendere l'ultimo mondo?</prevSessionCrashedMessage>
-    <webSignOutMessage0>Hai attualmente accesso come </webSignOutMessage0>
-    <webSignOutMessage1>.  Vuoi uscire dalla sessione?</webSignOutMessage1>
-    <newWebSite>Ehi!  Abbiamo un nuovo sito dove puoi condividere i tuoi mondi.  Clicca qui per vederlo.</newWebSite>
-    <continueToMain>Clicca da qualsiasi altra parte per andare al menu principale.</continueToMain>
   </mainMenu>
 
   <programming>
     <page>Pagina</page>
-    <defaultSayString></defaultSayString>
     <back>Indietro</back>
     <save>Salva</save>
     <fullScreen>Tutto schermo</fullScreen>
@@ -126,9 +106,6 @@
 
     <triggerAtBeginning>Match as soon as I hear.</triggerAtBeginning>
     <triggerAtEnd>Match after I've heard.</triggerAtEnd>
-
-    <titleXbox>Programmazione</titleXbox>
-    <sayStringPromptXbox>Immetti il testo</sayStringPromptXbox>
 
     <when>Quando</when>
     <do>Fai</do>
@@ -148,24 +125,12 @@
   <miniHub>
     <minihub>Menu principale</minihub>
     <emptyLevel>Nuovo mondo vuoto</emptyLevel>
-    <unlock>Sblocca completamente il gioco</unlock>
     <reset>Gioca</reset>
     <edit>Edit mondo</edit>
     <save>Salva mondo</save>
     <load>Carica mondo</load>
-    <sharing>Condividi con gli amici</sharing>
-    <publish>Condividi con la community</publish>
     <print>Stampa codice per il livello</print>
-    <options>Opzioni</options>
     <quit>Esci al menu principale</quit>
-
-    <shareSuccessMessage>Il tuo mondo è stato copiato nel sito della Community.  Grazie per aver condiviso.</shareSuccessMessage>
-    <noSharingMessage>La condivisione non è disponibile al momento.</noSharingMessage>
-    <oldBuildMessage>E' disponibile una nuova versione di Kodu.  Per favore, aggiorna prima di accedere al sito della Community.</oldBuildMessage>
-    <newBuildMessage>E' disponibile una nuova versione di Kodu.  Per favore, esci ed esegui l'aggiornamento.</newBuildMessage>
-
-    <signedInMessage>Hai accesso come: </signedInMessage>
-    <signedOutMessage>Attualmente non hai accesso.  Vuoi accedere alla sessione prima di inviare?</signedOutMessage>
 
     </miniHub>
 
@@ -217,98 +182,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>ENTRA NELL'AREA DI CONDIVISIONE</startSharing>
-    <withYourHomies>(Invita gli amici sotto al primo)</withYourHomies>
-    <cmdInvite>INVITA</cmdInvite>
-    <cmdJoin>UNISCITI</cmdJoin>
-    <cmdStart>INIZIA</cmdStart>
-    <statusJoined>UNITO</statusJoined>
-    <statusJoining>UNIONE</statusJoining>
-    <statusJoinable>SALTA DENTRO!</statusJoinable>
-    <statusInvited>INVITATO</statusInvited>
-    <statusSharing>CONDIVISIONE</statusSharing>
-    <statusOffline>disconnesso</statusOffline>
-    <presenceSharing>Condivisione</presenceSharing>
-    <presenceInvitedYou>Invitato</presenceInvitedYou>
-    <presenceAtShareHub>Nell'hub di condivisione</presenceAtShareHub>
-    <presenceConnectedToYou>Connesso a te</presenceConnectedToYou>
-    <messageOpeningSharingRoom>Ingresso nell'area di condivisione, attendere...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>Apertura della schermata di invito, attendere...</messageOpeningInviteGuide>
-
-    <invite>Invita i tuoi amici a condividere (o unisciti ad una sessione esistente)</invite>
-    <friend>amico</friend>
-    <friends>amici</friends>
-    <invited>invitato</invited>
-    <start>Quando sei pronto, premi Start &lt;start&gt; per avviare la tua sessione di condivisione.</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>LOCALE</localTitle>
-    <sharingTitle>CONDIVISIONE</sharingTitle>
 
     <noMatch>Nessun mondo soddisfa la tua richiesta</noMatch>
     <noLevels>Nessun mondo presente</noLevels>
     <searching>Ricerca...</searching>
-    <waitingForOthers>Attendere per altri...</waitingForOthers>
-    <yourHost>Il tuo host:</yourHost>
-    <gamerCountFmt>Condivisione con {0} giocatori</gamerCountFmt>
-
-    <myWorldsTab>Miei Mondi</myWorldsTab>
-    <starterWorldsTab>Principianti</starterWorldsTab>
-    <downloadsTab>Downloads</downloadsTab>
-    <missionsTab>Missioni</missionsTab>
-
-    <deleteWorld>Elimina Mondo</deleteWorld>
-    <oldSortBy>Ordina per </oldSortBy>
-    <world>Mondo</world>
-    <oldCreator>Autore</oldCreator>
     <date>Data</date>
-    <worldCount> Mondo</worldCount>
-    <worldsCount> Mondi</worldsCount>
-    <separator>|</separator>
 
     <title>TITOLO</title>
     <tags>Tags</tags>
     <creator>AUTORE</creator>
     <description>DESCRIZIONE</description>
-    <rating>VALUTAZIONE</rating>
-    <vote>VOTO</vote>
-    <share>Condividi</share>
-    <unshare>Non condividere</unshare>
     <editTags>Modifica Tags</editTags>
-    <sendTo>Invia a &gt;</sendTo>
     <delete>Elimina</delete>
     <sortBy>Ordine:</sortBy>
-    <showOnly>Mostra:</showOnly>
     <authoredBy>per</authoredBy>
-    <actions>Azioni</actions>
     <playLevel>Gioca</playLevel>
     <editLevel>Edita</editLevel>
     <export>Esporta</export>
     <exportDialogTitle>Dove desideri esportare il tuo file?</exportDialogTitle>
     <exportMultiDialogTitle>Dove vuoi esportare il tuo file (inclusi tutti i livelli allegati)?</exportMultiDialogTitle>
-    <exportPackageString>[Pacchetto]</exportPackageString>
     <videoOut>Uscita Video</videoOut>
-    <download>Download</download>
-    <downloads>Downloads</downloads>
     <attach>Allega</attach>
     <back>Indietro</back>
-    <scroll>SCORR SX/DX</scroll>
-    <moreLikeThis>ALTRI COME QUESTO</moreLikeThis>
-    <previousPage><![CDATA[< Pagina]]></previousPage>
-    <nextPage><![CDATA[Pagina >]]></nextPage>
-    <thumbsUp>Mi piace &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>Non mi piace &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>Segnala Abuso&lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>Deseleziona &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-
-    <tag>Tag</tag>
-    <puzzle>Puzzle</puzzle>
-    <adventure>Avventura</adventure>
-    <other>Altro</other>
-
-    <showSharing>Amici</showSharing>
     <showMyWorlds>Miei Mondi</showMyWorlds>
     <showDownloads>Downloads</showDownloads>
     <showLessons>Lezioni</showLessons>
@@ -319,19 +218,12 @@
     <sortDate>Data</sortDate>
     <sortCreator>Autore</sortCreator>
     <sortTitle>Titolo</sortTitle>
-    <sortRating>Valutazione</sortRating>
-
-    <sharingCloseSessionConfirmMessage>Chiudo l'area di condivisione? Tutti gli utenti verranno esclusi.</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>Lasci l'area di condivisione? Eventuali downloads in corso verranno annullati.</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>L'area di condivisione è stata chiusa. {0}.</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>Caricamento Mondo, Attendere...</loadingLevelMessage>
     <deletingLevelMessage>Cancellazione Mondo, Attendere...</deletingLevelMessage>
-    <exportingLevelMessage>Esportazione Mondo, Attendere...</exportingLevelMessage>
 
     <levelNotFirstMessage>Questo livello non na altri collegati.  Vuoi caricare il primo livello della catena?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Questo livello fa parte di una catena che contiene dei collegamenti danneggiati - qualche livello potrebbe non essere correttamente collegato.</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>Questo livello è già parte di una catena che è troppo lunga.  Non puoi collegare ulteriori livelli se prima non ne rimuovi qualcuno.</levelChainTooLongMessage>
     <levelChainHasCycleMessage>Non puoi create collagamenti circolari di livelli.  Collega un livello che non è già parte di questa catena.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>Questo livello è già collegato.  Se procedi, il collgamento esistente verrà rimosso.</targetAlreadyLinkedMessage>
     <preserveLinksMessage>Rilevata un nuovo nome o una nuova versione.
@@ -340,11 +232,6 @@
     <brokenLevelExportMessage>Questo livello contiene collegamenti danneggiati.  Edita il livello e correggi o rimuovi i collegamenti prima di esportare il file.</brokenLevelExportMessage>
     <brokenLevelShareMessage>Questo livello contiene collegamenti danneggiati.  Edita il livello e correggi o rimuovi i collegamenti prima di condividere il file.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>Questo livello aveva altri livelli collegati.  Tutti i livelli collegati sono stati scaricati.</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>Questo livello aveva altri livelli collegati.  Condividendolo verranno quindi condivisi anche questi. Continuare?</confirmLinkedShareMessage>
-
-    <sendToAll>Invia ad ognuno</sendToAll>
-
-    <updateAvailableMessageFmt>E' disponibile un aggiornamento del Kodu Game Lab! Per condividere con {0}, devi uscire e scaricare nuovamente Kodu.</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -353,30 +240,12 @@
     <previousLevelNotFound>E' stato eseguito un tassello di un "livello precedente", ma questo livello non è collegato ad un altro (oppure il collegamento non è valido).  Correggi il collegamento o prova a scaricare nuovamente il livello.</previousLevelNotFound>  
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>Choose World</title>
-    <attach>Attach</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>Ti sei sconnesso</clientSignedOut>
-    <hostEndedSession>L'Host ha terminato la sessione</hostEndedSession>
-    <removedByHost>L'Host ti ha rimosso</removedByHost>
-    <disconnected>Disconnesso</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>Esempio</sampleTool>
-    <paintMaterialTool>Cambia Materiale</paintMaterialTool>
     <heightMapTool>Alza/Abbassa</heightMapTool>
-    <deleteTool>Elimina Materiale</deleteTool>
     <noiseTool>Ruvido/Liscio</noiseTool>
-    <hillTool>Collina</hillTool>
-    <minMaxTool>Livello</minMaxTool>
     <levelTool>Livello</levelTool>
     <addTool>Materiale</addTool>
     <waterAdd>Acqua</waterAdd>
-    <roadTool>Percorso</roadTool>
     <delObjTool>Elimina Oggetti</delObjTool>
     <tooManyLights>Mi spiace, ma non puoi aggiungere un'altra luce.  Tu puoi avere non più di 8 luci per mondo.</tooManyLights>
     <balloonText>
@@ -484,9 +353,7 @@
 
   <editObjectParams>
     <help>Aiuto</help>
-    <ok>OK</ok>
     <back>Indietro</back>
-    <moreInfo>Premi &lt;y&gt; per ulteriori informazioni.</moreInfo>
     <pushRange>Portata della pressione</pushRange>
     <pushStrength>Intensità della pressione</pushStrength>
     <lightrange>Portata della Luce</lightrange>
@@ -496,7 +363,6 @@
     <maxCreated>Max Creati</maxCreated>
     <mute>Muto</mute>
     <stayAboveWater>Resta al di sopra dell'Acqua</stayAboveWater>
-    <loudness>Sonorità</loudness>
     <hearing>Udito</hearing>
     <nearByDistance>Campo del 'Vicino a'</nearByDistance>
     <farAwayDistance>Campo del 'Distante da'</farAwayDistance>
@@ -514,7 +380,6 @@
     <verticalSpeedMultiplier>Coefficiente Velocità Verticale</verticalSpeedMultiplier>
     <bounciness>Capacità di Rimbalzo</bounciness>
     <friction>Attrito</friction>
-    <memoryLifetime>Periodo di Memoria</memoryLifetime>
 
     <blipDamage>Potere Distruttivo Blip</blipDamage>
     <blipReloadTime>Tempo di ricarica Blip</blipReloadTime>
@@ -539,11 +404,6 @@
     <displayLOS>Debug Linee verso le Barriere</displayLOS>
     <displayLOP>Debug Linee di Vista e Suono</displayLOP>
 
-    <cameraFollow>Modo Inseguimento Telecamera</cameraFollow>
-    <cameraFollowUserControlled>Solo se Controllata dall'Utente</cameraFollowUserControlled>
-    <cameraFollowAlways>Sempre</cameraFollowAlways>
-    <cameraFollowNever>Mai</cameraFollowNever>
-
   </editObjectParams>
 
   <optionsParams>
@@ -567,28 +427,16 @@
     <invertCamX>
       Inverti Stick per Rotazione Telecamera:
     </invertCamX>
-    <overscan>Overscan %</overscan>
     <terrainSpeed>Velocità Editing Terreno</terrainSpeed>
     <uiVolume>Volume Utente</uiVolume>
     <foleyVolume>Volume Effetti</foleyVolume>
     <musicVolume>Volume Musica</musicVolume>
-    <acceptSentLevels>Condivisione: Accetta Mondi Inviati</acceptSentLevels>
-    <autoReshareLevels>Condivisione: Ricondivisione Auto Mondi</autoReshareLevels>
-    <autoDownloadFavoriteLevels>Condivisione: Auto-Download Preferiti</autoDownloadFavoriteLevels>
-    <checkForUpdates>Controllo Aggiornamenti all'Avvio</checkForUpdates>
-    <sendInstrumentation>Raccolta di Informazioni</sendInstrumentation>
     <viewCodeOfConduct>Codice di Comportamento</viewCodeOfConduct>
     <viewPrivacyStatement>Trattamento della Privacy</viewPrivacyStatement>
     <viewEULA>Accordo di Licenza con l'Utente Finale</viewEULA>
     <viewButtonLabel>Visualizza</viewButtonLabel>
-    <showIntroVideo>Mostra il Video al Prossimo Avvio</showIntroVideo>
-    <persistWebLogin>Persiste l'accesso al sito web</persistWebLogin>
     <showTutorialDebug>Mostra la guida su come individuare gli errori.</showTutorialDebug>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>Sono state aggiunte nuove sfide alla tua area di Downloads.</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>Modifica questo Mondo</edit>
@@ -598,14 +446,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>Immetti il nome del nuovo mondo:</newNamePrompt>
     <saveChangesPrompt>Salvo le modifiche?</saveChangesPrompt>
     <deletePrompt>Eliminare questo mondo?</deletePrompt>
     <deleteLinkedPrompt>Questo livello è collegato ad altri.  Cancellandolo verranno rimossi questi collegamenti.  Continuare?</deleteLinkedPrompt>
     <linkedLevelExport>Questo livello è collegato ad altri.  Tutti i livelli collegati verranno esportati.</linkedLevelExport>
     <levelExported>Livello esportato su : </levelExported>
     <logonPrompt>Immetti il tuo nome utente.  Questo verrà usato come 'Autore' per i livelli che tu creerai.</logonPrompt>
-    <reportAbusePrompt>Desideri notificare questo livello come offensivo?</reportAbusePrompt>
     <save>Salva</save>
     <back>Indietro</back>
     <ok>OK</ok>
@@ -614,13 +460,7 @@
     <cancel>Annulla</cancel>
     <discard>Scarta</discard>
     <delete>Elimina</delete>
-    <quitKodu>Esci da Kodu</quitKodu>
-    <resume>Riprendi</resume>
-    <upload>Invia</upload>
-    <uploadAnonymous>Anonimo</uploadAnonymous>
-    <signIn>Accedi</signIn>
     <signOut>Esci</signOut>
-    <changeUser>Cambia utente</changeUser>
     <yes>Sì</yes>
     <no>No</no>
   </textDialog>
@@ -1069,15 +909,12 @@
     <noLabel>Vuoto</noLabel>
     <create>Crea un Personaggio Esemplare</create>
     <choose>Scegli</choose>
-    <noExamples>Non ci sono esempi per questo oggetto.</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>Inserisci</insert>
     <examples>Esempi</examples>
     <change>Modifica</change>
     <add>Aggiungi</add>
-    <remove>Rimuovi</remove>
     <group>raggruppa</group>
     <groupDesc><![CDATA[Premi <a> per altro...]]></groupDesc>
 
@@ -1091,9 +928,7 @@
     <change>Modifica</change>
     <save>Salva</save>
     <cancel>Annulla</cancel>
-    <quickSave>Salva</quickSave>
     <name>Nome : </name>
-    <creator>Autore : </creator>
     <description>Descrizione : </description>
     <version>v</version>
     <tags>Tags :</tags>
@@ -1104,17 +939,9 @@
     <back>Indietro</back>
     <incrementVersion>Incrementa &amp; Salva</incrementVersion>
 
-    <titleXbox>Salva Mondo</titleXbox>
-    <namePromptXbox>Immetti un nuovo nome per il tuo mondo.</namePromptXbox>
-    <creatorPromptXbox>Immetti l'autore per il tuo mondo.</creatorPromptXbox>
-    <descriptionPromptXbox>Immetti una descrizione per il tuo mondo.</descriptionPromptXbox>
-    <descriptionPromptPC>Clicca qui ed immetti una descrizione per il tuo mondo con la tastiera</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>Devi avere almeno un controller collegato per giocare a Kodu. Per favore, collega un controller.</noControllerMoron>
-    <noControllerAction> Continua</noControllerAction>
     <unPluggedMoron>Un controller è stato scollegato. Premi il pulsante A per continuare.</unPluggedMoron>
     <unPluggedAction> Continua</unPluggedAction>
   </gamePadInputDialog>
@@ -1200,23 +1027,12 @@
     
   </toast>
 
-  <error>
-    <xna2required>Per eseguire Kodu dev'essere presente XNA version 3.0 nel sistema.  Per favore, installare l'aggiornamento e riprovare.</xna2required>
-    <outOfDiskSpace>Errore durante il salvataggio, potrebbe essere terminato lo spazio sul disco.  Per favore, libera un po' di spazio sul disco prima di riavviare Kodu.</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Compatibilità Windows 8</noncomplianttouch_title>
     <noncomplianttouch>E' stato rilevato un sensore touch non compatibile con Windows 8 e potrebbe non riconoscere correttamente tutte le funzioni del tocco di Kodu.
 
 Si prega di usare un sensore compatibile o si ripristini il sistema ad altri metodi di input se il tocco non dovesse funzionare correttamente.</noncomplianttouch>
   </warning>
-  
-
-  <terrainProcess>
-    <pack>Ottmizzazione Dati - Attendere</pack>
-    <unpack>Estrazione Dati - Attendere</unpack>
-  </terrainProcess>
 
   <genres>
     <all>Tutti</all>
@@ -1243,24 +1059,5 @@ Si prega di usare un sensore compatibile o si ripristini il sistema ad altri met
     <myWorlds>Miei Mondi</myWorlds>
     <downloads>Scaricati</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} si sta unendo.</isJoiningFmt>
-    <hasJoinedFmt>{0} si è unito.</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} si è unito usando una vecchia versione di Kodu e non può condividere con te.</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} ha abbandonato.</hasLeftFmt>
-    <isDownloadingFmt>{0} sta scaricando '{1}' da {2}.</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} ha terminato di scaricare '{1}'.</finishedDownloadingFmt>
-    <invitedFmt>{0} è stato invitato.</invitedFmt>
-    <noOneInvited>Nessun amico è stato invitato. Premi &lt;B&gt; per invitare i tuoi amici.</noOneInvited>
-    <startedSharingFmt>{0} ha iniziato a condividere '{1}'.</startedSharingFmt>
-    <stoppedSharingFmt>{0} ha terminato di condividere '{1}'.</stoppedSharingFmt>
-    <hostEntered>Host si è unito.</hostEntered>
-    <waitingForHost>In attesa che l'host si unisca.</waitingForHost>
-    <levelSentToMeFmt>{0} ti ha inviato '{1}'.</levelSentToMeFmt>
-    <levelSendAcceptedFmt>Sei in coda '{0}' per scaricare da {1}.</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} già ha '{0}'.</levelSendRejectedFmt>
-    <updateAvailableFmt>E' disponibile un aggiornamento di Kodu! Riscarica Kodu per condividere con {0}.</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

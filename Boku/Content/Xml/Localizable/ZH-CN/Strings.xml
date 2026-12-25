@@ -6,7 +6,6 @@
   <actorNames>
     <balloon>气球</balloon>
     <bigYucca1>树</bigYucca1>
-    <bigYucca2>树</bigYucca2>
     <boku>Kodu</boku>
     <bullet>飞弹</bullet>
     <cloud>云</cloud>
@@ -27,7 +26,6 @@
     <jet>喷射机</jet>
     <light>光源</light>
     <mine>水雷</mine>
-    <missile>火箭</missile>
     <popsy>Popsy</popsy>
     <puck>冰球</puck>
     <pushPad>四爪大机器人</pushPad>
@@ -48,7 +46,6 @@
     <wayPoint>路径</wayPoint>
     <windBlimp>飞船</windBlimp>
     <wisp>鬼火</wisp>
-    <pipe>水管</pipe>
     <pipestraight>直水管</pipestraight>
     <pipecross>十字水管</pipecross>
     <pipecorner>直角水管</pipecorner>
@@ -95,33 +92,14 @@
     <new>新世界</new>
     <play>载入世界</play>
     <import>从桌面汇入</import>
-    <importWorldsCommitButtonText>载入世界</importWorldsCommitButtonText>
-    <learning>学习</learning>
-    <share>分享</share>
     <options>选项</options>
     <help>说明</help>
     <exit>退出 KODU</exit>
-    <storageWarn>请重新插入记忆卡。准备好要继续时，请按 A。</storageWarn>
-    <storageAction> 继续</storageAction>
-    <storageFailed>
-	  基础内存储存空间发生问题。
-	  没有遗失数据。
-	  请重新启动 Kodu。
-	</storageFailed>
-    <storageFailedAction>退出 Kodu</storageFailedAction>
-    <corruptStorageMessage>你选择的储存装置可能已中断或损坏。请选择另一个。</corruptStorageMessage>
-    <userChoseNoStorageMessage>需要储存装置才能执行 Kodu。请选择储存装置。</userChoseNoStorageMessage>
-    <prevSessionCrashedMessage>Kodu 好像当机了。你要尝试修复你的世界吗？</prevSessionCrashedMessage>
-    <webSignOutMessage0>你现在登入为 </webSignOutMessage0>
-    <webSignOutMessage1>：你要注销吗？</webSignOutMessage1>
-    <newWebSite>嗨！我们有新网站，你可在此分享你的世界。单击此处去看看吧。</newWebSite>
-    <continueToMain>单击任何一个位置即可移至主选单。</continueToMain>
     <paused>Kodu 已暂停。复原至全屏幕以继续。</paused>
   </mainMenu>
 
   <programming>
     <page>页</page>
-    <defaultSayString></defaultSayString>
     <back>上一步</back>
     <save>储存</save>
     <fullScreen>全屏幕</fullScreen>
@@ -130,9 +108,6 @@
 
     <triggerAtBeginning>当我听到时就开始比赛。</triggerAtBeginning>
     <triggerAtEnd>在我听到后开始比赛。</triggerAtEnd>
-
-    <titleXbox>编排程序</titleXbox>
-    <sayStringPromptXbox>输入文字</sayStringPromptXbox>
 
     <when>WHEN</when>
     <do>DO</do>
@@ -152,28 +127,12 @@
   <miniHub>
     <minihub>首页菜单</minihub>
     <emptyLevel>新世界</emptyLevel>
-    <unlock>解除锁定完整游戏</unlock>
     <reset>播放世界</reset>
     <edit>编辑世界</edit>
     <save>储存我的世界</save>
-    <share>分享我的世界</share>
     <load>载入世界</load>
-    <sharing>与朋友分享</sharing>
-    <publish>与社群分享</publish>
     <print>打印阶层 Kode</print>
-    <options>选项</options>
     <quit>退出主选单</quit>
-
-    <shareSuccessMessage>已与 KoduGameLab 和 Socl 分享你的世界。移至网站或「社群」下的「我的世界」，查看你已分享的世界。</shareSuccessMessage>
-    <noSharingMessage>目前无法使用分享功能。</noSharingMessage>
-    <oldBuildMessage>已有可用的新版本 Kodu。请在存取社群网站前升级。</oldBuildMessage>
-    <newBuildMessage>已有可用的新版本 Kodu。请退出及升级目前的版本。</newBuildMessage>
-
-    <signedInMessage>分享功能会张贴至 KoduGameLab 和 Socl。你已登入为： </signedInMessage>
-    <signedOutMessage>分享功能会张贴至 KoduGameLab 和 Socl。你尚未登入。要登入吗？</signedOutMessage>
-    <signInFailedMessage>登入失败。</signInFailedMessage>
-
-    <signedOutLikeCommentMessage>喜欢或意见皆会张贴至 KoduGameLab 和 Socl。你必须登入。</signedOutLikeCommentMessage>
 
   </miniHub>
 
@@ -225,107 +184,32 @@
 
   <shareHub>
     <appName>Kodu Game Lab</appName>
-    <appPrefix>Kodu</appPrefix>
-    <startSharing>进入分享空间</startSharing>
-    <withYourHomies>(先邀请下方的朋友)</withYourHomies>
-    <cmdInvite>邀请</cmdInvite>
-    <cmdJoin>加入</cmdJoin>
-    <cmdStart>开始</cmdStart>
-    <statusJoined>已加入</statusJoined>
-    <statusJoining>正在加入</statusJoining>
-    <statusJoinable>加入！</statusJoinable>
-    <statusInvited>已邀请</statusInvited>
-    <statusSharing>分享</statusSharing>
-    <statusOffline>脱机</statusOffline>
-    <presenceSharing>分享</presenceSharing>
-    <presenceInvitedYou>已邀请你</presenceInvitedYou>
-    <presenceAtShareHub>于分享中心</presenceAtShareHub>
-    <presenceConnectedToYou>已与你联机</presenceConnectedToYou>
-    <messageOpeningSharingRoom>正在进入分享空间，请稍候...</messageOpeningSharingRoom>
-    <messageOpeningInviteGuide>正在开启邀请画面，请稍候...</messageOpeningInviteGuide>
-
-    <invite>邀请你的朋友和你一同分享 (或是加入现有的阶段)</invite>
-    <friend>朋友</friend>
-    <friends>朋友</friends>
-    <invited>已邀请</invited>
-    <start>当你准备好时，单击 [开始] &lt;start&gt;，启动分享阶段。</start>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>本机</localTitle>
-    <sharingTitle>分享</sharingTitle>
 
     <noMatch>没有符合搜寻条件的世界</noMatch>
     <noLevels>找不到世界</noLevels>
     <searching>正在搜寻...</searching>
-    <waitingForOthers>正在等候其他人...</waitingForOthers>
-    <yourHost>你的主机：</yourHost>
-    <gamerCountFmt>与 {0} 个玩家分享</gamerCountFmt>
-
-    <myWorldsTab>我的世界</myWorldsTab>
-    <starterWorldsTab>初学者的世界</starterWorldsTab>
-    <downloadsTab>下载</downloadsTab>
-    <missionsTab>任务</missionsTab>
-
-    <deleteWorld>删除世界</deleteWorld>
-    <oldSortBy>排序条件 </oldSortBy>
-    <world>世界</world>
-    <oldCreator>创造者</oldCreator>
     <date>日期</date>
-    <worldCount> 世界</worldCount>
-    <worldsCount> 世界</worldsCount>
-    <separator>|</separator>
 
     <title>标题</title>
     <tags>标签</tags>
     <creator>创造者</creator>
     <description>说明</description>
-    <rating>评价</rating>
-    <vote>投票</vote>
-    <share>分享</share>
-    <unshare>停止分享</unshare>
     <editTags>编辑标签</editTags>
-    <sendTo>传送至 &gt;</sendTo>
     <delete>删除</delete>
-    <like>喜欢</like>
-    <comments>意见</comments>
-    <signInToComment>登入以留下意见</signInToComment>
-    <addAComment>新增意见</addAComment>
-    <noComments>成为第一个留下意见的人！</noComments>
-    <commentBy>留言者</commentBy>
-    <signedInAs>以登入为</signedInAs>
     <sortBy>排序：</sortBy>
-    <showOnly>显示：</showOnly>
     <authoredBy>由</authoredBy>
-    <actions>动作</actions>
     <playLevel>玩</playLevel>
     <editLevel>编辑</editLevel>
     <export>汇出</export>
     <exportDialogTitle>您要将档案汇出至何处？</exportDialogTitle>
     <exportMultiDialogTitle>您要将档案汇出至何处 (包含所有附加的层级)？</exportMultiDialogTitle>
-    <exportPackageString>[套件]</exportPackageString>
     <videoOut>影像输出</videoOut>
-    <download>下载</download>
-    <downloads>下载</downloads>
     <attach>附加</attach>
     <back>上一步</back>
-    <scroll>卷动 左/右</scroll>
-    <moreLikeThis>其他喜欢这个的人</moreLikeThis>
-    <previousPage><![CDATA[< 页]]></previousPage>
-    <nextPage><![CDATA[页 >]]></nextPage>
-    <thumbsUp>喜欢 &lt;HeartIcon&gt;</thumbsUp>
-    <thumbsDown>不喜欢 &lt;BrokenHeartIcon&gt;</thumbsDown>
-    <reportAbuse>报告 &lt;ReportAbuseIcon&gt;</reportAbuse>
-    <unReportAbuse>取消旗标 &lt;ReportAbuseGreyIcon&gt;</unReportAbuse>
-    <viewOnSocl> 在 Socl 检视 </viewOnSocl>
-    <viewOnKoduGameLab> 在 KoduGameLab 检视 </viewOnKoduGameLab>
-
-    <tag>标签</tag>
-    <puzzle>拼图</puzzle>
-    <adventure>冒险</adventure>
-    <other>其他</other>
-
-    <showSharing>朋友</showSharing>
     <showMyWorlds>我的世界</showMyWorlds>
     <showDownloads>下载</showDownloads>
     <showLessons>课程</showLessons>
@@ -336,20 +220,13 @@
     <sortDate>日期</sortDate>
     <sortCreator>创造者</sortCreator>
     <sortTitle>标题</sortTitle>
-    <sortRating>评价</sortRating>
     <sortRank>排名</sortRank>
-
-    <sharingCloseSessionConfirmMessage>关闭分享空间？将启动所有使用者。</sharingCloseSessionConfirmMessage>
-    <sharingLeaveSessionConfirmMessage>离开分享空间？这会取消所有搁置中的下载。</sharingLeaveSessionConfirmMessage>
-    <sharingSessionEndedMessageFmt>已关闭分享空间。{0}。</sharingSessionEndedMessageFmt>
 
     <loadingLevelMessage>正在载入世界，请稍候...</loadingLevelMessage>
     <deletingLevelMessage>正在删除世界，请稍候...</deletingLevelMessage>
-    <exportingLevelMessage>正在汇出世界，请稍候...</exportingLevelMessage>
 
     <levelNotFirstMessage>其他阶层已连结至这一层。你要载入链结中的第一层吗？</levelNotFirstMessage>
     <levelLinksBrokenMessage>这一层属于链结的一部分，链结中包含部分破损的连结 - 某些阶层可能未正确连结。</levelLinksBrokenMessage>
-    <levelChainTooLongMessage>这一层已属于过长的连结阶层链结。在移除部分阶层前，你无法连结更多阶层。</levelChainTooLongMessage>
     <levelChainHasCycleMessage>你不能建构圆形阶层连结。请连结至不在此链结中的阶层。</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>已连结此阶层。如果你继续进行，将移除之前的连结。</targetAlreadyLinkedMessage>
     <preserveLinksMessage>侦测到新名称或版本。
@@ -358,11 +235,6 @@
     <brokenLevelExportMessage>此阶层包含破损的连结。请编辑阶层，并且在汇出前更新或移除连结。</brokenLevelExportMessage>
     <brokenLevelShareMessage>此阶层包含破损的连结。请编辑阶层，并且在分享前更新或移除连结。</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>此阶层已附加连结的阶层。已下载所有附加的阶层。</confirmLinkedDownloadMessage>
-    <confirmLinkedShareMessage>此阶层已附加连结的阶层。分享此阶层也会分享所有附加的阶层。继续？</confirmLinkedShareMessage>
-
-    <sendToAll>传送给所有人</sendToAll>
-
-    <updateAvailableMessageFmt>有可用的 Kodu Game Lab 更新！如要与 {0} 分享，你必须退出后重新下载 Kodu。</updateAvailableMessageFmt>
   </loadLevelMenu>
 
   <inGame>
@@ -371,30 +243,12 @@
     <previousLevelNotFound>已执行「下一层」方块，但另一阶层未连结到此阶层 (或该连结无效)。请更新连结，或尝试重新下载阶层。</previousLevelNotFound>
   </inGame>
 
-  <inGamePickLevelMenu>
-    <title>选择世界</title>
-    <attach>附加</attach>
-  </inGamePickLevelMenu>
-
-  <networkSessionEndReason>
-    <clientSignedOut>你已注销</clientSignedOut>
-    <hostEndedSession>主机已结束会话</hostEndedSession>
-    <removedByHost>主机已移除你</removedByHost>
-    <disconnected>联机已中断</disconnected>
-  </networkSessionEndReason>
-
   <tools>
-    <sampleTool>范例</sampleTool>
-    <paintMaterialTool>变更材质纹理</paintMaterialTool>
     <heightMapTool>升高/降低</heightMapTool>
-    <deleteTool>删除材质纹理</deleteTool>
     <noiseTool>粗糙/平滑</noiseTool>
-    <hillTool>山丘</hillTool>
-    <minMaxTool>高低起伏</minMaxTool>
     <levelTool>高低起伏</levelTool>
     <addTool>材质纹理</addTool>
     <waterAdd>水</waterAdd>
-    <roadTool>阶层路径</roadTool>
     <delObjTool>删除事物</delObjTool>
     <tooManyLights>抱歉，你无法新增其他光源。每个世界只能拥有 8 个光源。</tooManyLights>
     <balloonText>
@@ -503,9 +357,7 @@
 
   <editObjectParams>
     <help>说明</help>
-    <ok>确定</ok>
     <back>上一步</back>
-    <moreInfo>如需其他信息，请按下 &lt;y&gt;。</moreInfo>
     <pushRange>推进范围</pushRange>
     <pushStrength>推进力道</pushStrength>
     <lightrange>光亮范围</lightrange>
@@ -515,7 +367,6 @@
     <maxCreated>已达创造数量上限</maxCreated>
     <mute>静音</mute>
     <stayAboveWater>停留在水面上</stayAboveWater>
-    <loudness>大声</loudness>
     <hearing>听见</hearing>
     <nearByDistance>附近范围</nearByDistance>
     <farAwayDistance>远处范围</farAwayDistance>
@@ -534,7 +385,6 @@
     <verticalSpeedMultiplier>值线速度增加器</verticalSpeedMultiplier>
     <bounciness>反弹力</bounciness>
     <friction>摩擦力</friction>
-    <memoryLifetime>记忆寿命</memoryLifetime>
 
     <blipDamage>星光弹伤害量</blipDamage>
     <blipReloadTime>星光弹装填时间</blipReloadTime>
@@ -559,11 +409,6 @@
     <displayLOS>障碍的侦错行</displayLOS>
     <displayLOP>景象和声音的侦错行</displayLOP>
     <displayCurrentPage>显示目前正在编排程序的页面。</displayCurrentPage>
-
-    <cameraFollow>摄影机追踪模式</cameraFollow>
-    <cameraFollowUserControlled>仅用于使用者控制时</cameraFollowUserControlled>
-    <cameraFollowAlways>总是</cameraFollowAlways>
-    <cameraFollowNever>决不</cameraFollowNever>
 
   </editObjectParams>
 
@@ -590,31 +435,19 @@
     <invertCamX>
 	  反转摄影机的旋转游戏杆设定：
 	</invertCamX>
-    <overscan>溢出扫描 %</overscan>
     <terrainSpeed>地域编辑速度</terrainSpeed>
     <uiVolume>UI 音量</uiVolume>
     <foleyVolume>效果音量</foleyVolume>
     <musicVolume>音乐音量</musicVolume>
-    <acceptSentLevels>分享：接受传送的世界</acceptSentLevels>
-    <autoReshareLevels>分享：自动重新分享世界</autoReshareLevels>
-    <autoDownloadFavoriteLevels>分享：自动下载我的最爱</autoDownloadFavoriteLevels>
-    <checkForUpdates>启动时检查更新</checkForUpdates>
-    <sendInstrumentation>收集使用方式信息</sendInstrumentation>
     <viewCodeOfConduct>管理办法</viewCodeOfConduct>
     <viewPrivacyStatement>隐私声明</viewPrivacyStatement>
     <viewEULA>最终用户许可协议</viewEULA>
     <viewButtonLabel>检视</viewButtonLabel>
-    <showIntroVideo>下次启动时显示影片</showIntroVideo>
-    <persistWebLogin>记住网站登入信息</persistWebLogin>
     <showTutorialDebug>显示教学课程侦错信息。</showTutorialDebug>
     <changeLanguageMessage>变更语言需要退出及重新启动 Kodu。你要退出 Kodu　吗？</changeLanguageMessage>
     <noContinue>不，继续</noContinue>
     <yesQuitKodu>是，退出 Kodu</yesQuitKodu>
   </optionsParams>
-
-  <titleScreen>
-    <challengeMessage>已增加新挑战至你的下载目录。</challengeMessage>
-  </titleScreen>
 
   <gameOver>
     <edit>编辑此世界</edit>
@@ -624,14 +457,12 @@
   </gameOver>
 
   <textDialog>
-    <newNamePrompt>输入新世界的名称：</newNamePrompt>
     <saveChangesPrompt>储存变更吗？</saveChangesPrompt>
     <deletePrompt>删除此世界？</deletePrompt>
     <deleteLinkedPrompt>此世界已连结至其他阶层。删除此世界会破坏这些连结。继续？</deleteLinkedPrompt>
     <linkedLevelExport>此世界已连结至其他阶层。将汇出所有连结的阶层。</linkedLevelExport>
     <levelExported>已汇出阶层至： </levelExported>
     <logonPrompt>输入你的使用者名称。这会用于你建构的阶层之「创造者」名称字段。</logonPrompt>
-    <reportAbusePrompt>你要回报此阶层为有冒犯意味的阶层吗？</reportAbusePrompt>
     <save>储存</save>
     <back>上一步</back>
     <ok>确定</ok>
@@ -640,13 +471,7 @@
     <cancel>取消</cancel>
     <discard>舍弃</discard>
     <delete>删除</delete>
-    <quitKodu>退出 Kodu</quitKodu>
-    <resume>继续</resume>
-    <upload>上传</upload>
-    <uploadAnonymous>匿名</uploadAnonymous>
-    <signIn>登入</signIn>
     <signOut>注销</signOut>
-    <changeUser>变更使用者</changeUser>
     <yes>是</yes>
     <no>否</no>
   </textDialog>
@@ -1122,15 +947,12 @@
     <noLabel>空白</noLabel>
     <create>创造范例角色</create>
     <choose>选择</choose>
-    <noExamples>此对象没有范例。</noExamples>
   </helpCard>
 
   <toolTips>
-    <insert>插入</insert>
     <examples>范例</examples>
     <change>变更</change>
     <add>增加</add>
-    <remove>移除</remove>
     <group>群组</group>
     <groupDesc><![CDATA[按下 <a> 以了解更多...]]></groupDesc>
 
@@ -1144,9 +966,7 @@
     <change>变更</change>
     <save>储存</save>
     <cancel>取消</cancel>
-    <quickSave>储存</quickSave>
     <name>名称： </name>
-    <creator>创造者： </creator>
     <description>说明： </description>
     <version>v</version>
     <tags>标签：</tags>
@@ -1157,17 +977,9 @@
     <back>上一步</back>
     <incrementVersion>累加及储存</incrementVersion>
 
-    <titleXbox>储存世界</titleXbox>
-    <namePromptXbox>为你的世界输入新名称。</namePromptXbox>
-    <creatorPromptXbox>为你的世界输入创造者名称。</creatorPromptXbox>
-    <descriptionPromptXbox>为你的世界输入说明。</descriptionPromptXbox>
-    <descriptionPromptPC>单击此处，并且使用键盘为你的世界输入说明。</descriptionPromptPC>
-
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <noControllerMoron>你必须拥有至少一种控制器才能玩 Kodu。请插入控制器。</noControllerMoron>
-    <noControllerAction> 继续</noControllerAction>
     <unPluggedMoron>已拔出控制器。准备好要继续时，按下 A 按钮。</unPluggedMoron>
     <unPluggedAction> 继续</unPluggedAction>
   </gamePadInputDialog>
@@ -1253,23 +1065,12 @@
 
   </toast>
 
-  <error>
-    <xna2required>需要 XNA 3.0 版以执行 Kodu。请安装更新，然后再试一次。</xna2required>
-    <outOfDiskSpace>储存错误，你可能没有磁盘空间啰。重新启动 Kodu 前，请清出部分磁盘空间。</outOfDiskSpace>
-  </error>
-
   <warning>
     <noncomplianttouch_title>Windows 8 相容</noncomplianttouch_title>
     <noncomplianttouch>侦测到的触控装置与 Windows 8 不兼容，可能无法精确地了解所有 Kodu 的触控手势。
 
 如果你的装置无法正确响应触控手势，请使用兼容的装置，或回复为其他输入方式。</noncomplianttouch>
   </warning>
-
-
-  <terrainProcess>
-    <pack>正在优化资料 - 请稍候</pack>
-    <unpack>正在解压缩数据 - 请稍候</unpack>
-  </terrainProcess>
 
   <genres>
     <all>全部</all>
@@ -1296,24 +1097,5 @@
     <myWorlds>我的世界</myWorlds>
     <downloads>下载</downloads>
   </genres>
-
-  <shareFeedEvent>
-    <isJoiningFmt>{0} 正在加入。</isJoiningFmt>
-    <hasJoinedFmt>{0} 已加入。</hasJoinedFmt>
-    <olderVersionHasJoinedFmt>{0} 已使用较旧版本的 Kodu 加入，无法与你分享。</olderVersionHasJoinedFmt>
-    <hasLeftFmt>{0} 已离开。</hasLeftFmt>
-    <isDownloadingFmt>{0} 正从 {2} 下载「{1}」。</isDownloadingFmt>
-    <finishedDownloadingFmt>{0} 已完成下载「{1}」。</finishedDownloadingFmt>
-    <invitedFmt>已邀请 {0}。</invitedFmt>
-    <noOneInvited>尚未邀请任何朋友。按下 &lt;B&gt; 以邀请你的朋友。</noOneInvited>
-    <startedSharingFmt>{0} 已开始分享「{1}」。</startedSharingFmt>
-    <stoppedSharingFmt>{0} 已停止分享「{1}」。</stoppedSharingFmt>
-    <hostEntered>主机已加入。</hostEntered>
-    <waitingForHost>正在等待主机加入。</waitingForHost>
-    <levelSentToMeFmt>{0} 已传送「{1}」给你。</levelSentToMeFmt>
-    <levelSendAcceptedFmt>你已排队等待下载 {1} 创造的「{0}」。</levelSendAcceptedFmt>
-    <levelSendRejectedFmt>{1} 已有「{0}」。</levelSendRejectedFmt>
-    <updateAvailableFmt>有可用的 Kodu 更新！重新下载 Kodu，以与 {0} 分享。</updateAvailableFmt>
-  </shareFeedEvent>
 
 </Strings>

@@ -79,38 +79,6 @@
       <touchText>Chạm vào TRỢ GIÚP</touchText>
     </Crumb>
 
-    <Crumb id="SharingHub0">
-      
-      <gamepadText>Chọn CHIA SẺ và bấm &lt;a&gt;</gamepadText>
-      
-      <mouseText>Bấm vào CHIA SẺ</mouseText>
-      
-      <touchText>Chạm vào CHIA SẺ</touchText>
-    </Crumb>
-
-    
-    <Crumb id="SharingSession0">
-      
-      <gamepadText>Bấm &lt;start&gt; để truy cập vào hệ thống chia sẻ</gamepadText>
-      
-      <mouseText>Bấm &lt;enter&gt; hoặc bấm vào cánh cửa mở để truy cập vào hệ thống chia sẻ </mouseText>
-    </Crumb>
-
-    <Crumb id="MainMenu0">
-      
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính.</gamepadText>
-      
-      <mouseText>Bấm &lt;esc&gt; đẻ trở lại menu chính.</mouseText>
-    </Crumb>
-
-    
-    <Crumb id="SharingHub1">
-      
-      <gamepadText>Bấm &lt;back&gt; để thoát hệ thống chia sẻ.</gamepadText>
-      
-      <mouseText>Bấm &lt;esc&gt; để thoát hệ thống chia sẻ.</mouseText>
-    </Crumb>
-
     
     <Crumb id="MainMenu1">
       
@@ -177,24 +145,6 @@
       <touchText>
         Chạm vào mũi tên màu xanh hoặc kéo để cuộn danh sách, chạm vào tên trò chơi để chọn.
       </touchText>
-    </Crumb>
-
-    <Crumb id="MainMenu4">
-      
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính</gamepadText>
-      
-      <mouseText>Bấm [esc] để trở lại menu chính</mouseText>
-      
-      <touchText>Bấm [esc] để trở lại menu chính</touchText>
-    </Crumb>
-
-    <Crumb id="HomeMenu2">
-      
-      <gamepadText>Bấm &lt;b&gt; để trở lại menu chính</gamepadText>
-      
-      <mouseText>Bấm [esc] để trở lại menu chính</mouseText>
-      
-      <touchText>Bấm [esc] để trở lại menu chính</touchText>
     </Crumb>
 
     
@@ -834,15 +784,6 @@
       <mouseText>Bấm vào Mở Trò chơi trong máy.</mouseText>
       
       <touchText>Chạm vào Mở Trò chơi trong máy.</touchText>
-    </Crumb>
-
-    <Crumb id="SharingHub2">
-      
-      <gamepadText>Chọn Chia sẻ với Bạn bè</gamepadText>
-      
-      <mouseText>Bấm vào Chia sẻ với Bạn bè.</mouseText>
-      
-      <touchText>Chạm vào Chia sẻ với Bạn bè.</touchText>
     </Crumb>
 
     

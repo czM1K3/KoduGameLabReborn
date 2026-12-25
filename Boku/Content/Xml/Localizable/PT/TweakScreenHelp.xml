@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -41,12 +41,6 @@ Nota que isto pode facilitar o gasto do orçamento disponível, pelo que, depois
   <helpText id="MaxCreated">
     <desc>
 Para os "criáveis", esta conta limita o número que pode ser criado durante o jogo. Os clones que podes disseminar enquanto editas não contam, isto apenas limita o número que pode ser gerado por outros robôs com "Criar" enquanto jogas.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Controla o comportamento da câmara em relação a este robô. Normalmente a câmara segue qualquer robô que seja controlado pelo jogador.
-Se definires isto para "Always/Sempre", então a câmara seguirá sempre este robô.  Se tiveres mais do que um robô definido então a câmara tentará mostrá-los todos no ecrã.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -123,10 +117,6 @@ Uma vez disparado um número de mísseis, o robô não pode disparar mais, até 
     <desc>Desliza sobre a superfície de qualquer tipo de água. Desligar para permitir que as personagens mergulhem.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Controla a distância a que esta  personagem pode ser ouvido por outras personagens. Não altera o som real que o jogador ouve.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Controla a distância a que esta  personagem pode ouvir outras personagens. Não altera o som real que o jogador ouve.</desc>
   </helpText>
@@ -139,9 +129,6 @@ Uma vez disparado um número de mísseis, o robô não pode disparar mais, até 
   </helpText>
   <helpText id="ReScale">
     <desc>Aumenta  escala do robô (maior) ou diminui a escala (menor). A escala de 1.0 é o tamanho normal.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Quando vês alguma coisa, podes lembra-te dela durante alguns segundos, como se ainda a estivesses a ver.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Afeta o efeito de brilho para esta personagem. Nota que as personagens que brilham não costumam lançar luz sobre outras personagens.</desc>
@@ -170,7 +157,7 @@ Uma vez disparado um número de mísseis, o robô não pode disparar mais, até 
     
 O Balão, Nuvem, Jet, Luz, Óvni, Blimp, Wisp e Mísseis podem atravessar paredes de vidro.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Mostra o histórico de pessoas que alteraram este mundo.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -187,7 +174,7 @@ A opção Free (Livre) é definida por defeito e permite à câmara circular liv
     <desc>Controla o lugar onde a câmara deve ser posicionada quando o jogo começa.  Para usar, move a câmara para onde queres que ela esteja, quando o jogo inicia, abre as definições e seleciona a caixa.
 Se, mais tarde, quiseres alterar a posição, podes pressionar &lt;x&gt; que será colocada num modo que te permitirá alinhar a câmara na posição que precisares.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Controla a força da oscilação da câmara, para estar atrás de uma personagem que seja controlada por um utilizador. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -260,11 +247,11 @@ Loud: os eventos de pontuação serão animados desde a sua localização para o
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Permite desligar ferramenta de dicas.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Permite desligar dicas.  As dicas são mostradas sempre que o sistema deteta uma situação que pode causar um problema.
 Quando uma dica é mostrada, é-te dada a possibilidade de optares por desativá-la.</desc>
   </helpText>
@@ -274,44 +261,28 @@ Quando uma dica é mostrada, é-te dada a possibilidade de optares por desativá
 Desligando isto, também significa que o comando da esquerda é agora usado para controlar a câmara, de modo que tens de usar o DPad ou os disparadores para selecionar a ferramenta que desejares.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Isto apaga a bandeira 'desativada' em cada dica que escolheste desativar anteriormente, para que possam aparecer outra vez.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Controla a quantidade de ajudas mostradas no canto superior esquerdo do ecrã.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Empurrando o comando, move o robô para baixo.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Empurrando o comando para a esquerda, move o robô para a direita.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Empurrando o comando para a esquerda, inclina a câmara para cima.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Empurrando o comando para a esquerda, roda a câmara para direita.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>O termo "overscan" refere-se à quantidade de imagem produzida que está cortada pelos limites do ecrã. Esta quantidade depende do ecrã e do tipo de conexão ao ecrã.  O controlador permite-te controlar a distância a que o painel de ajuda se vai colocar relativamente ao centro do ecrã.  Se a imagem estiver a ser cortada no ecrã, atribui-lhe um valor maior. Numa televisão online, funciona melhor a 20%.  Em monitores de computadores podes trabalhar num intervalo de 0% ou 5%.  Experimenta e utiliza a percentagem que parecer melhor.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Se definido, outros utilizadores terão a possibilidade de adicionar mundos para a tua fila de downloads.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Se definido, os mundos que descarregares de outros jogadores serão automaticamente marcados como 'partilhados', colocando-os disponíveis para download em futuras sessões de partilha.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Em sessões de partilha, descarrega automaticamente mundos com a tag "Favorito".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -322,25 +293,10 @@ Desligando isto, também significa que o comando da esquerda é agora usado para
     <desc>O intervalo  usado pelo filtro Far Away (Distante), usado por sensores de visão e audição.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Se definido, durante o arranque do Kodu vai verificar se uma nova versão foi lançada.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Se definido, Kodu irá enviar informação anónima para a Microsoft acerca de como tu utilizas o Kodu. Esta informação ajuda-nos a melhorar o Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Se definido, da próxima vez que o Kodu arrancar, o vídeo de introdução será apresentado.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normalmente, a informação de login no web site da tua Comunidade Kodu será esquecido quando sais do Kodu. Se esta definição for ativada, tentaremos que o teu login persista durante múltiplas sessões.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Isto é uma ajuda para pessoas que criam os seus próprios tutoriais. Quando ativada enquanto corre um nível de tutorial, será mostrada informação depurada sobreposta no ecrã.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 

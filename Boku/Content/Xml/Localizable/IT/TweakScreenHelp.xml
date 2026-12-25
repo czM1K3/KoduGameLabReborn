@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <XmlHelpTextData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 
   <!-- Help for Object Edit Tweak Screen-->
@@ -49,13 +49,6 @@ Nota che questo può facilmente portare ad un'esagerata richiesta di risorse e l
   <helpText id="MaxCreated">
     <desc>
 Per i creabili questo limita il numero di istanze che possono essere create durante il gioco. I cloni che tu dissemini durante l'editing non contano, è solo un limite per ciò che viene creato durante il gioco.
-    </desc>
-  </helpText>
-  <helpText id="CameraFollowMode">
-    <desc>
-Determina come la telecamera reagisce nei confronti di questo roboto.  Normalmente la telecamera segue qualunque roboto che venga guidato da un giocatore.
-Se imposti su 'Sempre', allora la telecamera seguirà questo roboto.  Se hai più di un robot, la telecamera tenterà di mostrarli tutti sullo schermo.
-Se imposti su 'Mai', allora la telecamera ignorerà questo robot, anche se viene guidato dall'utente.
     </desc>
   </helpText>
   <helpText id="Bounciness">
@@ -132,10 +125,6 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
     <desc>Plana sulla superficie dell'acqua. Disabilitando questa opzione si farà in modo che i personaggi cadranno dentro in acqua.</desc>
   </helpText>
 
-  <helpText id="Loudness">
-    <desc>Determina quanto distante un personaggio riesce a sentirne un altro. Questo non cambia l'attuale suono che il giocatore sente.</desc>
-  </helpText>
-
   <helpText id="Hearing">
     <desc>Determina quanto distante un personaggio riesce a sentirne un altro. Questo non cambia l'attuale suono che il giocatore sente.</desc>
   </helpText>
@@ -152,9 +141,6 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
   </helpText>
   <helpText id="ReScale">
     <desc>Fattore di scala per il robot, aumentando s'ingrandisce. Il valore 1.0 corrisponde alla dimensione normale.</desc>
-  </helpText>
-  <helpText id="MemoryLifetime">
-    <desc>Quando vedi qualcosa, ricordala come se la stessi ancora vedendo.</desc>
   </helpText>
   <helpText id="GlowStrength">
     <desc>Determina quanto luminoso è il bagliore emesso da questo personaggio. Nota che i personaggi luminescenti normalmente non proiettano luce sugli altri personaggi.</desc>
@@ -183,7 +169,7 @@ Una volta che il roboto ha sparato questo numero di missili, non può sparare an
     
 Mongolfiera, nuvole, jet, luce, disco volante, dirigibile, wisp e missile possono passare attraverso il muro di cristallo.</desc>
   </helpText>
-  <helpText id ="ChangeHistory">
+  <helpText id="ChangeHistory">
     <desc>Visualizza la cronologia delle persone che hanno modificato questo mondo.</desc>
   </helpText>
   <helpText id="CameraMode">
@@ -200,7 +186,7 @@ L'opzione 'Libera' è quella di default che permette alla telecamera di muoversi
     <desc>Controlla dov'è posizionata la telecamera quando il tuo gioco parte.  Per muovere la telecamera dove vuoi, apri le 'Impostazioni Mondo' e seleziona la casella.
 Più tardi, se vuoi modificare ancora la posizione, puoi premere &lt;x&gt;, che ti permette di allineare la telecamera in qualunque modo credi opportuno.</desc>
   </helpText>
-  <helpText id ="CameraSpringStrength">
+  <helpText id="CameraSpringStrength">
     <desc>Determina quanto deve oscillare la telecamera per seguire un personaggio controllato dall'utente. </desc>
   </helpText>
   <helpText id="ShowCompass">
@@ -280,7 +266,7 @@ Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo 
     </desc>
   </helpText>
 
-  <helpText id ="ShowVirtualController">
+  <helpText id="ShowVirtualController">
     <desc>Mostra/nasconde il controller virtuale a video.</desc>
   </helpText>
 
@@ -320,11 +306,11 @@ Combina le impostazioni per il cielo e la luce per ottenere l'atomsfera del tuo 
 
   <!-- Help for USer Options Tweak Screen-->
 
-  <helpText id ="ShowToolTips">
+  <helpText id="ShowToolTips">
     <desc>Permette di disabilitare i tool-tips.</desc>
   </helpText>
 
-  <helpText id ="ShowHints">
+  <helpText id="ShowHints">
     <desc>Permette di disabilitare i suggerimenti.  I suggerimenti vengono visualizzati ogniqualvolta il sistema rileva una situazione che può causare un problema.
 Quando un suggerimento viene visualizzato, ti viene data la possibilità di disabilitarlo.</desc>
   </helpText>
@@ -334,44 +320,28 @@ Quando un suggerimento viene visualizzato, ti viene data la possibilità di disa
 Inoltre, spegnendo quest'opzione, lo stick sinistro controlla la telecamera, sicchè devi usare il DPad o i Triggers per selezionare l'oggetto che vuoi.</desc>
   </helpText>
 
-  <helpText id ="RestoreDisabledHints">
+  <helpText id="RestoreDisabledHints">
     <desc>Questo annulla la disabilitazione per ogni suggerimento che hai deciso di escludere, sicchè questi appariranno di nuovo.</desc>
   </helpText>
 
-  <helpText id ="HelpOverlayAmount">
+  <helpText id="HelpOverlayAmount">
     <desc>Determina la quantità di testo di aiuto visualizzato nell'angolo in alto a sinistra dello schermo.</desc>
   </helpText>
   
-  <helpText id ="InvertYAxis">
+  <helpText id="InvertYAxis">
     <desc>Fa sì che spostando lo stick verso l'alto il robot si muova verso il basso.</desc>
   </helpText>
 
-  <helpText id ="InvertXAxis">
+  <helpText id="InvertXAxis">
     <desc>Fa sì che spostando lo stick verso sinistra il robot si muova verso destra.</desc>
   </helpText>
 
-  <helpText id ="InvertCamY">
+  <helpText id="InvertCamY">
     <desc>Fa sì che spostando lo stick in avanti la telecamera si sposti verso l'alto.</desc>
   </helpText>
 
-  <helpText id ="InvertCamX">
+  <helpText id="InvertCamX">
     <desc>Fa sì che spostando lo stick verso sinistra la telecamera si sposti verso destra.</desc>
-  </helpText>
-  
-  <helpText id ="Overscan">
-    <desc>Il termine "overscan" si riferisce alla quanità di immagine presentata che viene tagliata ai margini dello schermo.  Questa quanità dipende sia dal tipo di display, che dalla connessione a questo.  Questo slider permette di controllare quanto distante viene posizionata l'immagine rispetto al centro dello schermo.  Se vedi che l'immagine viene tagliata, aumenta il valore.  Su TV CRT di solito conviene usare un 20%.  Sui monitor dei PC dovresti poter usare valori tra 0 e 5%.  Prova ed usa il valore che rende meglio l'aspetto.</desc>
-  </helpText>
-
-  <helpText id="AcceptSentLevels">
-    <desc>Se abilitata, altri utenti potranno aggiungere mondi alla tua coda di downloads.</desc>
-  </helpText>
-
-  <helpText id="AutoReshareLevels">
-    <desc>Se abilitata, i mondi che scaricherai da altri giocatori verranno automaticamente marcati come condivisibili, rendendoli disponibili per il download in altre sessioni di condivisione.</desc>
-  </helpText>
-
-  <helpText id="AutoDownloadFavoriteLevels">
-    <desc>Nelle sessioni di condivisione, scarica automaticamente i mondi marcati con la tag "Preferiti".</desc>
   </helpText>
 
   <helpText id="NearByDistance">
@@ -382,25 +352,10 @@ Inoltre, spegnendo quest'opzione, lo stick sinistro controlla la telecamera, sic
     <desc>Il campo usato dal filtro 'Lontano da' viene usato dai sensori di visione ed udito. L'unità è il metro. Come riferimento, un tassello di terreno è largo mezzo metro.</desc>
   </helpText>
 
-  <helpText id="CheckForUpdates">
-    <desc>Se abilitata, durante l'avvio Kodu controllerà se è stato rilasciato qualche aggiornamento.</desc>
-  </helpText>
-
-  <helpText id="SendInstrumentation">
-    <desc>Se abilitata, Kodu invierà alcune informazioni in forma anonima a Microsoft per capire come usi il programma. Queste informazioni ci aiutano a migliorare Kodu.</desc>    
-  </helpText>
-
-  <helpText id="ShowIntroVideo">
-    <desc>Se abilitata, la prossima volta che Kodu verrà avviato, verrà mostrato un video introduttivo.</desc>
-  </helpText>
-
-  <helpText id="PersistWebLogin">
-    <desc>Normalmente, le tue informazioni di accesso alla community di Kodu vengono perdute quando esci dal programma.  Se questa impostazione è attiva il programma cercherà di ricordare tali informazioni al prossimo avvio di Kodu.</desc>
-  </helpText>
-
   <helpText id="ShowTutorialDebug">
     <desc>Questo è un aiuto per chi vuole creare un proprio tutorial.  Quando è attivo e si sta mostrando un livello di tutorial, questo mostra alcune informazioni di debug in sovraimpressione.</desc>
   </helpText>
 
 </XmlHelpTextData>
+
 
