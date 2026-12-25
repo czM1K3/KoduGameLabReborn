@@ -3,64 +3,64 @@
   <foo>Llinyn foo</foo>
 
   <actorNames>
-    <balloon>Balwn</balloon>
+    <balloon>Balŵn</balloon>
     <bigYucca1>Coeden</bigYucca1>
     <boku>Kodu</boku>
-    <bullet>Ammo</bullet>
+    <bullet>Bwledi</bullet>
     <cloud>Cwmwl</cloud>
     <castle>Castell</castle>
-    <coin>Ceiniog</coin>
-    <cycle>Beicio</cycle>
+    <coin>Darn Arian</coin>
+    <cycle>Beic</cycle>
     <soccerBall>Pêl</soccerBall>
     <daisy>Llygad y dydd</daisy>
     <drum>Drwm</drum>
     <factory>Ffatri</factory>
     <floatBot>Llong</floatBot>
     <flower>Blodyn</flower>
-    <flyFish>Flyfish</flyFish>
+    <flyFish>Pysgodyn Hedfan</flyFish>
     <fruit>Afal</fruit>
     <heart>Calon</heart>
     <hut>Cwt</hut>
-    <iceBerg>Rhewfryn</iceBerg>
-    <jet>Chwistrell</jet>
+    <iceBerg>Mynydd Iâ</iceBerg>
+    <jet>Jet</jet>
     <light>Golau</light>
-    <mine>Cloddfa</mine>
+    <mine>Ffrwydryn</mine>
     <popsy>Popsy</popsy>
-    <puck>Puck</puck>
-    <pushPad>Push Pad</pushPad>
-    <rock>Craig</rock>
-    <rockLowValue>Tanllyd</rockLowValue>
-    <rockHighValue>Gwaddodol</rockHighValue>
-    <rockLowValueUnknown>Anhysbys (Tanllyd)</rockLowValueUnknown>
-    <rockHighValueUnknown>Anhysbys (Gwaddodol)</rockHighValueUnknown>
-    <rockUnknown>Craig Anhysbys</rockUnknown>
+    <puck>Pyc</puck>
+    <pushPad>Pad Gwthio</pushPad>
+    <rock>Carreg</rock>
+    <rockLowValue>Igneaidd</rockLowValue>
+    <rockHighValue>Gwaddod</rockHighValue>
+    <rockLowValueUnknown>Anhysbys (Igneaidd)</rockLowValueUnknown>
+    <rockHighValueUnknown>Anhysbys (Gwaddod)</rockHighValueUnknown>
+    <rockUnknown>Carreg Anhysbys</rockUnknown>
     <saucer>Soser</saucer>
-    <sputnik>Lloeren</sputnik>
+    <sputnik>Sputnik</sputnik>
     <star>Seren</star>
-    <stick>Prennyn</stick>
-    <sub>Sub</sub>
+    <stick>Ffon</stick>
+    <sub>Llong Danfor</sub>
     <swimFish>Pysgodyn</swimFish>
     <turtle>Crwban</turtle>
     <terraCannon>Canon</terraCannon>
     <wayPoint>Llwybr</wayPoint>
     <windBlimp>Blimp</windBlimp>
     <wisp>Wisp</wisp>
-    <pipestraight>Piben Syth</pipestraight>
-    <pipecross>Piben groes</pipecross>
-    <pipecorner>PibenGornel</pipecorner>
+    <pipestraight>Pibell Syth</pipestraight>
+    <pipecross>Pibell Groes</pipecross>
+    <pipecorner>Pibell Gornel</pipecorner>
     <yucca1>Coeden</yucca1>
     <yucca2>Coeden</yucca2>
     <yucca3>Coeden</yucca3>
-    <pathGeneric>gwastadedd</pathGeneric>
-    <pathRoad>heol</pathRoad>
+    <pathGeneric>plaen</pathGeneric>
+    <pathRoad>ffordd</pathRoad>
     <pathWall>wal</pathWall>
     <pathVeggie>fflora</pathVeggie>
-    <rover>Rover</rover>
+    <rover>Crwydryn</rover>
     <clam>Cragen</clam>
-    <lilypad>Pad lili</lilypad>
-    <seagrass>Gwair Môr</seagrass>
+    <lilypad>Deilen Lili</lilypad>
+    <seagrass>Morwellt</seagrass>
     <octopus>Octopws</octopus>
-    <starfish>Serenfôr</starfish>
+    <starfish>Seren Fôr</starfish>
     <fan>Ffan</fan>
     <inkjet>Cwmwl inc</inkjet>
   </actorNames>
@@ -81,18 +81,52 @@
 
   <tutorial>
     <continue>Parhau</continue>
-    <back>Nol</back>
-    <exitTutorial>Allanu tiwtorial</exitTutorial>
+    <back>Yn ôl</back>
+    <exitTutorial>Gadael y Tiwtorial</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Mewngofnodi</signInTitle>
+    <signOutTitle>Allgofnodi</signOutTitle>
+    <newUserTitle>Ychwanegu Crëwr Newydd</newUserTitle>
+    
+    <creator>Crëwr</creator>
+    <currentlySignedInAs>Wedi mewngofnodi fel :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>PIN annilys</pinError>
+    <pinTooShort>Rhy fyr, rhaid cael 4 digid.</pinTooShort>
+    <pinTooSimple>Rhy syml.</pinTooSimple>
+
+    <keepSignedIn>Cadwch fi wedi mewngofnodi pan fydd Kodu'n cau.</keepSignedIn>
+
+    <ok>Iawn</ok>
+    <cancel>Canslo</cancel>
+    <signOut>Allgofnodi</signOut>
+
+    <helpText>Croeso i dudalen mewngofnodi Kodu.  Yma gallwch greu cyfrif newydd neu fewngofnodi i un sydd gennych eisoes.
+
+I greu cyfrif newydd, dewiswch enw Crëwr a rhif PIN.  Bydd yr enw Crëwr yn ymddangos ar y bydoedd a grëwch.  Bydd hyn yn eich helpu i ddod o hyd i'ch bydoedd yn Kodu ac ar wefan cymuned Kodu.  Er eich diogelwch ar-lein, dewiswch enw Crëwr sy'n ddim ond eich enw cyntaf neu, yn well byth, llysenw.  Peidiwch â defnyddio'ch cyfenw, eich cyfeiriad e-bost nac unrhyw wybodaeth arall a allai ddangos pwy ydych chi ar-lein, gan y bydd yr enw hwn i'w weld os dewiswch lanlwytho bydoedd i wefan cymuned Kodu.
+
+Dylai'r rhif PIN fod yn 4 digid.  Dyma'ch cyfrinair preifat.  Ni dderbynnir patrymau syml fel 1111 neu 1234.
+
+Ar ôl creu cyfrif, gallwch ddefnyddio'r un enw Crëwr a PIN i fewngofnodi.
+
+Gallwch ddewis peidio â chreu cyfrif.  Os felly, cliciwch 'Iawn' a byddwch yn mewngofnodi i'r cyfrif Gwestai.
+
+Os hoffech greu cyfrif newydd ar unrhyw adeg, dewiswch enw Crëwr a PIN newydd.</helpText>
+
+    <helpTextShort>Er eich diogelwch ar-lein, dewiswch enw Crëwr sy'n ddim ond eich enw cyntaf neu, yn well byth, llysenw.  Peidiwch â defnyddio'ch cyfenw, eich cyfeiriad e-bost nac unrhyw wybodaeth arall a allai ddangos pwy ydych chi ar-lein.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>AILDDECHRAU</resume>
     <new>BYD NEWYDD</new>
     <play>LLWYTHO BYD</play>
+    <import>MEWNFORIO O'R BWRDD GWAITH</import>
     <options>OPSIYNAU</options>
     <help>CYMORTH</help>
     <exit>GADAEL KODU</exit>
+    <paused>Kodu wedi'i rewi.  Adferwch i'r lled llawn i barhau.</paused>
   </mainMenu>
 
   <programming>
@@ -100,14 +134,14 @@
     <back>Yn ôl</back>
     <save>Arbed</save>
     <fullScreen>Sgrin lawn</fullScreen>
-    <thoughtBalloonSequential>Balwn meddwl, dewiswch linell dilyniannol</thoughtBalloonSequential>
-    <thoughtBalloonRandom>Balwn meddwl, dewiswch linell ar hap</thoughtBalloonRandom>
+    <thoughtBalloonSequential>Swigen feddwl, dewis llinellau yn eu trefn</thoughtBalloonSequential>
+    <thoughtBalloonRandom>Swigen feddwl, dewis llinell ar hap</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Cyfateb mor gynted ag y byddaf yn clywed.</triggerAtBeginning>
-    <triggerAtEnd>Cyfateb ar ol i mi glywed.</triggerAtEnd>
+    <triggerAtBeginning>Cyfateb cyn gynted ag y clywaf.</triggerAtBeginning>
+    <triggerAtEnd>Cyfateb ar ôl i mi glywed.</triggerAtEnd>
 
-    <when>Pryd</when>
-    <do>Gwneud</do>
+    <when>PAN</when>
+    <do>GWNEUD</do>
 
     <help>Cymorth</help>
     <cutTile>Torri Teilsen</cutTile>
@@ -122,42 +156,43 @@
   </programming>
 
   <miniHub>
-    <minihub>Dewislen Cartref</minihub>
+    <minihub>Dewislen Gartref</minihub>
     <emptyLevel>Byd newydd</emptyLevel>
     <reset>Chwarae byd</reset>
-    <edit>Addasu byd</edit>
-    <save>Arbed fy mhyd</save>
+    <edit>Golygu'r byd</edit>
+    <save>Arbed fy myd</save>
     <load>Llwytho byd</load>
-    <print>Print kode am lefel</print>
-    <quit>Allanfa i'r brif ddewislen</quit>
+    <print>Argraffu kode y lefel</print>
+    <quit>Gadael i'r Brif Ddewislen</quit>
     
   </miniHub>
 
   <toolBar>
-    <home>Prif ddewislen</home>
-    <runGame>Chwarae gêm</runGame>
-    <cameraMove>Gosod a chylchdroi camera</cameraMove>
-    <objectEdit>Ychwanegu, addasu a rhaglenni gwrthrych</objectEdit>
-    <paths>Ychwanegu ac addasu </paths>
-    <terrainPaint>Peintio Deunydd Tirwedd</terrainPaint>
+    <home>Dewislen Gartref</home>
+    <runGame>Chwarae'r Gêm</runGame>
+    <cameraMove>Symud a Chylchdroi'r Camera</cameraMove>
+    <objectEdit>Ychwanegu, Golygu a Rhaglennu Gwrthrych</objectEdit>
+    <paths>Ychwanegu a Golygu Llwybrau </paths>
+    <terrainPaint>Peintio Deunydd y Tir</terrainPaint>
     <terrainRaiseLower>Codi a Gostwng Tir </terrainRaiseLower>
-    <terrainSmoothLevel>Tirwedd Llyfn a Lefel</terrainSmoothLevel>
-    <terrainSpikeyHilly>Garwhau Tirwedd</terrainSpikeyHilly>
-    <waterRaiseLower>Ychwanegu, Codi neu Gostwng Dwr</waterRaiseLower>
+    <terrainSmoothLevel>Llyfnhau a Gwastatáu Tir</terrainSmoothLevel>
+    <terrainSpikeyHilly>Garwhau Tir</terrainSpikeyHilly>
+    <waterRaiseLower>Ychwanegu, Codi neu Ostwng Dŵr</waterRaiseLower>
     <deleteObjects>Dileu Gwrthrych</deleteObjects>
-    <worldTweak>Newid Gosodiadau Byd</worldTweak>
+    <worldTweak>Newid Gosodiadau'r Byd</worldTweak>
   </toolBar>
 
   <mouseEdit>
     <addObject>Ychwanegu Gwrthrych</addObject>
-    <worldTweak>Newid Gosodiadau Byd</worldTweak>
+    <worldTweak>Newid Gosodiadau'r Byd</worldTweak>
     <paste>Gludo</paste>
     <empty>gwag</empty>
+    <rename>Ailenwi</rename>
 
-    <program>Rhaglen</program>
+    <program>Rhaglennu</program>
     <objectTweak>Newid Gosodiadau</objectTweak>
     <cut>Torri</cut>
-    <copy>Copi</copy>
+    <copy>Copïo</copy>
     <size>Newid Maint</size>
     <rotate>Cylchdroi</rotate>
     <height>Newid Uchder</height>
@@ -167,11 +202,11 @@
     <heightValue>Uchder</heightValue>
 
     <addNodePlain>Ychwanegu Llwybr Plaen</addNodePlain>
-    <addNodeRoad>Ychwanegu Heol</addNodeRoad>
+    <addNodeRoad>Ychwanegu Ffordd</addNodeRoad>
     <addNodeWall>Ychwanegu Wal</addNodeWall>
-    <addNodeFlora>Ychwanegu Flora</addNodeFlora>
+    <addNodeFlora>Ychwanegu Fflora</addNodeFlora>
 
-    <addMore>Ychwanegu mwy o Nodes</addMore>
+    <addMore>Ychwanegu Mwy o Nodau</addMore>
     <type>Newid Math</type>
     <delete>Dileu</delete>
     <directions>Newid Cyfeiriad</directions>
@@ -180,30 +215,30 @@
   </mouseEdit>
 
   <shareHub>
-    <appName>Gêm Labordy Kodu</appName>
+    <appName>Kodu Game Lab</appName>
   </shareHub>
 
   <loadLevelMenu>
     <localTitle>LLEOL</localTitle>
 
-    <noMatch>Nid yw unrhyw bydoedd yn cyd-fynd efo'ch ymchwil</noMatch>
-    <noLevels>Ni darganfwyd unhyw bydoed</noLevels>
+    <noMatch>Does dim byd yn cyfateb i'ch chwiliad</noMatch>
+    <noLevels>Ni chafwyd hyd i unrhyw fydoedd</noLevels>
     <searching>Chwilio…</searching>
     <date>Dyddiad</date>
 
     <title>TEITL</title>
     <tags>Tagiau </tags>
-    <creator>CREAWDWR </creator>
+    <creator>CRËWR </creator>
     <description>DISGRIFIAD</description>
-    <editTags>Golygu'r tagiau</editTags>
+    <editTags>Golygu Tagiau</editTags>
     <delete>Dileu</delete>
-    <sortBy>Math:</sortBy>
+    <sortBy>Trefnu:</sortBy>
     <authoredBy>gan </authoredBy>
     <playLevel>Chwarae</playLevel>
     <editLevel>Golygu</editLevel>
     <export>Allforio</export>
-    <exportDialogTitle>Ble fyddech yn hoffi allforio dy ffeil?</exportDialogTitle>
-    <exportMultiDialogTitle>Ble fyddech yn hoffi allforio dy ffeil (pob </exportMultiDialogTitle>
+    <exportDialogTitle>Ble hoffech chi allforio'ch ffeil?</exportDialogTitle>
+    <exportMultiDialogTitle>Ble hoffech chi allforio'ch ffeil (gan gynnwys pob lefel atodedig)? </exportMultiDialogTitle>
     <videoOut>Fideo Allan </videoOut>
     <attach>Atodi</attach>
     <back>Yn Ôl</back>
@@ -211,32 +246,33 @@
     <showDownloads>Lawrlwythiadau</showDownloads>
     <showLessons>Gwersi</showLessons>
     <showSamples>Samplau </showSamples>
-    <showStarterWorlds>Cychwynnwyr </showStarterWorlds>
+    <showStarterWorlds>Dechreuol </showStarterWorlds>
     <showAll>Popeth</showAll>
 
     <sortDate>Dyddiad</sortDate>
-    <sortCreator>Creuwr </sortCreator>
+    <sortCreator>Crëwr </sortCreator>
     <sortTitle>Teitl</sortTitle>
+    <sortRank>Safle</sortRank>
 
-    <loadingLevelMessage>Llwytho'r byd, Aros Os Gwelwch Yn Dda…</loadingLevelMessage>
-    <deletingLevelMessage>Dileu y Byd, Arhoswch os gwelwch yn dda…</deletingLevelMessage>
+    <loadingLevelMessage>Llwytho'r byd, arhoswch...</loadingLevelMessage>
+    <deletingLevelMessage>Dileu'r byd, arhoswch...</deletingLevelMessage>
 
-    <levelNotFirstMessage>Mae gan y lefel yma lefelau arall wedi'i gysylltu ato. Ydych chi eisiau llwytho'r lefel gyntaf yn y cysylltiadau?</levelNotFirstMessage>
-    <levelLinksBrokenMessage>Mae'r lefel yn rhan o gadwyn sy'n cynnwys cysylltiadau wedi torri - ni fydd rhai yn cysylltu'n iawn.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>Ni allwch greu cysylltiadau lefelau sy'n cylchdroi. Os gwelwch yn dda, cysylltwch a lefel nad yw yn y gadwyn yma.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>Mae'r lefel yma'n rhan o gadwyn. Os fyddwch yn parhau, fe fydd y cysylltiad blaenorol yn cael ei ddileu.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>Wedi canfod Enw neu Fersiwn newydd.
-    Ydych am gadw'r cysylltiadau i'r lefelau arall?.
-    Dewisiwch "Na" er mwyn cael gwared ar gysylltiadau i'r lefel yma.</preserveLinksMessage>
-    <brokenLevelExportMessage>Mae'r lefel yma'n cynnwys cysylltiadau sydd wedi torri. Os gwelwch yn dda, golygwch y lefel a diweddarwch neu gwaredwch y cysylltiadau cyn allfudo.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>Mae'r lefel yma'n cynnwys cysylltiadau sydd wedi torri. Os gwelwch yn dda, golygwch y lefel a diweddarwch neu gwaredwch y cysylltiadau cyn rhannu.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>Roedd gan y lefel gysylltiadau wedi'u hatodi. Mae pob lefel wedi'u hatodi wedi'u llawrlwytho.</confirmLinkedDownloadMessage>
+    <levelNotFirstMessage>Mae lefelau eraill yn cysylltu â'r lefel hon.  Hoffech chi lwytho'r lefel gyntaf yn y gadwyn?</levelNotFirstMessage>
+    <levelLinksBrokenMessage>Mae'r lefel hon yn rhan o gadwyn sydd â chysylltiadau wedi torri - efallai na fydd rhai lefelau'n cysylltu'n iawn.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>Ni allwch greu cylch o gysylltiadau rhwng lefelau.  Cysylltwch â lefel nad yw eisoes yn y gadwyn hon.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>Mae cysylltiad at y lefel hon eisoes.  Os ewch ymlaen, caiff y cysylltiad blaenorol ei dynnu.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>Canfuwyd Enw neu Fersiwn newydd.
+      Ydych chi am gadw'r cysylltiadau â lefelau eraill?
+      Bydd dewis ‘Na’ yn clirio pob cysylltiad i'r lefel hon ac oddi wrthi.</preserveLinksMessage>
+    <brokenLevelExportMessage>Mae gan y lefel hon gysylltiadau wedi torri.  Golygwch y lefel a diweddarwch neu tynnwch y cysylltiadau cyn allforio.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>Mae gan y lefel hon gysylltiadau wedi torri.  Golygwch y lefel a diweddarwch neu tynnwch y cysylltiadau cyn rhannu.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>Roedd lefelau cysylltiedig ynghlwm wrth y lefel hon.  Mae pob un wedi'i lawrlwytho.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>Mae'r lefel yma'n cynnwys newidiadau sydd heb eu arbed. Arbed nawr a pharhau?</saveRequiredBeforeLink>
-    <nextLevelNotFound>Fe gwblhawyd teilsen "Lefel Nesaf", ond nid oes modd mynd i'r lefel nesaf, oherwydd naill ai mae gwybodaeth ar goll, neu yn annilys. A wnewch chi ddiweddaru'r cysylltiad neu geisio ail-lawrlwytho'r lefel os gwelwch yn dda.</nextLevelNotFound>
-    <previousLevelNotFound>Fe gwblhawyd teilsen "Lefel Blaenorol", ond nid yw'r lefel yma wedi'i gysylltu at unrhyw lefel arall (neu yn annilys).  A wnewch chi ddiweddaru'r cysylltiad neu geisio ail-lawrlwytho'r lefel os gwelwch yn dda.</previousLevelNotFound>  
+    <saveRequiredBeforeLink>Mae newidiadau heb eu harbed yn y lefel hon.  Arbed nawr a pharhau?</saveRequiredBeforeLink>
+    <nextLevelNotFound>Rhedwyd teilsen "Lefel Nesaf", ond mae gosodiad lefel nesaf y byd hwn ar goll neu'n annilys.  Diweddarwch y cysylltiad neu ceisiwch lawrlwytho'r lefel eto.</nextLevelNotFound>
+    <previousLevelNotFound>Rhedwyd teilsen "Lefel Flaenorol", ond nid oes lefel arall yn cysylltu â'r lefel hon (neu mae'r cysylltiad yn annilys).  Diweddarwch y cysylltiad neu ceisiwch lawrlwytho'r lefel eto.</previousLevelNotFound>  
   </inGame>
 
   <tools>
@@ -244,74 +280,75 @@
     <noiseTool>Garw/Llyfn</noiseTool>
     <levelTool>Gwastad</levelTool>
     <addTool>Deunydd</addTool>
-    <waterAdd>D?r</waterAdd>
+    <waterAdd>Dŵr</waterAdd>
     <delObjTool>Dileu Pethau</delObjTool>
-    <tooManyLights>Yn anffodus, ni allwch ychwanegu mwy o oleuadau. Gallwch gael uchafswm o 8 golau ar gyfer pob byd.</tooManyLights>
+    <tooManyLights>Mae'n ddrwg gennym, ni allwch ychwanegu golau arall.  Dim ond 8 golau a gewch ym mhob byd.</tooManyLights>
     <balloonText>
-&lt;y&gt; Rhaglen
-&lt;a&gt; Pigo i fyny</balloonText>
+&lt;y&gt; Rhaglennu
+&lt;a&gt; Codi</balloonText>
     <balloonTextMouse>
-&lt;rightmouse&gt; Rhaglen
+&lt;rightmouse&gt; Rhaglennu
 &lt;leftmouse&gt; Llusgo</balloonTextMouse>
     <balloonTextTouch>
 &lt;rotate&gt; Cylchdroi
-&lt;pinch&gt; Graddfa</balloonTextTouch>
+      &lt;pinch&gt; Newid maint</balloonTextTouch>
   </tools>
 
   <editWorldParams>
-    <changeHistoryTitle>Newid Hanes</changeHistoryTitle>
+    <changeHistoryTitle>Hanes Newidiadau</changeHistoryTitle>
     <viewHistory>Gweld</viewHistory>
-    <clearHistory>Dileu y  cyfan</clearHistory>
-    <noHistory>Does dim hanes gyda'r byd yma</noHistory>
+    <clearHistory>Dileu'r Cyfan</clearHistory>
+    <noHistory>Does dim hanes ar gyfer y byd hwn.</noHistory>
 
     <glassWallsCheckbox>Waliau Gwydr</glassWallsCheckbox>
     <cameraMode>Modd Camera</cameraMode>
     <cameraModeFixedPosition>Lleoliad Sefydlog</cameraModeFixedPosition>
-    <cameraModeFixedOffset>Atred Sefydlog</cameraModeFixedOffset>
-    <cameraModeFree>Am ddim</cameraModeFree>
+    <cameraModeFixedOffset>Pellter Sefydlog</cameraModeFixedOffset>
+    <cameraModeFree>Rhydd</cameraModeFree>
     <startingCameraCheckbox>Camera Dechreuol</startingCameraCheckbox>
     <setCamera>Gosod Camera</setCamera>
     <cameraSpringStrength>Cryfder Sbring Camera</cameraSpringStrength>
     <showCompassCheckbox>Dangos Cwmpawd</showCompassCheckbox>
-    <showResourceMeterCheckbox>Dangos Medrau Adnodd</showResourceMeterCheckbox>
-    <enableResourceLimitingCheckbox>Galluogi Adnodd Cyfyngol</enableResourceLimitingCheckbox>
-    <waveHeight>Taldra Ton</waveHeight>
-    <waterStrength>Cryfder d?r</waterStrength>
+    <showResourceMeterCheckbox>Dangos Mesurydd Adnoddau</showResourceMeterCheckbox>
+    <enableResourceLimitingCheckbox>Cyfyngu ar Adnoddau</enableResourceLimitingCheckbox>
+    <waveHeight>Uchder y Tonnau</waveHeight>
+    <waterStrength>Cryfder y Dŵr</waterStrength>
     <skyPictureList>Awyr</skyPictureList>
     <lightRigPictureList>Goleuadau</lightRigPictureList>
-    <windMin>Awel Lleiafswm</windMin>
-    <windMax>Awel Mwyafswm</windMax>
+    <windMin>Awel Leiaf</windMin>
+    <windMax>Awel Fwyaf</windMax>
 
-    <preGame>Dechrau Gem Gyda:</preGame>
+    <preGame>Dechrau'r Gêm Gyda:</preGame>
     <nothing>Dim byd</nothing>
-    <countdown>Countdown</countdown>
-    <countdownWithDesc>Disgrifiad gyda Countdown</countdownWithDesc>
+    <countdown>Cyfri i Lawr</countdown>
+    <countdownWithDesc>Disgrifiad a Chyfri i Lawr</countdownWithDesc>
     <levelTitle>Teitl y Byd</levelTitle>
     <levelDesc>Disgrifiad y Byd</levelDesc>
 
-    <debugPathFollow>Dadfygio Llwybr Dilyn</debugPathFollow>
-    <debugDisplayCollisions>Dadfygio Arddangosfa Data Gwrthdaro</debugDisplayCollisions>
-    <debugDisplayLinesOfPerception>Dadfygio Llinellau Golwg a Swn</debugDisplayLinesOfPerception>
-    <foleyVolume>Effeithiau Uchder Sain</foleyVolume>
-    <musicVolume>Uchder Sain Cerddoriaeth</musicVolume>
+    <debugPathFollow>Dadfygio Dilyn Llwybr</debugPathFollow>
+    <debugDisplayCollisions>Dadfygio Data Gwrthdrawiadau</debugDisplayCollisions>
+    <debugDisplayLinesOfPerception>Dadfygio Llinellau Golwg a Sain</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Dadfygio'r Dudalen Raglennu Bresennol</debugDisplayCurrentPage>
+    <foleyVolume>Sain yr Effeithiau</foleyVolume>
+    <musicVolume>Sain y Gerddoriaeth</musicVolume>
 
-    <scoreVisibility>Amlygedd Sgôr: </scoreVisibility>
-    <scorePersistence>Parhad Sgôr: </scorePersistence>
-    <loudLabel>Labelu Sain Uchel</loudLabel>
-    <loud>Sain Uchel</loud>
-    <quietLabel>Labelu Sain Isel</quietLabel>
-    <quiet>Sain Isel</quiet>
+    <scoreVisibility>Gwelededd Sgôr: </scoreVisibility>
+    <scorePersistence>Cadw Sgôr: </scorePersistence>
+    <loudLabel>Amlwg gyda Label</loudLabel>
+    <loud>Amlwg</loud>
+    <quietLabel>Tawel gyda Label</quietLabel>
+    <quiet>Tawel</quiet>
     <on>Ymlaen</on>
-    <off>Diffodd</off>
+    <off>I ffwrdd</off>
 
-    <guiButtonVisibility>Amlygedd botwm GUI: </guiButtonVisibility>
-    <labeledButton>Wed'i labelu</labeledButton>
-    <solidButton>Dim label</solidButton>
+    <guiButtonVisibility>Gwelededd Botymau GUI: </guiButtonVisibility>
+    <labeledButton>Gyda Label</labeledButton>
+    <solidButton>Heb Label</solidButton>
     
-    <showVirtualController>Dangos Rheolwr Rhith</showVirtualController>
+    <showVirtualController>Dangos Rheolydd Rhithwir</showVirtualController>
 
     <nextLevel>Lefel Nesaf</nextLevel>
-    <noLevelSelected>Dim lefel wedi dewis</noLevelSelected>
+    <noLevelSelected>Dim Lefel wedi'i Dewis</noLevelSelected>
     <clearNextLevel>Clirio</clearNextLevel>
   </editWorldParams>
 
@@ -351,32 +388,36 @@
   </lightRigNames>
 
   <editObjectParams>
-    <help>Help</help>
-    <back>Nol</back>
-    <pushRange>Ystod Push</pushRange>
-    <pushStrength>Cryfder Push</pushStrength>
-    <lightrange>Ystod ysgafn</lightrange>
-    <immobile>Ansymudol</immobile>
-    <invulnerable>Anorchfygol</invulnerable>
-    <creatable>Creadwy</creatable>
-    <maxCreated>Uchafswm Creu</maxCreated>
-    <mute>Mudo</mute>
-    <stayAboveWater>Aros Uwchben y dwr</stayAboveWater>
+    <help>Cymorth</help>
+    <back>Yn ôl</back>
+    <pushRange>Amrediad Gwthio</pushRange>
+    <pushStrength>Cryfder Gwthio</pushStrength>
+    <renameTitle>Ailenwi'r Cymeriad Hwn</renameTitle>
+    <rename>Ailenwi</rename>
+    <lightrange>Amrediad Golau</lightrange>
+    <immobile>Disymud</immobile>
+    <invulnerable>Annistrywiol</invulnerable>
+    <creatable>Gellir ei Greu</creatable>
+    <maxCreated>Uchafswm i'w Greu</maxCreated>
+    <mute>Tewi</mute>
+    <stayAboveWater>Aros Uwchben Dŵr</stayAboveWater>
     <hearing>Clyw</hearing>
-    <nearByDistance>Ystod Gerllaw</nearByDistance>
-    <farAwayDistance>Ystod Pell</farAwayDistance>
+    <nearByDistance>Amrediad Yn Agos</nearByDistance>
+    <farAwayDistance>Amrediad Ymhell</farAwayDistance>
     <showSensors>Dangos Synwyryddion</showSensors>
-    <showHitPoints>Dangos Pwyntiau Ergyd</showHitPoints>
-    <maxHitPoints>Uchafswm Pwyntiau Ergyd</maxHitPoints>
+    <showHitPoints>Dangos Pwyntiau Taro</showHitPoints>
+    <maxHitPoints>Uchafswm Pwyntiau Taro</maxHitPoints>
     <camouflaged>Cuddliw</camouflaged>
     <kickStrength>Cryfder y gic</kickStrength>
-    <kickRate>Graddfa'r gic</kickRate>
-    <reScale>Maint Graddfa</reScale>
+    <kickRate>Cyflymder Cicio</kickRate>
+    <reScale>Graddfa Maint</reScale>
+    <holdDistance>Pellter Dal</holdDistance>
     <movementSpeedMultiplier>Lluosydd Cyflymder Ymlaen</movementSpeedMultiplier>
     <turningSpeedMultiplier>Lluosydd Cyflymder Troi</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Lluosydd Cyflymiad Ymlaen</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Lluosydd Cyflymiad Troi</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Lluosydd Cyflymder Fertigol</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Lluosydd Cyflymiad Fertigol</verticalAccelerationMultiplier>
     <bounciness>Sboncio</bounciness>
     <friction>Ffrithiant</friction>
 
@@ -384,14 +425,14 @@
     <blipReloadTime>Amser Ail-lwytho Blip</blipReloadTime>
     <blipSpeed>Cyflymder Blip</blipSpeed>
     <blipRange>Amrediad Blip</blipRange>
-    <blipsInAir>Blipio Ar Unwaith</blipsInAir>
+    <blipsInAir>Blips ar Unwaith</blipsInAir>
 
-    <missileDamage>Difrod Arf</missileDamage>
-    <missileReloadTime>Amser Ail-lwytho Arf</missileReloadTime>
-    <missileSpeed>Cyflymder Arf</missileSpeed>
-    <missileRange>Amrediad Arf</missileRange>
-    <missilesInAir>Arfau Ar Unwaith</missilesInAir>
-    <missileTrails>Mwg Arf</missileTrails>
+    <missileDamage>Difrod Taflegryn</missileDamage>
+    <missileReloadTime>Amser Ail-lwytho Taflegryn</missileReloadTime>
+    <missileSpeed>Cyflymder Taflegryn</missileSpeed>
+    <missileRange>Amrediad Taflegryn</missileRange>
+    <missilesInAir>Taflegrau ar Unwaith</missilesInAir>
+    <missileTrails>Mwg Taflegryn</missileTrails>
 
     <shieldEffects>Effeithiau Tarian</shieldEffects>
     <invisible>Anweladwy</invisible>
@@ -399,39 +440,49 @@
 
     <glowAmt>Cryfder y Tywynnu</glowAmt>
     <glowLights>Cryfder Golau Tywynnu</glowLights>
-    <glowEmission>Hunan Oleuo 'r Golau Tywynnu</glowEmission>
-    <displayLOS>Difygio Llinellau i'r Rhwystrau</displayLOS>
-    <displayLOP>Difygio Llinellau Golwg a S?n</displayLOP>
+    <glowEmission>Hunanoleuo'r Tywyn</glowEmission>
+    <displayLOS>Dadfygio Llinellau at Rwystrau</displayLOS>
+    <displayLOP>Dadfygio Llinellau Golwg a Sain</displayLOP>
+    <displayCurrentPage>Dangos y dudalen raglennu bresennol.</displayCurrentPage>
 
   </editObjectParams>
 
   <optionsParams>
-    <showToolTips>Dangos Awgrymiadau Offer</showToolTips>
+    <showToolTips>Dangos Cynghorion Teclynnau</showToolTips>
     <showHints>Dangos Awgrymiadau</showHints>
-    <restoreDisabledHints>Ailosod Awgrymiadau wedi'u diffodd</restoreDisabledHints>
-    <modalToolMenu>Gwneud DewislenOffer Gamepad Moddol</modalToolMenu>
-    <helpLevel>Cymorth Troeshaen Swm</helpLevel>
+    <restoreDisabledHints>Adfer Awgrymiadau a Ddiffoddwyd</restoreDisabledHints>
+    <showFramerate>Dangos Cyfradd Fframiau</showFramerate>
+    <modalToolMenu>Gwneud Dewislen Teclynnau'r Pad Gemau'n Foddol</modalToolMenu>
+    <buttonIcons>Eiconau Botymau'r Pad Gemau</buttonIcons>
+    <buttonIconsAuto>Cyfateb â'r Rheolydd</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>Faint o Gymorth ar y Sgrin</helpLevel>
     <lowHelp>Dim</lowHelp>
     <midHelp>Rhai</midHelp>
     <highHelp>Pob un</highHelp>
-    <invertYAxis>Gwrthdroi Ffon ar gyfer Bot Lan/Lawr:</invertYAxis>
-    <invertXAxis>Gwrthdroi Ffon ar gyfer Troi Bot</invertXAxis>
-    <invertCamY>Gwrthdroi Ffon ar gyfer Traw Camera:</invertCamY>
-    <invertCamX>Gwrthdroi Ffon ar gyfer Troi Camera:</invertCamX>
+    <language>Iaith</language>
+    <invertYAxis>Gwrthdroi'r Ffon i Godi/Gostwng Bot:</invertYAxis>
+    <invertXAxis>Gwrthdroi'r Ffon i Droi Bot:</invertXAxis>
+    <invertCamY>Gwrthdroi'r Ffon i Ogwyddo'r Camera:</invertCamY>
+    <invertCamX>Gwrthdroi'r Ffon i Droi'r Camera:</invertCamX>
     <terrainSpeed>Cyflymder Golygu Tir</terrainSpeed>
-    <uiVolume>Sain UI</uiVolume>
-    <foleyVolume>Effeithiau Sain</foleyVolume>
-    <musicVolume>Uchder Sain</musicVolume>
-    <viewCodeOfConduct>Code of Conduct</viewCodeOfConduct>
-    <viewPrivacyStatement>Mynegiad Preifatrwydd</viewPrivacyStatement>
-    <viewEULA>End-User License Agreement</viewEULA>
-    <viewButtonLabel>Golygfa</viewButtonLabel>
-    <showTutorialDebug>Dangos gwybodaeth tiwtorial difygio. </showTutorialDebug>
+    <uiVolume>Sain y Rhyngwyneb</uiVolume>
+    <foleyVolume>Sain yr Effeithiau</foleyVolume>
+    <musicVolume>Sain y Gerddoriaeth</musicVolume>
+    <viewCodeOfConduct>Cod Ymddygiad</viewCodeOfConduct>
+    <viewPrivacyStatement>Preifatrwydd a Chwcis</viewPrivacyStatement>
+    <viewEULA>Cytundeb Trwydded Defnyddiwr</viewEULA>
+    <viewButtonLabel>Gweld</viewButtonLabel>
+    <showTutorialDebug>Dangos gwybodaeth dadfygio'r tiwtorial. </showTutorialDebug>
+    <changeLanguageMessage>I newid yr iaith rhaid cau ac ailgychwyn Kodu.  Ydych chi am gau Kodu?</changeLanguageMessage>
+    <noContinue>Na, parhau</noContinue>
+    <yesQuitKodu>Ie, Gadael Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
     <edit>Golygu'r Byd</edit>
-    <browse>Dewislen Cartref</browse>
+    <browse>Dewislen Gartref</browse>
     <restart>Ailddechrau'r Byd</restart>
     <team>Tîm</team>
   </gameOver>
@@ -439,13 +490,13 @@
   <textDialog>
     <saveChangesPrompt>Arbed newidiadau?</saveChangesPrompt>
     <deletePrompt>Dileu y byd?</deletePrompt>
-    <deleteLinkedPrompt>Mae'r byd yn gysylltiedig â lefelau eraill. Bydd dileu yn torri'r cysylltiadau hynny. Parhau?</deleteLinkedPrompt>
-    <linkedLevelExport>Mae'r byd yn gysylltiedig â lefelau eraill. Bydd yr holl lefelau sy'n gysylltiedig yn cael ei allforio.</linkedLevelExport>
-    <levelExported>lefel a'i allforiwyd i: </levelExported>
-    <logonPrompt>Rhowch eich enw defnyddiwr. Bydd hyn yn cael ei ddefnyddio fel enw'r 'Crëwr' ar gyfer y lefel rydych yn adeiladu.</logonPrompt>
+    <deleteLinkedPrompt>Mae'r byd hwn wedi'i gysylltu â lefelau eraill.  Bydd ei ddileu yn torri'r cysylltiadau hynny.  Parhau?</deleteLinkedPrompt>
+    <linkedLevelExport>Mae'r byd hwn wedi'i gysylltu â lefelau eraill.  Caiff pob lefel gysylltiedig ei hallforio.</linkedLevelExport>
+    <levelExported>Lefel wedi'i hallforio i : </levelExported>
+    <logonPrompt>Rhowch eich enw defnyddiwr.  Dyma fydd yr enw 'Crëwr' ar y lefelau a adeiladwch.</logonPrompt>
     <save>Arbed</save>
     <back>Yn ôl</back>
-    <ok>OK</ok>
+    <ok>Iawn</ok>
     <continue>Parhau</continue>
     <accept>Derbyn</accept>
     <cancel>Canslo</cancel>
@@ -455,13 +506,607 @@
     <yes>Ie</yes>
     <no>Na</no>
   </textDialog>
+  <buttonAliasStrings>
+    <aButton>
+      
+      
+      
+      
+      
+      <alias>a</alias>
+      <alias>abutton</alias>
+      <alias>a button</alias>
+      <alias>buttona</alias>
+      <alias>button a</alias>
+      <alias>botwm a</alias>
+    </aButton>
+    <bButton>
+      
+      
+      
+      
+      
+      <alias>b</alias>
+      <alias>bbutton</alias>
+      <alias>b button</alias>
+      <alias>buttonb</alias>
+      <alias>button b</alias>
+      <alias>botwm b</alias>
+    </bButton>
+    <xButton>
+      
+      
+      
+      
+      
+      <alias>x</alias>
+      <alias>xbutton</alias>
+      <alias>x button</alias>
+      <alias>buttonx</alias>
+      <alias>button x</alias>
+      <alias>botwm x</alias>
+    </xButton>
+    <yButton>
+      
+      
+      
+      
+      
+      <alias>y</alias>
+      <alias>ybutton</alias>
+      <alias>y button</alias>
+      <alias>buttony</alias>
+      <alias>button y</alias>
+      <alias>botwm y</alias>
+    </yButton>
+    <leftStick>
+      
+      
+      
+      
+      
+      <alias>ls</alias>
+      <alias>l stick</alias>
+      <alias>lstick</alias>
+      <alias>left stick</alias>
+      <alias>leftstick</alias>
+      <alias>ffon chwith</alias>
+    </leftStick>
+    <rightStick>
+      
+      
+      
+      
+      
+      <alias>rs</alias>
+      <alias>r stick</alias>
+      <alias>rstick</alias>
+      <alias>right stick</alias>
+      <alias>rightstick</alias>
+      <alias>ffon dde</alias>
+    </rightStick>
+    <leftShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </leftShoulder>
+    <rightShoulder>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </rightShoulder>
+    <leftTrigger>
+      
+      
+      
+      
+      
+      <alias>lt</alias>
+      <alias>l trigger</alias>
+      <alias>ltrigger</alias>
+      <alias>left trigger</alias>
+      <alias>lefttrigger</alias>
+      <alias>sbardun chwith</alias>
+    </leftTrigger>
+    <rightTrigger>
+      
+      
+      
+      
+      
+      <alias>rt</alias>
+      <alias>r trigger</alias>
+      <alias>rtrigger</alias>
+      <alias>right trigger</alias>
+      <alias>righttrigger</alias>
+      <alias>sbardun de</alias>
+    </rightTrigger>
+    <dpadUpDown>
+      
+      
+      
+      
+    </dpadUpDown>
+    <dpadUp>
+      
+      
+    </dpadUp>
+    <dpadDown>
+      
+      
+    </dpadDown>
+    <dpadRightLeft>
+      
+      
+      
+      
+    </dpadRightLeft>
+    <dpadRight>
+      
+      
+    </dpadRight>
+    <dpadLeft>
+      
+      
+    </dpadLeft>
+    <start>
+      
+      
+    </start>
+    <back>
+      
+      
+    </back>
+    <gamepad>
+      
+      <alias>gamepad</alias>
+      <alias>pad gemau</alias>
+    </gamepad>
+
+    <!-- GLYPH SUBSTITUTIONS -->
+    <apple>
+      
+      
+      <alias>apple</alias>
+      <alias>fruit</alias>
+      <alias>afal</alias>
+    </apple>
+    <ball>
+      
+      
+      <alias>ball</alias>
+      <alias>soccer ball</alias>
+      <alias>pêl</alias>
+    </ball>
+    <balloon>
+      
+      <alias>balloon</alias>
+      <alias>balŵn</alias>
+    </balloon>
+    <blimp>
+      
+      
+    </blimp>
+    <boat>
+      
+      
+      
+      <alias>boat</alias>
+      <alias>ship</alias>
+      <alias>floatbot</alias>
+      <alias>llong</alias>
+      <alias>cwch</alias>
+    </boat>
+    <boku>
+      
+    </boku>
+    <bullet>
+      
+      <alias>bullet</alias>
+      <alias>bwled</alias>
+    </bullet>
+    <castle>
+      
+      <alias>castle</alias>
+      <alias>castell</alias>
+    </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>cragen</alias>
+    </clam>
+    <cloud>
+      
+      <alias>cloud</alias>
+      <alias>cwmwl</alias>
+    </cloud>
+    <coin>
+      
+      <alias>coin</alias>
+      <alias>darn arian</alias>
+    </coin>
+    <cursor>
+      
+      <alias>cursor</alias>
+      <alias>cyrchwr</alias>
+    </cursor>
+    <drum>
+      
+      <alias>drum</alias>
+      <alias>drwm</alias>
+    </drum>
+    <factory>
+      
+      <alias>factory</alias>
+      <alias>ffatri</alias>
+    </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>ffan</alias>
+    </fan>
+    <fastbot>
+      
+      
+      <alias>fastbot</alias>
+      <alias>cycle</alias>
+      <alias>beic</alias>
+    </fastbot>
+    <flyfish>
+      
+    </flyfish>
+    <heart>
+      
+      <alias>heart</alias>
+      <alias>calon</alias>
+    </heart>
+    <hut>
+      
+      <alias>hut</alias>
+      <alias>cwt</alias>
+    </hut>
+    <iceBerg>
+      
+    </iceBerg>
+    <inkjet>
+      
+      
+    </inkjet>
+    <jet>
+      
+    </jet>
+    <light>
+      
+      <alias>light</alias>
+      <alias>golau</alias>
+    </light>
+    <lilypad>
+      
+    </lilypad>
+    <mine>
+      
+      <alias>mine</alias>
+      <alias>ffrwydryn</alias>
+    </mine>
+    <missile>
+      
+      
+      <alias>ammo</alias>
+      <alias>missile</alias>
+      <alias>taflegryn</alias>
+    </missile>
+    <octopus>
+      
+      
+    </octopus>
+    <pad>
+      
+      
+    </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>pibell</alias>
+    </pipe>
+    <puck>
+      
+    </puck>
+    <rock>
+      
+      <alias>rock</alias>
+      <alias>carreg</alias>
+    </rock>
+    <rockLowValue>
+      
+    </rockLowValue>
+    <rockHighValue>
+      
+    </rockHighValue>
+    <rockLowValueUnknown>
+      
+    </rockLowValueUnknown>
+    <rockHighValueUnknown>
+      
+    </rockHighValueUnknown>
+    <rockUnknown>
+      
+    </rockUnknown>
+    <satellite>
+      
+      
+    </satellite>
+    <saucer>
+      
+      <alias>saucer</alias>
+      <alias>soser</alias>
+    </saucer>
+    <seagrass>
+      
+    </seagrass>
+    <star>
+      
+      <alias>star</alias>
+      <alias>seren</alias>
+    </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>seren fôr</alias>
+    </starfish>
+    <stick>
+      
+      
+      <alias>stick</alias>
+      <alias>stickboy</alias>
+      <alias>ffon</alias>
+    </stick>
+    <sub>
+      
+      
+    </sub>
+    <swimfish>
+      
+      
+      <alias>fish</alias>
+      <alias>swimfish</alias>
+      <alias>pysgodyn</alias>
+    </swimfish>
+    <terracannon>
+      
+      
+    </terracannon>
+    <tree>
+      
+      <alias>tree</alias>
+      <alias>coeden</alias>
+    </tree>
+    <turtle>
+      
+      <alias>turtle</alias>
+      <alias>crwban</alias>
+    </turtle>
+    <rover>
+      
+      <alias>rover</alias>
+      <alias>crwydryn</alias>
+    </rover>
+    <wisp>
+      
+    </wisp>
+    <vlogster>
+      
+    </vlogster>
+
+    <!-- Tools -->
+    <play>
+      
+      <alias>play</alias>
+      <alias>chwarae</alias>
+    </play>
+    <homeMenu>
+      
+    </homeMenu>
+    <cameraMove>
+      
+    </cameraMove>
+    <objectEdit>
+      
+    </objectEdit>
+    <objectSettings>
+      
+    </objectSettings>
+    <paths>
+      
+    </paths>
+    <terrainPaint>
+      
+    </terrainPaint>
+    <terrainUpDown>
+      
+    </terrainUpDown>
+    <terrainSmoothLevel>
+      
+    </terrainSmoothLevel>
+    <terrainSpikeyHilly>
+      
+    </terrainSpikeyHilly>
+    <deleteObjects>
+      
+    </deleteObjects>
+    <water>
+      
+      <alias>water</alias>
+      <alias>dŵr</alias>
+    </water>
+    <worldSettings>
+      
+    </worldSettings>
+    <waterType>
+      
+    </waterType>
+    <materialType>
+      
+    </materialType>
+    <brushType>
+      
+    </brushType>
+
+    <heartIcon>
+      
+    </heartIcon>
+    <brokenHeartIcon>
+      
+    </brokenHeartIcon>
+    <reportAbuseIcon>
+      
+    </reportAbuseIcon>
+    <reportAbuseGreyIcon>
+      
+    </reportAbuseGreyIcon>
+
+    <scoreblack>
+      
+      
+    </scoreblack>
+    <scorewhite>
+      
+      
+    </scorewhite>
+    <scoregrey>
+      
+      
+      
+      
+    </scoregrey>
+    <scorered>
+      
+      
+    </scorered>
+    <scoregreen>
+      
+      
+    </scoregreen>
+    <scoreblue>
+      
+      
+    </scoreblue>
+    <scoreorange>
+      
+      
+    </scoreorange>
+    <scorepurple>
+      
+      
+    </scorepurple>
+    <scoreyellow>
+      
+      
+    </scoreyellow>
+    <scorebrown>
+      
+      
+    </scorebrown>
+    <scorepink>
+      
+      
+    </scorepink>
+
+    <arrowleft>
+      
+      
+    </arrowleft>
+    <arrowright>
+      
+      
+    </arrowright>
+    <arrowup>
+      
+      
+    </arrowup>
+    <arrowdown>
+      
+      
+    </arrowdown>
+
+    <keyboard>
+      
+      <alias>keyboard</alias>
+      <alias>bysellfwrdd</alias>
+    </keyboard>
+    <mouse>
+      
+      <alias>mouse</alias>
+      <alias>llygoden</alias>
+    </mouse>
+    <leftmouse>
+      
+    </leftmouse>
+    <middlemouse>
+      
+    </middlemouse>
+    <rightmouse>
+      
+    </rightmouse>
+
+    <drag>
+      
+    </drag>
+    <doubleDrag>
+      
+    </doubleDrag>
+    <rotate>
+      
+    </rotate>
+    <pinch>
+      
+    </pinch>
+    <tap>
+      
+    </tap>
+    <doubleTap>
+      
+    </doubleTap>
+    <touchHold>
+      
+    </touchHold>
+
+    <brushBigger>
+      
+    </brushBigger>
+    <brushSmaller>
+      
+    </brushSmaller>
+
+    <undo>
+      
+      <alias>undo</alias>
+      <alias>dadwneud</alias>
+    </undo>
+    <redo>
+      
+      <alias>redo</alias>
+      <alias>ailwneud</alias>
+    </redo>
+  </buttonAliasStrings>
 
   
   <helpCard>
     <back>Yn ôl</back>
     <examples>Enghreifftiau</examples>
-    <insert>Ychwanegu enghraifft</insert>
-    <noDescription><![CDATA[Gwasgwch <a> er mwyn ychwanegu teitl]]></noDescription>
+    <insert>Mewnosod Enghraifft</insert>
+    <noDescription>Pwyswch &lt;a&gt; i ychwanegu teilsen.</noDescription>
     <noLabel>Gwag</noLabel>
     <create>Creu Cymeriad Enghreifftiol</create>
     <choose>Dewis</choose>
@@ -471,52 +1116,53 @@
     <examples>Enghreifftiau</examples>
     <change>Newid</change>
     <add>Ychwanegu </add>
-    <group>grwp</group>
-    <groupDesc><![CDATA[Gwasgwch <a> ar gyfer mwy]]></groupDesc>
+    <group>grŵp</group>
+    <groupDesc>Pwyswch &lt;a&gt; am fwy...</groupDesc>
 
     <pageHandleLabel>dolen tudalen</pageHandleLabel>
-    <pageHandleDesc><![CDATA[Mae gan eich raglen hyd at deuddeng tudalen. Defnyddiwch NEWID i newid tudalen]]></pageHandleDesc>
+    <pageHandleDesc>Gall eich rhaglen gynnwys hyd at ddeuddeg tudalen.  Defnyddiwch y weithred NEWID i newid tudalen.</pageHandleDesc>
     <rowHandleLabel>dolen rhes</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Defnyddiwch <lt> er mwyn torri a <rt> er mwyn gludo'r rhesi. Mae'r rhifau yn cyfeirio at flaenoriaeth y rheolau.]]></rowHandleDesc>
+    <rowHandleDesc>Defnyddiwch &lt;lt&gt; i dorri a &lt;rt&gt; i ludo rhesi.  Mae'r rhifau'n dangos blaenoriaeth y rheolau.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
     <change>Newid</change>
     <save>Arbed</save>
-    <cancel>Dileu</cancel>
-    <name>Enw: </name>
-    <description>Disgrifiad: </description>
+    <cancel>Canslo</cancel>
+    <name>Enw : </name>
+    <description>Disgrifiad : </description>
     <version>v</version>
-    <tags>Tagiau</tags>
+    <tags>Tagiau :</tags>
     <noTags>Dim</noTags>
 
-    <overwriteWarning>Rhybudd: rydych ar fin trosysgrifo ffeil sydd yn bodoli.</overwriteWarning>
+    <overwriteWarning>Rhybudd: rydych ar fin trosysgrifo ffeil sy'n bodoli eisoes.</overwriteWarning>
     <overwrite>Arbed</overwrite>
     <back>Yn ôl</back>
-    <incrementVersion>Cynyddu &amp; arbed</incrementVersion>
+    <incrementVersion>Cynyddu ac Arbed</incrementVersion>
+    <safetyWarning>Er eich diogelwch ar-lein, peidiwch â defnyddio'ch enw, eich cyfeiriad e-bost nac unrhyw gyfeiriad gwe yn enw neu ddisgrifiad y byd.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>Mae rheolydd wedi dod yn rhydd. Pwyswch A pan yn barod i barhau</unPluggedMoron>
+    <unPluggedMoron>Mae rheolydd wedi'i ddatgysylltu.  Pwyswch y botwm A pan fyddwch yn barod i barhau.</unPluggedMoron>
     <unPluggedAction> Parhau</unPluggedAction>
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>Mae un neu fwy o'r lefelau a lanlwythiwyd wedi eu creu mewn fersiwn mwy diweddar o Kpdu. Ni fyddwch yn gallu eu gweld nes  i chi diweddari</text>
+    <text>Cafodd un neu fwy o'r lefelau a fewnforiwyd gennych eu creu â fersiwn mwy diweddar o Kodu.  Ni fyddwch yn gallu eu gweld nes i chi uwchraddio.</text>
     <action> Parhau</action>
   </newerVersionDialog>
 
   <undoStack>
     <undo>Dadwneud</undo>
-    <redo>ailwneud</redo>
+    <redo>Ailwneud</redo>
   </undoStack>
 
   <toast>
     <yButtonMore>Mwy</yButtonMore>
 
     <continue>Parhau</continue>
-    <dismiss>Peidiwch a dangos eto</dismiss>
+    <dismiss>Peidio â dangos eto</dismiss>
 
     <!--
       The *Toast strings are the short version which is displayed in the toast pop-up.
@@ -525,68 +1171,74 @@
 
     <resourceMeterToast>Gormod o bethau!</resourceMeterToast>
     <resourceMeterModal>
-      Mae'r thermomedr ar ochr dde y sgrin yn dangos eich bod bron a defnyddio holl adnoddau'r byd. Gall hwn greu problemau a gwneud i'r animeiddio edrych yn drwm.  Mae'r tiryn y byd a'r cymeriadau yn  defnyddio adnoddau feely bydd lleihau un neu'r llall yn gwella perfformiad y gem.
+      Mae'r mesurydd thermomedr ar ochr dde'r sgrin yn dangos eich bod wedi defnyddio bron y cyfan o adnoddau'r byd.  Gall hyn achosi cyfradd fframiau isel, gan wneud i'r animeiddio edrych yn herciog.
+      Mae tir y byd a'r cymeriadau ynddo yn defnyddio adnoddau, felly bydd lleihau'r naill neu'r llall yn helpu perfformiad eich gêm.
     </resourceMeterModal>
 
-    <fullResourceToast>Terfyn adnoddau mwyaf wedi ei gyrraedd</fullResourceToast>
+    <fullResourceToast>Cyrhaeddwyd yr uchafswm adnoddau.</fullResourceToast>
     <fullResourceModal>
-      Mae'r swn suo a'r themomedr ar ochr dde'r sgrin yn dangos eich bod wedi defnyddio'r holl adnoddau'r byd yma.
-      Ar hyn o bryd felly, does dim hawl i chi ychwanegu mwy o dir neu gymeriadau yn eich gem.
-      Mae'r tir a'r cymeriadau'n y byd yn defnyddio adnoddau, ac felly wrth leihau naill neu'r llall, fe fydd yn gwella perfformiad y gem.
+      Mae'r sŵn suo cras a'r mesurydd thermomedr ar ochr dde'r sgrin yn dangos eich bod wedi defnyddio holl adnoddau'r byd.
+      Ni chewch ychwanegu rhagor o dir na chymeriadau at eich gêm bellach.
+      Mae tir y byd a'r cymeriadau ynddo yn defnyddio adnoddau, felly bydd lleihau'r naill neu'r llall yn helpu perfformiad eich gêm.
     </fullResourceModal>
 
-    <noControllerToast>Mae angen rheolwr i chwarae'r lefel yma.</noControllerToast>
+    <noControllerToast>Mae angen rheolydd i chwarae'r lefel hon.</noControllerToast>
     <noControllerModal>
-      Mae angen rheolwr gamepad er mwyn chwarae'r lefel yma.
-      Does dim un yn bresennol ar y system yma.
-      Fe allwch chi barhau i chwarae'r gem, ond mae angen addasu'r rhaglennu er mwyn caniatau rheolaeth yr allweddell.   
+      Mae'n ymddangos bod angen pad gemau i chwarae'r lefel hon.
+      Nid ydym yn canfod un yn eich system.
+      Gallwch chwarae'r gêm o hyd, ond mae'n debyg y bydd angen i chi newid y rhaglennu i ganiatáu rheoli â'r bysellfwrdd.   
     </noControllerModal>
 
-    <quietMainMenuToast>Rhowch gynnig dewis 'Lwytho Byd'</quietMainMenuToast>
+    <quietMainMenuToast>Rhowch gynnig ar ddewis 'Llwytho Byd'</quietMainMenuToast>
     <quietMainMenuModal>
-      Croeso. Os ydych chi'n ddefnyddiwr newydd efallai y byddwch am ddechrau drwy ddewis 'Llwytho Byd'. 
-      Bydd hyn yn gadael i chi lwytho a chwarae lefel a adeiladwyd yn flaenorol.
+      Croeso.  Os ydych yn newydd, efallai yr hoffech ddechrau drwy ddewis 'Llwytho Byd'.
+      Bydd hyn yn gadael i chi lwytho a chwarae lefel sydd eisoes wedi'i hadeiladu.
     </quietMainMenuModal>
 
-    <waterTerrainToast>Mae'r dwr yn llifo</waterTerrainToast>
+    <waterTerrainToast>Mae dŵr yn llifo.</waterTerrainToast>
     <waterTerrainModal>
-      "Pan fyddwch yn ychwanegu dwr i'r byd, bydd yn llifo i lenwi cymaint o le ag y bo modd. 
-      Os ydych am gynnwys y d?r mae angen i chi ddefnyddio'r offer golygu tir i godi tir o amgylch yr ardal yr ydych eisiau llenwi â dwr. \ n \ n  ""Gwagio eich meddwl byddwhc yn ddi-siap -. fel dwr. Nawr rydych yn rhoi dwr i mewn i gwpan, mae'n dod yn gwpan, byddwch yn rhoi dwr i mewn i botel, mae'n dod yn botel, ei roi mewn tebot, mae'n yn dod yn debot. Nawr gall dwr lifo neu gall chwalu. Byddwch yn ddwr, fy ffrind. ""\ n Bruce Lee
+      Pan fyddwch yn ychwanegu dŵr i'r byd, bydd yn llifo i lenwi cymaint o le â phosibl.
+      Os ydych am ddal y dŵr mewn un man, defnyddiwch y teclynnau golygu tir i godi'r tir o amgylch yr ardal rydych am ei llenwi.
+
+      "Gwagiwch eich meddwl, byddwch yn ddi-ffurf, yn ddi-siâp - fel dŵr. Rhowch ddŵr mewn cwpan, mae'n troi'n gwpan; rhowch ddŵr mewn potel, mae'n troi'n botel; rhowch ef mewn tebot, mae'n troi'n debot. Gall dŵr lifo neu gall daro. Byddwch fel dŵr, fy ffrind."
+      Bruce Lee
     </waterTerrainModal>
 
-    <waterNoTerrainToast>Rhaid i ddwr fynd dros dir.</waterNoTerrainToast>
-    <waterNoTerrainModal>Gall dwr cael ei ychwanegu ar ben dirwedd yn unig. Naill ai ychwanegu ychydig o dir neu symud y cyrchwr dros y tir presennol cyn ychwanegu d?r.</waterNoTerrainModal>
+    <waterNoTerrainToast>Rhaid i ddŵr fod ar ben tir.</waterNoTerrainToast>
+    <waterNoTerrainModal>Dim ond ar ben tir y gellir ychwanegu dŵr.  Ychwanegwch dir neu symudwch y cyrchwr dros dir sydd yno eisoes cyn ychwanegu dŵr.</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>Yn gyntaf ychwanegwch tîr efo'r Brwsh Llawr &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>Yn gyntaf, ychwanegwch dir â'r Brwsh Tir &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-      Cyn iddych gallu codi bryniau mae rhaid iddych chi ychwanegu tîr efo'r Brwsh Llawr &lt;terrainpaint&gt;.
+      Cyn y gallwch godi bryniau, rhaid ychwanegu tir â'r Brwsh Tir &lt;terrainpaint&gt;.
     </noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>Rydych wedi rhaglenni wrth defnyddio pad gêm heb pennu unrhyw botymau neu ffyn i gwirio.</gamepadNoFilterToast>
+    <gamepadNoFilterToast>Rhaglennwyd â phad gemau heb ddewis botymau na ffyn i'w gwirio.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      Wrth rhaglenni eich cymeriad i ymateb i'r pad gêm mae rhaid iddych hefyd pennu pa ffon neu pad gêm i profi ar gyfer.
+      Wrth raglennu cymeriad i ymateb i'r pad gemau, rhaid dweud hefyd pa ffon neu fotwm i'w wirio.
       Er enghraifft:
-      Pryd <![CDATA[<padgêm><ffonchwith>]]> Gwnewch Symudiad
-      Pan <![CDATA[<padgêm><botwm>]]> Gwnewch saethiad
+      PAN &lt;gamepad&gt;&lt;leftstick&gt; GWNEUD Symud
+      PAN &lt;gamepad&gt;&lt;abutton&gt; GWNEUD Saethu
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>Fe raglennoch newid heb ddweud pa dudalen i newid i</switchNoTargetToast>
+    <switchNoTargetToast>Rhaglennwyd newid heb ddweud i ba dudalen.</switchNoTargetToast>
     <switchNoTargetModal>
-      Pan yn defnyddio'r deilsen Swits &lt;actuator.switchtask&gt; mae angen dweud wrth y system i ba dudalen i fynd iddi.
+      Wrth ddefnyddio'r deilsen Newid &lt;actuator.switchtask&gt; rhaid dweud hefyd i ba dudalen i newid.
+      
       Er enghraifft: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt; 
     </switchNoTargetModal>
     
   </toast>
 
   <warning>
-    <noncomplianttouch_title>Cydymffurfio a Windows 8</noncomplianttouch_title>
-    <noncomplianttouch>Nid yw'r ddyfais gyffwrdd a adnabyddir yn cydymffurfio a Windows 8. Efallai na fydd yn gally adnabod yr holl gyffyrddiadau Kobu yn fanwl gywir.
-    Defnyddiwch ddyfais arall neu defnyddiwch ffyrdd eraill o fewn bwnio os nad yw'ch dyfais yn ymateb yn gywir</noncomplianttouch>
+    <noncomplianttouch_title>Cydymffurfiaeth Windows 8</noncomplianttouch_title>
+    <noncomplianttouch>Nid yw'r ddyfais gyffwrdd a ganfuwyd yn cydymffurfio â Windows 8, ac efallai na fydd yn adnabod holl ystumiau cyffwrdd Kodu yn gywir.
+
+Os nad yw'ch dyfais yn ymateb yn iawn i ystumiau cyffwrdd, defnyddiwch ddyfais sy'n cydymffurfio neu ddull mewnbynnu arall.</noncomplianttouch>
   </warning>
 
   <genres>
     <all>Popeth</all>
-    <action>Gweithred</action>
+    <action>Cyffro</action>
     <adventure>Antur</adventure>
     <puzzle>Pos</puzzle>
     <racing>Rasio</racing>
@@ -595,17 +1247,17 @@
     <sports>Chwaraeon</sports>
     <strategy>Strategaeth</strategy>
     <multiplayer>Amlchwaraewr</multiplayer>
-    <favorite>Hoff</favorite>
+    <favorite>Ffefryn</favorite>
     <keyboard>Bysellfwrdd/Llygoden</keyboard>
     <controller>Rheolydd Xbox</controller>
     <touch>Cyffwrdd</touch>
 
     <lessons>Gwersi</lessons>
     <sampleWorlds>Bydoedd Sampl</sampleWorlds>
-    <starterWorlds>Bydoedd cychwynol</starterWorlds>
-    <finishedWorlds>Gorffen</finishedWorlds>
+    <starterWorlds>Bydoedd Dechreuol</starterWorlds>
+    <finishedWorlds>Gorffenedig</finishedWorlds>
 
-    <builtInWorlds>Bydoedd </builtInWorlds>
+    <builtInWorlds>Bydoedd Mewnol </builtInWorlds>
     <myWorlds>Fy Mydoedd</myWorlds>
     <downloads>Lawrlwythiadau</downloads>
   </genres>

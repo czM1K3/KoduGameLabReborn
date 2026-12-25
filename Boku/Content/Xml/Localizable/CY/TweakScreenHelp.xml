@@ -4,348 +4,381 @@
   <!-- Help for Object Edit Tweak Screen-->
 
   <helpText id="PushRange">
-    <desc>Rheoli amrediad y bas lle mae gwrthrychau yn medru cael ei gwthio i ffwrdd. Hefyd yn cael ei effeithio gan graddio'r gwrthrych.</desc>
+    <desc>Rheoli'r amrediad sylfaenol y caiff gwrthrychau eu gwthio i ffwrdd ynddo.  Mae maint y gwrthrych hefyd yn effeithio arno.</desc>
   </helpText>
 
   <helpText id="PushStrength">
-    <desc>Rheoli faint o bwer i wthio gwrthrych. Mae 'n addasedig gan cryfder addasyss.</desc>
+    <desc>Rheoli faint o rym a ddefnyddir i wthio gwrthrychau.  Mae addaswyr cryfder yn ei newid.</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>Ailenwi'r cymeriad hwn.</desc>
   </helpText>
   
   <helpText id="LightRange">
-    <desc>Gosod pa mor bell mae'r golau yma yn tywynnu ( dim ond ar gael ar gyfer goleuadau.)</desc>
+    <desc>Gosod pa mor bell mae'r golau hwn yn disgleirio (ar gyfer goleuadau yn unig).</desc>
   </helpText>
   <helpText id="SpeedMultiplier">
     <desc>
-Cyweirio'n man y cyflymdr o'r bot yma.
-Mae gwerth o 1.0 am gyd-fynd y cyflymder diofyn.
+Mireinio cyflymder y bot hwn.
+Mae gwerth o 1.0 yr un fath â'r cyflymder diofyn.
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-Cyweirio'n man y cyflymdr o'r bot yma.
-Mae gwerth o 1.0 am gyd-fynd y cyflymder diofyn.
+Mireinio cyflymiad y bot hwn.
+Mae gwerth o 1.0 yr un fath â'r cyflymiad diofyn.
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Cloi safle y bot fel ei bod yn gallu symud i unrhyw gyfeiriad. Mae'n dal bosib iddo cylchdroi.</desc>
+    <desc>Cloi safle'r bot fel na all symud i unrhyw gyfeiriad.  Gall gylchdroi o hyd.</desc>
   </helpText>
   <helpText id="Invulnerable">
-    <desc>Yn gwneud I'r bot yma yn amhosib ei ddinistrio.</desc>
+    <desc>Gwneud y bot hwn yn amhosibl ei ddinistrio.</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>Pryd mae'n cael ei osod, bydd bar bach yn ymddangos dros top pen y bot yma i ddangos faint o iechyd sydd gyda'r bot yn ar ol.</desc>
+    <desc>Pan fydd wedi'i droi ymlaen, bydd bar bach yn ymddangos uwchben y bot yn dangos faint o iechyd sydd ganddo ar ôl.</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>Mae hwn yn gadael iddych ch i rheoli y rhif dechreuol o bwyntiau hit y mae'r cwch yma gyda. Bydd y rhif o bwyntiau hit yna yn mynd i lawr pryd ma'r cwch yn cal ei difrodi ac i fyny pryd mae'n cael ei gwella.</desc>
+    <desc>Mae hwn yn gadael i chi reoli nifer y pwyntiau taro sydd gan y bot ar y dechrau.  Bydd y nifer yn gostwng pan gaiff y bot ei niweidio ac yn codi pan gaiff ei wella.</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-Pryd mae bot yn cael ei marcio fel "Creatable" mae'n dod yn arbenning mewn dau ffordd.
-Yn gyntaf, os ydych yn clonio'r bot bydd y cloniau i gyd yn rhannu'r run ymennydd - bydd newidiadau i un ymenydd yn nwid pob un. Gallwch gweld y linc rhwng creatabls gyda'i cloniau fel llinellau dotiog (pryd yn addasu.)
-Yn ail, gallwch nawr rhaglnni botiau arall i Greu'r bot wedi gorffn gyda'i rhaglnni. Ma hwn yn wych ar gyfer gmau arcade lle rydych eisiau parhau creu gelynion.
-Nodwch bod hwn yn gallu gwneud e'n hawdd i oresgyn gyllideb y byd ar y pwynt bydd Cru yn stopio rhag gweithio.
+Pan gaiff bot ei farcio fel un y "Gellir ei Greu" mae'n arbennig mewn dwy ffordd.
+Yn gyntaf, os cloniwch y bot, bydd pob clôn yn rhannu'r un ymennydd - bydd newid un yn newid pob un.  Gwelir y cysylltiad rhwng y bot a'i glonau fel llinellau dotiog (wrth olygu.)
+Yn ail, gallwch nawr raglennu botiau eraill i Greu'r bot hwn ynghyd â'i raglennu.  Mae hyn yn wych mewn gemau arcêd lle rydych am greu gelynion yn barhaus.
+Sylwch ei bod yn hawdd mynd dros gyllideb y byd fel hyn, a bydd Creu yn stopio gweithio wedyn.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-Ar gyfer 'creatables', mae'r cyfri y ffin o'r rhifau sy'n gallu cal i greu yn ystod chwarae'r gem. Nid yw Clonnau byddwch yn gwasgaru allan tra addasu  yn cyfri, mae hwn yn cyfyngu'r rhif sydd yn medru cal ei spawned gan gychod eraill gyda creu tra chwarae.
+Ar gyfer botiau y gellir eu creu, mae hwn yn cyfyngu'r nifer y gellir eu creu wrth chwarae.  Nid yw clonau a roddwch wrth olygu yn cyfrif; dim ond nifer y rhai y gall botiau eraill eu creu â Creu wrth chwarae a gyfyngir.
     </desc>
   </helpText>
+  <helpText id="HoldDistance">
+    <desc>Mae hwn yn rheoli pa mor bell i ffwrdd y caiff gwrthrych sy'n cael ei "ddal" ei gario.</desc>
+  </helpText>
   <helpText id="Bounciness">
-    <desc>Mae hwn yn rheoli pa mor sponciog y mae bot tra gwrthdaro y tir, waliau, neu botiau arall.</desc>
+    <desc>Mae hwn yn rheoli faint mae bot yn sboncio wrth daro'r tir, waliau neu fotiau eraill.</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>Mae hwn yn rheoli sut mae bot yn llithro tra gwrthdaro gyda'r tir, waliau a botiau arall.</desc>
+    <desc>Mae hwn yn rheoli faint mae bot yn llithro wrth daro'r tir, waliau neu fotiau eraill.</desc>
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Rheoli faint o difrod mae blip sydd wedi cael i seathu wedi achosi I'r bot.</desc>
+    <desc>Rheoli faint o ddifrod mae blip a saethir gan y bot hwn yn ei wneud.</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-Mae'r amser ail lwytho blip yn rheoli amser hir ar ol i bot seathu blip cyn os modd i allu tanio to.
-Ma hwn yn cael ei mesur mewn eiliadau.
+Mae amser ail-lwytho blip yn rheoli pa mor hir ar ôl saethu blip y gall bot saethu eto.
+Caiff ei fesur mewn eiliadau.
     </desc>
   </helpText>
   <helpText id="BlipRange">
-    <desc>Rheoli pa mor bell gall blipiau teithio cyn diflannu.</desc>
+    <desc>Rheoli pa mor bell y gall blips deithio cyn diflannu.</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Rheoli pa mor gyflym ma'r blip wedi cael ei tanio o'r bot yn teithio.</desc>
+    <desc>Rheoli pa mor gyflym mae blips a saethir gan y bot hwn yn teithio.</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Rheoli faint o blipiau mae'r bot yma yn gallu cal yn yr awyr ar unwaith.
-Unwaith mae'r bot wedi cael ei tanio y rhif yma, nid yw'n bosib tanio eto nes bod rhyw blip wdi naillai bwrw rhywbth arall neu wedi cyrradd ei amrediad mwyaf
+Rheoli faint o flips y gall y bot hwn eu cael yn yr awyr ar unwaith.
+Ar ôl saethu'r nifer hwn, ni all saethu eto nes bod rhai blips wedi taro rhywbeth neu gyrraedd eu pellter mwyaf.
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Rheoli faint o bwyntiau bwrw mae taflegryn sydd wedi cael ei tanio o'r bot difrod y targed pryd ma'n cael ei bwrw.</desc>
+    <desc>Rheoli faint o Bwyntiau Taro mae taflegryn a saethir gan y bot hwn yn eu tynnu oddi ar darged.</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-Rheoli pa mor hir sydd gyda'r cwch
+Rheoli pa mor hir mae bot yn gorfod aros rhwng saethu taflegrau.
+Caiff ei fesur mewn eiliadau.
     </desc>
   </helpText>
   <helpText id="MissileRange">
-    <desc>Yn rheoli pa mor bell mae'r taflegrau yn gallu teithio cyn diflannu</desc>
+    <desc>Rheoli pa mor bell y gall taflegrau deithio cyn diflannu.</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>Yn rheoli pa mor gyflym mae'r taflegrau sy'n cael ei danio o'r bot yma yn teithio</desc>
+    <desc>Rheoli pa mor gyflym mae taflegrau a saethir gan y bot hwn yn teithio.</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Yn rheoli faint o daflegrau mae'r bot yn gallu ei gael yn yr aer ar unwaith.
-Unwaith mae'r bot wedi tanio y rhif, mae'n methu tanio eto heblaw bod rhai taflegrau wedi bwrw rywbeth neu yn cyrraedd eu hamrediad mwyaf.
+Rheoli faint o daflegrau y gall y bot hwn eu cael yn yr awyr ar unwaith.
+Ar ôl saethu'r nifer hwn, ni all saethu eto nes bod rhai taflegrau wedi taro rhywbeth neu gyrraedd eu pellter mwyaf.
     </desc>
   </helpText>
+  <helpText id="MissileSmoke">
+    <desc>Rheoli a yw taflegrau a saethir gan y bot hwn yn gollwng mwg.  Mae taflegrau heb fwg yn gyflymach i'w lluniadu.</desc>
+  </helpText>
   <helpText id="MwgTaflegrau">
-    <desc>Yn rheoli os mae'r taflegrau sy'n cael eu tanio gan y bot yma yn creu mwg.  Taflgerau heb fwg yn gyflymach i wneud.</desc>
+    
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>Yn rheoli </desc>
+    <desc>Rheoli a ddangosir effaith weledol y darian pan fydd y bot hwn yn taro rhywbeth neu'n cael niwed. </desc>
   </helpText>
 
   <helpText id="Invisible">
-    <desc>Yn rheoli os mae'r bot yma yn cael ei ddangos.  Dal yn gallu cael ei weld ac ei glywed gan fotiau eraill.</desc>
+    <desc>Rheoli a ddangosir y bot hwn o gwbl.  Gall botiau eraill ei weld a'i glywed o hyd.</desc>
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Yn rheoli os mae'r bot yma yn cael ei ddangos, clywed a'i daro gan fotiau eraill.  Mae ysbrydion botiau dal yn gallu cael ei weld ac ei glywed ond methu ei daro.</desc>
+    <desc>Rheoli a all botiau eraill weld, clywed a tharo'r bot hwn.  Gall botiau ysbryd weld a chlywed eraill o hyd, ond ni allant eu taro.</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Analluogi'r synnau o'r cymeriad yma.  Bydd synnau sydd wedi eu rhaglennu dal yn chwarae.  Nodwch fod cymeriadau eraill dal yn gallu canfod presenoldeb eich cymeriad gan wrando.</desc>
+    <desc>Diffodd holl seiniau mewnol y cymeriad hwn.  Bydd seiniau wedi'u rhaglennu yn dal i chwarae.  Sylwch y bydd cymeriadau eraill yn dal i allu canfod y cymeriad hwn drwy wrando.</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Llithrwch ar ben arwyneb unrhyw ddwr.  Trowch hwn i ffwrdd i ganiatau cymeriadau i hedfan lawr i'r dwr.</desc>
+    <desc>Llithro dros wyneb unrhyw ddŵr.  Diffoddwch hwn i adael i gymeriadau hedfan i lawr i'r dŵr.</desc>
   </helpText>
 
   <helpText id="Hearing">
-    <desc>Yn rheoli pa mor bell mae cymeriadau eraill yn gallu bod i glywed y cymeriad.  Dydy e ddim yn newid y synnau mae'r chwaraewr yn clywed.</desc>
+    <desc>Rheoli pa mor bell i ffwrdd y gall y cymeriad hwn glywed cymeriadau eraill.  Nid yw'n newid y sain mae'r chwaraewr yn ei chlywed.</desc>
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Yn wir os mae'r bot yn ysbryd ond dal yn gallu gweithio gyda'r amgylchedd.</desc>
+    <desc>Ni all botiau eraill weld na chlywed y bot hwn, ond gall daro yn erbyn pethau o hyd.</desc>
   </helpText>
   
   <helpText id="KickStrength">
-    <desc>Yn rheoli pa mor gryf mae'r bot yn cicio gwrthrychau.  Bydd cic gryfach yn gwenud i wrthrychau hedfan yn bellach.</desc>
+    <desc>Rheoli pa mor galed mae'r bot hwn yn cicio gwrthrychau.  Bydd cic galetach yn gwneud i'r gwrthrych hedfan ymhellach.</desc>
   </helpText>
   <helpText id="KickRate">
-    <desc>Yn rheoli pa mor gyflym mae'r bot yn gallu cicio gwrthrychau mewn eiliad ar ol cicio'r un gyntaf.</desc>
+    <desc>Rheoli pa mor gyflym y gall y bot hwn gicio ail wrthrych ar ôl cicio'r cyntaf.</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Graddio'r bot i fyny (yn fwy) neu i lawr (yn llai).  Graddfa o 1.0 yw'r maint arferol.</desc>
+    <desc>Gwneud y bot yn fwy neu'n llai.  Graddfa o 1.0 yw'r maint arferol.</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Yn effeithio pa mor llachar mae'r effaith tywynnu am y cymeriad.  Nodwch fod cymeriadau tywynnu ddim fel arfer yn adlewyrchu golau ar gymeriadau eraill.</desc>
+    <desc>Effeithio ar ba mor llachar yw effaith tywynnu'r cymeriad hwn.  Sylwch nad yw cymeriadau sy'n tywynnu fel arfer yn taflu golau ar gymeriadau eraill.</desc>
   </helpText>
   <helpText id="GlowLightStrength">
-    <desc>Gwnewch y gwrthrych i wirioneddol taflu goleuni ar eraill pan mae'n ddisglair, a gosodwch pa mor gryf yw'r effaith yn.</desc>
+    <desc>Gwneud i'r gwrthrych hwn daflu golau ar eraill pan fydd yn tywynnu, a gosod pa mor gryf yw'r effaith.</desc>
   </helpText>
   <helpText id="GlowEmission">
-    <desc>Gosodwch pa mor gryf mae'r tywynnu o'r bot yn gallu goleuo ei hunain i fyny.</desc>
+    <desc>Gosod pa mor gryf mae tywyn y bot hwn yn ei oleuo ei hun.</desc>
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>Pan fydd cymeriadau yn cael eu rhaglennu i grwydro, cylchu, neu symud i ffwrdd oddi wrth rywbeth, mae hyn yn dangos unrhyw rwystrau sy'n eu rhwystro ei lwybr.</desc>
+    <desc>Pan fydd cymeriadau wedi'u rhaglennu i grwydro, cylchu neu symud oddi wrth rywbeth, mae hwn yn dangos unrhyw rwystrau sydd yn eu ffordd.</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
-    <desc>Os mae'r bot yma yn defnyddio ei olwg neu ei glyw, angos pa fotiau mae'r bot yn gallu gweld a chlywed.</desc>
+    <desc>Os yw'r bot hwn yn defnyddio golwg neu glyw, dangos pa fotiau mae'n gallu eu gweld a'u clywed.</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Dangos y dudalen raglennu bresennol uwchben y bot.</desc>
   </helpText>
   <helpText id="ShowSensors">
-    <desc>Ar hyn o bryd ddim yn gweithredu.</desc>
+    <desc>Heb ei roi ar waith eto.</desc>
   </helpText>
 
   <!-- Help for World Edit Tweak Screen-->
 
   <helpText id="GlassWalls">
-    <desc>Yn creu rhwystr anweladwy o amgylch ymylon eich byd.  Bydd hyn yn atal botiau rhag syrthio oddi ar ymyl y byd. Gall \ n \ nY Balwn, Cwmwl, Jet, Golau, Soser, Blimp, WISP a Thaflegrau mynd drwy'r wal wydr.</desc>
+    <desc>Creu rhwystr anweledig o amgylch ymylon eich byd.  Bydd hyn yn atal botiau rhag disgyn dros ymyl y byd.
+    
+Mae'r Balŵn, Cwmwl, Jet, Golau, Soser, Blimp, Wisp a'r Taflegryn yn gallu mynd drwy'r wal wydr.</desc>
   </helpText>
   <helpText id="ChangeHistory">
-    <desc>Dangos y bobl sydd wedi newid y Byd yma.</desc>
+    <desc>Dangos hanes y bobl sydd wedi newid y byd hwn.</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Yn eich galluogi i rheoli sut mae'r camera yn symud tra'n chwarae y gem.
+    <desc>Gadael i chi reoli sut mae'r camera'n symud pan fydd eich gêm yn rhedeg.
     
-Mae'r opsiwn 'Safle Sefydlog' yn rhwystro'r camera rhag symud tra'ch bod yn chwarae'r gem.  Yn ddefnyddiol ar gyfer gemau arced sy'n ymofyn am olygfa drosben. Sylwch, mi fydd yr olygfa yn wahanol ar sgrin lydan.
+Mae'r opsiwn Lleoliad Sefydlog yn cadw'r camera rhag symud o gwbl wrth i'r gêm redeg.  Defnyddiol ar gyfer gemau arcêd sydd angen golwg oddi uchod.  Sylwch y bydd yr olygfa'n wahanol ar sgriniau llydan.
 
-Ma'r opswin s'n cadw'r camera ar safle penodol yn adw' camera a bellter a ffordd o unrhyw gwrthrych mae' diln. F eall hwn fod yn y cwrswr eu bot. Yn ddefyddiol ar gyfer sgroliau'rochr.
+Mae'r opsiwn Pellter Sefydlog yn cadw'r camera yr un pellter a chyfeiriad oddi wrth y gwrthrych mae'n ei ddilyn.  Gall hwn fod y cyrchwr neu fot.  Defnyddiol ar gyfer gemau sgrolio i'r ochr.
+
+Yr opsiwn Rhydd yw'r un diofyn, ac mae'n gadael i'r camera grwydro'n rhydd oni bai bod rhaglennu bot yn dweud wrtho am fod yn y person cyntaf neu ei ddilyn.  Os ydych yn defnyddio camera sefydlog, bydd pwyso'r botwm &lt;X&gt; yn gadael i chi osod safle'r camera.
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Dyma sy'n rheoli lleoliad y camera pan dechreurir  gem. Er mwyn ei ddefnyddio, symudwch y camera lle hoffech chi ei gael ar ddechrau'r gem, agorwch Gosodiadau Byd, a gwiriwch y blwch.
-Os hoffech chi newid y lleoliad yn ddiweddarach, gwasgwch &lt;x&gt; a fydd yn eich galluogi i alinio y camera i'ch lleoliad delfrydol.</desc>
+    <desc>Rheoli lle mae'r camera pan fydd eich gêm yn dechrau.  I'w ddefnyddio, symudwch y camera i'r man yr hoffech iddo fod ar ddechrau'r gêm, agorwch Osodiadau'r Byd a thiciwch y blwch.
+Os hoffech newid y safle wedyn, pwyswch &lt;x&gt; i fynd i fodd lle gallwch anelu'r camera'n rhydd i ba safle bynnag sydd ei angen.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Yn rheoli cryfder y mae'r camera yn symud i fod tu ol cymeriad sy'n cael ei rheoli gan chwaraewr arall. </desc>
+    <desc>Rheoli pa mor gryf mae'r camera'n siglo i fod y tu ôl i gymeriad a reolir gan y chwaraewr. </desc>
   </helpText>
   <helpText id="ShowCompass">
-    <desc>Yn eich gadael i guddio'r cwmpawd sydd fel arfer yn ymddangos yng nghornel isel dde y sgrin. Mae'r cwmpawd bod amser yn cael ei ddangos yn ystod golygu a dim ond yn cael ei guddio tra'ch bod yn chwarae y gem.</desc>
+    <desc>Gadael i chi guddio'r Cwmpawd sydd fel arfer yng nghornel isaf dde'r sgrin.  Dangosir y cwmpawd bob amser wrth olygu, a dim ond pan fydd y gêm yn rhedeg y caiff ei guddio.</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>Yn eich gadael i guddio'r Adnodd Mesur (themomedr) sydd fel arfer yn ymddangos yng nghornel dde o'r sgrin. Mae'r Adnodd Mesur bob amser yn cael ei ddangos yn ystod golygu a dim ond yn cael ei guddio tra'ch bod yn chwarae'r gem.</desc>
+    <desc>Gadael i chi guddio'r Mesurydd Adnoddau (thermomedr) sydd fel arfer ar ochr dde'r sgrin.  Dangosir y mesurydd bob amser wrth olygu, a dim ond pan fydd y gêm yn rhedeg y caiff ei guddio.</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
- Yn eich gadael i droi'r adnodd cyfyngol i ffwrdd sy'n cael ei ddagos ar yr adnodd mesur (themomedr) sydd fel afer yn ymddangos ar ochr dde y sgin. Gyda'r opsiwn yma mae'n osi ychwanegu cymaint o dir a hymaint o wrtrhau yn eich byd a sy'n osib.  
- RHYBYDD:  Heb yr adnodd cyfynol yma fe fydd KODU yn bosib yn rhedeg yn araf.Gallwch hefyd go llwytho atgof eich system a felly mi fydd Kodu o bosib yn torri. 
+ Gadael i chi ddiffodd y terfyn adnoddau a ddangosir gan y Mesurydd Adnoddau (thermomedr) ar ochr dde'r sgrin.  Gyda'r opsiwn hwn i ffwrdd gallwch ychwanegu cymaint o dir a gwrthrychau ag y mynnwch.  
+RHYBUDD:  Heb y terfyn hwn gall Kodu redeg yn araf iawn.  Gallech hefyd ddefnyddio mwy o gof nag sydd gan eich system a gwneud i Kodu chwalu. 
   </desc>
   </helpText>
   <helpText id="WaveHeight">
-    <desc>Yn rheoli uchder y tonnau pan fod gennych dwr yn eich byd.</desc>
+    <desc>Rheoli uchder y tonnau pan fydd dŵr yn eich byd.</desc>
   </helpText>
   <helpText id="WaterStrength">
-    <desc>Yn rheoli cryfder </desc>
+    <desc>Rheoli pa mor gryf mae'r dŵr yn ystumio'r olygfa. </desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Dewis amryw o liwiau cefndir ar gyfer eich byd.
-Cyfuno gosodiadau'r Awyr a'r Golau er mwyn help gosod awyrgylch I'ch gem.</desc>
+    <desc>Dewis set o liwiau cefndir ar gyfer eich byd.
+Cyfunwch y gosodiadau Awyr a Goleuadau i greu naws i'ch gêm.</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Dewis amryw o oleuadau ar gyfer eich byd. Os yr ydych yn dewis cydosodiad golau tywyll , mi fydd hi ond yn dywyll yn ystod y gem. Yn ystod golygu, fe fydd golau llachar yn cael ei ddefnyddio er mwyn i chi allu gweld eich byd yn glir.
-Cyfuno gosodiadau'r Awyr a'r Golau er mwyn help gosod awyrgylch I'ch gem.</desc>
+    <desc>Dewis set o oleuadau ar gyfer eich byd.  Os dewiswch oleuo tywyll, dim ond wrth redeg y gêm y bydd yn dywyll.  Wrth olygu defnyddir goleuo mwy llachar er mwyn i chi weld eich byd yn glir.
+Cyfunwch y gosodiadau Awyr a Goleuadau i greu naws i'ch gêm.</desc>
   </helpText>
   <helpText id="MinBreeze">
-    <desc>Rheoli'r awel </desc>
+    <desc>Rheoli pa mor ysgafn yw'r awel leiaf drwy'r coed yn y gêm. </desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>Rheoli'r awel cryfaf trwy'r coed yn ystod y gem.</desc>
+    <desc>Rheoli pa mor gryf yw'r awel fwyaf drwy'r coed yn y gêm.</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Yn rheoli sut mae'r gem yn dechrau tra'ch bod yn chwarae:
-"Dim Byd" yn dechrau'r gem yn arferol, does dim effaith.
-"Teitl Byd" yn arddangos enw eich byd am 3 eiliad ac yna yn dechrau chwarae.
-"Disgrifiad Byd" yn arddangos enw eich byd ac yn annog y chwaraewyr i wagsu &lt;a&gt; i ddechrau chwarae. Mae hyn yn cynnsyf y disgrifiad yr ydych yn cynnwys pan fyddwch yn arbed eich gem.
-"Cyfri lawr" yn arddangos rhifau o 3-2-1 cyn i'r gem ddechrau. Mae hyn yn syniad da wrth chwarae gemau rasio.</desc> 
+    <desc>Rheoli sut mae'ch gêm yn dechrau pan fyddwch yn ei chwarae:
+Mae "Dim byd" yn dechrau'r gêm fel arfer, heb effaith.
+Mae "Teitl y Byd" yn dangos enw'r byd am 3 eiliad ac yna'n dechrau chwarae.
+Mae "Disgrifiad y Byd" yn dangos enw'r byd ac yn gofyn i'r chwaraewr bwyso &lt;a&gt; i ddechrau.  Mae'n defnyddio'r disgrifiad a rowch wrth arbed y gêm.
+Mae "Cyfri i Lawr" yn cyfri 3-2-1 cyn i'r gêm ddechrau.  Gwych ar gyfer gemau rasio.
+Mae "Disgrifiad a Chyfri i Lawr" yn dangos disgrifiad y byd ac yna'n cyfri i lawr.</desc> 
   </helpText>
   <helpText id="Debug:PathFollowing">
-    <desc>Tra bod y cymeriadau yn dilyn llwybrau, mae hyn yn dangos i ba gyfeiriad mae'r cymeriad yn symud tuag at. Mae </desc>
+    <desc>Pan fydd cymeriadau'n dilyn llwybrau, mae hwn yn dangos at ba bwynt ar y llwybr mae pob un yn symud.  Dangosir y targedau fel fframiau gwifren yn yr un lliw â'r cymeriad sy'n symud atynt. </desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Yn dangos y siapau sy'n cael eu defnyddio gan y botiau a gwrthrychau eraill er mwyn taro mewn I'w gilydd a'r llawr.</desc>
+    <desc>Dangos y siapiau mae botiau a gwrthrychau eraill yn eu defnyddio i daro yn erbyn ei gilydd a'r llawr.</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
-    <desc>Pe bai bot yn defnyddio golwg neu clyw,  dangos pa fotiau maent yn gallu gweld a chlywed.</desc>
+    <desc>Os oes bot yn defnyddio golwg neu glyw, dangos pa fotiau mae'n gallu eu gweld a'u clywed.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Dangos y dudalen raglennu bresennol ar gyfer botiau wedi'u rhaglennu.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
-    <desc>Ffactor cyflymder ar gyfer tiroedd sydd wedi golygu. Mae llai yn fwy araf, a mwy yn fwy cyflym.</desc>
+    <desc>Cyflymder golygu'r tir.  Mae rhif llai yn arafach, a rhif mwy yn gyflymach.</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Yn rheoli cryfder yr effeithiau sain UI gan gynnwys dewslenni a bwtwmau.</desc>
+    <desc>Rheoli lefel effeithiau sain y rhyngwyneb, fel dewislenni a botymau.</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Yn rheoli cryfder yr effeithiau yn eich gem. Mae hyn yn cynnwys ffrwydradau, gwrthdrawiadau a synnau y mae'r botiau yn eu gwneud.</desc>
+    <desc>Rheoli lefel yr effeithiau yn eich gêm.  Mae hyn yn cynnwys ffrwydradau, gwrthdrawiadau a'r seiniau mae botiau'n eu gwneud.</desc>
   </helpText>
   <helpText id="MusicVolume">
-    <desc>Yn rheoli cryfder y cerddoriaeth cefndirol yr ydych yn dewis ar gyfer eich gem.</desc>
+    <desc>Rheoli lefel y gerddoriaeth gefndir a ddewiswch ar gyfer eich gêm.</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Yn rheoli pa mor amlwg yw'r arddangosfa ar gyfer y sgoriau o' lliw yma.
-I Fwrdd: ni fydd y sgor yn cael ei dangos o gwbwl.
-Tawel: mi fydd y sgor yn cael ei ddangos yng nghornel y sgrin, ond ni fydd effeithiau sgorio.
-Uchel: Mi fydd y sgoriau yn animeiddio o'u lleoliad yn y gem at y bwrddsgorio.
+    <desc>Rheoli pa mor amlwg fydd y dangos pan sgorir yn y lliw hwn.
+I ffwrdd: ni ddangosir y sgôr o gwbl.
+Tawel: dangosir y sgôr yn y gornel, ond heb effeithiau sgorio.
+Amlwg: bydd sgorio'n animeiddio o'i fan yn y gêm i'r bwrdd sgorio.
     </desc>
   </helpText>
 
   <helpText id="ScorePersistence">
-    <desc>Mae hwn yn rheoli p'un ai bydd sgor yn cael ei ddanfon ymlaen i LefelNesaf/Gweithrediad LefelBlaenorol.
-Ymlaen: Bydd y sgor yn cael ei ddanfon ymlaen, ac yn dal i gynnal yr un gwerth tra bod y lefel nesaf yn llwytho
-i Ffwrdd: bydd y sgor yn cael ei ailosod i sero tra bod y lefel nesaf yn llwytho
+    <desc>Rheoli a gaiff sgôr ei chadw yn ystod gweithred Lefel Nesaf/Lefel Flaenorol.
+Ymlaen: cedwir y sgôr gyda'r un gwerth pan fydd y lefel newydd yn llwytho
+I ffwrdd: ailosodir y sgôr i sero pan fydd y lefel newydd yn llwytho
     </desc>
   </helpText>
 
   <helpText id="ShowVirtualController">
-    <desc>Dangos/Cuddio rheolwr ar sgrin</desc>
+    <desc>Dangos/Cuddio'r rheolydd rhithwir ar y sgrin.</desc>
   </helpText>
 
   <helpText id="GuiButtonVisibility">
     <desc>
-Rheoli sut mae'r botymau GUI yn cael eu harddangos.
-i Ffwrdd: Ni fydd y botwm yn cael ei arddangos o gwbl.
-Dim Label: Bydd y botymau'n cael eu harddangos gyda gwybodaeth er mwyn gallu adnabod y botwm yn well.
+Rheoli sut y dangosir y botymau GUI.
+      I ffwrdd: ni ddangosir y botwm o gwbl.
+      Heb Label: dangosir y botwm heb destun arno.
+      Gyda Label: dangosir y botwm gyda thestun i'w adnabod yn well.
     </desc>
   </helpText>
 
   <helpText id="NextLevel">
     <desc>
-      Gosod y lefel fydd yn cael ei lwytho fel teilsen "Lefel Nesaf". Hefyd yn galluogi'r deilsen "Lefel Blaenorol" o'r lefel yna er mwyn i'r chwaraewr fynd yn ol i'r lefel.
+      Gosod y lefel a lwythir gan y deilsen "Lefel Nesaf".  Mae hefyd yn galluogi'r deilsen "Lefel Flaenorol" yn y lefel honno i fynd â'r chwaraewr yn ôl i'r lefel bresennol.
     </desc>
   </helpText>
 
   <helpText id="WaterRaise">
     <desc>
-      Dyma sy'n codi'r dwr o dan y gwrthrych yma.
+      Codi'r dŵr o dan y gwrthrych hwn.
     </desc>
   </helpText>
 
   <helpText id="WaterLower">
     <desc>
-      Dyma sy'n gostwng y dwr o dan y gwrthrych yma.
+      Gostwng y dŵr o dan y gwrthrych hwn.
     </desc>
   </helpText>
   
   
   <helpText id="SetWater">
     <desc>
-      Dyma sy'n gosod y math o ddwr o dan y gwrthrych
+      Gosod y math o ddŵr o dan y gwrthrych hwn.
     </desc>
   </helpText>
 
   <!-- Help for User Options Tweak Screen-->
 
   <helpText id="ShowToolTips">
-    <desc>Dyma sy'n eich galluogi chi i ddigod cyngor offer.</desc>
+    <desc>Gadael i chi ddiffodd cynghorion y teclynnau.</desc>
   </helpText>
 
   <helpText id="ShowHints">
-    <desc>Yn eich galluogi chi i ddiffodd awgrymiadau. Fe fydd awgrymiadau'n cael eu gosod pan fydd y system yn darganfod sefyllfa a fydd yn achosi rhyw broblem.
-Pan fydd awgrymiad yn cael ei ddangos, mae gennych ddewis i analluogi'r awgrymiad.</desc>
+    <desc>Gadael i chi ddiffodd awgrymiadau.  Dangosir awgrymiadau pan fydd y system yn canfod sefyllfa a allai fod yn achosi problem.
+Pan ddangosir awgrym, cewch ddewis ei ddiffodd.</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Fel arfer, pan fydd Dewislen Offer Gamepad yn cael ei ddefnyddio, mae'r cefndir yn aneglur, ac felly ni allwch symud y camera. Wrth ddiffodd yr opsiwn yma, bydd y camera yn dal i fod yn "fyw". Er hyn, mae dal yn rhaid i chi ddewis offeryn cyn rhyngweithio a'r byd.
-Wrth ddiffodd hwn, mae'n golygu bod y ffon chwith yn cael ei ddefnyddio i reoli'r camera, felly dylwch ddefnyddio DPad neu'r glicied i ddewis yr offeryn addas.</desc>
+    <desc>Fel arfer, pan fydd Dewislen Teclynnau'r Pad Gemau ar agor, caiff y cefndir ei bylu ac ni allwch symud y camera.  Drwy ddiffodd yr opsiwn hwn, bydd y camera'n dal yn "fyw".  Er hynny, rhaid dewis teclyn cyn rhyngweithio â'r byd.
+Mae ei ddiffodd hefyd yn golygu bod y ffon chwith yn rheoli'r camera, felly rhaid defnyddio'r pad-D neu'r Sbardunau i ddewis teclyn.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Dewis y lluniau botymau a ddangosir yn y cymorth a'r awgrymiadau ar y sgrin.
+Mae Cyfateb â'r Rheolydd yn dangos botymau'r rheolydd a ddefnyddiwyd ddiwethaf, felly maent yn newid pan godwch reolydd gwahanol.  Mae Xbox bob amser yn dangos A, B, X ac Y.  Mae PlayStation bob amser yn dangos Croes, Cylch, Sgwâr a Thriongl.
+Mae'r botymau'n gweithio'r un fath beth bynnag: Croes yw A, Cylch yw B, Sgwâr yw X a Thriongl yw Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>Mae hwn yn cael gwared ar y faner 'anabl' ar unrhyw awgrymiadau rydych wedi'u gosod, ac felly fe fyddwn yn ymddangos unwaith eto.</desc>
+    <desc>Mae hwn yn ailalluogi unrhyw awgrymiadau a ddiffoddwyd gennych o'r blaen, fel eu bod yn ymddangos eto.</desc>
+  </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Pan fydd ymlaen, dangosir y gyfradd fframiau (FPS) yng nghornel isaf chwith y sgrin.</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
-    <desc>Dyma sy'n rheoli faint o gymorth sy'n cael ei arddangos yng nghornel chwith y sgrin.</desc>
+    <desc>Rheoli faint o destun cymorth a ddangosir yng nghornel uchaf chwith y sgrin.</desc>
+  </helpText>
+  <helpText id="Language">
+    <desc>Rheoli pa iaith a ddefnyddir.  Ein cymuned sy'n cyfieithu Kodu.  Os hoffech helpu i gyfieithu Kodu i'ch iaith, e-bostiwch KoduSupport@microsoft.com am ragor o wybodaeth.</desc>
   </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Symudwch y bot i lawr ar ol gwthio'r ffon.</desc>
+    <desc>Gwneud i wthio'r ffon i fyny symud y bot i lawr.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Trowch y bot tuag at y dde ar ol gwthio'r ffon i'r chwith.</desc>
+    <desc>Gwneud i wthio'r ffon i'r chwith droi'r bot i'r dde.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Cylchdrowch y camera i fyny wrth wthio'r ffon ymlaen.</desc>
+    <desc>Gwneud i wthio'r ffon ymlaen ogwyddo'r camera i fyny.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Cylchdrowch y camera i'r dde wrth wthio'r ffon i'r chwith.</desc>
+    <desc>Gwneud i wthio'r ffon i'r chwith gylchdroi'r camera i'r dde.</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>Mae'r amrediad sy'n cael ei ddefnyddio gan y ffilter Cyfagos, defnyddio gan y synwyryddion sain a golwg. Mae unedau mewn metrau. Gyda llaw: Mae teilsen o dir hanner metr ar draws.</desc>
+    <desc>Yr amrediad a ddefnyddir gan yr hidlydd Yn Agos, ar gyfer synwyryddion golwg a chlyw.  Mesurir mewn metrau.  Er gwybodaeth: mae teilsen tir yn hanner metr ar draws.</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>Mae'r amrediad sy'n cael ei ddefnyddio gan y ffilter Pell i Ffwrdd, defnyddio gan y synwyryddion sain a golwg. Mae unedau mewn metrau. Gyda llaw: Mae teilsen tir hanner metr ar draws. </desc>
+    <desc>Yr amrediad a ddefnyddir gan yr hidlydd Ymhell, ar gyfer synwyryddion golwg a chlyw.  Mesurir mewn metrau.  Er gwybodaeth: mae teilsen tir yn hanner metr ar draws. </desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">
-    <desc>Mae hwn yn gymorth ar gyfer pobl sydd eisiau gwneud eu tiwtorial eu hun. Pan rydych yn ei droi ymlaen a defnyddio'r lefel tiwtorial, fe fydd yn arddangos y wybodaeth ddadfygio ar y sgrin.</desc>
+    <desc>Cymorth i bobl sy'n creu eu tiwtorialau eu hunain yw hwn.  Pan fydd ymlaen a lefel diwtorial yn rhedeg, dangosir gwybodaeth ddadfygio dros y sgrin.</desc>
   </helpText>
 
 </XmlHelpTextData>

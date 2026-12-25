@@ -4,365 +4,380 @@
   <!-- Help for Object Edit Tweak Screen-->
 
   <helpText id="PushRange">
-    <desc>Controls the base range in which objects will be pushed away. Also affected by object scale.</desc>
+    <desc>物をおしのけるきほんのはんいを決める。オブジェクトの大きさでもかわる。</desc>
   </helpText>
 
   <helpText id="PushStrength">
-    <desc>Controls how much force to push objects. It is modified by strength modifiers.</desc>
+    <desc>物をおす力を決める。強さのタイルでもかわる。</desc>
+  </helpText>
+  <helpText id="Rename">
+    <desc>このキャラクターの名前をかえる。</desc>
   </helpText>
   
   <helpText id="LightRange">
-    <desc>Set how far this light shines (only available for lights).</desc>
+    <desc>この光がどこまで照らすかを決める（ライトだけ）。</desc>
   </helpText>
   <helpText id="SpeedMultiplier">
     <desc>
-Fine tune the speed of this bot.
-A value of 1.0 will match the default speed.
+このロボットの速さを細かくちょうせいする。
+1.0がふつうの速さ。
     </desc>
   </helpText>
   <helpText id="AccelerationMultiplier">
     <desc>
-Fine tune the acceleration of this bot.
-A value of 1.0 will match the default acceleration.
+このロボットのかそくを細かくちょうせいする。
+1.0がふつうのかそく。
     </desc>
   </helpText>
   <helpText id="Immobile">
-    <desc>Lock this bot's position so it can't move in any direction.  It can still rotate.</desc>
+    <desc>このロボットをその場に固定して、どの方向にも動けないようにする。回ることはできる。</desc>
   </helpText>
   <helpText id="Invulnerable">
-    <desc>Makes this bot indestructible.</desc>
+    <desc>このロボットをこわれないようにする。</desc>
   </helpText>
   <helpText id="ShowHitPoints">
-    <desc>When set, a small bar will appear over the top of the head of this bot indicating how much health the bot has remaining.</desc>
+    <desc>オンにすると、ロボットの頭の上に、体力ののこりをしめす小さなバーが出る。</desc>
   </helpText>
   <helpText id="MaxHitPoints">
-    <desc>This lets you control the starting number of hit points this bot has.  The number of hit points will then go down as the bot is damaged and up when it is healed.</desc>
+    <desc>ロボットの最初の体力を決める。ダメージを受けるとへって、直すとふえる。</desc>
   </helpText>
   <helpText id="Creatable">
     <desc>
-When a bot is marked as "Creatable" it then becomes special in two ways.
-First, if you clone this bot then all the clones will share the same brain - changes to one will change them all.  You can see the link between creatables and their clones as dotted lines (when editing.)
-Second, you can now program other bots to Create this bot complete with its programming.  This is great for arcade games where you want to continuously create enemies.
-Note that this can make it easy to overrun the world's budget at which point Create will stop working.
+ロボットを「クリエイタブル」にすると、2つのとくべつなことがおきる。
+1つめ：このロボットをクローンすると、全部のクローンが同じ頭脳を持つ。1つをかえると全部かわる。かいぞう中は、点線でつながりが見える。
+2つめ：ほかのロボットに、このロボットをプログラムごと作らせることができる。敵をどんどん出すゲームにぴったり。
+作りすぎるとワールドのリソースがすぐいっぱいになって、「作る」が動かなくなるので注意。
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-For creatables, this count limits the number that can be created during gameplay. Clones that you spread about while editing don't count, this just limits the number that can be spawned by other bots with Create while playing.
+クリエイタブルが、ゲーム中に作れる数の上限。かいぞう中においたクローンは数えない。ゲーム中にほかのロボットが「作る」で出せる数だけをせいげんする。
     </desc>
   </helpText>
   <helpText id="HoldDistance">
-    <desc>This controls how far away a "held" object is carried.</desc>
+    <desc>「持たれた」物をどのくらいはなして運ぶかを決める。</desc>
   </helpText>
   <helpText id="Bounciness">
-    <desc>This controls how bouncy a bot is when colliding the the terrain, walls, or other bots.</desc>
+    <desc>地形、カベ、ほかのロボットにぶつかったときに、どのくらいはねかえるかを決める。</desc>
   </helpText>
   <helpText id="Friction">
-    <desc>This controls how much a bot slides when colliding the the terrain, walls, or other bots.</desc>
+    <desc>地形、カベ、ほかのロボットにぶつかったときに、どのくらいすべるかを決める。</desc>
   </helpText>
 
   <helpText id="BlipDamage">
-    <desc>Controls how much damage a blip fired from this bot causes.</desc>
+    <desc>このロボットがうつブリップのダメージを決める。</desc>
   </helpText>
   <helpText id="BlipReloadTime">
     <desc>
-The blip reload time controls long after a bot fires a blip before it can fire again.
-This is measured in seconds.
+ブリップをうってから、次にうてるまでの時間を決める。
+単位は秒。
     </desc>
   </helpText>
   <helpText id="BlipRange">
-    <desc>Controls how far blips can travel before disappearing.</desc>
+    <desc>ブリップが消えるまでにとぶ距離を決める。</desc>
   </helpText>
   <helpText id="BlipSpeed">
-    <desc>Controls how fast blips fired from this bot travel.</desc>
+    <desc>このロボットがうつブリップの速さを決める。</desc>
   </helpText>
   <helpText id="BlipsInAir">
     <desc>
-Controls how many blips this bot can have in the air at once.
-Once the bot has fired this number, it can't fire again until some blips have either hit something or reached their maximum range.
+このロボットが一度に空中にとばせるブリップの数を決める。
+この数だけうつと、どれかが何かに当たるか、とどく距離のはしに行くまで、次はうてない。
     </desc>
   </helpText>
 
   <helpText id="MissileDamage">
-    <desc>Controls how many Hit Points a missile fired from this bot damages a target when hit.</desc>
+    <desc>このロボットのミサイルが当たったとき、ターゲットの体力をいくつへらすかを決める。</desc>
   </helpText>
   <helpText id="MissileReloadTime">
     <desc>
-Controls how long a bot has to wait between firing missiles.
-This is measured in seconds.
+ミサイルを次にうつまで待つ時間を決める。
+単位は秒。
     </desc>
   </helpText>
   <helpText id="MissileRange">
-    <desc>Controls how far missiles can travel before disappearing.</desc>
+    <desc>ミサイルが消えるまでにとぶ距離を決める。</desc>
   </helpText>
   <helpText id="MissileSpeed">
-    <desc>Controls how fast missiles fired from this bot travel.</desc>
+    <desc>このロボットがうつミサイルの速さを決める。</desc>
   </helpText>
   <helpText id="MissilesInAir">
     <desc>
-Controls how many missiles this bot can have in the air at once.
-Once the bot has fired this number, it can't fire again until some missiles either hit something or reach their maximum range.
+このロボットが一度に空中にとばせるミサイルの数を決める。
+この数だけうつと、どれかが何かに当たるか、とどく距離のはしに行くまで、次はうてない。
     </desc>
   </helpText>
   <helpText id="MissileSmoke">
-    <desc>Controls whether missiles fired by this bot emit smoke. Missiles with no smoke are faster to render.</desc>
+    <desc>このロボットのミサイルがけむりを出すかを決める。けむりがないほうが、速くえがける。</desc>
   </helpText>
 
   <helpText id="ShieldEffects">
-    <desc>Controls whether the shield visual effect is displayed when this bot hits something or takes damage.</desc>
+    <desc>このロボットが何かに当たったりダメージを受けたりしたとき、バリアのこうかを見せるかを決める。</desc>
   </helpText>
 
   <helpText id="Invisible">
-    <desc>Controls whether this bot is displayed at all. Can still be seen and heard by other bots.</desc>
+    <desc>このロボットを画面に出すかを決める。見えなくしても、ほかのロボットには見えるし聞こえる。</desc>
   </helpText>
 
   <helpText id="Ignored">
-    <desc>Controls whether this bot can be seen, heard and bumped by other bots. Ghost bots can still see and hear others, but can't bump them.</desc>
+    <desc>このロボットが、ほかのロボットに見えたり、聞こえたり、ぶつかったりするかを決める。ゆうれいのロボットは、ほかを見たり聞いたりできるけど、ぶつかれない。</desc>
   </helpText>
 
   <helpText id="Mute">
-    <desc>Disable all built-in sounds from this character. Programmed sounds will still play. Note that other characters will still be able to detect this character's presence by listening.</desc>
+    <desc>このキャラクターの、もともとの音を全部消す。プログラムした音は鳴る。ほかのキャラクターは、音でこのキャラクターに気づくことができる。</desc>
   </helpText>
 
   <helpText id="StayAboveWater">
-    <desc>Glide over the surface of any water. Turn this off to allow characters to fly down into the water.</desc>
+    <desc>水の上をすべるように進む。オフにすると、水の中にもぐれる。</desc>
   </helpText>
 
   <helpText id="Hearing">
-    <desc>Controls how far away this character can hear other characters. Doesn't change the actual sound the player hears.</desc>
+    <desc>このキャラクターが、どのくらい遠くの音を聞けるかを決める。プレーヤーに聞こえる音はかわらない。</desc>
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>True if bot is ghosted but still collidable with the environment.</desc>
+    <desc>ほかのロボットはこのロボットを見たり聞いたりできないけど、このロボットは物にぶつかる。</desc>
   </helpText>
   
   <helpText id="KickStrength">
-    <desc>Controls how strongly this bot kicks objects.  A stronger kick will cause the object to fly farther.</desc>
+    <desc>このロボットがキックする強さを決める。強いほど、遠くまでとぶ。</desc>
   </helpText>
   <helpText id="KickRate">
-    <desc>Controls how quickly this bot can kick a second object after kicking the first one.</desc>
+    <desc>キックしてから、次の物をキックできるまでの速さを決める。</desc>
   </helpText>
   <helpText id="ReScale">
-    <desc>Scale the bot up (larger) or down (smaller). A scale of 1.0 is normal size.</desc>
+    <desc>ロボットを大きくしたり小さくしたりする。1.0がふつうの大きさ。</desc>
   </helpText>
   <helpText id="GlowStrength">
-    <desc>Affects how bright the glow effect is for this character. Note that glowing characters do not normally cast light on other characters.</desc>
+    <desc>このキャラクターのかがやきの明るさを決める。光っていても、ふつうはほかのキャラクターを照らさない。</desc>
   </helpText>
   <helpText id="GlowLightStrength">
-    <desc>Make this object actually cast light on others when it's glowing, and set how strong the effect is.</desc>
+    <desc>光っているとき、まわりをほんとうに照らすようにして、その強さを決める。</desc>
   </helpText>
   <helpText id="GlowEmission">
-    <desc>Set how strongly the glow from this bot lights itself up.</desc>
+    <desc>このロボットの光が、自分をどのくらい明るくするかを決める。</desc>
   </helpText>
 
   <helpText id="Debug:DisplayLineOfSight">
-    <desc>When characters are programmed to wander, circle, or move away from something, this shows any barriers that are obstructing its path.</desc>
+    <desc>キャラクターが歩き回る、まわる、はなれるようにプログラムされているとき、じゃまになるしょうがいぶつを見せる。</desc>
   </helpText>
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
-    <desc>If this bot is using vision or hearing, shows which bots this bot can see and hear.</desc>
+    <desc>このロボットが見たり聞いたりしているとき、どのロボットが見えて聞こえるかを見せる。</desc>
+  </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>ロボットの上に、今のプログラムページを見せる。</desc>
   </helpText>
   <helpText id="ShowSensors">
-    <desc>Currently not implemented.</desc>
+    <desc>まだ使えません。</desc>
   </helpText>
 
   <!-- Help for World Edit Tweak Screen-->
 
   <helpText id="GlassWalls">
-    <desc>Creates an invisible barrier around the edges of your world.  This will prevent bots from falling off the edge of the world.
+    <desc>ワールドのはしに、見えないカベを作る。ロボットがワールドから落ちなくなる。
     
-The Balloon, Cloud, Jet, Light, Saucer, Blimp, Wisp and Missile can go through the glass wall.</desc>
+バルーン、クラウド、ジェット、ライト、UFO、ひこう船、ウィスプ、ミサイルは、ガラスのかべを通りぬけられる。</desc>
   </helpText>
   <helpText id="ChangeHistory">
-    <desc>Displays a history of the people who have changed this world.</desc>
+    <desc>このワールドをかえた人のりれきを見せる。</desc>
   </helpText>
   <helpText id="CameraMode">
-    <desc>Allows you to control how the camera moves when your game is running.
+    <desc>ゲーム中のカメラの動き方を決める。
     
-The Fixed Position option keeps the camera from moving at all while your game is running.  Useful for arcade style games that require an overhead view. Note that the view will be different on widescreen displays.
+「決まったいち」は、ゲーム中にカメラがまったく動かない。上から見るアーケードゲームにべんり。ワイド画面では見え方がちがうので注意。
 
-The Fixed Offset option keeps the camera a fixed distance and direction from whatever object the camera is following.  This can be the cursor or a bot.  Useful for sidescrollers.
+「きまったきょりはなれる」は、追いかける物（カーソルやロボット）から、いつも同じ距離と向きをたもつ。横スクロールのゲームにべんり。
 
-The Free option is the default and lets the camera roam free unless a bot's programming tells the camera to be in first person or to follow it.  If you're using fixed or offset camera, pressing the &lt;X&gt; button will let you set the position of the camera.
+「自由ないち」は最初のせっていで、ロボットのプログラムで自分視点や追いかけを指定しないかぎり、カメラは自由に動く。決まったいちかきまったきょりを使うときは、&lt;X&gt;ボタンでカメラのいちをセットできる。
     </desc>
   </helpText>
   <helpText id="StartingCameraPosition">
-    <desc>Controls where the camera is positioned when your game starts.  To use, move the camera to where you want it to be when the game starts, open World Settings and check the box.
-If you later want to change the position you can press &lt;x&gt; which will be put into a mode which will let you freely align the camera to whatever position you need.</desc>
+    <desc>ゲームが始まるときのカメラのいちを決める。始めたい場所にカメラを動かして、ワールドのせっていを開き、チェックを入れる。
+あとでいちをかえたいときは、&lt;x&gt;をおすと、カメラを好きないちに合わせられるモードになる。</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Controls how strongly the camera swings to be behind a user-controlled character. </desc>
+    <desc>プレーヤーがそうさするキャラクターの後ろに、カメラがもどる強さを決める。 </desc>
   </helpText>
   <helpText id="ShowCompass">
-    <desc>Lets you hide the Compass which normally appears in the lower right hand corner of the screen.  The compass is always shown during editing and is only hidden when you run your game.</desc>
+    <desc>ふつうは画面の右下に出るコンパスをかくせる。かいぞう中はいつも出ていて、ゲームを実行するときだけかくれる。</desc>
   </helpText>
   <helpText id="ShowResourceMeter">
-    <desc>Lets you hide the Resource Meter (thermometer) which normally appears on the right side of the screen.  The Resource Meter is always shown during editing and is only hidden when you run your game.</desc>
+    <desc>ふつうは画面の右に出るリソースメーター（温度計）をかくせる。かいぞう中はいつも出ていて、ゲームを実行するときだけかくれる。</desc>
   </helpText>
   <helpText id="EnableResourceLimiting">
     <desc>
-Lets you turn off the resource limiting as shown by the Resource Meter (thermometer) which normally appears on the right side of the screen.  With this option off you can add as much terrain and as many object to your world as you want.  
-WARNING:  Without this limit you may cause Kodu to run extremely slowly.  You may also exceed your system's memory and cause Kodu to crash.
+画面の右に出るリソースメーター（温度計）がしめすせいげんをオフにできる。オフにすると、地形やオブジェクトを好きなだけ足せる。
+注意：せいげんがないと、Koduがとてもおそくなることがある。パソコンのメモリーが足りなくなって、Koduが止まることもある。
   </desc>
   </helpText>
   <helpText id="WaveHeight">
-    <desc>Controls the height of the waves when you have water in your world.</desc>
+    <desc>ワールドに水があるときの、波の高さを決める。</desc>
   </helpText>
   <helpText id="WaterStrength">
-    <desc>Controls how strongly the water distorts the view.</desc>
+    <desc>水を通して見える景色が、どのくらいゆがむかを決める。</desc>
   </helpText>
   <helpText id="Sky">
-    <desc>Choose a set of background colors for your world.
-Combine the Sky and Lighting settings to help create a mood for you game.</desc>
+    <desc>ワールドの背景の色をえらぶ。
+「空の色」と「光の色」を組み合わせて、ゲームのふんいきを作ろう。</desc>
   </helpText>
   <helpText id="Lighting">
-    <desc>Choose a set of lights for your world.  If you choose a dark lighting setup then it will only be dark when you run your game.  During editing a brighter lighting setup will be used so you can still clearly see your world.
-Combine the Sky and Lighting settings to help create a mood for you game.</desc>
+    <desc>ワールドの光をえらぶ。暗い光をえらぶと、ゲームを実行したときだけ暗くなる。かいぞう中は、よく見えるように明るい光になる。
+「空の色」と「光の色」を組み合わせて、ゲームのふんいきを作ろう。</desc>
   </helpText>
   <helpText id="MinBreeze">
-    <desc>Controls the softest the breeze blows through the trees in game.</desc>
+    <desc>ゲームで木をゆらす風の、一番弱い強さを決める。</desc>
   </helpText>
   <helpText id="MaxBreeze">
-    <desc>Controls the hardest the breeze blows through the trees in game.</desc>
+    <desc>ゲームで木をゆらす風の、一番強い強さを決める。</desc>
   </helpText>
   <helpText id="PreGame">
-    <desc>Control how your game starts when you play it:
-"Nothing" just starts the game as normal, with no effect.
-"World Title" displays the name of the world for 3 seconds and then starts playing.
-"World Description" displays the name of the world and prompts the user to press &lt;a&gt; to start playing.  This uses the description you provide when you save the game.
-"Countdown" displays a 3-2-1 countdown before the game begins.  This is great for racing games.</desc>
+    <desc>ゲームの始まり方を決める。
+「なにもなし」は、そのままゲームが始まる。
+「ワールドの名前」は、ワールドの名前を3秒見せてから始まる。
+「ワールドのせつめい」は、ワールドの名前を見せて、&lt;a&gt;をおして始めるようにすすめる。ゲームをほぞんするときに書いたせつめいが使われる。
+「カウントダウン」は、ゲームの前に3-2-1とカウントする。レースゲームにぴったり。
+「せつめいとカウントダウン」は、せつめいを見せてからカウントダウンする。</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
-    <desc>When characters are following paths, this shows which waypoint each character is moving towards. Target goals show as wireframes and are colored the same as the character who is moving towards them</desc>
+    <desc>キャラクターが道すじをたどっているとき、どの道すじポイントに向かっているかを見せる。目標はワイヤーフレームで、向かっているキャラクターと同じ色で出る。</desc>
   </helpText>
   <helpText id="Debug:DisplayCollisions">
-    <desc>Shows the shapes that are used by bots and other objects to bump into each other and the ground.</desc>
+    <desc>ロボットや物が、おたがいや地面にぶつかるときに使う形を見せる。</desc>
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
-    <desc>If any bot is using vision or hearing, shows which bots they can see and hear.</desc>
+    <desc>ロボットが見たり聞いたりしているとき、どのロボットが見えて聞こえるかを見せる。</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>プログラムしたロボットの、今のプログラムページを見せる。</desc>
   </helpText>
   <helpText id="TerrainSpeed">
-    <desc>Speed factor for terrain edits. Smaller is slower, bigger is faster.</desc>
+    <desc>地形をかえる速さ。小さいとおそく、大きいと速い。</desc>
   </helpText>
   <helpText id="UIVolume">
-    <desc>Controls the volume of the UI sound effects such as menus and buttons.</desc>
+    <desc>メニューやボタンなどの、UIのこうか音の大きさ。</desc>
   </helpText>
   <helpText id="EffectsVolume">
-    <desc>Controls the volume of the effects in your game.  This includes explosions, collisions and the sounds that the bots make.</desc>
+    <desc>ゲームのこうか音の大きさ。ばくはつ、ぶつかる音、ロボットの音など。</desc>
   </helpText>
   <helpText id="MusicVolume">
-    <desc>Controls the volume of the background music you choose for your game.</desc>
+    <desc>ゲーム用にえらんだBGMの大きさ。</desc>
   </helpText>
   <helpText id="ScoreVisibility">
-    <desc>Controls how prominent the display will be for scoring events of this color.
-Off: the score won’t be displayed at all.
-Quiet: the score will be displayed in the corner, but there will be no scoring effects.
-Loud: score events will animate from their location in the game to the scoreboard.
+    <desc>この色の点数がどのくらい目立つかを決める。
+オフ：点数を出さない。
+ひかえめ：すみに点数を出すけど、こうかはない。
+ハデ：点数が、ゲームの中の場所からスコアボードへとんでいく。
     </desc>
   </helpText>
 
   <helpText id="ScorePersistence">
-    <desc>Controls whether a given score will be persisted during a NextLevel/PreviousLevel action.
-On: the score will be persisted and will maintain the same value when the new level loads
-Off: the score will be reset to zero when the new level loads
+    <desc>次のワールドや前のワールドへ行くとき、点数をひきつぐかを決める。
+オン：新しいワールドでも、点数はそのまま。
+オフ：新しいワールドで、点数は0にもどる。
     </desc>
   </helpText>
 
   <helpText id="ShowVirtualController">
-    <desc>Shows/Hides on screen virtual controller.</desc>
+    <desc>画面のバーチャルゲームパッドを出す/かくす。</desc>
   </helpText>
 
   <helpText id="GuiButtonVisibility">
     <desc>
-      Controls how the GUI buttons will display.
-      Off: the button won’t be displayed at all.
-      No Label: The button will be displayed and will have no text on it.
-      Labeled: The button will be displayed along with some text to better identify the button.
+      画面のボタンの出し方を決める。
+      オフ：ボタンを出さない。
+      ラベルなし：文字のないボタンを出す。
+      ラベルあり：わかりやすいように、文字つきのボタンを出す。
     </desc>
   </helpText>
 
   <helpText id="NextLevel">
     <desc>
-      Sets the level that will be loaded by the "Next Level" tile.  Also enables the "Previous Level" tile from that level to return the player to the current level.
+      「次のワールドへ」タイルで読みこむワールドを決める。そのワールドの「前のワールド」タイルで、今のワールドにもどれるようにもなる。
     </desc>
   </helpText>
 
   <helpText id="WaterRaise">
     <desc>
-      Raises the water under this object.
+      このオブジェクトの下の水を上げる。
     </desc>
   </helpText>
 
   <helpText id="WaterLower">
     <desc>
-      Lowers the water under this object.
+      このオブジェクトの下の水を下げる。
     </desc>
   </helpText>
   
   
   <helpText id="SetWater">
     <desc>
-      Sets the water type under this object.
+      このオブジェクトの下の水のタイプをセットする。
     </desc>
   </helpText>
 
   <!-- Help for User Options Tweak Screen-->
 
   <helpText id="ShowToolTips">
-    <desc>Allows you to turn off tool tips.</desc>
+    <desc>ツールティップスをオフにできる。</desc>
   </helpText>
 
   <helpText id="ShowHints">
-    <desc>Allows you to turn off hints.  Hints are displayed whenever the system detects a situation that might be causing a problem.
-When a hint is displayed, you are given the option of choosing to disable the hint.</desc>
+    <desc>ヒントをオフにできる。ヒントは、こまったことがおきそうなときに出る。
+ヒントが出たとき、そのヒントを出さないようにすることもできる。</desc>
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Normally when the Gamepad Tool Menu is active, the background is blurred out and you can't move the camera around.  By turning this option off, the camera will still be "live".  However, you still must select a tool before interacting with the world.
-Turning this off also means that the left stick is now used to control the camera so you must use the DPad or the Triggers to select the tool you want.</desc>
+    <desc>ふつうは、ゲームパッドのツールメニューを開くと、背景がぼやけてカメラを動かせない。これをオフにすると、カメラはそのまま動く。ただし、ワールドをさわる前にツールをえらぶ必要がある。
+オフにすると左スティックはカメラ用になるので、ツールは十字キーかトリガーでえらぶ。</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>ヘルプや画面のヒントに出るボタンの絵をえらぶ。
+「コントローラーに合わせる」は、最後に使ったコントローラーのボタンを出すので、持ちかえるとかわる。「Xbox」はいつもA、B、X、Y。「PlayStation」はいつも×、○、□、△。
+ボタンの働きはどれも同じ：×はA、○はB、□はX、△はY。</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
-    <desc>This clears the 'disabled' flag on any hints you've previously chosen to disable so that they will appear again.</desc>
+    <desc>前に出さないようにしたヒントが、また出るようになる。</desc>
   </helpText>
 
   <helpText id="ShowFramerate">
-    <desc>When enabled the current framerate (FPS) is shown in the lower left-hand corner of the screen.</desc>
+    <desc>オンにすると、今のフレームレート（FPS）を画面の左下に出す。</desc>
   </helpText>
 
   <helpText id="HelpOverlayAmount">
-    <desc>Controls the amount of help text displayed in the upper left-hand corner of the screen.</desc>
+    <desc>画面の左上に出るヘルプの文の量を決める。</desc>
   </helpText>
 
   <helpText id="Language">
-    <desc>Controls which language is used.  Kodu's translations are done by our community.  If you'd like to help translate Kodu into your language please email KoduSupport@microsoft.com for more information.</desc>
+    <desc>使う言語を決める。Koduのほんやくはコミュニティがしています。自分の言語へのほんやくを手伝いたい人は、KoduSupport@microsoft.com にメールしてね。</desc>
   </helpText>
 
   <helpText id="InvertYAxis">
-    <desc>Make pushing the stick move the bot down.</desc>
+    <desc>スティックを上にたおすと、ロボットが下に動くようにする。</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Make pushing the stick left turn the bot toward the right.</desc>
+    <desc>スティックを左にたおすと、ロボットが右に回るようにする。</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Make pushing the stick forward pitch the camera up.</desc>
+    <desc>スティックを前にたおすと、カメラが上を向くようにする。</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Make pushing the stick left rotate the camera to the right.</desc>
+    <desc>スティックを左にたおすと、カメラが右に回るようにする。</desc>
   </helpText>
 
   <helpText id="NearByDistance">
-    <desc>The range used by the Close By filter, used by the sight and hearing sensors. Units are in meters. For reference: A terrain tile is a half meter across.</desc>
+    <desc>見る・聞くセンサーの「近く」タイルが使うはんい。単位はメートル。地形タイル1つは0.5メートル。</desc>
   </helpText>
 
   <helpText id="FarAwayDistance">
-    <desc>The range used by the Far Away filter, used by the sight and hearing sensors. Units are in meters. For reference: A terrain tile is a half meter across.</desc>
+    <desc>見る・聞くセンサーの「遠く」タイルが使うはんい。単位はメートル。地形タイル1つは0.5メートル。</desc>
   </helpText>
 
   <helpText id="ShowTutorialDebug">
-    <desc>This is an aid for people creating their own tutorials.  When turned on and running a tutorial level this will display debug information overlayed on the screen.</desc>
+    <desc>自分でチュートリアルを作る人のためのもの。オンにしてチュートリアルのワールドを実行すると、画面にデバッグのじょうほうが出る。</desc>
   </helpText>
 
 </XmlHelpTextData>

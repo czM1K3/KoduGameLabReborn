@@ -3,16 +3,16 @@
 
   <overlay>
     <id>MiniHub</id>
-    <a>Dethol</a>
+    <a>Dewis</a>
     <back>Parhau</back>
-    <bottom>Gwasgwch &lt;start&gt; ar unrhyw adeg i ddychwelyd fan hyn.</bottom>
+    <bottom>Pwyswch &lt;start&gt; unrhyw bryd i ddod yn ôl yma.</bottom>
 
     <keyMouse>
-      [Enter] Detholiad
+      [Enter] Dewis
     </keyMouse>
-    <keyMouseBottom>Gwasgwch [Home] ar unrhyw adeg i ddychwelyd fan hyn.</keyMouseBottom>
+    <keyMouseBottom>Pwyswch [home] unrhyw bryd i ddod yn ôl yma.</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Tapiwch [Home] ar unrhyw adeg i ddychwelyd fan hyn.</touchBottom>
+    <touchBottom>Tapiwch [home] unrhyw bryd i ddod yn ôl yma.</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Gwasgwch   <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol.</bottom>
+    <bottom mid="false">Pwyswch &lt;back&gt; i fynd yn ôl i'r ddewislen flaenorol.</bottom>
 
-    <keyMouseBottom>Gwasgwch [Esc] i ddychwelyd i'r ddewislen blaenorol.</keyMouseBottom>
-    <touchBottom>Tapiwch fan hyn i ddychwelyd i'r ddewislen blaenorol.</touchBottom>
+    <keyMouseBottom>Pwyswch [Esc] i fynd yn ôl i'r ddewislen flaenorol.</keyMouseBottom>
+    <touchBottom>Tapiwch yma i fynd yn ôl i'r ddewislen flaenorol.</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,54 +57,55 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Gwasgu <![CDATA[<back>]]> i ddychwelyd i'r ddewislen blaenorol</bottom>
+    <bottom mid="false">Pwyswch &lt;back&gt; i fynd yn ôl i'r ddewislen flaenorol.</bottom>
 
-    <keyMouseBottom>Gwasgwch [Esc] i ddychwelyd i'r ddewislen blaenorol.</keyMouseBottom>
-    <touchBottom>Tapiwch yma i ddychwelyd i'r ddewislen flaenorol.</touchBottom>
+    <keyMouseBottom>Pwyswch [Esc] i fynd yn ôl i'r ddewislen flaenorol.</keyMouseBottom>
+    <touchBottom>Tapiwch yma i fynd yn ôl i'r ddewislen flaenorol.</touchBottom>
   </overlay>  
 
   <overlay>
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Llygoden Golygu Bas</keyMouseBottom>
+    <keyMouseBottom>Sylfaen Golygu â'r Llygoden</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Dewislen Cartref</keyMouseBottom>
+    <keyMouseBottom>Dewislen Gartref</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Dewislen Cartref</touchBottom>
+    <touchBottom>Dewislen Gartref</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Chwarae Gem</keyMouseBottom>
+    <keyMouseBottom>Chwarae'r Gêm</keyMouseBottom>
 
     <touch></touch>
-    <touchBottom>Chwarae Gem</touchBottom>
+    <touchBottom>Chwarae'r Gêm</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
 
      <keyMouse>
-      &lt;leftmouse&gt; Llusgo Tir
-      &lt;rightmouse&gt; Cylchdroi Camera
-      &lt;middlemouse&gt; Scroll Olwyn Chwyddo
-      [Tab] Ffeindio Cymeriad Nesaf
+      &lt;leftmouse&gt; Llusgo'r tir
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      &lt;middlemouse&gt; Chwyddo â'r olwyn sgrolio
+      [Tab] Canfod y cymeriad nesaf
+      [F4] Canoli'r camera
 
     </keyMouse>
-    <keyMouseBottom>Symud Camera</keyMouseBottom>
+    <keyMouseBottom>Symud y camera</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Llusgo tir
-      &lt;drag&gt; Traw Camera
-      &lt;rotate&gt; Camera Cylchdroi
+      &lt;doubleDrag&gt; Llusgo'r tir
+      &lt;drag&gt; Gogwyddo'r camera
+      &lt;rotate&gt; Cylchdroi'r camera
       &lt;pinch&gt; Chwyddo
     </touch>
-    <touchBottom>Move Camera</touchBottom>
+    <touchBottom>Symud y camera</touchBottom>
   </overlay>
   
   <overlay>
@@ -147,96 +148,105 @@
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Ychwanegu/Dewis Gwrthrych
-      &lt;rightmouse&gt; Dewisiadau
-      
+      &lt;leftmouse&gt; Ychwanegu/Dewis gwrthrych
+      &lt;rightmouse&gt; Opsiynau
+
       HelpLevelMid
-      [F3] Togl Snap i'r grid
-      [Tab] Ffeindiwch Cymeriad Nesaf
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Tab] Canfod y cymeriad nesaf
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [F4] Canoli'r camera
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Offer Gwrthrych: Ychwanegwch neu Addasu Cymeriadau a Gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Ychwanegwch Gwrthrych
-      &lt;tap&gt; Dewiswch Gwrthrych
-      &lt;drag&gt; Llusgwch Gwrthrych
+      &lt;doubleTap&gt; Ychwanegu gwrthrych
+      &lt;tap&gt; Dewis gwrthrych
+      &lt;drag&gt; Llusgo gwrthrych
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Offer Gwrthrych: Ychwanegwch neu Golygwch Cymeriadau a Gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Llusgo Gwrthrych
+      &lt;leftmouse&gt; Llusgo gwrthrych
       &lt;rightmouse&gt; Opsiynau
-      [leftarrow][rightarrow] Newid Lliw
-      
+      [leftarrow][rightarrow] Newid lliw
+      [uparrow][downarrow] Alinio G/D/Dn/Gn
+
       HelpLevelMid
-      [F3] Togl Snap i'r Grid
+      [Tab] Canfod y cymeriad nesaf
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [F4] Canoli'r camera
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
       
     </keyMouse>
-    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegu neu Golygu Cymeriadau a Gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; ychwanegu gwrthrych
-      &lt;tap&gt; dewis gwrthrych
-      &lt;drag&gt; llusgo gwrthrych
-      &lt;touchHold&gt; opsiynau
-      &lt;rotate&gt; cylchdroi gwrthrych      &lt;pinch&gt; graddio gwrthrych   
+      &lt;doubleTap&gt; Ychwanegu gwrthrych
+      &lt;tap&gt; Dewis gwrthrych
+      &lt;drag&gt; Llusgo gwrthrych
+      &lt;touchHold&gt; Opsiynau
+      &lt;rotate&gt; Cylchdroi gwrthrych
+      &lt;pinch&gt; Newid maint gwrthrych   
     </touch>
-    <touchBottom>Teclyn Gwrthrych: Ychwanegu neu Golygu Cymeriadau a Gwrthrychau</touchBottom>    
+    <touchBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; llusgo gwrthrych
+      &lt;leftmouse&gt; Llusgo gwrthrych
       &lt;rightmouse&gt; Opsiynau
-      [leftarrow][rightarrow] Newid Lliw
-      [uparrow][downarrow] newid math coeden
-      
+      [leftarrow][rightarrow] Newid lliw
+      [uparrow][downarrow] Newid math o goeden
+
       HelpLevelMid
-      [F3] toggle snap i grid
-      [Space] symud camera
-      [Home] dewislen cartref
-      [Esc] rhedeg
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegwch neu golygwch Cymeriadau a Gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; ychwanegu gwrthrych
-      &lt;tap&gt; dewis gwrthrych
-      &lt;drag&gt; llusgo gwrthrych
-      &lt;touchHold&gt; opsiynau
-      &lt;rotate&gt; cylchdroi gwrthrych      &lt;pinch&gt; graddio gwrthrych   
+      &lt;doubleTap&gt; Ychwanegu gwrthrych
+      &lt;tap&gt; Dewis gwrthrych
+      &lt;drag&gt; Llusgo gwrthrych
+      &lt;touchHold&gt; Opsiynau
+      &lt;rotate&gt; Cylchdroi gwrthrych
+      &lt;pinch&gt; Newid maint gwrthrych   
     </touch>
-    <touchBottom>teclyn gwrthrych: ychwanegu neu golygu cymeriadau a gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; llusgo cnap neu ymyl
-      &lt;drag&gt; opsiynau
-      [Shift] actio ar llwybr llawn
-      
+      &lt;leftmouse&gt; Llusgo nod neu ymyl
+      &lt;rightmouse&gt; Opsiynau
+      [Shift] Gweithredu ar y llwybr cyfan
+
       HelpLevelMid
-      [Space] symud camera
-      [Home] dewislen cartref
-      [Esc] rhedeg
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Addasu Llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Dethol nod neu ymyl
+      &lt;tap&gt; Dewis nod neu ymyl
       &lt;drag&gt; Llusgo nod neu ymyl
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Teclyn Llwybr: Ychwanegu neu Addasu Llwybrau</touchBottom>
+    <touchBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</touchBottom>
   </overlay>
 
   <overlay>
@@ -245,21 +255,21 @@
     <keyMouse>
       &lt;leftmouse&gt; Llusgo nod neu ymyl
       &lt;rightmouse&gt; Opsiynau
-      [Shift] Actio ar llwybr Llawn
-      
+      [Shift] Gweithredu ar y llwybr cyfan
+
       HelpLevelMid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Addasu Llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Dethol Llwybr
-      &lt;drag&gt; Llusgo Llwybr
+      &lt;tap&gt; Dewis llwybr
+      &lt;drag&gt; Llusgo llwybr
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau (Actio ar Llwybr)</touchBottom>
+    <touchBottom>Teclyn Llwybr: Ychwanegu neu Olygu (ar y llwybr)</touchBottom>
   </overlay>
 
   <overlay>
@@ -267,109 +277,109 @@
     <keyMouse>
       &lt;leftmouse&gt; Llusgo nod neu ymyl
       &lt;rightmouse&gt; Opsiynau
-      [Shift] Actio ar llwybr Llawn
-      
+      [Shift] Gweithredu ar y llwybr cyfan
+
       HelpLevelMid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Arf Llwybr: Ychwanegu neu Golygu Llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Ychwanegu nod neu cysylltu gyda nod
+      &lt;tap&gt; Ychwanegu nod neu gysylltu â nod
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Ychwanegu Llwybrau</touchBottom>
+    <touchBottom>Teclyn Llwybr: Ychwanegu Llwybrau</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeletePath</id>
     <touch>
-      &lt;tap&gt; Dileu Llwybr Llawn
+      &lt;tap&gt; Dileu'r llwybr cyfan
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybrau: Dileu Llwybrau</touchBottom>
+    <touchBottom>Teclyn Llwybr: Dileu Llwybrau</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-      &lt;tap&gt; Dileu Nod
+      &lt;tap&gt; Dileu nod
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Dileu Nodau</touchBottom>
+    <touchBottom>Teclyn Llwybr: Dileu Nodau</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Llusgo Nod
+      &lt;leftmouse&gt; Llusgo nod
       &lt;rightmouse&gt; Opsiynau
-      [Shift] Actio ar Llwybr Llawn
-      [LeftArrow][RightArrow] Newid Lliw
-      [UpArrow][Downarrow] Newid Arddull Llwybr
-      
+      [Shift] Gweithredu ar y llwybr cyfan
+      [leftarrow][rightarrow] Newid lliw
+      [uparrow][downarrow] Newid arddull y llwybr
+
       HelpLevelMid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Dethol Nod
-      &lt;drag&gt; Llusgo Nod
+      &lt;tap&gt; Dewis nod
+      &lt;drag&gt; Llusgo nod
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</touchBottom>
+    <touchBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt;Llysgu Ymyl
-      &lt;rightmouse&gt;Opsiynau
-      [Shift] Actio ar Llwybr Llawn
-      [Leftarrow][Rightarrow] Newid Lliw
-      
+      &lt;leftmouse&gt; Llusgo ymyl
+      &lt;rightmouse&gt; Opsiynau
+      [Shift] Gweithredu ar y llwybr cyfan
+      [leftarrow][rightarrow] Newid lliw
+
       HelpLevelMid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Dethol Ymyl
-      &lt;drag&gt;Llusgo Ymyl
+      &lt;tap&gt; Dewis ymyl
+      &lt;drag&gt; Llusgo ymyl
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</touchBottom>    
+    <touchBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</touchBottom>    
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt;Llusgo Llwybr
+      &lt;leftmouse&gt; Llusgo llwybr
       &lt;rightmouse&gt; Opsiynau
-      [Shift] Actio ar Llwybr Llawn
-      [Leftarrow][Rightarrow] Newid Lliw
-      
+      [Shift] Gweithredu ar y llwybr cyfan
+      [leftarrow][rightarrow] Newid lliw
+
       HelpLevelMid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; dethol llwybr
-      &lt;drag&gt; Llusgo Llwybr
+      &lt;tap&gt; Dewis llwybr
+      &lt;drag&gt; Llusgo llwybr
       &lt;touchHold&gt; Opsiynau
     </touch>
-    <touchBottom>Arf Llwybr: Ychwanegu neu golygu llwybrau</touchBottom>    
+    <touchBottom>Teclyn Llwybr: Ychwanegu neu Olygu Llwybrau</touchBottom>    
   </overlay>
 
 
@@ -377,242 +387,243 @@
     <id>MouseEditTerrainPaint</id>
 
     <keyMouse>
-      &lt;leftmouse&gt;Peintio ac Ychwannegu deunydd
-      [Shift]+&lt;leftmouse&gt;Peintio Deunydd
-      [Ctrl]+&lt;rightmouse&gt; Ychwannegu Deunydd
+      &lt;leftmouse&gt; Peintio ac ychwanegu deunydd
+      [Shift] +&lt;leftmouse&gt; Peintio deunydd
+      [Ctrl] +&lt;leftmouse&gt; Ychwanegu deunydd
       &lt;rightmouse&gt; Dileu
-      
-      [Leftarrow][Rightarrow] Newid Maint Brwsh
-      
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+
       HelpLevelMid
-      [Alt] Dewis Deunydd O Dir
-      [F3]togl clec i grid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Alt] Codi deunydd o'r tir
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Brwsh llawr: paint, Ychwannegu, neu dileu llawr</keyMouseBottom>
+    <keyMouseBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt;cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;drag&gt; Symud Brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Symud y brwsh
     </touch>
-    <touchBottom>Brwsh llawr: paint, Ychwannegu, neu dileu llawr</touchBottom>
+    <touchBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt;cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;drag&gt; Ychwannegu a peintio Deunydd(Llyfn)
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Ychwanegu a pheintio deunydd (llyfn)
     </touch>
-    <touchBottom>BrwshLlawr:Ychwannegu a peintio Llawr(Llyfn)</touchBottom>
+    <touchBottom>Brwsh Tir: Ychwanegu a Pheintio Tir (Llyfn)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt;cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;drag&gt; Ychwannegu a peintio Deunydd(Ciwbig)
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Ychwanegu a pheintio deunydd (ciwbig)
     </touch>
-    <touchBottom>BrwshLlawr:Ychwannegu a peintio Llawr(Ciwbig)</touchBottom>
+    <touchBottom>Brwsh Tir: Ychwanegu a Pheintio Tir (Ciwbig)</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt;cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;drag&gt; diddymu llawr
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Tynnu tir
     </touch>
-    <touchBottom>Brwsh Tir: Cael Gwared o dir </touchBottom>
+    <touchBottom>Brwsh Tir: Tynnu Tir </touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Peintio ac Ychwanegu Deunydd
-      [Shift]+&lt;leftmouse&gt; Peintio Deunydd
-      [Ctrl]+&lt;leftmouse&gt; Ychwanegu Deunydd
+      &lt;leftmouse&gt; Peintio ac ychwanegu deunydd
+      [Shift] +&lt;leftmouse&gt; Peintio deunydd
+      [Ctrl] +&lt;leftmouse&gt; Ychwanegu deunydd
       &lt;rightmouse&gt; Dileu
-      
-      [leftarrow][rightarrow] Newid Maint Brwsh
-      [uparrow] Math: Ciwbaidd
-      [downarrow] Math: Llyfn
-      
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+      [uparrow] Arddull: Ciwbig
+      [downarrow] Arddull: Llyfn
+
       HelpLevelMid
-      [Alt] Tewis Deunydd O'r Tirwedd
-      [F3] TorriTogliGrid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [Alt] Codi deunydd o'r tir
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Brwsh Tir: Peintio, Ychwanegu, neu Dileu Tir</keyMouseBottom>
+    <keyMouseBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Maint Brwsh
-      &lt;drag&gt; Peintio ac Ychwanegu Deunydd
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
+      &lt;drag&gt; Peintio ac ychwanegu deunydd
     </touch>
-    <touchBottom>Brwsh Tir: Peintio, Ychwanegu, neu Dileu Tir</touchBottom>    
+    <touchBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</touchBottom>    
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Cynyddu Tirwedd
-      &lt;middlemouse&gt; Tirwedd Llyfn
-      &lt;rightmouse&gt; Lleihau Tirwedd
-      
-      [Leftarrow][Rightarrow] Newid Maint Brwsh
-      
+      &lt;leftmouse&gt; Codi'r tir
+      &lt;middlemouse&gt; Llyfnhau'r tir
+      &lt;rightmouse&gt; Gostwng y tir
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+
       HelpLevelMid
-      [F3] Torriad Togl i Grid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>i fyny/Lawr:Creu Brynau neu Cwm</keyMouseBottom>
+    <keyMouseBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;tap&gt; Symud Brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
     </touch>
-    <touchBottom>i fyny/Lawr:Creu Brynau neu Cwm</touchBottom>    
+    <touchBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</touchBottom>    
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;drag&gt; Cynyddu Tirwedd
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Codi'r tir
     </touch>
-    <touchBottom>i fyny/Lawr:Creu Brynau neu Cwm</touchBottom>
+    <touchBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;drag&gt; Lleihau Tirwedd
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Gostwng y tir
     </touch>
-    <touchBottom>I Fyny/Lawr: Creuwch Bryn neu Cymoedd</touchBottom>
+    <touchBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Gwneud yn llyfn
-      &lt;middlemouse&gt; Tirwedd Llyfn
-      &lt;rightmouse&gt; Creu'n Hafal
-      
-      [Leftarrow][Rightarrow] Newid Maint Brwsh
-      
+      &lt;leftmouse&gt; Llyfnhau
+      &lt;middlemouse&gt; Llyfnhau'r tir
+      &lt;rightmouse&gt; Gwastatáu
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+
       HelpLevelMid
-      [F3] Torriad Togl i Grid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Gwastadhau: Gwneud yr tir yn lyfn neu'n hafal</keyMouseBottom>
+    <keyMouseBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;tap&gt; Symud Brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
     </touch>
-    <touchBottom>Gwastadhau: Gwneud yr tir yn lyfn neu'n lefel</touchBottom>
+    <touchBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;drag&gt; Tirwedd Gwastad
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Gwastatáu'r tir
     </touch>
-    <touchBottom>Gwastadhau: Gwneud yr tir yn lyfn neu'n lefel</touchBottom>
+    <touchBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Cynyddu Maint Brwsh
-      &lt;brushSmaller&gt; Gostwng Mainy Brwsh
-      &lt;drag&gt; Tirwedd Llyfn
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;drag&gt; Llyfnhau'r tir
     </touch>
-    <touchBottom>Gwastadhau: Gwneud yr tir yn lyfn neu'n lefel</touchBottom>
+    <touchBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt;Creu'n pigog 
-      &lt;middlemouse&gt; Tir Llyfn
-      &lt;rightmouse&gt; Creu'n mynyddig
-      
-      [Leftarrow][Rightarrow] Newid Maint Brwsh 
-      
+      &lt;leftmouse&gt; Gwneud yn bigog
+      &lt;middlemouse&gt; Llyfnhau'r tir
+      &lt;rightmouse&gt; Gwneud yn fryniog
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+
       HelpLevelMid
-      [F3] Togl Clipio i Rid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
-      [Esc]Rhedeg
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Garwhau: Creuwch dir Pigog neu Mynyddig</keyMouseBottom>
+    <keyMouseBottom>Garwhau: Creu Tir Pigog neu Fryniog</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Symudwch y Brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
     </touch>
-    <touchBottom>Garwhau: Creuwch Dir Pigog neu Mynyddig</touchBottom>
+    <touchBottom>Garwhau: Creu Tir Pigog neu Fryniog</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Llyfnhewch y Tir
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Llyfnhau'r tir
     </touch>
-    <touchBottom>Garwhau: Creuwch Dir Pigog neu Mynyddig</touchBottom>
+    <touchBottom>Garwhau: Creu Tir Pigog neu Fryniog</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Gwnewch yn Fynyddig
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Gwneud yn fryniog
     </touch>
-    <touchBottom>Garwhau: Creuwch dir Pigog neu Mynyddig</touchBottom>
+    <touchBottom>Garwhau: Creu Tir Pigog neu Fryniog</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Gwnewch yn Bigog
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Gwneud yn bigog
     </touch>
-    <touchBottom>Garwhau: Creuwch dir Pigog neu Mynyddig</touchBottom>
+    <touchBottom>Garwhau: Creu Tir Pigog neu Fryniog</touchBottom>
   </overlay>
   
 
@@ -620,79 +631,79 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Codwch y Dwr
-      &lt;middlemouse&gt; Newid Lliw y Dwr
-      &lt;rightmouse&gt; Gostyngwch y Dwr
-      
-      LefelCymorthCanolig
-      [F3] Togl Clec i Grid
-      [Space] Symud Camera
-      [Home] Dewislen Cartref
+      &lt;leftmouse&gt; Codi'r dŵr
+      &lt;middlemouse&gt; Newid lliw'r dŵr
+      &lt;rightmouse&gt; Gostwng y dŵr
+
+      HelpLevelMid
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
       [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>Teclyn Dwr: Ychwanegwch, Diddymwch, neu Arliwiwch Dwr</keyMouseBottom>
+    <keyMouseBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Symudwch y Brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
     </touch>
-    <touchBottom>Teclyn Dwr: Ychwanegwch, Diddymwch, neu Arliwiwch Dwr</touchBottom>
+    <touchBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Codwch y Dwr
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Codi'r dŵr
     </touch>
-    <touchBottom>Teclyn Dwr: Ychwanegwch, Diddymwch, neu Arliwiwch Dwr</touchBottom>
+    <touchBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Cynnyddwch Maint y Brwsh
-      &lt;brushSmaller&gt; Gostyngwch Maint y Brwsh
-      &lt;tap&gt; Gostyngwch y Dwr
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Gostwng y dŵr
     </touch>
-    <touchBottom>Teclyn Dwr: Ychwanegwch, Dileuwch, neu arliwiwch y dwr</touchBottom>
+    <touchBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Dileu 
-      &lt;rightmouse&gt; Dim byd yma, symud ymlaen. 
-      
-      [leftarrow][rightarrow] newid mint brwsh 
-      
-      lefelcymorthconolig
-      [F3] togl clec i grid
-      [Space] symud camera
-      [Home] dewislen cartref
-      [Esc] rhedeg
+      &lt;leftmouse&gt; Dileu
+      &lt;rightmouse&gt; Dim byd yma, ymlaen â ni.
+
+      [leftarrow][rightarrow] Newid maint y brwsh
+
+      HelpLevelMid
+      [F3] Snapio i'r grid ymlaen/diffodd
+      [Space] Symud y camera
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>offeryn dileu: defnyddio brwsh i dileu gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;tap&gt; symud brwsh
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Symud y brwsh
     </touch>
-    <touchBottom>offeryn dileu: defnyddio brwsh i dileu gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; cynnyddu maint brwsh
-      &lt;brushSmaller&gt; gostyngiad maint brwsh
-      &lt;tap&gt; dileu gwrthrychau
+      &lt;brushBigger&gt; Brwsh mwy
+      &lt;brushSmaller&gt; Brwsh llai
+      &lt;tap&gt; Dileu gwrthrychau
     </touch>
-    <touchBottom>offeryn dileu: defnyddio brwsh i dileu gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</touchBottom>
   </overlay>
   
 
@@ -700,527 +711,529 @@
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      newid gosodiadau'r byd
-      
-      lefelcymorthcanolig
-      [Home]dewislen gartref
-      [Esc] rhedeg
+      Newid Gosodiadau'r Byd
+
+      HelpLevelMid
+      [Home] Dewislen Gartref
+      [Esc] Rhedeg
     </keyMouse>
-    <keyMouseBottom>newid gosodiadau'r byd</keyMouseBottom>
-    <touchBottom>Newid Gosodiadau Byd</touchBottom>
+    <keyMouseBottom>Newid Gosodiadau'r Byd</keyMouseBottom>
+    <touchBottom>Newid Gosodiadau'r Byd</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditSlider</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] newid gwerth
-      [Esc] derbyn
+      [leftarrow][rightarrow] Newid gwerth
+      [Esc] Derbyn
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>ToolMenu</id>
     <!-- Placeholder, should not be seen. -->
-    <back>Rhedeg y gem</back>
+    <back>Rhedeg y gêm</back>
     <y></y>
     <x></x>
     <b></b>
-    <a>dewid offeryn</a>
-    <leftStick>symud rhedwr</leftStick>
-    <rightStick>orbit camera</rightStick>
-    <dpadHorizontal>newid detholiad</dpadHorizontal>
-    <leftShoulder>chwyddo allan</leftShoulder>
-    <rightShoulder>chwyddo mewn</rightShoulder>
+    <a>Dewis teclyn</a>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
   <overlay>
     <id>ToolMenuRunSim</id>
-    <back>rhedeg gem</back>
-    <start>dewislen gartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>chwarae gem</a>
-    <leftStick mid="false">Symud Cyrchwr</leftStick>
-    <rightStick mid="false">orbit camera</rightStick>
+    <a>Chwarae'r Gêm</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
 
-    <dpadHorizontal>newid detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">chwyddo mewn</rightShoulder>
-    <bottom>Chwarae gem</bottom>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Chwarae'r Gêm</bottom>
 
     <keyMouse>
-      [Esc] rhedeg
-      [Home] dewislen cartref
-      lefelcymorthcanolig
-      &lt;leftmouse&gt; symud camera
-      &lt;rightmouse&gt; orbit camera
+      [Esc] Rhedeg
+      [Home] Dewislen Gartref
+      HelpLevelMid
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
     </keyMouse>
-    <keyMouseBottom>Chwarae gem</keyMouseBottom>
-    <touchBottom>Chwarae gem</touchBottom>
+    <keyMouseBottom>Chwarae'r Gêm</keyMouseBottom>
+    <touchBottom>Chwarae'r Gêm</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
-    <back>Rhedeg Gem</back>
-    <start>Dewislen Cartref </start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref </start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewislen Cartref</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
+    <a>Dewislen Gartref</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
 
-    <dpadHorizontal>Newid Dewisiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Dewislen Cartref</bottom>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Dewislen Gartref</bottom>
 
     <keyMouse>
-      [Esc] rhedeg
-      [Home] Prif Ddewislen
-      HelpLefelMid
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Camera Cylchdro                                             
+      [Esc] Rhedeg
+      [Home] Dewislen Gartref
+      HelpLevelMid
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                             
     </keyMouse>
-    <keyMouseBottom>Chwarae gem</keyMouseBottom>
-    <touchBottom>Chwarae gem</touchBottom>
+    <keyMouseBottom>Chwarae'r Gêm</keyMouseBottom>
+    <touchBottom>Chwarae'r Gêm</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newidwch eich detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Teclyn Gwrthrych: Ychwanegwch neu golygwch Cymeriadau a Gwrthrychau</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch Camera
-      &lt;rightmouse&gt; Cylchdro Camera
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
     </keyMouse>
-    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegwch neu golygwch Cymeriadau a Gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</keyMouseBottom>
 
-    <touchBottom>Teclyn Gwrthrych: Ychwanegwch neu golygwch Cymeriadau a Gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Gwrthrych: Ychwanegu neu Olygu Cymeriadau a Gwrthrychau</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newid Dewis</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo Mewn</rightShoulder>
-    <bottom>Dileuwch Declyn: Defnyddiwch frwsh i Ddileu Gwrthrychau</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera                                                                    
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                                                    
     </keyMouse>
-    <keyMouseBottom>Dileuwch Declyn: Defnyddiwch frwsh i Ddileu Gwrthrychau</keyMouseBottom>
+    <keyMouseBottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</keyMouseBottom>
 
-    <touchBottom>Dileuwch Declyn: Defnyddiwch frwsh i Ddileu Gwrthrychau</touchBottom>
+    <touchBottom>Teclyn Dileu: Clirio Gwrthrychau â Brwsh</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newidwch eich detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Few</rightShoulder>
-    <bottom>Gwastadau: Gwnewch y Llawr yn Llyfn neu ar Lefel</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera                                                                      
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                                                      
     </keyMouse>
-    <keyMouseBottom>Gwastadau: Gwnewch y Llawr yn Llyfn neu ar Lefel</keyMouseBottom>
+    <keyMouseBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</keyMouseBottom>
 
-    <touchBottom>Gwastadau: Gwnewch y Llawr yn Llyfn neu ar Lefel</touchBottom>
+    <touchBottom>Gwastatáu: Gwneud Tir yn Llyfn neu Wastad</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartred</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdroi'r Camera</rightStick>
-    <dpadHorizontal>Chwyddo Allan</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Brwsh Tir: Adiwch a dileuwch y tir</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Brwsh Tir: Ychwanegu a thynnu tir</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch Camera
-      &lt;rightmouse&gt; Cylchdro Camera                                                                      
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                                                      
     </keyMouse>
-    <keyMouseBottom>Brwsh Tir: Paentiwch, Ychwanegwch neu Dileuwch y tir</keyMouseBottom>
+    <keyMouseBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</keyMouseBottom>
 
-    <touchBottom>Brwsh Tir: Paentiwch, Ychwanegwch neu Dileuwch y tir</touchBottom>
+    <touchBottom>Brwsh Tir: Peintio, Ychwanegu neu Ddileu Tir</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>newid detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Garwhau: Creuwch Dir Pigog neu Mynyddig</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Garwhau: Creu Tir Pigog neu Fryniog</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera                                                                     
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                                                     
     </keyMouse>
-    <keyMouseBottom>Garwhau: Creuwch Dir Pigog neu Mynyddig</keyMouseBottom>
+    <keyMouseBottom>Garwhau: Creu Tir Pigog neu Fryniog</keyMouseBottom>
 
-    <touchBottom>Garwhau: Creuwch Dir Pigog neu Mynyddig</touchBottom>
+    <touchBottom>Garwhau: Creu Tir Pigog neu Fryniog</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symud Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newidwch eich detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>I Fyny/Lawr: Creuwch Bryn neu Cymoedd</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] Dewislen Cartref
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera                                                                      
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera                                                                      
     </keyMouse>
-    <keyMouseBottom>I Fyny/Lawr: Creuwch Bryn neu Cymoedd</keyMouseBottom>
+    <keyMouseBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</keyMouseBottom>
 
-    <touchBottom>I Fyny/Lawr: Creuwch Bryn neu Cymoedd</touchBottom>
+    <touchBottom>I Fyny/Lawr: Creu Bryniau neu Gymoedd</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symud Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newidwch eich detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Teclyn Dwr: Ychwanegwch, Dileuwch, neu arliwiwch y dwr</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</bottom>
 
     <keyMouse>
-      [Esc]Rhedeg
-      [Home] HomeMenu] &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera
+      [Esc] Rhedeg
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
     </keyMouse>
-    <keyMouseBottom>Teclyn Dwr: Ychwanegwch, Dileuwch, neu arliwiwch y dwr</keyMouseBottom>
+    <keyMouseBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</keyMouseBottom>
 
-    <touchBottom>Teclyn Dwr: Ychwanegwch, Dileuwch, neu arliwiwch y dwr</touchBottom>
+    <touchBottom>Teclyn Dŵr: Ychwanegu, Tynnu neu Liwio Dŵr</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
-    <back>Rhedeg y Gem</back>
-    <start>Dewislen Cartref</start>
+    <back>Rhedeg y gêm</back>
+    <start>Dewislen Gartref</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Dewiswch Declyn</a>
-    <leftStick mid="false">Symudwch y Cyrchwr</leftStick>
-    <rightStick mid="false">Cylchdro Camera</rightStick>
-    <dpadHorizontal>Newidwch eich detholiad</dpadHorizontal>
-    <leftShoulder mid="false">Chwyddo Allan</leftShoulder>
-    <rightShoulder mid="false">Chwyddo i Fewn</rightShoulder>
-    <bottom>Newid Gosodiadau Byd</bottom>
+    <a>Dewis teclyn</a>
+    <leftStick mid="false">Symud y cyrchwr</leftStick>
+    <rightStick mid="false">Cylchdroi'r camera</rightStick>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+    <leftShoulder mid="false">Chwyddo allan</leftShoulder>
+    <rightShoulder mid="false">Chwyddo mewn</rightShoulder>
+    <bottom>Newid Gosodiadau'r Byd</bottom>
 
     <keyMouse>
       [Esc] Rhedeg
-      [Home] HomeMenu] &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera
+      [Home] Dewislen Gartref
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
     </keyMouse>
-    <keyMouseBottom>Newid Gosodiadau Byd</keyMouseBottom>
+    <keyMouseBottom>Newid Gosodiadau'r Byd</keyMouseBottom>
 
-    <touchBottom>Newid Gosodiadau Byd</touchBottom>
+    <touchBottom>Newid Gosodiadau'r Byd</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Derbyniwch a Newidwch i Ddewisydd y Defnydd</y>
-    <b>Dileu </b>
-    <a>Dewiswch Frwsh</a>
-    <leftTrigger>Brwsh Blaenorol</leftTrigger>
-    <rightTrigger>Brwsh Nesaf </rightTrigger>
-    <bottom>Brwsh Sgwar</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo </b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf </rightTrigger>
+    <bottom>Brwsh sgwâr</bottom>
 
     <keyMouse>
-      [Y] Derbyniwch a Newidwch i Ddewisydd Defnydd
-      [leftarrow][rightarrow] Newidwch y Brwsh
-      [Enter] Dewiswch Frwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>Brwsh Sgwar</keyMouseBottom>
+    <keyMouseBottom>Brwsh sgwâr</keyMouseBottom>
 
-    <touchBottom>Brwsh Sgwar</touchBottom>
+    <touchBottom>Brwsh sgwâr</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Cytunwch ac Newid i'r Dewisydd Deunydd</y>
-    <b>Diddymu </b>
-    <a>Cytuno</a>
-    <leftTrigger>Brwsh Blaenorol</leftTrigger>
-    <rightTrigger>Brwsh Nesaf </rightTrigger>
-    <bottom>Brwsh Sgwar Llinol</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo </b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf </rightTrigger>
+    <bottom>Brwsh sgwâr llinol</bottom>
 
     <keyMouse>
-      [Y] Derbyniwch a Newidwch i Ddewisydd Defnydd
-      [leftarrow][rightarrow] Newidwch y Brwsh
-      [Enter] Dewiswch Frwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh sgwar llinol</keyMouseBottom>
+    <keyMouseBottom>Brwsh sgwâr llinol</keyMouseBottom>
 
-    <touchBottom>brwsh sgwar llinol</touchBottom>
+    <touchBottom>Brwsh sgwâr llinol</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Derbyn a Newid i Ddewisydd Deunydd</y>
-    <b>canslo</b>
-    <a>dewis brwsh</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn caled</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo</b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn caled</bottom>
 
     <keyMouse>
-      [Y] derbyn a newid i gadwyr defnydd
-      [leftarrow][rightarrow]newid brwsh
-      [Enter]dewis brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh crwn caled</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn caled</keyMouseBottom>
 
-    <touchBottom>brwsh crwn caled</touchBottom>
+    <touchBottom>Brwsh crwn caled</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>Cytunwch ac Newid i'r Dewisydd Deunydd</y>
-    <b>Diddymu </b>
-    <a>Cytuno</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn canoling</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo </b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn canolig</bottom>
 
     <keyMouse>
-      [Y] derbyn a newid i gadwyr defnydd
-      [leftarrow][rightarrow]newid brwsh
-      [Enter]dewis brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh crwn canoling</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn canolig</keyMouseBottom>
 
-    <touchBottom>brwsh crwn canoling</touchBottom>
+    <touchBottom>Brwsh crwn canolig</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>Derbyn a Newid i Ddewisydd Deunydd</y>
-    <b>canslo</b>
-    <a>dewis brwsh</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn meddal</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo</b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn meddal</bottom>
 
     <keyMouse>
-      [Y] derbyn a newid i gadwyr defnydd
-      [leftarrow][rightarrow]newid brwsh
-      [Enter]dewis brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh crwn meddal</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn meddal</keyMouseBottom>
 
-    <touchBottom>brwsh crwn meddal</touchBottom>
+    <touchBottom>Brwsh crwn meddal</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Derbyn a Newid i Ddewisydd Deunydd</y>
-    <b>canslo</b>
-    <a>dewis brwsh</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn caled llinol</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo</b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn caled llinol</bottom>
 
     <keyMouse>
-      [Y] derbyn a newid i gadwyr defnydd
-      [leftarrow][rightarrow]newid brwsh
-      [Enter]dewis brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh crwn caled llinol</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn caled llinol</keyMouseBottom>
 
-    <touchBottom>brwsh crwn caled llinol</touchBottom>
+    <touchBottom>Brwsh crwn caled llinol</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Derbyn a Newid i Codwyr Deunydd</y>
-    <b>canslo</b>
-    <a>dewis brwsh</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn canolig llinol</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo</b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn canolig llinol</bottom>
 
     <keyMouse>
-      [Y] derbyn a newid i gadwyr defnydd
-      [leftarrow][rightarrow]newid brwsh
-      [Enter]dewis brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>brwsh crwn canolig llinol</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn canolig llinol</keyMouseBottom>
 
-    <touchBottom>brwsh crwn canolig llinol</touchBottom>
+    <touchBottom>Brwsh crwn canolig llinol</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>Derbyn a Newid i Codwyr Deunydd</y>
-    <b>canslo</b>
-    <a>dewis brwsh</a>
-    <leftTrigger>brwsh blaenorol</leftTrigger>
-    <rightTrigger>brwsh nesaf</rightTrigger>
-    <bottom>brwsh crwn meddal llinol</bottom>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
+    <b>Canslo</b>
+    <a>Dewis brwsh</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh crwn meddal llinol</bottom>
 
     <keyMouse>
-      [Y] Derbyn a Newid i Ddewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>Brwsh meddal Unionlin</keyMouseBottom>
+    <keyMouseBottom>Brwsh crwn meddal llinol</keyMouseBottom>
 
-    <touchBottom>Brwsh meddal Unionlin</touchBottom>
+    <touchBottom>Brwsh crwn meddal llinol</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>Derbyn a Newid i Ddewisydd Deunydd</y>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
     <b>Canslo</b>
     <a>Dewis brwsh</a>
-    <leftTrigger>Brwsh Diwethaf</leftTrigger>
-    <rightTrigger>Brwsh Nesaf</rightTrigger>
-    <bottom>Brwsh Brith</bottom>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh brith</bottom>
 
     <keyMouse>
-      [Y] Derbyn a Newid i Ddewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>Brwsh Brith</keyMouseBottom>
+    <keyMouseBottom>Brwsh brith</keyMouseBottom>
 
-    <touchBottom>Brwsh Brith</touchBottom>
+    <touchBottom>Brwsh brith</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Derbyn, a newid i Ddewisydd Deunydd</y>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
     <b>Canslo</b>
     <a>Dewis brwsh</a>
-    <leftTrigger>Brwsh Diwethaf</leftTrigger>
-    <rightTrigger>Brwsh Nesaf</rightTrigger>
-    <bottom>Brwsh Brith Unionlin</bottom>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh brith llinol</bottom>
 
     <keyMouse>
-      [Y] Derbyn a Newid i Ddewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>Brwsh Brith Unionlin</keyMouseBottom>
+    <keyMouseBottom>Brwsh brith llinol</keyMouseBottom>
 
-    <touchBottom>Brwsh Brith Unionlin</touchBottom>
+    <touchBottom>Brwsh brith llinol</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Derbyn, a newid i Ddewisydd Deunydd</y>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
     <b>Canslo</b>
     <a>Dewis brwsh</a>
-    <leftTrigger>Brwsh Diwethaf</leftTrigger>
-    <rightTrigger>Brwsh Nesaf</rightTrigger>
-    <bottom>Brwsh Hud</bottom>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Brwsh hud</bottom>
 
     <keyMouse>
-      [Y] Derbyn a Newid i Ddewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
-    <keyMouseBottom>Brwsh Hud</keyMouseBottom>
+    <keyMouseBottom>Brwsh hud</keyMouseBottom>
 
-    <touchBottom>Brwsh Hud</touchBottom>
+    <touchBottom>Brwsh hud</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>CameraSetMode</id>
     <a>Derbyn</a>
-    <bottom>Symud y camera I'r safle a hoffwch, yna gwasgwch &lt;A&gt;</bottom>
+    <bottom>Symudwch y camera i'r safle dymunol, yna pwyswch &lt;A&gt;</bottom>
 
     <keyMouse>
       [Enter] Derbyn
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdroi Camera
-      [PgUp][PgDn] Chwyddo i mewn\Allan
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
     </keyMouse>
-    <keyMouseBottom>Symud y camera I'r safle a hoffwch, yna gwasgwch [Enter]</keyMouseBottom>
+    <keyMouseBottom>Symudwch y camera i'r safle dymunol, yna pwyswch [Enter]</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; Llusgo Tir
-      &lt;drag&gt; gosod Camera
-      &lt;rotate&gt;Cylchdroi Camera
-      &lt;pinch&gt;Chwyddo
+      &lt;doubleDrag&gt; Llusgo'r tir
+      &lt;drag&gt; Gogwyddo'r camera
+      &lt;rotate&gt; Cylchdroi'r camera
+      &lt;pinch&gt; Chwyddo
     </touch>
 
-    <touchBottom>Symud y camera I'r safle a hoffwch, yna gwasgwch yma.</touchBottom>
+    <touchBottom>Symudwch y camera i'r safle dymunol, yna tapiwch yma.</touchBottom>
 
   </overlay>
 
@@ -1230,26 +1243,27 @@
     <id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>Dewislen Teclyn</b>
+    <b>Dewislen Teclynnau</b>
     <a>Ychwanegu</a>
 
     <leftTrigger ghosted="true">Torri</leftTrigger>
     <rightTrigger ghosted="false">Gludo</rightTrigger>
 
-    <leftStick>Symud Cwrswr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Space]+&lt;leftmouse&gt;Ychwanegu
-      
-      &lt;leftmouse&gt;Symud Camera
-      &lt;rightmouse&gt; Cylchdroi Camera
-      [PgUp][PgDn] Chwyddo i mewn\Allan
-      
-      [Esc] Dewislen Teclyn
+      [Alt]+&lt;leftmouse&gt; Gludo
+      [Space]+&lt;leftmouse&gt; Ychwanegu
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
 
@@ -1258,41 +1272,41 @@
     <id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>Dewislen Teclyn</b>
+    <b>Dewislen Teclynnau</b>
     <a>Ychwanegu</a>
 
     <leftTrigger ghosted="true">Torri</leftTrigger>
     <rightTrigger ghosted="true">Gludo</rightTrigger>
 
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Space]+&lt;leftmouse&gt;Ychwanegu
-      
-      &lt;leftmouse&gt;Symud Camera
-      &lt;rightmouse&gt; Cylchdroi Camera
-      [PgUp][PgDn] Chwyddo i mewn\Allan
-      
-      [Esc] Dewislen Teclyn
+      [Space]+&lt;leftmouse&gt; Ychwanegu
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
-    <y>Rhaglenni</y>
+    <y>Rhaglennu</y>
     <x>Gosodiadau</x>
-    <a>Gosod Yma</a>
+    <a>Rhoi yma</a>
     <leftTrigger>Torri</leftTrigger>
     <rightTrigger>Clonio</rightTrigger>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <dpadVertical>Symud i fyny/I lawr</dpadVertical>
-    <leftStick>Symud Cwrswr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <dpadVertical>Symud i fyny/lawr</dpadVertical>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
     <leftShoulder>Chwyddo allan</leftShoulder>
     <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
@@ -1300,18 +1314,18 @@
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Rhaglen</y>
+    <y>Rhaglennu</y>
     <x>Gosodiadau</x>
-    <b>Dewislen Teclyn </b>
-    <a>Codi i Fyny</a>
+    <b>Dewislen Teclynnau </b>
+    <a>Codi</a>
     <leftTrigger>Torri</leftTrigger>
     <rightTrigger>Clonio</rightTrigger>
-    <dpadHorizontal>Newid Lliw </dpadHorizontal>
-    <dpadVertical>Newid Maint</dpadVertical>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Newid lliw </dpadHorizontal>
+    <dpadVertical>Newid maint</dpadVertical>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
@@ -1319,65 +1333,65 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Rhaglen</y>
+    <y>Rhaglennu</y>
     <x>Gosodiadau</x>
-    <b>Dewislen Teclyn</b>
+    <b>Dewislen Teclynnau</b>
     <a>Codi</a>
     <leftTrigger>Torri</leftTrigger>
     <rightTrigger>Clonio</rightTrigger>
-    <dpadHorizontal>Newid Lliw </dpadHorizontal>
-    <dpadVertical>Newid Math</dpadVertical>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Newid lliw </dpadHorizontal>
+    <dpadVertical>Newid math</dpadVertical>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectEditMouseOver</id>
 
     <keyMouse>
-      [Y] Rhaglen
-      [X] Cysodiadau
-      [leftarrow][rightarrow] Newid Lliw
-      [uparrow][downarrow] Newid Maint
-      
+      [Y] Rhaglennu
+      [X] Gosodiadau
+      [leftarrow][rightarrow] Newid lliw
+      [uparrow][downarrow] Newid maint
+
       &lt;leftmouse&gt; Llusgo
       [Shift]+&lt;leftmouse&gt; Codi/Gostwng
       [Shift]+&lt;rightmouse&gt; Cylchdroi
-      
+
       [Space]+&lt;leftmouse&gt; Ychwanegu
       [Alt]+&lt;leftmouse&gt; Clonio
-      [Ctrl]+llygodenchwith&gt; Torri
-      
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen Offer
+      [Ctrl]+&lt;leftmouse&gt; Torri
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
 
     <keyMouse>
-      [Y] Rhaglen
-      [X] Cysodiadau
-      [leftarrow][rightarrow] Newid Lliw
-      [uparrow][downarrow] Newid Maint
-      [Tab] Newid Teip
-      
-      &lt;leftmouse&gt;Llusgo
+      [Y] Rhaglennu
+      [X] Gosodiadau
+      [leftarrow][rightarrow] Newid lliw
+      [uparrow][downarrow] Newid maint
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Llusgo
       [Shift]+&lt;leftmouse&gt; Codi/Gostwng
       [Shift]+&lt;rightmouse&gt; Cylchdroi
-      
+
       [Space]+&lt;leftmouse&gt; Ychwanegu
       [Alt]+&lt;leftmouse&gt; Clonio
       [Ctrl]+&lt;leftmouse&gt; Torri
-      
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen Offer
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
@@ -1386,38 +1400,38 @@
     <id>ObjectTweak</id>
     <y></y>
     <x></x>
-    <b>Dewislen Teclyn</b>
+    <b>Dewislen Teclynnau</b>
     <a></a>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>Dewislen Teclyn</b>
-    <a>Gwasgfa Gosodidau</a>
-    <dpadHorizontal>Newid Lliw </dpadHorizontal>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <b>Dewislen Teclynnau</b>
+    <a>Addasu gosodiadau</a>
+    <dpadHorizontal>Newid lliw </dpadHorizontal>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>Rhaglen</y>
+    <y>Rhaglennu</y>
     <x></x>
-    <b>Dewislen Teclyn </b>
-    <a>Gwasgfa Gosodidau</a>
-    <dpadHorizontal>Newid Lliw </dpadHorizontal>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <b>Dewislen Teclynnau </b>
+    <a>Addasu gosodiadau</a>
+    <dpadHorizontal>Newid lliw </dpadHorizontal>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
 
@@ -1429,32 +1443,32 @@
   <overlay>
     <id>ScrollableTextDisplay</id>
     <a>Parhau</a>
-    <leftStick>Sgrolio'r Testun</leftStick>
+    <leftStick>Sgrolio'r testun</leftStick>
   </overlay>
 
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
     <b>Canslo</b>
-    <leftStick>Dewis Teilsen </leftStick>
+    <leftStick>Dewis teilsen </leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
-    <a>Ychwanegu Teilsen</a>
+    <a>Ychwanegu teilsen</a>
     <b>Canslo</b>
-    <y>Help</y>
-    <leftStick>Dewis Eitem</leftStick>
+    <y>Cymorth</y>
+    <leftStick>Dewis eitem</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItemNoSelection</id>
     <b>Canslo</b>
-    <leftStick>Dewis Eitem</leftStick>
+    <leftStick>Dewis eitem</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Ychwanegwch Dewisiad</a>
-    <b>Diddymu  </b>
-    <y>Help</y>
-    <leftStick>Dewis Eitem</leftStick>
+    <a>Ychwanegu'r dewis</a>
+    <b>Canslo  </b>
+    <y>Cymorth</y>
+    <leftStick>Dewis eitem</leftStick>
   </overlay>
   <overlay>
     <id>HelpCardProgramming</id>
@@ -1488,680 +1502,681 @@
     <x></x>
 
     <b>Canslo</b>
-    <a>Cytuno</a>
-    <leftTrigger>Brwsh Blaenorol</leftTrigger>
-    <rightTrigger>Brwsh Nesaf</rightTrigger>
-    <bottom>Dewis Brwsh</bottom>
+    <a>Derbyn</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Dewiswch frwsh</bottom>
 
     <keyMouse>
-      [Y] Cytuno a Newid i'r Dewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
   </overlay>
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Cytunwch ac Newid i'r Dewisydd Deunydd</y>
+    <y>Derbyn a newid i'r dewisydd deunydd</y>
     <x></x>
 
-    <b>Diddymu </b>
-    <a>Cytuno</a>
-    <leftTrigger>Brwsh Blaenorol</leftTrigger>
-    <rightTrigger>Brwsh Nesaf</rightTrigger>
-    <bottom>Dewis Brwsh</bottom>
+    <b>Canslo </b>
+    <a>Derbyn</a>
+    <leftTrigger>Brwsh blaenorol</leftTrigger>
+    <rightTrigger>Brwsh nesaf</rightTrigger>
+    <bottom>Dewiswch frwsh</bottom>
 
     <keyMouse>
-      [Y] Cytuno a Newid i'r Dewisydd Deunydd
-      [leftarrow][rightarrow] Newid Brwsh
-      [Enter] Dewis Brwsh
+      [Y] Derbyn a newid i'r dewisydd deunydd
+      [leftarrow][rightarrow] Newid brwsh
+      [Enter] Dewis brwsh
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>Dewis Deunydd O Dan Cyrchwr</y>
-    <x>Cytuno a Newid i Ddewisydd Brwsh</x>
-    <b>Diddymu </b>
-    <a>Cytuno</a>
+    <y>Dewis y deunydd dan y cyrchwr</y>
+    <x>Derbyn a newid i'r dewisydd brwsh</x>
+    <b>Canslo </b>
+    <a>Derbyn</a>
     <dpadUp>Arddull: Ciwbig</dpadUp>
-    <dpadDown>Arddull: Esmwyth</dpadDown>
-    <leftTrigger>Deunydd Blaenorol</leftTrigger>
-    <rightTrigger>Defnydd Nesaf</rightTrigger>
-    <bottom>Dewis Defnydd</bottom>
+    <dpadDown>Arddull: Llyfn</dpadDown>
+    <leftTrigger>Deunydd blaenorol</leftTrigger>
+    <rightTrigger>Deunydd nesaf</rightTrigger>
+    <bottom>Dewiswch ddeunydd</bottom>
 
     <keyMouse>
-      [X] Cytuno a Newid i'r Dewisydd Brwsh
-      [leftarrow][rightarrow] Newid Deunydd
+      [X] Derbyn a newid i'r dewisydd brwsh
+      [leftarrow][rightarrow] Newid deunydd
       [uparrow] Arddull: Ciwbig
       [downarrow] Arddull: Llyfn
-      [Enter] Dewis Deunydd
-      &lt;leftmouse&gt;
+      [Enter] Dewis deunydd
+      &lt;leftmouse&gt; Dewis y deunydd dan y cyrchwr
+      [Alt] + &lt;leftmouse&gt;  Dewis deunydd o'r byd
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Dewis Defnydd O Dan Bot</y>
+    <y>Dewis y deunydd dan y bot</y>
     <x></x>
-    <b>Diddymu </b>
-    <a>Cytuno</a>
-    <leftTrigger>Deunydd Blaenorol</leftTrigger>
-    <rightTrigger>Defnydd Nesaf</rightTrigger>
-    <bottom>Dewis Defnydd  </bottom>
+    <b>Canslo </b>
+    <a>Derbyn</a>
+    <leftTrigger>Deunydd blaenorol</leftTrigger>
+    <rightTrigger>Deunydd nesaf</rightTrigger>
+    <bottom>Dewiswch ddeunydd  </bottom>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Deunydd
-       [Enter] Dewis Deunydd
+       [leftarrow][rightarrow] Newid deunydd
+      [Enter] Dewis deunydd
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Dewis Dwr Ar Gyrchwr</y>
+    <y>Dewis y dŵr wrth y cyrchwr</y>
     <x></x>
-    <leftTrigger>Dwr Blaenorol</leftTrigger>
-    <rightTrigger>Dwr Nesaf</rightTrigger>
+    <leftTrigger>Dŵr blaenorol</leftTrigger>
+    <rightTrigger>Dŵr nesaf</rightTrigger>
 
-    <b>Diddymu </b>
-    <a>Cytuno</a>
-    <bottom>Dewis Math o DDwr</bottom>
+    <b>Canslo </b>
+    <a>Derbyn</a>
+    <bottom>Dewiswch fath o ddŵr</bottom>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Arddull Dwr
-       [Enter] Dewis Arddull Dwr
+       [leftarrow][rightarrow] Newid math o ddŵr
+      [Enter] Dewis math o ddŵr
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn</b>
-    <a>Esmwyth </a>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <a>Llyfnhau </a>
     <leftTrigger>Gostwng</leftTrigger>
     <rightTrigger>Codi</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
       [Ctrl]+&lt;leftmouse&gt; Gostwng
-      [Alt]+&lt;leftmouse&gt; Esmwyth
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
       [Space]+&lt;leftmouse&gt; Codi
-      
-      &lt;leftmouse&gt; Symud y Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn] Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen Teclyn
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Sgipio</b>
-    <a>Esmwyth </a>
-    <leftTrigger>Gostwng y Llawr</leftTrigger>
-    <rightTrigger>Codi'r Llawr</rightTrigger>
+    <x>Dewisydd brwsh</x>
+    <b>Neidio heibio</b>
+    <a>Llyfnhau </a>
+    <leftTrigger>Gostwng y tir</leftTrigger>
+    <rightTrigger>Codi'r tir</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh </dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh </dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
       [Ctrl]+&lt;leftmouse&gt; Gostwng
-      [Alt]+&lt;leftmouse&gt; Esmwyth
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
       [Space]+&lt;leftmouse&gt; Codi
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn] Chwyddo Mewn/Allan
-      
-      [Esc] Sgipio Llinell
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Neidio dros y llinell
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn</b>
-    <a>Esmwyth </a>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <a>Llyfnhau </a>
     <leftTrigger>Gostwng y tir</leftTrigger>
-    <rightTrigger>Codi'r Tir</rightTrigger>
+    <rightTrigger>Codi'r tir</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint y Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Isel
-      [Alt]+&lt;leftmouse&gt; Llyfn
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Gostwng
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
       [Space]+&lt;leftmouse&gt; Codi
-      
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo i Fewn/Allan
-      
-      [Esc] Dewislen Teclyn
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>AddTool</id>
-    <y>Dewisydd Defnydd</y>
-    <x>Dewisydd Brwsh</x>
+    <y>Dewisydd deunydd</y>
+    <x>Dewisydd brwsh</x>
     <b>Dewislen Teclynnau</b>
-    <a>Newidwch lliw y tir</a>
-    <leftTrigger>Dileu Tir</leftTrigger>
-    <rightTrigger>Ychwanegu Tir</rightTrigger>
+    <a>Newid lliw'r tir</a>
+    <leftTrigger>Dileu tir</leftTrigger>
+    <rightTrigger>Ychwanegu tir</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint y Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Dewisydd Defnydd
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Dileuwch y tir
-      [Alt]+&lt;leftmouse&gt; Newid Lliw y Tir
-      [Space]+&lt;leftmouse&gt; Ychwanegwch Dir
-      
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo i Fewn/Allan
-      
-      [Esc] Dewislen Teclynnau
+      [Y] Dewisydd deunydd
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Dileu tir
+      [Alt]+&lt;leftmouse&gt; Newid lliw'r tir
+      [Space]+&lt;leftmouse&gt; Ychwanegu tir
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
-    <y>Dewisydd Defnydd</y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn</b>
-    <a>Newidwch Lliw y Tir</a>
-    <leftTrigger>Dileu Tir</leftTrigger>
-    <rightTrigger ghosted="true">Ychwanegwch Tir</rightTrigger>
+    <y>Dewisydd deunydd</y>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <a>Newid lliw'r tir</a>
+    <leftTrigger>Dileu tir</leftTrigger>
+    <rightTrigger ghosted="true">Ychwanegu tir</rightTrigger>
 
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <dpadUp>Steil: Ciwbig</dpadUp>
-    <dpadDown>Steil: Llyfn</dpadDown>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <dpadUp>Arddull: Ciwbig</dpadUp>
+    <dpadDown>Arddull: Llyfn</dpadDown>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Dewisydd Defnydd
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [downarrow] Steil: Ciwbig
-      [downarrow] Steil: Llyfn
-      
-      [Ctrl]+&lt;leftmouse&gt; Dileuwch y Tir
-      [Alt]+&lt;leftmouse&gt; Newidwch lliw'r Tir
-      
-      &lt;leftmouse&gt; Symudwch y Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo i Fewn/Allan
-      
-      [Esc] Dewislen Teclynnau
+      [Y] Dewisydd deunydd
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+      [uparrow] Arddull: Ciwbig
+      [downarrow] Arddull: Llyfn
+
+      [Ctrl]+&lt;leftmouse&gt; Dileu tir
+      [Alt]+&lt;leftmouse&gt; Newid lliw'r tir
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
 
   </overlay>
   <overlay>
     <id>AddToolStart</id>
-    <y>Dewisydd Defnydd</y>
-    <x>Dewisydd Brwsh</x>
-    <b>Sgipio</b>
-    <a>Newid Defnydd</a>
+    <y>Dewisydd deunydd</y>
+    <x>Dewisydd brwsh</x>
+    <b>Neidio heibio</b>
+    <a>Newid deunydd</a>
     <leftTrigger>Dileu </leftTrigger>
     <rightTrigger>Ychwanegu</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Dewisydd Defnydd
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Dileu Tir
-      [Alt]+&lt;leftmouse&gt; Newid Lliw Tir
-      [Space]+&lt;leftmouse&gt; Ychwanegu Tir
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo Mewn/Allan
-      
-      [Esc] Sgipio Llinell
+      [Y] Dewisydd deunydd
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Dileu tir
+      [Alt]+&lt;leftmouse&gt; Newid lliw'r tir
+      [Space]+&lt;leftmouse&gt; Ychwanegu tir
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Neidio dros y llinell
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolGoing</id>
-    <y>Dewisydd Defnydd</y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn </b>
-    <a>Newid Defnydd</a>
+    <y>Dewisydd deunydd</y>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau </b>
+    <a>Newid deunydd</a>
     <leftTrigger>Dileu</leftTrigger>
     <rightTrigger>Ychwanegu</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh </leftStick>
-    <rightStick>Cylchdro Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh </leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Dewisydd Defnydd
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Dileu Tir
-      [Alt]+&lt;leftmouse&gt; Newid Lliw Tir
-      [Space]+&lt;leftmouse&gt; Ychwanegu Tir
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo Mewn/Allan
-      
-      [Esc] Sgipio Llinell
+      [Y] Dewisydd deunydd
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Dileu tir
+      [Alt]+&lt;leftmouse&gt; Newid lliw'r tir
+      [Space]+&lt;leftmouse&gt; Ychwanegu tir
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>NoiseTool</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn </b>
-    <a>Esmwyth </a>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau </b>
+    <a>Llyfnhau </a>
     <leftTrigger>Pigog </leftTrigger>
     <rightTrigger>Bryniog</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh </leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh </leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Bryniog
-      [Alt]+&lt;leftmouse&gt; Esmwyth
-      [Space]+&lt;leftmouse&gt; Pigog
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdro Camera
-      [PgUp][PgDn] Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen Teclyn
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Pigog
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
+      [Space]+&lt;leftmouse&gt; Bryniog
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Sgipio</b>
-    <a>Esmwyth </a>
-    <leftTrigger>Miniog</leftTrigger>
+    <x>Dewisydd brwsh</x>
+    <b>Neidio heibio</b>
+    <a>Llyfnhau </a>
+    <leftTrigger>Pigog</leftTrigger>
     <rightTrigger>Bryniog</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r camra</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewysydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Bryniog
-      [Alt]+&lt;leftmouse&gt; Llyfn
-      [Space]+&lt;leftmouse&gt; Miniog
-      
-      &lt;leftmouse&gt; Symud Y Camra
-      &lt;rightmouse&gt; Cylchdro'r Camra
-      [PgUp][PgDn] chwyddo i fewn/mas
-      
-      [Esc] Sgip Llinell
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Pigog
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
+      [Space]+&lt;leftmouse&gt; Bryniog
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Neidio dros y llinell
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolGoing</id>
     <y></y>
-    <x>Dewysydd Brwsh</x>
-    <b>Dewislen Offer</b>
-    <a>Llyfn</a>
-    <leftTrigger>Miniog</leftTrigger>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <a>Llyfnhau</a>
+    <leftTrigger>Pigog</leftTrigger>
     <rightTrigger>Bryniog</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Bryniog
-      [Alt]+&lt;leftmouse&gt; Llyfn
-      [Space]+&lt;leftmouse&gt; Miniog
-      
-      &lt;leftmouse&gt; Symud Y Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen Offer
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Pigog
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
+      [Space]+&lt;leftmouse&gt; Bryniog
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>LevelTool</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Offer</b>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
     <a></a>
-    <leftTrigger>Llyfn</leftTrigger>
-    <rightTrigger>Gwastad</rightTrigger>
+    <leftTrigger>Llyfnhau</leftTrigger>
+    <rightTrigger>Gwastatáu</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r camra</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [Alt]+&lt;leftmouse&gt; Llyfn
-      [Space]+&lt;leftmouse&gt; Lefel
-      
-      &lt;leftmouse&gt; Symud Y Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen offer
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Alt]+&lt;leftmouse&gt; Llyfnhau
+      [Space]+&lt;leftmouse&gt; Gwastatáu
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>LevelToolStart</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Offer</b>
-    <a>Paratoi ar Unwaith</a>
-    <leftTrigger>Llyfn</leftTrigger>
-    <rightTrigger>Paratoi yn araf</rightTrigger>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <a>Palmantu ar unwaith</a>
+    <leftTrigger>Llyfnhau</leftTrigger>
+    <rightTrigger>Palmantu'n araf</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Llyfn
-      [Alt]+&lt;leftmouse&gt; Paratoi yn Araf
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Sgipio'r Llinell
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Llyfnhau
+      [Alt]+&lt;leftmouse&gt; Palmantu ar unwaith
+      [Space]+&lt;leftmouse&gt; Palmantu'n araf
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Neidio dros y llinell
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
+    <x>Dewisydd brwsh</x>
     <b>Wedi gorffen</b>
-    <a>Paratoi ar unwaith</a>
-    <leftTrigger>Llyfn</leftTrigger>
-    <rightTrigger>Paratoi yn araf</rightTrigger>
+    <a>Palmantu ar unwaith</a>
+    <leftTrigger>Llyfnhau</leftTrigger>
+    <rightTrigger>Palmantu'n araf</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh</dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn </rightShoulder>
+    <dpadHorizontal>Maint y brwsh</dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn </rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maint y Brwsh
-      
-      [Ctrl]+&lt;leftmouse&gt; Llyfn
-      [Alt]+&lt;leftmouse&gt; Paratoi yn Araf
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mwn/Allan
-      
-      [Esc] Dewislen offer
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
+      [Ctrl]+&lt;leftmouse&gt; Llyfnhau
+      [Alt]+&lt;leftmouse&gt; Palmantu ar unwaith
+      [Space]+&lt;leftmouse&gt; Palmantu'n araf
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>WaterAdd</id>
-    <y>Dewis Fath o Ddwr</y>
+    <y>Dewis math o ddŵr</y>
     <x></x>
-    <b>Dewislen Offer</b>
-    <a>Set Math o Ddwr</a>
-    <leftTrigger>Gostwng Dwr</leftTrigger>
-    <rightTrigger>Codi Dwr</rightTrigger>
+    <b>Dewislen Teclynnau</b>
+    <a>Gosod math o ddŵr</a>
+    <leftTrigger>Gostwng y dŵr</leftTrigger>
+    <rightTrigger>Codi'r dŵr</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Dewis Math o Ddwr
-      
-      [Ctrl]+&lt;leftmouse&gt; Gollwng Dwr
-      [Alt]+&lt;leftmouse&gt; Set Math o Ddwr
-      [Space]+&lt;leftmouse&gt; Codi Dwr
-      
-      &lt;leftmouse&gt; Symud Cyrchwr
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt;Cylchdroi'r Camera
-      [PgUp][PgDn]Chwyddo Mewn/Allan
-      
-      [Esc] Dewislen offer
+      [Y] Dewis math o ddŵr
+
+      [Ctrl]+&lt;leftmouse&gt; Gostwng y dŵr
+      [Alt]+&lt;leftmouse&gt; Gosod math o ddŵr
+      [Space]+&lt;leftmouse&gt; Codi'r dŵr
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>DelObjTool</id>
     <y></y>
-    <x>Dewisydd Brwsh</x>
-    <b>Dewislen Teclyn</b>
-    <leftTrigger>Dileu Gwrthrychau</leftTrigger>
-    <rightTrigger>Dileu Gwrthrychau</rightTrigger>
+    <x>Dewisydd brwsh</x>
+    <b>Dewislen Teclynnau</b>
+    <leftTrigger>Dileu gwrthrychau</leftTrigger>
+    <rightTrigger>Dileu gwrthrychau</rightTrigger>
     <rightTrigger></rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Maint Brwsh </dpadHorizontal>
-    <leftStick>Symud Brwsh</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <dpadHorizontal>Maint y brwsh </dpadHorizontal>
+    <leftStick>Symud y brwsh</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Dewisydd Brwsh
-      [leftarrow][rightarrow] Maent Brwsh
-      
+      [X] Dewisydd brwsh
+      [leftarrow][rightarrow] Maint y brwsh
+
       [Ctrl]+&lt;leftmouse&gt; Dileu
       [Space]+&lt;leftmouse&gt; Dileu
-      
-      &lt;leftmouse&gt; Symud Camera
-      &lt;rightmouse&gt; Cylchdroi Camera
-      [PgUP][PgDn] Chwyddo Mewn/Allan
-      
-      dewislen
+
+      &lt;leftmouse&gt; Symud y camera
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen teclynnau
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Ychwanegu Mwy o Nodau</y>
-    <x>Dewis y Llwybr i gyd</x>
+    <y>Ychwanegu mwy o nodau</y>
+    <x>Dewis y llwybr cyfan</x>
     <b>Wedi gorffen</b>
-    <a>Codi Lan</a>
-    <dpadVertical>Newid Math</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Nod</leftTrigger>
+    <a>Codi</a>
+    <dpadVertical>Newid math</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu nod</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEdge</id>
-    <y>Newid Cyfeiriad</y>
-    <x>Dewis y Llwybr i gyd</x>
+    <y>Newid cyfeiriad</y>
+    <x>Dewis y llwybr cyfan</x>
     <b>Wedi gorffen</b>
-    <a>Codi lan</a>
-    <dpadVertical>Newid Math</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Ochr</leftTrigger>
-    <rightTrigger>Hollti Ochr</rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan </leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <a>Codi</a>
+    <dpadVertical>Newid math</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu ymyl</leftTrigger>
+    <rightTrigger>Hollti ymyl</rightTrigger>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan </leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointPath</id>
-    <y>Newid Cyfeiriad</y>
-    <x>Dewis Nod/Ochr</x>
+    <y>Newid cyfeiriad</y>
+    <x>Dewis nod/ymyl</x>
     <b>Wedi gorffen</b>
-    <a>Codi Lan</a>
-    <dpadVertical>Newid Math</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Llwybr</leftTrigger>
+    <a>Codi</a>
+    <dpadVertical>Newid math</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu llwybr</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Codi lan y Llwybr i gyd</x>
+    <x>Codi'r llwybr cyfan</x>
     <b>Wedi gorffen</b>
-    <a>Rhoi lawr</a>
-    <dpadVertical>Newid Uchder</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Nod</leftTrigger>
+    <a>Rhoi i lawr</a>
+    <dpadVertical>Newid uchder</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu nod</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveEdge</id>
-    <y>Newid Cyfeiriad</y>
-    <x>Codi Lan y Llwybr i gyd</x>
+    <y>Newid cyfeiriad</y>
+    <x>Codi'r llwybr cyfan</x>
     <b>Wedi gorffen</b>
-    <a>Rhoi Lawr</a>
-    <dpadVertical>Newid Uchder</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Ochr</leftTrigger>
+    <a>Rhoi i lawr</a>
+    <dpadVertical>Newid uchder</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu ymyl</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMovePath</id>
-    <y>Newid Cyfeiriad</y>
-    <x>Dewis Nod/Ochr</x>
+    <y>Newid cyfeiriad</y>
+    <x>Dewis nod/ymyl</x>
     <b>Wedi gorffen</b>
-    <a>Rhoi Lawr</a>
-    <dpadVertical>Newid Uchder</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
-    <leftTrigger>Dileu Llwybr</leftTrigger>
+    <a>Rhoi i lawr</a>
+    <dpadVertical>Newid uchder</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
+    <leftTrigger>Dileu llwybr</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Rhoi Nod a Wedi gorffen</y>
+    <y>Rhoi nod a gorffen</y>
     <x></x>
     <b>Wedi gorffen</b>
-    <a>Rhoi Nod </a>
-    <dpadVertical>Newid Math</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
+    <a>Rhoi nod </a>
+    <dpadVertical>Newid math</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Symud Cyrchwr</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Symud y cyrchwr</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2170,74 +2185,74 @@
     <x></x>
     <b>Wedi gorffen</b>
     <a></a>
-    <dpadVertical>Newid Math</dpadVertical>
-    <dpadHorizontal>Newid Lliw</dpadHorizontal>
+    <dpadVertical>Newid math</dpadVertical>
+    <dpadHorizontal>Newid lliw</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Safle Newydd</leftStick>
-    <rightStick>Cylchdroi'r Camera</rightStick>
-    <leftShoulder>Chwyddo Allan</leftShoulder>
-    <rightShoulder>Chwyddo Mewn</rightShoulder>
+    <leftStick>Safle newydd</leftStick>
+    <rightStick>Cylchdroi'r camera</rightStick>
+    <leftShoulder>Chwyddo allan</leftShoulder>
+    <rightShoulder>Chwyddo mewn</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointNodeFree</id>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Lliw
-       [Tab] Newid Math
-       
-       &lt;leftmouse&gt; Llusgo Nod
-       [Shift]+&lt;leftmouse&gt; Codi/Gostwng Nod
-       [X] Modd Llwybr Cyfan
-       
-       [Space]+&lt;leftmouse&gt; Ychwanegu Mwy o Nodiau
-       [Ctrl]+&lt;leftmouse&gt; Dileu Nod
-       
-       &lt;rightmouse&gt; Cylchroi'r Camera
-       [PgUp][PgDn]Chwyddo Mewn/Allan
-       
-       [Esc] Dewislen Offer
+       [leftarrow][rightarrow] Newid lliw
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Llusgo nod
+      [Shift]+&lt;leftmouse&gt; Codi/Gostwng nod
+      [X] Modd llwybr cyfan
+
+      [Space]+&lt;leftmouse&gt; Ychwanegu mwy o nodau
+      [Ctrl]+&lt;leftmouse&gt; Dileu nod
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEdgeFree</id>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Lliw
-       [Tab] Newid Math
-       
-       &lt;leftmouse&gt; Llusgo Ochr
-       [Shift]+&lt;leftmouse&gt; Codi/Gostwng Ochr
-       [X] Modd Llwybr Cyfan
-       
-       [Space]+&lt;leftmouse&gt; Rhannu Ochr
-       [Ctrl]+&lt;leftmouse&gt; Dileu Ochr
-       
-       &lt;rightmouse&gt; Cylchdroi'r Camera
-       [PgUp][PgDn]Chwyddo Mewn/Allan
-       
-       [Esc] Dewislen Offer
+       [leftarrow][rightarrow] Newid lliw
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Llusgo ymyl
+      [Shift]+&lt;leftmouse&gt; Codi/Gostwng ymyl
+      [X] Modd llwybr cyfan
+
+      [Space]+&lt;leftmouse&gt; Hollti ymyl
+      [Ctrl]+&lt;leftmouse&gt; Dileu ymyl
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointPathFree</id>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Lliw
-       [Tab] Newid Math
-       
-       &lt;leftmouse&gt;Llusgo Ochr
-       [Shift]+&lt;leftmouse&gt; Codi/Gostwng Ochr
-       [X] Nod/Modd Ochr
-       
-       [Space]+&lt;leftmouse&gt; Ychwanegu Mwy o Nodau
-       [Ctrl]+&lt;leftmouse&gt; Dileu Llwybr
-       
-       &lt;rightmouse&gt; Cylchdroi'r Camera
-       [PgUp][PgDn]Chwyddo Mewn/Allan
-       
-       [Esc] Dewislen Offer
+       [leftarrow][rightarrow] Newid lliw
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Llusgo llwybr
+      [Shift]+&lt;leftmouse&gt; Codi/Gostwng llwybr
+      [X] Modd nod/ymyl
+
+      [Space]+&lt;leftmouse&gt; Ychwanegu mwy o nodau
+      [Ctrl]+&lt;leftmouse&gt; Dileu llwybr
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Dewislen Teclynnau
     </keyMouse>
   </overlay>
 
@@ -2245,16 +2260,16 @@
     <id>EditWayPointAddFree</id>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Lliw
-       [Tab] Newid Math
-       
-       &lt;leftmouse&gt;Ychwanegu Nod a Parhau
-       [Alt]+&lt;leftmouse&gt; Ychwanegu Nod a Gorffen
-       
-       &lt;rightmouse&gt; Cyclhdroi'r Camera
-       [PgUp][PgDn]Chwyddo Mewn/Allan
-       
-       [Esc] Gorffen Ychwanegu
+       [leftarrow][rightarrow] Newid lliw
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Ychwanegu nod a pharhau
+      [Alt]+&lt;leftmouse&gt; Ychwanegu nod a gorffen
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Gorffen ychwanegu
     </keyMouse>
   </overlay>
   <overlay>
@@ -2262,14 +2277,14 @@
 
     <keyMouse>
        [leftarrow][rightarrow] Newid lliw
-       [Tab] Newid fath
-       
-       &lt;leftmouse&gt; Gorffen ychwanegu
-       
-       &lt;rightmouse&gt; Orbid Camera
-       [PgUp][PgDn]Chwyddo mewn/mas
-       
-       [Esc] gorffen ychwanegu
+      [Tab] Newid math
+
+      &lt;leftmouse&gt; Gorffen ychwanegu
+
+      &lt;rightmouse&gt; Cylchdroi'r camera
+      [PgUp][PgDn] Chwyddo mewn/allan
+
+      [Esc] Gorffen ychwanegu
     </keyMouse>
   </overlay>
 
@@ -2279,10 +2294,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Gwasgu <![CDATA[<back>]]> i addasu.</bottom>
+    <bottom mid="false">Pwyswch &lt;back&gt; i olygu.</bottom>
 
-    <keyMouseBottom>Gwasgu [Esc] i addasu</keyMouseBottom>
-    <touchBottom>Llithrwch i fyny i addasu</touchBottom>
+    <keyMouseBottom>Pwyswch [Esc] i olygu.</keyMouseBottom>
+    <touchBottom>Tapiwch yma i olygu.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2291,10 +2306,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Gwasgu <![CDATA[<a>]]> i barhau.</bottom>
+    <bottom mid="false">Pwyswch &lt;a&gt; i barhau.</bottom>
 
-    <keyMouseBottom>Gwasgwch [Enter] i barhau.</keyMouseBottom>
-    <touchBottom>Tapiwch fan hyn i barhau.</touchBottom>
+    <keyMouseBottom>Pwyswch [Enter] i barhau.</keyMouseBottom>
+    <touchBottom>Tapiwch yma i barhau.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2302,15 +2317,15 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Ailddechrau</a>
-    <bottom>Gem wedi ei seibio, gwasgwch <![CDATA[<a>]]> i ailddechrau</bottom>
+    <a>Parhau</a>
+    <bottom>Gêm wedi'i rhewi, pwyswch &lt;a&gt; i barhau.</bottom>
 
     <keyMouse>
-      [oedi] ailddechrau
+      [Pause] Parhau
     </keyMouse>
 
-    <keyMouseBottom>Gem wedi ei seibio, tapiwch [Pause] i gario ymlaen</keyMouseBottom>
-    <touchBottom>Gem wedi ei seibio, tapiwch yma i barhau</touchBottom>
+    <keyMouseBottom>Gêm wedi'i rhewi, pwyswch [Pause] i barhau.</keyMouseBottom>
+    <touchBottom>Gêm wedi'i rhewi, tapiwch yma i barhau.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2324,45 +2339,46 @@
 
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
-    <y>Print Cod</y>
-    <x>Copi Tudalen</x>
+    <y>Argraffu Kode</y>
+    <x>Copïo tudalen</x>
     <b>Cau</b>
     <a></a>
-    <leftTrigger>Torri Tudalen</leftTrigger>
-    <rightTrigger>Pastio Tudalen</rightTrigger>
+    <leftTrigger>Torri tudalen</leftTrigger>
+    <rightTrigger>Gludo tudalen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-       [leftarrow][rightarrow] Newid Tudalen
-       [Delete] Torri Tudalen
-       [Esc] Nol
-       [Ctrl-P] Print Côd
+       [leftarrow][rightarrow] Newid tudalen
+      [Delete] Torri tudalen
+      [Insert] Gludo tudalen
+      [Esc] Yn ôl
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
     
     <touch>
-      &lt;tap&gt;Newid Tudalen
+      &lt;tap&gt; Newid tudalen
       &lt;touchHold&gt; Opsiynau
     </touch>    
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
-    <y>Argraffu Cod</y>
-    <x>Copi Tudalen</x>
+    <y>Argraffu Kode</y>
+    <x>Copïo tudalen</x>
     <b>Cau</b>
     <a></a>
-    <leftTrigger>Torri Tudalen</leftTrigger>
-    <rightTrigger ghosted="true">Pastio Tudalen</rightTrigger>
+    <leftTrigger>Torri tudalen</leftTrigger>
+    <rightTrigger ghosted="true">Gludo tudalen</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-       [leftarrow][rightarrow]Newid Tudalen
-       [Delete] Torri Tudalen
-       [Esc] Yn ôl
-       [Ctrl-P] Argraffu Côd
+       [leftarrow][rightarrow] Newid tudalen
+      [Delete] Torri tudalen
+      [Esc] Yn ôl
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
     
     <touch>
-      &lt;tap&gt; Newid Tudalen
+      &lt;tap&gt; Newid tudalen
       &lt;touchHold&gt; Opsiynau
     </touch>
     
@@ -2370,108 +2386,108 @@
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
-    <y>Argraffu Cod</y>
-    <x>Copi Rhes</x>
+    <y>Argraffu Kode</y>
+    <x>Copïo rhes</x>
     <b>Cau</b>
-    <a>Symud Rhes</a>
-    <leftTrigger>Torri Rhes</leftTrigger>
-    <rightTrigger>Pastio Rhes</rightTrigger>
+    <a>Symud rhes</a>
+    <leftTrigger>Torri rhes</leftTrigger>
+    <rightTrigger>Gludo rhes</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Ceibio Rhes
-      &lt;rightmouse&gt; Toriad Rhes
-      [Enter] Ceibio Rhes
-      [Tab] Tudalen Nesaf
-      [Shift][Tab] Tudalen Blaenorol
-      [Delete] Toriad Rhes
-      [Insert] Cludo Rhes
-      [Esc] Yn ol
-      [Ctrl-P] Argraffu Côd
+      &lt;leftmouse&gt; Codi rhes
+      &lt;rightmouse&gt; Torri rhes
+      [Enter] Codi rhes
+      [Tab] Tudalen nesaf
+      [Shift][Tab] Tudalen flaenorol
+      [Delete] Torri rhes
+      [Insert] Gludo rhes
+      [Esc] Yn ôl
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Dewis Rhes
-      &lt;drag&gt; Symud Rhes
+      &lt;tap&gt; Dewis rhes
+      &lt;drag&gt; Symud rhes
       &lt;touchHold&gt; Opsiynau
     </touch>
 
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
-    <y>Argraffu Côd</y>
-    <x>Copi Rhes</x>
+    <y>Argraffu Kode</y>
+    <x>Copïo rhes</x>
     <b>Cau</b>
-    <a>Symud Rhes</a>
-    <leftTrigger>Torri Rhed</leftTrigger>
-    <rightTrigger ghosted="true">Pastio Rhes</rightTrigger>
+    <a>Symud rhes</a>
+    <leftTrigger>Torri rhes</leftTrigger>
+    <rightTrigger ghosted="true">Gludo rhes</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Cipio Rhes
-      &lt;rightmouse&gt; Torri Rhes
-      [Enter] Cipio Rhes
-      [Tab] Tudalen Nesaf
-      [Shift][Tab] Tudalen Blaenorol
-      [Delete] Torri Rhes
+      &lt;leftmouse&gt; Codi rhes
+      &lt;rightmouse&gt; Torri rhes
+      [Enter] Codi rhes
+      [Tab] Tudalen nesaf
+      [Shift][Tab] Tudalen flaenorol
+      [Delete] Torri rhes
       [Esc] Yn ôl
-      [Ctrl-P] Argraffu Cod
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Dewis Rhes
-      &lt;drag&gt; Symud Rhes
+      &lt;tap&gt; Dewis rhes
+      &lt;drag&gt; Symud rhes
       &lt;touchHold&gt; Opsiynau      
     </touch>
     
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Argraffu Cod</y>
+    <y>Argraffu Kode</y>
     <x></x>
     <b>Cau</b>
-    <leftStick>Newid Blaenoriaeth Rhes</leftStick>
-    <a>Gosod Rhes Fan Hyn</a>
+    <leftStick>Newid blaenoriaeth rhes</leftStick>
+    <a>Rhoi'r rhes yma</a>
     <bottom></bottom>
 
     <keyMouse>
       [uparrow] Symud i fyny
       [downarrow] Symud i lawr
-      [rightarrow] Mewnoliad Cyff
-      [leftarrow] Dad-mewnoli Cyff
-      [Enter] Gosod Yma
-      [Ctrl-P] Argraffu Côd
+      [rightarrow] Mewnoli bloc
+      [leftarrow] Dad-fewnoli bloc
+      [Enter] Rhoi yma
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Dewis Rhes
-      &lt;drag&gt; Symud Rhes
+      &lt;tap&gt; Dewis rhes
+      &lt;drag&gt; Symud rhes
       &lt;touchHold&gt; Opsiynau
 
     </touch>
   </overlay>
   <overlay>
     <id>Tile</id>
-    <y>Help</y>
-    <x>Dileu Teil</x>
+    <y>Cymorth</y>
+    <x>Dileu teilsen</x>
     <b>Cau</b>
-    <a>Newid Teil</a>
-    <leftTrigger>Dileu Teil</leftTrigger>
+    <a>Newid teilsen</a>
+    <leftTrigger>Dileu teilsen</leftTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; Ychwanegu/ewid Teil
-      &lt;rightmouse&gt; Dileu Teil
-      [Enter] Ychwanegu/ewid Teil
-      [Tab] Tudalen Nesaf
-      [Shift][Tab] Tudalen Blaenorol
-      [Delete] Dileu Teil
-      [Esc] Dychweld
-      [Ctrl-P] Argraffu Cod
+      &lt;leftmouse&gt; Ychwanegu/Newid teilsen
+      &lt;rightmouse&gt; Dileu teilsen
+      [Enter] Ychwanegu/Newid teilsen
+      [Tab] Tudalen nesaf
+      [Shift][Tab] Tudalen flaenorol
+      [Delete] Dileu teilsen
+      [Esc] Dychwelyd
+      [Ctrl-P] Argraffu Kode
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Ychwanegu/ewid Teitl
+      &lt;tap&gt; Ychwanegu/Newid teilsen
       &lt;touchHold&gt; Opsiynau
     </touch>
   </overlay>
@@ -2481,7 +2497,7 @@
     <x></x>
     <b></b>
     <a>Dewis</a>
-    <bottom>Gosodiau Byd</bottom>
+    <bottom>Gosodiadau'r Byd</bottom>
   </overlay>
   <overlay>
     <id>EditObjectParameters</id>
@@ -2497,7 +2513,7 @@
     <x></x>
     <b>Gadael</b>
     <a>Newid</a>
-    <dpadVertical>Newid Eiddo</dpadVertical>
+    <dpadVertical>Newid priodwedd</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2506,8 +2522,8 @@
     <x></x>
     <b>Gadael</b>
     <a></a>
-    <dpadHorizontal>Dewis Opsiwn Nesaf</dpadHorizontal>
-    <dpadVertical>Newid Eiddo</dpadVertical>
+    <dpadHorizontal>Chwith/Dde i newid</dpadHorizontal>
+    <dpadVertical>Newid priodwedd</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2515,8 +2531,8 @@
     <y></y>
     <x></x>
     <b>Gadael</b>
-    <a>Dewis Opsiwn Nesaf</a>
-    <dpadVertical>Newid Eiddo</dpadVertical>
+    <a>Dewis yr opsiwn nesaf</a>
+    <dpadVertical>Newid priodwedd</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2534,41 +2550,49 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Dechrau Gêm</a>
+    <a>Dechrau'r gêm</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Gwasgwch &lt;a&gt; i Ddechrau Gêm</bottom>
+    <bottom>Pwyswch &lt;a&gt; i ddechrau'r gêm</bottom>
 
     <keyMouse>
-      [Enter] Dechrau Gêm
+      [Enter] Dechrau'r gêm
     </keyMouse>
-    <keyMouseBottom>Gwasgwch [Enter] i Ddechrau Gêm</keyMouseBottom>
-    <touchBottom>Gwasgwch fan hyn i Ddechrau Gêm</touchBottom>
+    <keyMouseBottom>Pwyswch [Enter] i ddechrau'r gêm</keyMouseBottom>
+    <touchBottom>Tapiwch yma i ddechrau'r gêm</touchBottom>
   </overlay>
 
   <overlay>
     <id>ModularMenu</id>
     <a>Dewis</a>
-    <leftStick>Newid Dewisiad</leftStick>
+    <leftStick>Newid dewis</leftStick>
+  </overlay>
+  <overlay>
+    <id>ModularPictureList</id>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Newid gosodiad
+      [Esc] Yn ôl</keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCameraMode</id>
+    <dpadHorizontal>Newid dewis</dpadHorizontal>
+
+    <keyMouse>[leftarrow][rightarrow] Newid camera
+      [X] Gosod camera
+      [Esc] Yn ôl</keyMouse>
   </overlay>
   <overlay>
     <id>RhestrLlunModiwlar</id>
-    <dpadHorizontal>Newid Dewisiad</dpadHorizontal>
+    
 
-    <keyMouse>
-      [leftarrow][rightarrow] Newid Gosodiadau
-      [Esc] yn ôl
-    </keyMouse>
+    
   </overlay>
   <overlay>
     <id>DelwCameraModiwlar</id>
-    <dpadHorizontal>Newid Dewisiad</dpadHorizontal>
+    
 
-    <keyMouse>
-       [leftarrow][rightarrow] Newid Camera
-       [X] Gosod Camera
-       [Esc] Yn ôl
-    </keyMouse>
+    
   </overlay>
   <overlay>
     <id>ModularCheckbox</id>
@@ -2588,36 +2612,38 @@
   </overlay>
   <overlay>
     <id>ModularSlider</id>
-    <dpadHorizontal>Newid Gwerth</dpadHorizontal>
+    <dpadHorizontal>Newid gwerth</dpadHorizontal>
     <keyMouse>
-       [leftarrow][rightarrow] Newid Gwerth
-       [X] Gosod Camera
-       [Esc] Yn ôl
+       [leftarrow][rightarrow] Newid gwerth
+      [Esc] Yn ôl
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
-    <a>Dewislen Teclynnau</a>
+    <a>Newid</a>
     <keyMouse>
-      Newidwch lliw y tir
+      [Enter] Newid dewis
+      [Esc] Yn ôl
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckboxList</id>
-    <a>Ychwanegu Tir</a>
-    <b>Maint y Brwsh</b>
+    <a>Newid</a>
+    <b>Wedi gorffen</b>
     <keyMouse>
-      Symud Brwsh
+      [uparrow][downarrow] Dewis tag
+      [Enter] Tag ymlaen/diffodd
+      [Esc] Yn ôl
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>View Change History</a>
-    <x>Delete Change History</x>
+    <a>Gweld hanes newidiadau</a>
+    <x>Dileu hanes newidiadau</x>
     <keyMouse>
-      [A] View Change History
-      [X] Delete Change History
-      [Esc] Back
+      [A] Gweld hanes newidiadau
+      [X] Dileu hanes newidiadau
+      [Esc] Yn ôl
     </keyMouse>
   </overlay>
 

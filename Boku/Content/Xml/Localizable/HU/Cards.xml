@@ -1,47 +1,52 @@
 ﻿<Tiles>
   <sensor>
-    <gamepad label="játékvezérlő">Lehetővé teszi a játékosnak a karakter irányítását.  Meghatározza a gombot, ravaszt vagy kart és adott esetben a játékost.</gamepad>
-    <keyboard label="billentyűzet">Lehetővé teszi a játékosnak a karakter irányítását.  Meghatározza melyik gomb.</keyboard>
-    <mouse label="egér">Reagál az egér bevitelére.</mouse>
-    <touch label="érintés">Reagál az érintési bevitelre.</touch>
-    <eyes label="lát">Reagál egy tárgy megpillantásakor a típus vagy szín alapján. A dombok és falak kitakarhatják a látványt, ha a nézetirány (LOS) szűrőt használod.</eyes>
-    <ears label="hall">Reagál, ha valamit hall típustól és hangtól függően. A hallás falakon keresztül is működik.</ears>
-    <bumpers label="ütközés">Reagál, amikor másik tárgyba ütközik a típustól, színtől stb. függően.</bumpers>
+    <gamepad label="játékvezérlő">Egy játékos irányíthatja vele a karaktert.  Add meg a gombot, ravaszt vagy kart, és ha kell, a játékost.</gamepad>
+    <keyboard label="billentyűzet">Egy játékos irányíthatja vele a karaktert.  Add meg, melyik billentyűt.</keyboard>
+    <mouse label="egér">Reagál az egér használatára.</mouse>
+    <touch label="érintés">Reagál az érintésre.</touch>
+    <eyes label="lát">Reagál, ha meglát egy tárgyat, a típusától vagy színétől függően. A dombok és falak eltakarhatják a kilátást, ha a rálátás (LOS) szűrőt használod.</eyes>
+    <ears label="hall">Reagál, ha hall egy tárgyat, a típusától vagy hangjától függően. A hallás a falakon át is működik.</ears>
+    <bumpers label="nekiütközik">Reagál, ha nekiütközik egy másik tárgynak, a típusától, színétől stb. függően.</bumpers>
     <timer label="időzítő">Az elmúló másodpercekre reagál. Adj hozzá számokat az idő meghosszabbításához.</timer>
-    <got label="megszerez">Reagál, ha valamit felemel a típustól, színtől stb. függően.</got>
-    <scored label="pontszám">Reagál a pontszámban bekövetkező változásra.</scored>
-    <health label="életerő">Reagál az életerőben bekövetkező változásra.</health>
-    <missilehit label="betalált lövés">Reagál arra, ha a lövése eltalál egy másik tárgyat. Jó a pontszám megtartásához, de azt teheted, amit szeretnél - a robotok rózsaszínűvé válnak, ha meglövöd őket.</missilehit>
-    <held label="tart">Reagál, ha egy másik tárgy felveszi.</held>
+    <got label="megszerez">Reagál, ha felvesz valamit, a típusától, színétől stb. függően.</got>
+    <scored label="pontszám">Reagál a pontszám változására.</scored>
+    <health label="életerő">Reagál az életerő változására.</health>
+    <missilehit label="betalált lövés">Reagál, ha a lövésed eltalál valamit. Jó pontszámláláshoz, de azt csinálsz, amit akarsz: például lövéssel rózsaszínre festheted a robotokat.</missilehit>
+    <held label="tartja">Reagál, ha egy másik tárgy felveszi.</held>
     <terrain label="földön">Különböző talajtípusokra reagál.</terrain>
     <water label="vízen">Különböző víztípusokra reagál.</water>
-    <beamed label="megvilágított">Reagál, ha egy Mars típusú kőzetet megvilágít.</beamed>
-    <inspected label="megvizsgált">Reagál, ha egy Mars típusú kőzetet megvizsgál.</inspected>
-    <scanned label="beolvasott">Reagál, ha egy ismeretlen kőzetet beolvas a felfedés érdekében.</scanned>
-    <endofpath label="út vége">Reagál, ha elérte az út végét.</endofpath>
-    <always label="mindig">Mindig valamit csinál. Opcionális.</always>
+    <path label="úton">Reagál, ha úton vagy kerítésen van.</path>
+    <beamed label="megvilágított">Reagál, ha egy marsi kőzetet megvilágítottak.</beamed>
+    <inspected label="megvizsgált">Reagál, ha egy marsi kőzetet megvizsgáltak.</inspected>
+    <scanned label="beolvasott">Reagál, ha egy ismeretlen kőzetet átvizsgáltak, hogy kiderüljön, mi az.</scanned>
+    <endofpath label="út vége">Reagál, ha elértél az út végére.</endofpath>
+    <endofpathnonmover label="út vége">Reagál, ha egy másik karakter eléri az út végét.</endofpathnonmover>
+    <always label="mindig">Mindig csinál valamit. Elhagyható.</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">Reagál bármelyik karakterre, amelynek a neve</named>
     <boku label="kodu">Kodu egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</boku>
     <bokubot label="kodu">Kodu egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</bokubot>
     <anything label="bármi" />
+    <dead label="kiütött">Reagál a kiütött karakterekre.</dead>
+    <squashed label="összenyomott">Reagál az összenyomott karakterekre.</squashed>
     <me label="én">Csak a programot futtató robotot ellenőrzi.</me>
-    <said label="elmondott">Meghallgatja a másik karaktert, aki mond valamit.  Írd be, mit szeretnél meghallgatni.</said>
-    <countnone label="nincs">Reagál, ha nem lát semmit, ami megfelelne a leírásnak. Például lát - kék - nincs esetén reagál, ha nincs kék a láthatáron.</countnone>
-    <starfish label="tengeri csillag">Reagál a tengeri csillagra.</starfish>
+    <said label="elmondott">Figyeli, hogy egy másik karakter mond-e valamit.  Írd be, mire figyeljen.</said>
+    <countnone label="nincs">Reagál, ha nem lát semmit, ami megfelel a leírásnak. Például a lát - kék - nincs akkor reagál, ha semmi kék nincs látótávolságon belül.</countnone>
+    <starfish label="tengericsillag">Reagál a tengericsillagra.</starfish>
     <clam label="kagyló">Reagál a kagylóra.</clam>
     <seagrass label="tengerifű">Reagál a tengerifűre.</seagrass>
     <seagrasssingle label="tengerifű">Reagál a tengerifűre.</seagrasssingle>
     <lilypad label="tündérrózsák">Reagál a tündérrózsákra.</lilypad>
     <lilypadsingle label="tündérrózsa">Reagál a tündérrózsára.</lilypadsingle>
-    <flyfish label="Repülőhal">A repülőhal egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</flyfish>
+    <flyfish label="repülőhal">A repülőhal egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</flyfish>
     <jet label="sugárhajtású repülő">A sugárhajtású repülő egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</jet>
-    <light label="fény">Fény egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod. Megvilágít dolgokat. De csak négy lehet belőle.</light>
+    <light label="fény">A fény egy karakter, amelyet hozzáadhatsz a játékhoz, és programozhatod a viselkedését. Világít is. De legfeljebb nyolc lehet belőle.</light>
     <fan label="ventilátor">Reagál a ventilátorra.</fan>
     <octopus label="polip">Reagál a polipra.</octopus>
     <fastbot label="biciklis">A biciklis egy karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</fastbot>
-    <saucer label="csészealj">Bocsánat, nem mondhatok többet.  A csészealjjal kapcsolatos információk osztályozva vannak.</saucer>
+    <saucer label="csészealj">Sajnálom, többet nem mondhatok.  A csészealjra vonatkozó adatok szigorúan titkosak.</saucer>
     <windblimp label="léghajó">A léghajó egy repülő karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</windblimp>
     <balloonbot label="lufi">A lufi egy lebegő karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</balloonbot>
     <subbot label="tengeralattjáró">A tengeralattjáró egy tenger alatti karakter, amelyet hozzáadhatsz a játékhoz és a viselkedését programozhatod.</subbot>
@@ -56,7 +61,8 @@
     <stick label="bot">Reagál a botra.</stick>
     <stickboy label="bot">Reagál a botra.</stickboy>
     <drum label="dob">Reagál a dobra.</drum>
-    <mine label="bánya">Reagál a bányára.</mine>
+    <mine label="akna">Reagál az aknára.</mine>
+    <missile label="rakéta">Reagál a rakétára.</missile>
     <cloud label="felhő">Reagál a felhőre.</cloud>
     <swimfish label="hal">Reagál a halra.</swimfish>
     <floatbot label="hajó">Reagál a hajóra.</floatbot>
@@ -64,7 +70,7 @@
     <hut label="kunyhó">Reagál a kunyhóra.</hut>
     <castle label="kastély">Reagál a kastélyra.</castle>
     <fruit label="alma">Reagál az almára.</fruit>
-    <inkjet label="tinta felhő">Reagál a tinta felhőre.</inkjet>
+    <inkjet label="tintafelhő">Reagál a tintafelhőre.</inkjet>
     <iceberg label="jéghegy">Reagál a jéghegyre.</iceberg>
     <rock label="kőzet">Reagál a kőzetre.</rock>
     <rockLowValue label="vulkáni">Reagál a vulkáni kőzetre.</rockLowValue>
@@ -77,7 +83,7 @@
     <pipeStraight label="egyenes cső">Reagál az egyenes csőre.</pipeStraight>
     <pipeCross label="keresztcső">Reagál a keresztcsőre.</pipeCross>
     <pipeCorner label="sarokcső">Reagál a sarokcsőre.</pipeCorner>
-    <underwater label="vízalatti">Reagál a vízalatti tárgyakra.</underwater>
+    <underwater label="víz alatti">Reagál a víz alatti tárgyakra.</underwater>
     <building label="épület">Reagál az épületre.</building>
     <flower label="virág" />
     <gate label="kapu" />
@@ -129,22 +135,22 @@
     <expressnone label="üres">Reagál a normálisan viselkedő robotra.</expressnone>
     <moving label="mozgó">Csak akkor reagál a robotra, ha mozog.</moving>
     <camouflage label="álcázás">Csak akkor reagál a robotra, ha álcázza magát.</camouflage>
-    <closeby label="közeli">A közeli opció esetén a karakter csak akkor figyel a tárgyakra, ha azok közel vannak hozzá.  A távoli tárgyakat nem veszi figyelembe.</closeby>
+    <closeby label="közeli">Csak azokra a tárgyakra figyel, amelyek közel vannak a karakterhez.  A távoli tárgyakat nem veszi figyelembe.</closeby>
     <faraway label="távoli">Csak a távoli dolgokra reagál.</faraway>
 
-    <infront label="szemben">Csak a robottal szembeni dolgokra reagál.</infront>
+    <infront label="elöl">Csak a robot előtti dolgokra reagál.</infront>
     <behind label="mögötte">Csak a robot mögötti dolgokra reagál.</behind>
     <toleft label="balra">Csak a robot bal oldalán lévő dolgokra reagál.</toleft>
     <toright label="jobbra">Csak a robot jobb oldalán lévő dolgokra reagál.</toright>
     <over label="felül">Csak a robot felett lévő dolgokra reagál.</over>
     <under label="alul">Csak a robot alatt lévő dolgokra reagál.</under>
 
-    <lineofsight label="line of sight">A domborzat és a falak akadályozzák a érzékelő érzékelését.</lineofsight>
+    <lineofsight label="rálátás">A terep és a falak eltakarják a dolgokat az érzékelő elől.</lineofsight>
     
-    <countfew label="kevés">Reagál, amikor csak néhány dolgot látsz.</countfew>
-    <countmany label="sok">Reagál, amikor sok dolgot látsz.</countmany>
-    <clustermany label="csoport">Csak akkor reagál, ha sok, csoportba rendeződött dolgot látsz.</clustermany>
-    <countany label="bármi" />
+    <countfew label="kevés">Reagál, ha csak néhány dolgot lát valamiből.</countfew>
+    <countmany label="sok">Csak akkor reagál, ha sokat lát valamiből.</countmany>
+    <clustermany label="csoport">Csak akkor reagál, ha sok, egymáshoz közel csoportosuló dolgot lát.</clustermany>
+    <countany label="bármennyi" />
     <leftstick label="B kar">A vezérlő bal karjára reagál. Jó mozgáshoz.</leftstick>
     <rightstick label="J kar">A vezérlő jobb karjára reagál. Jó lövéshez.</rightstick>
     <abutton label="A gomb">A vezérlő A gombjára reagál.</abutton>
@@ -155,6 +161,8 @@
     <righttrigger label="jobb ravasz">A vezérlő jobb ravaszára reagál.</righttrigger>
     <lefttrigger_analog label="bal ravasz">A vezérlő bal ravaszára reagál.</lefttrigger_analog>
     <righttrigger_analog label="jobb ravasz">A vezérlő jobb ravaszára reagál.</righttrigger_analog>
+    <strongly label="erősen">Erős jelet vagy értéket érzékel.</strongly>
+    <weakly label="gyengén">Gyenge jelet vagy értéket érzékel.</weakly>
     <mouse>
       <button>
         <left label="bal">Reagál az egér bal gombjára.</left>
@@ -169,21 +177,21 @@
         <tap label="koppintás">Reagál a koppintásra (érintőképernyő).</tap>
         <rotate label="forgatás">Reagál a forgató kézmozdulatra (érintőképernyő).</rotate>
         <swipe label="pöccintés">Reagál a pöccintő kézmozdulatra (érintőképernyő).</swipe>
-        <slide label="húzás">Reagál a húzó kézmozdulatra (érintőképernyő).</slide>
+        <slide label="csúsztatás">Reagál a csúsztató mozdulatra (érintőképernyő).</slide>
       </gesture>
 
       <guiButton>
-        <White label="fehér">Reagál a HUD FEHÉR gombjára. (A módosításhoz nézd meg a világ beállításokat)</White>
-        <Black label="fekete">Reagál a HUD FEKETE gombjára. (A módosításhoz nézd meg a világ beállításokat)</Black>
-        <Grey label="szürke">Reagál a HUD SZÜRKE gombjára. (A módosításhoz nézd meg a világ beállításokat)</Grey>
-        <Red label="piros">Reagál a HUD PIROS gombjára. (A módosításhoz nézd meg a világ beállításokat)</Red>
-        <Green label="zöld">Reagál a HUD ZÖLD gombjára. (A módosításhoz nézd meg a világ beállításokat)</Green>
-        <Blue label="kék">Reagál a HUD KÉK gombjára. (A módosításhoz nézd meg a világ beállításokat)</Blue>
-        <Orange label="narancssárga">Reagál a HUD NARANCSSÁRGA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Orange>
-        <Yellow label="sárga">Reagál a HUD SÁRGA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Yellow>
-        <Purple label="lila">Reagál a HUD LILA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Purple>
-        <Pink label="rózsaszín">Reagál a HUD RÓZSASZÍN gombjára. (A módosításhoz nézd meg a világ beállításokat)</Pink>
-        <Brown label="barna">Reagál a HUD BARNA gombjára. (A módosításhoz nézd meg a világ beállításokat)</Brown>
+        <White label="fehér">Reagál a HUD FEHÉR gombjára. (A módosításhoz nézd meg a világbeállításokat)</White>
+        <Black label="fekete">Reagál a HUD FEKETE gombjára. (A módosításhoz nézd meg a világbeállításokat)</Black>
+        <Grey label="szürke">Reagál a HUD SZÜRKE gombjára. (A módosításhoz nézd meg a világbeállításokat)</Grey>
+        <Red label="piros">Reagál a HUD PIROS gombjára. (A módosításhoz nézd meg a világbeállításokat)</Red>
+        <Green label="zöld">Reagál a HUD ZÖLD gombjára. (A módosításhoz nézd meg a világbeállításokat)</Green>
+        <Blue label="kék">Reagál a HUD KÉK gombjára. (A módosításhoz nézd meg a világbeállításokat)</Blue>
+        <Orange label="narancssárga">Reagál a HUD NARANCSSÁRGA gombjára. (A módosításhoz nézd meg a világbeállításokat)</Orange>
+        <Yellow label="sárga">Reagál a HUD SÁRGA gombjára. (A módosításhoz nézd meg a világbeállításokat)</Yellow>
+        <Purple label="lila">Reagál a HUD LILA gombjára. (A módosításhoz nézd meg a világbeállításokat)</Purple>
+        <Pink label="rózsaszín">Reagál a HUD RÓZSASZÍN gombjára. (A módosításhoz nézd meg a világbeállításokat)</Pink>
+        <Brown label="barna">Reagál a HUD BARNA gombjára. (A módosításhoz nézd meg a világbeállításokat)</Brown>
       </guiButton><!-- Virtual Controller -->
 
     </touch>
@@ -226,7 +234,7 @@
     <D7key label="7">Reagál a billentyűzeten található 7 gombra.</D7key>
     <D8key label="8">Reagál a billentyűzeten található 8 gombra.</D8key>
     <D9key label="9">Reagál a billentyűzeten található 9 gombra.</D9key>
-    <Spacekey label="Space">Reagál a billentyűzeten található space gombra.</Spacekey>
+    <Spacekey label="Space">Reagál a billentyűzeten található Space gombra.</Spacekey>
     <PageUpkey label="PageUp">Reagál a billentyűzeten található PageUp gombra.</PageUpkey>
     <PageDownkey label="PageDown">Reagál a billentyűzeten található PageDown gombra.</PageDownkey>
     <Endkey label="End">Reagál a billentyűzeten található End gombra.</Endkey>
@@ -236,19 +244,19 @@
     <Downkey label="Le">Reagál a billentyűzeten található le nyíl gombra.</Downkey>
     <Insertkey label="Insert">Reagál a billentyűzeten található Insert gombra.</Insertkey>
     <Deletekey label="Delete">Reagál a billentyűzeten található Delete gombra.</Deletekey>
-    <LeftWindowskey label="BalWindows">Reagál a billentyűzeten található bal Windows gombra.</LeftWindowskey>
-    <RightWindowskey label="JobbWindows">Reagál a billentyűzeten található jobb Windows gombra.</RightWindowskey>
+    <LeftWindowskey label="Bal Windows">Reagál a billentyűzeten található bal Windows gombra.</LeftWindowskey>
+    <RightWindowskey label="Jobb Windows">Reagál a billentyűzeten található jobb Windows gombra.</RightWindowskey>
     <Multiplykey label="*">Reagál a billentyűzeten található szorzás gombra.</Multiplykey>
-    <Addkey label="+">Reagál a billentyűzeten található hozzáadás gombra.</Addkey>
+    <Addkey label="+">Reagál a billentyűzet összeadás billentyűjére.</Addkey>
     <Subtractkey label="-">Reagál a billentyűzeten található kivonás gombra.</Subtractkey>
-    <Decimalkey label=".">Reagál a billentyűzeten található tizedesjegy gombra.</Decimalkey>
+    <Decimalkey label=".">Reagál a billentyűzet tizedesjel billentyűjére.</Decimalkey>
     <Dividekey label="/">Reagál a billentyűzeten található osztás gombra.</Dividekey>
-    <LeftShiftkey label="BalShift">Reagál a billentyűzeten található bal Shift gombra.</LeftShiftkey>
-    <RightShiftkey label="JobbShift">Reagál a billentyűzeten található jobb Shift gombra.</RightShiftkey>
-    <LeftControlkey label="BalControl">Reagál a billentyűzeten található bal Control gombra.</LeftControlkey>
-    <RightControlkey label="JobbControl">Reagál a billentyűzeten található jobb Control gombra.</RightControlkey>
-    <LeftAltkey label="BalAlt">Reagál a billentyűzeten található bal Alt gombra.</LeftAltkey>
-    <RightAltkey label="JobbAlt">Reagál a billentyűzeten található jobb Alt gombra.</RightAltkey>
+    <LeftShiftkey label="Bal Shift">Reagál a billentyűzeten található bal Shift gombra.</LeftShiftkey>
+    <RightShiftkey label="Jobb Shift">Reagál a billentyűzeten található jobb Shift gombra.</RightShiftkey>
+    <LeftControlkey label="Bal Control">Reagál a billentyűzeten található bal Control gombra.</LeftControlkey>
+    <RightControlkey label="Jobb Control">Reagál a billentyűzeten található jobb Control gombra.</RightControlkey>
+    <LeftAltkey label="Bal Alt">Reagál a billentyűzeten található bal Alt gombra.</LeftAltkey>
+    <RightAltkey label="Jobb Alt">Reagál a billentyűzeten található jobb Alt gombra.</RightAltkey>
     <OemSemicolonkey label=";">Reagál a billentyűzeten található pontosvessző gombra.</OemSemicolonkey>
     <OemPluskey label="+">Reagál a billentyűzeten található plusz gombra.</OemPluskey>
     <OemCommakey label=",">Reagál a billentyűzeten található vessző gombra.</OemCommakey>
@@ -259,7 +267,7 @@
     <OemOpenBracketskey label="[">Reagál a billentyűzeten található nyitó szögletes zárójel gombra.</OemOpenBracketskey>
     <OemPipekey label="|">Reagál a billentyűzeten található függőleges vonal gombra.</OemPipekey>
     <OemCloseBracketskey label="]">Reagál a billentyűzeten található záró szögletes zárójel gombra.</OemCloseBracketskey>
-    <OemQuoteskey label="&amp;quot;">Reagál a billentyűzeten található idézőjel gombra.</OemQuoteskey>
+    <OemQuoteskey label="&quot;">Reagál a billentyűzeten található idézőjel gombra.</OemQuoteskey>
     <OemBackslashkey label="\">Reagál a billentyűzeten található fordított perjel gombra.</OemBackslashkey>
     <F1key label="F1">Reagál a billentyűzeten található F1 gombra.</F1key>
     <F2key label="F2">Reagál a billentyűzeten található F2 gombra.</F2key>
@@ -277,13 +285,14 @@
     <Controlkey label="Control">Reagál a billentyűzeten található Control gombra.</Controlkey>
     <Altkey label="Alt">Reagál a billentyűzeten található Alt gombra.</Altkey>
     <Windowskey label="Windows">Reagál a billentyűzeten található Windows gombra.</Windowskey>
-    <player1 label="1. játékos">Csak a vezérlőn található 1. játékos gombra reagál. Az alapértelmezett beállítás - reakció bármire.</player1>
-    <player2 label="2. játékos">Csak a vezérlőn található 2. játékos gombra reagál. Az alapértelmezett beállítás - reakció bármire.</player2>
-    <player3 label="3. játékos">Csak a vezérlőn található 3. játékos gombra reagál. Az alapértelmezett beállítás - reakció bármire.</player3>
-    <player4 label="4. játékos">Csak a vezérlőn található 4. játékos gombra reagál. Az alapértelmezett beállítás - reakció bármire.</player4>
+    <player1 label="1. játékos">Csak az 1. játékos vezérlőjére reagál. Alapesetben bármelyikre reagál.</player1>
+    <player2 label="2. játékos">Csak a 2. játékos vezérlőjére reagál. Alapesetben bármelyikre reagál.</player2>
+    <player3 label="3. játékos">Csak a 3. játékos vezérlőjére reagál. Alapesetben bármelyikre reagál.</player3>
+    <player4 label="4. játékos">Csak a 4. játékos vezérlőjére reagál. Alapesetben bármelyikre reagál.</player4>
     <terrain label="típus">A terep egy bizonyos típusára reagál.</terrain>
     <water label="típus">A víz egy bizonyos típusára reagál.</water>
-    <quartersecond label="másodperc">1/4 másodperc  Kombináld másokkal, hogy több időt kapj.</quartersecond>
+    <eighthsecond label="másodperc">1/8 másodperc.  Kombináld másokkal, hogy több időt kapj.</eighthsecond>
+    <quartersecond label="másodperc">1/4 másodperc.  Kombináld másokkal, hogy több időt kapj.</quartersecond>
     <_01second label="másodperc">1 másodperc.  Kombináld másokkal, hogy több időt kapj.</_01second>
     <_02seconds label="másodperc">2 másodperc.  Kombináld másokkal, hogy több időt kapj.</_02seconds>
     <_03seconds label="másodperc">3 másodperc.  Kombináld másokkal, hogy több időt kapj.</_03seconds>
@@ -303,90 +312,98 @@
     <_020points label="pont">20 pont.  Kombináld másokkal, hogy több pontot kapj.</_020points>
     <_050points label="pont">50 pont.  Kombináld másokkal, hogy több pontot kapj.</_050points>
     <_100points label="pont">100 pont.  Kombináld másokkal, hogy több pontot kapj.</_100points>
-    <random label="véletlen">Hozz létre véletlen számot a számos csempék segítségével. Például a véletlen - 5 létrehoz egy véletlen számot 0 és 5 között.</random>
+    <random label="véletlen">Véletlen számot készít a szám csempékből. Például a véletlen - 5 egy 0 és 5 közötti számot ad.</random>
+    <percent label="százalék">Egy másik szám valahány százalékát veszi.  Például az 50 % Piros a piros pontszám fele.</percent>
     <scorebucket>
       <color>
-        <white label="fehér">Teszteli a fehér eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</white>
-        <black label="fekete">Teszteli a fekete eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</black>
-        <grey label="szürke">Teszteli a szürke eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</grey>
-        <red label="piros">Teszteli a piros eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</red>
-        <green label="zöld">Teszteli a zöld eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</green>
-        <blue label="kék">Teszteli a kék eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</blue>
-        <orange label="narancssárga">Teszteli a narancssárga eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</orange>
-        <yellow label="sárga">Teszteli a sárga eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</yellow>
-        <purple label="lila">Teszteli a lila eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</purple>
-        <pink label="rózsaszín">Teszteli a rózsaszín eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</pink>
-        <brown label="barna">Teszteli a barna eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</brown>
+        <white label="fehér">Teszteli a fehér pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</white>
+        <black label="fekete">Teszteli a fekete pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</black>
+        <grey label="szürke">Teszteli a szürke pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</grey>
+        <red label="piros">Teszteli a piros pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</red>
+        <green label="zöld">Teszteli a zöld pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</green>
+        <blue label="kék">Teszteli a kék pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</blue>
+        <orange label="narancssárga">Teszteli a narancssárga pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</orange>
+        <yellow label="sárga">Teszteli a sárga pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</yellow>
+        <purple label="lila">Teszteli a lila pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</purple>
+        <pink label="rózsaszín">Teszteli a rózsaszín pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</pink>
+        <brown label="barna">Teszteli a barna pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</brown>
       </color>
       <letter>
-        <a label="A eredmény">Teszteli az „A” eredményt, amely soha nem jelenik meg az eredménytáblán.</a>
-        <b label="B eredmény">Teszteli a „B” eredményt, amely soha nem jelenik meg az eredménytáblán.</b>
-        <c label="C eredmény">Teszteli a „C” eredményt, amely soha nem jelenik meg az eredménytáblán.</c>
-        <d label="D eredmény">Teszteli a „D” eredményt, amely soha nem jelenik meg az eredménytáblán.</d>
-        <e label="E eredmény">Teszteli az „E” eredményt, amely soha nem jelenik meg az eredménytáblán.</e>
-        <f label="F eredmény">Teszteli az „F” eredményt, amely soha nem jelenik meg az eredménytáblán.</f>
-        <g label="G eredmény">Teszteli a „G” eredményt, amely soha nem jelenik meg az eredménytáblán.</g>
-        <h label="H eredmény">Teszteli a „H” eredményt, amely soha nem jelenik meg az eredménytáblán.</h>
-        <i label="I eredmény">Teszteli az „I” eredményt, amely soha nem jelenik meg az eredménytáblán.</i>
-        <j label="J eredmény">Teszteli a „J” eredményt, amely soha nem jelenik meg az eredménytáblán.</j>
-        <k label="K eredmény">Teszteli a „K” eredményt, amely soha nem jelenik meg az eredménytáblán.</k>
-        <l label="L eredmény">Teszteli az „L” eredményt, amely soha nem jelenik meg az eredménytáblán.</l>
-        <m label="M eredmény">Teszteli az „M” eredményt, amely soha nem jelenik meg az eredménytáblán.</m>
-        <n label="N eredmény">Teszteli az „N” eredményt, amely soha nem jelenik meg az eredménytáblán.</n>
-        <o label="O eredmény">Teszteli az „O” eredményt, amely soha nem jelenik meg az eredménytáblán.</o>
-        <p label="P eredmény">Teszteli a „P” eredményt, amely soha nem jelenik meg az eredménytáblán.</p>
-        <q label="Q eredmény">Teszteli a „Q” eredményt, amely soha nem jelenik meg az eredménytáblán.</q>
-        <r label="R eredmény">Teszteli az „R” eredményt, amely soha nem jelenik meg az eredménytáblán.</r>
-        <s label="S eredmény">Teszteli az „S” eredményt, amely soha nem jelenik meg az eredménytáblán.</s>
-        <t label="T eredmény">Teszteli a „T” eredményt, amely soha nem jelenik meg az eredménytáblán.</t>
-        <u label="U eredmény">Teszteli az „U” eredményt, amely soha nem jelenik meg az eredménytáblán.</u>
-        <v label="V eredmény">Teszteli a „V” eredményt, amely soha nem jelenik meg az eredménytáblán.</v>
-        <w label="W eredmény">Teszteli a „W” eredményt, amely soha nem jelenik meg az eredménytáblán.</w>
-        <x label="X eredmény">Teszteli az „X” eredményt, amely soha nem jelenik meg az eredménytáblán.</x>
-        <y label="Y eredmény">Teszteli az „Y” eredményt, amely soha nem jelenik meg az eredménytáblán.</y>
-        <z label="Z eredmény">Teszteli a „Z” eredményt, amely soha nem jelenik meg az eredménytáblán.</z>
+        <a label="A pontszám">Az „A” pontszám, amely a világ összes karakterénél közös.</a>
+        <b label="B pontszám">A „B” pontszám, amely a világ összes karakterénél közös.</b>
+        <c label="C pontszám">A „C” pontszám, amely a világ összes karakterénél közös.</c>
+        <d label="D pontszám">A „D” pontszám, amely a világ összes karakterénél közös.</d>
+        <e label="E pontszám">Az „E” pontszám, amely a világ összes karakterénél közös.</e>
+        <f label="F pontszám">Az „F” pontszám, amely a világ összes karakterénél közös.</f>
+        <g label="G pontszám">A „G” pontszám, amely a világ összes karakterénél közös.</g>
+        <h label="H pontszám">A „H” pontszám, amely a világ összes karakterénél közös.</h>
+        <i label="I pontszám">Az „I” pontszám, amely a világ összes karakterénél közös.</i>
+        <j label="J pontszám">A „J” pontszám, amely a világ összes karakterénél közös.</j>
+        <k label="K pontszám">A „K” pontszám, amely a világ összes karakterénél közös.</k>
+        <l label="L pontszám">Az „L” pontszám, amely a világ összes karakterénél közös.</l>
+        <m label="M pontszám">Az „M” pontszám, amely a világ összes karakterénél közös.</m>
+        <n label="N pontszám">Az „N” pontszám, amely a világ összes karakterénél közös.</n>
+        <o label="O pontszám">Az „O” pontszám, amely a világ összes karakterénél közös.</o>
+        <p label="P pontszám">A „P” pontszám, amely a világ összes karakterénél közös.</p>
+        <q label="Q pontszám">A „Q” pontszám, amely a világ összes karakterénél közös.</q>
+        <r label="R pontszám">Az „R” pontszám, amely a világ összes karakterénél közös.</r>
+        <s label="S pontszám">Az „S” pontszám, amely a világ összes karakterénél közös.</s>
+        <t label="T pontszám">A „T” pontszám, amely a világ összes karakterénél közös.</t>
+        <u label="U pontszám">Az „U” pontszám, amely a világ összes karakterénél közös.</u>
+        <v label="V pontszám">A „V” pontszám, amely a világ összes karakterénél közös.</v>
+        <w label="W pontszám">A „W” pontszám, amely a világ összes karakterénél közös.</w>
+        <x label="X pontszám">Az „X” pontszám, amely a világ összes karakterénél közös.</x>
+        <y label="Y pontszám">Az „Y” pontszám, amely a világ összes karakterénél közös.</y>
+        <z label="Z pontszám">A „Z” pontszám, amely a világ összes karakterénél közös.</z>
       </letter>
       <local>
-        <a label="a eredmény">The 'a' score, which is private to this character.</a>
-        <b label="b eredmény">The 'b' score, which is private to this character.</b>
-        <c label="c eredmény">The 'c' score, which is private to this character.</c>
-        <d label="d eredmény">The 'd' score, which is private to this character.</d>
-        <e label="e eredmény">The 'e' score, which is private to this character.</e>
-        <f label="f eredmény">The 'f' score, which is private to this character.</f>
-        <g label="g eredmény">The 'g' score, which is private to this character.</g>
-        <h label="h eredmény">The 'h' score, which is private to this character.</h>
-        <i label="i eredmény">The 'i' score, which is private to this character.</i>
-        <j label="j eredmény">The 'j' score, which is private to this character.</j>
-        <k label="k eredmény">The 'k' score, which is private to this character.</k>
-        <l label="l eredmény">The 'l' score, which is private to this character.</l>
-        <m label="m eredmény">The 'm' score, which is private to this character.</m>
-        <n label="n eredmény">The 'n' score, which is private to this character.</n>
-        <o label="o eredmény">The 'o' score, which is private to this character.</o>
-        <p label="p eredmény">The 'p' score, which is private to this character.</p>
-        <q label="q eredmény">The 'q' score, which is private to this character.</q>
-        <r label="r eredmény">The 'r' score, which is private to this character.</r>
-        <s label="s eredmény">The 's' score, which is private to this character.</s>
-        <t label="t eredmény">The 't' score, which is private to this character.</t>
-        <u label="u eredmény">The 'u' score, which is private to this character.</u>
-        <v label="v eredmény">The 'v' score, which is private to this character.</v>
-        <w label="w eredmény">The 'w' score, which is private to this character.</w>
-        <x label="x eredmény">The 'x' score, which is private to this character.</x>
-        <y label="y eredmény">The 'y' score, which is private to this character.</y>
-        <z label="z eredmény">The 'z' score, which is private to this character.</z>
+        <a label="a pontszám">Az „a” pontszám, amely csak ehhez a karakterhez tartozik.</a>
+        <b label="b pontszám">A „b” pontszám, amely csak ehhez a karakterhez tartozik.</b>
+        <c label="c pontszám">A „c” pontszám, amely csak ehhez a karakterhez tartozik.</c>
+        <d label="d pontszám">A „d” pontszám, amely csak ehhez a karakterhez tartozik.</d>
+        <e label="e pontszám">Az „e” pontszám, amely csak ehhez a karakterhez tartozik.</e>
+        <f label="f pontszám">Az „f” pontszám, amely csak ehhez a karakterhez tartozik.</f>
+        <g label="g pontszám">A „g” pontszám, amely csak ehhez a karakterhez tartozik.</g>
+        <h label="h pontszám">A „h” pontszám, amely csak ehhez a karakterhez tartozik.</h>
+        <i label="i pontszám">Az „i” pontszám, amely csak ehhez a karakterhez tartozik.</i>
+        <j label="j pontszám">A „j” pontszám, amely csak ehhez a karakterhez tartozik.</j>
+        <k label="k pontszám">A „k” pontszám, amely csak ehhez a karakterhez tartozik.</k>
+        <l label="l pontszám">Az „l” pontszám, amely csak ehhez a karakterhez tartozik.</l>
+        <m label="m pontszám">Az „m” pontszám, amely csak ehhez a karakterhez tartozik.</m>
+        <n label="n pontszám">Az „n” pontszám, amely csak ehhez a karakterhez tartozik.</n>
+        <o label="o pontszám">Az „o” pontszám, amely csak ehhez a karakterhez tartozik.</o>
+        <p label="p pontszám">A „p” pontszám, amely csak ehhez a karakterhez tartozik.</p>
+        <q label="q pontszám">A „q” pontszám, amely csak ehhez a karakterhez tartozik.</q>
+        <r label="r pontszám">Az „r” pontszám, amely csak ehhez a karakterhez tartozik.</r>
+        <s label="s pontszám">Az „s” pontszám, amely csak ehhez a karakterhez tartozik.</s>
+        <t label="t pontszám">A „t” pontszám, amely csak ehhez a karakterhez tartozik.</t>
+        <u label="u pontszám">Az „u” pontszám, amely csak ehhez a karakterhez tartozik.</u>
+        <v label="v pontszám">A „v” pontszám, amely csak ehhez a karakterhez tartozik.</v>
+        <w label="w pontszám">A „w” pontszám, amely csak ehhez a karakterhez tartozik.</w>
+        <x label="x pontszám">Az „x” pontszám, amely csak ehhez a karakterhez tartozik.</x>
+        <y label="y pontszám">Az „y” pontszám, amely csak ehhez a karakterhez tartozik.</y>
+        <z label="z pontszám">A „z” pontszám, amely csak ehhez a karakterhez tartozik.</z>
       </local>
     </scorebucket>
-    <scoretrigger label="ravasz" />
-    <timertrigger label="ravasz" />
+    <scoretrigger label="kiváltó" />
+    <timertrigger label="kiváltó" />
     <scoreis label="van" />
-    <scoreequals label="egyenlő">Reagál, amikor az eredmény egy bizonyos számmal egyenlő.</scoreequals>
-    <scorenotequals label="nem egyenlő">Reagál, amikor az eredmény egy bizonyos számmal nem egyenlő.</scorenotequals>
-    <scoreabove label="felül">Reagál, amikor az eredmény egy bizonyos szám felett van.</scoreabove>
-    <scorebelow label="alul">Reagál, amikor az eredmény egy bizonyos szám alatt van.</scorebelow>
-    <scoregteq label="&amp;gt;=">Reagál, amikor az eredmény egy bizonyos számmal egyenlő vagy afölött van.</scoregteq>
-    <scorelteq label="&amp;lt;=">Reagál, amikor az eredmény egy bizonyos számmal egyenlő vagy az alatt van.</scorelteq>
+    <scoreequals label="egyenlő">Reagál, amikor a pontszám egy bizonyos számmal egyenlő.</scoreequals>
+    <scorenotequals label="nem egyenlő">Reagál, amikor a pontszám egy bizonyos számmal nem egyenlő.</scorenotequals>
+    <scoreabove label="több mint">Reagál, amikor a pontszám egy bizonyos szám felett van.</scoreabove>
+    <scorebelow label="kevesebb mint">Reagál, amikor a pontszám egy bizonyos szám alatt van.</scorebelow>
+    <scoregteq label="&gt;=">Reagál, amikor a pontszám egy bizonyos számmal egyenlő vagy afölött van.</scoregteq>
+    <scorelteq label="&lt;=">Reagál, amikor a pontszám egy bizonyos számmal egyenlő vagy az alatt van.</scorelteq>
+    <health label="életerő">A karakter életerőpontjainak száma.</health>
     <healthis label="van" />
-    <healthabove label="felül">Reagál, amikor az életerő egy bizonyos szám felett van.</healthabove>
-    <healthbelow label="alul">Reagál, amikor az életerő egy bizonyos szám alatt van.</healthbelow>
+    <healthabove label="több mint">Reagál, amikor az életerő egy bizonyos szám felett van.</healthabove>
+    <healthbelow label="kevesebb mint">Reagál, amikor az életerő egy bizonyos szám alatt van.</healthbelow>
+    <maxhealth label="max. életerő">A karakter legfeljebb ennyi életerőpontot kaphat.</maxhealth>
+    <settings>
+      <maxhealth label="max. életerő">A karakter legfeljebb ennyi életerőpontot kaphat.</maxhealth>
+      <blipdamage label="lövedék sebzése">A lövedékek okozta sebzés.</blipdamage>
+      <missiledamage label="rakéta sebzése">A rakéták okozta sebzés.</missiledamage>
+    </settings>
     <direction>
       <up label="fel">Reagál, amikor a játékbotot felfelé nyomja.</up>
       <right label="jobb">Reagál, amikor a játékbotot jobbra nyomja.</right>
@@ -395,18 +412,18 @@
       <clockwise label="jobb">Az óramutató járásával megegyező forgató kézmozdulatra reagál.</clockwise>
       <counterclockwise label="bal">Az óramutató járásával ellentétes forgató kézmozdulatra reagál.</counterclockwise>
     </direction>
-    <not label="nem">Reagál, amikor a feltétel nem egyezik meg.</not>
+    <not label="nem">Reagál, ha a HA feltétel nem teljesül.</not>
   </filter>
   <selector>
-    <closest label="legközelebb" />
-    <objectrelative label="vonatkozó" />
-    <towardclosest label="felé">Feléd mozdul el, bármit reagálsz.</towardclosest>
-    <awayfromall label="távol">Úgy mozdul el, hogy távolodjon bármit reagálsz.</awayfromall>
-    <avoidall label="elkerül">Kerüld el azt, amire reagálsz, tarts megfelelő távolságot.</avoidall>
-    <wander label="barangol">Barangolás véletlenszerű irányokkal. Hasznos a program utolsó soraként, így a karakter mozog, ha aktívan nem csinál semmit.</wander>
-    <cruise label="egyenes">Abba az irányba mozog, amelyik irányban éppen áll.</cruise>
-    <circle label="kör" />
-    <spin label="fordul">Helyben forog.</spin>
+    <closest label="legközelebbi" />
+    <objectrelative label="relatív" />
+    <towardclosest label="felé">Afelé mozog, amire reagál.</towardclosest>
+    <awayfromall label="távol">Eltávolodik attól, amire reagál.</awayfromall>
+    <avoidall label="elkerül">Elkerüli, amire reagál, mindig tartva egy kis távolságot.</avoidall>
+    <wander label="barangol">Véletlen irányba barangol. Jó a program utolsó sorának, így a karaktered akkor is mozog, ha éppen nem üldöz semmit.</wander>
+    <cruise label="egyenes">Arra halad, amerre éppen néz.</cruise>
+    <circle label="köröz" />
+    <spin label="pörög">Egy helyben pörög.</spin>
     <forward label="előre" />
     <hiddenturn label="fordul" />
     <escape label="elfordul" />
@@ -414,7 +431,7 @@
     <moveupdown label="fel/le">Fel és le halad.</moveupdown>
     <moveup label="fel">Felfelé mozog.</moveup>
     <movedown label="le">Lefelé mozog.</movedown>
-    <moveleftright label="fordul">Balra vagy jobbra fordul.</moveleftright>
+    <moveleftright label="fordul">Balra vagy jobbra mozog.</moveleftright>
   </selector>
   <modifier>
     <player>
@@ -425,13 +442,13 @@
     </player>
     <reset>
       <world label="világ">Visszaállítja a játékot az eredménytáblát kivéve.</world>
-      <score label="eredmény">Visszaállítja az eredménytáblát vagy egyéni eredményt, aminek megadtad a színét.</score>
+      <score label="pontszám">Visszaállítja az eredménytáblát, vagy ha megadsz egy színt, csak azt a pontszámot.</score>
       <expression label="kifejez">Visszaállítja a karakter kifejezését.</expression>
       <glow label="ragyogás">Visszaállítja a karakter ragyogását.</glow>
       <health label="életerő">Visszaállítja a karakter életerejét.</health>
     </reset>
     <projectile>
-      <blip label="lövedék">A lövedékek gyorstüzelő lőszerek - könnyebbek, mint a rakéták.</blip>
+      <blip label="lövedék">A lövedék gyorsan tüzelhető, és könnyebb, mint a rakéta.</blip>
       <missile label="rakéta">A rakéták nagyok és nem túl gyorsak, de elég okosak a célok követéséhez!</missile>
     </projectile>
     <slowly label="lassan">Lassabban mozog. Használd többször a lassabb mozgáshoz.</slowly>
@@ -447,7 +464,7 @@
     <turnleft label="bal" />
     <turnright label="jobb" />
     <turntoward label="felé" />
-    <turnforward label="előre">Azt jelzi, hogy a mozgás nem határozza meg a nézés irányát.</turnforward>
+    <turnforward label="előre">A mozgás nem változtatja meg, merre néz a karakter.</turnforward>
     <pitchup label="fel" />
     <pitchdown label="le" />
     <forward label="előre">Az az irány amerre a karakter néz.</forward>
@@ -458,36 +475,63 @@
     <up label="fel" />
     <down label="le" />
     <distance>
-      <near label="közel">Közelíti a karakter cél körüli mozgását.</near>
-      <far label="messze">Távolítja a karakter cél körüli mozgását.</far>
+      <near label="közel">A karakter szűkebb körben kering a cél körül.</near>
+      <far label="messze">A karakter tágabb körben kering a cél körül.</far>
     </distance>
     <objecticeberg label="jéghegy">Jéghegyet hoz létre.</objecticeberg>
     <objectrock label="kőzet">Kőzetet hoz létre.</objectrock>
     <objectrockLowValue label="kőzet">Vulkáni kőzetet hoz létre.</objectrockLowValue>
     <objectrockHighValue label="kőzet">Üledékes kőzetet hoz létre.</objectrockHighValue>
     <objectfruit label="alma">Almát hoz létre.</objectfruit>
-    <objectinkjet label="tinta felhő">Tintafelhőt hoz létre.</objectinkjet>
+    <objectinkjet label="tintafelhő">Tintafelhőt hoz létre.</objectinkjet>
     <objectstar label="csillag">Csillagot hoz létre.</objectstar>
     <objectcoin label="érme">Érmét hoz létre.</objectcoin>
     <objectheart label="szív">Szívet hoz létre.</objectheart>
+    <percent label="százalék">Egy másik szám valahány százalékát veszi.  Például az 50 % Piros a piros pontszám fele.</percent>
+    <health label="életerő">A karakter életerőpontjainak száma.</health>
+    <maxhealth label="max. életerő">A karakter legfeljebb ennyi életerőpontot kaphat.</maxhealth>
+    <payloadsquash label="összenyom">Összenyomja a célt.</payloadsquash>
+    <path>
+      <black label="fekete út" />
+      <grey label="szürke út" />
+      <white label="fehér út" />
+      <red label="piros út" />
+      <orange label="narancssárga út" />
+      <yellow label="sárga út" />
+      <green label="zöld út" />
+      <blue label="kék út" />
+      <purple label="lila út" />
+      <pink label="rózsaszín út" />
+      <brown label="barna út" />
+    </path>
+    <settings>
+      <maxhealth label="max. életerő">A karakter legfeljebb ennyi életerőpontot kaphat.</maxhealth>
+      <blipdamage label="lövedék sebzése">A lövedékek okozta sebzés.</blipdamage>
+      <missiledamage label="rakéta sebzése">A rakéták okozta sebzés.</missiledamage>
+    </settings>
+    <on label="be">Az aktuális állapotot „be” értékre állítja.</on>
+    <off label="ki">Az aktuális állapotot „ki” értékre állítja.</off>
+    <frequencyunits>
+      <khz label="kHz">Az érték egy kilohertzben megadott frekvencia.</khz>
+    </frequencyunits>
   </modifier>
   <modifer>
     <objectsoccerball label="labda">Focilabdát hoz létre.</objectsoccerball>
     <objectbullet label="lőszer">Lőszert hoz létre.</objectbullet>
   </modifer>
   <modifier>
-    <taska label="1. oldal">Váltás vagy beágyazott 1. oldal.</taska>
-    <taskb label="2. oldal">Váltás vagy beágyazott 2. oldal.</taskb>
-    <taskc label="3. oldal">Váltás vagy beágyazott 3. oldal.</taskc>
-    <taskd label="4. oldal">Váltás vagy beágyazott 4. oldal.</taskd>
-    <taske label="5. oldal">Váltás vagy beágyazott 5. oldal.</taske>
-    <taskf label="6. oldal">Váltás vagy beágyazott 6. oldal.</taskf>
-    <taskg label="7. oldal">Váltás vagy beágyazott 7. oldal.</taskg>
-    <taskh label="8. oldal">Váltás vagy beágyazott 8. oldal.</taskh>
-    <taski label="9. oldal">Váltás vagy beágyazott 9. oldal.</taski>
-    <taskj label="10. oldal">Váltás vagy beágyazott 10. oldal.</taskj>
-    <taskk label="11. oldal">Váltás vagy beágyazott 11. oldal.</taskk>
-    <taskl label="12. oldal">Váltás vagy beágyazott 12. oldal.</taskl>
+    <taska label="1. oldal">Átvált az 1. oldalra, vagy beágyazza azt.</taska>
+    <taskb label="2. oldal">Átvált a 2. oldalra, vagy beágyazza azt.</taskb>
+    <taskc label="3. oldal">Átvált a 3. oldalra, vagy beágyazza azt.</taskc>
+    <taskd label="4. oldal">Átvált a 4. oldalra, vagy beágyazza azt.</taskd>
+    <taske label="5. oldal">Átvált az 5. oldalra, vagy beágyazza azt.</taske>
+    <taskf label="6. oldal">Átvált a 6. oldalra, vagy beágyazza azt.</taskf>
+    <taskg label="7. oldal">Átvált a 7. oldalra, vagy beágyazza azt.</taskg>
+    <taskh label="8. oldal">Átvált a 8. oldalra, vagy beágyazza azt.</taskh>
+    <taski label="9. oldal">Átvált a 9. oldalra, vagy beágyazza azt.</taski>
+    <taskj label="10. oldal">Átvált a 10. oldalra, vagy beágyazza azt.</taskj>
+    <taskk label="11. oldal">Átvált a 11. oldalra, vagy beágyazza azt.</taskk>
+    <taskl label="12. oldal">Átvált a 12. oldalra, vagy beágyazza azt.</taskl>
     <expresshappy label="boldog">Boldogként viselkedik.</expresshappy>
     <expresssad label="szomorú">Szomorúként viselkedik.</expresssad>
     <expressangry label="MÉRGES">Mérgesként viselkedik.</expressangry>
@@ -498,21 +542,21 @@
     <expressswear label="szitkozódás">Rajzfilmes szitkozódások jelennek meg.</expressswear>
     <expressnone label="nincs">Normálisan viselkedik és már nem jelenik meg semmi.</expressnone>
     <_000point label="pont">0 pont.  Meghatározhatsz egy színt is.</_000point>
-    <_001point label="pont">1 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_001point>
-    <_002points label="pont">2 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_002points>
-    <_003points label="pont">3 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_003points>
-    <_004points label="pont">4 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_004points>
-    <_005points label="pont">5 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_005points>
-    <_010points label="pont">10 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_010points>
-    <_020points label="pont">20 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_020points>
-    <_050points label="pont">50 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_050points>
-    <_100points label="pont">100 pont.  Használj sokat különböző számok hozzáadásához. Meghatározhatsz egy színt is.</_100points>
-    <random label="véletlen">Hozz létre véletlen számot a számos csempék segítségével. Például a véletlen - 5 létrehoz egy véletlen számot 0 és 5 között.</random>
+    <_001point label="pont">1 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_001point>
+    <_002points label="pont">2 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_002points>
+    <_003points label="pont">3 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_003points>
+    <_004points label="pont">4 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_004points>
+    <_005points label="pont">5 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_005points>
+    <_010points label="pont">10 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_010points>
+    <_020points label="pont">20 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_020points>
+    <_050points label="pont">50 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_050points>
+    <_100points label="pont">100 pont.  Több csempével összeadva más számokat is kaphatsz. Színt is megadhatsz.</_100points>
+    <random label="véletlen">Véletlen számot készít a szám csempékből. Például a véletlen - 5 egy 0 és 5 közötti számot ad.</random>
     <teama label="A csapat" />
     <teamb label="B csapat" />
     <payloadzap label="elkábít">Elkábítja a célt néhány másodpercre.</payloadzap>
-    <payloadpop label="kiüt">Alvásban tartja a célt, amíg valaki más visszaállítja az életerőt.</payloadpop>
-    <payloadboom label="bumm">Tüntesd el a címet egy robbanással.</payloadboom>
+    <payloadpop label="kiüt">Elaltatja a célt, amíg valaki más vissza nem állítja az életerejét.</payloadpop>
+    <payloadboom label="bumm">Robbanással eltünteti a célt.</payloadboom>
     <payloadvanish label="eltüntet">Csendesen eltünteti a célt.</payloadvanish>
     <black label="fekete" />
     <grey label="szürke" />
@@ -529,77 +573,77 @@
     <colorrandom label="véletlen">Véletlen színt ad.</colorrandom>
     <scorebucket>
       <color>
-        <white label="fehér">Módosítja a fehér eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</white>
-        <black label="fekete">Módosítja a fekete eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</black>
-        <grey label="szürke">Módosítja a szürke eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</grey>
-        <red label="piros">Módosítja a piros eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</red>
-        <green label="zöld">Módosítja a zöld eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</green>
-        <blue label="kék">Módosítja a kék eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</blue>
-        <orange label="narancssárga">Módosítja a narancssárga eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</orange>
-        <yellow label="sárga">Módosítja a sárga eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</yellow>
-        <purple label="lila">Módosítja a lila eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</purple>
-        <pink label="rózsaszín">Módosítja a rózsaszín eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</pink>
-        <brown label="barna">Módosítja a barna eredményeket, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világ beállításokat.)</brown>
+        <white label="fehér">Módosítja a fehér pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</white>
+        <black label="fekete">Módosítja a fekete pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</black>
+        <grey label="szürke">Módosítja a szürke pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</grey>
+        <red label="piros">Módosítja a piros pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</red>
+        <green label="zöld">Módosítja a zöld pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</green>
+        <blue label="kék">Módosítja a kék pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</blue>
+        <orange label="narancssárga">Módosítja a narancssárga pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</orange>
+        <yellow label="sárga">Módosítja a sárga pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</yellow>
+        <purple label="lila">Módosítja a lila pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</purple>
+        <pink label="rózsaszín">Módosítja a rózsaszín pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</pink>
+        <brown label="barna">Módosítja a barna pontszámokat, amelyek alapértelmezés szerint megjelennek az eredménytáblán. (A módosításhoz nézd meg a világbeállításokat.)</brown>
       </color>
       <letter>
-        <a label="A eredmény">Módosítja az „A” eredményt, amely soha nem jelenik meg az eredménytáblán.</a>
-        <b label="B eredmény">Módosítja a „B” eredményt, amely soha nem jelenik meg az eredménytáblán.</b>
-        <c label="C eredmény">Módosítja a „C” eredményt, amely soha nem jelenik meg az eredménytáblán.</c>
-        <d label="D eredmény">Módosítja a „D” eredményt, amely soha nem jelenik meg az eredménytáblán.</d>
-        <e label="E eredmény">Módosítja az „E” eredményt, amely soha nem jelenik meg az eredménytáblán.</e>
-        <f label="F eredmény">Módosítja az „F” eredményt, amely soha nem jelenik meg az eredménytáblán.</f>
-        <g label="G eredmény">Módosítja a „G” eredményt, amely soha nem jelenik meg az eredménytáblán.</g>
-        <h label="H eredmény">Módosítja a „H” eredményt, amely soha nem jelenik meg az eredménytáblán.</h>
-        <i label="I eredmény">Módosítja az „I” eredményt, amely soha nem jelenik meg az eredménytáblán.</i>
-        <j label="J eredmény">Módosítja a „J” eredményt, amely soha nem jelenik meg az eredménytáblán.</j>
-        <k label="K eredmény">Módosítja a „K” eredményt, amely soha nem jelenik meg az eredménytáblán.</k>
-        <l label="L eredmény">Módosítja az „L” eredményt, amely soha nem jelenik meg az eredménytáblán.</l>
-        <m label="M eredmény">Módosítja az „M” eredményt, amely soha nem jelenik meg az eredménytáblán.</m>
-        <n label="N eredmény">Módosítja az „N” eredményt, amely soha nem jelenik meg az eredménytáblán.</n>
-        <o label="O eredmény">Módosítja az „O” eredményt, amely soha nem jelenik meg az eredménytáblán.</o>
-        <p label="P eredmény">Módosítja a „P” eredményt, amely soha nem jelenik meg az eredménytáblán.</p>
-        <q label="Q eredmény">Módosítja a „Q” eredményt, amely soha nem jelenik meg az eredménytáblán.</q>
-        <r label="R eredmény">Módosítja az „R” eredményt, amely soha nem jelenik meg az eredménytáblán.</r>
-        <s label="S eredmény">Módosítja az „S” eredményt, amely soha nem jelenik meg az eredménytáblán.</s>
-        <t label="T eredmény">Módosítja a „T” eredményt, amely soha nem jelenik meg az eredménytáblán.</t>
-        <u label="U eredmény">Módosítja az „U” eredményt, amely soha nem jelenik meg az eredménytáblán.</u>
-        <v label="V eredmény">Módosítja a „V” eredményt, amely soha nem jelenik meg az eredménytáblán.</v>
-        <w label="W eredmény">Módosítja a „W” eredményt, amely soha nem jelenik meg az eredménytáblán.</w>
-        <x label="X eredmény">Módosítja az „X” eredményt, amely soha nem jelenik meg az eredménytáblán.</x>
-        <y label="Y eredmény">Módosítja az „Y” eredményt, amely soha nem jelenik meg az eredménytáblán.</y>
-        <z label="Z eredmény">Módosítja a „Z” eredményt, amely soha nem jelenik meg az eredménytáblán.</z>
+        <a label="A pontszám">Módosítja az „A” pontszámot, amely a világ összes karakterénél közös.</a>
+        <b label="B pontszám">Módosítja a „B” pontszámot, amely a világ összes karakterénél közös.</b>
+        <c label="C pontszám">Módosítja a „C” pontszámot, amely a világ összes karakterénél közös.</c>
+        <d label="D pontszám">Módosítja a „D” pontszámot, amely a világ összes karakterénél közös.</d>
+        <e label="E pontszám">Módosítja az „E” pontszámot, amely a világ összes karakterénél közös.</e>
+        <f label="F pontszám">Módosítja az „F” pontszámot, amely a világ összes karakterénél közös.</f>
+        <g label="G pontszám">Módosítja a „G” pontszámot, amely a világ összes karakterénél közös.</g>
+        <h label="H pontszám">Módosítja a „H” pontszámot, amely a világ összes karakterénél közös.</h>
+        <i label="I pontszám">Módosítja az „I” pontszámot, amely a világ összes karakterénél közös.</i>
+        <j label="J pontszám">Módosítja a „J” pontszámot, amely a világ összes karakterénél közös.</j>
+        <k label="K pontszám">Módosítja a „K” pontszámot, amely a világ összes karakterénél közös.</k>
+        <l label="L pontszám">Módosítja az „L” pontszámot, amely a világ összes karakterénél közös.</l>
+        <m label="M pontszám">Módosítja az „M” pontszámot, amely a világ összes karakterénél közös.</m>
+        <n label="N pontszám">Módosítja az „N” pontszámot, amely a világ összes karakterénél közös.</n>
+        <o label="O pontszám">Módosítja az „O” pontszámot, amely a világ összes karakterénél közös.</o>
+        <p label="P pontszám">Módosítja a „P” pontszámot, amely a világ összes karakterénél közös.</p>
+        <q label="Q pontszám">Módosítja a „Q” pontszámot, amely a világ összes karakterénél közös.</q>
+        <r label="R pontszám">Módosítja az „R” pontszámot, amely a világ összes karakterénél közös.</r>
+        <s label="S pontszám">Módosítja az „S” pontszámot, amely a világ összes karakterénél közös.</s>
+        <t label="T pontszám">Módosítja a „T” pontszámot, amely a világ összes karakterénél közös.</t>
+        <u label="U pontszám">Módosítja az „U” pontszámot, amely a világ összes karakterénél közös.</u>
+        <v label="V pontszám">Módosítja a „V” pontszámot, amely a világ összes karakterénél közös.</v>
+        <w label="W pontszám">Módosítja a „W” pontszámot, amely a világ összes karakterénél közös.</w>
+        <x label="X pontszám">Módosítja az „X” pontszámot, amely a világ összes karakterénél közös.</x>
+        <y label="Y pontszám">Módosítja az „Y” pontszámot, amely a világ összes karakterénél közös.</y>
+        <z label="Z pontszám">Módosítja a „Z” pontszámot, amely a világ összes karakterénél közös.</z>
       </letter>
       <local>
-        <a label="a eredmény">The 'a' score, which is private to this character.</a>
-        <b label="b eredmény">The 'b' score, which is private to this character.</b>
-        <c label="c eredmény">The 'c' score, which is private to this character.</c>
-        <d label="d eredmény">The 'd' score, which is private to this character.</d>
-        <e label="e eredmény">The 'e' score, which is private to this character.</e>
-        <f label="f eredmény">The 'f' score, which is private to this character.</f>
-        <g label="g eredmény">The 'g' score, which is private to this character.</g>
-        <h label="h eredmény">The 'h' score, which is private to this character.</h>
-        <i label="i eredmény">The 'i' score, which is private to this character.</i>
-        <j label="j eredmény">The 'j' score, which is private to this character.</j>
-        <k label="k eredmény">The 'k' score, which is private to this character.</k>
-        <l label="l eredmény">The 'l' score, which is private to this character.</l>
-        <m label="m eredmény">The 'm' score, which is private to this character.</m>
-        <n label="n eredmény">The 'n' score, which is private to this character.</n>
-        <o label="o eredmény">The 'o' score, which is private to this character.</o>
-        <p label="p eredmény">The 'p' score, which is private to this character.</p>
-        <q label="q eredmény">The 'q' score, which is private to this character.</q>
-        <r label="r eredmény">The 'r' score, which is private to this character.</r>
-        <s label="s eredmény">The 's' score, which is private to this character.</s>
-        <t label="t eredmény">The 't' score, which is private to this character.</t>
-        <u label="u eredmény">The 'u' score, which is private to this character.</u>
-        <v label="v eredmény">The 'v' score, which is private to this character.</v>
-        <w label="w eredmény">The 'w' score, which is private to this character.</w>
-        <x label="x eredmény">The 'x' score, which is private to this character.</x>
-        <y label="y eredmény">The 'y' score, which is private to this character.</y>
-        <z label="z eredmény">The 'z' score, which is private to this character.</z>
+        <a label="a pontszám">Az „a” pontszám, amely csak ehhez a karakterhez tartozik.</a>
+        <b label="b pontszám">A „b” pontszám, amely csak ehhez a karakterhez tartozik.</b>
+        <c label="c pontszám">A „c” pontszám, amely csak ehhez a karakterhez tartozik.</c>
+        <d label="d pontszám">A „d” pontszám, amely csak ehhez a karakterhez tartozik.</d>
+        <e label="e pontszám">Az „e” pontszám, amely csak ehhez a karakterhez tartozik.</e>
+        <f label="f pontszám">Az „f” pontszám, amely csak ehhez a karakterhez tartozik.</f>
+        <g label="g pontszám">A „g” pontszám, amely csak ehhez a karakterhez tartozik.</g>
+        <h label="h pontszám">A „h” pontszám, amely csak ehhez a karakterhez tartozik.</h>
+        <i label="i pontszám">Az „i” pontszám, amely csak ehhez a karakterhez tartozik.</i>
+        <j label="j pontszám">A „j” pontszám, amely csak ehhez a karakterhez tartozik.</j>
+        <k label="k pontszám">A „k” pontszám, amely csak ehhez a karakterhez tartozik.</k>
+        <l label="l pontszám">Az „l” pontszám, amely csak ehhez a karakterhez tartozik.</l>
+        <m label="m pontszám">Az „m” pontszám, amely csak ehhez a karakterhez tartozik.</m>
+        <n label="n pontszám">Az „n” pontszám, amely csak ehhez a karakterhez tartozik.</n>
+        <o label="o pontszám">Az „o” pontszám, amely csak ehhez a karakterhez tartozik.</o>
+        <p label="p pontszám">A „p” pontszám, amely csak ehhez a karakterhez tartozik.</p>
+        <q label="q pontszám">A „q” pontszám, amely csak ehhez a karakterhez tartozik.</q>
+        <r label="r pontszám">Az „r” pontszám, amely csak ehhez a karakterhez tartozik.</r>
+        <s label="s pontszám">Az „s” pontszám, amely csak ehhez a karakterhez tartozik.</s>
+        <t label="t pontszám">A „t” pontszám, amely csak ehhez a karakterhez tartozik.</t>
+        <u label="u pontszám">Az „u” pontszám, amely csak ehhez a karakterhez tartozik.</u>
+        <v label="v pontszám">A „v” pontszám, amely csak ehhez a karakterhez tartozik.</v>
+        <w label="w pontszám">A „w” pontszám, amely csak ehhez a karakterhez tartozik.</w>
+        <x label="x pontszám">Az „x” pontszám, amely csak ehhez a karakterhez tartozik.</x>
+        <y label="y pontszám">Az „y” pontszám, amely csak ehhez a karakterhez tartozik.</y>
+        <z label="z pontszám">A „z” pontszám, amely csak ehhez a karakterhez tartozik.</z>
       </local>
     </scorebucket>
-    <me label="én">Alkalmazza a műveletet, hogy a robot futtassa a programot.</me>
-    <it label="az">Alkalmazza a műveletet a céltárgyra.</it>
+    <me label="én">A műveletet azon a roboton hajtja végre, amelyik a programot futtatja.</me>
+    <it label="azt">A műveletet a célon hajtja végre.</it>
     <any label="bármi">Bármilyen hang.</any>
     <event>
       <any label="esemény">Bármilyen hang.</any>
@@ -710,8 +754,8 @@
         <roboton label="robot be">Aktiválja a robotot.</roboton>
         <robotoff label="robot ki">Kikapcsolja a robotot.</robotoff>
         <coinsound label="érme">Érme hangja.</coinsound>
-        <gethealth label="életerő+">Megszerzi az életerő hangot.</gethealth>
-        <losehealth label="életerő-">Elveszti az életerő hangot.</losehealth>
+        <gethealth label="életerő+">Életerő-szerzés hangja.</gethealth>
+        <losehealth label="életerő-">Életerő-vesztés hangja.</losehealth>
         <shoot label="lövés">Lövés hangja.</shoot>
         <timer label="időzítő">Időzítő hangja.</timer>
         <win label="győzelem">Győzelem hangja.</win>
@@ -723,8 +767,8 @@
         <any label="vegyes">Bármilyen vegyes hang.</any>
         <countdown_beep label="visszaszámlálás">Sípoló visszaszámlálás hang.</countdown_beep>
         <countdown_alarm label="riasztás visszaszámlálás">Sürgős sípoló visszaszámlálás.</countdown_alarm>
-        <epic_stinger_a label="hősies ütés a">Hősies ütés hangja.</epic_stinger_a>
-        <epic_stinger_b label="hősies ütés b">Hősies ütés hangja.</epic_stinger_b>
+        <epic_stinger_a label="hősi dallam a">Hősies zenei effekt.</epic_stinger_a>
+        <epic_stinger_b label="hősi dallam b">Hősies zenei effekt.</epic_stinger_b>
         <firepoof label="tűzgyújtás">Tűzgyújtás hangja.</firepoof>
         <forcefieldup label="pajzs +">Erőtér fel hangja.</forcefieldup>
         <forcefielddown label="pajzs -">Erőtér le hangja.</forcefielddown>
@@ -740,7 +784,7 @@
         <servo label="szervo">Szervo hang.</servo>
         <watersplash label="csobbanás">Vízcsobbanás hang.</watersplash>
         <waterdrop label="csepp">Vízcsöppenés hang.</waterdrop>
-        <tagbase label="kódalap">Címke alap hang.</tagbase>
+        <tagbase label="fogó bázis">A fogócska bázisának hangja.</tagbase>
         <whistlehuman label="fütty">Emberi füttyszó hangja.</whistlehuman>
         <whistlereferee label="fütty">Játékvezető füttyszó hangja.</whistlereferee>
       </misc>
@@ -751,7 +795,7 @@
         <zapper_fire label="elektrosokk lövés">Lövegtorony elektrosokkos lövésének hangja.</zapper_fire>
         <missile_fire label="rakétakilövés">Lövegtorony rakétakilövés hangja.</missile_fire>
         <shrinker_fire label="zsugorító lövés">Lövegtorony zsugorító kilövés hangja.</shrinker_fire>
-        <clam_coin_spit label="Érme kiköpése">Egy érmét kiköpő kagyló fenséges hangja.</clam_coin_spit>
+        <clam_coin_spit label="érmeköpés">Egy érmét kiköpő kagyló fenséges hangja.</clam_coin_spit>
         <enemy_converted label="ellenség átalakítása">Az ellenség átalakításakor hallható hang.</enemy_converted>
         <enemy_escape label="ellenség menekülése">Az ellenség menekülésekor hallható hang.</enemy_escape>
         <place_tower label="torony elhelyezése">A torony elhelyezésekor hallható hang.</place_tower>
@@ -765,12 +809,12 @@
         <any label="Bármi">Bármilyen zene a csoportból.</any>
       </omni>
     </music>
-    <mu_action label="művelet">Művelet</mu_action>
-    <mu_ambientlight label="könnyű">Könnyű környezeti zene.</mu_ambientlight>
+    <mu_action label="akció">Akció</mu_action>
+    <mu_ambientlight label="lágy">Lágy háttérzene.</mu_ambientlight>
     <mu_ambinetmodd label="hangulat">Hangulatzene</mu_ambinetmodd>
-    <mu_brightdowntempo label="lassítás">Lágy lassú zene.</mu_brightdowntempo>
-    <mu_brightfunk label="funky">Funky!</mu_brightfunk>
-    <mu_brightguitar label="gitár">Lágy gitár zene.</mu_brightguitar>
+    <mu_brightdowntempo label="lassítás">Vidám, lassú zene.</mu_brightdowntempo>
+    <mu_brightfunk label="funky">Szuper funky!</mu_brightfunk>
+    <mu_brightguitar label="gitár">Vidám gitárzene.</mu_brightguitar>
     <mu_kodu label="kodu">Kodu téma.</mu_kodu>
     <music>
       <mystery>
@@ -782,12 +826,12 @@
     <mysteryc label="C rejtély">Titokzatos zene.</mysteryc>
     <music>
       <driving>
-        <any label="vezetés">Bármilyen zene a csoportból.</any>
+        <any label="lendület">Bármilyen zene a csoportból.</any>
       </driving>
     </music>
-    <drivinga label="A gyors">Gyors zene vezetéskor.</drivinga>
-    <drivingb label="B gyors">Gyors zene vezetéskor.</drivingb>
-    <drivingc label="C gyors">Gyors zene vezetéskor.</drivingc>
+    <drivinga label="A gyors">Gyors, lendületes zene.</drivinga>
+    <drivingb label="B gyors">Gyors, lendületes zene.</drivingb>
+    <drivingc label="C gyors">Gyors, lendületes zene.</drivingc>
     <music>
       <drama>
         <any label="dráma">Bármilyen zene a csoportból.</any>
@@ -814,7 +858,7 @@
       </arena>
     </environ>
     <trackingnone label="vízszintes">A rakéta vízszintesen repül, nem mozdul el fel vagy lefelé.</trackingnone>
-    <trackinghoming label="cirkálás">A rakéta követi a talajszintet és megpróbál a dobokon és falakon átrepülni.</trackinghoming>
+    <trackinghoming label="cirkálás">A rakéta követi a talajt, és megpróbál átrepülni a dombok és falak felett.</trackinghoming>
     <constraint>
       <leftright label="bal/jobb">Csak balra és jobbra mozog.</leftright>
       <fwdback label="előre/hátra">Csak előre és hátra mozog.</fwdback>
@@ -823,72 +867,84 @@
       <eastwest label="K/Ny">Csak kelet és nyugat irányába mozog.</eastwest>
       <immobile label="fagyaszt">Nem engedélyezi a mozgást, ütközéskor sem.</immobile>
     </constraint>
-    <once label="egyszer">CSINÁL utáni kód csak egyszer fut le minden egyes alkalommal, amikor a HA feltétel aktív.</once>
+    <once label="egyszer">A CSINÁLJA utáni kód csak egyszer fut le minden alkalommal, amikor a HA feltétel teljesül.</once>
     <watertype label="víztípus">Beállítja a víz típusát.</watertype>
   </modifier>
   <actuator>
     <nothing label="semmi" />
-    <movement label="mozog">Körbeutazza a világot. Felfedezi a lehetőségeket. A különböző karakterek különböző mozgási képességekkel rendelkeznek.</movement>
-    <turn label="fordul">Megváltoztatja a karakter nézési irányát.</turn>
-    <eat label="eszik">Elfogyasztja a céltárgyat, amelyet be kell zárni.</eat>
-    <say label="beszél">Megjelenít egy szöveges üzenetet buborékban vagy párbeszédablakban. Használd a &lt;cr&gt; kódot a sorokra osztáshoz.</say>
-    <open label="kinyit">Karakterenként különbözően működik. Kísérlet!</open>
-    <close label="bezár">Karakterenként különbözően működik. Kísérlet!</close>
+    <movement label="mozog">Bejárja a világot. Próbáld ki a lehetőségeket! A karakterek különbözőképpen tudnak mozogni.</movement>
+    <turn label="fordul">Megváltoztatja, merre nézel.</turn>
+    <eat label="eszik">Megeszi a célt, ha elég közel van.</eat>
+    <say label="mond">Megjelenít egy szöveges üzenetet buborékban vagy párbeszédablakban. Használd a &lt;cr&gt; kódot a sorokra osztáshoz.</say>
+    <open label="kinyit">Karakterenként másképp működik. Próbáld ki!</open>
+    <close label="bezár">Karakterenként másképp működik. Próbáld ki!</close>
     <kick label="rúg">Belerúg a célpontba, ha elég közel van. Az erősség változtatható.</kick>
-    <make label="létrehoz">Másik tárgyat hoz létre. Alap tárgyakat hozhat létre vagy bármi mást, ami Létrehozhatónak van minősítve.</make>
-    <launch label="elrepít">Belerúg a célpontba, ha elég közel van. Az erősség változtatható.</launch>
+    <make label="létrehoz">Másik tárgyat hoz létre. Alapvető tárgyakat és bármit, ami Létrehozhatónak van jelölve.</make>
+    <launch label="elrepít">Feldob egy tárgyat a levegőbe. Alapvető tárgyakat és Létrehozhatónak jelölt dolgokat is kilőhet. Az erősség változtatható.</launch>
     <push label="tol">A célt egy bizonyos irányba eltolja, ha elég közel van. Az erőssége változtatható.</push>
     <pull label="húz">A célt egy bizonyos irányba húzza, ha elég közel van. Az erőssége változtatható.</pull>
     <camouflage label="álcáz">Álcázza a célt, így nehezen látható.</camouflage>
-    <uncamouflage label="álcázást felfed">Felfedi a célt, így látható lesz.</uncamouflage>
+    <uncamouflage label="leleplez">Leleplezi a célt, így újra látható lesz.</uncamouflage>
     <express label="kifejez">Kifejez egy érzelmet vagy megmutat egy speciális hatást.  Néhány kifejezés megváltoztatja a karakter arcát, míg mások a karakter felett jelennek meg.</express>
     <color label="szín">Megváltoztatja a színedet vagy a céltárgy színét.</color>
     <glow label="ragyogás">Radioaktív sugárzást bocsát ki. A színe megváltoztatható.</glow>
-    <sound label="játék">Adj egy hangot! Sok hang közül választhatsz.</sound>
-    <stopsound label="csendes">Leállítja a hanglejátszást.</stopsound>
-    <jump label="ugrás">A különböző karakterek különböző magasra tudnak ugrani.</jump>
-    <watersurface label="felszín">A Felszín művelet következtében a víz alatti karakterek feljönnek a víz felszínére.</watersurface>
-    <waterdive label="merülés">A Merülés művelet következtében a víz alatti karakterek lemerülnek a víz aljára.</waterdive>
-    <airrise label="felfelé">A Felfelé művelet következtében a repülő karakterek felmennek az égbe.</airrise>
-    <airdrop label="lefelé">A Lefelé művelet következtében a repülő karakterek lejönnek a földre.</airdrop>
-    <switchtask label="átvált">Másik oldalra vált. Csak az aktuális oldalon lévő szabályok alkalmazhatók. Az oldalak készek a viselkedés módosítására.</switchtask>
-    <inlinetask label="beágyazott">Futás közben minden másik oldalról származó programot tartalmaz.  Hasznos olyan kódok esetén, amelyet több oldalon szeretnél használni, egyszer beírod és beilleszted, ahová szeretnéd.</inlinetask>
+    <sound label="lejátszik">Adj ki egy hangot! Sok közül választhatsz.</sound>
+    <stopsound label="elhallgat">Leállítja a hanglejátszást.</stopsound>
+    <jump label="ugrik">A különböző karakterek különböző magasra tudnak ugrani.</jump>
+    <watersurface label="felmerül">A Felmerül művelettel a víz alatti karakterek feljönnek a víz felszínére.</watersurface>
+    <waterdive label="lemerül">A Lemerül művelettel a víz alatti karakterek lemerülnek a víz aljára.</waterdive>
+    <airrise label="felszáll">A Felszáll művelettel a repülő karakterek felemelkednek az égbe.</airrise>
+    <airdrop label="leszáll">A Leszáll művelettel a repülő karakterek leereszkednek a föld felé.</airdrop>
+    <switchtask label="átvált">Átvált egy másik oldalra. Mindig csak az aktuális oldal szabályai működnek. Az oldalakkal könnyen változtatható a viselkedés.</switchtask>
+    <inlinetask label="beágyazott">Futás közben ide illeszti egy másik oldal teljes programját.  Hasznos, ha ugyanazt a kódot több oldalon is használnád: egyszer írod be, és oda ágyazod, ahová kell.</inlinetask>
     <nextlevel label="következő szint">Betölti a következő szintet. Több szinttel rendelkező játékok esetén hasznos!</nextlevel>
-    <waterraise label="vízszint emelése">A tárgy alatt megemeli a vízszintet.</waterraise>
-    <waterlower label="vízszint csökkentése">A tárgy alatt csökkenti a vízszintet.</waterlower>
-    <setwater label="víz beállítása">Beállítja a víz típusát a tárgy alatt.</setwater>
-    <rescale label="méretezés">Zökkenőmentesen megváltoztatja a tárgy méretét.</rescale>
-    <rescaleinstant label="méretezés (azonnal)">Azonnal beállítja a tárgy méretét.</rescaleinstant>
-    <holddistance label="távolság tartása">Zökkenőmentesen megváltoztatja a „tartott” tárgyak távolságát.</holddistance>
-    <holddistanceinstant label="távolságot tart (azonnal)">Azonnal megváltoztatja a „tartott” tárgyak távolságát.</holddistanceinstant>
-    <movementspeedmodify label="mozgás sebessége">Beállítja az előre haladó mozgás sebességének szorzóját ezen tényezőre.</movementspeedmodify>
-    <turningspeedmodify label="fordulás sebessége">Beállítja a forgás sebességének szorzóját ezen tényezőre.</turningspeedmodify>
+    <waterraise label="vizet emel">A tárgy alatt megemeli a vízszintet.</waterraise>
+    <waterlower label="vizet apaszt">A tárgy alatt csökkenti a vízszintet.</waterlower>
+    <setwater label="vizet állít">Beállítja a víz típusát a tárgy alatt.</setwater>
+    <rescale label="átméretez">Zökkenőmentesen megváltoztatja a tárgy méretét.</rescale>
+    <rescaleinstant label="átméretez (rögtön)">Azonnal beállítja a tárgy méretét.</rescaleinstant>
+    <holddistance label="tartási táv">Zökkenőmentesen megváltoztatja a „tartott” tárgyak távolságát.</holddistance>
+    <holddistanceinstant label="tartási táv (rögtön)">Azonnal megváltoztatja a „tartott” tárgyak távolságát.</holddistanceinstant>
+    <maxhitpoints label="max. életerő">Megváltoztatja a karakter legnagyobb életerejét.</maxhitpoints>
+    <movementspeedmodify label="mozgás sebessége">Beállítja a karakter előrehaladási sebességének szorzóját.</movementspeedmodify>
+    <turningspeedmodify label="fordulás sebessége">Beállítja a karakter fordulási sebességének szorzóját.</turningspeedmodify>
     <worldlightingchange label="világítás">Zökkenőmentesen beállítja a világ világítását.</worldlightingchange>
     <worldlightingchangeinstant label="világítás (azonnal)">Azonnal beállítja a világ világítását.</worldlightingchangeinstant>
     <worldskychange label="ég">Zökkenőmentesen beállítja a világ egét.</worldskychange>
     <worldskychangeinstant label="ég (azonnal)">Azonnal beállítja a világ egét.</worldskychangeinstant>
-    <shoot label="lövés" />
-    <shoot2 label="lövés">Lövedékeket vagy rakétákat lő ki.</shoot2>
+    <blipdamage label="lövedék sebzése">Beállítja a lövedékek okozta sebzést.</blipdamage>
+    <missiledamage label="rakéta sebzése">Beállítja a rakéták okozta sebzést.</missiledamage>
+    <blipreloadtime label="lövedék újratöltése">Beállítja a két lövedék közötti időt lövéskor.</blipreloadtime>
+    <bliprange label="lövedék hatótáv">Beállítja a lövedékek hatótávolságát.</bliprange>
+    <missilereloadtime label="rakéta újratöltése">Beállítja a két rakéta közötti időt lövéskor.</missilereloadtime>
+    <missilerange label="rakéta hatótáv">Beállítja a rakéták hatótávolságát.</missilerange>
+    <closebyrange label="közeli">Beállítja a közeli távolságot.</closebyrange>
+    <farawayrange label="távoli">Beállítja a távoli távolságot.</farawayrange>
+    <hearingrange label="hallás">Beállítja a tárgy hallótávolságát.</hearingrange>
+    <shoot label="lő" />
+    <shoot2 label="lő">Lövedékeket vagy rakétákat lő ki.</shoot2>
     <beam label="nyaláb">Lézernyalábot lő ki a Mars kőzetre a kőzet alapvető tulajdonságainak meghatározása érdekében.</beam>
     <inspect label="vizsgál">Belefúr a Mars kőzetbe és mintát vesz a további tanulmányozáshoz.</inspect>
     <scan label="átvizsgál">Meghatározza az ismeretlen kőzetek típusát a felderítő körüli területen.</scan>
     <picture label="kép">Képet készít a karakter szemszögéből.</picture>
-    <damage label="sérülés">Életerőt nyer magából vagy a célkarakterből.</damage>
-    <heal label="gyógyít">Életerőt ad magának vagy a célkarakternek. A Gyógyítás művelet segítségével a karakter vagy a céltárgy felépülhet egy sérülésből. A gyógyítás a céltárgyra alapértelmezett beállítás; a karakter gyógyítható az „én” módosítót is beleértve. A módosítókat használhatod a gyógyítási pontok típusának és mennyiségének meghatározásához.</heal>
+    <damage label="sebez">Életerőt von le tőlem vagy a célkaraktertől.</damage>
+    <heal label="gyógyít">Életerőt ad nekem vagy a célkarakternek.
+        A Gyógyítás művelettel a karakter vagy a céltárgy felépülhet a sérülésből. Alapesetben a célt gyógyítja; az „én” módosítóval a karakter önmagát. Módosítókkal a gyógyítás fajtáját és mértékét is megadhatod.</heal>
     <zap label="elkábít">Elkábít engem vagy a célkaraktert néhány másodpercre.</zap>
-    <pop label="kiüt">Teljesen lebénítja a robotot vagy engem, amíg valaki más meg nem gyógyít.</pop>
+    <pop label="kiüt">Teljesen lebénít egy robotot vagy engem, amíg valaki más vissza nem állítja az életerőt.</pop>
+    <squash label="összenyom">Összenyom egy robotot vagy engem.</squash>
     <boom label="bumm">Eltüntet engem vagy a célt egy robbanással.</boom>
     <vanish label="eltüntet">Csendesen eltüntet engem vagy a célt.</vanish>
     <grab label="megragad">Felemeli a célpontot, ha elég közel van. Egyszerre csak egy dolgot tarthatsz a kezedben.</grab>
-    <drop label="leejt">Elejti amit visz.</drop>
-    <give label="ad">Odaadja a célkarakternek amit visz. Ha a cél nem tartja meg, az leesik.</give>
-    <reset label="visszaállít">Visszaállítja a játék egy szempontját vagy egy karaktert.</reset>
-    <restart label="újraindítás">Visszaállítja a játék egy szempontját vagy egy karaktert.</restart>
+    <drop label="leejt">Elejti, amit visz.</drop>
+    <give label="ad">Átadja a célkarakternek, amit visz. Ha az nem tudja megtartani, leesik.</give>
+    <reset label="visszaállít">Visszaállítja a játék vagy egy karakter valamelyik tulajdonságát.</reset>
+    <restart label="újrakezd">Visszaállítja a játék vagy egy karakter valamelyik tulajdonságát.</restart>
     <gameover label="befejez">Befejezi a játékot.</gameover>
-    <victory label="győzelem">Befejezi a játékot és megjelenít egy győzelmet igazoló üzenetet. Ha megadsz egy színt, megmutatjuk.</victory>
-    <score label="eredmény">Hozzáad pontokat az eredményhez.</score>
-    <unscore label="levon">Elvesz pontokat az eredményből.</unscore>
-    <scoreset label="eredmény beállítása">Beállítja az eredményt egy megadott értékre.</scoreset>
+    <victory label="győz">Befejezi a játékot, és győzelmi üzenetet mutat. Ha színt adsz meg, azt is megmutatjuk.</victory>
+    <score label="pontszám">Hozzáad pontokat a pontszámhez.</score>
+    <unscore label="levon">Elvesz pontokat a pontszámből.</unscore>
+    <scoreset label="pontszám beállítása">Beállítja a pontszámt egy megadott értékre.</scoreset>
     <camera>
       <followme label="követ">A nézőpont követi a karaktert.</followme>
       <ignoreme label="figy. kívül hagy">Ne aggódj, hogy a karakter a látótérben marad-e.</ignoreme>
@@ -897,7 +953,7 @@
   </actuator>
   <root />
   <group>
-    <colors label="szín" />
+    <colors label="színek" />
     <pathcolors label="út színei" />
     <game label="játék" />
     <more label="több" />
@@ -905,7 +961,7 @@
     <playermods label="játékosok" />
     <actions label="műveletek" />
     <settings label="beállítások" />
-    <combat label="leküzd" />
+    <combat label="harc" />
     <rover label="felderítő" />
     <holding label="tartás" />
     <sounds label="hangok" />
@@ -951,16 +1007,17 @@
     <time label="idő" />
     <speed label="sebesség" />
     <strength label="erő" />
-    <angle label="padlás" />
+    <angle label="szög" />
     <tracking label="nyomkövetés" />
     <bots label="robot I" />
     <bots2 label="robot II" />
     <objects label="tárgyak" />
-    <tasks label="feladat" />
+    <tasks label="oldal" />
     <terrains label="típusok" />
     <waters label="típusok" />
     <setwater label="víztípus" />
     <creatables label="létrehozhatók" />
+    <named label="elnevezett" />
     <keyboard>
       <letters label="betűk" />
       <numbers label="számok" />
@@ -968,10 +1025,12 @@
       <misc label="vegyes" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="világpontok" />
+    <scorebucketmodifiers.local label="saját pontok" />
+    <scorebucketfilters label="világpontok" />
+    <scorebucketfilters.local label="saját pontok" />
+    <settingsfilters label="beállítások" />
+    <settingsmodifiers label="beállítások" />
 
   </group>
 </Tiles>

@@ -94,6 +94,7 @@
       &lt;rightmouse&gt; Hringsóla með myndavél
       &lt;middlemouse&gt; Aðdráttur með músarhjóli
       [Tab] Finna næsta hlut
+      [F4] Miðja myndavél
 
     </keyMouse>
     <keyMouseBottom>Færa myndavél</keyMouseBottom>
@@ -153,6 +154,7 @@
       HelpLevelMid
       [F3] Festa við hnitanet af/á
       [Tab] Finna næsta hlut
+      [F4] Miðja myndavél
       [Space] Færa myndavél
       [Home] Heimavalmynd
       [Esc] Keyra
@@ -174,10 +176,12 @@
       &lt;leftmouse&gt; Draga hlut
       &lt;rightmouse&gt; Valkostir
       [leftarrow][rightarrow] Skipta um lit
+      [uparrow][downarrow] Snúa í N/S/A/V
 
       HelpLevelMid
       [F3] Festa (ekki) við hnitanet
       [Tab] Finna næsta hlut
+      [F4] Miðja myndavél
       [Space] Færa myndavél
       [Home] Heimavalmynd
       [Esc] Keyra
@@ -324,8 +328,8 @@
     <keyMouseBottom>Slóðartæki: Búa til eða breyta slóðum</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Velja slóð
-      &lt;drag&gt; Draga slóð
+      &lt;tap&gt; Velja hnút
+      &lt;drag&gt; Draga hnút
       &lt;touchHold&gt; Valkostir
     </touch>
     <touchBottom>Slóðartæki: Búa til eða breyta slóðum</touchBottom>
@@ -405,6 +409,14 @@
     </touch>
     <touchBottom>Landpensill: Mála, búa til og eyða landi</touchBottom>
   </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Stækka pensil
+      &lt;brushSmaller&gt; Minnka pensil
+      &lt;drag&gt; Mála og bæta við efni (ávalt)</touch>
+    <touchBottom>Landpensill: Mála, búa til og eyða landi (ávalt)</touchBottom>
+  </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
@@ -412,9 +424,10 @@
     <touch>
       &lt;brushBigger&gt; Stækka pensil
       &lt;brushSmaller&gt; Minnka pensil
-      &lt;drag&gt; Mála og bæta við efni (ávalt)
+      &lt;tap&gt; Færa pensil
+      &lt;drag&gt; Mála og bæta við efni
     </touch>
-    <touchBottom>Landpensill: Mála, búa til og eyða landi (ávalt)</touchBottom>
+    <touchBottom>Landpensill: Mála, búa til og eyða landi</touchBottom>
   </overlay>
 
   <overlay>
@@ -461,13 +474,8 @@
     </keyMouse>
     <keyMouseBottom>Landpensill: Mála, búa til og eyða landi</keyMouseBottom>
 
-    <touch>
-      &lt;brushBigger&gt; Stækka pensil
-      &lt;brushSmaller&gt; Minnka pensil
-      &lt;tap&gt; Færa pensil
-      &lt;drag&gt; Mála og bæta við efni
-    </touch>
-    <touchBottom>Landpensill: Mála, búa til og eyða landi</touchBottom>    
+    
+        
   </overlay>
 
   <overlay>
@@ -520,9 +528,9 @@
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; Jafna
-      &lt;middlemouse&gt; Jafna land
-      &lt;rightmouse&gt; Jafna flatt
+      &lt;leftmouse&gt; Gera jafnt
+      &lt;middlemouse&gt; Jafna landið
+      &lt;rightmouse&gt; Fletja
 
       [leftarrow][rightarrow] Breyta stærð pensils
 
@@ -882,7 +890,7 @@
     <dpadHorizontal>Breyta vali</dpadHorizontal>
     <leftShoulder mid="false">Draga fjær</leftShoulder>
     <rightShoulder mid="false">Draga nær</rightShoulder>
-    <bottom>Landpensill: Mála, búa til og eyða landi</bottom>
+    <bottom>Landpensill: Búa til og eyða landi</bottom>
 
     <keyMouse>
       [Esc] Keyra
@@ -1002,7 +1010,7 @@
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1010,7 +1018,7 @@
     <bottom>Reitapensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1021,7 +1029,7 @@
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1029,7 +1037,7 @@
     <bottom>Línulegur reitapensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1039,25 +1047,44 @@
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
     <rightTrigger>Næsti pensill</rightTrigger>
-    <bottom>Hvass hringpensill</bottom>
+    <bottom>Harður hringpensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
-    <keyMouseBottom>Hringpensill</keyMouseBottom>
+    <keyMouseBottom>Harður hringpensill</keyMouseBottom>
 
-    <touchBottom>Hringpensill</touchBottom>
+    <touchBottom>Harður hringpensill</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
+    <b>Hætta við</b>
+    <a>Velja pensil</a>
+    <leftTrigger>Fyrri pensill</leftTrigger>
+    <rightTrigger>Næsti pensill</rightTrigger>
+    <bottom>Miðlungs hringpensill</bottom>
+
+    <keyMouse>
+      [Y] Samþykkja og fara í efnisval
+      [leftarrow][rightarrow] Skipta um pensil
+      [Enter] Velja pensil
+    </keyMouse>
+    <keyMouseBottom>Miðlungs hringpensill</keyMouseBottom>
+
+    <touchBottom>Miðlungs hringpensill</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRound</id>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1065,7 +1092,7 @@
     <bottom>Mjúkur hringpensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1075,46 +1102,46 @@
 
   </overlay>
   <overlay>
-    <id>BrushPickerSoftRound</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
-    <b>Hætta við</b>
-    <a>Velja pensil</a>
-    <leftTrigger>Fyrri pensill</leftTrigger>
-    <rightTrigger>Næsti pensill</rightTrigger>
-    <bottom>Loðinn hringpensill</bottom>
-
-    <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
-      [leftarrow][rightarrow] Skipta um pensil
-      [Enter] Velja pensil
-    </keyMouse>
-    <keyMouseBottom>Loðinn hringpensill</keyMouseBottom>
-
-    <touchBottom>Loðinn hringpensill</touchBottom>
-
-  </overlay>
-  <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
     <rightTrigger>Næsti pensill</rightTrigger>
-    <bottom>Línulegur hringpensill</bottom>
+    <bottom>Línulegur harður hringpensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
-    <keyMouseBottom>Línulegur hringpensill</keyMouseBottom>
+    <keyMouseBottom>Línulegur harður hringpensill</keyMouseBottom>
 
-    <touchBottom>Línulegur hringpensill</touchBottom>
+    <touchBottom>Línulegur harður hringpensill</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
+    <b>Hætta við</b>
+    <a>Velja pensil</a>
+    <leftTrigger>Fyrri pensill</leftTrigger>
+    <rightTrigger>Næsti pensill</rightTrigger>
+    <bottom>Línulegur miðlungs hringpensill</bottom>
+
+    <keyMouse>
+      [Y] Samþykkja og fara í efnisval
+      [leftarrow][rightarrow] Skipta um pensil
+      [Enter] Velja pensil
+    </keyMouse>
+    <keyMouseBottom>Línulegur miðlungs hringpensill</keyMouseBottom>
+
+    <touchBottom>Línulegur miðlungs hringpensill</touchBottom>
+
+  </overlay>
+  <overlay>
+    <id>BrushPickerSoftRoundLinear</id>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1122,7 +1149,7 @@
     <bottom>Línulegur mjúkur hringpensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1132,27 +1159,8 @@
 
   </overlay>
   <overlay>
-    <id>BrushPickerSoftRoundLinear</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
-    <b>Hætta við</b>
-    <a>Velja pensil</a>
-    <leftTrigger>Fyrri pensill</leftTrigger>
-    <rightTrigger>Næsti pensill</rightTrigger>
-    <bottom>Línulegur loðinn hringpensill</bottom>
-
-    <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
-      [leftarrow][rightarrow] Skipta um pensil
-      [Enter] Velja pensil
-    </keyMouse>
-    <keyMouseBottom>Línulegur loðinn hringpensill</keyMouseBottom>
-
-    <touchBottom>Línulegur loðinn hringpensill</touchBottom>
-
-  </overlay>
-  <overlay>
     <id>BrushPickerMottled</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1160,7 +1168,7 @@
     <bottom>Þúfupensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1171,7 +1179,7 @@
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1179,7 +1187,7 @@
     <bottom>Línulegur þúfupensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1190,7 +1198,7 @@
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <b>Hætta við</b>
     <a>Velja pensil</a>
     <leftTrigger>Fyrri pensill</leftTrigger>
@@ -1198,7 +1206,7 @@
     <bottom>Töfrapensill</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1460,7 +1468,7 @@
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Add Selection</a>
+    <a>Bæta við vali</a>
     <b>Hætta við</b>
     <y>Hjálp</y>
     <leftStick>Velja atriði</leftStick>
@@ -1503,7 +1511,7 @@
     <bottom>Velja pensil</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1511,7 +1519,7 @@
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>Samþykkja og skipta yfir í sýnatöku</y>
+    <y>Samþykkja og fara í efnisval</y>
     <x></x>
 
     <b>Hætta við</b>
@@ -1521,7 +1529,7 @@
     <bottom>Velja pensil</bottom>
 
     <keyMouse>
-      [Y] Samþykkja og skipta yfir í sýnatöku
+      [Y] Samþykkja og fara í efnisval
       [leftarrow][rightarrow] Skipta um pensil
       [Enter] Velja pensil
     </keyMouse>
@@ -1831,9 +1839,9 @@
       [X] Penslaval
       [leftarrow][rightarrow] Stærð pensils
 
-      [Ctrl]+&lt;leftmouse&gt; Hæðótt
+      [Ctrl]+&lt;leftmouse&gt; Tindótt
       [Alt]+&lt;leftmouse&gt; Jafnt
-      [Space]+&lt;leftmouse&gt; Tindótt
+      [Space]+&lt;leftmouse&gt; Hæðótt
 
       &lt;leftmouse&gt; Hreyfa myndavél
       &lt;rightmouse&gt; Hringsóla með myndavél
@@ -1862,15 +1870,15 @@
       [X] Penslaval
       [leftarrow][rightarrow] Stærð pensils
 
-      [Ctrl]+&lt;leftmouse&gt; Hæðótt
+      [Ctrl]+&lt;leftmouse&gt; Tindótt
       [Alt]+&lt;leftmouse&gt; Jafnt
-      [Space]+&lt;leftmouse&gt; Tindótt
+      [Space]+&lt;leftmouse&gt; Hæðótt
 
       &lt;leftmouse&gt; Hreyfa myndavél
       &lt;rightmouse&gt; Hringsóla með myndavél
       [PgUp][PgDn] Draga nær/fjær
 
-      [Esc] Sleppa röð
+      [Esc] Sleppa línu
     </keyMouse>
   </overlay>
   <overlay>
@@ -1893,9 +1901,9 @@
       [X] Penslaval
       [leftarrow][rightarrow] Stærð pensils
 
-      [Ctrl]+&lt;leftmouse&gt; Hæðótt
+      [Ctrl]+&lt;leftmouse&gt; Tindótt
       [Alt]+&lt;leftmouse&gt; Jafnt
-      [Space]+&lt;leftmouse&gt; Tindótt
+      [Space]+&lt;leftmouse&gt; Hæðótt
 
       &lt;leftmouse&gt; Hreyfa myndavél
       &lt;rightmouse&gt; Hringsóla með myndavél
@@ -2022,7 +2030,6 @@
       [Alt]+&lt;leftmouse&gt; Stilla gerð vatns
       [Space]+&lt;leftmouse&gt; Hækka vatn
 
-      &lt;leftmouse&gt; Hreyfa bendil
       &lt;leftmouse&gt; Hreyfa myndavél
       &lt;rightmouse&gt; Hringsóla með myndavél
       [PgUp][PgDn] Draga nær/fjær
@@ -2220,7 +2227,7 @@
 
       &lt;leftmouse&gt; Draga brún
       [Shift]+&lt;leftmouse&gt; Hækka/lækka brún
-      [X] Whole Path Mode
+      [X] Heilslóðarsnið
 
       [Space]+&lt;leftmouse&gt; Skipta brún
       [Ctrl]+&lt;leftmouse&gt; Eyða brún
@@ -2293,7 +2300,7 @@
     <bottom mid="false">Ýttu á <![CDATA[<back>]]> til að breyta.</bottom>
 
     <keyMouseBottom>Ýttu á [Esc] til að breyta.</keyMouseBottom>
-    <touchBottom>Snertisópaðu upp til að breyta.</touchBottom>
+    <touchBottom>Snertu hér til að breyta.</touchBottom>
   </overlay>
 
   <overlay>
@@ -2313,14 +2320,14 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Resume</a>
+    <a>Halda áfram</a>
     <bottom>Hlé gert á leik. Ýttu á <![CDATA[<a>]]> til að halda áfram.</bottom>
 
     <keyMouse>
-      [pause] Resume
+      [Pause] Halda áfram
     </keyMouse>
 
-    <keyMouseBottom>Hlé gert á leik. Ýttu á [pause] til að halda áfram.</keyMouseBottom>
+    <keyMouseBottom>Hlé gert á leik. Ýttu á [Pause] til að halda áfram.</keyMouseBottom>
     <touchBottom>Hlé gert á leik. Snertu hér til að halda áfram.</touchBottom>
   </overlay>
 
@@ -2439,7 +2446,7 @@
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Hjálp</y>
+    <y>Prenta kóða</y>
     <x></x>
     <b>Loka</b>
     <leftStick>Breyta forgangi raðar</leftStick>
@@ -2526,7 +2533,7 @@
     <id>UIGridTextList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
+    <b>Hætta</b>
     <a>Velja næsta kost</a>
     <dpadVertical>Skipta um eiginleika</dpadVertical>
     <bottom></bottom>
@@ -2591,6 +2598,12 @@
     </keyMouse>
   </overlay>
   <overlay>
+    <id>ModularNextLevel</id>
+    <a>Breyta</a>
+    <keyMouse>[Enter] Breyta
+      [Esc] Til baka</keyMouse>
+  </overlay>
+  <overlay>
     <id>ModularSlider</id>
     <dpadHorizontal>Breyta gildi</dpadHorizontal>
     <keyMouse>
@@ -2608,21 +2621,18 @@
   </overlay>
   <overlay>
     <id>ModularCheckboxList</id>
-    <a>Change</a>
-    <keyMouse>
-      [Enter] Breyta vali
-      [Esc] Til baka
-    </keyMouse>
-  </overlay>
-  <overlay>
-    <id>ModularCheckboxList</id>
     <a>Breyta</a>
-    <b>Lokið</b>
     <keyMouse>
       [uparrow][downarrow] Velja merki
       [Enter] Val á/af
       [Esc] Til baka
     </keyMouse>
+  </overlay>
+  <overlay>
+    <id>ModularCheckboxList</id>
+    
+    <b>Lokið</b>
+    
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>

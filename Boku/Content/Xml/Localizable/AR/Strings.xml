@@ -12,7 +12,7 @@
     <cycle>دراجة</cycle>
     <soccerBall>كرة</soccerBall>
     <daisy>ديزي</daisy>
-    <drum>طبل</drum>
+    <drum>نطاطة</drum>
     <factory>مصنع</factory>
     <floatBot>سفينة</floatBot>
     <flower>وردة</flower>
@@ -30,13 +30,13 @@
     <rock>صخرة</rock>
     <rockLowValue>ناري</rockLowValue>
     <rockHighValue>رسوبي</rockHighValue>
-    <rockLowValueUnknown>غير معرف (ناري)</rockLowValueUnknown>
-    <rockHighValueUnknown>غير معرف (رسوبي)</rockHighValueUnknown>
-    <rockUnknown>صخرة غير معرفة</rockUnknown>
-    <saucer>طبق</saucer>
+    <rockLowValueUnknown>مجهولة (نارية)</rockLowValueUnknown>
+    <rockHighValueUnknown>مجهولة (رسوبية)</rockHighValueUnknown>
+    <rockUnknown>صخرة مجهولة</rockUnknown>
+    <saucer>صحن طائر</saucer>
     <sputnik>قمر اصطناعي</sputnik>
     <star>نجم</star>
-    <stick>مغراز</stick>
+    <stick>مغرازة</stick>
     <sub>غواصة</sub>
     <swimFish>سمكة</swimFish>
     <turtle>سلحفاة</turtle>
@@ -44,21 +44,21 @@
     <wayPoint>مسار</wayPoint>
     <windBlimp>منطاد</windBlimp>
     <wisp>وهاج</wisp>
-    <pipestraight>انبوب مستقيم</pipestraight>
-    <pipecross>انبوب مصلب</pipecross>
-    <pipecorner>انبوب ذو زاوية</pipecorner>
+    <pipestraight>أنبوب مستقيم</pipestraight>
+    <pipecross>أنبوب مصلب</pipecross>
+    <pipecorner>أنبوب ذو زاوية</pipecorner>
     <yucca1>شجرة</yucca1>
     <yucca2>شجرة</yucca2>
     <yucca3>شجرة</yucca3>
-    <pathGeneric>مستقيم</pathGeneric>
+    <pathGeneric>عادي</pathGeneric>
     <pathRoad>طريق</pathRoad>
     <pathWall>جدار</pathWall>
     <pathVeggie>نبات</pathVeggie>
     <rover>مركبة</rover>
     <clam>محار</clam>
     <lilypad>زنابق الماء</lilypad>
-    <seagrass>طحالب (اعشاب بحر)</seagrass>
-    <octopus>اخطبوط</octopus>
+    <seagrass>طحالب (أعشاب بحر)</seagrass>
+    <octopus>أخطبوط</octopus>
     <starfish>نجم بحر</starfish>
     <fan>مروحة</fan>
     <inkjet>سحابة حبر</inkjet>
@@ -81,6 +81,38 @@
     <back>رجوع</back>
     <exitTutorial>إنهاء الدرس</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>تسجيل الدخول</signInTitle>
+    <signOutTitle>تسجيل الخروج</signOutTitle>
+    <newUserTitle>إضافة مبدع جديد</newUserTitle>
+    
+    <creator>المنشئ</creator>
+    <currentlySignedInAs>أنت مسجل الدخول باسم:</currentlySignedInAs>
+    <pin>الرمز السري</pin>
+    <pinError>رمز سري غير صحيح</pinError>
+    <pinTooShort>قصير جدا، يجب أن يكون 4 أرقام.</pinTooShort>
+    <pinTooSimple>سهل جدا.</pinTooSimple>
+
+    <keepSignedIn>أبقني مسجلا عند الخروج من Kodu.</keepSignedIn>
+
+    <ok>موافق</ok>
+    <cancel>إلغاء</cancel>
+    <signOut>تسجيل الخروج</signOut>
+
+    <helpText>أهلا بك في صفحة تسجيل الدخول إلى Kodu. من هنا يمكنك إنشاء حساب جديد أو الدخول إلى حساب موجود.
+
+لإنشاء حساب جديد، اختر اسم منشئ ورمزا سريا. سيظهر اسم المنشئ على العوالم التي تصنعها، وبه تجد عوالمك في Kodu وعلى موقع مجتمع Kodu. لسلامتك على الإنترنت، اختر اسما يكون اسمك الأول فقط، أو الأفضل أن يكون لقبا. لا تستخدم اسم عائلتك أو بريدك الإلكتروني أو أي معلومة أخرى تعرّف بك، لأن هذا الاسم سيراه الآخرون إذا رفعت عوالمك إلى موقع مجتمع Kodu.
+
+يجب أن يتكون الرمز السري من 4 أرقام، وهو كلمة سرك الخاصة. الأنماط السهلة مثل 1111 أو 1234 لن تُقبل.
+
+بعد إنشاء الحساب يمكنك الدخول باسم المنشئ والرمز السري نفسيهما.
+
+يمكنك ألا تنشئ حسابا. في هذه الحالة انقر 'موافق' وستدخل بحساب الضيف.
+
+وفي أي وقت يمكنك إنشاء حساب جديد باختيار اسم منشئ ورمز سري جديدين.</helpText>
+
+    <helpTextShort>لسلامتك على الإنترنت، اختر اسم منشئ يكون اسمك الأول فقط، أو الأفضل أن يكون لقبا. لا تستخدم اسم عائلتك أو بريدك الإلكتروني أو أي معلومة أخرى تعرّف بك.</helpTextShort>
+  </auth>
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>استئناف</resume>
@@ -94,11 +126,11 @@
   </mainMenu>
   <programming>
     <page>صفحة</page>
-    <back>الخلف</back>
+    <back>رجوع</back>
     <save>حفظ</save>
     <fullScreen>ملء الشاشة</fullScreen>
-    <thoughtBalloonSequential>بالون الأفكار, اختر خطا تسلسليا</thoughtBalloonSequential>
-    <thoughtBalloonRandom>بالون الأفكار، اختر خطا عشوائيا</thoughtBalloonRandom>
+    <thoughtBalloonSequential>بالون الأفكار، اختيار الأسطر بالترتيب</thoughtBalloonSequential>
+    <thoughtBalloonRandom>بالون الأفكار، اختيار سطر عشوائي</thoughtBalloonRandom>
     <triggerAtBeginning>طابق حينما أسمع.</triggerAtBeginning>
     <triggerAtEnd>طابق بعدما أسمع.</triggerAtEnd>
     <when>عندما</when>
@@ -117,8 +149,8 @@
   <miniHub>
     <minihub>القائمة الرئيسية</minihub>
     <emptyLevel>عالم جديد فارغ</emptyLevel>
-    <reset>افتح عالم</reset>
-    <edit>عدل على عالم</edit>
+    <reset>العب العالم</reset>
+    <edit>عدّل العالم</edit>
     <save>احفظ عالمي</save>
     
     <load>افتح العالم</load>
@@ -128,14 +160,14 @@
   </miniHub>
   <toolBar>
     <home>القائمة الرئيسية</home>
-    <runGame>افتح اللعبة</runGame>
+    <runGame>تشغيل اللعبة</runGame>
     <cameraMove>تحديد موضع واستدارة الكاميرا</cameraMove>
     <objectEdit>أضف، وحرر، وبرمج كائن</objectEdit>
     <paths>أضف وحرر المسارات</paths>
     <terrainPaint>صبغ مادة الأرضية</terrainPaint>
     <terrainRaiseLower>رفع وخفض أرضية</terrainRaiseLower>
-    <terrainSmoothLevel>أرضية ناعمة ومستوية</terrainSmoothLevel>
-    <terrainSpikeyHilly>أرضية وعرة</terrainSpikeyHilly>
+    <terrainSmoothLevel>تنعيم وتسوية الأرضية</terrainSmoothLevel>
+    <terrainSpikeyHilly>تخشين الأرضية</terrainSpikeyHilly>
     <waterRaiseLower>إضافة و رفع و خفض الماء</waterRaiseLower>
     <deleteObjects>حذف كائن</deleteObjects>
     <worldTweak>تغيير إعدادات العالم</worldTweak>
@@ -145,8 +177,9 @@
     <worldTweak>تغيير إعدادات العالم</worldTweak>
     <paste>لصق</paste>
     <empty>فارغ</empty>
+    <rename>إعادة تسمية</rename>
     <program>برمجة</program>
-    <objectTweak>تغيير الاعدادات</objectTweak>
+    <objectTweak>تغيير الإعدادات</objectTweak>
     <cut>قص</cut>
     <copy>نسخ</copy>
     <size>تغيير الحجم</size>
@@ -172,9 +205,9 @@
     <localTitle>محلي</localTitle>
     <noMatch>لا يوجد عالم يطابق بحثك</noMatch>
     <noLevels>لم يعثر على عوالم</noLevels>
-    <searching>البحث جار...</searching>
+    <searching>جارٍ البحث...</searching>
     <date>التاريخ</date>
-    <title>عنوان</title>
+    <title>العنوان</title>
     <tags>وسوم</tags>
     <creator>المنشئ</creator>
     <description>الوصف</description>
@@ -187,36 +220,38 @@
     <editLevel>تحرير</editLevel>
     <export>تصدير</export>
     <exportDialogTitle>إلى أين تريد تصدير ملفك؟</exportDialogTitle>
-    <exportMultiDialogTitle>إلى أين تريد تصدير ملفك؟ (بما يشمل المراحل المرافق)؟</exportMultiDialogTitle>
+    <exportMultiDialogTitle>إلى أين تريد تصدير ملفك (بما يشمل كل المراحل المرفقة)؟</exportMultiDialogTitle>
     <videoOut>مخرج الفيديو</videoOut>
-    <attach>مرفق</attach>
+    <attach>إرفاق</attach>
     <back>رجوع</back>
     <showMyWorlds>عوالمي</showMyWorlds>
     <showDownloads>تحميلات</showDownloads>
     <showLessons>دروس</showLessons>
     <showSamples>نماذج</showSamples>
-    <showStarterWorlds>المبتدئين</showStarterWorlds>
+    <showStarterWorlds>للبدء</showStarterWorlds>
     <showAll>الكل</showAll>
     <sortDate>التاريخ</sortDate>
     <sortCreator>المنشئ</sortCreator>
     <sortTitle>العنوان</sortTitle>
 
-    <sortRank>Rank</sortRank>
+    <sortRank>التقييم</sortRank>
     <loadingLevelMessage>يتم تحميل العالم، الرجاء الانتظار...</loadingLevelMessage>
     <deletingLevelMessage>يتم حذف العالم، الرجاء الانتظار...</deletingLevelMessage>
-    <levelNotFirstMessage>لهذه المرحلة مراحل اخرى مرتبطة بها. هل ترغب في تحميل المرحلة الأولة في السلسلة؟</levelNotFirstMessage>
-    <levelLinksBrokenMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - قد لا تعمل بعض المراحل كما يجب</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>لا يمكنك تكوين روابط مراحل للتعميم. يرجى الاتصال بمرحلة ليست جزء من السلسلة بعد.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>قد ارتبطتهذه المرحلة. إذا قمت بالمتابعة، سيتم إزالة الرابط السابق.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>تم التعرف على اسم او اصدار جديد. هل تريد ان تحافظ على الروابط للمراحل الاخرى. اختيار 'لا' ستادي الى ازالة جميع الروابط من والى المرحلة الحالية.</preserveLinksMessage>
-    <brokenLevelExportMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - ترجى حتلنة او ازالة الروابط قبل الانهاء.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>هذه المرحلة هي جزء من السلسلة التي تحتوي على بعض الروابط المعطلة - ترجى حتلنة او ازالة الروابط قبل المشاركة.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>هذه المرحلة مربوطة بمراحل اخرى مرفقة. قد تم تحميل كل المراحل المرفقة</confirmLinkedDownloadMessage>
+    <levelNotFirstMessage>هناك مراحل أخرى مرتبطة بهذه المرحلة. هل تريد تحميل المرحلة الأولى في السلسلة؟</levelNotFirstMessage>
+    <levelLinksBrokenMessage>هذه المرحلة جزء من سلسلة فيها روابط معطلة - قد لا ترتبط بعض المراحل كما يجب.</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>لا يمكنك إنشاء روابط دائرية بين المراحل. اربط بمرحلة ليست في هذه السلسلة.</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>هذه المرحلة مرتبطة بالفعل. إذا تابعت فسيُزال الرابط السابق.</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>تم اكتشاف اسم أو إصدار جديد.
+      هل تريد الإبقاء على الروابط مع المراحل الأخرى؟
+      اختيار 'لا' سيزيل كل الروابط من هذه المرحلة وإليها.</preserveLinksMessage>
+    <brokenLevelExportMessage>تحتوي هذه المرحلة على روابط معطلة. عدّل المرحلة وحدّث الروابط أو أزلها قبل التصدير.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>تحتوي هذه المرحلة على روابط معطلة. عدّل المرحلة وحدّث الروابط أو أزلها قبل المشاركة.</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>كانت لهذه المرحلة مراحل مرتبطة مرفقة، وقد تم تنزيلها كلها.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
   <inGame>
-    <saveRequiredBeforeLink>تحتوي هذه المرحلة على تغييرات غير محفوظة. هل تريد الحفظ وثم المتابعة؟</saveRequiredBeforeLink>
-    <nextLevelNotFound>تم تنفيذ "المرحلة القادمة" خاصية المرحلة التالية لهذا العالم إما مفقودة أو غير متوفرة. يرجى تحديث الارتباط أو محاولة إعادة تحميل المرحلة.</nextLevelNotFound>
-    <previousLevelNotFound>تم تنفيذ "المرحلة السابقة" خاصية المرحلة التالية لهذا العالم إما مفقودة أو غير متوفرة. يرجى تحديث الارتباط أو محاولة إعادة تحميل المرحلة.</previousLevelNotFound>
+    <saveRequiredBeforeLink>تحتوي هذه المرحلة على تغييرات غير محفوظة. هل تريد الحفظ ثم المتابعة؟</saveRequiredBeforeLink>
+    <nextLevelNotFound>نُفذت لبنة "المرحلة القادمة"، لكن المرحلة القادمة لهذا العالم مفقودة أو غير صالحة. حدّث الرابط أو حاول تنزيل المرحلة من جديد.</nextLevelNotFound>
+    <previousLevelNotFound>نُفذت لبنة "المرحلة السابقة"، لكن لا توجد مرحلة أخرى مرتبطة بهذه المرحلة (أو الرابط غير صالح). حدّث الرابط أو حاول تنزيل المرحلة من جديد.</previousLevelNotFound>
   </inGame>
   <tools>
     <heightMapTool>رفع/خفض</heightMapTool>
@@ -225,28 +260,28 @@
     <addTool>مادة</addTool>
     <waterAdd>ماء</waterAdd>
     <delObjTool>حذف الأشياء</delObjTool>
-    <tooManyLights>عفوا، لايمكنك إضافة إنارة أخرى.  بإمكانك إضافة 8 إنوار فقط لكل عالم.</tooManyLights>
+    <tooManyLights>عفوا، لا يمكنك إضافة مصباح آخر. يمكنك وضع 8 مصابيح فقط في كل عالم.</tooManyLights>
     <balloonText>&lt;y&gt; برمجة
 &lt;a&gt; التقاط</balloonText>
     <balloonTextMouse>&lt;rightmouse&gt; برمجة
 &lt;leftmouse&gt; سحب</balloonTextMouse>
     <balloonTextTouch>&lt;rotate&gt; تدوير
-      &lt;pinch&gt; مقياس</balloonTextTouch>
+      &lt;pinch&gt; تغيير الحجم</balloonTextTouch>
   </tools>
   <editWorldParams>
-    <changeHistoryTitle>تغيير التاريخ</changeHistoryTitle>
+    <changeHistoryTitle>سجل التغييرات</changeHistoryTitle>
     <viewHistory>عرض</viewHistory>
     <clearHistory>حذف الكل</clearHistory>
-    <noHistory>ليس هناك تاريخ لهذا العالم.</noHistory>
+    <noHistory>لا يوجد سجل لهذا العالم.</noHistory>
     <glassWallsCheckbox>جدران الزجاج</glassWallsCheckbox>
     <cameraMode>وضع الكاميرا</cameraMode>
     <cameraModeFixedPosition>موضع ثابت</cameraModeFixedPosition>
     <cameraModeFixedOffset>إزاحة ثابتة</cameraModeFixedOffset>
     <cameraModeFree>حر</cameraModeFree>
-    <startingCameraCheckbox>تشغيل الكاميرا</startingCameraCheckbox>
-    <setCamera>وضع الكاميرا</setCamera>
-    <cameraSpringStrength>شدة هزاز الكاميرا</cameraSpringStrength>
-    <showCompassCheckbox>أظهار البوصلة</showCompassCheckbox>
+    <startingCameraCheckbox>كاميرا البداية</startingCameraCheckbox>
+    <setCamera>ضبط الكاميرا</setCamera>
+    <cameraSpringStrength>قوة نابض الكاميرا</cameraSpringStrength>
+    <showCompassCheckbox>إظهار البوصلة</showCompassCheckbox>
     <showResourceMeterCheckbox>إظهار مقياس الموارد</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>تفعيل محدد الموارد</enableResourceLimitingCheckbox>
     <waveHeight>ارتفاع الموج</waveHeight>
@@ -255,7 +290,7 @@
     <lightRigPictureList>الاضاءة</lightRigPictureList>
     <windMin>أدنى رياح</windMin>
     <windMax>أقصى رياح</windMax>
-    <preGame>ابدأ لعبة مع:</preGame>
+    <preGame>ابدأ اللعبة بـ:</preGame>
     <nothing>لا شيء</nothing>
     <countdown>عد تنازلي</countdown>
     <countdownWithDesc>وصف مع عد تنازلي</countdownWithDesc>
@@ -263,28 +298,28 @@
     <levelDesc>وصف العالم</levelDesc>
     <debugPathFollow>تصحيح أخطاء تتبع المسار</debugPathFollow>
     <debugDisplayCollisions>تصحيح إظهار بيانات التصادم</debugDisplayCollisions>
-    <debugDisplayLinesOfPerception>تصحيح أسطر الرؤية والسماع</debugDisplayLinesOfPerception>
+    <debugDisplayLinesOfPerception>تصحيح خطوط الرؤية والسمع</debugDisplayLinesOfPerception>
     
-    <debugDisplayCurrentPage>Debug Current Programming Page</debugDisplayCurrentPage>
+    <debugDisplayCurrentPage>تصحيح صفحة البرمجة الحالية</debugDisplayCurrentPage>
 
     <foleyVolume>شدة صوت المؤثرات</foleyVolume>
     <musicVolume>شدة صوت الموسيقى</musicVolume>
-    <scoreVisibility>عرض الرصيد:</scoreVisibility>
-    <scorePersistence>الثبات في الرصيد</scorePersistence>
-    <loudLabel>اصوات مرتفعة</loudLabel>
-    <loud>مرتفع</loud>
-    <quietLabel>اصوات منخفضة</quietLabel>
-    <quiet>منخفض</quiet>
-    <on>شغال</on>
+    <scoreVisibility>ظهور الرصيد:</scoreVisibility>
+    <scorePersistence>بقاء الرصيد:</scorePersistence>
+    <loudLabel>بارز مع تسمية</loudLabel>
+    <loud>بارز</loud>
+    <quietLabel>هادئ مع تسمية</quietLabel>
+    <quiet>هادئ</quiet>
+    <on>تشغيل</on>
     
-    <off>Off</off>
+    <off>إيقاف</off>
     
-    <guiButtonVisibility>زر رؤية</guiButtonVisibility>
-    <labeledButton>اصثوات</labeledButton>
-    <solidButton>من غير صوت</solidButton>
-    <showVirtualController>اظهر جهاز التحكم الظاهري</showVirtualController>
+    <guiButtonVisibility>ظهور أزرار الشاشة:</guiButtonVisibility>
+    <labeledButton>مع تسمية</labeledButton>
+    <solidButton>بلا تسمية</solidButton>
+    <showVirtualController>أظهر جهاز التحكم الظاهري</showVirtualController>
     <nextLevel>المرحلة القادمة</nextLevel>
-    <noLevelSelected>لم تقم باخاتيار المرحلة</noLevelSelected>
+    <noLevelSelected>لم تختر مرحلة</noLevelSelected>
     <clearNextLevel>امسح</clearNextLevel>
   </editWorldParams>
   <skyGradientNames>
@@ -324,44 +359,47 @@
     <help>تعليمات</help>
     <back>رجوع</back>
     <pushRange>مجال الدفع</pushRange>
-    <pushStrength>فوة الدفع</pushStrength>
+    <pushStrength>قوة الدفع</pushStrength>
+    <renameTitle>إعادة تسمية هذه الشخصية</renameTitle>
+    <rename>إعادة تسمية</rename>
     <lightrange>مدى الضوء</lightrange>
     <immobile>غير متحرك</immobile>
     <invulnerable>لا يدمر</invulnerable>
-    <creatable>قابل للاستنساخ</creatable>
-    <maxCreated>أقصى عدد استنساخات</maxCreated>
+    <creatable>قابل للإنشاء</creatable>
+    <maxCreated>أقصى عدد للإنشاء</maxCreated>
     <mute>كتم</mute>
     <stayAboveWater>البقاء فوق الماء</stayAboveWater>
     <hearing>الاستماع</hearing>
     <nearByDistance>مسافة القريب</nearByDistance>
     <farAwayDistance>مسافة البعيد</farAwayDistance>
     <showSensors>أظهر الحساسات</showSensors>
-    <showHitPoints>أظهر نقاط الإصابة</showHitPoints>
-    <maxHitPoints>أقصى نقاط الإصابة</maxHitPoints>
-    <camouflaged>متخفي</camouflaged>
+    <showHitPoints>أظهر نقاط العافية</showHitPoints>
+    <maxHitPoints>أقصى نقاط العافية</maxHitPoints>
+    <camouflaged>تمويه</camouflaged>
     <kickStrength>قوة الركل</kickStrength>
     <kickRate>معدل الركل</kickRate>
     <reScale>مقياس الحجم</reScale>
 
-    <holdDistance>Hold Distance</holdDistance>
+    <holdDistance>مسافة الحمل</holdDistance>
 
     <movementSpeedMultiplier>نسبة سرعة التقدم للأمام</movementSpeedMultiplier>
     <turningSpeedMultiplier>نسبة سرعة الدوران</turningSpeedMultiplier>
     <linearAccelerationMultiplier>نسبة تسارع التقدم للأمام</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>نسبة تسارع الدوران</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>نسبة السرعة العمودية</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>نسبة التسارع العمودي</verticalAccelerationMultiplier>
     <bounciness>النطنطة</bounciness>
     <friction>احتكاك</friction>
-    <blipDamage>تدمير الرصاصة</blipDamage>
-    <blipReloadTime>زمن تعشيق الرصاص</blipReloadTime>
+    <blipDamage>ضرر الرصاصة</blipDamage>
+    <blipReloadTime>زمن تعبئة الرصاص</blipReloadTime>
     <blipSpeed>سرعة الرصاصة</blipSpeed>
     <blipRange>مدى الرصاصة</blipRange>
     <blipsInAir>الرصاصات المتزامنة</blipsInAir>
-    <missileDamage>تدمير القذيفة</missileDamage>
-    <missileReloadTime>زمن تعشيق القذيفة</missileReloadTime>
+    <missileDamage>ضرر القذيفة</missileDamage>
+    <missileReloadTime>زمن تعبئة القذيفة</missileReloadTime>
     <missileSpeed>سرعة القذيفة</missileSpeed>
     <missileRange>مدى القذيفة</missileRange>
-    <missilesInAir>القذائق المتزامنة</missilesInAir>
+    <missilesInAir>القذائف المتزامنة</missilesInAir>
     <missileTrails>دخان القذيفة</missileTrails>
     <shieldEffects>تأثيرات الدرع</shieldEffects>
     <invisible>مخفي</invisible>
@@ -369,65 +407,69 @@
     <glowAmt>قوة التوهج</glowAmt>
     <glowLights>شدة نور التوهج</glowLights>
     <glowEmission>توهج الإنارة الذاتية</glowEmission>
-    <displayLOS>تحصيح خطوط الحواجز</displayLOS>
+    <displayLOS>تصحيح خطوط الحواجز</displayLOS>
     <displayLOP>تصحيح مدى الرؤية والصوت</displayLOP>
 
-    <displayCurrentPage>Show the current programming page.</displayCurrentPage>
+    <displayCurrentPage>أظهر صفحة البرمجة الحالية.</displayCurrentPage>
   </editObjectParams>
   <optionsParams>
-    <showToolTips>أظهار التلميحات</showToolTips>
+    <showToolTips>إظهار التلميحات</showToolTips>
     <showHints>إظهار الإيحاءات</showHints>
     <restoreDisabledHints>استعادة الإيحاءات المعطلة</restoreDisabledHints>
 
-    <showFramerate>Show Framerate</showFramerate>
+    <showFramerate>إظهار معدل الإطارات</showFramerate>
 
-    <modalToolMenu>اجعل يد التحكم شكل قائمة الأدوات</modalToolMenu>
-    <helpLevel>مقدار شفافية التعليمات</helpLevel>
+    <modalToolMenu>اجعل قائمة أدوات يد التحكم مستقلة</modalToolMenu>
+    <buttonIcons>رموز أزرار يد التحكم</buttonIcons>
+    <buttonIconsAuto>حسب يد التحكم</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>مقدار تعليمات الشاشة</helpLevel>
     <lowHelp>بلا</lowHelp>
-    <midHelp>متوسط</midHelp>
-    <highHelp>عالي</highHelp>
+    <midHelp>بعضها</midHelp>
+    <highHelp>كلها</highHelp>
 
-    <language>Language</language>
+    <language>اللغة</language>
 
-    <invertYAxis>قلب العصا لاتجاه الروبوت اعلى\اسفل</invertYAxis>
-    <invertXAxis>قلب العصا لاتجاه الروبوت</invertXAxis>
-    <invertCamY>قلب العصا لزاوية الكاميرا</invertCamY>
-    <invertCamX>قلب العصل لاتجاه الكاميرا</invertCamX>
+    <invertYAxis>اعكس العصا لصعود الروبوت وهبوطه:</invertYAxis>
+    <invertXAxis>اعكس العصا لدوران الروبوت:</invertXAxis>
+    <invertCamY>اعكس العصا لإمالة الكاميرا:</invertCamY>
+    <invertCamX>اعكس العصا لدوران الكاميرا:</invertCamX>
     <terrainSpeed>سرعة تحرير الأرضية</terrainSpeed>
     <uiVolume>شدة صوت واجهة المستخدم</uiVolume>
     <foleyVolume>شدة صوت المؤثرات</foleyVolume>
     <musicVolume>شدة صوت الموسيقى</musicVolume>
     <viewCodeOfConduct>قواعد الاستخدام</viewCodeOfConduct>
-    <viewPrivacyStatement>إعلان الخصوصية</viewPrivacyStatement>
+    <viewPrivacyStatement>الخصوصية وملفات تعريف الارتباط</viewPrivacyStatement>
     <viewEULA>اتفاقية المستخدم النهائي</viewEULA>
     <viewButtonLabel>عرض</viewButtonLabel>
     <showTutorialDebug>إظهار معلومات تصحيح أخطاء الدروس.</showTutorialDebug>
 
-    <changeLanguageMessage>Changing the language requires quiting and restarting Kodu.  Do you want to quit Kodu?</changeLanguageMessage>
-    <noContinue>No, continue</noContinue>
-    <yesQuitKodu>Yes, Quit Kodu</yesQuitKodu>
+    <changeLanguageMessage>يتطلب تغيير اللغة إغلاق Kodu وإعادة تشغيله. هل تريد إغلاق Kodu؟</changeLanguageMessage>
+    <noContinue>لا، استمر</noContinue>
+    <yesQuitKodu>نعم، أغلق Kodu</yesQuitKodu>
 
   </optionsParams>
   <gameOver>
     <edit>حرر هذا العالم</edit>
-    <browse>القائمة الأولى</browse>
+    <browse>القائمة الرئيسية</browse>
     <restart>تحميل العالم من جديد</restart>
     <team>فريق</team>
   </gameOver>
   <textDialog>
     <saveChangesPrompt>هل تريد حفظ التغييرات؟</saveChangesPrompt>
     <deletePrompt>هل تريد حذف هذا العالم؟</deletePrompt>
-    <deleteLinkedPrompt>يرتبط هذا العالم بمراحل أخرى. اي عملية محي سوف تعطل الروابط. هل ترغب بالاستمرار؟</deleteLinkedPrompt>
-    <linkedLevelExport>يرتبط هذا العالم بمراحل أخرى. سوف يتم تصدير جميع المراحل الاخرى.</linkedLevelExport>
-    <levelExported>تصدير المرحلى الى:</levelExported>
-    <logonPrompt>أدخل اسم المستخدم الخاص بك.  سيتم استخدام هذا الاسم عند تنشئ المراحل.</logonPrompt>
+    <deleteLinkedPrompt>هذا العالم مرتبط بمراحل أخرى، وحذفه سيعطل تلك الروابط. هل تريد المتابعة؟</deleteLinkedPrompt>
+    <linkedLevelExport>هذا العالم مرتبط بمراحل أخرى. سيتم تصدير كل المراحل المرتبطة.</linkedLevelExport>
+    <levelExported>تم تصدير المرحلة إلى:</levelExported>
+    <logonPrompt>أدخل اسم المستخدم. سيُستخدم اسمَ 'المنشئ' للمراحل التي تبنيها.</logonPrompt>
     <save>حفظ</save>
-    <back>رجوك</back>
+    <back>رجوع</back>
     <ok>موافق</ok>
     <continue>استمرار</continue>
     <accept>قبول</accept>
     <cancel>إلغاء</cancel>
-    <discard>تراجع</discard>
+    <discard>تجاهل</discard>
     <delete>حذف</delete>
     <signOut>تسجيل الخروج</signOut>
     <yes>نعم</yes>
@@ -551,73 +593,94 @@
     </back>
     <gamepad>
       <alias>gamepad</alias>
+      <alias>يد التحكم</alias>
     </gamepad>
     <!-- GLYPH SUBSTITUTIONS -->
     <apple>
       <alias>apple</alias>
       <alias>fruit</alias>
+      <alias>تفاحة</alias>
     </apple>
     <ball>
       <alias>ball</alias>
       <alias>soccer ball</alias>
+      <alias>كرة</alias>
     </ball>
     <balloon>
       <alias>balloon</alias>
+      <alias>بالون</alias>
     </balloon>
     <blimp>
       <alias>blimp</alias>
       <alias>windblimp</alias>
+      <alias>منطاد</alias>
     </blimp>
     <boat>
       <alias>boat</alias>
       <alias>ship</alias>
       <alias>floatbot</alias>
+      <alias>سفينة</alias>
     </boat>
     <boku>
       <alias>kodu</alias>
+      <alias>كودو</alias>
     </boku>
     <bullet>
       <alias>bullet</alias>
+      <alias>رصاصة</alias>
     </bullet>
     <castle>
       <alias>castle</alias>
+      <alias>قلعة</alias>
     </castle>
     <clam>
       <alias>clam</alias>
+      <alias>محارة</alias>
     </clam>
     <cloud>
       <alias>cloud</alias>
+      <alias>سحابة</alias>
     </cloud>
     <coin>
       <alias>coin</alias>
+      <alias>عملة</alias>
     </coin>
     <cursor>
       <alias>cursor</alias>
+      <alias>مؤشر</alias>
     </cursor>
     <drum>
       <alias>drum</alias>
+      <alias>نطاطة</alias>
     </drum>
     <factory>
       <alias>factory</alias>
+      <alias>مصنع</alias>
     </factory>
     <fan>
       <alias>fan</alias>
+      <alias>مروحة</alias>
     </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
+      <alias>دراجة</alias>
     </fastbot>
     <flyfish>
       <alias>flyfish</alias>
+      <alias>سمكة طائرة</alias>
     </flyfish>
     <heart>
       <alias>heart</alias>
+      <alias>قلب</alias>
     </heart>
     <hut>
       <alias>hut</alias>
+      <alias>كوخ</alias>
     </hut>
     <iceBerg>
       <alias>iceBerg</alias>
+      <alias>جبل جليدي</alias>
     </iceBerg>
     <inkjet>
       <alias>ink</alias>
@@ -625,23 +688,29 @@
     </inkjet>
     <jet>
       <alias>jet</alias>
+      <alias>طائرة</alias>
     </jet>
     <light>
       <alias>light</alias>
+      <alias>مصباح</alias>
     </light>
     <lilypad>
       <alias>lilypad</alias>
+      <alias>زنبقة الماء</alias>
     </lilypad>
     <mine>
       <alias>mine</alias>
+      <alias>لغم</alias>
     </mine>
     <missile>
       <alias>ammo</alias>
       <alias>missile</alias>
+      <alias>قذيفة</alias>
     </missile>
     <octopus>
       <alias>octo</alias>
       <alias>octopus</alias>
+      <alias>أخطبوط</alias>
     </octopus>
     <pad>
       <alias>pad</alias>
@@ -649,12 +718,15 @@
     </pad>
     <pipe>
       <alias>pipe</alias>
+      <alias>أنبوب</alias>
     </pipe>
     <puck>
       <alias>puck</alias>
+      <alias>قرص</alias>
     </puck>
     <rock>
       <alias>rock</alias>
+      <alias>صخرة</alias>
     </rock>
     <rockLowValue>
       <alias>rockLowValue</alias>
@@ -677,15 +749,18 @@
     </satellite>
     <saucer>
       <alias>saucer</alias>
+      <alias>صحن طائر</alias>
     </saucer>
     <seagrass>
       <alias>seagrass</alias>
     </seagrass>
     <star>
       <alias>star</alias>
+      <alias>نجمة</alias>
     </star>
     <starfish>
       <alias>starfish</alias>
+      <alias>نجم البحر</alias>
     </starfish>
     <stick>
       <alias>stick</alias>
@@ -694,10 +769,12 @@
     <sub>
       <alias>sub</alias>
       <alias>subbot</alias>
+      <alias>غواصة</alias>
     </sub>
     <swimfish>
       <alias>fish</alias>
       <alias>swimfish</alias>
+      <alias>سمكة</alias>
     </swimfish>
     <terracannon>
       <alias>cannon</alias>
@@ -705,16 +782,24 @@
     </terracannon>
     <tree>
       <alias>tree</alias>
+      <alias>شجرة</alias>
     </tree>
     <turtle>
       <alias>turtle</alias>
+      <alias>سلحفاة</alias>
     </turtle>
     <rover>
       <alias>rover</alias>
+      <alias>مركبة</alias>
     </rover>
     <wisp>
       <alias>wisp</alias>
+      <alias>وهاج</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
     <!-- Tools -->
     <play>
       <alias>play</alias>
@@ -751,6 +836,7 @@
     </deleteObjects>
     <water>
       <alias>water</alias>
+      <alias>ماء</alias>
     </water>
     <worldSettings>
       <alias>worldSettings</alias>
@@ -840,9 +926,11 @@
     </arrowdown>
     <keyboard>
       <alias>keyboard</alias>
+      <alias>لوحة المفاتيح</alias>
     </keyboard>
     <mouse>
       <alias>mouse</alias>
+      <alias>الفأرة</alias>
     </mouse>
     <leftmouse>
       <alias>leftmouse</alias>
@@ -889,9 +977,9 @@
   </buttonAliasStrings>
   <helpCard>
     <back>رجوع</back>
-    <examples>نموذج</examples>
+    <examples>نماذج</examples>
     <insert>إدخال نموذج</insert>
-    <noDescription>اضغط على &lt;a&gt; لإضافة عنوان.</noDescription>
+    <noDescription>اضغط على &lt;a&gt; لإضافة لبنة.</noDescription>
     <noLabel>فارغ</noLabel>
     <create>إنشاء نموذج شخصية</create>
     <choose>اختيار</choose>
@@ -903,7 +991,7 @@
     <group>مجموعة</group>
     <groupDesc>اضغط على &lt;a&gt; للمزيد...</groupDesc>
     <pageHandleLabel>مقبض الصفحة</pageHandleLabel>
-    <pageHandleDesc>يمكن لبرنامجك احتواء اثني عشر صفحة.  استخدم إجراء "تبديل" لتغيير الصفحة.</pageHandleDesc>
+    <pageHandleDesc>يمكن أن يحتوي برنامجك على اثنتي عشرة صفحة. استخدم إجراء "تبديل" لتغيير الصفحة.</pageHandleDesc>
     <rowHandleLabel>مقبض الصف</rowHandleLabel>
     <rowHandleDesc>استخدم &lt;lt&gt; لقص الصفوف و &lt;rt&gt; للصقها.  يشير الترقيم إلى أولوية القواعد.</rowHandleDesc>
   </toolTips>
@@ -919,7 +1007,8 @@
     <overwriteWarning>تحذير: يوجد ملف بنفس الاسم، هل تريد الكتابة عليه؟.</overwriteWarning>
     <overwrite>حفظ</overwrite>
     <back>رجوع</back>
-    <incrementVersion>زيادة &amp; حفظ</incrementVersion>
+    <incrementVersion>زيادة الإصدار وحفظ</incrementVersion>
+    <safetyWarning>لسلامتك على الإنترنت، لا تكتب اسمك أو بريدك الإلكتروني أو أي عنوان موقع في اسم العالم أو وصفه.</safetyWarning>
   </saveLevelDialog>
   <gamePadInputDialog>
     <unPluggedMoron>انقطع توصيل عصا التحكم.  اضغط على زر A عندما تكون جاهزا للاستمرار.</unPluggedMoron>
@@ -942,13 +1031,13 @@
       The *Modal strings are the longer strings displayed in the modal help dialog.
     -->
     <resourceMeterToast>كثير جدا!</resourceMeterToast>
-    <resourceMeterModal>المقياس الذي على يمين الشاشة يبين أنك قاربت على استخدام كل مصادر العالم.  قد يسبب ذلك بطئا في حركة اللعبة وستبدو سيئة.
-      كليهما؛ أرضيات وشخصيات العالم تستخدم مصادر عالية والتقليل من أحدهما سيساعد في تحسين أداء لعبتك.</resourceMeterModal>
-    <fullResourceToast>وصلت إلى الحد الأعلى من المصادر الممكن استخدامها.</fullResourceToast>
-    <fullResourceModal>صوت الطنين المزعج والمقياس الذي في الجهة اليمنى من الشاشة تبين أنك استهلكت كل المصادر المتاحة للعالم..
-      لن يمكنك إضافة المزيد من الأرضيات ولا الشخصيات للعبتك.
-      كليهما؛ أرضيات وشخصيات العالم تستخدم مصادر عالية والتقليل من أحدهما سيساعد في تحسين أداء لعبتك.</fullResourceModal>
-    <noControllerToast>ت</noControllerToast>
+    <resourceMeterModal>المقياس الذي على يمين الشاشة يبين أنك قاربت على استخدام كل موارد العالم. قد يسبب ذلك انخفاض معدل الإطارات فتبدو الحركة متقطعة.
+      أرضيات العالم وشخصياته تستهلك الموارد، وتقليل أي منهما يحسّن أداء لعبتك.</resourceMeterModal>
+    <fullResourceToast>وصلت إلى الحد الأقصى للموارد.</fullResourceToast>
+    <fullResourceModal>صوت الطنين المزعج والمقياس الذي على يمين الشاشة يبينان أنك استهلكت كل الموارد المتاحة للعالم.
+      لن يمكنك إضافة المزيد من الأرضيات أو الشخصيات إلى لعبتك.
+      أرضيات العالم وشخصياته تستهلك الموارد، وتقليل أي منهما يحسّن أداء لعبتك.</fullResourceModal>
+    <noControllerToast>تحتاج هذه المرحلة إلى يد تحكم.</noControllerToast>
     <noControllerModal>يبدو أن هذه المرحلة تتطلب وجود عصا التحكم بالألعاب من أجل تشغيلها.
       لم يمكن العثور على هذا الجهاز في نظامك.
       لا زال بإمكانك تشغيل اللعبة لكنك قد تضطر إلى تعديل البرمجة لكي تسمح للوحة المفاتيح بالتحكم.</noControllerModal>
@@ -956,20 +1045,20 @@
     <quietMainMenuModal>أهلا!   إن كنت مستخدما جديدا فابدأ من خلال اختيار 'تحميل العالم'.
       سيتيح لك هذا تحميل وتشغيل مرحلة جاهزة.</quietMainMenuModal>
     <waterTerrainToast>سيلان الماء.</waterTerrainToast>
-    <waterTerrainModal>عندما تضيف ماءا إلى العالم،  سيسيل ليملأ أكبر مساحة ممكنة.
-      إن كنت تريد حبس الماء فاستخدم أداة تحرير الأرضية لجعل الأرض تحيط بالمكان الذي ترغب ملأه بالماء.
+    <waterTerrainModal>عندما تضيف ماء إلى العالم، سيسيل ليملأ أكبر مساحة ممكنة.
+      إذا أردت حبس الماء فاستخدم أدوات تحرير الأرضية لرفع الأرض حول المكان الذي تريد ملأه بالماء.
 
-      "Empty your mind, be formless, shapeless - like water. Now you put water into a cup, it becomes the cup, you put water into a bottle, it becomes the bottle, you put it in a teapot, it becomes the teapot. Now water can flow or it can crash. Be water, my friend."
-      Bruce Lee</waterTerrainModal>
-    <waterNoTerrainToast>يجب أن يتجاوز الماء الأرضية.</waterNoTerrainToast>
+      "أفرغ عقلك، كن بلا شكل ولا قالب - مثل الماء. إذا صببت الماء في كوب صار هو الكوب، وإذا صببته في زجاجة صار هو الزجاجة، وإذا وضعته في إبريق الشاي صار هو الإبريق. والماء يمكنه أن يجري أو يرتطم. كن ماءً يا صديقي."
+      بروس لي</waterTerrainModal>
+    <waterNoTerrainToast>يجب وضع الماء فوق أرضية.</waterNoTerrainToast>
     <waterNoTerrainModal>لا يمكن للماء أن يضاف إلا فوق الأرض.  فإما أن تضيف أرضا وانقل المؤشر إلى أرض موجودة قبل إضافة الماء.</waterNoTerrainModal>
-    <noTerrainToRaiseToast>قم أولاً بإضافة أرضية مستخدما فرشاة الأرض &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
-    <noTerrainToRaiseModal>قبل أن تتمكن من رفع الهضاب ستحتاج إلى إضافة أرضية باستخدام فراشة الأرض &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
-    <gamepadNoFilterToast>قمت بالبرمجة مستخدم يد التحكم دون تحديد الأزرار أو العصا.</gamepadNoFilterToast>
-    <gamepadNoFilterModal>عندما تبرمج شخصيتك للتفاعل مع يد التحكم ستحتاج أيضا إلى تحديد أي عصا أو زر للاختبار.
+    <noTerrainToRaiseToast>أضف أرضية أولا باستخدام فرشاة الأرضية &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseModal>قبل أن تتمكن من رفع الهضاب عليك إضافة أرضية باستخدام فرشاة الأرضية &lt;terrainpaint&gt;.</noTerrainToRaiseModal>
+    <gamepadNoFilterToast>برمجت استخدام يد التحكم دون تحديد أزرار أو عصا.</gamepadNoFilterToast>
+    <gamepadNoFilterModal>عندما تبرمج شخصيتك لتستجيب ليد التحكم عليك أيضا تحديد العصا أو الزر.
       مثلا:
-      عندما &lt;gamepad&gt;&lt;leftstick&gt; نفذ حركة
-      عندما &lt;gamepad&gt;&lt;abutton&gt; نفذ تصويب</gamepadNoFilterModal>
+      عندما &lt;gamepad&gt;&lt;leftstick&gt; افعل تحريك
+      عندما &lt;gamepad&gt;&lt;abutton&gt; افعل تصويب</gamepadNoFilterModal>
     <switchNoTargetToast>قمت ببرمجة تبديل دون أن تحدد الصفحة التي تريد التبديل إليها.</switchNoTargetToast>
     <switchNoTargetModal>عندما تستخدم لبنة التبديل &lt;actuator.switchtask&gt; يتوجب عليك أيضا أن تخبر النظام أي صفحة تريد التبديل إليها.
       
@@ -978,7 +1067,9 @@
   </toast>
   <warning>
     <noncomplianttouch_title>الامتثال لويندوز 8</noncomplianttouch_title>
-    <noncomplianttouch>تم اكتشاف جهاز لمس غير متوافق مع Windows 8 وقد لا يستطيع التعرف على جميع ايماءاة كودو. لطفا استعمال جهاز متوافق او ارتد الى استعمال اجهزة ادخال اخرى في حال عدم استجابة جهازك للاماءاة بصورة صحيحة.</noncomplianttouch>
+    <noncomplianttouch>جهاز اللمس المكتشف غير متوافق مع Windows 8 وقد لا يتعرف بدقة على كل إيماءات اللمس في Kodu.
+
+استخدم جهازا متوافقا أو طريقة إدخال أخرى إذا لم يستجب جهازك لإيماءات اللمس بشكل صحيح.</noncomplianttouch>
   </warning>
   <genres>
     <all>الكل</all>
@@ -996,8 +1087,8 @@
     <controller>عصا تحكم إكسبوكس</controller>
     <touch>لمس</touch>
     <lessons>دروس</lessons>
-    <sampleWorlds>عوالم بسيطة</sampleWorlds>
-    <starterWorlds>عوالم المبتدء</starterWorlds>
+    <sampleWorlds>عوالم نموذجية</sampleWorlds>
+    <starterWorlds>عوالم للمبتدئين</starterWorlds>
     <finishedWorlds>مكتملة</finishedWorlds>
     <builtInWorlds>العوالم الافتراضية</builtInWorlds>
     <myWorlds>عوالمي</myWorlds>

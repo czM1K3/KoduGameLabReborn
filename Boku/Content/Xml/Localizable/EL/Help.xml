@@ -1,4 +1,4 @@
-﻿<?xml version="1.0"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Help xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
 	<programmingExamples>
 		<ExamplePage>
@@ -103,7 +103,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν με κρατά ένα μικρό Αερόστατο, βάψε με κόκκινο.</description>
+			<description>Όταν με κρατά ένα Αερόστατο, βάψε με κόκκινο.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -117,7 +117,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν ο παίκτης 1 πατήσει το κουμπί Α, ρίξε ένα ροζ πύραυλο κατευθείαν επάνω.</description>
+			<description>Όταν ο παίκτης 1 πατήσει το κουμπί Α, ρίξε έναν ροζ πύραυλο κατευθείαν επάνω.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -132,7 +132,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν είμαι σε ένα συγκεκριμένο έδαφος, αύξησε 10 πόντους στην υγεία μου.</description>
+			<description>Όταν είμαι σε ένα συγκεκριμένο έδαφος, δώσε μου 10 πόντους υγείας.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -226,7 +226,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Κάποια στιγμή μεταξύ 0 και 5 δευτερολέπτων, εμφάνισε ένα Βράχο.</description>
+			<description>Κάποια στιγμή μεταξύ 0 και 5 δευτερολέπτων, εκτόξευσε έναν Βράχο.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -240,7 +240,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Κάποια στιγμή μεταξύ 5 και 10 δευτερόλεπτων, εμφάνισε ένα Νόμισμα.</description>
+			<description>Κάποια στιγμή μεταξύ 5 και 10 δευτερολέπτων, εκτόξευσε ένα Κέρμα.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -255,7 +255,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Εάν η βαθμολογία μου είναι πάνω από 20 πόντους, κέρδισε το παιχνίδι.</description>
+			<description>Εάν το σκορ μου είναι πάνω από 20 πόντους, κέρδισε το παιχνίδι.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -322,7 +322,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν δε βλέπω ένα Kodu, λάμπω κόκκινος.</description>
+			<description>Όταν δεν βλέπω ένα Kodu, λάμψε κόκκινο.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -349,7 +349,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Παίξε πάντα έναν ήχο.</description>
+			<description>Παίζε πάντα έναν ήχο.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -372,7 +372,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Μείνε πάντα ανοιχτός.Λειτουργεί μόνο για ορισμένους χαρακτήρες.</description>
+			<description>Μείνε πάντα ανοιχτός. Λειτουργεί μόνο για μερικούς χαρακτήρες.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -422,7 +422,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν η βολή μου χτυπήσει κάποια Αχτίδα, εξολόθρευσέ τη.</description>
+			<description>Όταν η βολή μου χτυπήσει μια Αχτίδα, βγάλ’ την νοκ-άουτ.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -435,7 +435,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν η βολή μου χτυπήσει κάποια Νάρκη, εξολόθρευσέ τη.</description>
+			<description>Όταν η βολή μου χτυπήσει μια Νάρκη, ανατίναξέ τη.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -448,7 +448,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν η βολή μου χτυπήσει κάποια Νάρκη, εξαφάνισέ τη.</description>
+			<description>Όταν η βολή μου χτυπήσει έναν Δορυφόρο, εξαφάνισέ τον.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -509,7 +509,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν η βολή μου χτυπά ένα Πλοίο, αφαίρεσε ένα πόντο.</description>
+			<description>Όταν η βολή μου χτυπά ένα Πλοίο, αφαίρεσε έναν πόντο.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -706,7 +706,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν ακούσω τον ήχο Αρένα, εμφάνισε μια καρδιά μέσα από τον αέρα.</description>
+			<description>Όταν ακούσω τον ήχο Αρένα, εκτόξευσε δυνατά μια καρδιά στον αέρα.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -721,7 +721,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν ο πύραυλός μου χτυπά ένα πράσινο Kodu, πρόσθεσε 5 βαθμούς στην κόκκινη βαθμολογία.</description>
+			<description>Όταν ο πύραυλός μου χτυπά ένα πράσινο Kodu, πρόσθεσε 5 πόντους στο κόκκινο σκορ.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -759,7 +759,7 @@
 			</reflexes>
 		</ExamplePage>
 		<ExamplePage>
-			<description>Όταν χτυπώ σε ένα Βράχο, δώσε 1 πόντο για την μπλε ομάδα.</description>
+			<description>Όταν πέσω πάνω σε έναν Βράχο, δώσε 1 πόντο στην μπλε ομάδα.</description>
 			<reflexes>
 				<reflex>
 					<upids>
@@ -930,6 +930,184 @@
 				</ActorHelp>
 			</value>
 		</item>
+    <item>
+      <key>
+        <string>Clam</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          <description>Η Αχιβάδα είναι ένας χαρακτήρας που μπορεί να ανοίγει και να κλείνει.</description>
+
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Δημιούργησε μια αχιβάδα που ανοίγει και κλείνει.</description>
+              <tileUpid>actuator.open</tileUpid>
+              <pages>
+
+                <ExamplePage>
+                  <description>Άνοιγμα και Κλείσιμο</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Starfish</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          <description>Οι αστερίες ζουν στην ξηρά ή στο νερό.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>LilypadSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          <description>Είναι διασκεδαστικό να πηδάς πάνω στα νούφαρα.</description>
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Lilypad</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          <description>Μια ομάδα από νούφαρα.</description>
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>SeagrassSingle</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          <description>Τα φύκια λικνίζονται με τον άνεμο ή τα ρεύματα του νερού.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Seagrass</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          <description>Μια τούφα από φύκια.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeStraight</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          <description>Ένα ίσιο κομμάτι σωλήνα που ενώνεται με άλλους σωλήνες.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCorner</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          <description>Ένα κομμάτι σωλήνα σε σχήμα «L» που ενώνεται με άλλους σωλήνες.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>PipeCross</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          <description>Ένα σταυρωτό κομμάτι σωλήνα που ενώνεται με άλλους σωλήνες.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>InkJet</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          <description>Ένα μαύρο σύννεφο μελανιού για να κρύβεις πράγματα.</description>
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 		<item>
 			<key>
 				<string>TerraCannon</string>
@@ -972,7 +1150,7 @@
 							</pages>
 						</ExampleProgram>
 						<ExampleProgram>
-							<description>Δημιούργησε ένα Κανόνι που μπορείς να οδηγήσεις. Ο αριστερός μοχλός ελέγχει την κίνηση. Ένα κουμπί προκαλεί το Κανόνι να πηδήξει.</description>
+							<description>Δημιούργησε ένα Κανόνι που μπορείς να οδηγήσεις. Ο αριστερός μοχλός ελέγχει την κίνηση. Με το κουμπί A το Κανόνι πηδάει.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1140,7 +1318,7 @@
 							</pages>
 						</ExampleProgram>
 						<ExampleProgram>
-							<description>Δημιούργησε ένα Μυγόψαρο που χρησιμοποιεί σελίδες για εναλλαγή μεταξύ δύο διαφορετικών συμπεριφορών. Πάτησε το κουμπί A για εναλλαγή μεταξύ λαμπερό κόκκινο και λαμπερό μπλε.</description>
+							<description>Δημιούργησε ένα Μυγόψαρο που χρησιμοποιεί σελίδες για εναλλαγή μεταξύ δύο διαφορετικών συμπεριφορών. Πάτησε το κουμπί A για εναλλαγή μεταξύ κόκκινης λάμψης και μπλε λάμψης.</description>
 							<tileUpid>actuator.switchtask</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1385,7 +1563,7 @@
 					<upid>filter.fastbot</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε μια Μηχανή η οποία είναι ελεγχόμενη από το χρήστη. Ο αριστερός μοχλός ελέγχει την κίνηση. Το κουμπί Α προκαλεί τη Μηχανή να πηδήξει.</description>
+							<description>Δημιούργησε μια Μηχανή η οποία είναι ελεγχόμενη από το χρήστη. Ο αριστερός μοχλός ελέγχει την κίνηση. Το κουμπί Α κάνει τη Μηχανή να πηδάει.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1423,7 +1601,7 @@
 					<upid>filter.stick</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε έναν Πάσσαλο ο οποίος είναι ελεγχόμενος από το χρήστη. Τα κουμπιά Υ και Α ανοίγουν και κλείνουν τον Πάσσαλο. Το κουμπί Β ρίχνει έναν πύραυλο.</description>
+							<description>Δημιούργησε έναν Στύλο που τον ελέγχει ο παίκτης. Με τα κουμπιά Y και A ο Στύλος ανοίγει και κλείνει. Το κουμπί B ρίχνει έναν πύραυλο.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1464,11 +1642,11 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το Υποβρύχιο λειτουργεί καλύτερα κάτω από το νερό.</description>
+					<description>Το Υποβρύχιο τα καταφέρνει καλύτερα κάτω από το νερό.</description>
 					<upid>filter.subbot</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε ένα Υποβρ/ιο που ελέγχεται  από το χρήστη.  Ο αριστερός μοχλός ελέγχει την κίνηση. Τα κουμπιά Υ και Α χρησιμοποιούνται για κατάδυση και ανάδυση.</description>
+							<description>Δημιούργησε ένα Υποβρύχιο που το ελέγχει ο παίκτης. Ο αριστερός μοχλός ελέγχει την κίνηση. Με τα κουμπιά Y και A αναδύεται και καταδύεται.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1503,6 +1681,107 @@
 				</ActorHelp>
 			</value>
 		</item>
+    <item>
+      <key>
+        <string>Fan</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Οι ανεμιστήρες μπορούν να προγραμματιστούν να σπρώχνουν αντικείμενα μακριά ή να τα τραβούν κοντά.</description>
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              <description>Δημιούργησε έναν Ανεμιστήρα που ψάχνει και ακολουθεί πιατάκια.</description>
+              <tileUpid>selector.towardclosest</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Αυτή είναι η περιγραφή της σελίδας. Χρησιμοποιείται στη βοήθεια προγραμματισμού.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>Octopus</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Το Χταπόδι είναι ένας γλιστερός χαρακτήρας που αγαπά τη θάλασσα.</description>
+          <upid>filter.octopus</upid>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
+              <description>Δημιούργησε ένα χταπόδι που κάνει καμουφλάζ και μετά γίνεται ξανά κανονικό.</description>
+              <tileUpid>actuator.camouflage</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Σελίδα1</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              <description>Δημιούργησε ένα χταπόδι που εκτοξεύει μελάνι.</description>
+              <tileUpid>filter.inkjet</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>ΦτιάξεΜελάνι</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 		<item>
 			<key>
 				<string>Light</string>
@@ -1547,7 +1826,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Η Αχτίδα κινείται γρήγορα αφήνοντας μιά λαμπερή ουρά πίσω.</description>
+					<description>Η Αχτίδα κινείται γρήγορα αφήνοντας μια λαμπερή ουρά πίσω.</description>
 					<upid>filter.wisp</upid>
 					<programs>
 						<ExampleProgram>
@@ -1585,7 +1864,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το Πιατάκι είναι ο πιο γρήγορος και πιο ευκίνητος χαρακτήρας. Μπορούν να αλλάξουν κατεύθυνση πολύ γρήγορα.</description>
+					<description>Το Πιατάκι είναι ο πιο γρήγορος και ευκίνητος χαρακτήρας. Μπορεί να αλλάξει κατεύθυνση αμέσως.</description>
 					<upid>filter.saucer</upid>
 					<programs>
 						<ExampleProgram>
@@ -1707,11 +1986,11 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το μικρό Αερόστατο πετά τριγύρω με αργή κίνηση.</description>
+					<description>Το Αερόστατο πετά αργά τριγύρω.</description>
 					<upid>filter.windblimp</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε ένα μικρό Αερόστατο που είναι ελεγχόμενο από το χρήστη. Ο αριστερός μοχλός ελέγχει την κίνηση.</description>
+							<description>Δημιούργησε ένα Αερόστατο που το ελέγχει ο παίκτης. Ο αριστερός μοχλός ελέγχει την κίνηση.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1738,11 +2017,11 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το Μπαλόνι επιπλέει αργά στον αέρα, βλέποντας τα πάντα. Αυτό το καθιστά ένα καλό διαιτητή για τα παιχνίδια.</description>
+					<description>Το Μπαλόνι επιπλέει αργά στον αέρα, βλέποντας τα πάντα. Αυτό το καθιστά έναν καλό διαιτητή για τα παιχνίδια.</description>
 					<upid>filter.balloonbot</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε ένα μπαλόνι που είναι ελεγχόμενο από το χρήστη. Ο αριστερός μοχλός ελέγχει την κίνηση. Τα κουμπιά Υ και Α πάνε πάνω και κάτω.</description>
+							<description>Δημιούργησε ένα Μπαλόνι που το ελέγχει ο παίκτης. Ο αριστερός μοχλός ελέγχει την κίνηση. Με τα κουμπιά Y και A πηγαίνει πάνω και κάτω.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1796,7 +2075,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το Ρυμουλκό είναι μεγάλο και ισχυρό.</description>
+					<description>Ο Πιεστήρας είναι μεγάλος και δυνατός.</description>
 					<upid>filter.pushpad</upid>
 					<programs>
 					</programs>
@@ -1809,11 +2088,11 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Η χελώνα μπορεί να πετάξει στον αέρα και μπορεί να κρυφτεί στο κέλυφός της χρησιμοποιώντας τις επιλογές Ανοικτό και Κλειστό. Όταν η χελώνα είναι κλειστή, είναι άτρωτη σε επιθέσεις.</description>
+					<description>Η χελώνα μπορεί να πετάξει στον αέρα και μπορεί να κρυφτεί στο κέλυφός της χρησιμοποιώντας τις ενέργειες Άνοιξε και Κλείσε. Όταν η χελώνα είναι κλειστή, είναι άτρωτη σε επιθέσεις.</description>
 					<upid>filter.turtle</upid>
 					<programs>
 						<ExampleProgram>
-							<description>Δημιούργησε μια χελώνα που μπορείς να οδηγήσεις. Ο αριστερός μοχλός ελέγχει την κίνηση. Το κουμπί Α προκαλεί τη χελώνα να κρυφτεί στο κέλυφός της, ενώ το κουμπί Y την κάνει να βγει.</description>
+							<description>Δημιούργησε μια χελώνα που μπορείς να οδηγήσεις. Ο αριστερός μοχλός ελέγχει την κίνηση. Το κουμπί Α κάνει τη χελώνα να κρυφτεί στο κέλυφός της, ενώ το κουμπί Y την κάνει να βγει.</description>
 							<tileUpid>sensor.gamepad</tileUpid>
 							<pages>
 								<ExamplePage>
@@ -1867,7 +2146,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Το Σύννεφο...ξέρετε τι είναι...</description>
+					<description>Το Σύννεφο είναι προς τιμήν του καιρού στο Redmond.</description>
 					<upid>filter.cloud</upid>
 					<programs>
 					</programs>
@@ -1880,7 +2159,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Η Νάρκη έχει αιχμές που μπορούν να είναι εκτεθειμένες ή κρυμμένες. Χρησιμοποίησε την επιλογή Ανοικτό για να εμφανιστούν οι αιχμές και την επιλογή Κλειστό για να κρυφτούν.</description>
+					<description>Η Νάρκη έχει αιχμές που μπορούν να είναι εκτεθειμένες ή κρυμμένες. Χρησιμοποίησε την ενέργεια Άνοιξε για να εμφανιστούν οι αιχμές και την ενέργεια Κλείσε για να κρυφτούν.</description>
 					<upid>filter.mine</upid>
 					<programs>
 					</programs>
@@ -1971,13 +2250,26 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Τα Μήλα έχουν υπέροχη γεύση και είναι διασκεδαστικό να εμφανίζονται.</description>
+					<description>Τα Μήλα είναι νόστιμα και έχει πλάκα να τα εκτοξεύεις.</description>
 					<upid>filter.fruit</upid>
 					<programs>
 					</programs>
 				</ActorHelp>
 			</value>
 		</item>
+    <item>
+      <key>
+        <string>IceBerg</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Τα παγόβουνα επιπλέουν σε κάθε νερό.</description>
+          <upid>filter.iceBerg</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 		<item>
 			<key>
 				<string>Rock</string>
@@ -1991,6 +2283,58 @@
 				</ActorHelp>
 			</value>
 		</item>
+    <item>
+      <key>
+        <string>RockLowValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Οι πυριγενείς βράχοι μπορούν να προγραμματιστούν να αντιδρούν σε ενέργειες που κάνει μόνο το Ρόβερ.</description>
+          <upid>filter.rockLowValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValue</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Οι ιζηματογενείς βράχοι μπορούν να προγραμματιστούν να αντιδρούν σε ενέργειες που κάνει μόνο το Ρόβερ.</description>
+          <upid>filter.rockHighValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockLowValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ένας άγνωστος βράχος που, όταν τον σαρώσει ένα Ρόβερ, αποκαλύπτεται ότι είναι Πυριγενής.</description>
+          <upid>filter.rockLowValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    <item>
+      <key>
+        <string>RockHighValueUnknown</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ένας άγνωστος βράχος που, όταν τον σαρώσει ένα Ρόβερ, αποκαλύπτεται ότι είναι Ιζηματογενής.</description>
+          <upid>filter.rockHighValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 		<item>
 			<key>
 				<string>Star</string>
@@ -2023,7 +2367,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Προγραμμάτισέ την ή απλά κλώτσησε την. Εν τέλει είναι απλώς μια μπάλα.</description>
+					<description>Προγραμμάτισέ την ή απλά κλώτσησέ την. Εν τέλει είναι απλώς μια μπάλα.</description>
 					<upid>filter.soccerball</upid>
 					<programs>
 					</programs>
@@ -2120,7 +2464,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Τα Μονοπάτια είναι πολύ ευέλικτα. Μπορείς να τα χρησιμοποιήσεις, για να ορίσεις τη διαδρομή που θα ακολουθήσει ένας χαρακτήρας. Κανονικά, τα Μονοπάτια είναι αόρατα, αλλά μπορούν να μετατραπούν σε δρόμους ή τοίχους αλλάζοντας τον Τύπο Μονοπατιού. Όταν προγραμματίζεις ένα χαρακτήρα να ακολουθήσει ένα μονοπάτι, μπορείς προαιρετικά να καθορίσεις το χρώμα του μονοπατιού που θα ακολουθήσει. Το χρώμα της διαδρομής μπορεί να αλλάξει με τον ίδιο τρόπο που αλλάζει το χρώμα των χαρακτήρων. Στις Επιλογές Κόσμου μπορείς να επιλέξεις Αποσφαλμάτωση Μονοπατιού, για να εμφανίσεις τα μονοπάτια, που αλλιώς είναι αόρατα, ενώ τρέχει ο κόσμος σου.</description>
+					<description>Τα Μονοπάτια είναι πολύ ευέλικτα. Μπορείς να τα χρησιμοποιήσεις, για να ορίσεις τη διαδρομή που θα ακολουθήσει ένας χαρακτήρας. Κανονικά, τα Μονοπάτια είναι αόρατα, αλλά μπορούν να μετατραπούν σε δρόμους ή τοίχους αλλάζοντας τον Τύπο Μονοπατιού. Όταν προγραμματίζεις ένα χαρακτήρα να ακολουθήσει ένα μονοπάτι, μπορείς προαιρετικά να καθορίσεις το χρώμα του μονοπατιού που θα ακολουθήσει. Το χρώμα της διαδρομής μπορεί να αλλάξει με τον ίδιο τρόπο που αλλάζει το χρώμα των χαρακτήρων. Στις Ρυθμίσεις Κόσμου μπορείς να επιλέξεις Αποσφαλμάτωση Μονοπατιών, για να εμφανίσεις τα μονοπάτια, που αλλιώς είναι αόρατα, ενώ τρέχει ο κόσμος σου.</description>
 					<upid>selector.followwaypoints</upid>
 					<programs>
 					</programs>
@@ -2133,7 +2477,7 @@
 			</key>
 			<value>
 				<ActorHelp>
-					<description>Τα Μονοπάτια είναι πολύ ευέλικτα. Μπορείς να τα χρησιμοποιήσεις, για να ορίσεις τη διαδρομή που θα ακολουθήσει ένας χαρακτήρας. Κανονικά τα Μονοπάτια είναι αόρατα. Όταν προγραμματίζεις ένα χαρακτήρα να ακολουθήσει ένα μονοπάτι μπορείς προαιρετικά να καθορίσεις το χρώμα του μονοπατιού που θα ακολουθήσει. Το χρώμα της διαδρομής μπορεί να αλλάξει με τον ίδιο τρόπο που αλλάζει το χρώμα των χαρακτήρων. Στις Επιλογές Κόσμου μπορείς να επιλέξεις Αποσφαλμάτωση Μονοπατιού, για να εμφανίσεις τα μονοπάτια, που αλλιώς είναι αόρατα, ενώ τρέχει ο κόσμος σου.</description>
+					<description>Τα Μονοπάτια είναι πολύ ευέλικτα. Μπορείς να τα χρησιμοποιήσεις, για να ορίσεις τη διαδρομή που θα ακολουθήσει ένας χαρακτήρας. Κανονικά τα Μονοπάτια είναι αόρατα. Όταν προγραμματίζεις ένα χαρακτήρα να ακολουθήσει ένα μονοπάτι μπορείς προαιρετικά να καθορίσεις το χρώμα του μονοπατιού που θα ακολουθήσει. Το χρώμα της διαδρομής μπορεί να αλλάξει με τον ίδιο τρόπο που αλλάζει το χρώμα των χαρακτήρων. Στις Ρυθμίσεις Κόσμου μπορείς να επιλέξεις Αποσφαλμάτωση Μονοπατιών, για να εμφανίσεις τα μονοπάτια, που αλλιώς είναι αόρατα, ενώ τρέχει ο κόσμος σου.</description>
 					<upid>filter.pathplain</upid>
 					<programs>
 					</programs>
@@ -2179,5 +2523,99 @@
 				</ActorHelp>
 			</value>
 		</item>
+    <item>
+      <key>
+        <string>Rover</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <description>Ένα Ρόβερ του Άρη που κάνει ειδικές ενέργειες (Ακτίνα, Σάρωση, Εξέταση, Φωτογραφία) σε βράχους του Άρη.</description>
+          <upid>filter.rover</upid>
+          <programs>
+
+            <ExampleProgram>
+              <description>Βασικός χειρισμός κίνησης και κουμπιά για ένα πλήρες Ρόβερ.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Αυτή είναι η περιγραφή της σελίδας. Χρησιμοποιείται στη βοήθεια προγραμματισμού.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.picture</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.beam</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.inspect</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+			
+			<ExampleProgram>
+              <description>Δημιούργησε ένα Ρόβερ που βρίσκει και σαρώνει άγνωστους βράχους.</description>
+              <tileUpid>sensor.scanned</tileUpid>
+              <pages>
+                <ExamplePage>
+                  <description>Αυτή είναι η περιγραφή της σελίδας. Χρησιμοποιείται στη βοήθεια προγραμματισμού.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.rockUnknown</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+						<upid>filter.rockUnknown</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
 	</actorHelp>
 </Help>

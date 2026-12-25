@@ -1,49 +1,53 @@
 <Tiles>
   <sensor>
-    <gamepad label="コントローラー">プレーヤーがボットを、そうさする。ボタン、トリガーボタン、ステック、そしてにんいで、プレーヤ番号を指定する。</gamepad>
+    <gamepad label="コントローラー">プレーヤーがキャラクターをそうさできるようにする。ボタン、トリガー、スティックと、ひつようならプレーヤー番号をえらぶ。</gamepad>
     <keyboard label="キーボード">プレーヤーがボットを、そうさできるようにする。はんのうするキーボードのキーを指定する。</keyboard>
     <mouse label="マウス">マウスの動きにはんのうする。</mouse>
     <touch label="タッチ">画面のタッチにはんのうする。</touch>
-    <eyes label="見る">指定したタイプや色のものを見たときにはんのうする。し線フィルタを使えば、山やカベがあるときには見えないようにもできる。</eyes>
+    <eyes label="見る">指定したタイプや色のものを見たときにはんのうする。「見える」タイルを使うと、山やカベで見えなくなる。</eyes>
     <ears label="聞く">指定したものやタイプの音を聞いたときにはんのうする。カベが間にあっても聞こえる。</ears>
-    <bumpers label="ぶつかる">指定しタイプや色、その他の物にぶつかったときにはんのうする。</bumpers>
+    <bumpers label="ぶつかる">指定したタイプや色などの物にぶつかったときにはんのうする。</bumpers>
     <timer label="待つ">指定した秒数がたつとはんのうする。数字を大きくすれば長く待つ。</timer>
-    <got label="拾う">指定しタイプや色、その他の物を拾ったときにはんのうする。</got>
+    <got label="拾う">指定したタイプや色などの物を拾ったときにはんのうする。</got>
     <scored label="点を取る">スコアの点がかわった時にはんのうする。</scored>
     <health label="体力かわる">体力がかわった時にはんのうする。</health>
     <missilehit label="たまが当たる">うったたまが物に当たった時にはんのうする。スコアを付けるのに使うが、何に使ってもよい。たとえば当たったものの色をピンクにするとか。</missilehit>
     <held label="拾われる">自分が何かに拾われた時にはんのうする。</held>
     <terrain label="地面の上">乗った地面のタイプにはんのうする。</terrain>
     <water label="水の上">乗った水のタイプにはんのうする。</water>
+    <path label="道すじの上">道やさくの上にいるときにはんのうする。</path>
     <beamed label="ビーム当たる">火星の岩にビームが当たった時にはんのうする。</beamed>
     <inspected label="調べる">火星の岩が調べられた時にはんのうする。</inspected>
     <scanned label="スキャンする">だれも知らない岩がスキャンされた時にはんのうする。</scanned>
     <endofpath label="はしに着く">道すじのはしに着いたときにはんのうする。</endofpath>
-    <always label="いつでも">いつでも。</always>
+    <endofpathnonmover label="はしに着く">ほかのキャラクターが道すじのはしに着いたときにはんのうする。</endofpathnonmover>
+    <always label="いつでも">いつでも何かをする。なくてもいいよ。</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">次の名前のキャラクターにはんのうする:</named>
     <boku label="kodu">Koduはゲームに足すことができるキャラクターで、プログラムをセットすることができる。</boku>
     <bokubot label="kodu">Koduはゲームに足すことができるキャラクターで、プログラムをセットすることができる。</bokubot>
     <anything label="なんでも" />
     <dead label="ノックアウト">ノックアウトされたキャラクターにはんのうする。</dead>
-    <me label="自分">このプログラムが動いているキャラクター。自分自身。</me>
-    <said label="言った">ほかのキャラクターが何かを言うのを聞く。それが何ていうのを聞くのかを指定する。</said>
-    <countnone label="無い">指定した物がまったく見えない時にはんのうする。たとえば、”見る”-”青”-”何もない”だったら、見えるところに青いものがないときにはんのうする。</countnone>
-    <starfish label="スターフィッシュ">スターフィッシュにはんのうする。</starfish>
-    <clam label="クラム">クラムにはんのうする。</clam>
-    <seagrass label="seagrass">React to seagrass.</seagrass>
-    <seagrasssingle label="seagrass">React to seagrass.</seagrasssingle>
-    <lilypad label="リリーパッド">リリーパッドに、はんのうする。</lilypad>
-    <lilypadsingle label="リリーパッド">リリーパッドに、はんのうする。</lilypadsingle>
+    <squashed label="ぺちゃんこ">ぺちゃんこになったキャラクターにはんのうする。</squashed>
+    <me label="自分">このプログラムを動かしているロボット（自分）だけを調べる。</me>
+    <said label="言った">ほかのキャラクターが何かを言うのを聞く。聞きたい言葉を入力してね。</said>
+    <countnone label="無い">説明に合うものが何も見えないときにはんのうする。たとえば「見る」「青」「無い」は、青いものが見えないときにはんのうする。</countnone>
+    <starfish label="ヒトデ">ヒトデにはんのうする。</starfish>
+    <clam label="貝">貝にはんのうする。</clam>
+    <seagrass label="海草">海草にはんのうする。</seagrass>
+    <seagrasssingle label="海草">海草にはんのうする。</seagrasssingle>
+    <lilypad label="スイレン">スイレンにはんのうする。</lilypad>
+    <lilypadsingle label="スイレン">1まいのスイレンの葉にはんのうする。</lilypadsingle>
     <flyfish label="フライフィッシュ">フライフィッシュは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。</flyfish>
     <jet label="ジェット">ジェットは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。</jet>
-    <light label="ライト">ライトは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。ライトは、ものに光を当てることができるが、ゲームには4つしか、おくことができない。</light>
+    <light label="ライト">ライトは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。ライトは、ものに光を当てることができるが、ゲームには8つまでしかおけない。</light>
     <fan label="ファン">ファンにはんのうする。</fan>
-    <octopus label="オクトパス">オクトパスにはんのうする。</octopus>
+    <octopus label="タコ">タコにはんのうする。</octopus>
     <fastbot label="サイクル">サイクルは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。</fastbot>
-    <saucer label="ソーサー">ソーサ―については、ヒミツです。</saucer>
-    <windblimp label="ブリンプ">ブリンプは、ゲームに足すことができる空を飛ぶキャラクターで、動きにはプログラムをセットすることができる。</windblimp>
+    <saucer label="UFO">ごめんね、これ以上は教えられないんだ。UFOのじょうほうはヒミツだよ。</saucer>
+    <windblimp label="ひこう船">ひこう船は、ゲームに足すことができる空を飛ぶキャラクターで、動きにはプログラムをセットすることができる。</windblimp>
     <balloonbot label="バルーン">バルーンは、ゲームに足すことができる空を浮くキャラクターで、動きにはプログラムをセットすることができる。</balloonbot>
     <subbot label="サブマリン">サブマリンは、ゲームに足すことができるセンスイカンで、動きにはプログラムをセットすることができる。</subbot>
     <terracannon label="キャノン">キャノンは、ゲームに足すことができるキャラクターで、動きにはプログラムをセットすることができる。</terracannon>
@@ -58,6 +62,7 @@
     <stickboy label="スティック">スティックにはんのうする。</stickboy>
     <drum label="ドラム">ドラムにはんのうする。</drum>
     <mine label="マイン">マインにはんのうする。</mine>
+    <missile label="ミサイル">ミサイルにはんのうする。</missile>
     <cloud label="クラウド">クラウドにはんのうする。</cloud>
     <swimfish label="フィッシュ">フィッシュにはんのうする。</swimfish>
     <floatbot label="シップ">シップにはんのうする。</floatbot>
@@ -67,12 +72,12 @@
     <fruit label="アップル">アップルにはんのうする。</fruit>
     <inkjet label="インククラウド">インククラウドにはんのうする。</inkjet>
     <iceberg label="アイスバーグ">アイスバーグにはんのうする。</iceberg>
-    <rock label="ロック">ロックにはんのうする。</rock>
+    <rock label="岩">岩にはんのうする。</rock>
     <rockLowValue label="カセイ岩">カセイ岩にはんのうする。</rockLowValue>
     <rockHighValue label="タイセキ岩">タイセキ岩にはんのうする。</rockHighValue>
-    <rockLowValueUnknown label="かくれカセイ岩">カセイ岩だが、スキャンして、ビームを当てて、調べなるまでは、ただの見知らぬ岩。</rockLowValueUnknown>
-    <rockHighValueUnknown label="かくれタイセキ岩">タイセキ岩だが、スキャンして、ビームを当てて、調べなるまでは、ただの見知らぬ岩。</rockHighValueUnknown>
-    <rockUnknown label="かくれ岩">見知らぬ岩にはんのうする。</rockUnknown>
+    <rockLowValueUnknown label="見知らぬ岩">スキャン、ビーム、チョウサするまでは、見知らぬ岩に見えるカセイ岩。</rockLowValueUnknown>
+    <rockHighValueUnknown label="見知らぬ岩">スキャン、ビーム、チョウサするまでは、見知らぬ岩に見えるタイセキ岩。</rockHighValueUnknown>
+    <rockUnknown label="見知らぬ岩">見知らぬ岩にはんのうする。</rockUnknown>
     <tree label="ツリー">ツリーにはんのうする。</tree>
     <pipe label="パイプ">パイプにはんのうする。</pipe>
     <pipeStraight label="直線パイプ">直線パイプにはんのうする。</pipeStraight>
@@ -80,21 +85,21 @@
     <pipeCorner label="角パイプ">角パイプにはんのうする。</pipeCorner>
     <underwater label="水中キャラクター">水中キャラクターにはんのうする。</underwater>
     <building label="たてもの">たてものにはんのうする。</building>
-    <flower label="フラワー" />
+    <flower label="花" />
     <gate label="ゲート" />
     <cursor label="カーソル">カーソルにはんのうする。</cursor>
     <star label="スター">スターにはんのうする。</star>
     <coin label="コイン">コインにはんのうする。</coin>
-    <soccerball label="ボート">ボールにはんのうする。</soccerball>
+    <soccerball label="ボール">ボールにはんのうする。</soccerball>
     <heart label="ハート">ハートにはんのうする。</heart>
-    <bullet label="アーモ">アーモにはんのうする。</bullet>
+    <bullet label="だんやく">だんやくにはんのうする。</bullet>
     <Black label="黒">何か黒いものにはんのうする。</Black>
     <Grey label="灰色">何か灰色のものにはんのうする。</Grey>
     <white label="白">何か白いものにはんのうする。</white>
     <red label="赤">何か赤いものにはんのうする。</red>
     <orange label="オレンジ色">何かオレンジ色のものにはんのうする。</orange>
     <yellow label="黄色">何か黄色いものにはんのうする。</yellow>
-    <green label="緑">何か緑ものにはんのうする。</green>
+    <green label="緑">何か緑のものにはんのうする。</green>
     <blue label="青">何か青いものにはんのうする。</blue>
     <purple label="ムラサキ色">何かムラサキ色のものにはんのうする。</purple>
     <pink label="ピンク">何かピンクのものにはんのうする。</pink>
@@ -130,8 +135,8 @@
     <expressnone label="むひょうじょう">むひょうじょうなロボットにはんのうする。</expressnone>
     <moving label="動いている">動いてるロボットにはんのうする。</moving>
     <camouflage label="カモフラージュ中">カモフラージュしてるロボットにはんのうする。</camouflage>
-    <closeby label="近く">”近い”フィルタは、ものが自分に近い場合だけはんのうする。とおい物には、はんのうしない。</closeby>
-    <faraway label="遠く">ものが自分から遠い場合だけはんのうする</faraway>
+    <closeby label="近く">「近く」は、自分の近くにあるものだけにはんのうする。遠いものはむしする。</closeby>
+    <faraway label="遠く">ものが自分から遠い場合だけはんのうする。</faraway>
 
     <infront label="前に">ものが自分の前にいるときだけはんのうする。</infront>
     <behind label="後ろに">ものが自分の後ろにいるときだけはんのうする。</behind>
@@ -140,37 +145,39 @@
     <over label="上に">ものが自分より高い所に、いるときだけはんのうする。</over>
     <under label="下に">ものが自分より低い所に、いるときだけはんのうする。</under>
 
-    <lineofsight label="見える">地形とカベで センサーがはんのうしない。</lineofsight>
+    <lineofsight label="見える">地形やカベにかくれたものには、はんのうしない。</lineofsight>
     
     <countfew label="少ない">何かが少しだけ見えるときだけはんのうする。</countfew>
-    <countmany label="多い">何かたくさん見えるときだけはんのうする。</countmany>
-    <clustermany label="集まっている">何かたくさん見てそれがぎゅうぎゅうと集まってるときだけはんのうする。</clustermany>
+    <countmany label="多い">何かがたくさん見えるときだけはんのうする。</countmany>
+    <clustermany label="集まっている">何かがたくさん、近くに集まって見えるときだけはんのうする。</clustermany>
     <countany label="いくつでも" />
     <leftstick label="左スティック">ゲームパッドの左スティックにはんのうする。ロボットを動かすときに使うのが良い。</leftstick>
-    <rightstick label="右スティック">ゲームパッドの左スティックにはんのうする。何かをうつときに良い。</rightstick>
+    <rightstick label="右スティック">ゲームパッドの右スティックにはんのうする。何かをうつときに良い。</rightstick>
     <abutton label="Aボタン">ゲームパッドのＡボタンにはんのうする。</abutton>
     <bbutton label="Bボタン">ゲームパッドのＢボタンにはんのうする。</bbutton>
     <xbutton label="Xボタン">ゲームパッドのＸボタンにはんのうする。</xbutton>
     <ybutton label="Yボタン">ゲームパッドのＹボタンにはんのうする。</ybutton>
-    <lefttrigger label="Lボタン">ゲームパッドの左トリガーボタンにはんのうする。</lefttrigger>
-    <righttrigger label="Rボタン">ゲームパッドの右トリガーボタンにはんのうする。</righttrigger>
-    <lefttrigger_analog label="Lボタン">ゲームパッドの左トリガーボタンにはんのうする。</lefttrigger_analog>
-    <righttrigger_analog label="Rボタン">ゲームパッドの右トリガーボタンにはんのうする。</righttrigger_analog>
+    <lefttrigger label="左トリガー">ゲームパッドの左トリガーボタンにはんのうする。</lefttrigger>
+    <righttrigger label="右トリガー">ゲームパッドの右トリガーボタンにはんのうする。</righttrigger>
+    <lefttrigger_analog label="左トリガー">ゲームパッドの左トリガーボタンにはんのうする。</lefttrigger_analog>
+    <righttrigger_analog label="右トリガー">ゲームパッドの右トリガーボタンにはんのうする。</righttrigger_analog>
+    <strongly label="強く">強いしんごうや値を感じる。</strongly>
+    <weakly label="弱く">弱いしんごうや値を感じる。</weakly>
     <mouse>
       <button>
         <left label="左クリック">マウスの左クリックにはんのうする。</left>
-        <right label="右クリック">マウスの右クリックにはんのうする。.</right>
+        <right label="右クリック">マウスの右クリックにはんのうする。</right>
       </button>
       <hover label="マウスオーバー">マウスでものや地形のうえにカーソルをもっていったときに、はんのうする。</hover>
       <move label="マウスの動き">マウスの動きにはんのうする。</move>
     </mouse>
     <touch>
       <gesture>
-        <touching label="タッチ">タッチにハンノウする。 (タッチスクリーン)</touching>
-        <tap label="タップ">タップにハンノウする。 (タッチスクリーン)</tap>
-        <rotate label="回転">回転するジェスチャーにハンノウ。（タッチスクリーン)</rotate>
-        <swipe label="スワイプ">スワイプするジェスチャーにハンノウ。（タッチスクリーン)</swipe>
-        <slide label="スライド">スライドするジェスチャーにハンノウ。 （タッチスクリーン)</slide>
+        <touching label="タッチ">タッチにはんのうする。（タッチスクリーン）</touching>
+        <tap label="タップ">タップにはんのうする。（タッチスクリーン）</tap>
+        <rotate label="回転">回すジェスチャーにはんのうする。（タッチスクリーン）</rotate>
+        <swipe label="スワイプ">スワイプにはんのうする。（タッチスクリーン）</swipe>
+        <slide label="スライド">スライドにはんのうする。（タッチスクリーン）</slide>
       </gesture>
 
       <guiButton>
@@ -230,18 +237,18 @@
     <D8key label="8">キーボードの 8キーに、はんのうする。</D8key>
     <D9key label="9">キーボードの 9キーに、はんのうする。</D9key>
     <Spacekey label="スペースキー">キーボードの スペースキー に、はんのうする。</Spacekey>
-    <PageUpkey label="PageUpキー">キーボードの　PageUpキー に、はんのうする。</PageUpkey>
+    <PageUpkey label="PageUpキー">キーボードの PageUpキー に、はんのうする。</PageUpkey>
     <PageDownkey label="PageDownキー">キーボードの PageDownキー に、はんのうする。</PageDownkey>
     <Endkey label="Endキー">キーボードの Endキー に、はんのうする。</Endkey>
     <Leftkey label="左矢印">キーボードの 左矢印キー に、はんのうする。</Leftkey>
-    <Upkey label="上矢印">キーボードの　上矢印キー　に、はんのうする。</Upkey>
+    <Upkey label="上矢印">キーボードの 上矢印キー に、はんのうする。</Upkey>
     <Rightkey label="右矢印">キーボードの 右矢印キー に、はんのうする。</Rightkey>
-    <Downkey label="下矢印">キーボードの　下矢印キー に、はんのうする。</Downkey>
+    <Downkey label="下矢印">キーボードの 下矢印キー に、はんのうする。</Downkey>
     <Insertkey label="Insertキー">キーボードの Insertキー に、はんのうする。</Insertkey>
     <Deletekey label="Deleteキー">キーボードの Deleteキー に、はんのうする。</Deletekey>
     <LeftWindowskey label="左Windowsキー">キーボードの 左Windowsキー に、はんのうする。</LeftWindowskey>
     <RightWindowskey label="右Windowsキー">キーボードの 右Windowsキー に、はんのうする。</RightWindowskey>
-    <Multiplykey label="*">キーボードの アスタリスクｷー に、はんのうする。</Multiplykey>
+    <Multiplykey label="*">キーボードの アスタリスクキー に、はんのうする。</Multiplykey>
     <Addkey label="+">キーボードの プラスキー に、はんのうする。</Addkey>
     <Subtractkey label="-">キーボードの マイナスキー に、はんのうする。</Subtractkey>
     <Decimalkey label=".">キーボードの .キー に、はんのうする。</Decimalkey>
@@ -255,18 +262,18 @@
     <OemSemicolonkey label=";">キーボードの セミコロンキー に、はんのうする。</OemSemicolonkey>
     <OemPluskey label="+">キーボードの +キー に、はんのうする。</OemPluskey>
     <OemCommakey label=",">キーボードの カンマキー に、はんのうする。</OemCommakey>
-    <OemMinuskey label="-">キーボードの　マイナスキー に、はんのうする。</OemMinuskey>
+    <OemMinuskey label="-">キーボードの マイナスキー に、はんのうする。</OemMinuskey>
     <OemPeriodkey label=".">キーボードの . キー に、はんのうする。</OemPeriodkey>
     <OemQuestionkey label="?">キーボードの ？キー に、はんのうする。</OemQuestionkey>
-    <OemTildekey label="~">キーボードの　チルダキー　に、はんのうする。</OemTildekey>
+    <OemTildekey label="~">キーボードの チルダキー に、はんのうする。</OemTildekey>
     <OemOpenBracketskey label="[">キーボードの [キー に、はんのうする。</OemOpenBracketskey>
     <OemPipekey label="|">キーボードの |キー に、はんのうする。</OemPipekey>
-    <OemCloseBracketskey label="]">キーボードの ]ー に、はんのうする。</OemCloseBracketskey>
-    <OemQuoteskey label="&quot;">キーボードの 'キー に、はんのうする。</OemQuoteskey>
+    <OemCloseBracketskey label="]">キーボードの ]キー に、はんのうする。</OemCloseBracketskey>
+    <OemQuoteskey label="&quot;">キーボードの "キー に、はんのうする。</OemQuoteskey>
     <OemBackslashkey label="\">キーボードの \キー に、はんのうする。</OemBackslashkey>
     <F1key label="F1">キーボードのF1キーに、はんのうする。</F1key>
     <F2key label="F2">キーボードのF2キーに、はんのうする。</F2key>
-    <F3key label="F3">キーボードのF3ーに、はんのうする。</F3key>
+    <F3key label="F3">キーボードのF3キーに、はんのうする。</F3key>
     <F4key label="F4">キーボードのF4キーに、はんのうする。</F4key>
     <F5key label="F5">キーボードのF5キーに、はんのうする。</F5key>
     <F6key label="F6">キーボードのF6キーに、はんのうする。</F6key>
@@ -274,7 +281,7 @@
     <F8key label="F8">キーボードのF8キーに、はんのうする。</F8key>
     <F9key label="F9">キーボードのF9キーに、はんのうする。</F9key>
     <F10key label="F10">キーボードのF10キーに、はんのうする。</F10key>
-    <F11key label="F11">キーボードのF11ーに、はんのうする。</F11key>
+    <F11key label="F11">キーボードのF11キーに、はんのうする。</F11key>
     <F12key label="F12">キーボードのF12キーに、はんのうする。</F12key>
     <Shiftkey label="Shiftキー">キーボードの左右どちらのシフトキーにも、はんのうする。</Shiftkey>
     <Controlkey label="Controlキー">キーボードの左右どちらのコントロールキーにも、はんのうする。</Controlkey>
@@ -282,10 +289,11 @@
     <Windowskey label="Windowsキー">キーボードの左右どちらのWindowsキーにも、はんのうする。</Windowskey>
     <player1 label="プレーヤー1">プレーヤー1のゲームパッドにはんのうする。</player1>
     <player2 label="プレーヤー2">プレーヤー2のゲームパッドにはんのうする。</player2>
-    <player3 label="プレーヤー3">プレーヤー3ゲームパッドにはんのうする。</player3>
+    <player3 label="プレーヤー3">プレーヤー3のゲームパッドにはんのうする。</player3>
     <player4 label="プレーヤー4">プレーヤー4のゲームパッドにはんのうする。</player4>
     <terrain label="タイプ">選んだタイプの地面にはんのうする。</terrain>
     <water label="タイプ">選んだタイプの水にはんのうする。</water>
+    <eighthsecond label="秒">1/8 秒。他の数字の秒と足し合わせると大きな秒にできる。</eighthsecond>
     <quartersecond label="秒">1/4 秒。他の数字の秒と足し合わせると大きな秒にできる。</quartersecond>
     <_01second label="秒">1 秒。他の数字の秒と足し合わせると大きな秒にできる。</_01second>
     <_02seconds label="秒">2 秒。他の数字の秒と足し合わせると大きな秒にできる。</_02seconds>
@@ -306,7 +314,8 @@
     <_020points label="ポイント">20 ポイント。 他の数字と足し合わせると大きな数字にできる。</_020points>
     <_050points label="ポイント">50 ポイント。 他の数字と足し合わせると大きな数字にできる。</_050points>
     <_100points label="ポイント">100 ポイント。 他の数字と足し合わせると大きな数字にできる。</_100points>
-    <random label="ランダム">数字のタイルと合わせてランダムな数字にできる。たとえばｍ、”ランダム” - ”5” だと　０から５の間のランダムな数字。</random>
+    <random label="ランダム">数字のタイルと合わせてランダムな数字にできる。たとえば、「ランダム」「5」は0から5の間のランダムな数字。</random>
+    <percent label="パーセント">ほかの数のパーセントを取る。たとえば「50% 赤」は、赤いスコアの半分になる。</percent>
     <scorebucket>
       <color>
         <white label="白いスコア">白いスコアの数字をテストする。スコアは、デフォルトでは、スコアボードに出る。（ワールドのせってい）</white>
@@ -322,60 +331,60 @@
         <brown label="茶色のスコア">茶色のスコアの数字をテストする。スコアは、デフォルトでは、スコアボードに出る。（ワールドのせってい）</brown>
       </color>
       <letter>
-        <a label="スコアA">Aのスコアの数字をテストする。スコアは、スコアボードに出ない。</a>
-        <b label="スコアB">Bのスコアの数字をテストする。スコアは、スコアボードに出ない。</b>
-        <c label="スコアC">Cのスコアの数字をテストする。スコアは、スコアボードに出ない。</c>
-        <d label="スコアD">Dのスコアの数字をテストする。スコアは、スコアボードに出ない。</d>
-        <e label="スコアE">Eのスコアの数字をテストする。スコアは、スコアボードに出ない。</e>
-        <f label="スコアF">Fのスコアの数字をテストする。スコアは、スコアボードに出ない。</f>
-        <g label="スコアG">Gのスコアの数字をテストする。スコアは、スコアボードに出ない。</g>
-        <h label="スコアH">Hのスコアの数字をテストする。スコアは、スコアボードに出ない。</h>
-        <i label="スコアI">Iのスコアの数字をテストする。スコアは、スコアボードに出ない。</i>
-        <j label="スコアJ">Jのスコアの数字をテストする。スコアは、スコアボードに出ない。</j>
-        <k label="スコアK">Kのスコアの数字をテストする。スコアは、スコアボードに出ない。</k>
-        <l label="スコアL">Lのスコアの数字をテストする。スコアは、スコアボードに出ない。</l>
-        <m label="スコアM">Mのスコアの数字をテストする。スコアは、スコアボードに出ない。</m>
-        <n label="スコアN">Nのスコアの数字をテストする。スコアは、スコアボードに出ない。</n>
-        <o label="スコアO">Oのスコアの数字をテストする。スコアは、スコアボードに出ない。</o>
-        <p label="スコアP">Pのスコアの数字をテストする。スコアは、スコアボードに出ない。</p>
-        <q label="スコアQ">Qのスコアの数字をテストする。スコアは、スコアボードに出ない。</q>
-        <r label="スコアR">Rのスコアの数字をテストする。スコアは、スコアボードに出ない。</r>
-        <s label="スコアS">Sのスコアの数字をテストする。スコアは、スコアボードに出ない。</s>
-        <t label="スコアT">Tのスコアの数字をテストする。スコアは、スコアボードに出ない。</t>
-        <u label="スコアU">Uのスコアの数字をテストする。スコアは、スコアボードに出ない。</u>
-        <v label="スコアV">Vのスコアの数字をテストする。スコアは、スコアボードに出ない。</v>
-        <w label="スコアW">Wのスコアの数字をテストする。スコアは、スコアボードに出ない。</w>
-        <x label="スコアX">Xのスコアの数字をテストする。スコアは、スコアボードに出ない。</x>
-        <y label="スコアY">Yのスコアの数字をテストする。スコアは、スコアボードに出ない。</y>
-        <z label="スコアZ">Zのスコアの数字をテストする。スコアは、スコアボードに出ない。</z>
+        <a label="スコアA">みんなでいっしょに使う「A」のスコア。</a>
+        <b label="スコアB">みんなでいっしょに使う「B」のスコア。</b>
+        <c label="スコアC">みんなでいっしょに使う「C」のスコア。</c>
+        <d label="スコアD">みんなでいっしょに使う「D」のスコア。</d>
+        <e label="スコアE">みんなでいっしょに使う「E」のスコア。</e>
+        <f label="スコアF">みんなでいっしょに使う「F」のスコア。</f>
+        <g label="スコアG">みんなでいっしょに使う「G」のスコア。</g>
+        <h label="スコアH">みんなでいっしょに使う「H」のスコア。</h>
+        <i label="スコアI">みんなでいっしょに使う「I」のスコア。</i>
+        <j label="スコアJ">みんなでいっしょに使う「J」のスコア。</j>
+        <k label="スコアK">みんなでいっしょに使う「K」のスコア。</k>
+        <l label="スコアL">みんなでいっしょに使う「L」のスコア。</l>
+        <m label="スコアM">みんなでいっしょに使う「M」のスコア。</m>
+        <n label="スコアN">みんなでいっしょに使う「N」のスコア。</n>
+        <o label="スコアO">みんなでいっしょに使う「O」のスコア。</o>
+        <p label="スコアP">みんなでいっしょに使う「P」のスコア。</p>
+        <q label="スコアQ">みんなでいっしょに使う「Q」のスコア。</q>
+        <r label="スコアR">みんなでいっしょに使う「R」のスコア。</r>
+        <s label="スコアS">みんなでいっしょに使う「S」のスコア。</s>
+        <t label="スコアT">みんなでいっしょに使う「T」のスコア。</t>
+        <u label="スコアU">みんなでいっしょに使う「U」のスコア。</u>
+        <v label="スコアV">みんなでいっしょに使う「V」のスコア。</v>
+        <w label="スコアW">みんなでいっしょに使う「W」のスコア。</w>
+        <x label="スコアX">みんなでいっしょに使う「X」のスコア。</x>
+        <y label="スコアY">みんなでいっしょに使う「Y」のスコア。</y>
+        <z label="スコアZ">みんなでいっしょに使う「Z」のスコア。</z>
       </letter>
       <local>
-        <a label="スコアa">The 'a' score, which is private to this character.</a>
-        <b label="スコアb">The 'b' score, which is private to this character.</b>
-        <c label="スコアc">The 'c' score, which is private to this character.</c>
-        <d label="スコアd">The 'd' score, which is private to this character.</d>
-        <e label="スコアe">The 'e' score, which is private to this character.</e>
-        <f label="スコアf">The 'f' score, which is private to this character.</f>
-        <g label="スコアg">The 'g' score, which is private to this character.</g>
-        <h label="スコアh">The 'h' score, which is private to this character.</h>
-        <i label="スコアi">The 'i' score, which is private to this character.</i>
-        <j label="スコアj">The 'j' score, which is private to this character.</j>
-        <k label="スコアk">The 'k' score, which is private to this character.</k>
-        <l label="スコアl">The 'l' score, which is private to this character.</l>
-        <m label="スコアm">The 'm' score, which is private to this character.</m>
-        <n label="スコアn">The 'n' score, which is private to this character.</n>
-        <o label="スコアo">The 'o' score, which is private to this character.</o>
-        <p label="スコアp">The 'p' score, which is private to this character.</p>
-        <q label="スコアq">The 'q' score, which is private to this character.</q>
-        <r label="スコアr">The 'r' score, which is private to this character.</r>
-        <s label="スコアs">The 's' score, which is private to this character.</s>
-        <t label="スコアt">The 't' score, which is private to this character.</t>
-        <u label="スコアu">The 'u' score, which is private to this character.</u>
-        <v label="スコアv">The 'v' score, which is private to this character.</v>
-        <w label="スコアw">The 'w' score, which is private to this character.</w>
-        <x label="スコアx">The 'x' score, which is private to this character.</x>
-        <y label="スコアy">The 'y' score, which is private to this character.</y>
-        <z label="スコアz">The 'z' score, which is private to this character.</z>
+        <a label="スコアa">このキャラクターだけの「a」のスコア。</a>
+        <b label="スコアb">このキャラクターだけの「b」のスコア。</b>
+        <c label="スコアc">このキャラクターだけの「c」のスコア。</c>
+        <d label="スコアd">このキャラクターだけの「d」のスコア。</d>
+        <e label="スコアe">このキャラクターだけの「e」のスコア。</e>
+        <f label="スコアf">このキャラクターだけの「f」のスコア。</f>
+        <g label="スコアg">このキャラクターだけの「g」のスコア。</g>
+        <h label="スコアh">このキャラクターだけの「h」のスコア。</h>
+        <i label="スコアi">このキャラクターだけの「i」のスコア。</i>
+        <j label="スコアj">このキャラクターだけの「j」のスコア。</j>
+        <k label="スコアk">このキャラクターだけの「k」のスコア。</k>
+        <l label="スコアl">このキャラクターだけの「l」のスコア。</l>
+        <m label="スコアm">このキャラクターだけの「m」のスコア。</m>
+        <n label="スコアn">このキャラクターだけの「n」のスコア。</n>
+        <o label="スコアo">このキャラクターだけの「o」のスコア。</o>
+        <p label="スコアp">このキャラクターだけの「p」のスコア。</p>
+        <q label="スコアq">このキャラクターだけの「q」のスコア。</q>
+        <r label="スコアr">このキャラクターだけの「r」のスコア。</r>
+        <s label="スコアs">このキャラクターだけの「s」のスコア。</s>
+        <t label="スコアt">このキャラクターだけの「t」のスコア。</t>
+        <u label="スコアu">このキャラクターだけの「u」のスコア。</u>
+        <v label="スコアv">このキャラクターだけの「v」のスコア。</v>
+        <w label="スコアw">このキャラクターだけの「w」のスコア。</w>
+        <x label="スコアx">このキャラクターだけの「x」のスコア。</x>
+        <y label="スコアy">このキャラクターだけの「y」のスコア。</y>
+        <z label="スコアz">このキャラクターだけの「z」のスコア。</z>
       </local>
     </scorebucket>
     <scoretrigger label="トリガー" />
@@ -387,37 +396,44 @@
     <scorebelow label="のが小さい">スコアが数字より小さければ、はんのうする。</scorebelow>
     <scoregteq label="&gt;=">スコアが数字と同じか大きければ、はんのうする。</scoregteq>
     <scorelteq label="&lt;=">スコアが数字と同じか小さければ、はんのうする。</scorelteq>
+    <health label="体力">キャラクターが持っている体力のポイント。</health>
     <healthis label="が" />
     <healthabove label="のが大きい">体力が数字より大きくなれば、はんのうする。</healthabove>
     <healthbelow label="のが小さい">体力が数字より小さくなれば、はんのうする。</healthbelow>
+    <maxhealth label="最大体力">キャラクターが持てる体力のさいだいち。</maxhealth>
+    <settings>
+      <maxhealth label="最大体力">キャラクターが持てる体力のさいだいち。</maxhealth>
+      <blipdamage label="ブリップ威力">ブリップがあたえるダメージ。</blipdamage>
+      <missiledamage label="ミサイル威力">ミサイルがあたえるダメージ。</missiledamage>
+    </settings>
     <direction>
-      <up label="上">ゲームステックが上におされた時にはんのうする。</up>
-      <right label="右">ゲームステックが右におされた時にはんのうする。</right>
-      <down label="下">ゲームステックが下におされた時にはんのうする。</down>
-      <left label="左">ゲームステックが左におされた時にはんのうする。</left>
+      <up label="上">ゲームスティックが上にたおされた時にはんのうする。</up>
+      <right label="右">ゲームスティックが右にたおされた時にはんのうする。</right>
+      <down label="下">ゲームスティックが下にたおされた時にはんのうする。</down>
+      <left label="左">ゲームスティックが左にたおされた時にはんのうする。</left>
       <clockwise label="右回り">時計回りに回したらはんのうする。</clockwise>
-      <counterclockwise label="左周り">反時計回りに回したらはんのうする。</counterclockwise>
+      <counterclockwise label="左回り">反時計回りに回したらはんのうする。</counterclockwise>
     </direction>
-    <not label="じゃない">設定したルールが起きなかったらはんのうする。</not>
+    <not label="じゃない">「どんなとき？」の条件に当てはまらないときにはんのうする。</not>
   </filter>
   <selector>
-    <closest label="nearest" />
-    <objectrelative label="relative" />
+    <closest label="いちばん近く" />
+    <objectrelative label="相手を基準" />
     <towardclosest label="向かって">はんのうしたものに向かって進む。</towardclosest>
     <awayfromall label="はなれて">はんのうしたものの反対に向かって進む。</awayfromall>
     <avoidall label="さけて">はんのうしたものをさけて、はなれる。</avoidall>
-    <wander label="歩き回る">ランダムな向きに向かって動き回る。なにも追いかけるものがない時にでも動くので、プログラムの最後の行に入れるのが良い</wander>
+    <wander label="歩き回る">ランダムな向きに動き回る。何も追いかけていないときにも動くので、プログラムの最後の行に入れるのが良い。</wander>
     <cruise label="まっすぐ">顔が向いている方向に向かって進む。</cruise>
     <circle label="ぐるぐる回る" />
-    <spin label="曲がる">同じ場所でクルクル回る。</spin>
+    <spin label="回る">同じ場所でクルクル回る。</spin>
     <forward label="前へ" />
     <hiddenturn label="曲がる" />
     <escape label="反対に向く" />
     <followwaypoints label="道すじの上">選んだ色の道すじを進む。デフォルトではどんな色の道すじも進む。</followwaypoints>
-    <moveupdown label="上/下">上に行ったり、下に入ったり。</moveupdown>
+    <moveupdown label="上/下">上に行ったり、下に行ったり。</moveupdown>
     <moveup label="上">上に進む。</moveup>
     <movedown label="下">下に進む。</movedown>
-    <moveleftright label="turn">右か左に曲がる。</moveleftright>
+    <moveleftright label="曲がる">右か左に曲がる。</moveleftright>
   </selector>
   <modifier>
     <player>
@@ -461,11 +477,11 @@
     <up label="上へ" />
     <down label="下へ" />
     <distance>
-      <near label="小さい丸">小さい丸で回りを周る。</near>
-      <far label="大きい丸">大きい丸で回りを周る。</far>
+      <near label="小さい丸">ターゲットのまわりを小さい丸で回る。</near>
+      <far label="大きい丸">ターゲットのまわりを大きい丸で回る。</far>
     </distance>
     <objecticeberg label="アイスバーグ">アイスバーグを作る。</objecticeberg>
-    <objectrock label="岩">ロックを作る。</objectrock>
+    <objectrock label="岩">岩を作る。</objectrock>
     <objectrockLowValue label="岩">カセイ岩を作る。</objectrockLowValue>
     <objectrockHighValue label="岩">タイセキ岩を作る。</objectrockHighValue>
     <objectfruit label="アップル">アップルを作る。</objectfruit>
@@ -473,10 +489,21 @@
     <objectstar label="スター">スターを作る。</objectstar>
     <objectcoin label="コイン">コインを作る。</objectcoin>
     <objectheart label="ハート">ハートを作る。</objectheart>
+    <percent label="パーセント">ほかの数のパーセントを取る。たとえば「50% 赤」は、赤いスコアの半分になる。</percent>
+    <maxhealth label="最大体力">キャラクターが持てる体力のさいだいち。</maxhealth>
+    <payloadsquash label="つぶす">ターゲットをぺちゃんこにする。</payloadsquash>
+    <settings>
+      <maxhealth label="最大体力">キャラクターが持てる体力のさいだいち。</maxhealth>
+      <blipdamage label="ブリップ威力">ブリップがあたえるダメージ。</blipdamage>
+      <missiledamage label="ミサイル威力">ミサイルがあたえるダメージ。</missiledamage>
+    </settings>
+    <frequencyunits>
+      <khz label="kHz">この数はキロヘルツのしゅうはすう。</khz>
+    </frequencyunits>
   </modifier>
   <modifer>
     <objectsoccerball label="ボール">サッカーボールを作る。</objectsoccerball>
-    <objectbullet label="アーモ">アーモを作る。</objectbullet>
+    <objectbullet label="だんやく">だんやくを作る。</objectbullet>
   </modifer>
   <modifier>
     <taska label="ページ1">ページ1に切りかえるか、ページ1を取り入れる。</taska>
@@ -493,12 +520,12 @@
     <taskl label="ページ12">ページ12に切りかえるか、ページ12を取り入れる。</taskl>
     <expresshappy label="ハッピー">ハッピーになる。</expresshappy>
     <expresssad label="悲しい">悲しくなる。</expresssad>
-    <expressangry label="おこった">おこる、</expressangry>
+    <expressangry label="おこった">おこる。</expressangry>
     <expresscrazy label="クレイジー">クレイジーになる。</expresscrazy>
     <expresshearts label="ハートな気分">ハートを見せる。</expresshearts>
     <expressflowers label="お花な気分">花を見せる。</expressflowers>
     <expressstars label="星キラキラな気分">スターを見せる。</expressstars>
-    <expressswear label="悪口をいう">悪口のマンガを見せる。</expressswear>
+    <expressswear label="悪口をいう">マンガの悪口マークを見せる。</expressswear>
     <expressnone label="何も">何かを見せるのをやめてフツウになる。</expressnone>
     <_000point label="ポイント">0ポイント。色もえらべる。</_000point>
     <_001point label="ポイント">1ポイント。ポイントをいくつかえらんで足して、ほかの数字も作れる。色もえらべる。</_001point>
@@ -510,7 +537,7 @@
     <_020points label="ポイント">20ポイント。ポイントをいくつかえらんで足して、ほかの数字も作れる。色もえらべる。</_020points>
     <_050points label="ポイント">50ポイント。ポイントをいくつかえらんで足して、ほかの数字も作れる。色もえらべる。</_050points>
     <_100points label="ポイント">100ポイント。ポイントをいくつかえらんで足して、ほかの数字も作れる。色もえらべる。</_100points>
-    <random label="ランダム">ほかの数字タイルとえらんで、ランダムな数字をつくる。たとえば、"ランダム" - "5"とセットすると１から５の中の数字のどれかがでる。</random>
+    <random label="ランダム">数字のタイルと合わせてランダムな数字をつくる。たとえば、「ランダム」「5」は0から5の間の数字になる。</random>
     <health label="体力">キャラクターのもつ体力のポイント。</health>
     <teama label="チームA" />
     <teamb label="チームB" />
@@ -526,7 +553,7 @@
     <yellow label="黄色" />
     <green label="緑" />
     <blue label="青" />
-    <purple label="ムラサキ色の" />
+    <purple label="ムラサキ色" />
     <pink label="ピンク" />
     <brown label="茶色" />
     <glowoff label="オフ">かがやきをなしにする。</glowoff>
@@ -559,60 +586,60 @@
         <brown label="茶色">茶色のスコアを変える。これは、デフォルトでは、スコアボードにヒョウジされる。（ワールドせっていでヘンコウできる。）</brown>
       </color>
       <letter>
-        <a label="スコアA">'A'のスコアを変える。これはスコアボードにヒョウジされません。</a>
-        <b label="スコアB">'B'のスコアを変える。これはスコアボードにヒョウジされません。</b>
-        <c label="スコアC">'C'のスコアを変える。これはスコアボードにヒョウジされません。</c>
-        <d label="スコアD">'D'のスコアを変える。これはスコアボードにヒョウジされません。</d>
-        <e label="スコアE">'E'のスコアを変える。これはスコアボードにヒョウジされません。</e>
-        <f label="スコアF">'F'のスコアを変える。これはスコアボードにヒョウジされません。</f>
-        <g label="スコアG">'G'のスコアを変える。これはスコアボードにヒョウジされません。</g>
-        <h label="スコアH">'H'のスコアを変える。これはスコアボードにヒョウジされません。</h>
-        <i label="スコアI">'I'のスコアを変える。これはスコアボードにヒョウジされません。</i>
-        <j label="スコアJ">'J'のスコアを変える。これはスコアボードにヒョウジされません。</j>
-        <k label="スコアK">'K'のスコアを変える。これはスコアボードにヒョウジされません。</k>
-        <l label="スコアL">'L'のスコアを変える。これはスコアボードにヒョウジされません。</l>
-        <m label="スコアM">'M'のスコアを変える。これはスコアボードにヒョウジされません。</m>
-        <n label="スコアN">'N'のスコアを変える。これはスコアボードにヒョウジされません。</n>
-        <o label="スコアO">'O'のスコアを変える。これはスコアボードにヒョウジされません。</o>
-        <p label="スコアP">'P'のスコアを変える。これはスコアボードにヒョウジされません。</p>
-        <q label="スコアQ">'Q'のスコアを変える。これはスコアボードにヒョウジされません。</q>
-        <r label="スコアR">'R'のスコアを変える。これはスコアボードにヒョウジされません。</r>
-        <s label="スコアS">'S'のスコアを変える。これはスコアボードにヒョウジされません。</s>
-        <t label="スコアT">'T'のスコアを変える。これはスコアボードにヒョウジされません。</t>
-        <u label="スコアU">'U'のスコアを変える。これはスコアボードにヒョウジされません。</u>
-        <v label="スコアV">'V'のスコアを変える。これはスコアボードにヒョウジされません。</v>
-        <w label="スコアW">'W'のスコアを変える。これはスコアボードにヒョウジされません。</w>
-        <x label="スコアX">'X'のスコアを変える。これはスコアボードにヒョウジされません。</x>
-        <y label="スコアY">'Y'のスコアを変える。これはスコアボードにヒョウジされません。</y>
-        <z label="スコアZ">'Z'のスコアを変える。これはスコアボードにヒョウジされません。</z>
+        <a label="スコアA">みんなでいっしょに使う「A」のスコアを変える。</a>
+        <b label="スコアB">みんなでいっしょに使う「B」のスコアを変える。</b>
+        <c label="スコアC">みんなでいっしょに使う「C」のスコアを変える。</c>
+        <d label="スコアD">みんなでいっしょに使う「D」のスコアを変える。</d>
+        <e label="スコアE">みんなでいっしょに使う「E」のスコアを変える。</e>
+        <f label="スコアF">みんなでいっしょに使う「F」のスコアを変える。</f>
+        <g label="スコアG">みんなでいっしょに使う「G」のスコアを変える。</g>
+        <h label="スコアH">みんなでいっしょに使う「H」のスコアを変える。</h>
+        <i label="スコアI">みんなでいっしょに使う「I」のスコアを変える。</i>
+        <j label="スコアJ">みんなでいっしょに使う「J」のスコアを変える。</j>
+        <k label="スコアK">みんなでいっしょに使う「K」のスコアを変える。</k>
+        <l label="スコアL">みんなでいっしょに使う「L」のスコアを変える。</l>
+        <m label="スコアM">みんなでいっしょに使う「M」のスコアを変える。</m>
+        <n label="スコアN">みんなでいっしょに使う「N」のスコアを変える。</n>
+        <o label="スコアO">みんなでいっしょに使う「O」のスコアを変える。</o>
+        <p label="スコアP">みんなでいっしょに使う「P」のスコアを変える。</p>
+        <q label="スコアQ">みんなでいっしょに使う「Q」のスコアを変える。</q>
+        <r label="スコアR">みんなでいっしょに使う「R」のスコアを変える。</r>
+        <s label="スコアS">みんなでいっしょに使う「S」のスコアを変える。</s>
+        <t label="スコアT">みんなでいっしょに使う「T」のスコアを変える。</t>
+        <u label="スコアU">みんなでいっしょに使う「U」のスコアを変える。</u>
+        <v label="スコアV">みんなでいっしょに使う「V」のスコアを変える。</v>
+        <w label="スコアW">みんなでいっしょに使う「W」のスコアを変える。</w>
+        <x label="スコアX">みんなでいっしょに使う「X」のスコアを変える。</x>
+        <y label="スコアY">みんなでいっしょに使う「Y」のスコアを変える。</y>
+        <z label="スコアZ">みんなでいっしょに使う「Z」のスコアを変える。</z>
       </letter>
       <local>
-        <a label="スコアa">The 'a' score, which is private to this character.</a>
-        <b label="スコアb">The 'b' score, which is private to this character.</b>
-        <c label="スコアc">The 'c' score, which is private to this character.</c>
-        <d label="スコアd">The 'd' score, which is private to this character.</d>
-        <e label="スコアe">The 'e' score, which is private to this character.</e>
-        <f label="スコアf">The 'f' score, which is private to this character.</f>
-        <g label="スコアg">The 'g' score, which is private to this character.</g>
-        <h label="スコアh">The 'h' score, which is private to this character.</h>
-        <i label="スコアi">The 'i' score, which is private to this character.</i>
-        <j label="スコアj">The 'j' score, which is private to this character.</j>
-        <k label="スコアk">The 'k' score, which is private to this character.</k>
-        <l label="スコアl">The 'l' score, which is private to this character.</l>
-        <m label="スコアm">The 'm' score, which is private to this character.</m>
-        <n label="スコアn">The 'n' score, which is private to this character.</n>
-        <o label="スコアo">The 'o' score, which is private to this character.</o>
-        <p label="スコアp">The 'p' score, which is private to this character.</p>
-        <q label="スコアq">The 'q' score, which is private to this character.</q>
-        <r label="スコアr">The 'r' score, which is private to this character.</r>
-        <s label="スコアs">The 's' score, which is private to this character.</s>
-        <t label="スコアt">The 't' score, which is private to this character.</t>
-        <u label="スコアu">The 'u' score, which is private to this character.</u>
-        <v label="スコアv">The 'v' score, which is private to this character.</v>
-        <w label="スコアw">The 'w' score, which is private to this character.</w>
-        <x label="スコアx">The 'x' score, which is private to this character.</x>
-        <y label="スコアy">The 'y' score, which is private to this character.</y>
-        <z label="スコアz">The 'z' score, which is private to this character.</z>
+        <a label="スコアa">このキャラクターだけの「a」のスコア。</a>
+        <b label="スコアb">このキャラクターだけの「b」のスコア。</b>
+        <c label="スコアc">このキャラクターだけの「c」のスコア。</c>
+        <d label="スコアd">このキャラクターだけの「d」のスコア。</d>
+        <e label="スコアe">このキャラクターだけの「e」のスコア。</e>
+        <f label="スコアf">このキャラクターだけの「f」のスコア。</f>
+        <g label="スコアg">このキャラクターだけの「g」のスコア。</g>
+        <h label="スコアh">このキャラクターだけの「h」のスコア。</h>
+        <i label="スコアi">このキャラクターだけの「i」のスコア。</i>
+        <j label="スコアj">このキャラクターだけの「j」のスコア。</j>
+        <k label="スコアk">このキャラクターだけの「k」のスコア。</k>
+        <l label="スコアl">このキャラクターだけの「l」のスコア。</l>
+        <m label="スコアm">このキャラクターだけの「m」のスコア。</m>
+        <n label="スコアn">このキャラクターだけの「n」のスコア。</n>
+        <o label="スコアo">このキャラクターだけの「o」のスコア。</o>
+        <p label="スコアp">このキャラクターだけの「p」のスコア。</p>
+        <q label="スコアq">このキャラクターだけの「q」のスコア。</q>
+        <r label="スコアr">このキャラクターだけの「r」のスコア。</r>
+        <s label="スコアs">このキャラクターだけの「s」のスコア。</s>
+        <t label="スコアt">このキャラクターだけの「t」のスコア。</t>
+        <u label="スコアu">このキャラクターだけの「u」のスコア。</u>
+        <v label="スコアv">このキャラクターだけの「v」のスコア。</v>
+        <w label="スコアw">このキャラクターだけの「w」のスコア。</w>
+        <x label="スコアx">このキャラクターだけの「x」のスコア。</x>
+        <y label="スコアy">このキャラクターだけの「y」のスコア。</y>
+        <z label="スコアz">このキャラクターだけの「z」のスコア。</z>
       </local>
     </scorebucket>
     <me label="自分">アクションをこのプログラムを走らせているロボット（自分）にさせる。</me>
@@ -622,8 +649,8 @@
       <any label="イベント">イベント音のどれか。</any>
       <silly>
         <any label="おバカ音">おバカな音。</any>
-        <bang label="ばくはつ音">ぶつかる音。</bang>
-        <pow label="当たる音">カーン。</pow>
+        <bang label="バン">マンガのような「バン！」という音。</bang>
+        <pow label="ポカ">マンガのような「ポカッ！」という音。</pow>
       </silly>
       <explode>
         <any label="バクハツ">バクハツ音のどれか。</any>
@@ -636,7 +663,7 @@
       <musical>
         <any label="楽器">楽器音のどれか。</any>
         <glock>
-          <any label="グロック音">グロック音のどれか。.</any>
+          <any label="グロック音">グロック音のどれか。</any>
         </glock>
         <glock01 label="C グロック音">グロック音。</glock01>
         <glock02 label="C# グロック音">グロック音。</glock02>
@@ -666,20 +693,20 @@
         <gong11 label="A# カネの音">カネの音。</gong11>
         <gong12 label="B カネの音">カネの音。</gong12>
         <saw>
-          <any label="ノコギリ音">ノコギリの歯がゆれる音のどれか。</any>
+          <any label="ノコギリ音">ノコギリ波の音のどれか。</any>
         </saw>
-        <saw01 label="C ノコギリ音">ノコギリの歯がゆれる音。</saw01>
-        <saw02 label="C# ノコギリ音">ノコギリの歯がゆれる音。</saw02>
-        <saw03 label="D ノコギリ音">ノコギリの歯がゆれる音。</saw03>
-        <saw04 label="D# ノコギリ音">ノコギリの歯がゆれる音。</saw04>
-        <saw05 label="E ノコギリ音">ノコギリの歯がゆれる音。</saw05>
-        <saw06 label="F ノコギリ音">ノコギリの歯がゆれる音。</saw06>
-        <saw07 label="F# ノコギリ音">ノコギリの歯がゆれる音。</saw07>
-        <saw08 label="G ノコギリ音">ノコギリの歯がゆれる音。</saw08>
-        <saw09 label="G# ノコギリ音">ノコギリの歯がゆれる音。</saw09>
-        <saw10 label="A ノコギリ音">ノコギリの歯がゆれる音。</saw10>
-        <saw11 label="A# ノコギリ音">ノコギリの歯がゆれる音。</saw11>
-        <saw12 label="B ノコギリ音">ノコギリの歯がゆれる音。</saw12>
+        <saw01 label="C ノコギリ音">ノコギリ波の音。</saw01>
+        <saw02 label="C# ノコギリ音">ノコギリ波の音。</saw02>
+        <saw03 label="D ノコギリ音">ノコギリ波の音。</saw03>
+        <saw04 label="D# ノコギリ音">ノコギリ波の音。</saw04>
+        <saw05 label="E ノコギリ音">ノコギリ波の音。</saw05>
+        <saw06 label="F ノコギリ音">ノコギリ波の音。</saw06>
+        <saw07 label="F# ノコギリ音">ノコギリ波の音。</saw07>
+        <saw08 label="G ノコギリ音">ノコギリ波の音。</saw08>
+        <saw09 label="G# ノコギリ音">ノコギリ波の音。</saw09>
+        <saw10 label="A ノコギリ音">ノコギリ波の音。</saw10>
+        <saw11 label="A# ノコギリ音">ノコギリ波の音。</saw11>
+        <saw12 label="B ノコギリ音">ノコギリ波の音。</saw12>
         <sine>
           <any label="サイン波音">サイン波の音のどれか。</any>
         </sine>
@@ -718,14 +745,14 @@
         <hhopen label="ハイハット開">シンバルが開く音。</hhopen>
         <shaker label="シェイカー">シェイカー。</shaker>
         <snare label="スネア">スネア。</snare>
-        <tomlow label="トムひくい音">トムドラム。</tomlow>
-        <tommed label="トム中音">トムドラム。</tommed>
-        <tomhi label="トム高い音">トムドラム。</tomhi>
+        <tomlow label="トムひくい音">ひくい音のトム。</tomlow>
+        <tommed label="トム中音">中くらいの音のトム。</tommed>
+        <tomhi label="トム高い音">高い音のトム。</tomhi>
       </musical>
       <arcade>
         <any label="ゲーム音">ゲームセンターの音。</any>
         <roboton label="ロボット オン">ロボットを動かす音。</roboton>
-        <robotoff label="ロボット オフ">ロボットと止める音。</robotoff>
+        <robotoff label="ロボット オフ">ロボットを止める音。</robotoff>
         <coinsound label="コイン">コインの音。</coinsound>
         <gethealth label="体力増">体力を取る音。</gethealth>
         <losehealth label="体力減">体力がへる音。</losehealth>
@@ -739,13 +766,13 @@
       <misc>
         <any label="その他">その他の音のどれか。</any>
         <countdown_beep label="カウントダウン">カウントダウンの音。</countdown_beep>
-        <countdown_alarm label="アラームカウントダウン">カウントダウンの音。</countdown_alarm>
+        <countdown_alarm label="アラームカウントダウン">いそがせるカウントダウンの音。</countdown_alarm>
         <epic_stinger_a label="エピックスティンガーa">エピックスティンガー。</epic_stinger_a>
         <epic_stinger_b label="エピックスティンガーb">エピックスティンガー。</epic_stinger_b>
         <firepoof label="火">火が付くときの音。</firepoof>
         <forcefieldup label="バリアつく">バリアがつくときの音。</forcefieldup>
         <forcefielddown label="バリア消す">バリアをとるときの音。</forcefielddown>
-        <hide label="hide">かくれるときの音。</hide>
+        <hide label="かくれる">かくれるときの音。</hide>
         <lockontarget label="ロックオン">ロックオンした時の音。</lockontarget>
         <losetarget label="ロックオフ">ロックオンが外れた時の音。</losetarget>
         <positivecondition label="良い">何かいい事が起きた時の音。</positivecondition>
@@ -777,16 +804,16 @@
       </tower>
     </event>
     <music>
-      <any label="楽器音">この音のグループのどれか。</any>
+      <any label="音楽">この音のグループのどれか。</any>
       <omni>
-        <any label="オムニ音">この音のグループのどれか。</any>
+        <any label="オムニ">この音のグループのどれか。</any>
       </omni>
     </music>
     <mu_action label="アクション">動きのある音楽</mu_action>
     <mu_ambientlight label="軽い">軽いアンビエントな音楽</mu_ambientlight>
     <mu_ambinetmodd label="ムード">ムード音楽</mu_ambinetmodd>
     <mu_brightdowntempo label="スロー">明るいスローな音楽。</mu_brightdowntempo>
-    <mu_brightfunk label="ファンク">ファンク音楽</mu_brightfunk>
+    <mu_brightfunk label="ファンク">ノリノリのファンク！</mu_brightfunk>
     <mu_brightguitar label="ギター">明るいギターの音楽。</mu_brightguitar>
     <mu_kodu label="kodu">Koduのテーマ音楽。</mu_kodu>
     <music>
@@ -804,7 +831,7 @@
     </music>
     <drivinga label="速いA">速い、気持ちがはやる音楽。</drivinga>
     <drivingb label="速いB">速い、気持ちがはやる音楽。</drivingb>
-    <drivingc label="ファーストC">速い、気持ちがはやる音楽。</drivingc>
+    <drivingc label="速いC">速い、気持ちがはやる音楽。</drivingc>
     <music>
       <drama>
         <any label="ドラマ">ドラマティックな音のどれか。</any>
@@ -836,14 +863,14 @@
       <leftright label="左/右">右と左にだけ動く。</leftright>
       <fwdback label="前/後">前と後ろにだけ動く。</fwdback>
       <updown label="上/下" />
-      <northsouth label="北/南">北と南にだけ動く。Move north and south only.</northsouth>
-      <eastwest label="東/西">東と西にのみ動く。.</eastwest>
-      <immobile label="氷る">何かがぶつかったときですら動かないようにする。</immobile>
+      <northsouth label="北/南">北と南にだけ動く。</northsouth>
+      <eastwest label="東/西">東と西にだけ動く。</eastwest>
+      <immobile label="こおる">何かがぶつかったときですら動かないようにする。</immobile>
     </constraint>
-    <once label="１回">”なにする？”の後のプログラムは、”いつ？”でセットしたものと同じ時、1回だけ実行される。</once>
+    <once label="１回">「どんなとき？」の条件がそろうたびに、「なにをする？」のプログラムは1回だけ実行される。</once>
     <watertype label="水のタイプ">水のタイプをセットする。</watertype>
-    <on label="オン">今のステイトをオンにする。</on>
-    <off label="オフ">今のステイトをオフにする。</off>
+    <on label="オン">今の状態をオンにする。</on>
+    <off label="オフ">今の状態をオフにする。</off>
   </modifier>
   <actuator>
     <nothing label="無し" />
@@ -851,13 +878,13 @@
     <turn label="向き">向いてる向きをかえる。</turn>
     <eat label="食べる">近くにあるターゲットを食べる。</eat>
     <say label="言う">バルーンかダイアログにテキストを出す。&lt;cr&gt;で行をかえることができる。</say>
-    <open label="開く">キャラクターによって、ちがう動きをする。ジッケンせよ！</open>
-    <close label="閉じる">キャラクターによって、ちがう動きをする。ジッケンせよ！</close>
+    <open label="開く">キャラクターによって、ちがう動きをする。ためしてみよう！</open>
+    <close label="閉じる">キャラクターによって、ちがう動きをする。ためしてみよう！</close>
     <kick label="キックする">ターゲットが近ければ、キックする。強さをかえられる。</kick>
-    <make label="作る">オブジェクトを作る。ベーシックオブジェクトかクリエイタブルを作る。</make>
-    <launch label="ハッシャする">ターゲットが近ければ、キックする。強さをかえられる。</launch>
-    <push label="おす">ターゲットが近ければ、ターゲットをおす。強さはかえられる。</push>
-    <pull label="引く">ターゲットが近ければ、ターゲットをひっぱる。強さはかえられる。</pull>
+    <make label="作る">ほかのオブジェクトを作る。きほんのオブジェクトや、クリエイタブルにしたものを作れる。</make>
+    <launch label="ハッシャする">オブジェクトを空中にハッシャする。きほんのオブジェクトや、クリエイタブルにしたものをハッシャできる。強さをかえられる。</launch>
+    <push label="おす">ターゲットが近ければ、決めた向きにおす。強さはかえられる。</push>
+    <pull label="引く">ターゲットが近ければ、決めた向きに引っぱる。強さはかえられる。</pull>
     <camouflage label="カモフラージュする">ターゲットをカモフラージュして見えなくする。</camouflage>
     <uncamouflage label="カモフラージュやめる">カモフラージュをはずして見えるようにする。</uncamouflage>
     <express label="気持ちを出す">気持ちをあらわしたり、まわりに絵をみせる。気持ちによってキャラクターの顔がかわったり、絵が顔の上に出たりする。</express>
@@ -872,20 +899,30 @@
     <airdrop label="空で下がる">空をとべるキャラクターが地面の方へ下がる。</airdrop>
     <switchtask label="ページ変わる">ページを変える。今のページだけが効果がある。ページはキャラクターのふるまいをかえるのにベンリだ。</switchtask>
     <inlinetask label="インライン">プログラムが走るとき、他のページのプログラムをいまのページに入れることができる。これは、同じプログラムをたくさんのページでも使いたい時にべんりだ。1回作れば、インラインして必要なページから使うことができる。</inlinetask>
-    <nextlevel label="次のワールドへ">他のワールドを呼び出す。たくさんのワールドを使うゲームに良い。</nextlevel>
+    <nextlevel label="次のワールドへ">次のワールドを読みこむ。たくさんのワールドを使うゲームにべんり。</nextlevel>
     <waterraise label="水を上げる">このオブジェクトの下の水の高さを上げる。</waterraise>
     <waterlower label="水を下げる">このオブジェクトの下の水の高さを下げる。</waterlower>
     <setwater label="水を置く">このオブジェクトの下の水タイプをかえる。</setwater>
     <rescale label="サイズ変える">このオブジェクトの大きさを、ゆっくりかえる。</rescale>
-    <rescaleinstant label="サイズ変える（速）">このオブジェクトの大きさを、速くかえる。</rescaleinstant>
+    <rescaleinstant label="サイズ変える（すぐ）">このオブジェクトの大きさを、すぐにかえる。</rescaleinstant>
     <holddistance label="つかんでるもののキョリ">つかんでるものの距離をゆっくりかえる。</holddistance>
-    <holddistanceinstant label="つかんでるもののキョリ（速）">つかんでるものの距離を速くかえる。</holddistanceinstant>
+    <holddistanceinstant label="つかんでるもののキョリ（すぐ）">つかんでるものの距離をすぐにかえる。</holddistanceinstant>
+    <maxhitpoints label="最大体力">キャラクターの体力のさいだいちをかえる。</maxhitpoints>
     <movementspeedmodify label="進む速さ">キャラクターの前に進む速さをかえる。</movementspeedmodify>
     <turningspeedmodify label="回転の速さ">キャラクターの回転する速さをかえる。</turningspeedmodify>
     <worldlightingchange label="ライティング">ワールドの光をゆっくりかえる。</worldlightingchange>
-    <worldlightingchangeinstant label="ライティング（速）">ワールドの光を速くかえる。</worldlightingchangeinstant>
+    <worldlightingchangeinstant label="ライティング（すぐ）">ワールドの光をすぐにかえる。</worldlightingchangeinstant>
     <worldskychange label="空のタイプ">空のタイプをゆっくりかえる。</worldskychange>
-    <worldskychangeinstant label="空のタイプ（速）">空のタイプを速くかえる。</worldskychangeinstant>
+    <worldskychangeinstant label="空のタイプ（すぐ）">空のタイプをすぐにかえる。</worldskychangeinstant>
+    <blipdamage label="ブリップ威力">ブリップがあたえるダメージをセットする。</blipdamage>
+    <missiledamage label="ミサイル威力">ミサイルがあたえるダメージをセットする。</missiledamage>
+    <blipreloadtime label="ブリップの間かく">ブリップを続けてうつときの、間の時間をセットする。</blipreloadtime>
+    <bliprange label="ブリップのとどくキョリ">ブリップがとどくキョリをセットする。</bliprange>
+    <missilereloadtime label="ミサイルの間かく">ミサイルを続けてうつときの、間の時間をセットする。</missilereloadtime>
+    <missilerange label="ミサイルのとどくキョリ">ミサイルがとどくキョリをセットする。</missilerange>
+    <closebyrange label="近く">「近く」のキョリをセットする。</closebyrange>
+    <farawayrange label="遠く">「遠く」のキョリをセットする。</farawayrange>
+    <hearingrange label="聞こえる遠さ">オブジェクトの音が聞こえるはんいをセットする。</hearingrange>
     <shoot label="うつ" />
     <shoot2 label="うつ">ブリップかミサイルをうつ。</shoot2>
     <beam label="ビーム">火星の岩を調べるためにビームをうつ。</beam>
@@ -895,10 +932,11 @@
     <damage label="ダメージ">自分かターゲットの体力をへらす。</damage>
     <heal label="ヒール">ヒールは、自分かターゲットの体力をふやす。 ヒールすると自分かターゲットをダメージを直す。デフォルトでは、ターゲットの体力を直す。自分を直したいときは、”自分”タイルをセットする。直す体力の数をえらべる。</heal>
     <zap label="スタン">自分かターゲットを数秒だけキゼツさせることができる。</zap>
-    <pop label="ノックアウト">なにかが体力を直すまで、自分かターゲットを完全に使えなくする。</pop>
+    <pop label="ノックアウト">ほかのだれかが体力をリセットするまで、自分かターゲットをまったく動けなくする。</pop>
+    <squash label="つぶす">ロボットか自分をぺちゃんこにする。</squash>
     <boom label="バクハツ">自分かターゲットをバクハツで消す。</boom>
     <vanish label="消す">自分かターゲットをしずかに消す。</vanish>
-    <grab label="つかむ">ターゲットが近ければを拾う。1つしか持つことができない。</grab>
+    <grab label="つかむ">ターゲットが近ければ拾う。一度に持てるのは1つだけ。</grab>
     <drop label="落とす">持っているものを落とす。</drop>
     <give label="わたす">持っているものをターゲットにわたす。もしターゲットが持てない場合、落とす。</give>
     <reset label="リセット">ゲーム、体力、スコアなどをリセットする。</reset>
@@ -948,7 +986,7 @@
       <arena label="アリーナ" />
     </environ>
     <music label="音楽">
-      <omni label="オムニバス" />
+      <omni label="新しい" />
       <mystery label="ミステリー" />
       <driving label="ドライビング" />
       <drama label="ドラマ" />
@@ -974,12 +1012,13 @@
     <tracking label="追いかける" />
     <bots label="ロボットI" />
     <bots2 label="ロボットII" />
-    <objects label="オブジェト" />
+    <objects label="オブジェクト" />
     <tasks label="タスク" />
     <terrains label="タイプ" />
     <waters label="タイプ" />
     <setwater label="水タイプ" />
     <creatables label="クリエイタブル" />
+    <named label="名前つき" />
     <keyboard>
       <letters label="文字" />
       <numbers label="数字" />
@@ -987,10 +1026,12 @@
       <misc label="その他" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="ワールドのスコア" />
+    <scorebucketmodifiers.local label="自分だけのスコア" />
+    <scorebucketfilters label="ワールドのスコア" />
+    <scorebucketfilters.local label="自分だけのスコア" />
+    <settingsfilters label="せってい" />
+    <settingsmodifiers label="せってい" />
 
   </group>
 </Tiles>

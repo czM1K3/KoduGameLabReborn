@@ -4,234 +4,474 @@
 		<id>MiniHub</id>
 		<a>Επίλεξε</a>
 		<back>Συνέχεια</back>
-		<bottom>Πάτησε &lt;start&gt; ανά πάσα στιγμή, για να επιστρέψεις εδώ.</bottom>
-		<keyMouse>[Enter] Επιλογή</keyMouse>
-		<keyMouseBottom>Πάτησε [home], ανά πάσα στιγμή, για να επιστρέψεις εδώ.</keyMouseBottom>
+		<bottom>Πάτησε &lt;start&gt; όποτε θέλεις για να γυρίσεις εδώ.</bottom>
+		<keyMouse>[Enter] Επίλεξε</keyMouse>
+		<keyMouseBottom>Πάτησε [home] όποτε θέλεις για να γυρίσεις εδώ.</keyMouseBottom>
+    <touchBottom>Πάτησε [home] όποτε θέλεις για να γυρίσεις εδώ.</touchBottom>
 	</overlay>
+  <overlay>
+    <id>LoadLevelMenu</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Πάτησε &lt;back&gt; για το προηγούμενο μενού.</bottom>
+
+    <keyMouseBottom>Πάτησε [Esc] για το προηγούμενο μενού.</keyMouseBottom>
+    <touchBottom>Πάτησε εδώ για το προηγούμενο μενού.</touchBottom>
+  </overlay>
+  <overlay>
+    <id>SelectNextLevel</id>
+    <y></y>
+    <x></x>
+    <b></b>
+    <a></a>
+    <bottom mid="false">Πάτησε &lt;back&gt; για το προηγούμενο μενού.</bottom>
+
+    <keyMouseBottom>Πάτησε [Esc] για το προηγούμενο μενού.</keyMouseBottom>
+    <touchBottom>Πάτησε εδώ για το προηγούμενο μενού.</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditBase</id>
 		<keyMouse></keyMouse>
-		<keyMouseBottom>Επεξεργασία Ποντικιού</keyMouseBottom>
+		<keyMouseBottom>Επεξεργασία με Ποντίκι</keyMouseBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditHome</id>
 		<keyMouse></keyMouse>
 		<keyMouseBottom>Αρχικό Μενού</keyMouseBottom>
+    <touchBottom>Αρχικό Μενού</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditPlay</id>
 		<keyMouse></keyMouse>
 		<keyMouseBottom>Παίξε Παιχνίδι</keyMouseBottom>
+    <touchBottom>Παίξε Παιχνίδι</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditCameraMove</id>
-		<keyMouse>&lt;leftmouse&gt; Σύρε το Ανάγλυφο
- &lt;rightmouse&gt; Τροχιά Κάμερας
- &lt;middlemouse&gt; Ζουμ
-  [Tab] Αναζήτηση Επόμενου Χαρακτήρα</keyMouse>
+		<keyMouse>&lt;leftmouse&gt; Σύρε το Έδαφος
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      &lt;middlemouse&gt; Ζουμ με Ροδέλα
+      [Tab] Επόμενος Χαρακτήρας
+      [F4] Κεντράρισμα Κάμερας</keyMouse>
 		<keyMouseBottom>Μετακίνηση Κάμερας</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Σύρε το Έδαφος
+      &lt;drag&gt; Κλίση Κάμερας
+      &lt;rotate&gt; Τροχιά Κάμερας
+      &lt;pinch&gt; Ζουμ</touch>
+    <touchBottom>Μετακίνηση Κάμερας</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditEditObject</id>
 		<keyMouse>&lt;leftmouse&gt; Προσθήκη/Επιλογή Αντικειμένου
- &lt;rightmouse&gt; Επιλογές
+      &lt;rightmouse&gt; Επιλογές
 
-  HelpLevelMid
-  [F3] Εναλλαγή Πλέγματος
-  [Tab] Αναζήτηση Επόμενου Χαρακτήρα
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [Tab] Επόμενος Χαρακτήρας
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [F4] Κεντράρισμα Κάμερας
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Προσθήκη Αντικειμένου
+      &lt;tap&gt; Επιλογή Αντικειμένου
+      &lt;drag&gt; Σύρε Αντικείμενο
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditEditObjectFocus</id>
 		<keyMouse>&lt;leftmouse&gt; Σύρε Αντικείμενο
- &lt;rightmouse&gt; Επιλογές
-  [leftarrow][rightarrow] Αλλαγή Χρώματος
+      &lt;rightmouse&gt; Επιλογές
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
+      [uparrow][downarrow] Ευθυγράμμιση Β-Ν-Α-Δ
 
- HelpLevelMid
-  [F3] Εναλλαγή Πλέγματος
-  [Tab] Αναζήτηση Επόμενου Χαρακτήρα
-  [Space]  Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία χαρακτήρων και Αντικειμένων</keyMouseBottom>
+      HelpLevelMid
+      [Tab] Επόμενος Χαρακτήρας
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [F4] Κεντράρισμα Κάμερας
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Προσθήκη Αντικειμένου
+      &lt;tap&gt; Επιλογή Αντικειμένου
+      &lt;drag&gt; Σύρε Αντικείμενο
+      &lt;touchHold&gt; Επιλογές
+      &lt;rotate&gt; Περιστροφή Αντικειμένου
+      &lt;pinch&gt; Μέγεθος Αντικειμένου</touch>
+    <touchBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditEditObjectFocusTree</id>
 		<keyMouse>&lt;leftmouse&gt; Σύρε Αντικείμενο
- &lt;rightmouse&gt; Επιλογές
-  [leftarrow][rightarrow] Αλλαγή Χρώματος
-  [uparrow][downarrow] Αλλαγή Τύπου Δέντρου
+      &lt;rightmouse&gt; Επιλογές
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
+      [uparrow][downarrow] Αλλαγή Τύπου Δέντρου
 
- HelpLevelMid
-  [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</keyMouseBottom>
+    <touch>&lt;doubleTap&gt; Προσθήκη Αντικειμένου
+      &lt;tap&gt; Επιλογή Αντικειμένου
+      &lt;drag&gt; Σύρε Αντικείμενο
+      &lt;touchHold&gt; Επιλογές
+      &lt;rotate&gt; Περιστροφή Αντικειμένου
+      &lt;pinch&gt; Μέγεθος Αντικειμένου</touch>
+    <touchBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditPaths</id>
-		<keyMouse>&lt;leftmouse&gt; Σύρε Κόμβο ή Άκρο
- &lt;rightmouse&gt; Επιλογές
-  [Shift] Δράσε σε Πλήρες Μονοπάτι
+		<keyMouse>&lt;leftmouse&gt; Σύρε Κόμβο ή Ακμή
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
 
- HelpLevelMid
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+    <touch>&lt;tap&gt; Επιλογή Κόμβου ή Ακμής
+      &lt;drag&gt; Σύρε Κόμβο ή Ακμή
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditPathsAllPath</id>
+
+    <keyMouse>&lt;leftmouse&gt; Σύρε Κόμβο ή Ακμή
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
+
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+    <keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Επιλογή Μονοπατιού
+      &lt;drag&gt; Σύρε Μονοπάτι
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία (όλο το μονοπάτι)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsAddPath</id>
+    <keyMouse>&lt;leftmouse&gt; Σύρε Κόμβο ή Ακμή
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
+
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+    <keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+
+    <touch>&lt;tap&gt; Προσθήκη ή Σύνδεση Κόμβου
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeletePath</id>
+    <touch>&lt;tap&gt; Διαγραφή Όλου του Μονοπατιού
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Διαγραφή</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditPathsDeleteNode</id>
+    <touch>&lt;tap&gt; Διαγραφή Κόμβου
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Διαγραφή Κόμβων</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditPathsFocusNode</id>
 		<keyMouse>&lt;leftmouse&gt; Σύρε Κόμβο
- &lt;rightmouse&gt; Επιλογές
-  [Shift] Δράσε σε Πλήρες Μονοπάτι
-  [leftarrow][rightarrow] Αλλαγή Χρώματος
-  [uparrow][downarrow] Αλλαγή Τύπου Μονοπατιού
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
+      [uparrow][downarrow] Αλλαγή Στυλ Μονοπατιού
 
- HelpLevelMid
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+    <touch>&lt;tap&gt; Επιλογή Κόμβου
+      &lt;drag&gt; Σύρε Κόμβο
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditPathsFocusEdge</id>
-		<keyMouse>&lt;leftmouse&gt; Σύρε Άκρο
- &lt;rightmouse&gt; Επιλογές
-  [Shift] Δράσε σε πλήρες Μονοπάτι
- [leftarrow][rightarrow] Αλλαγή χρώματος
+		<keyMouse>&lt;leftmouse&gt; Σύρε Ακμή
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
 
- HelpLevelMid
- [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+    <touch>&lt;tap&gt; Επιλογή Ακμής
+      &lt;drag&gt; Σύρε Ακμή
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditPathsFocusPath</id>
 		<keyMouse>&lt;leftmouse&gt; Σύρε Μονοπάτι
- &lt;rightmouse&gt; Επιλογές
-  [Shift] Δράσε σε πλήρες Μονοπάτι
-  [leftarrow][rightarrow] Αλλαγή Χρώματος
+      &lt;rightmouse&gt; Επιλογές
+      [Shift] Σε Ολόκληρο το Μονοπάτι
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
 
- HelpLevelMid
- [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
+      HelpLevelMid
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</keyMouseBottom>
+    <touch>&lt;tap&gt; Επιλογή Μονοπατιού
+      &lt;drag&gt; Σύρε Μονοπάτι
+      &lt;touchHold&gt; Επιλογές</touch>
+    <touchBottom>Εργαλείο Μονοπατιών: Προσθήκη ή Επεξεργασία Μονοπατιών</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditTerrainPaint</id>
-		<keyMouse>&lt;leftmouse&gt; Ζωγράφισε &amp;Πρόσθεσε Υλικό
-  [Shift] + &lt;leftmouse&gt; Ζωγράφισε Υλικό
-  [Ctrl] + &lt;leftmouse&gt; Προσθήκη Υλικού
- &lt;rightmouse&gt; Διαγραφή
+		<keyMouse>&lt;leftmouse&gt; Βάψε και Πρόσθεσε Υλικό
+      [Shift] +&lt;leftmouse&gt; Βάψε Υλικό
+      [Ctrl] +&lt;leftmouse&gt; Προσθήκη Υλικού
+      &lt;rightmouse&gt; Διαγραφή
 
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
- HelpLevelMid
- [Alt] Επιλογή Υλικού Από Ανάγλυφο
-  [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Βούρτσα Εδάφους: Ζωγράφισε, Πρόσθεσε ή Διέγραψε Έδαφος</keyMouseBottom>
+      HelpLevelMid
+      [Alt] Πάρε Υλικό από το Έδαφος
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Πρόσθεσε και Βάψε Υλικό (Ομαλό)</touch>
+    <touchBottom>Βούρτσα Εδάφους: Πρόσθεσε και Βάψε (Ομαλό)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainPaintCubic</id>
+
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Πρόσθεσε και Βάψε Υλικό (Κύβοι)</touch>
+    <touchBottom>Βούρτσα Εδάφους: Πρόσθεσε και Βάψε (Κύβοι)</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainDelete</id>
+
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Αφαίρεση Εδάφους</touch>
+    <touchBottom>Βούρτσα Εδάφους: Αφαίρεση Εδάφους</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditTerrainPaintMagicBrush</id>
-		<keyMouse>&lt;leftmouse&gt; Ζωγράφισε&amp;Πρόσθεσε Υλικό
-  [Shift] + &lt;leftmouse&gt; Ζωγράφισε Υλικό
- [Ctrl] + &lt;leftmouse&gt; Προσθήκη Υλικού
- &lt;rightmouse&gt; Διαγραφή
+		<keyMouse>&lt;leftmouse&gt; Βάψε και Πρόσθεσε Υλικό
+      [Shift] +&lt;leftmouse&gt; Βάψε Υλικό
+      [Ctrl] +&lt;leftmouse&gt; Προσθήκη Υλικού
+      &lt;rightmouse&gt; Διαγραφή
 
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
- [uparrow] Στυλ: Κύβος
-  [downarrow] Στυλ: Ομαλό
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [uparrow] Στυλ: Κύβοι
+      [downarrow] Στυλ: Ομαλό
 
-   HelpLevelMid
-  [Alt] Επιλογη Υλικού από το Ανάγλυφο
- [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Βούρτσα Εδάφους: Ζωγράφισε, Πρόσθεσε ή Διέγραψε Έδαφος</keyMouseBottom>
+      HelpLevelMid
+      [Alt] Πάρε Υλικό από το Έδαφος
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας
+      &lt;drag&gt; Βάψε και Πρόσθεσε Υλικό</touch>
+    <touchBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditTerrainRaiseLower</id>
-		<keyMouse>&lt;leftmouse&gt; Ανύψωσε το Ανάγλυφο
- &lt;middlemouse&gt; Ομαλοποίησε το Ανάγλυφο
- &lt;rightmouse&gt; Χαμήλωσε το Ανάγλυφο
+		<keyMouse>&lt;leftmouse&gt; Σήκωσε το Έδαφος
+      &lt;middlemouse&gt; Ομάλυνε το Έδαφος
+      &lt;rightmouse&gt; Χαμήλωσε το Έδαφος
 
- [leftarrow][rightarrow]  Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
- HelpLevelMid
-
- [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
- [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Πάνω/Κάτω: Δημιουργία Λόφων ή Κοιλάδων</keyMouseBottom>
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditTerrainRaising</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Σήκωσε το Έδαφος</touch>
+    <touchBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainLowering</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Χαμήλωσε το Έδαφος</touch>
+    <touchBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditTerrainSmoothLevel</id>
-		<keyMouse>&lt;leftmouse&gt; Κάντο Ομαλό
- &lt;middlemouse&gt; Ομαλοποίηση Ανάγλυφου
- &lt;rightmouse&gt; Κάντο Επίπεδο
- [leftarrow][rightarrow]  Μέγεθος Βούρτσας
+		<keyMouse>&lt;leftmouse&gt; Κάν' το Ομαλό
+      &lt;middlemouse&gt; Ομάλυνε το Έδαφος
+      &lt;rightmouse&gt; Κάν' το Επίπεδο
 
- HelpLevelMid
- [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
- [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Ίσιωσε: Κάνε το Έδαφος Ομαλό ή Επίπεδο</keyMouseBottom>
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
+
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
+    
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Ίσιωσε το Έδαφος</touch>
+    <touchBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
+
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;drag&gt; Ομάλυνε το Έδαφος</touch>
+    <touchBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditTerrainSpikeyHilly</id>
-		<keyMouse>&lt;leftmouse&gt; Κάντο Αγκαθωτό
- &lt;middlemouse&gt; Ομαλοποίηση Ανάγλυφου
- &lt;rightmouse&gt; Κάντο Λοφώδες
+		<keyMouse>&lt;leftmouse&gt; Κάν' το Αιχμηρό
+      &lt;middlemouse&gt; Ομάλυνε το Έδαφος
+      &lt;rightmouse&gt; Κάν' το Λοφώδες
 
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
- HelpLevelMid
- [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Τράχυνση: Δημιουργία Αγκαθωτού ή Λοφώδους Εδάφους</keyMouseBottom>
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Ομάλυνε το Έδαφος</touch>
+    <touchBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Κάν' το Λοφώδες</touch>
+    <touchBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Κάν' το Αιχμηρό</touch>
+    <touchBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditWaterRaiseLower</id>
 		<keyMouse>&lt;leftmouse&gt; Σήκωσε το Νερό
- &lt;middlemouse&gt; Αλλαγή χρώματος Νερού
- &lt;rightmouse&gt; Χαμήλωσε το Νερό
+      &lt;middlemouse&gt; Αλλαγή Χρώματος Νερού
+      &lt;rightmouse&gt; Χαμήλωσε το Νερό
 
- HelpLevelMid
-  [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
- [Home] Αρχικό Μενού
- [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση, ή Χρωματισμός Νερού</keyMouseBottom>
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleRaise</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Σήκωσε το Νερό</touch>
+    <touchBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</touchBottom>
+  </overlay>
+  <overlay>
+    <id>MouseEditWaterRaiseLower_ToggleLower</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Χαμήλωσε το Νερό</touch>
+    <touchBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditDeleteObjects</id>
 		<keyMouse>&lt;leftmouse&gt; Διαγραφή
- &lt;rightmouse&gt; Δεν έχει τίποτα εδώ, προχώρησε παρακάτω.
+      &lt;rightmouse&gt; Δεν έχει τίποτα εδώ, προχώρα.
 
- [Leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
- HelpLevelMid
-  [F3] Εναλλαγή Πλέγματος
-  [Space] Μετακίνηση Κάμερας
-  [Home] Αρχικό Μενού
-  [Esc] Εκκίνηση</keyMouse>
-		<keyMouseBottom>Εργαλείο Διαγραφής: Χρησιμοποίησε μια Βούρτσα, για να Καθαρίσεις Αντικείμενα</keyMouseBottom>
+      HelpLevelMid
+      [F3] Κούμπωμα στο Πλέγμα ναι/όχι
+      [Space] Μετακίνηση Κάμερας
+      [Home] Αρχικό Μενού
+      [Esc] Εκκίνηση</keyMouse>
+		<keyMouseBottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Μετακίνηση Βούρτσας</touch>
+    <touchBottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</touchBottom>
 	</overlay>
+  <overlay>
+    <id>MouseEditDeleteObjects_Deleting</id>
+    <touch>&lt;brushBigger&gt; Μεγαλύτερη Βούρτσα
+      &lt;brushSmaller&gt; Μικρότερη Βούρτσα
+      &lt;tap&gt; Διαγραφή Αντικειμένων</touch>
+    <touchBottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</touchBottom>
+  </overlay>
 	<overlay>
 		<id>MouseEditWorldTweak</id>
 		<keyMouse>Αλλαγή Ρυθμίσεων Κόσμου
@@ -240,11 +480,12 @@
  [Home] Αρχικό Μενού
   [Esc] Εκκίνηση</keyMouse>
 		<keyMouseBottom>Αλλαγή Ρυθμίσεων Κόσμου</keyMouseBottom>
+    <touchBottom>Αλλαγή Ρυθμίσεων Κόσμου</touchBottom>
 	</overlay>
 	<overlay>
 		<id>MouseEditSlider</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Τιμής
- [Esc] Αποδοχή</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Τιμής
+      [Esc] Αποδοχή</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ToolMenu</id>
@@ -254,7 +495,7 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
@@ -269,7 +510,7 @@
 		<x></x>
 		<b></b>
 		<a>Παίξε Παιχνίδι</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
@@ -281,6 +522,7 @@
  &lt;leftmouse&gt; Μετακίνηση Κάμερας
  &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
 		<keyMouseBottom>Παίξε Παιχνίδι</keyMouseBottom>
+    <touchBottom>Παίξε Παιχνίδι</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuHomeMenu</id>
@@ -290,7 +532,7 @@
 		<x></x>
 		<b></b>
 		<a>Αρχικό Μενού</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
@@ -302,6 +544,7 @@
  &lt;leftmouse&gt; Μετακίνηση Κάμερας
  &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
 		<keyMouseBottom>Παίξε Παιχνίδι</keyMouseBottom>
+    <touchBottom>Παίξε Παιχνίδι</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuObjectEdit</id>
@@ -311,17 +554,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία χαρακτήρων και αντικειμένων</bottom>
+		<bottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία χαρακτήρων και αντικειμένων</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</keyMouseBottom>
+    <touchBottom>Εργαλείο Αντικειμένων: Προσθήκη ή Επεξεργασία Χαρακτήρων και Αντικειμένων</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuDeleteObjects</id>
@@ -331,17 +575,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Εργαλείο Διαγραφής: Χρησιμοποίησε μια Βούρτσα, για να αφαιρέσεις Αντικείμενα</bottom>
+		<bottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Εργαλείο Διαγραφής: Χρησιμοποίησε μια Βούρτσα, για να αφαιρέσεις Αντικείμενα</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</keyMouseBottom>
+    <touchBottom>Εργαλείο Διαγραφής: Καθάρισε Αντικείμενα με Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuTerrainSmoothLevel</id>
@@ -351,17 +596,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Ίσιωσε: Κάνε το Έδαφος Ομαλό ή Επίπεδο</bottom>
+		<bottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Ίσιωσε: Κάνε το Έδαφος Ομαλό ή Επίπεδο</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</keyMouseBottom>
+    <touchBottom>Ίσιωμα: Κάνε το Έδαφος Ομαλό ή Επίπεδο</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuTerrainMaterial</id>
@@ -371,17 +617,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Βούρτσα Εδάφους: Πρόσθεσε και αφαίρεσε Έδαφος</bottom>
+		<bottom>Βούρτσα Εδάφους: πρόσθεσε και αφαίρεσε έδαφος</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Βούρτσα Εδάφους: Ζωγράφισε, Πρόσθεσε ή Διέγραψε Έδαφος</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</keyMouseBottom>
+    <touchBottom>Βούρτσα Εδάφους: Βάψε, Πρόσθεσε ή Διάγραψε Έδαφος</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuTerrainSpikeyHilly</id>
@@ -391,17 +638,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Τράχυνση: Δημιουργία Αγκαθωτού ή Λοφώδους Εδάφους</bottom>
+		<bottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Τράχυνση: Δημιουργία Αγκαθωτού ή Λοφώδους Εδάφους</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</keyMouseBottom>
+    <touchBottom>Τράχυνση: Φτιάξε Αιχμηρό ή Λοφώδες Έδαφος</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuTerrainUpDown</id>
@@ -411,17 +659,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Πάνω/Κάτω: Δημιουργία Λόφων ή Κοιλάδων</bottom>
+		<bottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
-		<keyMouseBottom>Πάνω/Κάτω: Δημιουργία Λόφων ή Κοιλάδων</keyMouseBottom>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+		<keyMouseBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</keyMouseBottom>
+    <touchBottom>Πάνω/Κάτω: Φτιάξε Λόφους ή Κοιλάδες</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuTerrainWater</id>
@@ -431,17 +680,18 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
-		<bottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση, ή Χρωματισμός Νερού</bottom>
+		<bottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
 		<keyMouseBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</keyMouseBottom>
+    <touchBottom>Εργαλείο Νερού: Προσθήκη, Αφαίρεση ή Χρωματισμός Νερού</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ToolMenuWorldSettings</id>
@@ -451,170 +701,187 @@
 		<x></x>
 		<b></b>
 		<a>Επίλεξε Εργαλείο</a>
-		<leftStick mid="false">Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick mid="false">Μετακίνηση Κέρσορα</leftStick>
 		<rightStick mid="false">Τροχιά Κάμερας</rightStick>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
 		<leftShoulder mid="false">Σμίκρυνση</leftShoulder>
 		<rightShoulder mid="false">Μεγέθυνση</rightShoulder>
 		<bottom>Αλλαγή Ρυθμίσεων Κόσμου</bottom>
 		<keyMouse>[Esc] Εκκίνηση
-  [Αρχική σελίδα] Αρχικό Μενού
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
+      [Home] Αρχικό Μενού
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας</keyMouse>
 		<keyMouseBottom>Αλλαγή Ρυθμίσεων Κόσμου</keyMouseBottom>
+    <touchBottom>Αλλαγή Ρυθμίσεων Κόσμου</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerSquare</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
 		<bottom>Τετράγωνη Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
 		<keyMouseBottom>Τετράγωνη Βούρτσα</keyMouseBottom>
+    <touchBottom>Τετράγωνη Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerSquareLinear</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Γραμμική, Τετράγωνη Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Γραμμική, Τετράγωνη Βούρτσα</keyMouseBottom>
+		<bottom>Γραμμική Τετράγωνη Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Γραμμική Τετράγωνη Βούρτσα</keyMouseBottom>
+    <touchBottom>Γραμμική Τετράγωνη Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerHardRound</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Σκληρή, Στρογγυλή Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Σκληρή, Στρογγυλή Βούρτσα</keyMouseBottom>
+		<bottom>Σκληρή Στρογγυλή Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Σκληρή Στρογγυλή Βούρτσα</keyMouseBottom>
+    <touchBottom>Σκληρή Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMediumRound</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Μεσαία, Στρογγυλή Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Μεσαία, Στρογγυλή Βούρτσα</keyMouseBottom>
+		<bottom>Μεσαία Στρογγυλή Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Μεσαία Στρογγυλή Βούρτσα</keyMouseBottom>
+    <touchBottom>Μεσαία Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerSoftRound</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Μαλακή, Στρογγυλή Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Μαλακή, Στρογγυλή Βούρτσα</keyMouseBottom>
+		<bottom>Μαλακή Στρογγυλή Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Μαλακή Στρογγυλή Βούρτσα</keyMouseBottom>
+    <touchBottom>Μαλακή Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerHardRoundLinear</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Γραμμική, Σκληρή, Στρογγυλή Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Γραμμική, Σκληρή, Στρογγυλή Βούρτσα</keyMouseBottom>
+		<bottom>Γραμμική Σκληρή Στρογγυλή Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Γραμμική Σκληρή Στρογγυλή Βούρτσα</keyMouseBottom>
+    <touchBottom>Γραμμική Σκληρή Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMediumRoundLinear</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Γραμμική, μεσαία Στρογγυλή Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Γραμμική, μεσαία, Στρογγυλή Βούρτσα</keyMouseBottom>
+		<bottom>Γραμμική Μεσαία Στρογγυλή Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Γραμμική Μεσαία Στρογγυλή Βούρτσα</keyMouseBottom>
+    <touchBottom>Γραμμική Μεσαία Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerSoftRoundLinear</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Γραμμική, Μαλακή, Στρογγυλή Βούρτσα </bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Γραμμική, Μαλακή, Στρογγυλή Βούρτσα </keyMouseBottom>
+		<bottom>Γραμμική Μαλακή Στρογγυλή Βούρτσα </bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Γραμμική Μαλακή Στρογγυλή Βούρτσα </keyMouseBottom>
+    <touchBottom>Γραμμική Μαλακή Στρογγυλή Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMottled</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Βούρτσα με στίγματα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Βούρτσα με στίγματα</keyMouseBottom>
+		<bottom>Βούρτσα με Στίγματα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Βούρτσα με Στίγματα</keyMouseBottom>
+    <touchBottom>Βούρτσα με Στίγματα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMottledLinear</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Γραμμική Βούρτσα με στίγματα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
-		<keyMouseBottom>Γραμμική Βούρτσα με στίγματα</keyMouseBottom>
+		<bottom>Γραμμική Βούρτσα με Στίγματα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouseBottom>Γραμμική Βούρτσα με Στίγματα</keyMouseBottom>
+    <touchBottom>Γραμμική Βούρτσα με Στίγματα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMagic</id>
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<b>Ακύρωση</b>
 		<a>Επίλεξε Βούρτσα</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
 		<bottom>Μαγική Βούρτσα</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
 		<keyMouseBottom>Μαγική Βούρτσα</keyMouseBottom>
+    <touchBottom>Μαγική Βούρτσα</touchBottom>
 	</overlay>
 	<overlay>
 		<id>CameraSetMode</id>
 		<a>Αποδοχή</a>
-		<bottom>Μετακίνησε την κάμερα στη θέση που θέλεις, στη συνέχεια πάτησε &lt;Α&gt;</bottom>
+		<bottom>Πήγαινε την κάμερα εκεί που θέλεις και πάτησε &lt;A&gt;</bottom>
 		<keyMouse>[Enter] Αποδοχή
  &lt;leftmouse&gt; Μετακίνηση Κάμερας
  &lt;rightmouse&gt; Τροχιά Κάμερας
   [PgUp][PgDn] Ζουμ Κοντά/Μακριά</keyMouse>
-		<keyMouseBottom>Μετακίνησε την κάμερα στη θέση που θέλεις και πάτησε [Enter]</keyMouseBottom>
+		<keyMouseBottom>Πήγαινε την κάμερα εκεί που θέλεις και πάτησε [Enter]</keyMouseBottom>
+    <touch>&lt;doubleDrag&gt; Σύρε το Έδαφος
+      &lt;drag&gt; Κλίση Κάμερας
+      &lt;rotate&gt; Τροχιά Κάμερας
+      &lt;pinch&gt; Ζουμ</touch>
+    <touchBottom>Πήγαινε την κάμερα εκεί που θέλεις και πάτησε εδώ.</touchBottom>
 	</overlay>
 	<!--Object edit permutations-->
 	<overlay>
@@ -626,19 +893,19 @@
 		<a>Προσθήκη</a>
 		<leftTrigger ghosted="true">Αποκοπή</leftTrigger>
 		<rightTrigger ghosted="false">Επικόλληση</rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
-		<keyMouse>[Alt]+ &lt;leftmouse&gt; Επικόλληση
-  [Space]+ &lt;leftmouse&gt; Προσθήκη
+		<keyMouse>[Alt]+&lt;leftmouse&gt; Επικόλληση
+      [Space]+&lt;leftmouse&gt; Προσθήκη
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<!-- Nothing selected, nothing moused, nothing in the clipboard-->
@@ -649,29 +916,30 @@
 		<a>Προσθήκη</a>
 		<leftTrigger ghosted="true">Αποκοπή</leftTrigger>
 		<rightTrigger ghosted="true">Επικόλληση</rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
-		<keyMouse>[Space]+ &lt;leftmouse&gt; Προσθήκη
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+		<keyMouse>[Space]+&lt;leftmouse&gt; Προσθήκη
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
 		<id>ObjectEditSelectedProgrammable</id>
 		<y>Προγραμματισμός</y>
 		<x>Ρυθμίσεις</x>
-		<a>Βάλε εδώ</a>
+		<a>Βάλ' το Εδώ</a>
 		<leftTrigger>Αποκοπή</leftTrigger>
 		<rightTrigger>Κλωνοποίηση</rightTrigger>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<dpadVertical>Μετακίνηση πάνω/κάτω</dpadVertical>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<dpadVertical>Μετακίνηση Πάνω/Κάτω</dpadVertical>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -687,8 +955,8 @@
 		<leftTrigger>Αποκοπή</leftTrigger>
 		<rightTrigger>Κλωνοποίηση</rightTrigger>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<dpadVertical>Αλλαγή μεγέθους</dpadVertical>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<dpadVertical>Αλλαγή Μεγέθους</dpadVertical>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -706,7 +974,7 @@
 		<rightTrigger>Κλωνοποίηση</rightTrigger>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<dpadVertical>Αλλαγή Τύπου</dpadVertical>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -715,43 +983,43 @@
 	<overlay>
 		<id>ObjectEditMouseOver</id>
 		<keyMouse>[Y] Προγραμματισμός
-  [X] Ρυθμίσεις
-  [leftarrow][rightarrow] Αλλαγή χρώματος
-  [uparrow][downarrow] Αλλαγή Μεγέθους
+      [X] Ρυθμίσεις
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
+      [uparrow][downarrow] Αλλαγή Μεγέθους
 
- &lt;leftmouse&gt; Σύρε το
-  [Shift]+ &lt;leftmouse&gt; Ύψωσε/Χαμήλωσε
-  [Shift]+ &lt;rightmouse&gt; Περίστρεψε
+      &lt;leftmouse&gt; Σύρε
+      [Shift]+&lt;leftmouse&gt; Σήκωσε/Χαμήλωσε
+      [Shift]+&lt;rightmouse&gt; Περιστροφή
 
-  [Space]+ &lt;leftmouse&gt; Προσθήκη
-  [Alt]+ &lt;leftmouse&gt; Κλωνοποίηση
-  [Ctrl]+ &lt;leftmouse&gt; Αποκοπή
+      [Space]+&lt;leftmouse&gt; Προσθήκη
+      [Alt]+&lt;leftmouse&gt; Κλωνοποίηση
+      [Ctrl]+&lt;leftmouse&gt; Αποκοπή
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>TreeEditMouseOver</id>
 		<keyMouse>[Y] Προγραμματισμός
-  [X] Ρυθμίσεις
-  [leftarrow][rightarrow] Αλλαγή χρώματος
- [uparrow][downarrow]  Αλλαγή Μεγέθους
-  [Tab] Αλλαγή Τύπου
+      [X] Ρυθμίσεις
+      [leftarrow][rightarrow] Αλλαγή Χρώματος
+      [uparrow][downarrow] Αλλαγή Μεγέθους
+      [Tab] Αλλαγή Τύπου
 
- &lt;leftmouse&gt; Σύρε το
-  [Shift]+ &lt;leftmouse&gt; Ύψωσε/Χαμήλωσε
- [Shift]+ &lt;rightmouse&gt; Περίστρεψε
+      &lt;leftmouse&gt; Σύρε
+      [Shift]+&lt;leftmouse&gt; Σήκωσε/Χαμήλωσε
+      [Shift]+&lt;rightmouse&gt; Περιστροφή
 
-  [Space]+ &lt;leftmouse&gt; Προσθήκη
-  [Alt]+ &lt;leftmouse&gt; Κλωνοποίηση
-  [Ctrl]+ &lt;leftmouse&gt; Αποκοπή
+      [Space]+&lt;leftmouse&gt; Προσθήκη
+      [Alt]+&lt;leftmouse&gt; Κλωνοποίηση
+      [Ctrl]+&lt;leftmouse&gt; Αποκοπή
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<!--End of the object edit permutations-->
 	<overlay>
@@ -760,7 +1028,7 @@
 		<x></x>
 		<b>Μενού Εργαλείων</b>
 		<a></a>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -771,9 +1039,9 @@
 		<y></y>
 		<x></x>
 		<b>Μενού Εργαλείων</b>
-		<a>Βελτιστοποίηση Ρυθμίσεων</a>
+		<a>Ρύθμιση</a>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -784,9 +1052,9 @@
 		<y>Προγραμματισμός</y>
 		<x></x>
 		<b>Μενού Εργαλείων</b>
-		<a>Βελτιστοποίηση Ρυθμίσεων</a>
+		<a>Ρύθμιση</a>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -799,7 +1067,7 @@
 	<overlay>
 		<id>ScrollableTextDisplay</id>
 		<a>Συνέχισε</a>
-		<leftStick>Κύλιση κειμένου</leftStick>
+		<leftStick>Κύλιση Κειμένου</leftStick>
 	</overlay>
 	<overlay>
 		<id>PieSelectorProgrammingNoSelection</id>
@@ -811,19 +1079,19 @@
 		<a>Προσθήκη Πλακιδίου</a>
 		<b>Ακύρωση</b>
 		<y>Βοήθεια</y>
-		<leftStick>Επίλεξε Είδος</leftStick>
+		<leftStick>Επίλεξε Στοιχείο</leftStick>
 	</overlay>
 	<overlay>
 		<id>PieSelectorAddItemNoSelection</id>
 		<b>Ακύρωση</b>
-		<leftStick>Επίλεξε Είδος</leftStick>
+		<leftStick>Επίλεξε Στοιχείο</leftStick>
 	</overlay>
 	<overlay>
 		<id>PieSelectorAddItem</id>
 		<a>Προσθήκη Επιλογής</a>
 		<b>Ακύρωση</b>
 		<y>Βοήθεια</y>
-		<leftStick>Επίλεξε Είδος</leftStick>
+		<leftStick>Επίλεξε Στοιχείο</leftStick>
 	</overlay>
 	<overlay>
 		<id>HelpCardProgramming</id>
@@ -857,104 +1125,104 @@
 		<a>Αποδοχή</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Επίλεξε ένα Πινέλο</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<bottom>Διάλεξε Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
 	</overlay>
 	<overlay>
 		<id>BrushPickerMaterial</id>
 		<!-- Placeholder, should not be seen. -->
-		<y>Αποδοχή και Αλλαγή σε Επιλογέα Υλικού</y>
+		<y>Αποδοχή και Επιλογή Υλικού</y>
 		<x></x>
 		<b>Ακύρωση</b>
 		<a>Αποδοχή</a>
 		<leftTrigger>Προηγούμενη Βούρτσα</leftTrigger>
 		<rightTrigger>Επόμενη Βούρτσα</rightTrigger>
-		<bottom>Επίλεξε ένα Πινέλο</bottom>
-		<keyMouse>[Y] Αποδοχή και Εναλλαγή σε Επιλογή Υλικού
-  [leftarrow][rightarrow] Άλλαξε Βούρτσα
- [Enter] Επίλεξε Βούρτσα</keyMouse>
+		<bottom>Διάλεξε Βούρτσα</bottom>
+		<keyMouse>[Y] Αποδοχή και Επιλογή Υλικού
+      [leftarrow][rightarrow] Αλλαγή Βούρτσας
+      [Enter] Επίλεξε Βούρτσα</keyMouse>
 	</overlay>
 	<overlay>
 		<id>MaterialPicker</id>
-		<y>Επίλεξε το υλικό κάτω από τον κέρσορα</y>
-		<x>Αποδοχή και Αλλαγή σε Επιλογέα Βούρτσας</x>
+		<y>Υλικό κάτω από τον Κέρσορα</y>
+		<x>Αποδοχή και Επιλογή Βούρτσας</x>
 		<b>Ακύρωση</b>
 		<a>Αποδοχή</a>
-		<dpadUp>Στυλ: Κύβος</dpadUp>
+		<dpadUp>Στυλ: Κύβοι</dpadUp>
 		<dpadDown>Στυλ: Ομαλό</dpadDown>
 		<leftTrigger>Προηγούμενο Υλικό</leftTrigger>
 		<rightTrigger>Επόμενο Υλικό</rightTrigger>
-		<bottom>Επίλεξε ένα Υλικό</bottom>
-		<keyMouse>[X] Αποδοχή και Εναλλαγή σε Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Αλλαγή Υλικού
-  [uparrow] Στυλ: Κύβος
-  [downarrow] Στυλ: Ομαλό
-  [Enter] Επιλογή Υλικού
- &lt;leftmouse&gt; Επίλεξε το υλικό κάτω από τον κέρσορα
-  [Alt] + &lt;leftmouse&gt; Επίλεξε Υλικό από τον Κόσμο</keyMouse>
+		<bottom>Διάλεξε Υλικό</bottom>
+		<keyMouse>[X] Αποδοχή και Επιλογή Βούρτσας
+      [leftarrow][rightarrow] Αλλαγή Υλικού
+      [uparrow] Στυλ: Κύβοι
+      [downarrow] Στυλ: Ομαλό
+      [Enter] Επιλογή Υλικού
+      &lt;leftmouse&gt; Υλικό κάτω από τον Κέρσορα
+      [Alt] + &lt;leftmouse&gt; Υλικό από τον Κόσμο</keyMouse>
 	</overlay>
 	<overlay>
 		<id>MaterialFilterPicker</id>
-		<y>Επίλεξε το υλικό κάτω από το Χαρακτήρα</y>
+		<y>Υλικό κάτω από τον Χαρακτήρα</y>
 		<x></x>
 		<b>Ακύρωση</b>
 		<a>Αποδοχή</a>
 		<leftTrigger>Προηγούμενο Υλικό</leftTrigger>
 		<rightTrigger>Επόμενο Υλικό</rightTrigger>
-		<bottom>Επίλεξε ένα Υλικό</bottom>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Υλικού
-   [Enter] Επιλογή Υλικού</keyMouse>
+		<bottom>Διάλεξε Υλικό</bottom>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Υλικού
+      [Enter] Επιλογή Υλικού</keyMouse>
 	</overlay>
 	<overlay>
 		<id>WaterPicker</id>
-		<y>Επίλεξε το νερό στον κέρσορα</y>
+		<y>Νερό στον Κέρσορα</y>
 		<x></x>
 		<leftTrigger>Προηγούμενο Νερό</leftTrigger>
 		<rightTrigger>Επόμενο Νερό</rightTrigger>
 		<b>Ακύρωση</b>
 		<a>Αποδοχή</a>
-		<bottom>Επίλεξε έναν Τύπο Νερού</bottom>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή τύπου νερού
-  [Enter] Επιλογή τύπου νερού</keyMouse>
+		<bottom>Διάλεξε Τύπο Νερού</bottom>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Τύπου Νερού
+      [Enter] Επιλογή Τύπου Νερού</keyMouse>
 	</overlay>
 	<overlay>
 		<id>HeightMapTool</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a>Ομαλοποίηση</a>
 		<leftTrigger>Χαμήλωμα</leftTrigger>
 		<rightTrigger>Ανύψωση</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
-		<leftStick>Μετακίνηση Βούρτσα</leftStick>
+		<leftStick>Μετακίνηση Βούρτσας</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Χαμήλωμα
-  [Alt]+ &lt;leftmouse&gt; Ομαλοποίηση
-  [Space]+ &lt;leftmouse&gt; Ανύψωση
+      [Ctrl]+&lt;leftmouse&gt; Χαμήλωμα
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Ανύψωση
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>HeightMapToolStart</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Παράλειψη</b>
 		<a>Ομαλοποίηση</a>
-		<leftTrigger>Κάτω από το Έδαφος</leftTrigger>
-		<rightTrigger>Σήκωσε το Έδαφος</rightTrigger>
+		<leftTrigger>Χαμήλωσε Έδαφος</leftTrigger>
+		<rightTrigger>Σήκωσε Έδαφος</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -963,26 +1231,26 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Χαμήλωμα
-  [Alt]+ &lt;leftmouse&gt; Ομαλοποίηση
-  [Space]+ &lt;leftmouse&gt; Ανύψωση
+      [Ctrl]+&lt;leftmouse&gt; Χαμήλωμα
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Ανύψωση
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc]  Παράλειψη Γραμμής</keyMouse>
+      [Esc] Παράλειψη Γραμμής</keyMouse>
 	</overlay>
 	<overlay>
 		<id>HeightMapToolGoing</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a>Ομαλοποίηση</a>
-		<leftTrigger>Κάτω από το Έδαφος</leftTrigger>
-		<rightTrigger>Σήκωσε το Έδαφος</rightTrigger>
+		<leftTrigger>Χαμήλωσε Έδαφος</leftTrigger>
+		<rightTrigger>Σήκωσε Έδαφος</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -991,24 +1259,24 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Χαμήλωμα
-  [Alt]+ &lt;leftmouse&gt; Ομαλοποίηση
-  [Space]+ &lt;leftmouse&gt; Ανύψωση
+      [Ctrl]+&lt;leftmouse&gt; Χαμήλωμα
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Ανύψωση
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>AddTool</id>
-		<y>Επιλογέας Υλικού</y>
-		<x>Επιλογέας Βούρτσας</x>
+		<y>Επιλογή Υλικού</y>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
-		<a>Αλλαγή χρώματος του Εδάφους</a>
+		<a>Αλλαγή Χρώματος Εδάφους</a>
 		<leftTrigger>Διαγραφή Εδάφους</leftTrigger>
 		<rightTrigger>Προσθήκη Εδάφους</rightTrigger>
 		<dpadVertical></dpadVertical>
@@ -1019,29 +1287,29 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[Y] Επιλογή Υλικού
-  [X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [X] Επιλογή Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Εδάφους
-  [Alt]+ &lt;leftmouse&gt; Αλλαγή χρώματος Εδάφους
-  [Space]+ &lt;leftmouse&gt; Προσθήκη Εδάφους
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Εδάφους
+      [Alt]+&lt;leftmouse&gt; Αλλαγή Χρώματος Εδάφους
+      [Space]+&lt;leftmouse&gt; Προσθήκη Εδάφους
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>AddToolMagicBrush</id>
-		<y>Επιλογέας Υλικού</y>
-		<x>Επιλογέας Βούρτσας</x>
+		<y>Επιλογή Υλικού</y>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
-		<a>Αλλαγή χρώματος του Εδάφους</a>
+		<a>Αλλαγή Χρώματος Εδάφους</a>
 		<leftTrigger>Διαγραφή Εδάφους</leftTrigger>
 		<rightTrigger ghosted="true">Προσθήκη Εδάφους</rightTrigger>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
-		<dpadUp>Στυλ: Κύβος</dpadUp>
+		<dpadUp>Στυλ: Κύβοι</dpadUp>
 		<dpadDown>Στυλ: Ομαλό</dpadDown>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
@@ -1049,24 +1317,24 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[Y] Επιλογή Υλικού
-  [X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
-  [uparrow] Στυλ: Κύβος
-  [downarrow] Στυλ: Ομαλό
+      [X] Επιλογή Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [uparrow] Στυλ: Κύβοι
+      [downarrow] Στυλ: Ομαλό
 
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Εδάφους
-  [Alt]+ &lt;leftmouse&gt; Αλλαγή χρώματος Εδάφους
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Εδάφους
+      [Alt]+&lt;leftmouse&gt; Αλλαγή Χρώματος Εδάφους
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>AddToolStart</id>
-		<y>Επιλογέας Υλικού</y>
-		<x>Επιλογέας Βούρτσας</x>
+		<y>Επιλογή Υλικού</y>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Παράλειψη</b>
 		<a>Αλλαγή Υλικού</a>
 		<leftTrigger>Διαγραφή</leftTrigger>
@@ -1079,23 +1347,23 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[Y] Επιλογή Υλικού
-  [X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [X] Επιλογή Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Ισόγειο
-  [Alt]+ &lt;leftmouse&gt; Αλλαγή χρώματος Εδάφους
-  [Space]+ &lt;leftmouse&gt; Προσθήκη Εδάφους
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Εδάφους
+      [Alt]+&lt;leftmouse&gt; Αλλαγή Χρώματος Εδάφους
+      [Space]+&lt;leftmouse&gt; Προσθήκη Εδάφους
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc]  Παράλειψη Γραμμής</keyMouse>
+      [Esc] Παράλειψη Γραμμής</keyMouse>
 	</overlay>
 	<overlay>
 		<id>AddToolGoing</id>
-		<y>Επιλογέας Υλικού</y>
-		<x>Επιλογέας Βούρτσας</x>
+		<y>Επιλογή Υλικού</y>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a>Αλλαγή Υλικού</a>
 		<leftTrigger>Διαγραφή</leftTrigger>
@@ -1108,27 +1376,27 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[Y] Επιλογή Υλικού
-  [X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [X] Επιλογή Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Εδάφους
-  [Alt]+ &lt;leftmouse&gt; Αλλαγή Χρώματος Εδάφους
-  [Space]+ &lt;leftmouse&gt; Προσθήκη Εδάφους
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Εδάφους
+      [Alt]+&lt;leftmouse&gt; Αλλαγή Χρώματος Εδάφους
+      [Space]+&lt;leftmouse&gt; Προσθήκη Εδάφους
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>NoiseTool</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a>Ομαλοποίηση</a>
-		<leftTrigger>Αιχμηρός</leftTrigger>
-		<rightTrigger>Λοφώδης</rightTrigger>
+		<leftTrigger>Αιχμηρό</leftTrigger>
+		<rightTrigger>Λοφώδες</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -1137,27 +1405,26 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Λοφώδες
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
-  [Space]+ &lt;leftmouse&gt; Αιχμηρό
+      [Ctrl]+&lt;leftmouse&gt; Αιχμηρό
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Λοφώδες
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
-
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>NoiseToolStart</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Παράλειψη</b>
 		<a>Ομαλοποίηση</a>
-		<leftTrigger>Αιχμηρός</leftTrigger>
-		<rightTrigger>Λοφώδης</rightTrigger>
+		<leftTrigger>Αιχμηρό</leftTrigger>
+		<rightTrigger>Λοφώδες</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -1166,26 +1433,26 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Λοφώδες
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
-  [Space]+ &lt;leftmouse&gt; Αιχμηρός
+      [Ctrl]+&lt;leftmouse&gt; Αιχμηρό
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Λοφώδες
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
- [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Παράλειψη Γραμμής</keyMouse>
+      [Esc] Παράλειψη Γραμμής</keyMouse>
 	</overlay>
 	<overlay>
 		<id>NoiseToolGoing</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a>Ομαλοποίηση</a>
-		<leftTrigger>Αιχμηρός</leftTrigger>
-		<rightTrigger>Λοφώδης</rightTrigger>
+		<leftTrigger>Αιχμηρό</leftTrigger>
+		<rightTrigger>Λοφώδες</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -1194,23 +1461,22 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Λοφώδες
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
-  [Space]+ &lt;leftmouse&gt; Αιχμηρός
+      [Ctrl]+&lt;leftmouse&gt; Αιχμηρό
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Λοφώδες
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
-
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>LevelTool</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
 		<a></a>
 		<leftTrigger>Ομαλοποίηση</leftTrigger>
@@ -1222,26 +1488,26 @@
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
-  [Space]+ &lt;leftmouse&gt; Επίπεδο
+      [Alt]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Space]+&lt;leftmouse&gt; Επίπεδο
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλείων</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 		<bottom></bottom>
 	</overlay>
 	<overlay>
 		<id>LevelToolStart</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
-		<a>Πλακόστρωσε Αμέσως</a>
+		<a>Στρώσε Αμέσως</a>
 		<leftTrigger>Ομαλοποίηση</leftTrigger>
-		<rightTrigger>Πλακόστρωσε Αργά</rightTrigger>
+		<rightTrigger>Στρώσε Αργά</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -1250,26 +1516,26 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
- [Alt]+ &lt;leftmouse&gt; Πλακόστρωσε Αμέσως
-  [Space]+ &lt;leftmouse&gt; Πλακόστρωσε αργά
+      [Ctrl]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Alt]+&lt;leftmouse&gt; Στρώσε Αμέσως
+      [Space]+&lt;leftmouse&gt; Στρώσε Αργά
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Παράλειψη Γραμμής</keyMouse>
+      [Esc] Παράλειψη Γραμμής</keyMouse>
 	</overlay>
 	<overlay>
 		<id>LevelToolGoing</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Έτοιμο</b>
-		<a>Πλακόστρωσε Αμέσως</a>
+		<a>Στρώσε Αμέσως</a>
 		<leftTrigger>Ομαλοποίηση</leftTrigger>
-		<rightTrigger>Πλακόστρωσε Αργά</rightTrigger>
+		<rightTrigger>Στρώσε Αργά</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
 		<leftStick>Μετακίνηση Βούρτσας</leftStick>
@@ -1278,53 +1544,52 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Alt]+ &lt;leftmouse&gt; Ομαλό
-  [Alt]+ &lt;leftmouse&gt; Πλακόστρωσε Αμέσως
-  [Space]+ &lt;leftmouse&gt; Πλακόστρωσε αργά
+      [Ctrl]+&lt;leftmouse&gt; Ομαλοποίηση
+      [Alt]+&lt;leftmouse&gt; Στρώσε Αμέσως
+      [Space]+&lt;leftmouse&gt; Στρώσε Αργά
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>WaterAdd</id>
-		<y>Επιλογή τύπου Νερού</y>
+		<y>Επιλογή Τύπου Νερού</y>
 		<x></x>
 		<b>Μενού Εργαλείων</b>
-		<a>Ορισμός Τύπου Νερόυ</a>
-		<leftTrigger>Χαμήλωσε Νερό</leftTrigger>
-		<rightTrigger>Σήκωσε Νερό</rightTrigger>
+		<a>Ορισμός Τύπου Νερού</a>
+		<leftTrigger>Χαμήλωσε το Νερό</leftTrigger>
+		<rightTrigger>Σήκωσε το Νερό</rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal></dpadHorizontal>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
-		<keyMouse>[Y] Επιλογή τύπου Νερού
+		<keyMouse>[Y] Επιλογή Τύπου Νερού
 
-  [Ctrl]+ &lt;leftmouse&gt; Χαμήλωσε το Νερό
-  [Alt]+ &lt;leftmouse&gt; Ρύθμισε τον Τύπο Νερού
-  [Space]+ &lt;leftmouse&gt; Σήκωσε το Νερό
+      [Ctrl]+&lt;leftmouse&gt; Χαμήλωσε το Νερό
+      [Alt]+&lt;leftmouse&gt; Ορισμός Τύπου Νερού
+      [Space]+&lt;leftmouse&gt; Σήκωσε το Νερό
 
- &lt;leftmouse&gt; Μετακίνησε τον κέρσορα
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>DelObjTool</id>
 		<y></y>
-		<x>Επιλογέας Βούρτσας</x>
+		<x>Επιλογή Βούρτσας</x>
 		<b>Μενού Εργαλείων</b>
-		<leftTrigger>Διαγραφή αντικειμένων</leftTrigger>
-		<rightTrigger>Διαγραφή αντικειμένων</rightTrigger>
+		<leftTrigger>Διαγραφή Αντικειμένων</leftTrigger>
+		<rightTrigger>Διαγραφή Αντικειμένων</rightTrigger>
 		<rightTrigger></rightTrigger>
 		<dpadVertical></dpadVertical>
 		<dpadHorizontal>Μέγεθος Βούρτσας</dpadHorizontal>
@@ -1334,28 +1599,28 @@
 		<rightShoulder>Μεγέθυνση</rightShoulder>
 		<bottom></bottom>
 		<keyMouse>[X] Επιλογή Βούρτσας
-  [leftarrow][rightarrow] Μέγεθος Βούρτσας
+      [leftarrow][rightarrow] Μέγεθος Βούρτσας
 
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή
- [Space]+ &lt;leftmouse&gt; Διαγραφή
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή
+      [Space]+&lt;leftmouse&gt; Διαγραφή
 
- &lt;leftmouse&gt; Μετακίνηση Κάμερας
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Μετακίνηση Κάμερας
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>EditWayPointNode</id>
-		<y>Προσθήκη περισσότερων Κόμβων</y>
-		<x>Επίλεξε ολόκληρο το Μονοπάτι</x>
+		<y>Προσθήκη Κόμβων</y>
+		<x>Όλο το Μονοπάτι</x>
 		<b>Έτοιμο</b>
-		<a>Σηκώστε</a>
+		<a>Σήκωσε</a>
 		<dpadVertical>Αλλαγή Τύπου</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<leftTrigger>Διαγραφή Κόμβου</leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1363,15 +1628,15 @@
 	</overlay>
 	<overlay>
 		<id>EditWayPointEdge</id>
-		<y>Αλλαγή κατεύθυνσης</y>
-		<x>Επίλεξε ολόκληρο το Μονοπάτι</x>
+		<y>Αλλαγή Κατεύθυνσης</y>
+		<x>Όλο το Μονοπάτι</x>
 		<b>Έτοιμο</b>
-		<a>Σηκώστε</a>
+		<a>Σήκωσε</a>
 		<dpadVertical>Αλλαγή Τύπου</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<leftTrigger>Διαγραφή Άκρης</leftTrigger>
-		<rightTrigger>Διάσπαση Άκρης</rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftTrigger>Διαγραφή Ακμής</leftTrigger>
+		<rightTrigger>Διαίρεση Ακμής</rightTrigger>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1379,15 +1644,15 @@
 	</overlay>
 	<overlay>
 		<id>EditWayPointPath</id>
-		<y>Αλλαγή κατεύθυνσης</y>
-		<x>Επίλεξε Κόμβο/Άκρη</x>
+		<y>Αλλαγή Κατεύθυνσης</y>
+		<x>Κόμβος/Ακμή</x>
 		<b>Έτοιμο</b>
-		<a>Σηκώστε</a>
+		<a>Σήκωσε</a>
 		<dpadVertical>Αλλαγή Τύπου</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<leftTrigger>Διαγραφή Μονοπατιού</leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1396,14 +1661,14 @@
 	<overlay>
 		<id>EditWayPointMoveNode</id>
 		<y></y>
-		<x>Σήκωσε ολόκληρο το Μονοπάτι</x>
+		<x>Σήκωσε Όλο το Μονοπάτι</x>
 		<b>Έτοιμο</b>
-		<a>Βάλε κάτω</a>
+		<a>Άφησέ το</a>
 		<dpadVertical>Αλλαγή Ύψους</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<leftTrigger>Διαγραφή Κόμβου</leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1411,15 +1676,15 @@
 	</overlay>
 	<overlay>
 		<id>EditWayPointMoveEdge</id>
-		<y>Αλλαγή κατεύθυνσης</y>
-		<x>Σήκωσε ολόκληρο το Μονοπάτι</x>
+		<y>Αλλαγή Κατεύθυνσης</y>
+		<x>Σήκωσε Όλο το Μονοπάτι</x>
 		<b>Έτοιμο</b>
-		<a>Βάλτε κάτω</a>
+		<a>Άφησέ το</a>
 		<dpadVertical>Αλλαγή Ύψους</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
-		<leftTrigger>Διαγραφή Άκρης</leftTrigger>
+		<leftTrigger>Διαγραφή Ακμής</leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1427,15 +1692,15 @@
 	</overlay>
 	<overlay>
 		<id>EditWayPointMovePath</id>
-		<y>Αλλαγή κατεύθυνσης</y>
-		<x>Επίλεξε Κόμβο/Άκρη</x>
+		<y>Αλλαγή Κατεύθυνσης</y>
+		<x>Κόμβος/Ακμή</x>
 		<b>Έτοιμο</b>
-		<a>Βάλε κάτω</a>
+		<a>Άφησέ το</a>
 		<dpadVertical>Αλλαγή Ύψους</dpadVertical>
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<leftTrigger>Διαγραφή Μονοπατιού</leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1451,7 +1716,7 @@
 		<dpadHorizontal>Αλλαγή Χρώματος</dpadHorizontal>
 		<leftTrigger></leftTrigger>
 		<rightTrigger></rightTrigger>
-		<leftStick>Μετακίνησε τον κέρσορα</leftStick>
+		<leftStick>Μετακίνηση Κέρσορα</leftStick>
 		<rightStick>Τροχιά Κάμερας</rightStick>
 		<leftShoulder>Σμίκρυνση</leftShoulder>
 		<rightShoulder>Μεγέθυνση</rightShoulder>
@@ -1475,74 +1740,79 @@
 	</overlay>
 	<overlay>
 		<id>EditWayPointNodeFree</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή χρώματος
-  [Tab] Αλλαγή Τύπου
- &lt;leftmouse&gt; Σύρε Κόμβο
-  [Shift]+ &lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Κόμβο
-  [X] Λειτουργία Ολόκληρου Μονοπατιού
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Χρώματος
+      [Tab] Αλλαγή Τύπου
 
-  [Space]+ &lt;leftmouse&gt; Πρόσθεσε περισσότερους κόμβους
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή κόμβου
+      &lt;leftmouse&gt; Σύρε Κόμβο
+      [Shift]+&lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Κόμβο
+      [X] Λειτουργία Όλου του Μονοπατιού
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      [Space]+&lt;leftmouse&gt; Προσθήκη Κόμβων
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Κόμβου
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>EditWayPointEdgeFree</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή χρώματος
-  [Tab] Αλλαγή Τύπου
- &lt;leftmouse&gt; Σύρε Άκρη
- [Shift]+ &lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Άκρη
- [X] Λειτουργία Ολόκληρου Μονοπατιού
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Χρώματος
+      [Tab] Αλλαγή Τύπου
 
-  [Space]+ &lt;leftmouse&gt; Διάσπαση Άκρης
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Άκρης
+      &lt;leftmouse&gt; Σύρε Ακμή
+      [Shift]+&lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Ακμή
+      [X] Λειτουργία Όλου του Μονοπατιού
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      [Space]+&lt;leftmouse&gt; Διαίρεση Ακμής
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Ακμής
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>EditWayPointPathFree</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή χρώματος
-  [Tab] Αλλαγή Τύπου
- &lt;leftmouse&gt; Σύρε Μονοπάτι
-  [Shift]+ &lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Μονοπάτι
-  [X] Λειτουργία Κόμβος/Άκρη
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Χρώματος
+      [Tab] Αλλαγή Τύπου
 
-  [Space]+ &lt;leftmouse&gt; Πρόσθεσε περισσότερους κόμβους
-  [Ctrl]+ &lt;leftmouse&gt; Διαγραφή Μονοπατιού 
+      &lt;leftmouse&gt; Σύρε Μονοπάτι
+      [Shift]+&lt;leftmouse&gt; Ύψωσε/Χαμήλωσε Μονοπάτι
+      [X] Λειτουργία Κόμβου/Ακμής
 
-&lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      [Space]+&lt;leftmouse&gt; Προσθήκη Κόμβων
+      [Ctrl]+&lt;leftmouse&gt; Διαγραφή Μονοπατιού
 
-  [Esc] Μενού Εργαλεία</keyMouse>
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Μενού Εργαλείων</keyMouse>
 	</overlay>
 	<overlay>
 		<id>EditWayPointAddFree</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή χρώματος
-  [Tab] Αλλαγή Τύπου
- &lt;leftmouse&gt; Προσθήκη Κόμβου και Συνέχεια
-  [Alt]+ &lt;leftmouse&gt; Προσθήκη Κόμβου και Τέλος
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Χρώματος
+      [Tab] Αλλαγή Τύπου
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Βάλε Κόμβο και Συνέχισε
+      [Alt]+&lt;leftmouse&gt; Βάλε Κόμβο και Τέλος
 
-  [Esc] Τέλος προσθήκης</keyMouse>
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Τέλος Προσθήκης</keyMouse>
 	</overlay>
 	<overlay>
 		<id>EditWayPointEndFree</id>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή χρώματος
-  [Tab] Αλλαγή Τύπου
- &lt;leftmouse&gt; Τέλος προσθήκης
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Χρώματος
+      [Tab] Αλλαγή Τύπου
 
- &lt;rightmouse&gt; Τροχιά Κάμερας
-  [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+      &lt;leftmouse&gt; Τέλος Προσθήκης
 
-  [Esc] Τέλος προσθήκης</keyMouse>
+      &lt;rightmouse&gt; Τροχιά Κάμερας
+      [PgUp][PgDn] Ζουμ Κοντά/Μακριά
+
+      [Esc] Τέλος Προσθήκης</keyMouse>
 	</overlay>
 	<overlay>
 		<id>RunSimulation</id>
@@ -1550,8 +1820,9 @@
 		<x></x>
 		<b></b>
 		<a></a>
-		<bottom mid="false">Πάτησε το πλήκτρο<![CDATA[<back>]]>για να επεξεργαστείς.</bottom>
-		<keyMouseBottom>Πάτησε το πλήκτρο  [Esc] για να επεξεργαστείς.</keyMouseBottom>
+		<bottom mid="false">Πάτησε &lt;back&gt; για επεξεργασία.</bottom>
+		<keyMouseBottom>Πάτησε [Esc] για επεξεργασία.</keyMouseBottom>
+    <touchBottom>Πάτησε εδώ για επεξεργασία.</touchBottom>
 	</overlay>
 	<overlay>
 		<id>RunSimulationPreGame</id>
@@ -1559,8 +1830,9 @@
 		<x></x>
 		<b></b>
 		<a></a>
-		<bottom mid="false">Πάτησε το πλήκτρο<![CDATA[<a>]]>για να συνεχίσεις.</bottom>
+		<bottom mid="false">Πάτησε &lt;a&gt; για να συνεχίσεις.</bottom>
 		<keyMouseBottom>Πάτησε [Enter] για να συνεχίσεις.</keyMouseBottom>
+    <touchBottom>Πάτησε εδώ για να συνεχίσεις.</touchBottom>
 	</overlay>
 	<overlay>
 		<id>PauseGame</id>
@@ -1568,9 +1840,10 @@
 		<x></x>
 		<b></b>
 		<a>Συνέχεια</a>
-		<bottom>Παιχνίδι σε παύση, πάτησε<![CDATA[<a>]]>για να συνεχίσεις.</bottom>
-		<keyMouse>[Παύση] Συνέχεια</keyMouse>
-		<keyMouseBottom>Παιχνίδι σε παύση, πάτησε [παύση] για να συνεχίσεις.</keyMouseBottom>
+		<bottom>Παύση. Πάτησε &lt;a&gt; για να συνεχίσεις.</bottom>
+		<keyMouse>[Pause] Συνέχεια</keyMouse>
+		<keyMouseBottom>Παύση. Πάτησε [Pause] για να συνεχίσεις.</keyMouseBottom>
+    <touchBottom>Παύση. Πάτησε εδώ για να συνεχίσεις.</touchBottom>
 	</overlay>
 	<overlay>
 		<id>Programming</id>
@@ -1583,31 +1856,35 @@
 	<overlay>
 		<id>PageHandleFullPasteBuffer</id>
 		<y>Εκτύπωση Κώδικα</y>
-		<x>Αντιγραφή σελίδας</x>
+		<x>Αντιγραφή Σελίδας</x>
 		<b>Κλείσιμο</b>
 		<a></a>
-		<leftTrigger>Αποκοπή σελίδας</leftTrigger>
-		<rightTrigger>Επικόλληση σελίδας</rightTrigger>
+		<leftTrigger>Αποκοπή Σελίδας</leftTrigger>
+		<rightTrigger>Επικόλληση Σελίδας</rightTrigger>
 		<bottom></bottom>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Σελίδας
-  [Delete] Αποκοπή Σελίδας
-  [Εισαγωγή] Επικόλληση Σελίδας
-  [Esc] Πίσω
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Σελίδας
+      [Delete] Αποκοπή Σελίδας
+      [Insert] Επικόλληση Σελίδας
+      [Esc] Πίσω
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Αλλαγή Σελίδας
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>PageHandleEmptyPasteBuffer</id>
 		<y>Εκτύπωση Κώδικα</y>
-		<x>Αντιγραφή σελίδας</x>
+		<x>Αντιγραφή Σελίδας</x>
 		<b>Κλείσιμο</b>
 		<a></a>
-		<leftTrigger>Αποκοπή σελίδας</leftTrigger>
-		<rightTrigger ghosted="true">Επικόλληση σελίδας</rightTrigger>
+		<leftTrigger>Αποκοπή Σελίδας</leftTrigger>
+		<rightTrigger ghosted="true">Επικόλληση Σελίδας</rightTrigger>
 		<bottom></bottom>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Σελίδας
-  [Delete] Αποκοπή Σελίδας
-  [Esc] Πίσω
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Σελίδας
+      [Delete] Αποκοπή Σελίδας
+      [Esc] Πίσω
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Αλλαγή Σελίδας
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>RowHandleFullPasteBuffer</id>
@@ -1618,15 +1895,18 @@
 		<leftTrigger>Αποκοπή Γραμμής</leftTrigger>
 		<rightTrigger>Επικόλληση Γραμμής</rightTrigger>
 		<bottom></bottom>
-		<keyMouse>&lt;leftmouse&gt; Επιλογή Γραμμής
-&lt;rightmouse&gt; Αποκοπή Γραμμής
-  [Enter] Επιλογή Γραμμής
-  [Tab] Επόμενη Σελίδα
-  [Shift][Tab] Προηγούμενη Σελίδα
-  [Delete] Αποκοπή Γραμμής
-  [Insert] Επικόλληση Γραμμής
-  [Esc] Πίσω
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>&lt;leftmouse&gt; Σήκωσε Γραμμή
+      &lt;rightmouse&gt; Αποκοπή Γραμμής
+      [Enter] Σήκωσε Γραμμή
+      [Tab] Επόμενη Σελίδα
+      [Shift][Tab] Προηγούμενη Σελίδα
+      [Delete] Αποκοπή Γραμμής
+      [Insert] Επικόλληση Γραμμής
+      [Esc] Πίσω
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Επιλογή Γραμμής
+      &lt;drag&gt; Μετακίνηση Γραμμής
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>RowHandleEmptyPasteBuffer</id>
@@ -1637,46 +1917,54 @@
 		<leftTrigger>Αποκοπή Γραμμής</leftTrigger>
 		<rightTrigger ghosted="true">Επικόλληση Γραμμής</rightTrigger>
 		<bottom></bottom>
-		<keyMouse>&lt;leftmouse&gt; Επιλογή Γραμμής
- &lt;rightmouse&gt; Αποκοπή Γραμμής
-  [Enter] Επιλογή Γραμμής
- [Tab] Επόμενη Σελίδα 
- [Shift][Tab] Προηγούμενη Σελίδα
-  [Delete] Αποκοπή Γραμμής
-  [Esc] Πίσω
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>&lt;leftmouse&gt; Σήκωσε Γραμμή
+      &lt;rightmouse&gt; Αποκοπή Γραμμής
+      [Enter] Σήκωσε Γραμμή
+      [Tab] Επόμενη Σελίδα
+      [Shift][Tab] Προηγούμενη Σελίδα
+      [Delete] Αποκοπή Γραμμής
+      [Esc] Πίσω
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Επιλογή Γραμμής
+      &lt;drag&gt; Μετακίνηση Γραμμής
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>RowMove</id>
-		<y>Βοήθεια</y>
+		<y>Εκτύπωση Κώδικα</y>
 		<x></x>
 		<b>Κλείσιμο</b>
-		<leftStick>Αλλαγή Προτεραιότητας Γραμμής</leftStick>
-		<a>Βάλτε Γραμμή εδώ</a>
+		<leftStick>Αλλαγή Σειράς Γραμμής</leftStick>
+		<a>Βάλε τη Γραμμή Εδώ</a>
 		<bottom></bottom>
-		<keyMouse>[Uparrow] Μετακίνηση προς τα επάνω
-  [downarrow] Μετακίνηση προς τα κάτω
-  [rightarrow] Σε εσοχή
-  [leftarrow] Να εξέχει
-  [Enter] Βάλε Εδώ
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>[uparrow] Μετακίνηση Πάνω
+      [downarrow] Μετακίνηση Κάτω
+      [rightarrow] Μέσα (εσοχή)
+      [leftarrow] Έξω (χωρίς εσοχή)
+      [Enter] Βάλ' το Εδώ
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Επιλογή Γραμμής
+      &lt;drag&gt; Μετακίνηση Γραμμής
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>Tile</id>
 		<y>Βοήθεια</y>
-		<x>Διαγραφή πλακιδίων</x>
+		<x>Διαγραφή Πλακιδίου</x>
 		<b>Κλείσιμο</b>
-		<a>Αλλαγή πλακιδίων</a>
-		<leftTrigger>Διαγραφή πλακιδίων</leftTrigger>
+		<a>Αλλαγή Πλακιδίου</a>
+		<leftTrigger>Διαγραφή Πλακιδίου</leftTrigger>
 		<bottom></bottom>
-		<keyMouse>&lt;leftmouse&gt; Προσθήκη/Αλλαγή Πλακιδίων
- &lt;rightmouse&gt; Διαγραφή Πλακιδίου
- [Enter] Προσθήκη/Αλλαγή Πλακιδίου
-  [Tab] Επόμενη Σελίδα
-  [Shift][Tab] Προηγούμενη Σελίδα
-  [Delete] Διαγραφή Πλακιδίου
-  [Esc] Επιστροφή
-  [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+		<keyMouse>&lt;leftmouse&gt; Προσθήκη/Αλλαγή Πλακιδίου
+      &lt;rightmouse&gt; Διαγραφή Πλακιδίου
+      [Enter] Προσθήκη/Αλλαγή Πλακιδίου
+      [Tab] Επόμενη Σελίδα
+      [Shift][Tab] Προηγούμενη Σελίδα
+      [Delete] Διαγραφή Πλακιδίου
+      [Esc] Επιστροφή
+      [Ctrl-P] Εκτύπωση Κώδικα</keyMouse>
+    <touch>&lt;tap&gt; Προσθήκη/Αλλαγή Πλακιδίου
+      &lt;touchHold&gt; Επιλογές</touch>
 	</overlay>
 	<overlay>
 		<id>EditWorldParameters</id>
@@ -1692,7 +1980,7 @@
 		<x></x>
 		<b></b>
 		<a></a>
-		<bottom>Ρυθμίσεις Χαρακτήρων</bottom>
+		<bottom>Ρυθμίσεις Χαρακτήρα</bottom>
 	</overlay>
 	<overlay>
 		<id>UIGridCheckbox</id>
@@ -1709,7 +1997,7 @@
 		<x></x>
 		<b>Έξοδος</b>
 		<a></a>
-		<dpadHorizontal>Αριστερά/Δεξιά για αλλαγή</dpadHorizontal>
+		<dpadHorizontal>Αριστερά/Δεξιά για Αλλαγή</dpadHorizontal>
 		<dpadVertical>Αλλαγή Ιδιότητας</dpadVertical>
 		<bottom></bottom>
 	</overlay>
@@ -1718,7 +2006,7 @@
 		<y></y>
 		<x></x>
 		<b>Έξοδος</b>
-		<a>Προχώρησε στην επόμενη επιλογή</a>
+		<a>Επόμενη Επιλογή</a>
 		<dpadVertical>Αλλαγή Ιδιότητας</dpadVertical>
 		<bottom></bottom>
 	</overlay>
@@ -1737,12 +2025,13 @@
 		<y></y>
 		<x></x>
 		<b></b>
-		<a>Ξεκινήστε το παιχνίδι</a>
+		<a>Ξεκίνα το Παιχνίδι</a>
 		<dpadHorizontal></dpadHorizontal>
 		<dpadVertical></dpadVertical>
-		<bottom>Πάτησε &lt;a&gt; για να ξεκινήσει το παιχνίδι</bottom>
-		<keyMouse>[Enter] Έναρξη παιχνιδιού</keyMouse>
-		<keyMouseBottom>Πάτησε [Enter] για να ξεκινήσει το παιχνίδι</keyMouseBottom>
+		<bottom>Πάτησε &lt;a&gt; για να ξεκινήσεις</bottom>
+		<keyMouse>[Enter] Ξεκίνα το Παιχνίδι</keyMouse>
+		<keyMouseBottom>Πάτησε [Enter] για να ξεκινήσεις</keyMouseBottom>
+    <touchBottom>Πάτησε εδώ για να ξεκινήσεις</touchBottom>
 	</overlay>
 	<overlay>
 		<id>ModularMenu</id>
@@ -1752,15 +2041,15 @@
 	<overlay>
 		<id>ModularPictureList</id>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Ρυθμίσεων
- [Esc] Πίσω</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Ρύθμισης
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ModularCameraMode</id>
 		<dpadHorizontal>Αλλαγή Επιλογής</dpadHorizontal>
-		<keyMouse>[Leftarrow][rightarrow]  Αλλαγή Κάμερας
-  [X] Ρύθμιση Κάμερας
-  [Esc] Πίσω</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Κάμερας
+      [X] Τοποθέτηση Κάμερας
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ModularCheckbox</id>
@@ -1768,32 +2057,38 @@
 		<keyMouse>[Enter] Αλλαγή
   [Esc] Πίσω</keyMouse>
 	</overlay>
+  <overlay>
+    <id>ModularNextLevel</id>
+    <a>Αλλαγή</a>
+    <keyMouse>[Enter] Αλλαγή
+      [Esc] Πίσω</keyMouse>
+  </overlay>
 	<overlay>
 		<id>ModularSlider</id>
 		<dpadHorizontal>Αλλαγή Τιμής</dpadHorizontal>
-		<keyMouse>[Leftarrow][rightarrow] Αλλαγή Τιμής
- [Esc] Πίσω</keyMouse>
+		<keyMouse>[leftarrow][rightarrow] Αλλαγή Τιμής
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ModularRadioBox</id>
 		<a>Αλλαγή</a>
-		<keyMouse>[Enter]  Αλλαγή Επιλογής
- [Esc] Πίσω</keyMouse>
+		<keyMouse>[Enter] Αλλαγή Επιλογής
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ModularCheckboxList</id>
 		<a>Αλλαγή</a>
 		<b>Έτοιμο</b>
-		<keyMouse>[Uparrow][downarrow] Επίλεξε Ετικέτα
- [Enter] Εναλλαγή Ετικέτας
- [Esc] Πίσω</keyMouse>
+		<keyMouse>[uparrow][downarrow] Επίλεξε Ετικέτα
+      [Enter] Ετικέτα ναι/όχι
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 	<overlay>
 		<id>ModularButtonElement</id>
-		<a>Προβολή Ιστορικού αλλαγών</a>
-		<x>Διαγραφή Ιστορικού αλλαγών</x>
-		<keyMouse>[Α] Προβολή Ιστορικού Αλλαγών
-  [X] Διαγραφή Ιστορικού Αλλαγών
- [Esc] Πίσω</keyMouse>
+		<a>Προβολή Ιστορικού Αλλαγών</a>
+		<x>Διαγραφή Ιστορικού Αλλαγών</x>
+		<keyMouse>[A] Προβολή Ιστορικού Αλλαγών
+      [X] Διαγραφή Ιστορικού Αλλαγών
+      [Esc] Πίσω</keyMouse>
 	</overlay>
 </XmlOverlayData>

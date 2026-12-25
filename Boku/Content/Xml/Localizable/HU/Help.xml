@@ -112,7 +112,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha egy léghajóban vagyok, legyek piros.</description>
+      <description>Ha egy léghajó tart, legyek piros.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -127,7 +127,7 @@
     </ExamplePage>
     
     <ExamplePage>
-      <description>Ha az 1. játékos megnyomja az A gombot, egyenesen felfelé kilő egy rózsaszín rakétát.</description>
+      <description>Ha az 1. játékos megnyomja az A gombot, lőjek egy rózsaszín rakétát egyenesen felfelé.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -143,7 +143,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha biztos terepen vagyok, 10 életerő pontot kapok.</description>
+      <description>Ha egy bizonyos terepen vagyok, gyógyítsak magamon 10 életerőpontot.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -185,7 +185,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Bizonyos típusú vízen ugorjak egyet.  Csak bizonyos karakterek ugorhatnak.</description>
+      <description>Egy bizonyos fajta vízen ugorjak egyet.  Csak néhány karakter tud ugrani.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -229,7 +229,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha sok bányát látok, menjek távol tőlük!</description>
+      <description>Ha sok aknát látok, menjek messzire tőlük!</description>
       <reflexes>
         <reflex>
           <upids>
@@ -331,7 +331,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha meglátok egy felhőt, gyorsan helyezzem pályára.</description>
+      <description>Ha meglátok egy felhőt, gyorsan körözzek körülötte.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -469,7 +469,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha a lövésem eltalál egy bányát, robbantsa fel.</description>
+      <description>Ha a lövésem eltalál egy aknát, robbantsa fel.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -483,7 +483,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha a lövésem eltalál egy bányát, tüntesse el.</description>
+      <description>Ha a lövésem eltalál egy műholdat, tüntesse el.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -631,7 +631,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha a rakétám eltalál egy sárga Kodut, 5 életerő pontot vonjon le a Kodutól.</description>
+      <description>Ha a rakétám eltalál egy sárga Kodut, 5 életerőpontot vonjon le a Kodutól.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -761,7 +761,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha az aréna hangját hallom, határozottan elindít egy szívet a levegőben.</description>
+      <description>Ha az aréna hangját hallom, lőjek magasra, nagy erővel egy szívet.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -777,7 +777,7 @@
     </ExamplePage>
 
     <ExamplePage>
-      <description>Ha egy rakéta eltalál egy zöld Kodut, adjon hozzá 5 pontot a piros eredményhez.</description>
+      <description>Ha egy rakéta eltalál egy zöld Kodut, adjon hozzá 5 pontot a piros pontszámhoz.</description>
       <reflexes>
         <reflex>
           <upids>
@@ -869,7 +869,7 @@
       </key>
       <value>
         <ActorHelp>
-          <description>Kodu kicsi és lassú és nehéz neki felmenni a meredek emelkedőkre.</description>
+          <description>Kodu egy kicsit lassú, és nehezen jut fel a meredek lejtőkön.</description>
           <upid>filter.boku</upid>
           <programs>
 
@@ -1000,16 +1000,19 @@
           </programs>
         </ActorHelp>
       </value>
-    </item><!-- ====================  CLAM ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>Kagyló</string>
+        <string>Clam</string>
       </key>
       <value>
         <ActorHelp>
           <upid>filter.clam</upid>
           <description>A kagyló olyan karakter, amely ki tud nyílni és be tud csukódni.</description>
 
-          <programs><!-- Enter the example program here --><ExampleProgram>
+          <programs>
+            <!-- Enter the example program here -->
+            <ExampleProgram>
               <description>Hozz létre egy kagylót, amely kinyílik és becsukódik.</description>
               <tileUpid>actuator.open</tileUpid>
               <pages>
@@ -1040,23 +1043,25 @@
           
         </ActorHelp>
       </value>
-    </item><!-- ====================  StarFish ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>Tengeri csillag</string>
+        <string>Starfish</string>
       </key>
       <value>
         <ActorHelp>
           <upid>filter.starfish</upid>
-          <description>A tengeri csillag a földön vagy a vízben él.</description>
+          <description>A tengericsillag a földön vagy a vízben él.</description>
 
           <programs>
           </programs>
 
         </ActorHelp>
       </value>
-    </item><!-- ====================  LillyPad Single ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>TündérrózsaEgy</string>
+        <string>LilypadSingle</string>
       </key>
       <value>
         <ActorHelp>
@@ -1069,9 +1074,10 @@
 
         </ActorHelp>
       </value>
-    </item><!-- ====================  LillyPad ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>Tündérrózsa</string>
+        <string>Lilypad</string>
       </key>
       <value>
         <ActorHelp>
@@ -1083,22 +1089,24 @@
 
         </ActorHelp>
       </value>
-    </item><!-- ====================  SeaGrass Single==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>TengerifűEgy</string>
+        <string>SeagrassSingle</string>
       </key>
       <value>
         <ActorHelp>
           <upid>filter.seagrasssingle</upid>
-          <description>A tengeri fű lebeg a szélben és a vízfolyásokban.</description>
+          <description>A tengerifű ring a szélben és a vízáramlatokban.</description>
 
           <programs>
           </programs>
         </ActorHelp>
       </value>
-    </item><!-- ====================  Sea Grass ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>Tengerifű</string>
+        <string>Seagrass</string>
       </key>
       <value>
         <ActorHelp>
@@ -1110,9 +1118,10 @@
           </programs>
         </ActorHelp>
       </value>
-    </item><!-- ====================  Pipes ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>CsőEgyenes</string>
+        <string>PipeStraight</string>
       </key>
       <value>
         <ActorHelp>
@@ -1125,10 +1134,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>CsőSarok</string>
+        <string>PipeCorner</string>
       </key>
       <value>
         <ActorHelp>
@@ -1141,10 +1149,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>CsőKereszt</string>
+        <string>PipeCross</string>
       </key>
       <value>
         <ActorHelp>
@@ -1156,26 +1163,25 @@
           </programs>
         </ActorHelp>
       </value>
-    </item><!-- ====================  InkJet ==========================--><item>
+    </item>
+    <item>
       <key>
-        <string>Tintasugár</string>
+        <string>InkJet</string>
       </key>
       <value>
         <ActorHelp>
 
           <upid>filter.inkjet</upid>
-          <description>Tintafekete felhő, amelyet dolgok sötétítésére használhatsz.</description>
+          <description>Tintafekete felhő, amellyel eltakarhatsz dolgokat.</description>
 
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
-    
     <item>
       <key>
-        <string>Földiágyú</string>
+        <string>TerraCannon</string>
       </key>
       <value>
         <ActorHelp>
@@ -1217,7 +1223,7 @@
             </ExampleProgram>
 
             <ExampleProgram>
-              <description>Hozz létre egy ágyút, amit irányíthatsz.  A bal bot irányítja a mozgást.  A gomb lenyomására az ágyú ugrik.</description>
+              <description>Hozz létre egy ágyút, amelyet irányíthatsz.  A bal kar irányítja a mozgást.  Az A gombra az ágyú ugrik.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1311,10 +1317,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Repülőhal</string>
+        <string>FlyFish</string>
       </key>
       <value>
         <ActorHelp>
@@ -1443,14 +1448,13 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Sugárhajtású repülő</string>
+        <string>Jet</string>
       </key>
       <value>
         <ActorHelp>
-          <description>A sugárhajtású repülő a földhöz közel köröz, de programozhatod fel és lefelé történő mozgásra is.</description>
+          <description>A sugárhajtású repülő általában a föld közelében száguld, de beprogramozhatod, hogy felfelé és lefelé is mozogjon.</description>
           <upid>filter.jet</upid>
           <programs>
 
@@ -1575,10 +1579,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Lebegőrobot</string>
+        <string>FloatBot</string>
       </key>
       <value>
         <ActorHelp>
@@ -1642,19 +1645,18 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Gyorsrobot</string>
+        <string>FastBot</string>
       </key>
       <value>
         <ActorHelp>
-          <description>A biciklis gyors, fel tud menni a dobokra és tud ugrani.</description>
+          <description>A biciklis gyors, fel tud menni a meredek dombokra, és ugrani is tud.</description>
           <upid>filter.fastbot</upid>
           <programs>
 
             <ExampleProgram>
-              <description>Hozz létre egy biciklist, amelyet a felhasználó irányíthat.  A bal kar irányítja a mozgást.  Az A gomb lenyomására Mobiko ugrik.</description>
+              <description>Hozz létre egy biciklist, amelyet a játékos irányít.  A bal kar irányítja a mozgást.  Az A gombra a biciklis ugrik.</description>
               <tileUpid>sensor.gamepad</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1683,10 +1685,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Botfiú</string>
+        <string>StickBoy</string>
       </key>
       <value>
         <ActorHelp>
@@ -1731,10 +1732,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Tengeralattjárórobot</string>
+        <string>SubBot</string>
       </key>
       <value>
         <ActorHelp>
@@ -1779,10 +1779,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Ventilátor</string>
+        <string>Fan</string>
       </key>
       <value>
         <ActorHelp>
@@ -1790,7 +1789,7 @@
           <upid>filter.fan</upid>
           <programs>
             <ExampleProgram>
-              <description>Hozz létre fényt, amely keresi és követi a csészealjakat.</description>
+              <description>Hozz létre egy ventilátort, amely keresi és követi a csészealjakat.</description>
               <tileUpid>selector.towardclosest</tileUpid>
               <pages>
                 <ExamplePage>
@@ -1818,16 +1817,18 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Polip</string>
+        <string>Octopus</string>
       </key>
       <value>
         <ActorHelp>
           <description>A polip egy csúszós karakter, amelyik szereti a tengert.</description>
           <upid>filter.octopus</upid>
-          <programs><!-- Enter the example program here --><ExampleProgram>
+          <programs>
+            
+            <!-- Enter the example program here -->
+            <ExampleProgram>
               <description>Hozz létre egy polipot, amely tudja magát álcázni és újra visszaváltozni.</description>
               <tileUpid>actuator.camouflage</tileUpid>
               <pages>
@@ -1858,7 +1859,7 @@
               <tileUpid>filter.inkjet</tileUpid>
               <pages>
                 <ExamplePage>
-                  <description>TintaLétrehozása</description>
+                  <description>Tintakészítés</description>
                   <reflexes>
                     <reflex>
                       <upids>
@@ -1879,10 +1880,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Fény</string>
+        <string>Light</string>
       </key>
       <value>
         <ActorHelp>
@@ -1920,10 +1920,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Lidérc</string>
+        <string>Wisp</string>
       </key>
       <value>
         <ActorHelp>
@@ -1961,10 +1960,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Csészealj</string>
+        <string>Saucer</string>
       </key>
       <value>
         <ActorHelp>
@@ -1973,7 +1971,7 @@
           <programs>
 
             <ExampleProgram>
-              <description>Hozz létre egy csészealjat, amely almákat ragad meg és eszik meg.  Ez a példa több oldalt használ.</description>
+              <description>Hozz létre egy csészealjat, amely almákat ragad meg és visz arrébb.  Ez a példa több oldalt használ.</description>
               <tileUpid>actuator.grab</tileUpid>
               <pages>
                 <ExamplePage>
@@ -2091,10 +2089,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Szél léghajó</string>
+        <string>WindBlimp</string>
       </key>
       <value>
         <ActorHelp>
@@ -2125,10 +2122,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Lufirobot</string>
+        <string>BalloonBot</string>
       </key>
       <value>
         <ActorHelp>
@@ -2173,10 +2169,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Korong</string>
+        <string>Puck</string>
       </key>
       <value>
         <ActorHelp>
@@ -2187,10 +2182,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Nyomólap</string>
+        <string>PushPad</string>
       </key>
       <value>
         <ActorHelp>
@@ -2201,10 +2195,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Teknőc</string>
+        <string>Turtle</string>
       </key>
       <value>
         <ActorHelp>
@@ -2249,10 +2242,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Úszóhal</string>
+        <string>SwimFish</string>
       </key>
       <value>
         <ActorHelp>
@@ -2263,52 +2255,48 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Felhő</string>
+        <string>Cloud</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Felhő a Redmondi időjárás tiszteletére.</description>
+          <description>A felhő a redmondi időjárás tiszteletére készült.</description>
           <upid>filter.cloud</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Bánya</string>
+        <string>Mine</string>
       </key>
       <value>
         <ActorHelp>
-          <description>A bányának vannak tüskéi, amelyek ki tud engedni vagy visszahúzni.  Használd a nyitás műveletet a tüskék mutatásához és a zárást azok elrejtéséhez.</description>
+          <description>Az aknának tüskéi vannak, amelyeket kiereszthet vagy behúzhat.  A Nyitás művelettel megjelennek a tüskék, a Zárás művelettel elrejtőznek.</description>
           <upid>filter.mine</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Dob</string>
+        <string>Drum</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Ha más karakterek felugranak a dobra, fel lesznek lőve a levegőbe.</description>
+          <description>Ha más karakterek ráugranak a dobra, a levegőbe repülnek.</description>
           <upid>filter.drum</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Műhold</string>
+        <string>Sputnik</string>
       </key>
       <value>
         <ActorHelp>
@@ -2319,10 +2307,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>1.NagyYucca</string>
+        <string>BigYucca1</string>
       </key>
       <value>
         <ActorHelp>
@@ -2333,10 +2320,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>1. yucca</string>
+        <string>Yucca1</string>
       </key>
       <value>
         <ActorHelp>
@@ -2347,10 +2333,9 @@
         </ActorHelp>
       </value>
     </item>
-    
     <item>
       <key>
-        <string>3. yucca</string>
+        <string>Yucca3</string>
       </key>
       <value>
         <ActorHelp>
@@ -2361,10 +2346,9 @@
         </ActorHelp>
       </value>
     </item>
-    
     <item>
       <key>
-        <string>2. yucca</string>
+        <string>Yucca2</string>
       </key>
       <value>
         <ActorHelp>
@@ -2375,24 +2359,22 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Gyümölcs</string>
+        <string>Fruit</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Az almák finomak és vicces dobálni őket.</description>
+          <description>Az alma finom, és jó móka kilőni.</description>
           <upid>filter.fruit</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Jéghegy</string>
+        <string>IceBerg</string>
       </key>
       <value>
         <ActorHelp>
@@ -2403,10 +2385,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Kőzet</string>
+        <string>Rock</string>
       </key>
       <value>
         <ActorHelp>
@@ -2417,10 +2398,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>KőzetAlacsonyÉrték</string>
+        <string>RockLowValue</string>
       </key>
       <value>
         <ActorHelp>
@@ -2431,10 +2411,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>KőzetMagasÉrték</string>
+        <string>RockHighValue</string>
       </key>
       <value>
         <ActorHelp>
@@ -2445,10 +2424,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>KőzetAlacsonyÉrtékIsmeretlen</string>
+        <string>RockLowValueUnknown</string>
       </key>
       <value>
         <ActorHelp>
@@ -2459,10 +2437,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>KőzetMagasÉrtékIsmeretlen</string>
+        <string>RockHighValueUnknown</string>
       </key>
       <value>
         <ActorHelp>
@@ -2473,10 +2450,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Csillag</string>
+        <string>Star</string>
       </key>
       <value>
         <ActorHelp>
@@ -2487,10 +2463,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Érme</string>
+        <string>Coin</string>
       </key>
       <value>
         <ActorHelp>
@@ -2501,10 +2476,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>FociLabda</string>
+        <string>SoccerBall</string>
       </key>
       <value>
         <ActorHelp>
@@ -2515,10 +2489,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Kastély</string>
+        <string>Castle</string>
       </key>
       <value>
         <ActorHelp>
@@ -2548,70 +2521,65 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Szív</string>
+        <string>Heart</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Ezek jól működnek életerő csomagokhoz.</description>
+          <description>Remekül használhatók életerő-csomagnak.</description>
           <upid>filter.heart</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Lőszer</string>
+        <string>Bullet</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Ezek jól működnek lövedék-csomagként.</description>
+          <description>Remekül használhatók lőszercsomagnak.</description>
           <upid>filter.bullet</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Gyár</string>
+        <string>Factory</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Az ACME gyár remek iránypontot jelent bármilyen játékhoz.</description>
+          <description>Az ACME gyár remek tájékozódási pont bármilyen játékban.</description>
           <upid>filter.factory</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Kunyhó</string>
+        <string>Hut</string>
       </key>
       <value>
         <ActorHelp>
-          <description>A kunyhó remek iránypontot jelent bármilyen játékhoz.</description>
+          <description>A kunyhó remek tájékozódási pont bármilyen játékban.</description>
           <upid>filter.hut</upid>
           <programs>
           </programs>
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>ÚtPont</string>
+        <string>WayPoint</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Az utak rugalmasak.  Használhatod őket, hogy meghatározz egy robotnak egy követendő útvonalat.  Normál esetben láthatatlanok, de országúttá vagy fallá módosíthatók az út típusának megváltoztatásával.  Egy robot út követésére való programozásakor meghatározhatod, hogy milyen színű utat kövessen.  Az út színét ugyanúgy változtathatod, mint ahogy a robotok színét lehet módosítani.  A Világ beállításokban ellenőrizheted az útkövetés hibakeresése opciót, hogy lásd a normál esetben láthatatlan utakat a világodban.</description>
+          <description>Az utak nagyon sokoldalúak.  Megadhatsz velük egy útvonalat, amelyet egy robot követ.  Az utak általában láthatatlanok, de az Út típusának módosításával országúttá vagy fallá alakíthatók.  Ha egy robotot útkövetésre programozol, megadhatod, milyen színű utat kövessen.  Az út színét ugyanúgy változtathatod, mint a robotokét.  A Világbeállításokban bekapcsolhatod az Útkövetés hibakeresése lehetőséget, hogy játék közben is lásd a láthatatlan utakat.</description>
           <upid>selector.followwaypoints</upid>
           <programs>
 
@@ -2619,14 +2587,13 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>ÚtÁltalános</string>
+        <string>PathGeneric</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Az utak rugalmasak.  Használhatod őket, hogy meghatározz egy robotnak egy követendő útvonalat.  Normál esetben az utak a játék közben láthatatlanok.  Egy robot út követésére való programozásakor meghatározhatod, hogy milyen színű utat kövessen.  Az út színét ugyanúgy változtathatod, mint ahogy a robotok színét lehet módosítani.  A Világ beállításokban ellenőrizheted az útkövetés hibakeresése opciót, hogy lásd a normál esetben láthatatlan utakat a világodban.</description>
+          <description>Az utak nagyon sokoldalúak.  Megadhatsz velük egy útvonalat, amelyet egy robot követ.  Játék közben az utak általában láthatatlanok.  Ha egy robotot útkövetésre programozol, megadhatod, milyen színű utat kövessen.  Az út színét ugyanúgy változtathatod, mint a robotokét.  A Világbeállításokban bekapcsolhatod az Útkövetés hibakeresése lehetőséget, hogy játék közben is lásd a láthatatlan utakat.</description>
           <upid>filter.pathplain</upid>
           <programs>
 
@@ -2634,10 +2601,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>ÚtNövény</string>
+        <string>PathVeggie</string>
       </key>
       <value>
         <ActorHelp>
@@ -2649,10 +2615,9 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>ÚtOrszágút</string>
+        <string>PathRoad</string>
       </key>
       <value>
         <ActorHelp>
@@ -2664,14 +2629,13 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>ÚtFal</string>
+        <string>PathWall</string>
       </key>
       <value>
         <ActorHelp>
-          <description>Ezekkel az utakkal létrehozhatsz falakat a játék világában.  A csomópontok növelésével vagy csökkentésével állíthatod be a falak magasságát.</description>
+          <description>Ezekkel az utakkal falakat építhetsz a játékod világában.  A csomópont emelésével vagy süllyesztésével állíthatod a falak magasságát.</description>
           <upid>filter.pathwall</upid>
           <programs>
 
@@ -2679,14 +2643,13 @@
         </ActorHelp>
       </value>
     </item>
-
     <item>
       <key>
-        <string>Felderítő</string>
+        <string>Rover</string>
       </key>
       <value>
         <ActorHelp>
-          <description>A Mars felderítő speciális műveleteket (megvilágítás, átkutatás, vizsgálat, fényképezés) tud végezni a Mars kőzettípuson.</description>
+          <description>Marsjáró, amely különleges műveleteket (megvilágítás, átvizsgálás, vizsgálat, fényképezés) végezhet a marsi kőzeteken.</description>
           <upid>filter.rover</upid>
           <programs>
 
@@ -2738,11 +2701,1784 @@
             </ExampleProgram>
 			
 			<ExampleProgram>
-              <description>Hozz létre egy felderítőt, amely ismeretlen kőzetek keres és vizsgál át.</description>
+              <description>Hozz létre egy felderítőt, amely ismeretlen kőzeteket keres és vizsgál át.</description>
               <tileUpid>sensor.scanned</tileUpid>
               <pages>
                 <ExamplePage>
                   <description>Ez az oldal leírása.  Az ActorHelp-ben nem, csak a programozási súgóban használt.</description>
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.rockUnknown</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+						<upid>filter.rockUnknown</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  CLAM ==========================--><item>
+      <key>
+        <string>Kagyló</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.clam</upid>
+          
+
+          <programs><!-- Enter the example program here --><ExampleProgram>
+              
+              
+              <pages>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+          </programs>
+          
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  StarFish ==========================--><item>
+      <key>
+        <string>Tengeri csillag</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.starfish</upid>
+          
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  LillyPad Single ==========================--><item>
+      <key>
+        <string>TündérrózsaEgy</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypadsingle</upid>
+          
+
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  LillyPad ==========================--><item>
+      <key>
+        <string>Tündérrózsa</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.lilypad</upid>
+          
+          <programs>
+          </programs>
+
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  SeaGrass Single==========================--><item>
+      <key>
+        <string>TengerifűEgy</string>
+      </key>
+      <value>
+        <ActorHelp>
+          <upid>filter.seagrasssingle</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  Sea Grass ==========================--><item>
+      <key>
+        <string>Tengerifű</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.seagrass</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  Pipes ==========================--><item>
+      <key>
+        <string>CsőEgyenes</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeStraight</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>CsőSarok</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCorner</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>CsőKereszt</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.pipeCross</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item><!-- ====================  InkJet ==========================--><item>
+      <key>
+        <string>Tintasugár</string>
+      </key>
+      <value>
+        <ActorHelp>
+
+          <upid>filter.inkjet</upid>
+          
+
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    
+    <item>
+      <key>
+        <string>Földiágyú</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.terracannon</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.eat</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.jump</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.followwaypoints</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taskb</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.blue</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taska</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Repülőhal</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.flyfish</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.eat</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.followwaypoints</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taskb</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.blue</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taska</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Sugárhajtású repülő</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.jet</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.eat</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.followwaypoints</upid>
+                        <upid>modifier.green</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taskb</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.glow</upid>
+                        <upid>modifier.blue</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taska</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Lebegőrobot</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.floatbot</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <reflex>
+                        <upids>
+                          <upid>actuator.movement</upid>
+                          <upid>selector.wander</upid>
+                        </upids>
+                      </reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.timer</upid>
+                        <upid>filter.10seconds</upid>
+                        <upid>actuator.make</upid>
+                        <upid>modifier.objectfruit</upid>
+                        <upid>modifier.red</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Gyorsrobot</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.fastbot</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.jump</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Botfiú</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.stick</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.shoot</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Tengeralattjárórobot</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.subbot</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.watersurface</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.waterdive</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Ventilátor</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.fan</upid>
+          <programs>
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Polip</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.octopus</upid>
+          <programs><!-- Enter the example program here --><ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.camouflage</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.uncamouflage</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.launch</upid>
+                        <upid>modifier.angle.low</upid>
+                        <upid>modifier.strongly</upid>
+                        <upid>modifier.objectinkjet</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Fény</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.light</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.saucer</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Lidérc</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.wisp</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.wisp</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Csészealj</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.saucer</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.eyes</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.towardclosest</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.scan</upid>
+                        <upid>filter.fruit</upid>
+                        <upid>actuator.grab</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.got</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taskb</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.timer</upid>
+                        <upid>filter.05seconds</upid>
+                        <upid>actuator.drop</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.got</upid>
+                        <upid>filter.countnone</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taskc</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.timer</upid>
+                        <upid>filter.05seconds</upid>
+                        <upid>actuator.switchtask</upid>
+                        <upid>modifier.taska</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>actuator.movement</upid>
+                        <upid>selector.wander</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.rightstick</upid>
+                        <upid>actuator.shoot</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Szél léghajó</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.windblimp</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Lufirobot</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.balloonbot</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.airrise</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.airdrop</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Korong</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.puck</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Nyomólap</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.pushpad</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Teknőc</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.turtle</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.open</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.close</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Úszóhal</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.swimfish</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Felhő</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.cloud</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Bánya</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.mine</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Dob</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.drum</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Műhold</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.sputnik</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>1.NagyYucca</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.bigyucca1</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>1. yucca</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.yucca1</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    
+    <item>
+      <key>
+        <string>3. yucca</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.yucca3</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+    
+    <item>
+      <key>
+        <string>2. yucca</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.yucca2</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Gyümölcs</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.fruit</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Jéghegy</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.iceBerg</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Kőzet</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rock</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>KőzetAlacsonyÉrték</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rockLowValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>KőzetMagasÉrték</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rockHighValue</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>KőzetAlacsonyÉrtékIsmeretlen</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rockLowValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>KőzetMagasÉrtékIsmeretlen</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rockHighValueUnknown</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Csillag</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.star</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Érme</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.coin</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>FociLabda</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.soccerball</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Kastély</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.castle</upid>
+          <programs>
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.bumpers</upid>
+                        <upid>filter.anything</upid>
+                        <upid>actuator.boom</upid>
+                        <upid>modifier.me</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Szív</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.heart</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Lőszer</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.bullet</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Gyár</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.factory</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Kunyhó</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.hut</upid>
+          <programs>
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>ÚtPont</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>selector.followwaypoints</upid>
+          <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>ÚtÁltalános</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.pathplain</upid>
+          <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>ÚtNövény</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.pathflora</upid>
+          <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>ÚtOrszágút</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.pathroad</upid>
+          <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>ÚtFal</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.pathwall</upid>
+          <programs>
+
+          </programs>
+        </ActorHelp>
+      </value>
+    </item>
+
+    <item>
+      <key>
+        <string>Felderítő</string>
+      </key>
+      <value>
+        <ActorHelp>
+          
+          <upid>filter.rover</upid>
+          <programs>
+
+            <ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
+                  <reflexes>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.ybutton</upid>
+                        <upid>actuator.picture</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.bbutton</upid>
+                        <upid>actuator.beam</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.xbutton</upid>
+                        <upid>actuator.inspect</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.abutton</upid>
+                        <upid>actuator.scan</upid>
+                      </upids>
+                    </reflex>
+                    <reflex>
+                      <upids>
+                        <upid>sensor.gamepad</upid>
+                        <upid>filter.leftstick</upid>
+                        <upid>actuator.movement</upid>
+                      </upids>
+                    </reflex>
+                  </reflexes>
+                </ExamplePage>
+              </pages>
+            </ExampleProgram>
+			
+			<ExampleProgram>
+              
+              
+              <pages>
+                <ExamplePage>
+                  
                   <reflexes>
                     <reflex>
                       <upids>

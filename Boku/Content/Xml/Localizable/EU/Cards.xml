@@ -1,0 +1,1045 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Tiles>
+  <sensor>
+    <gamepad label="agintea">Utzi jokalari bati pertsonaia bat kontrolatzen. Zehaztu botoia, gatilua edo palanka, eta, nahi izanez gero, jokalaria.</gamepad>
+    <keyboard label="teklatua">Utzi jokalari bati pertsonaia bat kontrolatzen. Zehaztu zer tekla.</keyboard>
+    <mouse label="sagua">Erreakzionatu saguaren sarrerari.</mouse>
+    <touch label="ukimena">Erreakzionatu ukimen-sarrerari.</touch>
+    <eyes label="ikusi">Erreakzionatu objektu bat ikustean, motaren edo kolorearen arabera. Muinoek eta hormek ikusmena oztopa dezakete ikus-lerroaren iragazkia erabiltzen baduzu.</eyes>
+    <ears label="entzun">Erreakzionatu objektu bat entzutean, motaren edo soinuaren arabera. Entzumenak hormak zeharkatzen ditu.</ears>
+    <bumpers label="talka">Erreakzionatu beste objektu batekin talka egitean, motaren, kolorearen eta abarren arabera.</bumpers>
+    <timer label="tenporizadorea">Erreakzionatu segundo kopuru bat igarotzean. Gehitu zenbakiak denbora luzeagoak lortzeko.</timer>
+    <got label="hartu">Erreakzionatu zerbait hartzean, motaren, kolorearen eta abarren arabera.</got>
+    <scored label="puntuatu">Erreakzionatu puntuazio baten aldaketei.</scored>
+    <health label="osasuna">Erreakzionatu osasunaren aldaketei.</health>
+    <missilehit label="tiroak jo">Erreakzionatu zure tiroak beste objektu bat jotzean. Ona puntuak zenbatzeko, baina nahi duzuna egin dezakezu; adibidez, robotak arrosa bihurtu tiro eginez.</missilehit>
+    <held label="heldua">Erreakzionatu beste objektu batek hartzen zaituenean.</held>
+    <terrain label="lurrean">Erreakzionatu lur mota desberdinei.</terrain>
+    <water label="uretan">Erreakzionatu ur mota desberdinei.</water>
+    <path label="bidean">Erreakzionatu errepide edo hesi batean zaudenean.</path>
+    <beamed label="izpia jo">Erreakzionatu Marteko arroka mota bati izpia bota zaionean.</beamed>
+    <inspected label="ikertuta">Erreakzionatu Marteko arroka mota bat ikertu denean.</inspected>
+    <scanned label="eskaneatuta">Erreakzionatu arroka ezezagun bat agerian uzteko eskaneatu denean.</scanned>
+    <endofpath label="bide-amaiera">Erreakzionatu bide baten amaierara iritsi zarenean.</endofpath>
+    <endofpathnonmover label="bide-amaiera">Erreakzionatu beste pertsonaia bat bide baten amaierara iristen denean.</endofpathnonmover>
+    <always label="beti">Egin zerbait denbora guztian. Aukerakoa.</always>
+  </sensor>
+  <filter>
+    <nothing />
+    <named label="">Erreakzionatu honela izena duen edozein pertsonaiari:</named>
+
+    <boku label="kodu">Kodu zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</boku>
+    <bokubot label="kodu">Kodu zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</bokubot>
+    <anything label="edozer" />
+    <dead label="KO">Erreakzionatu KO dauden pertsonaiei.</dead>
+    <squashed label="zapalduta">Erreakzionatu zapaldutako pertsonaiei.</squashed>
+    <me label="ni">Egiaztatu programa hau exekutatzen ari den robota bakarrik.</me>
+    <said label="esan du">Entzun beste pertsonaia batek zerbait esan arte. Idatzi zer entzun nahi duzun.</said>
+    <countnone label="bat ere ez">Erreakzionatu deskribapenarekin bat datorren ezer ikusten ez duzunean. Adibidez, ikusi - urdina - bat ere ez: erreakzionatu egingo du ezer urdinik ikusten ez denean.</countnone>
+    <starfish label="itsas izarra">Erreakzionatu itsas izar bati.</starfish>
+    <clam label="txirla">Erreakzionatu txirla bati.</clam>
+    <seagrass label="itsas belarra">Erreakzionatu itsas belarrari.</seagrass>
+    <seagrasssingle label="itsas belarra">Erreakzionatu itsas belarrari.</seagrasssingle>
+    <lilypad label="nenufarrak">Erreakzionatu nenufar-hostoei.</lilypad>
+    <lilypadsingle label="nenufarra">Erreakzionatu nenufar-hosto bati.</lilypadsingle>
+    <flyfish label="arrain hegalari">Arrain hegalaria zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</flyfish>
+    <jet label="jet">Jet zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</jet>
+    <light label="argia">Argia zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke. Gauzak argitu ere egiten ditu. Baina zortzi baino ezin dira izan.</light>
+    <fan label="haizagailua">Erreakzionatu haizagailu bati.</fan>
+    <octopus label="olagarroa">Erreakzionatu olagarro bati.</octopus>
+    <fastbot label="motorra">Motorra zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</fastbot>
+    <saucer label="platertxoa">Barkatu, ezin dizut gehiago esan. Platertxoari buruzko informazioa sekretua da.</saucer>
+    <windblimp label="zepelina">Zepelina zure jokoan gehi dezakezun pertsonaia hegalari bat da, eta haren portaera programa daiteke.</windblimp>
+    <balloonbot label="globoa">Globoa zure jokoan gehi dezakezun pertsonaia flotatzaile bat da, eta haren portaera programa daiteke.</balloonbot>
+    <subbot label="urpekontzia">Urpekontzia zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</subbot>
+    <terracannon label="kanoia">Kanoia zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</terracannon>
+    <puck label="diskoa">Diskoa zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</puck>
+    <wisp label="wisp">Wisp zure jokoan gehi dezakezun pertsonaia bat da, eta haren portaera programa daiteke.</wisp>
+    <anybot label="edozein robot">Bilatu edozein motatako robota.</anybot>
+    <turtle label="dortoka">Erreakzionatu dortoka bati.</turtle>
+    <rover label="rover">Erreakzionatu rover bati.</rover>
+    <pushpad label="bultza-plaka">Erreakzionatu bultza-plaka bati.</pushpad>
+    <sputnik label="sputnik">Erreakzionatu sputnik bati.</sputnik>
+    <stick label="makila">Erreakzionatu makila bati.</stick>
+    <stickboy label="makila">Erreakzionatu makila bati.</stickboy>
+    <drum label="danborra">Erreakzionatu danbor bati.</drum>
+    <mine label="mina">Erreakzionatu mina bati.</mine>
+    <missile label="misila">Erreakzionatu misil bati.</missile>
+    <cloud label="hodeia">Erreakzionatu hodei bati.</cloud>
+    <swimfish label="arraina">Erreakzionatu arrain bati.</swimfish>
+    <floatbot label="ontzia">Erreakzionatu ontzi bati.</floatbot>
+    <factory label="lantegia">Erreakzionatu lantegi bati.</factory>
+    <hut label="txabola">Erreakzionatu txabola bati.</hut>
+    <castle label="gaztelua">Erreakzionatu gaztelu bati.</castle>
+    <fruit label="sagarra">Erreakzionatu sagar bati.</fruit>
+    <inkjet label="tinta-hodeia">Erreakzionatu tinta-hodei bati.</inkjet>
+    <iceberg label="izeberga">Erreakzionatu izeberg bati.</iceberg>
+    <rock label="arroka">Erreakzionatu arroka bati.</rock>
+    <rockLowValue label="Ignea">Erreakzionatu arroka igneo bati.</rockLowValue>
+    <rockHighValue label="Sedimentarioa">Erreakzionatu arroka sedimentario bati.</rockHighValue>
+    <rockLowValueUnknown label="Arroka ezezaguna">Arroka igneo bat, ezezaguna dirudiena eskaneatu, izpia bota edo ikertu arte.</rockLowValueUnknown>
+    <rockHighValueUnknown label="Arroka ezezaguna">Arroka sedimentario bat, ezezaguna dirudiena eskaneatu, izpia bota edo ikertu arte.</rockHighValueUnknown>
+    <rockUnknown label="Arroka ezezaguna">Erreakzionatu arroka ezezagun bati.</rockUnknown>
+    <tree label="zuhaitza">Erreakzionatu zuhaitz bati.</tree>
+    <pipe label="hodia">Erreakzionatu hodi bati.</pipe>
+    <pipeStraight label="hodi zuzena">Erreakzionatu hodi zuzen bati.</pipeStraight>
+    <pipeCross label="gurutze-hodia">Erreakzionatu gurutze-hodi bati.</pipeCross>
+    <pipeCorner label="izkina-hodia">Erreakzionatu izkina-hodi bati.</pipeCorner>
+    <underwater label="urpean">Erreakzionatu urpeko objektuei.</underwater>
+    <building label="eraikina">Erreakzionatu eraikin bati.</building>
+    <flower label="lorea" />
+    <gate label="atea" />
+    <cursor label="kurtsorea">Erreakzionatu kurtsoreari.</cursor>
+    <star label="izarra">Erreakzionatu izar bati.</star>
+    <coin label="txanpona">Erreakzionatu txanpon bati.</coin>
+    <soccerball label="pilota">Erreakzionatu pilota bati.</soccerball>
+    <heart label="bihotza">Erreakzionatu bihotz bati.</heart>
+    <bullet label="munizioa">Erreakzionatu munizioari.</bullet>
+    <Black label="beltza">Erreakzionatu zerbait beltzari.</Black>
+    <Grey label="grisa">Erreakzionatu zerbait grisari.</Grey>
+    <white label="zuria">Erreakzionatu zerbait zuriari.</white>
+    <red label="gorria">Erreakzionatu zerbait gorriari.</red>
+    <orange label="laranja">Erreakzionatu zerbait laranjari.</orange>
+    <yellow label="horia">Erreakzionatu zerbait horiari.</yellow>
+    <green label="berdea">Erreakzionatu zerbait berdeari.</green>
+    <blue label="urdina">Erreakzionatu zerbait urdinari.</blue>
+    <purple label="morea">Erreakzionatu zerbait moreari.</purple>
+    <pink label="arrosa">Erreakzionatu zerbait arrosari.</pink>
+    <brown label="marroia">Erreakzionatu zerbait marroiari.</brown>
+    <PathBlack label="bide beltza">Erreakzionatu bide beltz bati.</PathBlack>
+    <PathGrey label="bide grisa">Erreakzionatu bide gris bati.</PathGrey>
+    <PathWhite label="bide zuria">Erreakzionatu bide zuri bati.</PathWhite>
+    <PathRed label="bide gorria">Erreakzionatu bide gorri bati.</PathRed>
+    <PathOrange label="bide laranja">Erreakzionatu bide laranja bati.</PathOrange>
+    <PathYellow label="bide horia">Erreakzionatu bide hori bati.</PathYellow>
+    <PathGreen label="bide berdea">Erreakzionatu bide berde bati.</PathGreen>
+    <PathBlue label="bide urdina">Erreakzionatu bide urdin bati.</PathBlue>
+    <PathPurple label="bide morea">Erreakzionatu bide more bati.</PathPurple>
+    <PathPink label="bide arrosa">Erreakzionatu bide arrosa bati.</PathPink>
+    <PathBrown label="bide marroia">Erreakzionatu bide marroi bati.</PathBrown>
+    <pathplain label="arrunta" />
+    <pathroad label="errepidea" />
+    <pathwall label="horma" />
+    <pathflora label="landaredia" />
+    <yucca1 label="zuhaitza" />
+    <yucca2 label="zuhaitza" />
+    <yucca3 label="zuhaitza" />
+    <bigyucca1 label="zuhaitza" />
+    <expresshappy label="pozik">Erreakzionatu pozik dagoen robot bati.</expresshappy>
+    <expresssad label="triste">Erreakzionatu triste dagoen robot bati.</expresssad>
+    <expressangry label="HASERRE">Erreakzionatu haserre dagoen robot bati.</expressangry>
+    <expresscrazy label="zOrO">Erreakzionatu zoro dagoen robot bati.</expresscrazy>
+    <expresshearts label="bihotzak">Erreakzionatu bihotzak erakusten dituen robot bati.</expresshearts>
+    <expressflowers label="loreak">Erreakzionatu loreak erakusten dituen robot bati.</expressflowers>
+    <expressstars label="izarrak">Erreakzionatu izarrak erakusten dituen robot bati.</expressstars>
+    <expressswear label="biraoak">Erreakzionatu biraoka ari den robot bati.</expressswear>
+    <expressnormal label="normal">Erreakzionatu normal jokatzen ari den robot bati.</expressnormal>
+    <expressnone label="hutsik">Erreakzionatu normal jokatzen ari den robot bati.</expressnone>
+    <moving label="mugitzen">Erreakzionatu robot bati mugitzen ari bada bakarrik.</moving>
+    <camouflage label="kamuflatuta">Erreakzionatu robot bati kamuflatuta badago bakarrik.</camouflage>
+    <closeby label="gertu">Gertu iragazkiak pertsonaiak gertuko objektuei bakarrik kasu egitea eragiten du. Urruneko objektuak ez dira kontuan hartzen.</closeby>
+    <faraway label="urrun">Erreakzionatu urrun dauden gauzei bakarrik.</faraway>
+
+    <infront label="aurrean">Erreakzionatu robotaren aurrean dauden gauzei bakarrik.</infront>
+    <behind label="atzean">Erreakzionatu robotaren atzean dauden gauzei bakarrik.</behind>
+    <toleft label="ezkerrean">Erreakzionatu robotaren ezkerrean dauden gauzei bakarrik.</toleft>
+    <toright label="eskuinean">Erreakzionatu robotaren eskuinean dauden gauzei bakarrik.</toright>
+    <over label="gorago">Erreakzionatu robota baino gorago dauden gauzei bakarrik.</over>
+    <under label="beherago">Erreakzionatu robota baino beherago dauden gauzei bakarrik.</under>
+
+    <lineofsight label="ikus-lerroa">Lurrak eta hormek sentsorea oztopatzen dute.</lineofsight>
+    
+    <countfew label="gutxi">Erreakzionatu zerbaiten gutxi batzuk bakarrik ikusten dituzunean.</countfew>
+    <countmany label="asko">Erreakzionatu zerbaiten asko ikusten dituzunean bakarrik.</countmany>
+    <clustermany label="multzoa">Erreakzionatu elkarren ondoan pilatutako gauza asko ikusten dituzunean bakarrik.</clustermany>
+    <countany label="edozein" />
+    <leftstick label="E palanka">Erreakzionatu aginteko ezker-palankari. Ona mugitzeko.</leftstick>
+    <rightstick label="S palanka">Erreakzionatu aginteko eskuin-palankari. Ona tiro egiteko.</rightstick>
+    <abutton label="A botoia">Erreakzionatu aginteko A botoiari.</abutton>
+    <bbutton label="B botoia">Erreakzionatu aginteko B botoiari.</bbutton>
+    <xbutton label="X botoia">Erreakzionatu aginteko X botoiari.</xbutton>
+    <ybutton label="Y botoia">Erreakzionatu aginteko Y botoiari.</ybutton>
+    <lefttrigger label="ezk. gatilu">Erreakzionatu aginteko ezker-gatiluari.</lefttrigger>
+    <righttrigger label="esk. gatilu">Erreakzionatu aginteko eskuin-gatiluari.</righttrigger>
+    <lefttrigger_analog label="ezk. gatilu">Erreakzionatu aginteko ezker-gatiluari.</lefttrigger_analog>
+    <righttrigger_analog label="esk. gatilu">Erreakzionatu aginteko eskuin-gatiluari.</righttrigger_analog>
+    <strongly label="gogor">Hauteman seinale edo balio indartsu bat.</strongly>
+    <weakly label="ahul">Hauteman seinale edo balio ahul bat.</weakly>
+    <mouse>
+      <button>
+        <left label="ezkerra">Erreakzionatu saguaren ezkerreko botoiari.</left>
+        <right label="eskuina">Erreakzionatu saguaren eskuineko botoiari.</right>
+      </button>
+      <hover label="gainean">Erreakzionatu sagua objektu edo lurraren gainean jartzean.</hover>
+      <move label="mugitu">Erreakzionatu sagua mugitzean.</move>
+    </mouse>
+    <touch>
+      <gesture>
+        <touching label="ukitzen">Erreakzionatu ukitze aktibo bati (ukipen-pantaila).</touching>
+        <tap label="ukitu">Erreakzionatu ukitze bati (ukipen-pantaila).</tap>
+        <rotate label="biratu">Erreakzionatu biratze-keinuari (ukipen-pantaila).</rotate>
+        <swipe label="pasatu">Erreakzionatu hatza azkar pasatzeko keinuari (ukipen-pantaila).</swipe>
+        <slide label="lerratu">Erreakzionatu lerratze-keinuari (ukipen-pantaila).</slide>
+      </gesture>
+
+      <guiButton>
+        <White label="zuria">Erreakzionatu pantailako botoi ZURIARI. (Aldatzeko, joan munduaren ezarpenetara)</White>
+        <Black label="beltza">Erreakzionatu pantailako botoi BELTZARI. (Aldatzeko, joan munduaren ezarpenetara)</Black>
+        <Grey label="grisa">Erreakzionatu pantailako botoi GRISARI. (Aldatzeko, joan munduaren ezarpenetara)</Grey>
+        <Red label="gorria">Erreakzionatu pantailako botoi GORRIARI. (Aldatzeko, joan munduaren ezarpenetara)</Red>
+        <Green label="berdea">Erreakzionatu pantailako botoi BERDEARI. (Aldatzeko, joan munduaren ezarpenetara)</Green>
+        <Blue label="urdina">Erreakzionatu pantailako botoi URDINARI. (Aldatzeko, joan munduaren ezarpenetara)</Blue>
+        <Orange label="laranja">Erreakzionatu pantailako botoi LARANJARI. (Aldatzeko, joan munduaren ezarpenetara)</Orange>
+        <Yellow label="horia">Erreakzionatu pantailako botoi HORIARI. (Aldatzeko, joan munduaren ezarpenetara)</Yellow>
+        <Purple label="morea">Erreakzionatu pantailako botoi MOREARI. (Aldatzeko, joan munduaren ezarpenetara)</Purple>
+        <Pink label="arrosa">Erreakzionatu pantailako botoi ARROSARI. (Aldatzeko, joan munduaren ezarpenetara)</Pink>
+        <Brown label="marroia">Erreakzionatu pantailako botoi MARROIARI. (Aldatzeko, joan munduaren ezarpenetara)</Brown>
+      </guiButton>
+      
+      <!-- Virtual Controller -->
+
+    </touch>
+    
+    <ArrowKeys label="Geziak">Erreakzionatu teklatuko gezi-teklei.</ArrowKeys>
+    <WASDKeys label="WASD">Erreakzionatu teklatuko WASD teklei.</WASDKeys>
+    <Akey label="A">Erreakzionatu teklatuko A teklari.</Akey>
+    <Bkey label="B">Erreakzionatu teklatuko B teklari.</Bkey>
+    <Ckey label="C">Erreakzionatu teklatuko C teklari.</Ckey>
+    <Dkey label="D">Erreakzionatu teklatuko D teklari.</Dkey>
+    <Ekey label="E">Erreakzionatu teklatuko E teklari.</Ekey>
+    <Fkey label="F">Erreakzionatu teklatuko F teklari.</Fkey>
+    <Gkey label="G">Erreakzionatu teklatuko G teklari.</Gkey>
+    <Hkey label="H">Erreakzionatu teklatuko H teklari.</Hkey>
+    <Ikey label="I">Erreakzionatu teklatuko I teklari.</Ikey>
+    <Jkey label="J">Erreakzionatu teklatuko J teklari.</Jkey>
+    <Kkey label="K">Erreakzionatu teklatuko K teklari.</Kkey>
+    <Lkey label="L">Erreakzionatu teklatuko L teklari.</Lkey>
+    <Mkey label="M">Erreakzionatu teklatuko M teklari.</Mkey>
+    <Nkey label="N">Erreakzionatu teklatuko N teklari.</Nkey>
+    <Okey label="O">Erreakzionatu teklatuko O teklari.</Okey>
+    <Pkey label="P">Erreakzionatu teklatuko P teklari.</Pkey>
+    <Qkey label="Q">Erreakzionatu teklatuko Q teklari.</Qkey>
+    <Rkey label="R">Erreakzionatu teklatuko R teklari.</Rkey>
+    <Skey label="S">Erreakzionatu teklatuko S teklari.</Skey>
+    <Tkey label="T">Erreakzionatu teklatuko T teklari.</Tkey>
+    <Ukey label="U">Erreakzionatu teklatuko U teklari.</Ukey>
+    <Vkey label="V">Erreakzionatu teklatuko V teklari.</Vkey>
+    <Wkey label="W">Erreakzionatu teklatuko W teklari.</Wkey>
+    <Xkey label="X">Erreakzionatu teklatuko X teklari.</Xkey>
+    <Ykey label="Y">Erreakzionatu teklatuko Y teklari.</Ykey>
+    <Zkey label="Z">Erreakzionatu teklatuko Z teklari.</Zkey>
+    <D0key label="0">Erreakzionatu teklatuko 0 teklari.</D0key>
+    <D1key label="1">Erreakzionatu teklatuko 1 teklari.</D1key>
+    <D2key label="2">Erreakzionatu teklatuko 2 teklari.</D2key>
+    <D3key label="3">Erreakzionatu teklatuko 3 teklari.</D3key>
+    <D4key label="4">Erreakzionatu teklatuko 4 teklari.</D4key>
+    <D5key label="5">Erreakzionatu teklatuko 5 teklari.</D5key>
+    <D6key label="6">Erreakzionatu teklatuko 6 teklari.</D6key>
+    <D7key label="7">Erreakzionatu teklatuko 7 teklari.</D7key>
+    <D8key label="8">Erreakzionatu teklatuko 8 teklari.</D8key>
+    <D9key label="9">Erreakzionatu teklatuko 9 teklari.</D9key>
+    <Spacekey label="Space">Erreakzionatu teklatuko Space teklari.</Spacekey>
+    <PageUpkey label="PageUp">Erreakzionatu teklatuko PageUp teklari.</PageUpkey>
+    <PageDownkey label="PageDown">Erreakzionatu teklatuko PageDown teklari.</PageDownkey>
+    <Endkey label="End">Erreakzionatu teklatuko End teklari.</Endkey>
+    <Leftkey label="Ezkerra">Erreakzionatu teklatuko ezker-gezi teklari.</Leftkey>
+    <Upkey label="Gora">Erreakzionatu teklatuko gora-gezi teklari.</Upkey>
+    <Rightkey label="Eskuina">Erreakzionatu teklatuko eskuin-gezi teklari.</Rightkey>
+    <Downkey label="Behera">Erreakzionatu teklatuko behera-gezi teklari.</Downkey>
+    <Insertkey label="Insert">Erreakzionatu teklatuko Insert teklari.</Insertkey>
+    <Deletekey label="Delete">Erreakzionatu teklatuko Delete teklari.</Deletekey>
+    <LeftWindowskey label="LeftWindows">Erreakzionatu teklatuko LeftWindows teklari.</LeftWindowskey>
+    <RightWindowskey label="RightWindows">Erreakzionatu teklatuko RightWindows teklari.</RightWindowskey>
+    <Multiplykey label="*">Erreakzionatu teklatuko biderketa (*) teklari.</Multiplykey>
+    <Addkey label="+">Erreakzionatu teklatuko batuketa (+) teklari.</Addkey>
+    <Subtractkey label="-">Erreakzionatu teklatuko kenketa (-) teklari.</Subtractkey>
+    <Decimalkey label=".">Erreakzionatu teklatuko hamartarren (.) teklari.</Decimalkey>
+    <Dividekey label="/">Erreakzionatu teklatuko zatiketa (/) teklari.</Dividekey>
+    <LeftShiftkey label="LeftShift">Erreakzionatu teklatuko LeftShift teklari.</LeftShiftkey>
+    <RightShiftkey label="RightShift">Erreakzionatu teklatuko RightShift teklari.</RightShiftkey>
+    <LeftControlkey label="LeftControl">Erreakzionatu teklatuko LeftControl teklari.</LeftControlkey>
+    <RightControlkey label="RightControl">Erreakzionatu teklatuko RightControl teklari.</RightControlkey>
+    <LeftAltkey label="LeftAlt">Erreakzionatu teklatuko LeftAlt teklari.</LeftAltkey>
+    <RightAltkey label="RightAlt">Erreakzionatu teklatuko RightAlt teklari.</RightAltkey>
+    <OemSemicolonkey label=";">Erreakzionatu teklatuko puntu eta koma (;) teklari.</OemSemicolonkey>
+    <OemPluskey label="+">Erreakzionatu teklatuko plus (+) teklari.</OemPluskey>
+    <OemCommakey label=",">Erreakzionatu teklatuko koma (,) teklari.</OemCommakey>
+    <OemMinuskey label="-">Erreakzionatu teklatuko minus (-) teklari.</OemMinuskey>
+    <OemPeriodkey label=".">Erreakzionatu teklatuko puntu (.) teklari.</OemPeriodkey>
+    <OemQuestionkey label="?">Erreakzionatu teklatuko galdera-ikur (?) teklari.</OemQuestionkey>
+    <OemTildekey label="~">Erreakzionatu teklatuko tilde (~) teklari.</OemTildekey>
+    <OemOpenBracketskey label="[">Erreakzionatu teklatuko ireki kortxetea ([) teklari.</OemOpenBracketskey>
+    <OemPipekey label="|">Erreakzionatu teklatuko barra bertikal (|) teklari.</OemPipekey>
+    <OemCloseBracketskey label="]">Erreakzionatu teklatuko itxi kortxetea (]) teklari.</OemCloseBracketskey>
+    <OemQuoteskey label="&quot;">Erreakzionatu teklatuko komatxo (") teklari.</OemQuoteskey>
+    <OemBackslashkey label="\">Erreakzionatu teklatuko alderantzizko barra (\) teklari.</OemBackslashkey>
+    <F1key label="F1">Erreakzionatu teklatuko F1 teklari.</F1key>
+    <F2key label="F2">Erreakzionatu teklatuko F2 teklari.</F2key>
+    <F3key label="F3">Erreakzionatu teklatuko F3 teklari.</F3key>
+    <F4key label="F4">Erreakzionatu teklatuko F4 teklari.</F4key>
+    <F5key label="F5">Erreakzionatu teklatuko F5 teklari.</F5key>
+    <F6key label="F6">Erreakzionatu teklatuko F6 teklari.</F6key>
+    <F7key label="F7">Erreakzionatu teklatuko F7 teklari.</F7key>
+    <F8key label="F8">Erreakzionatu teklatuko F8 teklari.</F8key>
+    <F9key label="F9">Erreakzionatu teklatuko F9 teklari.</F9key>
+    <F10key label="F10">Erreakzionatu teklatuko F10 teklari.</F10key>
+    <F11key label="F11">Erreakzionatu teklatuko F11 teklari.</F11key>
+    <F12key label="F12">Erreakzionatu teklatuko F12 teklari.</F12key>
+    <Shiftkey label="Shift">Erreakzionatu teklatuko edozein Shift teklari.</Shiftkey>
+    <Controlkey label="Control">Erreakzionatu teklatuko edozein Control teklari.</Controlkey>
+    <Altkey label="Alt">Erreakzionatu teklatuko edozein Alt teklari.</Altkey>
+    <Windowskey label="Windows">Erreakzionatu teklatuko edozein Windows teklari.</Windowskey>
+    <player1 label="1. jokalaria">Erreakzionatu 1. jokalariaren aginteari bakarrik. Lehenespenez, edozeini.</player1>
+    <player2 label="2. jokalaria">Erreakzionatu 2. jokalariaren aginteari bakarrik. Lehenespenez, edozeini.</player2>
+    <player3 label="3. jokalaria">Erreakzionatu 3. jokalariaren aginteari bakarrik. Lehenespenez, edozeini.</player3>
+    <player4 label="4. jokalaria">Erreakzionatu 4. jokalariaren aginteari bakarrik. Lehenespenez, edozeini.</player4>
+    <terrain label="mota">Erreakzionatu lur mota jakin bati.</terrain>
+    <water label="mota">Erreakzionatu ur mota jakin bati.</water>
+    <eighthsecond label="segundo">Segundo 1/8. Batu besteekin denbora luzeagoak lortzeko.</eighthsecond>
+    <quartersecond label="segundo">Segundo 1/4. Batu besteekin denbora luzeagoak lortzeko.</quartersecond>
+    <_01second label="segundo">1 segundo. Batu besteekin denbora luzeagoak lortzeko.</_01second>
+    <_02seconds label="segundo">2 segundo. Batu besteekin denbora luzeagoak lortzeko.</_02seconds>
+    <_03seconds label="segundo">3 segundo. Batu besteekin denbora luzeagoak lortzeko.</_03seconds>
+    <_04seconds label="segundo">4 segundo. Batu besteekin denbora luzeagoak lortzeko.</_04seconds>
+    <_05seconds label="segundo">5 segundo. Batu besteekin denbora luzeagoak lortzeko.</_05seconds>
+    <_10seconds label="segundo">10 segundo. Batu besteekin denbora luzeagoak lortzeko.</_10seconds>
+    <_20seconds label="segundo">20 segundo. Batu besteekin denbora luzeagoak lortzeko.</_20seconds>
+    <_30seconds label="segundo">30 segundo. Batu besteekin denbora luzeagoak lortzeko.</_30seconds>
+    <_60seconds label="segundo">60 segundo. Batu besteekin denbora luzeagoak lortzeko.</_60seconds>
+    <_000point label="puntu">0 puntu.</_000point>
+    <_001point label="puntu">1 puntu. Batu besteekin kopuru handiagoak lortzeko.</_001point>
+    <_002points label="puntu">2 puntu. Batu besteekin kopuru handiagoak lortzeko.</_002points>
+    <_003points label="puntu">3 puntu. Batu besteekin kopuru handiagoak lortzeko.</_003points>
+    <_004points label="puntu">4 puntu. Batu besteekin kopuru handiagoak lortzeko.</_004points>
+    <_005points label="puntu">5 puntu. Batu besteekin kopuru handiagoak lortzeko.</_005points>
+    <_010points label="puntu">10 puntu. Batu besteekin kopuru handiagoak lortzeko.</_010points>
+    <_020points label="puntu">20 puntu. Batu besteekin kopuru handiagoak lortzeko.</_020points>
+    <_050points label="puntu">50 puntu. Batu besteekin kopuru handiagoak lortzeko.</_050points>
+    <_100points label="puntu">100 puntu. Batu besteekin kopuru handiagoak lortzeko.</_100points>
+    <random label="ausazko">Sortu ausazko zenbaki bat zenbaki-fitxak erabiliz. Adibidez, Ausazko - 5 aukerak 0 eta 5 arteko zenbaki bat sortzen du.</random>
+    <percent label="ehuneko">Hartu beste zenbaki baten ehuneko bat. Adibidez, % 50 Gorri aukerak puntuazio gorriaren erdia emango dizu.</percent>
+    <scorebucket>
+      <color>
+        <white label="zuria">Puntuazio zuria egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</white>
+        <black label="beltza">Puntuazio beltza egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</black>
+        <grey label="grisa">Puntuazio grisa egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</grey>
+        <red label="gorria">Puntuazio gorria egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</red>
+        <green label="berdea">Puntuazio berdea egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</green>
+        <blue label="urdina">Puntuazio urdina egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</blue>
+        <orange label="laranja">Puntuazio laranja egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</orange>
+        <yellow label="horia">Puntuazio horia egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</yellow>
+        <purple label="morea">Puntuazio morea egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</purple>
+        <pink label="arrosa">Puntuazio arrosa egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</pink>
+        <brown label="marroia">Puntuazio marroia egiaztatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</brown>
+      </color>
+      <letter>
+        <a label="A puntuak">'A' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</a>
+        <b label="B puntuak">'B' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</b>
+        <c label="C puntuak">'C' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</c>
+        <d label="D puntuak">'D' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</d>
+        <e label="E puntuak">'E' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</e>
+        <f label="F puntuak">'F' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</f>
+        <g label="G puntuak">'G' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</g>
+        <h label="H puntuak">'H' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</h>
+        <i label="I puntuak">'I' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</i>
+        <j label="J puntuak">'J' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</j>
+        <k label="K puntuak">'K' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</k>
+        <l label="L puntuak">'L' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</l>
+        <m label="M puntuak">'M' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</m>
+        <n label="N puntuak">'N' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</n>
+        <o label="O puntuak">'O' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</o>
+        <p label="P puntuak">'P' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</p>
+        <q label="Q puntuak">'Q' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</q>
+        <r label="R puntuak">'R' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</r>
+        <s label="S puntuak">'S' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</s>
+        <t label="T puntuak">'T' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</t>
+        <u label="U puntuak">'U' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</u>
+        <v label="V puntuak">'V' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</v>
+        <w label="W puntuak">'W' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</w>
+        <x label="X puntuak">'X' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</x>
+        <y label="Y puntuak">'Y' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</y>
+        <z label="Z puntuak">'Z' puntuazioa, munduko pertsonaia guztiek partekatzen dutena.</z>
+      </letter>
+      <local>
+        <a label="a puntuak">'a' puntuazioa, pertsonaia honena bakarrik.</a>
+        <b label="b puntuak">'b' puntuazioa, pertsonaia honena bakarrik.</b>
+        <c label="c puntuak">'c' puntuazioa, pertsonaia honena bakarrik.</c>
+        <d label="d puntuak">'d' puntuazioa, pertsonaia honena bakarrik.</d>
+        <e label="e puntuak">'e' puntuazioa, pertsonaia honena bakarrik.</e>
+        <f label="f puntuak">'f' puntuazioa, pertsonaia honena bakarrik.</f>
+        <g label="g puntuak">'g' puntuazioa, pertsonaia honena bakarrik.</g>
+        <h label="h puntuak">'h' puntuazioa, pertsonaia honena bakarrik.</h>
+        <i label="i puntuak">'i' puntuazioa, pertsonaia honena bakarrik.</i>
+        <j label="j puntuak">'j' puntuazioa, pertsonaia honena bakarrik.</j>
+        <k label="k puntuak">'k' puntuazioa, pertsonaia honena bakarrik.</k>
+        <l label="l puntuak">'l' puntuazioa, pertsonaia honena bakarrik.</l>
+        <m label="m puntuak">'m' puntuazioa, pertsonaia honena bakarrik.</m>
+        <n label="n puntuak">'n' puntuazioa, pertsonaia honena bakarrik.</n>
+        <o label="o puntuak">'o' puntuazioa, pertsonaia honena bakarrik.</o>
+        <p label="p puntuak">'p' puntuazioa, pertsonaia honena bakarrik.</p>
+        <q label="q puntuak">'q' puntuazioa, pertsonaia honena bakarrik.</q>
+        <r label="r puntuak">'r' puntuazioa, pertsonaia honena bakarrik.</r>
+        <s label="s puntuak">'s' puntuazioa, pertsonaia honena bakarrik.</s>
+        <t label="t puntuak">'t' puntuazioa, pertsonaia honena bakarrik.</t>
+        <u label="u puntuak">'u' puntuazioa, pertsonaia honena bakarrik.</u>
+        <v label="v puntuak">'v' puntuazioa, pertsonaia honena bakarrik.</v>
+        <w label="w puntuak">'w' puntuazioa, pertsonaia honena bakarrik.</w>
+        <x label="x puntuak">'x' puntuazioa, pertsonaia honena bakarrik.</x>
+        <y label="y puntuak">'y' puntuazioa, pertsonaia honena bakarrik.</y>
+        <z label="z puntuak">'z' puntuazioa, pertsonaia honena bakarrik.</z>
+      </local>
+    </scorebucket>
+    <scoretrigger label="abiarazlea" />
+    <timertrigger label="abiarazlea" />
+    <scoreis label="da" />
+    <scoreequals label="berdin">Erreakzionatu puntuazio bat zenbaki jakin baten berdina denean.</scoreequals>
+    <scorenotequals label="ez berdin">Erreakzionatu puntuazio bat zenbaki jakin baten berdina ez denean.</scorenotequals>
+    <scoreabove label="gainetik">Erreakzionatu puntuazio bat zenbaki jakin bat gainditzen duenean.</scoreabove>
+    <scorebelow label="azpitik">Erreakzionatu puntuazio bat zenbaki jakin baten azpitik jaisten denean.</scorebelow>
+    <scoregteq label="&gt;=">Erreakzionatu puntuazio bat zenbaki jakin baten berdina denean edo hura gainditzen duenean.</scoregteq>
+    <scorelteq label="&lt;=">Erreakzionatu puntuazio bat zenbaki jakin baten berdina denean edo haren azpitik jaisten denean.</scorelteq>
+    <health label="osasuna">Pertsonaiak dituen osasun-puntuak.</health>
+    <healthis label="da" />
+    <healthabove label="gainetik">Erreakzionatu osasuna zenbaki jakin bat gainditzen duenean.</healthabove>
+    <healthbelow label="azpitik">Erreakzionatu osasuna zenbaki jakin baten azpitik jaisten denean.</healthbelow>
+    <maxhealth label="gehienezko osasuna">Pertsonaiak izan ditzakeen gehienezko osasun-puntuak.</maxhealth>
+
+    <settings>
+      <maxhealth label="gehienezko osasuna">Pertsonaiak izan ditzakeen gehienezko osasun-puntuak.</maxhealth>
+      <blipdamage label="tirotxoen kaltea">Tirotxoek eragindako kaltea.</blipdamage>
+      <missiledamage label="misilen kaltea">Misilek eragindako kaltea.</missiledamage>
+    </settings>
+
+    <direction>
+      <up label="gora">Erreakzionatu joko-palanka gorantz bultzatzean.</up>
+      <right label="eskuina">Erreakzionatu joko-palanka eskuinerantz bultzatzean.</right>
+      <down label="behera">Erreakzionatu joko-palanka beherantz bultzatzean.</down>
+      <left label="ezkerra">Erreakzionatu joko-palanka ezkerrerantz bultzatzean.</left>
+      <clockwise label="eskuina">Erreakzionatu erlojuaren noranzkoko biratze-keinuari.</clockwise>
+      <counterclockwise label="ezkerra">Erreakzionatu erlojuaren kontrako biratze-keinuari.</counterclockwise>
+    </direction>
+    <not label="ez">Erreakzionatu NOIZ baldintza betetzen ez denean.</not>
+  </filter>
+  <selector>
+    <closest label="hurbilena" />
+    <objectrelative label="erlatibo" />
+    <towardclosest label="aldera">Mugitu erreakzionatzen ari zaren gauzaren aldera.</towardclosest>
+    <awayfromall label="urrundu">Urrundu erreakzionatzen ari zaren gauzatik.</awayfromall>
+    <avoidall label="saihestu">Saihestu erreakzionatzen ari zaren gauza, distantzia bat mantenduz.</avoidall>
+    <wander label="noraezean">Ibili noraezean, norabide bat ausaz aukeratuz. Erabilgarria programaren azken lerro gisa, pertsonaia mugi dadin ezeren atzetik ez dabilenean.</wander>
+    <cruise label="zuzen">Mugitu une honetan begira zauden norabidean.</cruise>
+    <circle label="zirkuluan" />
+    <spin label="biratu">Biratu lekutik mugitu gabe.</spin>
+    <forward label="aurrera" />
+    <hiddenturn label="biratu" />
+    <escape label="alde egin" />
+    <followwaypoints label="bidean">Mugitu kolore jakin bateko bide batean. Lehenespenez, edozein bidetan.</followwaypoints>
+    <moveupdown label="gora/behera">Mugitu gora eta behera.</moveupdown>
+    <moveup label="gora">Mugitu gorantz.</moveup>
+    <movedown label="behera">Mugitu beherantz.</movedown>
+    <moveleftright label="biratu">Mugitu ezkerrera edo eskuinera.</moveleftright>
+  </selector>
+  <modifier>
+    <player>
+      <_1 label="1. jokalaria" />
+      <_2 label="2. jokalaria" />
+      <_3 label="3. jokalaria" />
+      <_4 label="4. jokalaria" />
+    </player>
+    <reset>
+      <world label="mundua">Jokoa berrabiarazten du, puntu-markagailua izan ezik.</world>
+      <score label="puntuak">Puntu-markagailua berrezartzen du, edo puntuazio bakar bat kolore bat ematen baduzu.</score>
+      <expression label="adierazpena">Pertsonaiaren adierazpena berrezartzen du.</expression>
+      <glow label="distira">Pertsonaiaren distira berrezartzen du.</glow>
+      <health label="osasuna">Pertsonaiaren osasuna berrezartzen du.</health>
+    </reset>
+    <projectile>
+      <blip label="tirotxoa">Tirotxoak segidan jaurtitzen diren jaurtigaiak dira, misilak baino arinagoak.</blip>
+      <missile label="misila">Misilak handiak eta ez oso azkarrak dira, baina helburuari jarraitzeko bezain azkarrak buruz!</missile>
+    </projectile>
+    <slowly label="poliki">Mugitu polikiago. Erabili hainbat aldiz are polikiago mugitzeko.</slowly>
+    <quickly label="azkar">Mugitu azkarrago. Erabili hainbat aldiz are azkarrago mugitzeko.</quickly>
+    <speednormally label="normal">Mugitu normal. Aukerakoa.</speednormally>
+    <weakly label="ahul">Egin hau ohi baino ahulago.</weakly>
+    <strongly label="gogor">Egin hau ohi baino gogorrago.</strongly>
+    <strengthnormally label="normal">Egin hau indar normalez. Aukerakoa.</strengthnormally>
+    <angle>
+      <low label="baxu">Egin hau ohi baino ahulago.</low>
+      <high label="altu">Egin hau ohi baino gogorrago.</high>
+    </angle>
+    <turnleft label="ezkerra" />
+    <turnright label="eskuina" />
+    <turntoward label="aldera" />
+    <turnforward label="aurrera">Adierazten du mugimenduak ez duela begirada-norabidea zehaztu behar.</turnforward>
+    <pitchup label="gora" />
+    <pitchdown label="behera" />
+    <forward label="aurrera">Pertsonaia begira dagoen norabidea.</forward>
+    <north label="iparra" />
+    <east label="ekialdea" />
+    <south label="hegoa" />
+    <west label="mendebaldea" />
+    <up label="gora" />
+    <down label="behera" />
+    <distance>
+      <near label="hurbil">Egin pertsonaiak helburua hurbilagotik inguratu dezan.</near>
+      <far label="urrun">Egin pertsonaiak helburua zirkulu handiago batean inguratu dezan.</far>
+    </distance>
+    <objecticeberg label="izeberga">Sortu izeberg bat.</objecticeberg>
+    <objectrock label="arroka">Sortu arroka bat.</objectrock>
+    <objectrockLowValue label="arroka">Sortu arroka igneo bat.</objectrockLowValue>
+    <objectrockHighValue label="arroka">Sortu arroka sedimentario bat.</objectrockHighValue>
+    <objectfruit label="sagarra">Sortu sagar bat.</objectfruit>
+    <objectinkjet label="tinta-hodeia">Sortu tinta-hodei bat.</objectinkjet>
+    <objectstar label="izarra">Sortu izar bat.</objectstar>
+    <objectcoin label="txanpona">Sortu txanpon bat.</objectcoin>
+    <objectheart label="bihotza">Sortu bihotz bat.</objectheart>
+  </modifier>
+  <modifer>
+    <objectsoccerball label="pilota">Sortu futbol-baloi bat.</objectsoccerball>
+    <objectbullet label="munizioa">Sortu munizioa.</objectbullet>
+  </modifer>
+  <modifier>
+    <taska label="1. orria">Aldatu 1. orrira edo txertatu.</taska>
+    <taskb label="2. orria">Aldatu 2. orrira edo txertatu.</taskb>
+    <taskc label="3. orria">Aldatu 3. orrira edo txertatu.</taskc>
+    <taskd label="4. orria">Aldatu 4. orrira edo txertatu.</taskd>
+    <taske label="5. orria">Aldatu 5. orrira edo txertatu.</taske>
+    <taskf label="6. orria">Aldatu 6. orrira edo txertatu.</taskf>
+    <taskg label="7. orria">Aldatu 7. orrira edo txertatu.</taskg>
+    <taskh label="8. orria">Aldatu 8. orrira edo txertatu.</taskh>
+    <taski label="9. orria">Aldatu 9. orrira edo txertatu.</taski>
+    <taskj label="10. orria">Aldatu 10. orrira edo txertatu.</taskj>
+    <taskk label="11. orria">Aldatu 11. orrira edo txertatu.</taskk>
+    <taskl label="12. orria">Aldatu 12. orrira edo txertatu.</taskl>
+    <expresshappy label="pozik">Jokatu pozik.</expresshappy>
+    <expresssad label="triste">Jokatu triste.</expresssad>
+    <expressangry label="HASERRE">Jokatu haserre.</expressangry>
+    <expresscrazy label="ZoRo">Jokatu zoro.</expresscrazy>
+    <expresshearts label="bihotzak">Erakutsi bihotzak.</expresshearts>
+    <expressflowers label="loreak">Erakutsi loreak.</expressflowers>
+    <expressstars label="izarrak">Erakutsi izarrak.</expressstars>
+    <expressswear label="biraoak">Erakutsi komikietako biraoak.</expressswear>
+    <expressnone label="ezer ez">Jokatu normal eta utzi ezer erakusteari.</expressnone>
+    <_000point label="puntu">0 puntu. Kolore bat ere zehaztu dezakezu.</_000point>
+    <_001point label="puntu">1 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_001point>
+    <_002points label="puntu">2 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_002points>
+    <_003points label="puntu">3 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_003points>
+    <_004points label="puntu">4 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_004points>
+    <_005points label="puntu">5 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_005points>
+    <_010points label="puntu">10 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_010points>
+    <_020points label="puntu">20 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_020points>
+    <_050points label="puntu">50 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_050points>
+    <_100points label="puntu">100 puntu. Erabili hainbat zenbaki desberdin batzeko. Kolore bat ere zehaztu dezakezu.</_100points>
+    <random label="ausazko">Sortu ausazko zenbaki bat zenbaki-fitxak erabiliz. Adibidez, Ausazko - 5 aukerak 0 eta 5 arteko zenbaki bat sortzen du.</random>
+    <percent label="ehuneko">Hartu beste zenbaki baten ehuneko bat. Adibidez, % 50 Gorri aukerak puntuazio gorriaren erdia emango dizu.</percent>
+    <health label="osasuna">Pertsonaiak dituen osasun-puntuak.</health>
+    <maxhealth label="gehienezko osasuna">Pertsonaiak izan ditzakeen gehienezko osasun-puntuak.</maxhealth>
+    <teama label="A taldea" />
+    <teamb label="B taldea" />
+    <payloadzap label="zorabiatu">Helburua segundo batzuez zorabiatzen du.</payloadzap>
+    <payloadpop label="KO">Helburua lokartu egiten du, beste norbaitek haren osasuna berrezarri arte.</payloadpop>
+    <payloadsquash label="zapaldu">Zapaldu helburua.</payloadsquash>
+    <payloadboom label="danba">Egin helburua desagertzea leherketa batez.</payloadboom>
+    <payloadvanish label="desagerrarazi">Egin helburua isilik desagertzea.</payloadvanish>
+    <black label="beltza" />
+    <grey label="grisa" />
+    <white label="zuria" />
+    <red label="gorria" />
+    <orange label="laranja" />
+    <yellow label="horia" />
+    <green label="berdea" />
+    <blue label="urdina" />
+    <purple label="morea" />
+    <pink label="arrosa" />
+    <brown label="marroia" />
+    <glowoff label="itzali">Itzali distira guztiak.</glowoff>
+    <colorrandom label="ausazko">Aukeratu ausazko kolore bat.</colorrandom>
+    <path>
+      <black label="bide beltza" />
+      <grey label="bide grisa" />
+      <white label="bide zuria" />
+      <red label="bide gorria" />
+      <orange label="bide laranja" />
+      <yellow label="bide horia" />
+      <green label="bide berdea" />
+      <blue label="bide urdina" />
+      <purple label="bide morea" />
+      <pink label="bide arrosa" />
+      <brown label="bide marroia" />
+    </path>
+    <scorebucket>
+      <color>
+        <white label="zuria">Puntuazio zuria aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</white>
+        <black label="beltza">Puntuazio beltza aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</black>
+        <grey label="grisa">Puntuazio grisa aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</grey>
+        <red label="gorria">Puntuazio gorria aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</red>
+        <green label="berdea">Puntuazio berdea aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</green>
+        <blue label="urdina">Puntuazio urdina aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</blue>
+        <orange label="laranja">Puntuazio laranja aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</orange>
+        <yellow label="horia">Puntuazio horia aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</yellow>
+        <purple label="morea">Puntuazio morea aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</purple>
+        <pink label="arrosa">Puntuazio arrosa aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</pink>
+        <brown label="marroia">Puntuazio marroia aldatzen du; lehenespenez markagailuan agertzen da. (Aldatzeko, joan munduaren ezarpenetara.)</brown>
+      </color>
+      <letter>
+        <a label="A puntuak">'A' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</a>
+        <b label="B puntuak">'B' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</b>
+        <c label="C puntuak">'C' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</c>
+        <d label="D puntuak">'D' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</d>
+        <e label="E puntuak">'E' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</e>
+        <f label="F puntuak">'F' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</f>
+        <g label="G puntuak">'G' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</g>
+        <h label="H puntuak">'H' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</h>
+        <i label="I puntuak">'I' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</i>
+        <j label="J puntuak">'J' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</j>
+        <k label="K puntuak">'K' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</k>
+        <l label="L puntuak">'L' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</l>
+        <m label="M puntuak">'M' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</m>
+        <n label="N puntuak">'N' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</n>
+        <o label="O puntuak">'O' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</o>
+        <p label="P puntuak">'P' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</p>
+        <q label="Q puntuak">'Q' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</q>
+        <r label="R puntuak">'R' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</r>
+        <s label="S puntuak">'S' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</s>
+        <t label="T puntuak">'T' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</t>
+        <u label="U puntuak">'U' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</u>
+        <v label="V puntuak">'V' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</v>
+        <w label="W puntuak">'W' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</w>
+        <x label="X puntuak">'X' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</x>
+        <y label="Y puntuak">'Y' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</y>
+        <z label="Z puntuak">'Z' puntuazioa aldatzen du; munduko pertsonaia guztiek partekatzen dute.</z>
+      </letter>
+      <local>
+        <a label="a puntuak">'a' puntuazioa, pertsonaia honena bakarrik.</a>
+        <b label="b puntuak">'b' puntuazioa, pertsonaia honena bakarrik.</b>
+        <c label="c puntuak">'c' puntuazioa, pertsonaia honena bakarrik.</c>
+        <d label="d puntuak">'d' puntuazioa, pertsonaia honena bakarrik.</d>
+        <e label="e puntuak">'e' puntuazioa, pertsonaia honena bakarrik.</e>
+        <f label="f puntuak">'f' puntuazioa, pertsonaia honena bakarrik.</f>
+        <g label="g puntuak">'g' puntuazioa, pertsonaia honena bakarrik.</g>
+        <h label="h puntuak">'h' puntuazioa, pertsonaia honena bakarrik.</h>
+        <i label="i puntuak">'i' puntuazioa, pertsonaia honena bakarrik.</i>
+        <j label="j puntuak">'j' puntuazioa, pertsonaia honena bakarrik.</j>
+        <k label="k puntuak">'k' puntuazioa, pertsonaia honena bakarrik.</k>
+        <l label="l puntuak">'l' puntuazioa, pertsonaia honena bakarrik.</l>
+        <m label="m puntuak">'m' puntuazioa, pertsonaia honena bakarrik.</m>
+        <n label="n puntuak">'n' puntuazioa, pertsonaia honena bakarrik.</n>
+        <o label="o puntuak">'o' puntuazioa, pertsonaia honena bakarrik.</o>
+        <p label="p puntuak">'p' puntuazioa, pertsonaia honena bakarrik.</p>
+        <q label="q puntuak">'q' puntuazioa, pertsonaia honena bakarrik.</q>
+        <r label="r puntuak">'r' puntuazioa, pertsonaia honena bakarrik.</r>
+        <s label="s puntuak">'s' puntuazioa, pertsonaia honena bakarrik.</s>
+        <t label="t puntuak">'t' puntuazioa, pertsonaia honena bakarrik.</t>
+        <u label="u puntuak">'u' puntuazioa, pertsonaia honena bakarrik.</u>
+        <v label="v puntuak">'v' puntuazioa, pertsonaia honena bakarrik.</v>
+        <w label="w puntuak">'w' puntuazioa, pertsonaia honena bakarrik.</w>
+        <x label="x puntuak">'x' puntuazioa, pertsonaia honena bakarrik.</x>
+        <y label="y puntuak">'y' puntuazioa, pertsonaia honena bakarrik.</y>
+        <z label="z puntuak">'z' puntuazioa, pertsonaia honena bakarrik.</z>
+      </local>
+    </scorebucket>
+    <me label="ni">Aplikatu ekintza programa exekutatzen ari den robotari.</me>
+    <it label="hura">Aplikatu ekintza helburu-objektuari.</it>
+    <any label="edozein">Edozein soinu.</any>
+
+    <settings>
+      <maxhealth label="gehienezko osasuna">Pertsonaiak izan ditzakeen gehienezko osasun-puntuak.</maxhealth>
+      <blipdamage label="tirotxoen kaltea">Tirotxoek eragindako kaltea.</blipdamage>
+      <missiledamage label="misilen kaltea">Misilek eragindako kaltea.</missiledamage>
+    </settings>
+
+    <event>
+      <any label="gertaera">Edozein soinu.</any>
+      <silly>
+        <any label="barregarri">Edozein soinu barregarri.</any>
+        <bang label="bang">Komikietako 'bang' soinua.</bang>
+        <pow label="pow">Komikietako 'pow' soinua.</pow>
+      </silly>
+      <explode>
+        <any label="leherketa">Edozein leherketa-soinu.</any>
+        <A label="danba A">Leherketa-soinu bat.</A>
+        <B label="danba B">Leherketa-soinu bat.</B>
+        <C label="danba C">Leherketa-soinu bat.</C>
+        <D label="danba D">Leherketa-soinu bat.</D>
+        <E label="danba E">Leherketa-soinu bat.</E>
+      </explode>
+      <musical>
+        <any label="musika-nota">Edozein musika-soinu.</any>
+        <glock>
+          <any label="glock">Edozein Glockenspiel soinu.</any>
+        </glock>
+        <glock01 label="C glock">Glockenspiel tonu bat.</glock01>
+        <glock02 label="C# glock">Glockenspiel tonu bat.</glock02>
+        <glock03 label="D glock">Glockenspiel tonu bat.</glock03>
+        <glock04 label="D# glock">Glockenspiel tonu bat.</glock04>
+        <glock05 label="E glock">Glockenspiel tonu bat.</glock05>
+        <glock06 label="F glock">Glockenspiel tonu bat.</glock06>
+        <glock07 label="F# glock">Glockenspiel tonu bat.</glock07>
+        <glock08 label="G glock">Glockenspiel tonu bat.</glock08>
+        <glock09 label="G# glock">Glockenspiel tonu bat.</glock09>
+        <glock10 label="A glock">Glockenspiel tonu bat.</glock10>
+        <glock11 label="A# glock">Glockenspiel tonu bat.</glock11>
+        <glock12 label="B glock">Glockenspiel tonu bat.</glock12>
+        <gong>
+          <any label="gong">Edozein gong soinu.</any>
+        </gong>
+        <gong01 label="C gong">Gong tonu bat.</gong01>
+        <gong02 label="C# gong">Gong tonu bat.</gong02>
+        <gong03 label="D gong">Gong tonu bat.</gong03>
+        <gong04 label="D# gong">Gong tonu bat.</gong04>
+        <gong05 label="E gong">Gong tonu bat.</gong05>
+        <gong06 label="F gong">Gong tonu bat.</gong06>
+        <gong07 label="F# gong">Gong tonu bat.</gong07>
+        <gong08 label="G gong">Gong tonu bat.</gong08>
+        <gong09 label="G# gong">Gong tonu bat.</gong09>
+        <gong10 label="A gong">Gong tonu bat.</gong10>
+        <gong11 label="A# gong">Gong tonu bat.</gong11>
+        <gong12 label="B gong">Gong tonu bat.</gong12>
+        <saw>
+          <any label="zerra">Edozein zerra-hortz uhinen soinu.</any>
+        </saw>
+        <saw01 label="C zerra">Zerra-hortz uhinaren tonu bat.</saw01>
+        <saw02 label="C# zerra">Zerra-hortz uhinaren tonu bat.</saw02>
+        <saw03 label="D zerra">Zerra-hortz uhinaren tonu bat.</saw03>
+        <saw04 label="D# zerra">Zerra-hortz uhinaren tonu bat.</saw04>
+        <saw05 label="E zerra">Zerra-hortz uhinaren tonu bat.</saw05>
+        <saw06 label="F zerra">Zerra-hortz uhinaren tonu bat.</saw06>
+        <saw07 label="F# zerra">Zerra-hortz uhinaren tonu bat.</saw07>
+        <saw08 label="G zerra">Zerra-hortz uhinaren tonu bat.</saw08>
+        <saw09 label="G# zerra">Zerra-hortz uhinaren tonu bat.</saw09>
+        <saw10 label="A zerra">Zerra-hortz uhinaren tonu bat.</saw10>
+        <saw11 label="A# zerra">Zerra-hortz uhinaren tonu bat.</saw11>
+        <saw12 label="B zerra">Zerra-hortz uhinaren tonu bat.</saw12>
+        <sine>
+          <any label="sinu">Edozein sinu-uhinen soinu.</any>
+        </sine>
+        <sine01 label="C sinu">Sinu-uhinaren tonu bat.</sine01>
+        <sine02 label="C# sinu">Sinu-uhinaren tonu bat.</sine02>
+        <sine03 label="D sinu">Sinu-uhinaren tonu bat.</sine03>
+        <sine04 label="D# sinu">Sinu-uhinaren tonu bat.</sine04>
+        <sine05 label="E sinu">Sinu-uhinaren tonu bat.</sine05>
+        <sine06 label="F sinu">Sinu-uhinaren tonu bat.</sine06>
+        <sine07 label="F# sinu">Sinu-uhinaren tonu bat.</sine07>
+        <sine08 label="G sinu">Sinu-uhinaren tonu bat.</sine08>
+        <sine09 label="G# sinu">Sinu-uhinaren tonu bat.</sine09>
+        <sine10 label="A sinu">Sinu-uhinaren tonu bat.</sine10>
+        <sine11 label="A# sinu">Sinu-uhinaren tonu bat.</sine11>
+        <sine12 label="B sinu">Sinu-uhinaren tonu bat.</sine12>
+        <square>
+          <any label="karratu">Edozein uhin karratuen soinu.</any>
+        </square>
+        <square01 label="C karratu">Uhin karratuaren tonu bat.</square01>
+        <square02 label="C# karratu">Uhin karratuaren tonu bat.</square02>
+        <square03 label="D karratu">Uhin karratuaren tonu bat.</square03>
+        <square04 label="D# karratu">Uhin karratuaren tonu bat.</square04>
+        <square05 label="E karratu">Uhin karratuaren tonu bat.</square05>
+        <square06 label="F karratu">Uhin karratuaren tonu bat.</square06>
+        <square07 label="F# karratu">Uhin karratuaren tonu bat.</square07>
+        <square08 label="G karratu">Uhin karratuaren tonu bat.</square08>
+        <square09 label="G# karratu">Uhin karratuaren tonu bat.</square09>
+        <square10 label="A karratu">Uhin karratuaren tonu bat.</square10>
+        <square11 label="A# karratu">Uhin karratuaren tonu bat.</square11>
+        <square12 label="B karratu">Uhin karratuaren tonu bat.</square12>
+        <drums>
+          <any label="bateria">Edozein bateria-soinu.</any>
+        </drums>
+        <bassdrum label="bonbo">Bonboa.</bassdrum>
+        <hhclosed label="txarles itxia">Txarles platera itxita.</hhclosed>
+        <hhopen label="txarles irekia">Txarles platera irekita.</hhopen>
+        <shaker label="marakak">Marakak.</shaker>
+        <snare label="kaxa">Kaxa.</snare>
+        <tomlow label="tom baxua">Tonu baxuko toma.</tomlow>
+        <tommed label="tom ertaina">Tonu ertaineko toma.</tommed>
+        <tomhi label="tom altua">Tonu altuko toma.</tomhi>
+      </musical>
+      <arcade>
+        <any label="arkade">Edozein arkade-soinu.</any>
+        <roboton label="robota piztu">Aktibatu robota.</roboton>
+        <robotoff label="robota itzali">Desaktibatu robota.</robotoff>
+        <coinsound label="txanpona">Txanpon-soinua.</coinsound>
+        <gethealth label="osasuna+">Osasuna irabaztearen soinua.</gethealth>
+        <losehealth label="osasuna-">Osasuna galtzearen soinua.</losehealth>
+        <shoot label="tiro egin">Tiro-soinua.</shoot>
+        <timer label="tenporizadorea">Tenporizadore-soinua.</timer>
+        <win label="irabazi">Irabaztearen soinua.</win>
+        <lose label="galdu">Galtzearen soinua.</lose>
+        <inkjet_fire label="tinta-tiroa">Tinta-jaurtigailuaren tiro-soinua.</inkjet_fire>
+        <inkjet_impact label="tinta-talka">Tinta-jaurtigailuaren talka-soinua.</inkjet_impact>
+      </arcade>
+      <misc>
+        <any label="denetarik">Askotariko edozein soinu.</any>
+        <countdown_beep label="atzerakontua">Atzerakontuko bip-soinua.</countdown_beep>
+        <countdown_alarm label="alarma">Premiazko atzerakontuko bip-soinua.</countdown_alarm>
+        <epic_stinger_a label="fanfarre epiko a">Fanfarre epiko bat.</epic_stinger_a>
+        <epic_stinger_b label="fanfarre epiko b">Fanfarre epiko bat.</epic_stinger_b>
+        <firepoof label="su-danba">Sua pizteko soinua.</firepoof>
+        <forcefieldup label="ezkutua +">Indar-eremua aktibatzeko soinua.</forcefieldup>
+        <forcefielddown label="ezkutua -">Indar-eremua desaktibatzeko soinua.</forcefielddown>
+        <hide label="ezkutatu">Ezkutatzeko soinua.</hide>
+        <lockontarget label="finkatu">Helburua finkatzeko soinua.</lockontarget>
+        <losetarget label="askatu">Helburua galtzeko soinua.</losetarget>
+        <positivecondition label="ona">Zerbait ona gertatu dela adierazteko soinua.</positivecondition>
+        <negativecondition label="txarra">Zerbait txarra gertatu dela adierazteko soinua.</negativecondition>
+        <points label="puntu">Puntuak ematearen soinua.</points>
+        <pop label="pop">'Pop' soinua.</pop>
+        <popout label="irten pop">Kanpora ateratzeko 'pop' soinua.</popout>
+        <powerup label="indargarria">Indargarria hartzeko soinua.</powerup>
+        <servo label="serbo">Serbomotorraren soinua.</servo>
+        <watersplash label="zipriztina">Uraren zipriztin-soinua.</watersplash>
+        <waterdrop label="tanta">Ur-tantaren soinua.</waterdrop>
+        <tagbase label="oinarria ukitu">Oinarria ukitzeko soinua.</tagbase>
+        <whistlehuman label="txistua">Giza txistu-soinua.</whistlehuman>
+        <whistlereferee label="txistua">Epailearen txilibituaren soinua.</whistlereferee>
+      </misc>
+      <tower>
+        <air_raid_siren label="aire-sirena">Aire-erasoko sirenaren soinua.</air_raid_siren>
+        <bomb_fall label="bonba erorketa">Erortzen ari den bonbaren soinua.</bomb_fall>
+        <stun_fire label="zorabio-tiroa">Dorrearen zorabio-tiroaren soinua.</stun_fire>
+        <zapper_fire label="izpi-tiroa">Dorrearen izpi-tiroaren soinua.</zapper_fire>
+        <missile_fire label="misil-tiroa">Dorrearen misil-tiroaren soinua.</missile_fire>
+        <shrinker_fire label="txikitze-tiroa">Dorrearen txikitze-tiroaren soinua.</shrinker_fire>
+        <clam_coin_spit label="txanpon-tu">Txirla batek txanpon bat tu egitearen soinu zoragarria.</clam_coin_spit>
+        <enemy_converted label="etsaia bihurtu">Etsai bat alde aldatzen denerako soinua.</enemy_converted>
+        <enemy_escape label="etsaiak ihes">Etsai batek ihes egiten duenerako soinua.</enemy_escape>
+        <place_tower label="dorrea jarri">Dorre bat jarri denerako soinua.</place_tower>
+        <star_collect label="izarra bildu">Izar bat bildu denerako soinua.</star_collect>
+        <coin_collect label="txanpona bildu">Txanpon bat bildu denerako soinua.</coin_collect>
+      </tower>
+    </event>
+    <music>
+      <any label="musika">Talde honetako edozein musika.</any>
+      <omni>
+        <any label="Omni">Talde honetako edozein musika.</any>
+      </omni>
+    </music>
+    <mu_action label="ekintza">Ekintza</mu_action>
+    <mu_ambientlight label="arina">Giro-musika arina.</mu_ambientlight>
+    <mu_ambinetmodd label="aldartea">Aldarte-musika</mu_ambinetmodd>
+    <mu_brightdowntempo label="motela">Erritmo lasaiko musika alaia.</mu_brightdowntempo>
+    <mu_brightfunk label="funk">Funk hutsa!</mu_brightfunk>
+    <mu_brightguitar label="gitarra">Gitarra-musika alaia.</mu_brightguitar>
+    <mu_kodu label="kodu">Kodu-ren doinua.</mu_kodu>
+    <music>
+      <mystery>
+        <any label="misterioa">Talde honetako edozein musika.</any>
+      </mystery>
+    </music>
+    <mysterya label="misterio A">Misterio-musika.</mysterya>
+    <mysteryb label="misterio B">Misterio-musika.</mysteryb>
+    <mysteryc label="misterio C">Misterio-musika.</mysteryc>
+    <music>
+      <driving>
+        <any label="bizia">Talde honetako edozein musika.</any>
+      </driving>
+    </music>
+    <drivinga label="bizkor A">Musika azkar eta bizia.</drivinga>
+    <drivingb label="bizkor B">Musika azkar eta bizia.</drivingb>
+    <drivingc label="bizkor C">Musika azkar eta bizia.</drivingc>
+    <music>
+      <drama>
+        <any label="drama">Talde honetako edozein musika.</any>
+      </drama>
+    </music>
+    <dramaa label="drama A">Musika dramatikoa.</dramaa>
+    <dramab label="drama B">Musika dramatikoa.</dramab>
+    <environ>
+      <any label="giroa">Talde honetako edozein soinu.</any>
+      <ambocean label="ozeanoa">Ozeano-soinuak.</ambocean>
+      <ambforest label="basoa">Baso-soinuak.</ambforest>
+      <ambcity label="hiria">Hiri-soinuak.</ambcity>
+      <ambmeadow label="zelaia">Zelai-soinuak.</ambmeadow>
+      <ambmars label="marte">Marteko soinuak.</ambmars>
+      <arena>
+        <any label="arena">Arenako edozein soinu.</any>
+        <a label="arena A">Jendetza handia.</a>
+        <b label="arena B">Jendetza handia.</b>
+        <c label="arena C">Jendetza handia.</c>
+        <d label="arena D">Jendetza handia.</d>
+        <e label="arena E">Jendetza handia.</e>
+        <f label="arena F">Jendetza handia.</f>
+        <g label="arena G">Jendetza handia.</g>
+      </arena>
+    </environ>
+    <trackingnone label="laua">Misila zuzen joango da, gora eta behera mugitu gabe.</trackingnone>
+    <trackinghoming label="jarraitu">Misila lurrari jarraituko zaio eta muinoen eta hormen gainetik hegan egiten saiatuko da.</trackinghoming>
+    <constraint>
+      <leftright label="ezker/eskuin">Mugitu ezkerrera eta eskuinera bakarrik.</leftright>
+      <fwdback label="aurrera/atzera">Mugitu aurrera eta atzera bakarrik.</fwdback>
+      <updown label="gora/behera" />
+      <northsouth label="I/H">Mugitu iparrera eta hegora bakarrik.</northsouth>
+      <eastwest label="E/M">Mugitu ekialdera eta mendebaldera bakarrik.</eastwest>
+      <immobile label="geldirik">Ez utzi mugitzen, ezta talka egitean ere.</immobile>
+    </constraint>
+    <once label="behin">EGIN ondorengo kodea behin bakarrik exekutatuko da NOIZ baldintza aktibatzen den bakoitzean.</once>
+    <watertype label="ur mota">Ezarri ur mota.</watertype>
+    <on label="piztuta">Ezarri uneko egoera 'piztuta'.</on>
+    <off label="itzalita">Ezarri uneko egoera 'itzalita'.</off>
+    <frequencyunits>
+      <khz label="kHz">Balioa kilohertz-etan neurtutako maiztasuna da.</khz>
+    </frequencyunits>
+  </modifier>
+  <actuator>
+    <nothing label="ezer ez" />
+    <movement label="mugitu">Bidaiatu munduan. Probatu aukerak. Pertsonaia bakoitzak mugitzeko gaitasun desberdinak ditu.</movement>
+    <turn label="biratu">Aldatu zure begirada-norabidea.</turn>
+    <eat label="jan">Jan helburu den objektua; gertu egon behar du.</eat>
+    <say label="esan">Erakutsi testu-mezu bat, globo batean edo elkarrizketa-koadro batean. Erabili &lt;cr&gt; lerrotan banatzeko.</say>
+    <open label="ireki">Pertsonaia bakoitzean desberdin funtzionatzen du. Probatu!</open>
+    <close label="itxi">Pertsonaia bakoitzean desberdin funtzionatzen du. Probatu!</close>
+    <kick label="ostikada">Eman ostikada helburuari, nahikoa gertu badago. Indarra alda daiteke.</kick>
+    <make label="sortu">Sortu beste objektu bat. Oinarrizko objektuak edo Sortzeko moduan markatutako edozer sor dezake.</make>
+    <launch label="jaurti">Jaurti objektu bat airera. Oinarrizko objektuak edo Sortzeko moduan markatutako edozer jaurti dezake. Indarra alda daiteke.</launch>
+    <push label="bultzatu">Bultzatu helburua norabide jakin batean, nahikoa gertu badago. Indarra alda daiteke.</push>
+    <pull label="tiratu">Tiratu helburua norabide jakin batean, nahikoa gertu badago. Indarra alda daiteke.</pull>
+    <camouflage label="kamuflatu">Kamuflatu helburua, ikusten zaila izan dadin.</camouflage>
+    <uncamouflage label="kamuflajea kendu">Kendu helburuaren kamuflajea, ikusgai izan dadin.</uncamouflage>
+    <express label="adierazi">Adierazi emozio bat edo erakutsi efektu berezi bat. Adierazpen batzuek pertsonaiaren aurpegia aldatzen dute, eta beste batzuk haren gainean agertzen dira.</express>
+    <color label="koloreztatu">Aldatu zure edo helburu-objektuaren kolorea.</color>
+    <glow label="distiratu">Igorri distira erradioaktibo bat. Kolorea alda daiteke.</glow>
+    <sound label="jo">Egin soinu bat! Aukera asko dituzu.</sound>
+    <stopsound label="isildu">Gelditu soinu bat.</stopsound>
+    <jump label="salto">Pertsonaia bakoitzak altuera desberdinera egin dezake salto.</jump>
+    <watersurface label="azaleratu">Azaleratu ekintzak urpeko pertsonaiak uraren azalera igotzen ditu.</watersurface>
+    <waterdive label="murgildu">Murgildu ekintzak urpeko pertsonaiak uraren hondora jaisten ditu.</waterdive>
+    <airrise label="igo">Igo ekintzak pertsonaia hegalariak zerurantz igotzen ditu.</airrise>
+    <airdrop label="jaitsi">Jaitsi ekintzak pertsonaia hegalariak lurrerantz jaisten ditu.</airdrop>
+    <switchtask label="aldatu">Aldatu beste orri batera. Uneko orriko arauak bakarrik aplikatzen dira. Orriak oso baliagarriak dira portaera aldatzeko.</switchtask>
+    <inlinetask label="txertatu">Exekutatzean, beste orri bateko programazio guztia sartuko du hemen. Baliagarria hainbat orritan nahi duzun kodea behin bakarrik idatzi eta behar den lekuan txertatzeko.</inlinetask>
+    <nextlevel label="hurrengo maila">Kargatu hurrengo maila. Baliagarria hainbat mailako jokoetan!</nextlevel>
+    <waterraise label="ura igo">Igo objektu honen azpiko uraren maila.</waterraise>
+    <waterlower label="ura jaitsi">Jaitsi objektu honen azpiko uraren maila.</waterlower>
+    <setwater label="ura ezarri">Objektu honen azpiko ur mota ezartzen du.</setwater>
+    <rescale label="eskalatu">Objektuaren tamaina pixkanaka aldatzen du.</rescale>
+    <rescaleinstant label="eskalatu (bat-batean)">Objektuaren tamaina bat-batean ezartzen du.</rescaleinstant>
+    <holddistance label="eusteko distantzia">"Heldutako" objektuen distantzia pixkanaka aldatzen du.</holddistance>
+    <holddistanceinstant label="distantzia (bat-batean)">"Heldutako" objektuen distantzia bat-batean aldatzen du.</holddistanceinstant>
+    <maxhitpoints label="gehienezko osasuna">Pertsonaiaren gehienezko osasuna aldatzen du.</maxhitpoints>
+    <movementspeedmodify label="mugimendu-abiadura">Pertsonaia honen aurreranzko abiaduraren biderkatzailea ezartzen du.</movementspeedmodify>
+    <turningspeedmodify label="biratze-abiadura">Pertsonaia honen biratze-abiaduraren biderkatzailea ezartzen du.</turningspeedmodify>
+    <worldlightingchange label="argiztapena">Munduko argiztapena pixkanaka ezartzen du.</worldlightingchange>
+    <worldlightingchangeinstant label="argiztapena (bat-batean)">Munduko argiztapena bat-batean ezartzen du.</worldlightingchangeinstant>
+    <worldskychange label="zerua">Munduko zerua pixkanaka ezartzen du.</worldskychange>
+    <worldskychangeinstant label="zerua (bat-batean)">Munduko zerua bat-batean ezartzen du.</worldskychangeinstant>
+    <blipdamage label="tirotxoen kaltea">Ezarri tirotxoek eragindako kaltea.</blipdamage>
+    <missiledamage label="misilen kaltea">Ezarri misilek eragindako kaltea.</missiledamage>
+    <blipreloadtime label="tirotxoen birkarga">Ezarri tirotxoen arteko denbora tiro egitean.</blipreloadtime>
+    <bliprange label="tirotxoen irismena">Ezarri tirotxoen irismena.</bliprange>
+    <missilereloadtime label="misilen birkarga">Ezarri misilen arteko denbora tiro egitean.</missilereloadtime>
+    <missilerange label="misilen irismena">Ezarri misilen irismena.</missilerange>
+    <closebyrange label="gertu">Ezarri 'gertu' distantzia.</closebyrange>
+    <farawayrange label="urrun">Ezarri 'urrun' distantzia.</farawayrange>
+    <hearingrange label="entzumena">Ezarri objektuaren entzumen-irismena.</hearingrange>
+    <shoot label="tiro egin" />
+    <shoot2 label="tiro egin">Jaurti tirotxoak edo misilak.</shoot2>
+    <beam label="izpia">Laser izpi bat botatzen dio Marteko arroka mota bati, arrokaren oinarrizko ezaugarriak identifikatzeko.</beam>
+    <inspect label="ikertu">Marteko arroka mota bat zulatzen du, gehiago aztertzeko laginak hartuz.</inspect>
+    <scan label="eskaneatu">Rover-aren inguruko arroka ezezagunen mota agerian uzten du.</scan>
+    <picture label="argazkia">Argazki bat ateratzen du lehen pertsonan.</picture>
+    <damage label="kaltetu">Kendu osasuna zeure buruari edo helburu den pertsonaiari.</damage>
+    <heal label="sendatu">Gehitu osasuna zeure buruari edo helburu den pertsonaiari.
+        Sendatu ekintzak pertsonaia edo helburu-objektua kalteetatik suspertzen du. Lehenespenez helburu-objektua sendatzen da; pertsonaia bera sendatzeko, gehitu "ni" aldatzailea. Aldatzaileekin sendatze-puntuen mota eta kopurua ere zehaztu daitezke.</heal>
+    <zap label="zorabiatu">Zorabiatu zeure burua edo helburu den pertsonaia segundo batzuez.</zap>
+    <pop label="KO">Robot bat edo zeu guztiz ezgaituta uzten du, beste norbaitek osasuna berrezarri arte.</pop>
+    <squash label="zapaldu">Robot bat edo zeu zapaltzen du.</squash>
+    <boom label="leherrarazi">Egin zeure burua edo helburua desagertzea leherketa batez.</boom>
+    <vanish label="desagerrarazi">Egin zeure burua edo helburua isilik desagertzea.</vanish>
+    <grab label="hartu">Hartu helburua, nahikoa gertu badago. Aldi berean gauza bakarra eraman dezakezu.</grab>
+    <drop label="askatu">Askatu daramazun edozer.</drop>
+    <give label="eman">Eman daramazuna helburu den pertsonaiari. Helburuak ezin badu eutsi, erori egingo da.</give>
+    <reset label="berrezarri">Berrezarri jokoaren edo pertsonaia baten alderdi bat.</reset>
+    <restart label="berrabiarazi">Berrezarri jokoaren edo pertsonaia baten alderdi bat.</restart>
+    <gameover label="amaitu">Amaitu jokoa.</gameover>
+    <victory label="irabazi">Amaitu jokoa eta erakutsi garaipen-mezu bat. Kolore bat zehazten baduzu, erakutsi egingo dugu.</victory>
+    <score label="puntuatu">Gehitu puntuak puntuazio bati.</score>
+    <unscore label="kendu">Kendu puntuak puntuazio bati.</unscore>
+    <scoreset label="puntuak ezarri">Ezarri puntuazioa balio jakin batean.</scoreset>
+    <camera>
+      <followme label="jarraitu">Ikuspuntuak pertsonaia honi jarraitu behar dio.</followme>
+      <ignoreme label="baztertu">Ez arduratu pertsonaia hau ikuspegian mantentzeaz.</ignoreme>
+      <firstperson label="1. pertsona">Ikusi pertsonaia honen begietatik.</firstperson>
+    </camera>
+  </actuator>
+  <root />
+  <group>
+    <colors label="koloreak" />
+    <pathcolors label="bide-koloreak" />
+    <game label="jokoa" />
+    <more label="gehiago" />
+    <players label="jokalariak" />
+    <playermods label="jokalariak" />
+    <actions label="ekintzak" />
+    <settings label="ezarpenak" />
+    <combat label="borroka" />
+    <rover label="rover" />
+    <holding label="eustea" />
+    <sounds label="soinuak" />
+    <event label="gertaera">
+      <explode label="leherketa" />
+      <silly label="barregarri" />
+      <musical label="musika-nota">
+        <glock label="glock" />
+        <saw label="zerra" />
+        <sine label="sinu" />
+        <gong label="gong" />
+        <square label="karratu" />
+        <drums label="bateria" />
+      </musical>
+      <arcade label="arkade" />
+      <misc label="denetarik" />
+      <tower label="dorrea" />
+    </event>
+    <environ label="giroa">
+      <forest label="basoa" />
+      <arena label="arena" />
+    </environ>
+    <music label="musika">
+      <omni label="berria" />
+      <mystery label="misterioa" />
+      <driving label="bizia" />
+      <drama label="drama" />
+    </music>
+    <constraints label="mugak" />
+    <directions label="norabidea" />
+    <filters>
+      <directions label="norabidea" />
+      <touchGuiButtons label="Botoiak" />
+      <gestures label="keinuak" />
+    </filters>
+    <expressions label="adierazpenak" />
+    <projectiles label="jaurtigaia" />
+    <camera label="ikuspegia" />
+    <reset label="berrezarri" />
+    <options label="aukerak" />
+    <compare label="konparatu" />
+    <points label="puntu" />
+    <time label="denbora" />
+    <speed label="abiadura" />
+    <strength label="indarra" />
+    <angle label="angelua" />
+    <tracking label="jarraipena" />
+    <bots label="robotak I" />
+    <bots2 label="robotak II" />
+    <objects label="objektuak" />
+    <tasks label="zeregina" />
+    <terrains label="motak" />
+    <waters label="motak" />
+    <setwater label="ur mota" />
+    <creatables label="sorgarriak" />
+    <named label="izendunak" />
+    <keyboard>
+      <letters label="letrak" />
+      <numbers label="zenbakiak" />
+      <symbols label="ikurrak" />
+      <misc label="denetarik" />
+    </keyboard>
+    
+    <scorebucketmodifiers label="munduko puntuak" />
+    <scorebucketmodifiers.local label="puntu pribatuak" />
+    <scorebucketfilters label="munduko puntuak" />
+    <scorebucketfilters.local label="puntu pribatuak" />
+    <settingsfilters label="ezarpenak" />
+    <settingsmodifiers label="ezarpenak" />
+  </group>
+
+</Tiles>
+

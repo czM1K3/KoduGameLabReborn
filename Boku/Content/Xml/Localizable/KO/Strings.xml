@@ -6,11 +6,11 @@
   <actorNames>
     <balloon>풍선</balloon>
     <bigYucca1>나무</bigYucca1>
-    <boku>코두</boku>
+    <boku>Kodu</boku>
     <bullet>탄약</bullet>
     <cloud>구름</cloud>
     <castle>성</castle>
-    <coin>코인</coin>
+    <coin>동전</coin>
     <cycle>사이클</cycle>
     <soccerBall>공</soccerBall>
     <daisy>데이지</daisy>
@@ -18,23 +18,23 @@
     <factory>공장</factory>
     <floatBot>배</floatBot>
     <flower>꽃</flower>
-    <flyFish>플라이피쉬</flyFish>
+    <flyFish>플라이피시</flyFish>
     <fruit>사과</fruit>
     <heart>하트</heart>
     <hut>오두막</hut>
-    <iceBerg>빙하</iceBerg>
+    <iceBerg>빙산</iceBerg>
     <jet>제트</jet>
     <light>라이트</light>
-    <mine>광산</mine>
+    <mine>지뢰</mine>
     <popsy>팝시</popsy>
     <puck>퍽</puck>
-    <pushPad>푸쉬패드</pushPad>
+    <pushPad>푸시패드</pushPad>
     <rock>바위</rock>
     <rockLowValue>화성암</rockLowValue>
     <rockHighValue>퇴적암</rockHighValue>
-    <rockLowValueUnknown>밝혀지지않은 화성암</rockLowValueUnknown>
-    <rockHighValueUnknown>밝혀지지않은 퇴적암</rockHighValueUnknown>
-    <rockUnknown>밝혀지지않은 암석</rockUnknown>
+    <rockLowValueUnknown>알 수 없는 화성암</rockLowValueUnknown>
+    <rockHighValueUnknown>알 수 없는 퇴적암</rockHighValueUnknown>
+    <rockUnknown>알 수 없는 바위</rockUnknown>
     <saucer>비행접시</saucer>
     <sputnik>스푸트니크</sputnik>
     <star>별</star>
@@ -42,7 +42,7 @@
     <sub>잠수함</sub>
     <swimFish>물고기</swimFish>
     <turtle>거북이</turtle>
-    <terraCannon>캐논</terraCannon>
+    <terraCannon>대포</terraCannon>
     <wayPoint>패스</wayPoint>
     <windBlimp>블림프</windBlimp>
     <wisp>도깨비불</wisp>
@@ -54,7 +54,7 @@
     <yucca3>나무</yucca3>
     <pathGeneric>평지</pathGeneric>
     <pathRoad>도로</pathRoad>
-    <pathWall>담</pathWall>
+    <pathWall>벽</pathWall>
     <pathVeggie>식물</pathVeggie>
     <rover>로버</rover>
     <clam>조개</clam>
@@ -83,19 +83,51 @@
   <tutorial>
     <continue>계속하기</continue>
     <back>뒤로가기</back>
-    <exitTutorial>나가기</exitTutorial>
+    <exitTutorial>튜토리얼 나가기</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>로그인</signInTitle>
+    <signOutTitle>로그아웃</signOutTitle>
+    <newUserTitle>새 제작자 추가</newUserTitle>
+    
+    <creator>제작자</creator>
+    <currentlySignedInAs>현재 로그인 :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>잘못된 PIN</pinError>
+    <pinTooShort>너무 짧습니다. 4자리여야 합니다.</pinTooShort>
+    <pinTooSimple>너무 쉽습니다.</pinTooSimple>
+
+    <keepSignedIn>Kodu를 종료해도 로그인 유지</keepSignedIn>
+
+    <ok>확인</ok>
+    <cancel>취소</cancel>
+    <signOut>로그아웃</signOut>
+
+    <helpText>Kodu 로그인 페이지에 오신 것을 환영합니다.  여기에서 새 계정을 만들거나 기존 계정으로 로그인할 수 있습니다.
+
+새 계정을 만들려면 제작자 이름과 PIN 번호를 정하세요.  제작자 이름은 여러분이 만든 월드에 표시됩니다.  그래서 Kodu와 Kodu 커뮤니티 웹사이트에서 여러분의 월드를 찾을 수 있습니다.  온라인 안전을 위해 제작자 이름은 성을 뺀 이름이나, 더 좋게는 별명으로 정하세요.  성, 이메일 주소처럼 온라인에서 여러분이 누구인지 알 수 있는 정보는 쓰지 마세요. 월드를 Kodu 커뮤니티 사이트에 올리면 이 이름이 보이기 때문입니다.
+
+PIN 번호는 4자리 숫자입니다.  여러분만의 비밀번호예요.  1111이나 1234처럼 쉬운 번호는 쓸 수 없습니다.
+
+계정을 만든 다음에는 같은 제작자 이름과 PIN으로 로그인할 수 있습니다.
+
+계정을 만들지 않아도 됩니다.  그럴 때는 '확인'만 누르면 손님 계정으로 로그인됩니다.
+
+언제든지 새 제작자 이름과 PIN을 정하면 새 계정을 만들 수 있습니다.</helpText>
+
+    <helpTextShort>온라인 안전을 위해 제작자 이름은 성을 뺀 이름이나 별명으로 정하세요.  성, 이메일 주소처럼 여러분이 누구인지 알 수 있는 정보는 쓰지 마세요.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
-    <resume>이어서 계속하기</resume>
-    <new>새로 시작하기</new>
+    <resume>계속하기</resume>
+    <new>새 월드</new>
     <play>월드 불러오기</play>
-    <import>내 컴퓨터에서 불러오기</import>
-    <options>옵션설정</options>
+    <import>바탕 화면에서 가져오기</import>
+    <options>옵션</options>
     <help>도움말</help>
     <exit>종료하기</exit>
-    <paused>코두가 일시정지 되었습니다. 다시 실행하기 위해서는 화면을 전체화면로 키워주세요.</paused>
+    <paused>Kodu가 일시정지되었습니다.  창을 전체 너비로 되돌리면 계속됩니다.</paused>
   </mainMenu>
 
   <programming>
@@ -103,11 +135,11 @@
     <back>뒤로가기</back>
     <save>저장하기</save>
     <fullScreen>전체화면</fullScreen>
-    <thoughtBalloonSequential>풍선을 생각 한 후, 라인을 순차적으로 골라주세요.</thoughtBalloonSequential>
-    <thoughtBalloonRandom>풍선을 생각 한 후, 라인을 무작위로 골라주세요.</thoughtBalloonRandom>
+    <thoughtBalloonSequential>생각 풍선, 대사를 순서대로 선택</thoughtBalloonSequential>
+    <thoughtBalloonRandom>생각 풍선, 대사를 무작위로 선택</thoughtBalloonRandom>
 
-    <triggerAtBeginning>듣자마자 매치시키기.</triggerAtBeginning>
-    <triggerAtEnd>듣고나서 매치시키기.</triggerAtEnd>
+    <triggerAtBeginning>듣자마자 반응하기.</triggerAtBeginning>
+    <triggerAtEnd>다 들은 뒤 반응하기.</triggerAtEnd>
 
     <when>WHEN</when>
     <do>DO</do>
@@ -125,7 +157,7 @@
   </programming>
 
   <miniHub>
-    <minihub>메뉴 돌아가기</minihub>
+    <minihub>홈 메뉴</minihub>
     <emptyLevel>월드 새로만들기</emptyLevel>
     <reset>월드 시작하기</reset>
     <edit>월드 편집하기</edit>
@@ -137,16 +169,16 @@
   </miniHub>
 
   <toolBar>
-    <home>메뉴 돌아가기</home>
+    <home>홈 메뉴</home>
     <runGame>게임 실행하기</runGame>
-    <cameraMove>카메라 설정하기</cameraMove>
+    <cameraMove>카메라 이동 및 회전</cameraMove>
     <objectEdit>오브젝트 추가/편집/프로그래밍</objectEdit>
     <paths>패스 추가/편집</paths>
     <terrainPaint>지형 질감 색칠하기</terrainPaint>
-    <terrainRaiseLower>지형 올리고/내리기</terrainRaiseLower>
-    <terrainSmoothLevel>지형 평평하게/부드럽게 하기</terrainSmoothLevel>
+    <terrainRaiseLower>지형 올리기/내리기</terrainRaiseLower>
+    <terrainSmoothLevel>지형 부드럽게/평평하게 하기</terrainSmoothLevel>
     <terrainSpikeyHilly>지형 거칠게 하기</terrainSpikeyHilly>
-    <waterRaiseLower>물 채우기/없애기</waterRaiseLower>
+    <waterRaiseLower>물 추가/올리기/내리기</waterRaiseLower>
     <deleteObjects>오브젝트 지우기</deleteObjects>
     <worldTweak>월드 옵션 설정</worldTweak>
   </toolBar>
@@ -156,6 +188,7 @@
     <worldTweak>월드 옵션 설정</worldTweak>
     <paste>붙여넣기</paste>
     <empty>비우기</empty>
+    <rename>이름 바꾸기</rename>
 
     <program>프로그램</program>
     <objectTweak>옵션 설정하기</objectTweak>
@@ -175,7 +208,7 @@
     <addNodeFlora>식물 추가하기</addNodeFlora>
 
     <addMore>노드 추가하기</addMore>
-    <type>타입 변경</type>
+    <type>종류 바꾸기</type>
     <delete>지우기</delete>
     <directions>방향 바꾸기</directions>
     <split>분리하기</split>
@@ -183,7 +216,7 @@
   </mouseEdit>
 
   <shareHub>
-    <appName>코두게임랩</appName>
+    <appName>Kodu Game Lab</appName>
   </shareHub>
 
   <loadLevelMenu>
@@ -198,56 +231,59 @@
     <tags>태그</tags>
     <creator>제작자</creator>
     <description>설명</description>
-    <editTags>태크 편집하기</editTags>
+    <editTags>태그 편집하기</editTags>
     <delete>삭제하기</delete>
-    <sortBy>Sort:</sortBy>
-    <authoredBy>by</authoredBy>
+    <sortBy>정렬:</sortBy>
+    <authoredBy>제작:</authoredBy>
     <playLevel>실행하기</playLevel>
     <editLevel>편집하기</editLevel>
-    <export>변환하기</export>
-    <exportDialogTitle>변환 완료 된 파일은 어디에 저장할까요?</exportDialogTitle>
-    <exportMultiDialogTitle>변환 완료 된 파일은 어디에 저장할까요?</exportMultiDialogTitle>
+    <export>내보내기</export>
+    <exportDialogTitle>파일을 어디로 내보낼까요?</exportDialogTitle>
+    <exportMultiDialogTitle>파일을 어디로 내보낼까요? (연결된 레벨 모두 포함)</exportMultiDialogTitle>
     <videoOut>비디오 출력</videoOut>
     <attach>붙이기</attach>
     <back>뒤로가기</back>
-    <showMyWorlds>마이 월드</showMyWorlds>
+    <showMyWorlds>내 월드</showMyWorlds>
     <showDownloads>다운로드</showDownloads>
     <showLessons>레슨</showLessons>
     <showSamples>샘플</showSamples>
-    <showStarterWorlds>초보자</showStarterWorlds>
+    <showStarterWorlds>초보자용</showStarterWorlds>
     <showAll>모두 보기</showAll>
 
     <sortDate>날짜</sortDate>
     <sortCreator>제작자</sortCreator>
     <sortTitle>제목</sortTitle>
+    <sortRank>순위</sortRank>
 
-    <loadingLevelMessage>로딩중, 잠시만 기다려주세요...</loadingLevelMessage>
-    <deletingLevelMessage>삭제중, 잠시만 기다려주세요...</deletingLevelMessage>
+    <loadingLevelMessage>월드를 불러오는 중입니다. 잠시만 기다려 주세요...</loadingLevelMessage>
+    <deletingLevelMessage>월드를 지우는 중입니다. 잠시만 기다려 주세요...</deletingLevelMessage>
 
     <levelNotFirstMessage>이 레벨은 다른 레벨과 연결되어 있습니다. 연결된 첫 레벨을 불러오시겠습니까?</levelNotFirstMessage>
     <levelLinksBrokenMessage>연결된 레벨들간에 오류가 있어 정상적으로 연결되지 않을 수 있습니다.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>원형 단계 링크를 형성할 수 없습니다. 이 체인에 속하지 않는 레벨을 연결해 주세요.</levelChainHasCycleMessage>
+    <levelChainHasCycleMessage>레벨을 둥글게 이어 연결할 수 없습니다.  이 연결에 없는 레벨을 골라 주세요.</levelChainHasCycleMessage>
     <targetAlreadyLinkedMessage>이 레벨은 이미 연결되어 있습니다. 계속 진행할 경우 기존에 연결된 내용이 삭제됩니다.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>새로운 이름, 버전이 발견되었습니다. 연결을 유지하고 싶나요? 'No'를 선택하면 모든 연결이 지워집니다.</preserveLinksMessage>
-    <brokenLevelExportMessage>이 레벨은 잘못된 연결을 포함합니다. 레벨을 수정하고 기존에 내보냈던 링크를 제거하거나 업데이트 하세요.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>이 레벨은 잘못된 연결을 포함합니다. 레벨을 수정하고 기존에 공유한 링크를 제거하거나 업데이트 하세요.</brokenLevelShareMessage>
+    <preserveLinksMessage>새 이름이나 버전이 발견되었습니다.
+      다른 레벨과의 연결을 유지할까요?
+      '아니오'를 선택하면 이 레벨의 모든 연결이 지워집니다.</preserveLinksMessage>
+    <brokenLevelExportMessage>이 레벨에는 끊어진 연결이 있습니다.  내보내기 전에 레벨을 수정해서 연결을 고치거나 없애 주세요.</brokenLevelExportMessage>
+    <brokenLevelShareMessage>이 레벨에는 끊어진 연결이 있습니다.  공유하기 전에 레벨을 수정해서 연결을 고치거나 없애 주세요.</brokenLevelShareMessage>
     <confirmLinkedDownloadMessage>이 레벨은 연결된 레벨을 포함합니다. 포함된 모든 레벨이 다운로드 되었습니다.</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
     <saveRequiredBeforeLink>변경사항이 저장되지 않았습니다. 저장하고 계속하시겠습니까?</saveRequiredBeforeLink>
-    <nextLevelNotFound>"다음 레벨"이 실행되었으나 해당 요소들이 생략되거나 사용불가 합니다. 연결을 업데이트 하거나 레벨을 다시 다운로드 하세요.. </nextLevelNotFound>
-    <previousLevelNotFound>"이전 레벨"이 실행되었으나 연결되지 않았습니다. 연결을 업데이트 하거나 레벨을 다시 다운로드 하세요.</previousLevelNotFound>  
+    <nextLevelNotFound>"다음 레벨" 타일이 실행되었지만 이 월드의 다음 레벨 설정이 없거나 잘못되었습니다.  연결을 고치거나 레벨을 다시 다운로드해 보세요. </nextLevelNotFound>
+    <previousLevelNotFound>"이전 레벨" 타일이 실행되었지만 이 레벨로 연결된 레벨이 없거나 연결이 잘못되었습니다.  연결을 고치거나 레벨을 다시 다운로드해 보세요.</previousLevelNotFound>  
   </inGame>
 
   <tools>
     <heightMapTool>올리기/내리기</heightMapTool>
-    <noiseTool>거친/부드러운</noiseTool>
-    <levelTool>단계형</levelTool>
+    <noiseTool>거칠게/부드럽게</noiseTool>
+    <levelTool>평평하게</levelTool>
     <addTool>질감</addTool>
     <waterAdd>물</waterAdd>
-    <delObjTool>지우기</delObjTool>
-    <tooManyLights>더 이상 빛을 추가 할 수 없습니다. 한 월드당 8개의 빛을 가질 수 있습니다.</tooManyLights>
+    <delObjTool>물체 지우기</delObjTool>
+    <tooManyLights>조명을 더 추가할 수 없습니다.  월드 하나에 조명은 8개까지입니다.</tooManyLights>
     <balloonText>
 &lt;y&gt; 프로그램
 &lt;a&gt; 집어들기</balloonText>
@@ -260,12 +296,12 @@
   </tools>
 
   <editWorldParams>
-    <changeHistoryTitle>히스토리 바꾸기</changeHistoryTitle>
+    <changeHistoryTitle>변경 기록</changeHistoryTitle>
     <viewHistory>보기</viewHistory>
     <clearHistory>모두 삭제하기</clearHistory>
-    <noHistory>히스토리 작업기록이 없습니다.</noHistory>
+    <noHistory>이 월드의 변경 기록이 없습니다.</noHistory>
 
-    <glassWallsCheckbox>잔디 벽</glassWallsCheckbox>
+    <glassWallsCheckbox>유리 벽</glassWallsCheckbox>
     <cameraMode>카메라 모드</cameraMode>
     <cameraModeFixedPosition>위치 고정</cameraModeFixedPosition>
     <cameraModeFixedOffset>거리/방향 고정</cameraModeFixedOffset>
@@ -274,8 +310,8 @@
     <setCamera>카메라 설정</setCamera>
     <cameraSpringStrength>카메라 강도조절</cameraSpringStrength>
     <showCompassCheckbox>나침반 보기</showCompassCheckbox>
-    <showResourceMeterCheckbox>계체수 보기</showResourceMeterCheckbox>
-    <enableResourceLimitingCheckbox>계체 제한하기</enableResourceLimitingCheckbox>
+    <showResourceMeterCheckbox>자원 게이지 보기</showResourceMeterCheckbox>
+    <enableResourceLimitingCheckbox>자원 제한 사용</enableResourceLimitingCheckbox>
     <waveHeight>파도 높이 설정</waveHeight>
     <waterStrength>물 일렁임 강도</waterStrength>
     <skyPictureList>하늘 디자인 선택</skyPictureList>
@@ -283,7 +319,7 @@
     <windMin>최소 풍속</windMin>
     <windMax>최대 풍속</windMax>
 
-    <preGame>게임 시작:</preGame>
+    <preGame>게임 시작 방식:</preGame>
     <nothing>없음</nothing>
     <countdown>카운트다운</countdown>
     <countdownWithDesc>설명과 카운트다운</countdownWithDesc>
@@ -293,27 +329,28 @@
     <debugPathFollow>패스 디버깅</debugPathFollow>
     <debugDisplayCollisions>충돌 데이터 디버깅</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>시야와 소리 방향 디버깅</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>현재 프로그램 페이지 디버깅</debugDisplayCurrentPage>
     <foleyVolume>효과음 볼륨</foleyVolume>
     <musicVolume>음악 볼륨</musicVolume>
 
     <scoreVisibility>점수 표시: </scoreVisibility>
-    <scorePersistence>점수 지속: </scorePersistence>
-    <loudLabel>라벨 스코어보드 표시</loudLabel>
-    <loud>스코어보드</loud>
-    <quietLabel>라벨 가장자리 표시</quietLabel>
+    <scorePersistence>점수 유지: </scorePersistence>
+    <loudLabel>요란하게(라벨)</loudLabel>
+    <loud>요란하게</loud>
+    <quietLabel>조용히(라벨)</quietLabel>
     <quiet>조용히</quiet>
     <on>켜기</on>
     <off>끄기</off>
 
     <guiButtonVisibility>GUI버튼 보이기: </guiButtonVisibility>
-    <labeledButton>라벨 완료</labeledButton>
+    <labeledButton>라벨 있음</labeledButton>
     <solidButton>라벨 없음</solidButton>
     
     <showVirtualController>가상 컨트롤러 보기</showVirtualController>
 
     <nextLevel>다음 레벨</nextLevel>
     <noLevelSelected>선택된 레벨 없음</noLevelSelected>
-    <clearNextLevel>넘어가기</clearNextLevel>
+    <clearNextLevel>지우기</clearNextLevel>
   </editWorldParams>
 
   <skyGradientNames>
@@ -356,39 +393,42 @@
     <back>뒤로가기</back>
     <pushRange>밀어내는 범위</pushRange>
     <pushStrength>밀어내는 강도</pushStrength>
+    <renameTitle>캐릭터 이름 바꾸기</renameTitle>
+    <rename>이름 바꾸기</rename>
     <lightrange>빛 범위</lightrange>
     <immobile>움직이지 않는</immobile>
     <invulnerable>무적</invulnerable>
-    <creatable>크리에이터블</creatable>
+    <creatable>생성 가능</creatable>
     <maxCreated>최대 생산</maxCreated>
     <mute>음소거</mute>
     <stayAboveWater>물 위에 떠있기</stayAboveWater>
     <hearing>듣기</hearing>
-    <nearByDistance>가까운</nearByDistance>
-    <farAwayDistance>멀리있는</farAwayDistance>
+    <nearByDistance>가까이 범위</nearByDistance>
+    <farAwayDistance>멀리 범위</farAwayDistance>
     <showSensors>센서 보기</showSensors>
-    <showHitPoints>공격 포인트 보기</showHitPoints>
-    <maxHitPoints>최대 공격 포인트</maxHitPoints>
+    <showHitPoints>체력 보기</showHitPoints>
+    <maxHitPoints>최대 체력</maxHitPoints>
     <camouflaged>위장술</camouflaged>
     <kickStrength>킥 강도</kickStrength>
     <kickRate>킥 빈도</kickRate>
     <reScale>크기 조절</reScale>
     <holdDistance>거리 유지</holdDistance>
-    <movementSpeedMultiplier>전진 속도 곱하기</movementSpeedMultiplier>
-    <turningSpeedMultiplier>회전 속도 곱하기</turningSpeedMultiplier>
-    <linearAccelerationMultiplier>전진 가속도 곱하기</linearAccelerationMultiplier>
-    <turningAccelerationMultiplier>회전 가속도 곱하기</turningAccelerationMultiplier>
-    <verticalSpeedMultiplier>세로 속도 곱하기</verticalSpeedMultiplier>
+    <movementSpeedMultiplier>전진 속도 배율</movementSpeedMultiplier>
+    <turningSpeedMultiplier>회전 속도 배율</turningSpeedMultiplier>
+    <linearAccelerationMultiplier>전진 가속도 배율</linearAccelerationMultiplier>
+    <turningAccelerationMultiplier>회전 가속도 배율</turningAccelerationMultiplier>
+    <verticalSpeedMultiplier>상하 속도 배율</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>상하 가속도 배율</verticalAccelerationMultiplier>
     <bounciness>탄력성</bounciness>
     <friction>마찰</friction>
 
-    <blipDamage>블립 데미지</blipDamage>
+    <blipDamage>블립 피해</blipDamage>
     <blipReloadTime>블립 재장전 시간</blipReloadTime>
     <blipSpeed>블립 속도</blipSpeed>
     <blipRange>블립 범위</blipRange>
     <blipsInAir>1회 블립 수</blipsInAir>
 
-    <missileDamage>미사일 데미지</missileDamage>
+    <missileDamage>미사일 피해</missileDamage>
     <missileReloadTime>미사일 재장전 시간</missileReloadTime>
     <missileSpeed>미사일 속도</missileSpeed>
     <missileRange>미사일 범위</missileRange>
@@ -402,44 +442,49 @@
     <glowAmt>밝기 강도</glowAmt>
     <glowLights>빛 밝기 강도</glowLights>
     <glowEmission>자체 빛 밝기</glowEmission>
-    <displayLOS>이동 장애 디버그</displayLOS>
+    <displayLOS>장애물 선 디버그</displayLOS>
     <displayLOP>시야와 소리 라인 디버그</displayLOP>
+    <displayCurrentPage>현재 프로그램 페이지 보기</displayCurrentPage>
 
   </editObjectParams>
 
   <optionsParams>
     <showToolTips>도구 팁 보기</showToolTips>
     <showHints>힌트 보기</showHints>
-    <restoreDisabledHints>사용불가 힌트 보기</restoreDisabledHints>
-    <showFramerate>프레임비율 보기</showFramerate>
-    <modalToolMenu>게임패드 도구메뉴 모달 만들기</modalToolMenu>
-    <helpLevel>안내 도움말</helpLevel>
+    <restoreDisabledHints>숨긴 힌트 다시 보기</restoreDisabledHints>
+    <showFramerate>프레임 속도 보기</showFramerate>
+    <modalToolMenu>게임패드 도구 메뉴를 모달로</modalToolMenu>
+    <buttonIcons>게임패드 버튼 그림</buttonIcons>
+    <buttonIconsAuto>컨트롤러에 맞춤</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
+    <helpLevel>화면 도움말 양</helpLevel>
     <lowHelp>없음</lowHelp>
-    <midHelp>조금</midHelp>
-    <highHelp>모든</highHelp>
+    <midHelp>일부</midHelp>
+    <highHelp>모두</highHelp>
     <language>언어</language>
     <invertYAxis>
-      봇 올리기/내리기를 위한 스틱 전환:
+      로봇 위/아래 스틱 반전:
     </invertYAxis>
     <invertXAxis>
-      봇 회전을 위한 스틱 전환:
+      로봇 회전 스틱 반전:
     </invertXAxis>
     <invertCamY>
-      카메라 피치를 위한 스틱 전환:
+      카메라 위/아래 스틱 반전:
     </invertCamY>
     <invertCamX>
-      카메라 회전을 위한 스틱 전환:
+      카메라 회전 스틱 반전:
     </invertCamX>
     <terrainSpeed>지형 수정 속도</terrainSpeed>
     <uiVolume>UI 볼륨</uiVolume>
     <foleyVolume>효과 볼륨</foleyVolume>
     <musicVolume>음악 볼륨</musicVolume>
-    <viewCodeOfConduct>지휘 코드</viewCodeOfConduct>
-    <viewPrivacyStatement>개인정보 정책</viewPrivacyStatement>
-    <viewEULA>사용자 계약서</viewEULA>
+    <viewCodeOfConduct>행동 강령</viewCodeOfConduct>
+    <viewPrivacyStatement>개인정보 및 쿠키</viewPrivacyStatement>
+    <viewEULA>최종 사용자 사용권 계약</viewEULA>
     <viewButtonLabel>보기</viewButtonLabel>
     <showTutorialDebug>튜토리얼 디버깅 정보 보기</showTutorialDebug>
-    <changeLanguageMessage>언어를 변경하기 위해서는 프로그램을 종료하고 다시 시작해야 합니다. 코두를 종료할까요?</changeLanguageMessage>
+    <changeLanguageMessage>언어를 변경하기 위해서는 프로그램을 종료하고 다시 시작해야 합니다. Kodu를 종료할까요?</changeLanguageMessage>
     <noContinue>아니오, 계속하겠습니다</noContinue>
     <yesQuitKodu>네, 종료하겠습니다</yesQuitKodu>
   </optionsParams>
@@ -455,12 +500,12 @@
     <saveChangesPrompt>변경된 내용을 저장하시겠습니까?</saveChangesPrompt>
     <deletePrompt>월드를 지우시겠습니까?</deletePrompt>
     <deleteLinkedPrompt>이 월드는 다른 레벨과 연결되어 있으며 삭제 시 연결이 해제 됩니다. 계속하시겠습니까?</deleteLinkedPrompt>
-    <linkedLevelExport>이 월드는 다른 레벨과와 연결되어 있습니다. 연결된 모든 레벨은 전환됩니다.</linkedLevelExport>
-    <levelExported>레벨 전환: </levelExported>
+    <linkedLevelExport>이 월드는 다른 레벨과 연결되어 있습니다.  연결된 레벨을 모두 내보냅니다.</linkedLevelExport>
+    <levelExported>레벨을 내보낸 위치: </levelExported>
     <logonPrompt>'제작자'로 등록 할 사용자 이름을 입력하세요.</logonPrompt>
     <save>저장하기</save>
     <back>뒤로가기</back>
-    <ok>OK</ok>
+    <ok>확인</ok>
     <continue>계속하기</continue>
     <accept>승인하기</accept>
     <cancel>취소하기</cancel>
@@ -720,7 +765,7 @@
       <alias>seagrass</alias>
     </seagrass>
     <star>
-      <alias>star(</alias>
+      <alias>star</alias>
     </star>
     <starfish>
       <alias>starfish</alias>
@@ -753,6 +798,10 @@
     <wisp>
       <alias>wisp</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -951,10 +1000,10 @@
     <group>그룹</group>
     <groupDesc><![CDATA[더 보려면 <a>를 누르세요]]></groupDesc>
 
-    <pageHandleLabel>페이지 조정</pageHandleLabel>
-    <pageHandleDesc><![CDATA[프로그램은 최대 12페이지까지 작성 될 수 있습니다. 스위치 동작을 사용해 페이지를 바꾸세요.]]></pageHandleDesc>
-    <rowHandleLabel>열 조정</rowHandleLabel>
-    <rowHandleDesc><![CDATA[<lt>를 사용해 자르고 <rt>로 붙여 넣을 수 있습니다. 숫자는 규칙의 우선순위를 나타냅니다.]]></rowHandleDesc>
+    <pageHandleLabel>페이지 손잡이</pageHandleLabel>
+    <pageHandleDesc>프로그램은 페이지를 12개까지 만들 수 있습니다.  '전환하다' 동작으로 페이지를 바꾸세요.</pageHandleDesc>
+    <rowHandleLabel>줄 손잡이</rowHandleLabel>
+    <rowHandleDesc>&lt;lt&gt;로 줄을 잘라내고 &lt;rt&gt;로 붙여넣습니다.  숫자는 규칙의 우선순위입니다.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
@@ -970,23 +1019,24 @@
     <overwriteWarning>주의: 원래 파일에 덮어 씌우려 하고 있습니다.</overwriteWarning>
     <overwrite>저장하기</overwrite>
     <back>뒤로가기</back>
-    <incrementVersion>0&amp;증가 &amp;저장</incrementVersion>
+    <incrementVersion>버전 올려 저장</incrementVersion>
+    <safetyWarning>온라인 안전을 위해 월드 이름이나 설명에 이름, 이메일 주소, 웹 주소를 쓰지 마세요.</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>컨트롤러가 연결되지 않았습니다. 계속하려면 A 버튼을 누르세요.</unPluggedMoron>
+    <unPluggedMoron>컨트롤러 연결이 끊어졌습니다. 준비되면 A 버튼을 눌러 계속하세요.</unPluggedMoron>
     <unPluggedAction>계속하기</unPluggedAction>
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>해당 파일은 최신 버전의 코두에서 만들어졌습니다. 업그레이드를 해야만 파일을 실행 할 수 있습니다.</text>
+    <text>가져온 레벨 중에 더 새로운 버전의 Kodu로 만든 것이 있습니다.  업그레이드하기 전에는 볼 수 없습니다.</text>
     <action>계속하기</action>
   </newerVersionDialog>
 
   <undoStack>
     <undo>되돌리기</undo>
-    <redo>실행취소</redo>
+    <redo>다시 실행</redo>
   </undoStack>
 
   <toast>
@@ -1037,22 +1087,22 @@
     <waterNoTerrainToast>물은 그 밑에 지형이 있어야 채울 수 있습니다.</waterNoTerrainToast>
     <waterNoTerrainModal>물은 지형 위에만 추가할 수 있습니다. 물을 추가하기 전에 땅을 추가하거나 이전에 존재했던 땅 위로 커서를 올려놓으세요.</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>가장 먼저 지형 브러쉬로 지형을 추가하세요.&lt;terrainpaint&gt;</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>가장 먼저 지형 브러시로 지형을 추가하세요.&lt;terrainpaint&gt;</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-      언덕을 더하기 전 우선 지형 브러쉬로 지형을 추가해야 합니다.&lt;terrainpaint&gt;
+      언덕을 더하기 전 우선 지형 브러시로 지형을 추가해야 합니다.&lt;terrainpaint&gt;
     </noTerrainToRaiseModal>
     
-    <gamepadNoFilterToast>게임패드에 버튼이나 조종스틱을 구체적으로 표시 하지 않은 상태로 프로그래밍 하였습니다.</gamepadNoFilterToast>
+    <gamepadNoFilterToast>확인할 버튼이나 스틱을 정하지 않고 게임패드를 프로그래밍했습니다.</gamepadNoFilterToast>
     <gamepadNoFilterModal>
-      캐릭터를 게임패드로 조종할 수 있도록 프로그래밍 하려면 어떤 스틱이나 버튼으로 실행 할 지 구체적으로 프로그래밍 해야합니다. 
+      캐릭터가 게임패드에 반응하게 프로그래밍하려면 어떤 스틱이나 버튼을 확인할지도 정해야 합니다.
       예시:
-      When <![CDATA[<gamepad><leftstick>]]> Do Move
-      When <![CDATA[<gamepad><abutton>]]> Do Shoot
+      WHEN &lt;gamepad&gt;&lt;leftstick&gt; DO 이동하다
+      WHEN &lt;gamepad&gt;&lt;abutton&gt; DO 발사하다
     </gamepadNoFilterModal>
 
-    <switchNoTargetToast>어떤 페이지로 바꿀 지 적지 않고 스위치를 프로그래밍 하였습니다.</switchNoTargetToast>
+    <switchNoTargetToast>어떤 페이지로 바꿀지 정하지 않고 '전환하다'를 프로그래밍했습니다.</switchNoTargetToast>
     <switchNoTargetModal>
-      스위치 &lt;actuator.switchtask&gt; 를 사용하려면 시스템에 어떤 페이지를 바꿀 지 적어야 합니다.
+      '전환하다' &lt;actuator.switchtask&gt; 타일을 쓸 때는 어떤 페이지로 바꿀지도 정해야 합니다.
       
       예시: &lt;actuator.switchtask&gt; &lt;modifier.taskb&gt;
     </switchNoTargetModal>
@@ -1060,10 +1110,10 @@
   </toast>
 
   <warning>
-    <noncomplianttouch_title>윈도우 8 버전입니다.</noncomplianttouch_title>
-    <noncomplianttouch>연결 된 터치 디바이스가 윈도우 8에 최적화 되어있지 않아 코두의 터치 동작을 정확히 인식하지 못 할 수 있습니다.
+    <noncomplianttouch_title>Windows 8 호환성</noncomplianttouch_title>
+    <noncomplianttouch>감지된 터치 장치가 Windows 8과 호환되지 않아 Kodu의 터치 동작을 정확히 인식하지 못할 수 있습니다.
 
-    터치 동작이 알맞게 반응하지 않는 경우, 올바른 장치를 사용하거나 다른 입력 장치로 바꾸세요.</noncomplianttouch>
+터치 동작에 제대로 반응하지 않으면 호환되는 장치를 쓰거나 다른 입력 방법을 사용하세요.</noncomplianttouch>
   </warning>
 
   <genres>
@@ -1079,7 +1129,7 @@
     <multiplayer>멀티플레이어</multiplayer>
     <favorite>추천</favorite>
     <keyboard>키보드/마우스</keyboard>
-    <controller>xbox 컨트롤러</controller>
+    <controller>Xbox 컨트롤러</controller>
     <touch>터치</touch>
 
     <lessons>강의</lessons>

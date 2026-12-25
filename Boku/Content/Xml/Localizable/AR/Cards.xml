@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Tiles>
   <sensor>
-    <gamepad label="لوحة العاب">مكِّن اللاعب من التحكم في شخصية وتحديد زر.</gamepad>
+    <gamepad label="يد تحكم">اسمح للاعب بالتحكم في شخصية. حدد زرا أو زنادا أو عصا، واللاعب إن شئت.</gamepad>
     <keyboard label="لوحة مفاتيح">اسمح للاعب بالتحكم في شخصية.  حدد المفتاح.</keyboard>
     <mouse label="الفأرة">استجابة لإدخالات الفأرة.</mouse>
-    <touch label="لمس">استجابة للتعليمت الدمدخلة عن طريق اللمس</touch>
+    <touch label="لمس">استجابة لإدخالات اللمس.</touch>
 
     <eyes label="رؤية">الاستجابة عند رؤية كائن, اعتمادا على النوع أو اللون. بإمكان الهضاب والجدران أن تحجب الرؤية عند استخدام فلتر خط-الرؤية.</eyes>
     <ears label="سماع">استجابة عند سماع كائن اعتمادا على النوع أو الصوت. السماع ممكن عبر الجدران.</ears>
@@ -13,40 +13,44 @@
     <got label="التقاط">الاستجابة عند التقاط شيء ما اعتمادا على النوع أو اللون... الخ</got>
     <scored label="رصيد">الاستجابة عند أي تغير في الرصيد.</scored>
     <health label="عافية">استجابة عند أي تغير في العافية.</health>
-    <missilehit label="إصابة">استجابة لطلقتك اذا أصابت كائنا آخر.  مفيدة لإحراز النقاط،  لكن بإمكانك ان تعمل ما تشاء - مثل تغيير لون الروبوت إلى وردي من خلال التصويب.</missilehit>
-    <held label="محمول">استجابة لحملك على يد كائن آخر.</held>
-    <terrain label="على الأرض">استجابة لأنواع الارض المختلفة.</terrain>
+    <missilehit label="إصابة">استجابة لطلقتك إذا أصابت كائنا آخر.  مفيدة لإحراز النقاط،  لكن بإمكانك أن تعمل ما تشاء - مثل تغيير لون الروبوت إلى وردي من خلال التصويب.</missilehit>
+    <held label="يحملني">استجابة لحملك على يد كائن آخر.</held>
+    <terrain label="على الأرض">استجابة لأنواع الأرض المختلفة.</terrain>
     <water label="في الماء">استجابة لأنواع الماء المختلفة.</water>
-    <beamed label="ارسل رسائل ضوئية">استجابة عندما تشع صخرة مريخية رسائل ضوئية</beamed>
-    <inspected label="عُيِّن">استجابة عند تعيين صخرة من المريخ</inspected>
-    <scanned label="مسح ضوئي">استجابة عند مسح صخرة غير معروفة ضوئيا لكشفها</scanned>
+    <path label="على المسار">استجابة عند الوقوف على طريق أو سياج.</path>
+    <beamed label="أصابه شعاع">استجابة عند إصابة صخرة من المريخ بالشعاع.</beamed>
+    <inspected label="فُحص">استجابة عند فحص صخرة من المريخ.</inspected>
+    <scanned label="مسح ضوئي">استجابة عند مسح صخرة مجهولة ضوئيا لكشفها.</scanned>
     <endofpath label="نهاية المسار">استجابة عند الوصول لنهاية المسار</endofpath>
+    <endofpathnonmover label="نهاية المسار">استجابة عند وصول شخصية أخرى إلى نهاية مسار.</endofpathnonmover>
     <always label="دائما">افعل شيئا في كل الأوقات. اختياري.</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">استجابة لأي شخصية اسمها</named>
     <boku label="كودو">كودو هو شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</boku>
     <bokubot label="كودو">كودو هو شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</bokubot>
     <anything label="أي شيء" />
 
-    <dead label="knocked out">React to knocked out characters.</dead>
+    <dead label="فاقد الوعي">استجابة للشخصيات فاقدة الوعي.</dead>
+    <squashed label="مسحوق">استجابة للشخصيات المسحوقة.</squashed>
 
     <me label="أنا">فقط يفحص الروبوت الذي يشغل هذا البرنامج.</me>
     <said label="لفظ">سماع شخصية تقول شيئا.  أكتب ما تريد استماعه.</said>
-    <countnone label="لاشيء">استجابة عند عدم رؤيتك أي شيء مطابق للوصف.  مثال، رؤية - أزرق - لاشيء، ستحدث ان لم يكن هناك شيء أزرق يمكنك رؤيته.</countnone>
+    <countnone label="لا شيء">استجابة عندما لا ترى أي شيء مطابق للوصف. مثلا: رؤية - أزرق - لا شيء، تحدث عندما لا ترى أي شيء أزرق.</countnone>
     <starfish label="نجم البحر">الاستجابة لنجم البحر</starfish>
     <clam label="محار">الاستجابة للمحار</clam>
-    <seagrass label="طحالب (اعشاب بحر)">الاستجابة للطحالب (اعشاب البحر)</seagrass>
-    <seagrasssingle label="طحالب (اعشاب بحر)">الاستجابة للطحالب (اعشاب البحر)</seagrasssingle>
+    <seagrass label="طحالب (أعشاب بحر)">الاستجابة للطحالب (أعشاب البحر)</seagrass>
+    <seagrasssingle label="طحالب (أعشاب بحر)">الاستجابة للطحالب (أعشاب البحر)</seagrasssingle>
     <lilypad label="زنابق الماء">الاستجابة لزنابق الماء</lilypad>
-    <lilypadsingle label="زنابق الماء">الاستجابة لزنابق الماء</lilypadsingle>
+    <lilypadsingle label="زنبقة ماء">الاستجابة لزنبقة ماء.</lilypadsingle>
     <flyfish label="سمكة طائرة">السمكة الطائرة هي شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</flyfish>
     <jet label="طائرة">الطائرة هي شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</jet>
-    <light label="مصباح">المصباح هو شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكه. كما أن المصباح ينير الأشياء. يمكنك الحصول على 4 مصابيح فقط.</light>
+    <light label="مصباح">المصباح هو شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها. كما أنه ينير الأشياء. لكن يمكنك الحصول على 8 مصابيح فقط.</light>
     <fan label="مروحة">الاستجابة للمروحة</fan>
-    <octopus label="اخطبوط">الاستجابة للاخطبوط</octopus>
+    <octopus label="أخطبوط">الاستجابة للاخطبوط</octopus>
     <fastbot label="دراجة">الدراجة هي شخصية يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</fastbot>
-    <saucer label="صحن طائر">معذرة، لن أخبرك.  المعلومات عن الصحن الطائر سرية للغاية.</saucer>
+    <saucer label="صحن طائر">معذرة، لا يمكنني إخبارك بالمزيد. المعلومات عن الصحن الطائر سرية.</saucer>
     <windblimp label="منطاد">المنطاد هو شخصية طائرة يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</windblimp>
     <balloonbot label="بالون">البالون هو شخصية محلقة يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</balloonbot>
     <subbot label="غواصة">الغواصة هي شخصية غوص يمكنك إضافتها للعبتك ويمكن برمجة سلوكها.</subbot>
@@ -60,8 +64,9 @@
     <sputnik label="قمر اصطناعي">الاستجابة للقمر الاصطناعي.</sputnik>
     <stick label="مغرازة">الاستجابة للمغرازة.</stick>
     <stickboy label="مغرازة">الاستجابة للمغرازة.</stickboy>
-    <drum label="نطانة">الاستجابة للنطاطة.</drum>
+    <drum label="نطاطة">الاستجابة للنطاطة.</drum>
     <mine label="لغم">الاستجابة للألغام.</mine>
+    <missile label="قذيفة">الاستجابة للقذيفة.</missile>
     <cloud label="سحابة">الاستجابة للسحاب.</cloud>
     <swimfish label="سمكة">الاستجابة للسمك.</swimfish>
     <floatbot label="سفينة">الاستجابة للسفينة.</floatbot>
@@ -74,14 +79,14 @@
     <rock label="صخرة">الاستجابة للصخرة.</rock>
     <rockLowValue label="الصخر الناري">الاستجابة للصخر الناري</rockLowValue>
     <rockHighValue label="الصخر الرسوبي">الاستجابة للصخر الرسوبي</rockHighValue>
-    <rockLowValueUnknown label="صخرة غير معرفة">الاستجابة للصخرة الرسوبية</rockLowValueUnknown>
-    <rockHighValueUnknown label="صخرة غير معرفة">الاستجابة للصخرة غير المعرفة</rockHighValueUnknown>
-    <rockUnknown label="صخرة غير معرفة">الاستجابة للصخرة الرسوبية</rockUnknown>
+    <rockLowValueUnknown label="صخرة مجهولة">صخرة نارية تبدو مجهولة حتى تُمسح أو يصيبها شعاع أو تُفحص.</rockLowValueUnknown>
+    <rockHighValueUnknown label="صخرة مجهولة">صخرة رسوبية تبدو مجهولة حتى تُمسح أو يصيبها شعاع أو تُفحص.</rockHighValueUnknown>
+    <rockUnknown label="صخرة مجهولة">الاستجابة لصخرة مجهولة.</rockUnknown>
     <tree label="شجرة">الاستجابة للشجرة.</tree>
-    <pipe label="انبوب">الاستجابة للانبوب</pipe>
-    <pipeStraight label="انبوب مستقيم">الاستجابة للانبوب المستقيم</pipeStraight>
-    <pipeCross label="انبوب مصلب">الاستجابة لانبوب مصلب</pipeCross>
-    <pipeCorner label="انبوب ذو زاوية">الاستجابة لانبوب ذو زاوية</pipeCorner>
+    <pipe label="أنبوب">الاستجابة للانبوب</pipe>
+    <pipeStraight label="أنبوب مستقيم">الاستجابة للانبوب المستقيم</pipeStraight>
+    <pipeCross label="أنبوب مصلب">الاستجابة لأنبوب مصلب</pipeCross>
+    <pipeCorner label="أنبوب ذو زاوية">الاستجابة لأنبوب ذو زاوية</pipeCorner>
     <underwater label="تحت مائي">الاستجابة لكائن تحت مائي</underwater>
     <building label="بناية">الاستجابة للبناية.</building>
     <flower label="زهور" />
@@ -103,17 +108,17 @@
     <purple label="بنفسجي">استجابة لشيء لونه بنفسجي.</purple>
     <pink label="وردي">استجابة لشيء لونه وردي.</pink>
     <brown label="بني">استجابة لشيء لونه بني.</brown>
-    <PathBlack label="المسار الاسود">استجابة للمسار الاسود</PathBlack>
-    <PathGrey label="المسار الرمادي">استجابة للمسار الرمادي</PathGrey>
-    <PathWhite label="المسار الابيض">استجابة للمسار الابيض</PathWhite>
-    <PathRed label="المسار الاحمر">استجابة للمسار الاحمر</PathRed>
-    <PathOrange label="المسار البرتقالي">استجابة للمسار البرتقالي</PathOrange>
-    <PathYellow label="المسار الاصفر">استجابة للمسار الاصفر</PathYellow>
-    <PathGreen label="المسار الاخضر">استجابة للمسار الاخضر</PathGreen>
-    <PathBlue label="المسار الازرق">استجابة للمسار الازرق</PathBlue>
-    <PathPurple label="المسار البنفسجي">استجابة للمسار البنفسجي</PathPurple>
-    <PathPink label="المسار الزهري">استجابة للمسار الزهري</PathPink>
-    <PathBrown label="المسار البني">استجابة للمسار البني</PathBrown>
+    <PathBlack label="المسار الأسود">استجابة لمسار أسود.</PathBlack>
+    <PathGrey label="المسار الرمادي">استجابة لمسار رمادي.</PathGrey>
+    <PathWhite label="المسار الأبيض">استجابة لمسار أبيض.</PathWhite>
+    <PathRed label="المسار الأحمر">استجابة لمسار أحمر.</PathRed>
+    <PathOrange label="المسار البرتقالي">استجابة لمسار برتقالي.</PathOrange>
+    <PathYellow label="المسار الأصفر">استجابة لمسار أصفر.</PathYellow>
+    <PathGreen label="المسار الأخضر">استجابة لمسار أخضر.</PathGreen>
+    <PathBlue label="المسار الأزرق">استجابة لمسار أزرق.</PathBlue>
+    <PathPurple label="المسار البنفسجي">استجابة لمسار بنفسجي.</PathPurple>
+    <PathPink label="المسار الوردي">استجابة لمسار وردي.</PathPink>
+    <PathBrown label="المسار البني">استجابة لمسار بني.</PathBrown>
     <pathplain label="عادي" />
     <pathroad label="طريق" />
     <pathwall label="جدار" />
@@ -128,38 +133,38 @@
     <expresscrazy label="مجنون">الاستجابة لروبوت مجنون.</expresscrazy>
     <expresshearts label="قلوب">الاستجابة لروبوت يظهر قلوب.</expresshearts>
     <expressflowers label="زهور">الاستجابة لروبوت يعرض زهور.</expressflowers>
-    <expressstars label="نجوم">الاستجابة لروبوت يعرص نجوم.</expressstars>
-    <expressswear label="تعرق">الاستجابة لروبوت يعرق.</expressswear>
+    <expressstars label="نجوم">الاستجابة لروبوت يعرض نجوما.</expressstars>
+    <expressswear label="شتائم">الاستجابة لروبوت يشتم.</expressswear>
     <expressnormal label="عادي">الاستجابة لروبوت يتصرف بشكل طبيعي.</expressnormal>
     <expressnone label="فارغ">الاستجابة لروبوت يتصرف بشكل طبيعي.</expressnone>
     <moving label="متحرك">الاستجابة لروبوت فقط إذا كان متحركا.</moving>
-    <camouflage label="متخفيا">الاستجابة للروبوت فقط اذا كان متخفيا</camouflage>
-    <closeby label="قريب">جعل الشخصية تهتم فقط بالكائنات القريبة منها. وان تتجاهل الكائنات البعيدة.</closeby>
+    <camouflage label="متخفيا">الاستجابة للروبوت فقط إذا كان متخفيا</camouflage>
+    <closeby label="قريب">جعل الشخصية تهتم فقط بالكائنات القريبة منها. وأن تتجاهل الكائنات البعيدة.</closeby>
     <faraway label="بعيد">استجابة للأشياء البعيدة فقط.</faraway>
     <infront label="أمام">استجابة للأشياء التي أمام الروبوت فقط.</infront>
     <behind label="خلف">استجابة فقط للأشياء التي خلف الروبوت.</behind>
     <toleft label="يسار">استجابة فقط للأشياء التي إلى يسار الروبوت.</toleft>
     <toright label="يمين">استجابة فقط للأشياء التي إلى يمين الروبوت.</toright>
-    <over label="فوق">استجابة فقط للأشياء التي إلى فوق الروبوت.</over>
-    <under label="تحت">استجابة فقط للأشياء التي إلى تحت الروبوت.</under>
-    <lineofsight label="line of sight">الارضية والجدران تحجب المستشعر.</lineofsight>
+    <over label="فوق">استجابة فقط للأشياء الأعلى من الروبوت.</over>
+    <under label="تحت">استجابة فقط للأشياء الأدنى من الروبوت.</under>
+    <lineofsight label="خط الرؤية">الأرضية والجدران تحجب المستشعر.</lineofsight>
     <countfew label="قليل">استجابة فقط عندما ترى القليل من شيء ما.</countfew>
     <countmany label="كثير">استجابة فقط عندما ترى الكثير من شيء ما.</countmany>
-    <clustermany label="كتلة">الاستجابة عند رؤية شيء متكتل</clustermany>
-    <countany label="الكل" />
-    <leftstick label="L stick">استجابة لعصى المتحكم اليسرى. جيد للتحريك.</leftstick>
-    <rightstick label="R stick">استجابة لعصى المتحكم اليمنى. جيد للتصويب.</rightstick>
-    <abutton label="A button">استجابة للز A في عصا التحكم.</abutton>
-    <bbutton label="B button">استجابة للز B في عصا التحكم.</bbutton>
-    <xbutton label="X button">استجابة للز X في عصا التحكم.</xbutton>
-    <ybutton label="Y button">استجابة للز Y في عصا التحكم.</ybutton>
-    <lefttrigger label="تريقر يسار">الاستجابة للتريقر الأيسر من المتحكم.</lefttrigger>
-    <righttrigger label="تريقر يمين">الاستجابة للتريقر الأيمن من المتحكم.</righttrigger>
-    <lefttrigger_analog label="تريقر يسار">الاستجابة للتريقر الأيسر من المتحكم.</lefttrigger_analog>
-    <righttrigger_analog label="تريقر يمين">الاستجابة للتريقر الأيمن من المتحكم.</righttrigger_analog>
+    <clustermany label="متجمع">استجابة فقط عندما ترى أشياء كثيرة متجمعة قرب بعضها.</clustermany>
+    <countany label="أي" />
+    <leftstick label="عصا يسرى">استجابة للعصا اليسرى في يد التحكم. جيدة للتحريك.</leftstick>
+    <rightstick label="عصا يمنى">استجابة للعصا اليمنى في يد التحكم. جيدة للتصويب.</rightstick>
+    <abutton label="زر A">استجابة للزر A في يد التحكم.</abutton>
+    <bbutton label="زر B">استجابة للزر B في يد التحكم.</bbutton>
+    <xbutton label="زر X">استجابة للزر X في يد التحكم.</xbutton>
+    <ybutton label="زر Y">استجابة للزر Y في يد التحكم.</ybutton>
+    <lefttrigger label="زناد أيسر">الاستجابة للزناد الأيسر في يد التحكم.</lefttrigger>
+    <righttrigger label="زناد أيمن">الاستجابة للزناد الأيمن في يد التحكم.</righttrigger>
+    <lefttrigger_analog label="زناد أيسر">الاستجابة للزناد الأيسر في يد التحكم.</lefttrigger_analog>
+    <righttrigger_analog label="زناد أيمن">الاستجابة للزناد الأيمن في يد التحكم.</righttrigger_analog>
     
-    <strongly label="strongly">Detect a strong signal or value.</strongly>
-    <weakly label="weakly">Detect a weak signal or value.</weakly>
+    <strongly label="بقوة">رصد إشارة أو قيمة قوية.</strongly>
+    <weakly label="بضعف">رصد إشارة أو قيمة ضعيفة.</weakly>
 
     <mouse>
       <button>
@@ -174,21 +179,21 @@
         <touching label="لمس">الاستجابة للمس (شاشة لمس)</touching>
         <tap label="نقر">الاستجابة للنقر (شاشة لمس)</tap>
         <rotate label="تدوير">الاستجابة للتدوير (شاشة لمس)</rotate>
-        <swipe label="ضربة">الاستجابة لضربة (شاشة لمس)</swipe>
+        <swipe label="تمرير سريع">الاستجابة للتمرير السريع (شاشة لمس)</swipe>
         <slide label="انزلاق">الاستجابة للانزلاق (شاشة لمس)</slide>
       </gesture>
       <guiButton>
-        <White label="ابيض">الاستجابة للزر الابيض في HUD (اذهب للتعليمات للتغيير)</White>
-        <Black label="اسود">الاستجابة للزر الاسود في HUD (اذهب للتعليمات للتغيير)</Black>
-        <Grey label="رمادي">الاستجابة للزر الرمادي في HUD (اذهب للتعليمات للتغيير)</Grey>
-        <Red label="احمر">الاستجابة للزر الاحمر في HUD (اذهب للتعليمات للتغيير)</Red>
-        <Green label="اخضر">الاستجابة للزر الاخضر في HUD (اذهب للتعليمات للتغيير)</Green>
-        <Blue label="ازرق">الاستجابة للزر الازرق في HUD (اذهب للتعليمات للتغيير)</Blue>
-        <Orange label="برتقالي">الاستجابة للزر البرتقالي في HUD (اذهب للتعليمات للتغيير)</Orange>
-        <Yellow label="اصفر">الاستجابة للزر الاصفر في HUD (اذهب للتعليمات للتغيير)</Yellow>
-        <Purple label="بنفسجي">الاستجابة للزر البنفسجي في HUD (اذهب للتعليمات للتغيير)</Purple>
-        <Pink label="زهري">الاستجابة لزر الزهري في HUD (اذهب للتعليمات للتغيير)</Pink>
-        <Brown label="بني">الاستجابة للزر البني في HUD (اذهب للتعليملات للتغيير)</Brown>
+        <White label="أبيض">الاستجابة للزر الأبيض على الشاشة. (غيّر ذلك من إعدادات العالم)</White>
+        <Black label="أسود">الاستجابة للزر الأسود على الشاشة. (غيّر ذلك من إعدادات العالم)</Black>
+        <Grey label="رمادي">الاستجابة للزر الرمادي على الشاشة. (غيّر ذلك من إعدادات العالم)</Grey>
+        <Red label="أحمر">الاستجابة للزر الأحمر على الشاشة. (غيّر ذلك من إعدادات العالم)</Red>
+        <Green label="أخضر">الاستجابة للزر الأخضر على الشاشة. (غيّر ذلك من إعدادات العالم)</Green>
+        <Blue label="أزرق">الاستجابة للزر الأزرق على الشاشة. (غيّر ذلك من إعدادات العالم)</Blue>
+        <Orange label="برتقالي">الاستجابة للزر البرتقالي على الشاشة. (غيّر ذلك من إعدادات العالم)</Orange>
+        <Yellow label="أصفر">الاستجابة للزر الأصفر على الشاشة. (غيّر ذلك من إعدادات العالم)</Yellow>
+        <Purple label="بنفسجي">الاستجابة للزر البنفسجي على الشاشة. (غيّر ذلك من إعدادات العالم)</Purple>
+        <Pink label="وردي">الاستجابة للزر الوردي على الشاشة. (غيّر ذلك من إعدادات العالم)</Pink>
+        <Brown label="بني">الاستجابة للزر البني على الشاشة. (غيّر ذلك من إعدادات العالم)</Brown>
       </guiButton>
       <!-- Virtual Controller -->
     </touch>
@@ -242,7 +247,7 @@
     <Deletekey label="Delete">الاستجابة لزر لوحة المفاتيح Delete .</Deletekey>
     <LeftWindowskey label="LeftWindows">الاستجابة لزر لوحة المفاتيح LeftWindows .</LeftWindowskey>
     <RightWindowskey label="RightWindows">الاستجابة لزر لوحة المفاتيح RightWindows .</RightWindowskey>
-    <Multiplykey label="*">الاستجابة لزر لوحة المفاتيح Multiply .</Multiplykey>
+    <Multiplykey label="*">الاستجابة لمفتاح الضرب على لوحة المفاتيح.</Multiplykey>
     <Addkey label="+">الاستجابة لزر لوحة المفاتيح زائد .</Addkey>
     <Subtractkey label="-">الاستجابة لزر لوحة المفاتيح ناقص .</Subtractkey>
     <Decimalkey label=".">الاستجابة لزر لوحة المفاتيح نقطة.</Decimalkey>
@@ -255,16 +260,16 @@
     <RightAltkey label="RightAlt">الاستجابة لزر لوحة المفاتيح RightAlt.</RightAltkey>
     <OemSemicolonkey label=";">الاستجابة لزر لوحة المفاتيح الفاصلة المنقوطة.</OemSemicolonkey>
     <OemPluskey label="+">الاستجابة لزر لوحة المفاتيح +.</OemPluskey>
-    <OemCommakey label=",">الاستجابة لزر لوحة المفاتيح ’ .</OemCommakey>
+    <OemCommakey label=",">الاستجابة لمفتاح الفاصلة على لوحة المفاتيح.</OemCommakey>
     <OemMinuskey label="-">الاستجابة لزر لوحة المفاتيح - .</OemMinuskey>
-    <OemPeriodkey label=".">الاستجابة لزر لوحة المفاتيح . .</OemPeriodkey>
-    <OemQuestionkey label="?">الاستجابة لزر لوحة المفاتيح استفهام .</OemQuestionkey>
-    <OemTildekey label="~">الاستجابة لزر لوحة المفاتيح ~ .</OemTildekey>
-    <OemOpenBracketskey label="[">الاستجابة لزر لوحة المفاتيح OpenBrackets.</OemOpenBracketskey>
-    <OemPipekey label="|">الاستجابة لزر لوحة المفاتيح Pipe .</OemPipekey>
-    <OemCloseBracketskey label="]">الاستجابة لزر لوحة المفاتيح CloseBrackets .</OemCloseBracketskey>
-    <OemQuoteskey label="&quot;">الاستجابة لزر لوحة المفاتيح Quotes .</OemQuoteskey>
-    <OemBackslashkey label="\">الاستجابة لزر لوحة المفاتيح Backslash .</OemBackslashkey>
+    <OemPeriodkey label=".">الاستجابة لمفتاح النقطة على لوحة المفاتيح.</OemPeriodkey>
+    <OemQuestionkey label="?">الاستجابة لمفتاح علامة الاستفهام على لوحة المفاتيح.</OemQuestionkey>
+    <OemTildekey label="~">الاستجابة لمفتاح ~ على لوحة المفاتيح.</OemTildekey>
+    <OemOpenBracketskey label="[">الاستجابة لمفتاح القوس [ على لوحة المفاتيح.</OemOpenBracketskey>
+    <OemPipekey label="|">الاستجابة لمفتاح الخط الرأسي على لوحة المفاتيح.</OemPipekey>
+    <OemCloseBracketskey label="]">الاستجابة لمفتاح القوس ] على لوحة المفاتيح.</OemCloseBracketskey>
+    <OemQuoteskey label="&quot;">الاستجابة لمفتاح علامة الاقتباس على لوحة المفاتيح.</OemQuoteskey>
+    <OemBackslashkey label="\">الاستجابة لمفتاح الشرطة المائلة العكسية على لوحة المفاتيح.</OemBackslashkey>
     <F1key label="F1">الاستجابة لزر لوحة المفاتيح F1 .</F1key>
     <F2key label="F2">الاستجابة لزر لوحة المفاتيح F2 .</F2key>
     <F3key label="F3">الاستجابة لزر لوحة المفاتيح F3 .</F3key>
@@ -287,16 +292,17 @@
     <player4 label="اللاعب 4">استجابة فقط لمتحكم اللاعب 4 . افتراضيا تتم الاسجابة للكل.</player4>
     <terrain label="نوع">الاستجابة لنوع محدد من الأرضيات</terrain>
     <water label="نوع">الاستجابة لنوع محدد من الماء.</water>
-    <quartersecond label="ثانية">1/4 ثانية.    تدمج مع غيرها لإضافة وقت أطول.</quartersecond>
-    <_01second label="ثانية">1 ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_01second>
-    <_02seconds label="ثانيتان">ثانيتان. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_02seconds>
-    <_03seconds label="ثواني">3 ثواني. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_03seconds>
-    <_04seconds label="ثواني">4 ثواني. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_04seconds>
-    <_05seconds label="ثواني">5 ثواني. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_05seconds>
-    <_10seconds label="ثواني">10 ثواني. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_10seconds>
-    <_20seconds label="ثانية">20 ثانية. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_20seconds>
-    <_30seconds label="ثانية">30 ثانية. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_30seconds>
-    <_60seconds label="ثانية">60 ثانية. ثانية.    تدمج مع غيرها لإضافة وقت أطول.</_60seconds>
+    <eighthsecond label="ثانية">1/8 من الثانية. تُدمج مع غيرها لإضافة وقت أطول.</eighthsecond>
+    <quartersecond label="ثانية">1/4 ثانية. تُدمج مع غيرها لإضافة وقت أطول.</quartersecond>
+    <_01second label="ثانية">ثانية واحدة. تُدمج مع غيرها لإضافة وقت أطول.</_01second>
+    <_02seconds label="ثانيتان">ثانيتان. تُدمج مع غيرها لإضافة وقت أطول.</_02seconds>
+    <_03seconds label="ثواني">3 ثوانٍ. تُدمج مع غيرها لإضافة وقت أطول.</_03seconds>
+    <_04seconds label="ثواني">4 ثوانٍ. تُدمج مع غيرها لإضافة وقت أطول.</_04seconds>
+    <_05seconds label="ثواني">5 ثوانٍ. تُدمج مع غيرها لإضافة وقت أطول.</_05seconds>
+    <_10seconds label="ثواني">10 ثوانٍ. تُدمج مع غيرها لإضافة وقت أطول.</_10seconds>
+    <_20seconds label="ثانية">20 ثانية. تُدمج مع غيرها لإضافة وقت أطول.</_20seconds>
+    <_30seconds label="ثانية">30 ثانية. تُدمج مع غيرها لإضافة وقت أطول.</_30seconds>
+    <_60seconds label="ثانية">60 ثانية. تُدمج مع غيرها لإضافة وقت أطول.</_60seconds>
     <_000point label="نقطة">0 نقطة.</_000point>
     <_001point label="نقطة">نقطة واحدة.  تدمج مع غيرها لإضافة قيم أكبر.</_001point>
     <_002points label="نقطتان">نقطتان.  تدمج مع غيرها لإضافة قيم أكبر.</_002points>
@@ -307,113 +313,120 @@
     <_020points label="نقطة">20 نقطة.  تدمج مع غيرها لإضافة قيم أكبر.</_020points>
     <_050points label="نقطة">50 نقطة.  تدمج مع غيرها لإضافة قيم أكبر.</_050points>
     <_100points label="نقطة">100 نقطة.  تدمج مع غيرها لإضافة قيم أكبر.</_100points>
-    <random label="عشوائي">توليد رقم عشوائي باستخدام لبنة الأرقام. على سبيل المثال، عشوائي - 5 ، تولد رقما عشوائيا بين 0 و 4.</random>
+    <random label="عشوائي">توليد رقم عشوائي باستخدام لبنات الأرقام. على سبيل المثال، عشوائي - 5 تولّد رقما عشوائيا بين 0 و5.</random>
+    <percent label="بالمئة">أخذ نسبة مئوية من رقم آخر. مثلا، 50 % أحمر تعطيك نصف الرصيد الأحمر.</percent>
     <scorebucket>
       <color>
-        <white label="أبيض">فحص الأرصدة البيضاء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</white>
-        <black label="أسود">فحص الأرصدة السوداء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</black>
-        <grey label="رمادي">فحص الأرصدة الرمادية, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</grey>
-        <red label="أحمر">فحص الأرصدة الحمراء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</red>
-        <green label="أخضر">فحص الأرصدة الخضراء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</green>
-        <blue label="أزرق">فحص الأرصدة الزرقاء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</blue>
-        <orange label="برتقالي">فحص الأرصدة البرتقالية, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</orange>
-        <yellow label="أصفر">فحص الأرصدة الصفراء, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</yellow>
-        <purple label="بنفسجي">فحص الأرصدة البنفسجية, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</purple>
-        <pink label="وردي">فحص الأرصدة الوردية, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</pink>
-        <brown label="بني">فحص الأرصدة البنية, , والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</brown>
+        <white label="أبيض">يفحص الرصيد الأبيض، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</white>
+        <black label="أسود">يفحص الرصيد الأسود، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</black>
+        <grey label="رمادي">يفحص الرصيد الرمادي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</grey>
+        <red label="أحمر">يفحص الرصيد الأحمر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</red>
+        <green label="أخضر">يفحص الرصيد الأخضر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</green>
+        <blue label="أزرق">يفحص الرصيد الأزرق، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</blue>
+        <orange label="برتقالي">يفحص الرصيد البرتقالي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</orange>
+        <yellow label="أصفر">يفحص الرصيد الأصفر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</yellow>
+        <purple label="بنفسجي">يفحص الرصيد البنفسجي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</purple>
+        <pink label="وردي">يفحص الرصيد الوردي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</pink>
+        <brown label="بني">يفحص الرصيد البني، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</brown>
       </color>
       <letter>
-        <a label="الرصيد A">اختبار الرصيد 'A' ، والتي لم تعرض في إطار الرصيد.</a>
-        <b label="الرصيد B">اختبار الرصيد 'B' ، والتي لم تعرض في إطار الرصيد.</b>
-        <c label="الرصيد C">اختبار الرصيد 'C' ، والتي لم تعرض في إطار الرصيد.</c>
-        <d label="الرصيد D">اختبار الرصيد 'D' ، والتي لم تعرض في إطار الرصيد.</d>
-        <e label="الرصيد E">اختبار الرصيد 'E' ، والتي لم تعرض في إطار الرصيد.</e>
-        <f label="الرصيد F">اختبار الرصيد 'F' ، والتي لم تعرض في إطار الرصيد.</f>
-        <g label="الرصيد G">اختبار الرصيد 'G' ، والتي لم تعرض في إطار الرصيد.</g>
-        <h label="الرصيد H">اختبار الرصيد 'H' ، والتي لم تعرض في إطار الرصيد.</h>
-        <i label="الرصيد I">اختبار الرصيد 'I' ، والتي لم تعرض في إطار الرصيد.</i>
-        <j label="الرصيد J">اختبار الرصيد 'J' ، والتي لم تعرض في إطار الرصيد.</j>
-        <k label="الرصيد K">اختبار الرصيد 'K' ، والتي لم تعرض في إطار الرصيد.</k>
-        <l label="الرصيد L">اختبار الرصيد 'L' ، والتي لم تعرض في إطار الرصيد.</l>
-        <m label="الرصيد M">اختبار الرصيد 'M' ، والتي لم تعرض في إطار الرصيد.</m>
-        <n label="الرصيد N">اختبار الرصيد 'N' ، والتي لم تعرض في إطار الرصيد.</n>
-        <o label="الرصيد O">اختبار الرصيد 'O' ، والتي لم تعرض في إطار الرصيد.</o>
-        <p label="الرصيد P">اختبار الرصيد 'P' ، والتي لم تعرض في إطار الرصيد.</p>
-        <q label="الرصيد Q">اختبار الرصيد 'Q' ، والتي لم تعرض في إطار الرصيد.</q>
-        <r label="الرصيد R">اختبار الرصيد 'R' ، والتي لم تعرض في إطار الرصيد.</r>
-        <s label="الرصيد S">اختبار الرصيد 'S' ، والتي لم تعرض في إطار الرصيد.</s>
-        <t label="الرصيد T">اختبار الرصيد 'T' ، والتي لم تعرض في إطار الرصيد.</t>
-        <u label="الرصيد U">اختبار الرصيد 'U' ، والتي لم تعرض في إطار الرصيد.</u>
-        <v label="الرصيد V">اختبار الرصيد 'V' ، والتي لم تعرض في إطار الرصيد.</v>
-        <w label="الرصيد W">اختبار الرصيد 'W' ، والتي لم تعرض في إطار الرصيد.</w>
-        <x label="الرصيد X">اختبار الرصيد 'X' ، والتي لم تعرض في إطار الرصيد.</x>
-        <y label="الرصيد Y">اختبار الرصيد 'Y' ، والتي لم تعرض في إطار الرصيد.</y>
-        <z label="الرصيد Z">اختبار الرصيد 'Z' ، والتي لم تعرض في إطار الرصيد.</z>
+        <a label="الرصيد A">الرصيد 'A'، وتشترك فيه كل الشخصيات في العالم.</a>
+        <b label="الرصيد B">الرصيد 'B'، وتشترك فيه كل الشخصيات في العالم.</b>
+        <c label="الرصيد C">الرصيد 'C'، وتشترك فيه كل الشخصيات في العالم.</c>
+        <d label="الرصيد D">الرصيد 'D'، وتشترك فيه كل الشخصيات في العالم.</d>
+        <e label="الرصيد E">الرصيد 'E'، وتشترك فيه كل الشخصيات في العالم.</e>
+        <f label="الرصيد F">الرصيد 'F'، وتشترك فيه كل الشخصيات في العالم.</f>
+        <g label="الرصيد G">الرصيد 'G'، وتشترك فيه كل الشخصيات في العالم.</g>
+        <h label="الرصيد H">الرصيد 'H'، وتشترك فيه كل الشخصيات في العالم.</h>
+        <i label="الرصيد I">الرصيد 'I'، وتشترك فيه كل الشخصيات في العالم.</i>
+        <j label="الرصيد J">الرصيد 'J'، وتشترك فيه كل الشخصيات في العالم.</j>
+        <k label="الرصيد K">الرصيد 'K'، وتشترك فيه كل الشخصيات في العالم.</k>
+        <l label="الرصيد L">الرصيد 'L'، وتشترك فيه كل الشخصيات في العالم.</l>
+        <m label="الرصيد M">الرصيد 'M'، وتشترك فيه كل الشخصيات في العالم.</m>
+        <n label="الرصيد N">الرصيد 'N'، وتشترك فيه كل الشخصيات في العالم.</n>
+        <o label="الرصيد O">الرصيد 'O'، وتشترك فيه كل الشخصيات في العالم.</o>
+        <p label="الرصيد P">الرصيد 'P'، وتشترك فيه كل الشخصيات في العالم.</p>
+        <q label="الرصيد Q">الرصيد 'Q'، وتشترك فيه كل الشخصيات في العالم.</q>
+        <r label="الرصيد R">الرصيد 'R'، وتشترك فيه كل الشخصيات في العالم.</r>
+        <s label="الرصيد S">الرصيد 'S'، وتشترك فيه كل الشخصيات في العالم.</s>
+        <t label="الرصيد T">الرصيد 'T'، وتشترك فيه كل الشخصيات في العالم.</t>
+        <u label="الرصيد U">الرصيد 'U'، وتشترك فيه كل الشخصيات في العالم.</u>
+        <v label="الرصيد V">الرصيد 'V'، وتشترك فيه كل الشخصيات في العالم.</v>
+        <w label="الرصيد W">الرصيد 'W'، وتشترك فيه كل الشخصيات في العالم.</w>
+        <x label="الرصيد X">الرصيد 'X'، وتشترك فيه كل الشخصيات في العالم.</x>
+        <y label="الرصيد Y">الرصيد 'Y'، وتشترك فيه كل الشخصيات في العالم.</y>
+        <z label="الرصيد Z">الرصيد 'Z'، وتشترك فيه كل الشخصيات في العالم.</z>
       </letter>
       <local>
-        <a label="الرصيد a">The 'a' score, which is private to this character.</a>
-        <b label="الرصيد b">The 'b' score, which is private to this character.</b>
-        <c label="الرصيد c">The 'c' score, which is private to this character.</c>
-        <d label="الرصيد d">The 'd' score, which is private to this character.</d>
-        <e label="الرصيد e">The 'e' score, which is private to this character.</e>
-        <f label="الرصيد f">The 'f' score, which is private to this character.</f>
-        <g label="الرصيد g">The 'g' score, which is private to this character.</g>
-        <h label="الرصيد h">The 'h' score, which is private to this character.</h>
-        <i label="الرصيد i">The 'i' score, which is private to this character.</i>
-        <j label="الرصيد j">The 'j' score, which is private to this character.</j>
-        <k label="الرصيد k">The 'k' score, which is private to this character.</k>
-        <l label="الرصيد l">The 'l' score, which is private to this character.</l>
-        <m label="الرصيد m">The 'm' score, which is private to this character.</m>
-        <n label="الرصيد n">The 'n' score, which is private to this character.</n>
-        <o label="الرصيد o">The 'o' score, which is private to this character.</o>
-        <p label="الرصيد p">The 'p' score, which is private to this character.</p>
-        <q label="الرصيد q">The 'q' score, which is private to this character.</q>
-        <r label="الرصيد r">The 'r' score, which is private to this character.</r>
-        <s label="الرصيد s">The 's' score, which is private to this character.</s>
-        <t label="الرصيد t">The 't' score, which is private to this character.</t>
-        <u label="الرصيد u">The 'u' score, which is private to this character.</u>
-        <v label="الرصيد v">The 'v' score, which is private to this character.</v>
-        <w label="الرصيد w">The 'w' score, which is private to this character.</w>
-        <x label="الرصيد x">The 'x' score, which is private to this character.</x>
-        <y label="الرصيد y">The 'y' score, which is private to this character.</y>
-        <z label="الرصيد z">The 'z' score, which is private to this character.</z>
+        <a label="الرصيد a">الرصيد 'a'، وهو خاص بهذه الشخصية.</a>
+        <b label="الرصيد b">الرصيد 'b'، وهو خاص بهذه الشخصية.</b>
+        <c label="الرصيد c">الرصيد 'c'، وهو خاص بهذه الشخصية.</c>
+        <d label="الرصيد d">الرصيد 'd'، وهو خاص بهذه الشخصية.</d>
+        <e label="الرصيد e">الرصيد 'e'، وهو خاص بهذه الشخصية.</e>
+        <f label="الرصيد f">الرصيد 'f'، وهو خاص بهذه الشخصية.</f>
+        <g label="الرصيد g">الرصيد 'g'، وهو خاص بهذه الشخصية.</g>
+        <h label="الرصيد h">الرصيد 'h'، وهو خاص بهذه الشخصية.</h>
+        <i label="الرصيد i">الرصيد 'i'، وهو خاص بهذه الشخصية.</i>
+        <j label="الرصيد j">الرصيد 'j'، وهو خاص بهذه الشخصية.</j>
+        <k label="الرصيد k">الرصيد 'k'، وهو خاص بهذه الشخصية.</k>
+        <l label="الرصيد l">الرصيد 'l'، وهو خاص بهذه الشخصية.</l>
+        <m label="الرصيد m">الرصيد 'm'، وهو خاص بهذه الشخصية.</m>
+        <n label="الرصيد n">الرصيد 'n'، وهو خاص بهذه الشخصية.</n>
+        <o label="الرصيد o">الرصيد 'o'، وهو خاص بهذه الشخصية.</o>
+        <p label="الرصيد p">الرصيد 'p'، وهو خاص بهذه الشخصية.</p>
+        <q label="الرصيد q">الرصيد 'q'، وهو خاص بهذه الشخصية.</q>
+        <r label="الرصيد r">الرصيد 'r'، وهو خاص بهذه الشخصية.</r>
+        <s label="الرصيد s">الرصيد 's'، وهو خاص بهذه الشخصية.</s>
+        <t label="الرصيد t">الرصيد 't'، وهو خاص بهذه الشخصية.</t>
+        <u label="الرصيد u">الرصيد 'u'، وهو خاص بهذه الشخصية.</u>
+        <v label="الرصيد v">الرصيد 'v'، وهو خاص بهذه الشخصية.</v>
+        <w label="الرصيد w">الرصيد 'w'، وهو خاص بهذه الشخصية.</w>
+        <x label="الرصيد x">الرصيد 'x'، وهو خاص بهذه الشخصية.</x>
+        <y label="الرصيد y">الرصيد 'y'، وهو خاص بهذه الشخصية.</y>
+        <z label="الرصيد z">الرصيد 'z'، وهو خاص بهذه الشخصية.</z>
       </local>
     </scorebucket>
-    <scoretrigger label="تريقر" />
-    <timertrigger label="تريقر" />
+    <scoretrigger label="زناد" />
+    <timertrigger label="زناد" />
     <scoreis label="هو" />
-    <scoreequals label="تساوي">الاستجابة عند تساوي الرصيد لرقم معين</scoreequals>
-    <scorenotequals label="تباين">الاستجالة عنج التباين بين الرصيد لرقم معين</scorenotequals>
+    <scoreequals label="يساوي">الاستجابة عندما يساوي الرصيد رقما معينا.</scoreequals>
+    <scorenotequals label="لا يساوي">الاستجابة عندما لا يساوي الرصيد رقما معينا.</scorenotequals>
     <scoreabove label="فوق">استجابة عند ارتفاع الرصيد فوق رقم محدد.</scoreabove>
     <scorebelow label="تحت">استجابة عند انخفاض الرصيد دون رقم محدد.</scorebelow>
     <scoregteq label="اكبر او يساوي">عندما يكون الرصيد اكبر او يساوي رقما معينا</scoregteq>
     
-    <scorelteq label="اصغر او يساوي">React when a score is equal to or goes below a certain number.</scorelteq>
-    <health label="health">Number of health points the characters has.</health>
+    <scorelteq label="اصغر او يساوي">استجابة عندما يكون الرصيد أصغر من رقم معين أو يساويه.</scorelteq>
+    <health label="العافية">عدد نقاط العافية لدى الشخصية.</health>
 
     <healthis label="هي" />
     <healthabove label="فوق">استجابة عند ارتفاع العافية فوق رقم محدد.</healthabove>
     <healthbelow label="تحت">استجابة عند انخفاض العافية دون رقم محدد.</healthbelow>
+    <maxhealth label="أقصى عافية">أقصى عدد من نقاط العافية يمكن أن تملكه الشخصية.</maxhealth>
+    <settings>
+      <maxhealth label="أقصى عافية">أقصى عدد من نقاط العافية يمكن أن تملكه الشخصية.</maxhealth>
+      <blipdamage label="ضرر الرصاص">الضرر الذي يسببه الرصاص.</blipdamage>
+      <missiledamage label="ضرر القذائف">الضرر الذي تسببه القذائف.</missiledamage>
+    </settings>
     <direction>
-      <up label="أعلى">الاستجابة لعصى الألعاب عند الضغط لأعلى.</up>
-      <right label="يمين">الاستجابة لعصى الألعاب عند الضغط على يمين.</right>
-      <down label="أسفل">الاستجابة لعصى الألعاب الرسلة لأسفل.</down>
-      <left label="يسار">الاستجابة لعصى الألعاب المضغوطة لليسار.</left>
+      <up label="أعلى">الاستجابة لعصا الألعاب عند دفعها لأعلى.</up>
+      <right label="يمين">الاستجابة لعصا الألعاب عند دفعها لليمين.</right>
+      <down label="أسفل">الاستجابة لعصا الألعاب عند دفعها لأسفل.</down>
+      <left label="يسار">الاستجابة لعصا الألعاب عند دفعها لليسار.</left>
       <clockwise label="يمين">الاستجابة للتدوير مع اتجاه الساعة</clockwise>
       <counterclockwise label="يسار">الاستجابة للتدوير ضد عقارب الساعة</counterclockwise>
     </direction>
-    <not label="لم">استجابة عندما لا يكون الشرط مطابقا.</not>
+    <not label="ليس">استجابة عندما لا يتحقق شرط «عندما».</not>
   </filter>
   <selector>
     <closest label="الأقرب" />
-    <objectrelative label="علاقة" />
-    <towardclosest label="تقدم">تقدم بالاتجاه نفسه.</towardclosest>
-    <awayfromall label="ابتعد">غير اتجاهك مبتعدا.</awayfromall>
-    <avoidall label="تجنب">تجنب الشيء الذي تسير نحوه بالحفاظ على مسافة محدة.</avoidall>
-    <wander label="تجول">تجول مختارا الاتجاه عشوائيا.  مفيدة  كآخر سطر لبرنامجك لكي يقوم الشخصية بالتنقل حينما لا يكون فعالا.</wander>
-    <cruise label="مستقيم">التحرك بنفس الاتجاه المقصود حاليا.</cruise>
+    <objectrelative label="نسبي" />
+    <towardclosest label="نحو">تحرك نحو ما تستجيب له.</towardclosest>
+    <awayfromall label="ابتعد">ابتعد عما تستجيب له.</awayfromall>
+    <avoidall label="تجنب">تجنب ما تستجيب له بالبقاء على مسافة منه.</avoidall>
+    <wander label="تجول">تجوّل باختيار اتجاه عشوائي. مفيد كآخر سطر في البرنامج لتتحرك شخصيتك عندما لا تطارد شيئا.</wander>
+    <cruise label="مستقيم">تحرك في الاتجاه الذي تواجهه الآن.</cruise>
     <circle label="دائرة" />
-    <spin label="استدارة">الدوران في مكان.</spin>
+    <spin label="استدارة">الدوران في المكان.</spin>
     <forward label="تقدم" />
     <hiddenturn label="استدارة" />
     <escape label="ابتعاد" />
@@ -431,18 +444,18 @@
       <_4 label="اللاعب 4" />
     </player>
     <reset>
-      <world label="عالم">إعادة بدء اللعبة، وإطار الرصيد لن يتم تغييره.</world>
-      <score label="الرصيد">تصفير الرصيد، أو رصيد محدد للون مختار.</score>
+      <world label="عالم">إعادة بدء اللعبة دون تغيير إطار الرصيد.</world>
+      <score label="الرصيد">تصفير إطار الرصيد، أو رصيد واحد إذا اخترت لونا.</score>
       <expression label="تعبير">تصفير تعبيرات الشخصية.</expression>
       <glow label="توهج">تصفير مقدار توهج الشخصية.</glow>
       <health label="العافية">تصفير مقدار العافية للشخصية.</health>
     </reset>
     <projectile>
-      <blip label="رصاص">الرصاص هي قذائف سريعة التصويب - أخف وزنا من القذائف.</blip>
-      <missile label="قذيفة">القذائف هي كبيرة وليست سريعة جدا، لكنها ذكية بما يكفي لتتبع أهدافها!</missile>
+      <blip label="رصاص">الرصاص مقذوفات سريعة الإطلاق، وهي أخف من القذائف.</blip>
+      <missile label="قذيفة">القذائف كبيرة وليست سريعة جدا، لكنها ذكية بما يكفي لتتبع أهدافها!</missile>
     </projectile>
-    <slowly label="بطيء">تحرك ببطء.  استخدام أوقاتا متعددة للتحرك أكثر بطئا.</slowly>
-    <quickly label="سريع">تحرك بسرعة.  استخدام أوقاتا متعددة للتحرك أسرع.</quickly>
+    <slowly label="ببطء">تحرك ببطء أكثر. استخدمها عدة مرات لتتحرك أبطأ.</slowly>
+    <quickly label="بسرعة">تحرك بسرعة أكبر. استخدمها عدة مرات لتتحرك أسرع.</quickly>
     <speednormally label="طبيعي">تحرك بشكل عادي.  اختياري.</speednormally>
     <weakly label="خفيف">افعل هذا أخف من المعتاد.</weakly>
     <strongly label="قوي">افعل هذا أقوى من المعتاد.</strongly>
@@ -454,10 +467,10 @@
     <turnleft label="يسار" />
     <turnright label="يمين" />
     <turntoward label="نحو" />
-    <turnforward label="تقدم">تبيين أن الحركة لا تتحدد عن طريق الاتجاه المقصود.</turnforward>
+    <turnforward label="تقدم">الحركة لا تحدد الاتجاه الذي تواجهه الشخصية.</turnforward>
     <pitchup label="أعلى" />
     <pitchdown label="أسفل" />
-    <forward label="تقدم">الاتجاه الذي تقصده الشخصية.</forward>
+    <forward label="تقدم">الاتجاه الذي تواجهه الشخصية.</forward>
     <north label="شمال" />
     <east label="شرق" />
     <south label="جنوب" />
@@ -468,18 +481,26 @@
       <near label="قريب">جعل الشخصية تحيط بالهدف على مدى أقرب.</near>
       <far label="بعيد">جعل الشخصية تحيط بالهدف بدائرة كبيرة.</far>
     </distance>
-    <objecticeberg label="جبل جليدي">انشاء جبل جليدي</objecticeberg>
+    <objecticeberg label="جبل جليدي">إنشاء جبل جليدي</objecticeberg>
     <objectrock label="صخرة">إنشاء صخرة.</objectrock>
-    <objectrockLowValue label="صخرة">انشاء صخرة نارية</objectrockLowValue>
+    <objectrockLowValue label="صخرة">إنشاء صخرة نارية</objectrockLowValue>
     <objectrockHighValue label="صخرة">انشاؤ صخرة رسوبية</objectrockHighValue>
     <objectfruit label="تفاحة">إنشاء تفاحة.</objectfruit>
-    <objectinkjet label="سحابة حبر">انشاء سحابة حبر</objectinkjet>
+    <objectinkjet label="سحابة حبر">إنشاء سحابة حبر</objectinkjet>
     <objectstar label="نجمة">إنشاء نجمة.</objectstar>
     <objectcoin label="نقود">إنشاء نقود.</objectcoin>
     <objectheart label="قلب">إنشاء قلب.</objectheart>
+    <percent label="بالمئة">أخذ نسبة مئوية من رقم آخر. مثلا، 50 % أحمر تعطيك نصف الرصيد الأحمر.</percent>
+    <maxhealth label="أقصى عافية">أقصى عدد من نقاط العافية يمكن أن تملكه الشخصية.</maxhealth>
+    <payloadsquash label="سحق">اسحق الهدف.</payloadsquash>
+    <settings>
+      <maxhealth label="أقصى عافية">أقصى عدد من نقاط العافية يمكن أن تملكه الشخصية.</maxhealth>
+      <blipdamage label="ضرر الرصاص">الضرر الذي يسببه الرصاص.</blipdamage>
+      <missiledamage label="ضرر القذائف">الضرر الذي تسببه القذائف.</missiledamage>
+    </settings>
   </modifier>
   <modifer>
-    <objectsoccerball label="كرة">إنشاء كرة.</objectsoccerball>
+    <objectsoccerball label="كرة">إنشاء كرة قدم.</objectsoccerball>
     <objectbullet label="رصاص">إنشاء رصاص.</objectbullet>
   </modifer>
   <modifier>
@@ -498,15 +519,15 @@
     <expresshappy label="سعادة">إظهار السعادة.</expresshappy>
     <expresssad label="حزن">إظهار الحزن.</expresssad>
     <expressangry label="غضب">إظهار الغضب.</expressangry>
-    <expresscrazy label="جنون">أظهار الجنون.</expresscrazy>
-    <expresshearts label="قلوب">أظهار قلوب.</expresshearts>
+    <expresscrazy label="جنون">إظهار الجنون.</expresscrazy>
+    <expresshearts label="قلوب">إظهار قلوب.</expresshearts>
     <expressflowers label="زهور">إظهار زهور.</expressflowers>
     <expressstars label="نجوم">إظهار نجوم.</expressstars>
-    <expressswear label="شرير">إظهار الشر.</expressswear>
+    <expressswear label="شتائم">إظهار شتائم كرتونية.</expressswear>
     <expressnone label="بلا">تصرف بشكل طبيعي وأوقف إظهار أي شيء.</expressnone>
     <_000point label="نقطة">0 نقطة.  بإمكانك أيضا تحديد لون.</_000point>
     <_001point label="نقطة">نقطة واحدة.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_001point>
-    <_002points label="نقطة">2 نقطة.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_002points>
+    <_002points label="نقطتان">نقطتان. استخدم عدة لبنات لجمع أرقام مختلفة. بإمكانك أيضا تحديد لون.</_002points>
     <_003points label="نقاط">3 نقاط.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_003points>
     <_004points label="نقاط">4 نقاط.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_004points>
     <_005points label="نقاط">5 نقاط.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_005points>
@@ -514,14 +535,14 @@
     <_020points label="نقطة">20 نقطة.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_020points>
     <_050points label="نقطة">50 نقطة.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_050points>
     <_100points label="نقطة">100 نقطة.  استخدم نقاط متعددة لإضافة أرقام مختلفة.  بإمكانك أيضا تحديد لون.</_100points>
-    <random label="عشوائي">توليد رقم عشوائي باستخدام لبنة الأرقام. على سبيل المثال، عشوائي - 5 ، تولد رقما عشوائيا بين 0 و45.</random>
+    <random label="عشوائي">توليد رقم عشوائي باستخدام لبنات الأرقام. على سبيل المثال، عشوائي - 5 تولّد رقما عشوائيا بين 0 و5.</random>
     
-    <health label="health">The number of hitpoints the character has.</health>
+    <health label="العافية">عدد نقاط العافية لدى الشخصية.</health>
 
     <teama label="الفريق A" />
     <teamb label="الفريق B" />
-    <payloadzap label="صعق">يصعق الهدف لثواني معدودة.</payloadzap>
-    <payloadpop label="القاضية">جعل الهدف في غيبوبة إلى أن يقوم أحد بتمهيد عافيته.</payloadpop>
+    <payloadzap label="صعق">يصعق الهدف لثوانٍ معدودة.</payloadzap>
+    <payloadpop label="القاضية">يُفقد الهدف وعيه إلى أن يعيد أحد ضبط عافيته.</payloadpop>
     <payloadboom label="تفجير">يتسبب في زوال الهدف مع التفجير.</payloadboom>
     <payloadvanish label="تلاشي">إخفاء الهدف بهدوء.</payloadvanish>
     <black label="أسود" />
@@ -535,90 +556,90 @@
     <purple label="بنفسجي" />
     <pink label="وردي" />
     <brown label="بني" />
-    <glowoff label="وقف">إيقاف أي توهج.</glowoff>
+    <glowoff label="إيقاف">إيقاف أي توهج.</glowoff>
     <colorrandom label="عشوائي">انتقاء لون عشوائي.</colorrandom>
     <path>
-      <black label="أسود" />
-      <grey label="رمادي" />
-      <white label="أبيض" />
-      <red label="أحمر" />
-      <orange label="برتقالي" />
-      <yellow label="أصفر" />
-      <green label="أخضر" />
-      <blue label="أزرق" />
-      <purple label="بنفسجي" />
-      <pink label="وردي" />
-      <brown label="بني" />
+      <black label="مسار أسود" />
+      <grey label="مسار رمادي" />
+      <white label="مسار أبيض" />
+      <red label="مسار أحمر" />
+      <orange label="مسار برتقالي" />
+      <yellow label="مسار أصفر" />
+      <green label="مسار أخضر" />
+      <blue label="مسار أزرق" />
+      <purple label="مسار بنفسجي" />
+      <pink label="مسار وردي" />
+      <brown label="مسار بني" />
     </path>
     <scorebucket>
       <color>
-        <white label="أبيض">تغير الرصيد الأبيض, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</white>
-        <black label="أسود">تغير الرصيد الأسود, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</black>
-        <grey label="رمادي">تغير الرصيد الرمادي, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</grey>
-        <red label="أحمر">تغير الرصيد الأحمر, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</red>
-        <green label="أخضر">تغير الرصيد الأخضر, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</green>
-        <blue label="أزرق">تغير الرصيد الأزرق, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</blue>
-        <orange label="برتقالي">تغير الرصيد البرتقالي, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</orange>
-        <yellow label="أصفر">تغير الرصيد الأصفر, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</yellow>
-        <purple label="بنفسجي">تغير الرصيد البنفسجي, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</purple>
-        <pink label="وردي">تغير الرصيد الوردي, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</pink>
-        <brown label="بني">تغير الرصيد البني, والمعروضة في إطار الرصيد افتراضيا.  (لتغيير هذا اذهب إلى إعدادات العالم.)</brown>
+        <white label="أبيض">يغيّر الرصيد الأبيض، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</white>
+        <black label="أسود">يغيّر الرصيد الأسود، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</black>
+        <grey label="رمادي">يغيّر الرصيد الرمادي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</grey>
+        <red label="أحمر">يغيّر الرصيد الأحمر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</red>
+        <green label="أخضر">يغيّر الرصيد الأخضر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</green>
+        <blue label="أزرق">يغيّر الرصيد الأزرق، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</blue>
+        <orange label="برتقالي">يغيّر الرصيد البرتقالي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</orange>
+        <yellow label="أصفر">يغيّر الرصيد الأصفر، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</yellow>
+        <purple label="بنفسجي">يغيّر الرصيد البنفسجي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</purple>
+        <pink label="وردي">يغيّر الرصيد الوردي، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</pink>
+        <brown label="بني">يغيّر الرصيد البني، الذي يظهر في إطار الرصيد افتراضيا. (غيّر ذلك من إعدادات العالم.)</brown>
       </color>
       <letter>
-        <a label="الرصيد A">تعديل الرصيد  'A' ، والتي لم تعرض في إطار الرصيد.</a>
-        <b label="الرصيد B">تعديل الرصيد  'B' ، والتي لم تعرض في إطار الرصيد.</b>
-        <c label="الرصيد C">تعديل الرصيد  'C' ، والتي لم تعرض في إطار الرصيد.</c>
-        <d label="الرصيد D">تعديل الرصيد  'D' ، والتي لم تعرض في إطار الرصيد.</d>
-        <e label="الرصيد E">تعديل الرصيد  'E' ، والتي لم تعرض في إطار الرصيد.</e>
-        <f label="الرصيد F">تعديل الرصيد  'F' ، والتي لم تعرض في إطار الرصيد.</f>
-        <g label="الرصيد G">تعديل الرصيد  'G' ، والتي لم تعرض في إطار الرصيد.</g>
-        <h label="الرصيد H">تعديل الرصيد  'H' ، والتي لم تعرض في إطار الرصيد.</h>
-        <i label="الرصيد I">تعديل الرصيد  'I' ، والتي لم تعرض في إطار الرصيد.</i>
-        <j label="الرصيد J">تعديل الرصيد  'J' ، والتي لم تعرض في إطار الرصيد.</j>
-        <k label="الرصيد K">تعديل الرصيد  'K' ، والتي لم تعرض في إطار الرصيد.</k>
-        <l label="الرصيد L">تعديل الرصيد  'L' ، والتي لم تعرض في إطار الرصيد.</l>
-        <m label="الرصيد M">تعديل الرصيد  'M' ، والتي لم تعرض في إطار الرصيد.</m>
-        <n label="الرصيد N">تعديل الرصيد  'N' ، والتي لم تعرض في إطار الرصيد.</n>
-        <o label="الرصيد O">تعديل الرصيد  'O' ، والتي لم تعرض في إطار الرصيد.</o>
-        <p label="الرصيد P">تعديل الرصيد  'P' ، والتي لم تعرض في إطار الرصيد.</p>
-        <q label="الرصيد Q">تعديل الرصيد  'Q' ، والتي لم تعرض في إطار الرصيد.</q>
-        <r label="الرصيد R">تعديل الرصيد  'R' ، والتي لم تعرض في إطار الرصيد.</r>
-        <s label="الرصيد S">تعديل الرصيد  'S' ، والتي لم تعرض في إطار الرصيد.</s>
-        <t label="الرصيد T">تعديل الرصيد  'T' ، والتي لم تعرض في إطار الرصيد.</t>
-        <u label="الرصيد U">تعديل الرصيد  'U' ، والتي لم تعرض في إطار الرصيد.</u>
-        <v label="الرصيد V">تعديل الرصيد  'V' ، والتي لم تعرض في إطار الرصيد.</v>
-        <w label="الرصيد W">تعديل الرصيد  'W' ، والتي لم تعرض في إطار الرصيد.</w>
-        <x label="الرصيد X">تعديل الرصيد  'X' ، والتي لم تعرض في إطار الرصيد.</x>
-        <y label="الرصيد Y">تعديل الرصيد  'Y' ، والتي لم تعرض في إطار الرصيد.</y>
-        <z label="الرصيد Z">تعديل الرصيد  'Z' ، والتي لم تعرض في إطار الرصيد.</z>
+        <a label="الرصيد A">يعدّل الرصيد 'A' الذي تشترك فيه كل الشخصيات في العالم.</a>
+        <b label="الرصيد B">يعدّل الرصيد 'B' الذي تشترك فيه كل الشخصيات في العالم.</b>
+        <c label="الرصيد C">يعدّل الرصيد 'C' الذي تشترك فيه كل الشخصيات في العالم.</c>
+        <d label="الرصيد D">يعدّل الرصيد 'D' الذي تشترك فيه كل الشخصيات في العالم.</d>
+        <e label="الرصيد E">يعدّل الرصيد 'E' الذي تشترك فيه كل الشخصيات في العالم.</e>
+        <f label="الرصيد F">يعدّل الرصيد 'F' الذي تشترك فيه كل الشخصيات في العالم.</f>
+        <g label="الرصيد G">يعدّل الرصيد 'G' الذي تشترك فيه كل الشخصيات في العالم.</g>
+        <h label="الرصيد H">يعدّل الرصيد 'H' الذي تشترك فيه كل الشخصيات في العالم.</h>
+        <i label="الرصيد I">يعدّل الرصيد 'I' الذي تشترك فيه كل الشخصيات في العالم.</i>
+        <j label="الرصيد J">يعدّل الرصيد 'J' الذي تشترك فيه كل الشخصيات في العالم.</j>
+        <k label="الرصيد K">يعدّل الرصيد 'K' الذي تشترك فيه كل الشخصيات في العالم.</k>
+        <l label="الرصيد L">يعدّل الرصيد 'L' الذي تشترك فيه كل الشخصيات في العالم.</l>
+        <m label="الرصيد M">يعدّل الرصيد 'M' الذي تشترك فيه كل الشخصيات في العالم.</m>
+        <n label="الرصيد N">يعدّل الرصيد 'N' الذي تشترك فيه كل الشخصيات في العالم.</n>
+        <o label="الرصيد O">يعدّل الرصيد 'O' الذي تشترك فيه كل الشخصيات في العالم.</o>
+        <p label="الرصيد P">يعدّل الرصيد 'P' الذي تشترك فيه كل الشخصيات في العالم.</p>
+        <q label="الرصيد Q">يعدّل الرصيد 'Q' الذي تشترك فيه كل الشخصيات في العالم.</q>
+        <r label="الرصيد R">يعدّل الرصيد 'R' الذي تشترك فيه كل الشخصيات في العالم.</r>
+        <s label="الرصيد S">يعدّل الرصيد 'S' الذي تشترك فيه كل الشخصيات في العالم.</s>
+        <t label="الرصيد T">يعدّل الرصيد 'T' الذي تشترك فيه كل الشخصيات في العالم.</t>
+        <u label="الرصيد U">يعدّل الرصيد 'U' الذي تشترك فيه كل الشخصيات في العالم.</u>
+        <v label="الرصيد V">يعدّل الرصيد 'V' الذي تشترك فيه كل الشخصيات في العالم.</v>
+        <w label="الرصيد W">يعدّل الرصيد 'W' الذي تشترك فيه كل الشخصيات في العالم.</w>
+        <x label="الرصيد X">يعدّل الرصيد 'X' الذي تشترك فيه كل الشخصيات في العالم.</x>
+        <y label="الرصيد Y">يعدّل الرصيد 'Y' الذي تشترك فيه كل الشخصيات في العالم.</y>
+        <z label="الرصيد Z">يعدّل الرصيد 'Z' الذي تشترك فيه كل الشخصيات في العالم.</z>
       </letter>
       <local>
-        <a label="الرصيد a">The 'a' score, which is private to this character.</a>
-        <b label="الرصيد b">The 'b' score, which is private to this character.</b>
-        <c label="الرصيد c">The 'c' score, which is private to this character.</c>
-        <d label="الرصيد d">The 'd' score, which is private to this character.</d>
-        <e label="الرصيد e">The 'e' score, which is private to this character.</e>
-        <f label="الرصيد f">The 'f' score, which is private to this character.</f>
-        <g label="الرصيد g">The 'g' score, which is private to this character.</g>
-        <h label="الرصيد h">The 'h' score, which is private to this character.</h>
-        <i label="الرصيد i">The 'i' score, which is private to this character.</i>
-        <j label="الرصيد j">The 'j' score, which is private to this character.</j>
-        <k label="الرصيد k">The 'k' score, which is private to this character.</k>
-        <l label="الرصيد l">The 'l' score, which is private to this character.</l>
-        <m label="الرصيد m">The 'm' score, which is private to this character.</m>
-        <n label="الرصيد n">The 'n' score, which is private to this character.</n>
-        <o label="الرصيد o">The 'o' score, which is private to this character.</o>
-        <p label="الرصيد p">The 'p' score, which is private to this character.</p>
-        <q label="الرصيد q">The 'q' score, which is private to this character.</q>
-        <r label="الرصيد r">The 'r' score, which is private to this character.</r>
-        <s label="الرصيد s">The 's' score, which is private to this character.</s>
-        <t label="الرصيد t">The 't' score, which is private to this character.</t>
-        <u label="الرصيد u">The 'u' score, which is private to this character.</u>
-        <v label="الرصيد v">The 'v' score, which is private to this character.</v>
-        <w label="الرصيد w">The 'w' score, which is private to this character.</w>
-        <x label="الرصيد x">The 'x' score, which is private to this character.</x>
-        <y label="الرصيد y">The 'y' score, which is private to this character.</y>
-        <z label="الرصيد z">The 'z' score, which is private to this character.</z>
+        <a label="الرصيد a">الرصيد 'a'، وهو خاص بهذه الشخصية.</a>
+        <b label="الرصيد b">الرصيد 'b'، وهو خاص بهذه الشخصية.</b>
+        <c label="الرصيد c">الرصيد 'c'، وهو خاص بهذه الشخصية.</c>
+        <d label="الرصيد d">الرصيد 'd'، وهو خاص بهذه الشخصية.</d>
+        <e label="الرصيد e">الرصيد 'e'، وهو خاص بهذه الشخصية.</e>
+        <f label="الرصيد f">الرصيد 'f'، وهو خاص بهذه الشخصية.</f>
+        <g label="الرصيد g">الرصيد 'g'، وهو خاص بهذه الشخصية.</g>
+        <h label="الرصيد h">الرصيد 'h'، وهو خاص بهذه الشخصية.</h>
+        <i label="الرصيد i">الرصيد 'i'، وهو خاص بهذه الشخصية.</i>
+        <j label="الرصيد j">الرصيد 'j'، وهو خاص بهذه الشخصية.</j>
+        <k label="الرصيد k">الرصيد 'k'، وهو خاص بهذه الشخصية.</k>
+        <l label="الرصيد l">الرصيد 'l'، وهو خاص بهذه الشخصية.</l>
+        <m label="الرصيد m">الرصيد 'm'، وهو خاص بهذه الشخصية.</m>
+        <n label="الرصيد n">الرصيد 'n'، وهو خاص بهذه الشخصية.</n>
+        <o label="الرصيد o">الرصيد 'o'، وهو خاص بهذه الشخصية.</o>
+        <p label="الرصيد p">الرصيد 'p'، وهو خاص بهذه الشخصية.</p>
+        <q label="الرصيد q">الرصيد 'q'، وهو خاص بهذه الشخصية.</q>
+        <r label="الرصيد r">الرصيد 'r'، وهو خاص بهذه الشخصية.</r>
+        <s label="الرصيد s">الرصيد 's'، وهو خاص بهذه الشخصية.</s>
+        <t label="الرصيد t">الرصيد 't'، وهو خاص بهذه الشخصية.</t>
+        <u label="الرصيد u">الرصيد 'u'، وهو خاص بهذه الشخصية.</u>
+        <v label="الرصيد v">الرصيد 'v'، وهو خاص بهذه الشخصية.</v>
+        <w label="الرصيد w">الرصيد 'w'، وهو خاص بهذه الشخصية.</w>
+        <x label="الرصيد x">الرصيد 'x'، وهو خاص بهذه الشخصية.</x>
+        <y label="الرصيد y">الرصيد 'y'، وهو خاص بهذه الشخصية.</y>
+        <z label="الرصيد z">الرصيد 'z'، وهو خاص بهذه الشخصية.</z>
       </local>
     </scorebucket>
     <me label="أنا">تطبيق الإجراء للروبوت الذي يشغل البرنامج.</me>
@@ -628,8 +649,8 @@
       <any label="حدث">أي صوت.</any>
       <silly>
         <any label="سخيف">أي صوت سخيف.</any>
-        <bang label="قرقعة">صوت القرقعة الكرتوني(بانق).</bang>
-        <pow label="بوو">الصوت الكرتوني(بوو).</pow>
+        <bang label="قرقعة">صوت 'بانغ' كرتوني.</bang>
+        <pow label="بوو">صوت 'بوو' كرتوني.</pow>
       </silly>
       <explode>
         <any label="انفجار">أي صوت انفجار.</any>
@@ -640,22 +661,22 @@
         <E label="بووم هـ">صوت انفجار.</E>
       </explode>
       <musical>
-        <any label="موسيقي">أي صوت.</any>
+        <any label="موسيقي">أي صوت موسيقي.</any>
         <glock>
-          <any label="glock">صوت غلوك</any>
+          <any label="غلوك">أي صوت غلوكنشبيل.</any>
         </glock>
-        <glock01 label="C glock">نغمة غلوك.</glock01>
-        <glock02 label="C# glock">نغمة غلوك.</glock02>
-        <glock03 label="D glock">نغمة غلوك.</glock03>
-        <glock04 label="D# glock">نغمة غلوك.</glock04>
-        <glock05 label="E glock">نغمة غلوك.</glock05>
-        <glock06 label="F glock">نغمة غلوك.</glock06>
-        <glock07 label="F# glock">نغمة غلوك.</glock07>
-        <glock08 label="G glock">نغمة غلوك.</glock08>
-        <glock09 label="G# glock">نغمة غلوك.</glock09>
-        <glock10 label="A glock">نغمة غلوك.</glock10>
-        <glock11 label="A# glock">نغمة غلوك.</glock11>
-        <glock12 label="B glock">نغمة غلوك.</glock12>
+        <glock01 label="C غلوك">نغمة غلوك.</glock01>
+        <glock02 label="C# غلوك">نغمة غلوك.</glock02>
+        <glock03 label="D غلوك">نغمة غلوك.</glock03>
+        <glock04 label="D# غلوك">نغمة غلوك.</glock04>
+        <glock05 label="E غلوك">نغمة غلوك.</glock05>
+        <glock06 label="F غلوك">نغمة غلوك.</glock06>
+        <glock07 label="F# غلوك">نغمة غلوك.</glock07>
+        <glock08 label="G غلوك">نغمة غلوك.</glock08>
+        <glock09 label="G# غلوك">نغمة غلوك.</glock09>
+        <glock10 label="A غلوك">نغمة غلوك.</glock10>
+        <glock11 label="A# غلوك">نغمة غلوك.</glock11>
+        <glock12 label="B غلوك">نغمة غلوك.</glock12>
         <gong>
           <any label="جرس">صوت جرس</any>
         </gong>
@@ -672,159 +693,159 @@
         <gong11 label="A# جرس">صوت جرس</gong11>
         <gong12 label="B جرس">صوت جرس</gong12>
         <saw>
-          <any label="منشار">صوت اسنان المنشار</any>
+          <any label="منشار">أي صوت موجة سن المنشار.</any>
         </saw>
-        <saw01 label="منشار C">صوت اسنان المنشار</saw01>
-        <saw02 label="C# منشار">صوت اسنان المنشار</saw02>
-        <saw03 label="D منشار">صوت اسنان المنشار</saw03>
-        <saw04 label="D# منشار">صوت اسنان المنشار</saw04>
-        <saw05 label="E منشار">صوت اسنان المنشار</saw05>
-        <saw06 label="F منشار">صوت اسنان المنشار</saw06>
-        <saw07 label="F# منشار">صوت اسنان المنشار</saw07>
-        <saw08 label="G منشار">صوت اسنان المنشار</saw08>
-        <saw09 label="G# منشار">صوت اسنان المنشار</saw09>
-        <saw10 label="منشار A">صوت اسنان المنشار</saw10>
-        <saw11 label="A# منشار">صوت اسنان المنشار</saw11>
-        <saw12 label="B منشار">صوت اسنان المنشار</saw12>
+        <saw01 label="C منشار">نغمة موجة سن المنشار.</saw01>
+        <saw02 label="C# منشار">نغمة موجة سن المنشار.</saw02>
+        <saw03 label="D منشار">نغمة موجة سن المنشار.</saw03>
+        <saw04 label="D# منشار">نغمة موجة سن المنشار.</saw04>
+        <saw05 label="E منشار">نغمة موجة سن المنشار.</saw05>
+        <saw06 label="F منشار">نغمة موجة سن المنشار.</saw06>
+        <saw07 label="F# منشار">نغمة موجة سن المنشار.</saw07>
+        <saw08 label="G منشار">نغمة موجة سن المنشار.</saw08>
+        <saw09 label="G# منشار">نغمة موجة سن المنشار.</saw09>
+        <saw10 label="A منشار">نغمة موجة سن المنشار.</saw10>
+        <saw11 label="A# منشار">نغمة موجة سن المنشار.</saw11>
+        <saw12 label="B منشار">نغمة موجة سن المنشار.</saw12>
         <sine>
-          <any label="سينوس">صوت موجات تربيعية</any>
+          <any label="سينوس">أي صوت موجة جيبية.</any>
         </sine>
-        <sine01 label="C سينوس">صوت موجات تربيعية</sine01>
-        <sine02 label="C# سينوس">صوت موجات تربيعية</sine02>
-        <sine03 label="D سينوس">صوت موجات تربيعية</sine03>
-        <sine04 label="D# سينوس">صوت موجات تربيعية</sine04>
-        <sine05 label="E سينوس">صوت موجات تربيعية</sine05>
-        <sine06 label="F سينوس">صوت موجات تربيعية</sine06>
-        <sine07 label="F# سينوس">صوت موجات تربيعية</sine07>
-        <sine08 label="G سينوس">صوت موجات تربيعية</sine08>
-        <sine09 label="G# سينوس">صوت موجات تربيعية</sine09>
-        <sine10 label="A سينوس">صوت موجات تربيعية</sine10>
-        <sine11 label="A# سينوس">صوت موجات تربيعية</sine11>
-        <sine12 label="B سينوس">صوت موجات تربيعية</sine12>
+        <sine01 label="C سينوس">نغمة موجة جيبية.</sine01>
+        <sine02 label="C# سينوس">نغمة موجة جيبية.</sine02>
+        <sine03 label="D سينوس">نغمة موجة جيبية.</sine03>
+        <sine04 label="D# سينوس">نغمة موجة جيبية.</sine04>
+        <sine05 label="E سينوس">نغمة موجة جيبية.</sine05>
+        <sine06 label="F سينوس">نغمة موجة جيبية.</sine06>
+        <sine07 label="F# سينوس">نغمة موجة جيبية.</sine07>
+        <sine08 label="G سينوس">نغمة موجة جيبية.</sine08>
+        <sine09 label="G# سينوس">نغمة موجة جيبية.</sine09>
+        <sine10 label="A سينوس">نغمة موجة جيبية.</sine10>
+        <sine11 label="A# سينوس">نغمة موجة جيبية.</sine11>
+        <sine12 label="B سينوس">نغمة موجة جيبية.</sine12>
         <square>
-          <any label="موجة تربيعية">صوت موجات تربيعية</any>
+          <any label="موجة مربعة">أي صوت موجة مربعة.</any>
         </square>
-        <square01 label="C موجة تربيعية">صوت موجات تربيعية</square01>
-        <square02 label="C# موجة تربيعية">صوت موجات تربيعية</square02>
-        <square03 label="D موجة تربيعية">صوت موجات تربيعية</square03>
-        <square04 label="D# موجة تربيعية">صوت موجات تربيعية</square04>
-        <square05 label="E موجة تربيعية">صوت موجات تربيعية</square05>
-        <square06 label="F موجة تربيعية">صوت موجات تربيعية</square06>
-        <square07 label="F# موجة تربيعية">صوت موجات تربيعية</square07>
-        <square08 label="G موجة تربيعية">صوت موجات تربيعية</square08>
-        <square09 label="G# موجة تربيعية">صوت موجات تربيعية</square09>
-        <square10 label="A موجة تربيعية">صوت موجات تربيعية</square10>
-        <square11 label="A# موجة تربيعية">صوت موجات تربيعية</square11>
-        <square12 label="B موجة تربيعية">صوت موجات تربيعية</square12>
+        <square01 label="C موجة مربعة">نغمة موجة مربعة.</square01>
+        <square02 label="C# موجة مربعة">نغمة موجة مربعة.</square02>
+        <square03 label="D موجة مربعة">نغمة موجة مربعة.</square03>
+        <square04 label="D# موجة مربعة">نغمة موجة مربعة.</square04>
+        <square05 label="E موجة مربعة">نغمة موجة مربعة.</square05>
+        <square06 label="F موجة مربعة">نغمة موجة مربعة.</square06>
+        <square07 label="F# موجة مربعة">نغمة موجة مربعة.</square07>
+        <square08 label="G موجة مربعة">نغمة موجة مربعة.</square08>
+        <square09 label="G# موجة مربعة">نغمة موجة مربعة.</square09>
+        <square10 label="A موجة مربعة">نغمة موجة مربعة.</square10>
+        <square11 label="A# موجة مربعة">نغمة موجة مربعة.</square11>
+        <square12 label="B موجة مربعة">نغمة موجة مربعة.</square12>
         <drums>
           <any label="طبول">صوت طبول</any>
         </drums>
-        <bassdrum label="طبل كبير">طبلل كبير</bassdrum>
+        <bassdrum label="طبل كبير">طبل كبير.</bassdrum>
         <hhclosed label="صنوج مغلقة">صنوج مغلقة</hhclosed>
         <hhopen label="صنوج مفتوحة">صنوج مفتوحة</hhopen>
         <shaker label="الة خرخشة">الة خرخشة</shaker>
         <snare label="طبلة سنير">طبلة سنير</snare>
-        <tomlow label="طبلة ارضية">نغمة منخفضة</tomlow>
+        <tomlow label="طبلة أرضية">نغمة منخفضة</tomlow>
         <tommed label="طبلة متوسطة">نغمة متوسطة</tommed>
         <tomhi label="طبلة عالية">نغمة عالية</tomhi>
       </musical>
       <arcade>
-        <any label="آركييد">أي صوت أركيد.</any>
+        <any label="أركيد">أي صوت أركيد.</any>
         <roboton label="روبوت شغال">تفعيل روبوت.</roboton>
-        <robotoff label="روبوت عغير شغال">تعطيل روبوت.</robotoff>
+        <robotoff label="روبوت مطفأ">تعطيل روبوت.</robotoff>
         <coinsound label="نقود">صوت نقود.</coinsound>
         <gethealth label="عافية +">صوت الحصول على عافية.</gethealth>
         <losehealth label="عافية -">صوت خسارة عافية.</losehealth>
-        <shoot label="اطلاق نار">صوت إطلاق النار.</shoot>
+        <shoot label="إطلاق نار">صوت إطلاق النار.</shoot>
         <timer label="مؤقت">صوت المؤقت.</timer>
         <win label="ربح">صوت الربح.</win>
         <lose label="خسارة">صوت الخسارة.</lose>
-        <inkjet_fire label="اطلاق حبر">صوت اطلاق الحبر</inkjet_fire>
-        <inkjet_impact label="تأثير اطلاق الحبر">صوت تأثير اطلاق الحبر</inkjet_impact>
+        <inkjet_fire label="إطلاق حبر">صوت إطلاق الحبر</inkjet_fire>
+        <inkjet_impact label="تأثير إطلاق الحبر">صوت تأثير إطلاق الحبر</inkjet_impact>
       </arcade>
       <misc>
         <any label="منوع">أي صوت منوع.</any>
         <countdown_beep label="عد تنازلي">صوت للعد التنازلي</countdown_beep>
         <countdown_alarm label="صفارة انذار مع العد التنازلي">عد تنازلي طارئ</countdown_alarm>
-        <epic_stinger_a label="ستينغر a">صوت ستينغر</epic_stinger_a>
-        <epic_stinger_b label="ستينغر b">صوت ستينغر</epic_stinger_b>
+        <epic_stinger_a label="نغمة ملحمية a">نغمة ملحمية قصيرة.</epic_stinger_a>
+        <epic_stinger_b label="نغمة ملحمية b">نغمة ملحمية قصيرة.</epic_stinger_b>
         <firepoof label="حريق">صوت إشعال النار.</firepoof>
-        <forcefieldup label="درع +">صوت صعود الجيش.</forcefieldup>
-        <forcefielddown label="درع -">صوت نزول الجيش.</forcefielddown>
+        <forcefieldup label="درع +">صوت تشغيل الدرع.</forcefieldup>
+        <forcefielddown label="درع -">صوت إيقاف الدرع.</forcefielddown>
         <hide label="اختفاء">صوت الاختفاء.</hide>
-        <lockontarget label="قفل">صوت حبس الهدف.</lockontarget>
-        <losetarget label="تحرير">صوت إطلاق الهدف.</losetarget>
+        <lockontarget label="تثبيت الهدف">صوت تثبيت الهدف.</lockontarget>
+        <losetarget label="فقدان الهدف">صوت فقدان الهدف.</losetarget>
         <positivecondition label="جيد">صوت حدوث شيء جيد.</positivecondition>
         <negativecondition label="سيء">صوت حدوث شيء سيء.</negativecondition>
         <points label="نقاط">صوت الفوز بنقاط</points>
-        <pop label="فتح علبة">صوت فتح علبة.</pop>
-        <popout label="خروج">صوت خروج من العلبة.</popout>
-        <powerup label="تشغيل">صوت تشغيل.</powerup>
-        <servo label="مضاعفة">صوت مضاعفة.</servo>
+        <pop label="فرقعة">صوت فرقعة.</pop>
+        <popout label="قفز للخارج">صوت قفز للخارج.</popout>
+        <powerup label="تعزيز">صوت التقاط تعزيز للقوة.</powerup>
+        <servo label="محرك">صوت محرك سيرفو.</servo>
         <watersplash label="رش">صوت رش الماء.</watersplash>
         <waterdrop label="قطرة">صوت قطرات الماء.</waterdrop>
-        <tagbase label="تاق بيس">صوت تاق بيس.</tagbase>
+        <tagbase label="لمس القاعدة">صوت لمس القاعدة.</tagbase>
         <whistlehuman label="صفير">صوت صفير الإنسان.</whistlehuman>
         <whistlereferee label="صفير">صفارة الحكم.</whistlereferee>
       </misc>
       <tower>
-        <air_raid_siren label="صفارات انظار من الغارات الجوية">صوت صفارات انظار</air_raid_siren>
-        <bomb_fall label="القاء قنبلة">صوت القاء قنبلة</bomb_fall>
-        <stun_fire label="مسدس اتوماتي">صوت اطلاق النار</stun_fire>
-        <zapper_fire label="مسدس تحكم">صوت اطلاق النار من مسدس تحكم</zapper_fire>
-        <missile_fire label="قذيفة">صوت قذائف</missile_fire>
-        <shrinker_fire label="اطلاق نار متراجع">صوت اطلاق نار متراجع</shrinker_fire>
+        <air_raid_siren label="إنذار غارة">صوت صفارة إنذار غارة جوية.</air_raid_siren>
+        <bomb_fall label="سقوط قنبلة">صوت قنبلة تسقط.</bomb_fall>
+        <stun_fire label="طلقة صعق">صوت إطلاق الصعق من البرج.</stun_fire>
+        <zapper_fire label="طلقة كهربائية">صوت إطلاق الطلقة الكهربائية من البرج.</zapper_fire>
+        <missile_fire label="إطلاق قذيفة">صوت إطلاق قذيفة من البرج.</missile_fire>
+        <shrinker_fire label="طلقة تصغير">صوت إطلاق طلقة التصغير من البرج.</shrinker_fire>
         <clam_coin_spit label="بصق النقود">صوت محارة تبصق النقود</clam_coin_spit>
         <enemy_converted label="تحول العدو">الصوت الذي يصدر عند تحول العدو</enemy_converted>
         <enemy_escape label="هروب العدو">صوت هروب العدو</enemy_escape>
-        <place_tower label="اقامة البرج">الصوت الذي يصدر عند اقامة البرج</place_tower>
+        <place_tower label="إقامة البرج">الصوت الذي يصدر عند إقامة البرج</place_tower>
         <star_collect label="جمع النجوم">الصوت الذي يصدر عند جمع النجوم</star_collect>
         <coin_collect label="جمع النقود">الصوت الذي يصدر عند جمع النقود</coin_collect>
       </tower>
     </event>
     <music>
-      <any label="صوتي">أي صوت من هذه المجموعة.</any>
+      <any label="موسيقى">أي موسيقى من هذه المجموعة.</any>
       <omni>
-        <any label="Omni">أي صوت من هذه المجموعة.</any>
+        <any label="Omni">أي موسيقى من هذه المجموعة.</any>
       </omni>
     </music>
     <mu_action label="إجراء">إجراء</mu_action>
-    <mu_ambientlight label="ضوء">موسيقى متعلقة بالضوء</mu_ambientlight>
+    <mu_ambientlight label="خفيفة">موسيقى أجواء خفيفة.</mu_ambientlight>
     <mu_ambinetmodd label="مزاج">موسيقى حسب المزاج</mu_ambinetmodd>
-    <mu_brightdowntempo label="slo-mo">موسيقى داونتمبو</mu_brightdowntempo>
-    <mu_brightfunk label="funk">رائع</mu_brightfunk>
-    <mu_brightguitar label="guitar">موسيقى جيتار</mu_brightguitar>
-    <mu_kodu label="kodu">ثيم كودو.</mu_kodu>
+    <mu_brightdowntempo label="هادئة">موسيقى مبهجة بطيئة الإيقاع.</mu_brightdowntempo>
+    <mu_brightfunk label="فانك">فانك مرح!</mu_brightfunk>
+    <mu_brightguitar label="جيتار">موسيقى جيتار مبهجة.</mu_brightguitar>
+    <mu_kodu label="كودو">لحن كودو.</mu_kodu>
     <music>
       <mystery>
-        <any label="mystery">أي صوت من هذه المجموعة.</any>
+        <any label="غموض">أي موسيقى من هذه المجموعة.</any>
       </mystery>
     </music>
-    <mysterya label="myst A">موسيقى غامضة</mysterya>
-    <mysteryb label="myst B">موسيقى غامضة</mysteryb>
-    <mysteryc label="myst C">موسيقى غامضة</mysteryc>
+    <mysterya label="غموض A">موسيقى غامضة</mysterya>
+    <mysteryb label="غموض B">موسيقى غامضة</mysteryb>
+    <mysteryc label="غموض C">موسيقى غامضة</mysteryc>
     <music>
       <driving>
-        <any label="driving">أي صوت من هذه المجموعة.</any>
+        <any label="حماسية">أي موسيقى من هذه المجموعة.</any>
       </driving>
     </music>
-    <drivinga label="fast A">Fast, driving music.</drivinga>
-    <drivingb label="fast B">Fast, driving music.</drivingb>
-    <drivingc label="fast C">Fast, driving music.</drivingc>
+    <drivinga label="سريعة A">موسيقى سريعة وحماسية.</drivinga>
+    <drivingb label="سريعة B">موسيقى سريعة وحماسية.</drivingb>
+    <drivingc label="سريعة C">موسيقى سريعة وحماسية.</drivingc>
     <music>
       <drama>
-        <any label="مسرح">أي صوت من هذه المجموعة.</any>
+        <any label="دراما">أي موسيقى من هذه المجموعة.</any>
       </drama>
     </music>
-    <dramaa label="مسرح A">أصوات مسرحية.</dramaa>
-    <dramab label="مسرح B">أصوات مسرحية.</dramab>
+    <dramaa label="دراما A">موسيقى درامية.</dramaa>
+    <dramab label="دراما B">موسيقى درامية.</dramab>
     <environ>
       <any label="بيئية">أي صوت من هذه المجموعة.</any>
       <ambocean label="محيط">أصوات المحيط.</ambocean>
       <ambforest label="غابة">أصوات الغابة.</ambforest>
       <ambcity label="مدينة">أصوات المدن.</ambcity>
       <ambmeadow label="حقل">أصوات الحقل.</ambmeadow>
-      <ambmars label="مريخ">اصوات من المريخ</ambmars>
+      <ambmars label="مريخ">أصوات من المريخ</ambmars>
       <arena>
         <any label="حلبة">أي صوت من أصوات الحلبة.</any>
         <a label="حلبة أ">جمهور كبير.</a>
@@ -836,23 +857,23 @@
         <g label="حلبة ز">جمهور كبير.</g>
       </arena>
     </environ>
-    <trackingnone label="مرحلة">ستحلق القذيفة باستقامة ولن تتحرك للأعلى ولا للأسفل.</trackingnone>
-    <trackinghoming label="ابحار">ستتبع القذيفة الأرض وستحاول التحليق فوق الهضاب والجدران.</trackinghoming>
+    <trackingnone label="مستقيم">ستحلق القذيفة باستقامة ولن تتحرك للأعلى ولا للأسفل.</trackingnone>
+    <trackinghoming label="يتبع الأرض">ستتبع القذيفة الأرض وستحاول التحليق فوق الهضاب والجدران.</trackinghoming>
     <constraint>
-      <leftright label="يمين/يسار">تحرك يمينا وشمالا فقط.</leftright>
+      <leftright label="يمين/يسار">تحرك يمينا ويسارا فقط.</leftright>
       <fwdback label="أمام/خلف">تحرك للأمام والخلف فقط.</fwdback>
       <updown label="أعلى/أسفل" />
-      <northsouth label="ج/ش">تحرك جنوبا وشمالا فقط.</northsouth>
+      <northsouth label="ش/ج">تحرك شمالا وجنوبا فقط.</northsouth>
       <eastwest label="ش/غ">تحرك شرقا وغربا فقط.</eastwest>
       <immobile label="تجميد">لا تسمح بالحركة، حتى عند الاصطدام.</immobile>
     </constraint>
     <once label="مرة">الكود الذي بعد "افعل" سيتم تشغيله لمرة واحدة كل مرة يحدث شرط "عندما".</once>
-    <watertype label="نوع مائي">اعداد النوع المائي</watertype>
+    <watertype label="نوع الماء">حدد نوع الماء.</watertype>
 
-    <on label="on">Set the current state to 'on'.</on>
-    <off label="off">Set the current state to 'off'.</off>
+    <on label="تشغيل">اضبط الحالة الحالية على «تشغيل».</on>
+    <off label="إيقاف">اضبط الحالة الحالية على «إيقاف».</off>
     <frequencyunits>
-      <khz label="kHz">The value is a kilohertz frequency.</khz>
+      <khz label="kHz">القيمة تردد بالكيلوهرتز.</khz>
     </frequencyunits>
 
   </modifier>
@@ -866,11 +887,11 @@
     <close label="غلق">تعمل بشكل مختلف للشخصيات المختلفة. جربها!</close>
     <kick label="ركل">ركل الهدف إذا كان قريبا بما يكفي. يمكن أن تختلف القوة.</kick>
     <make label="إنشاء">إنشاء كائن آخر. يمكن إنشاء الكائنات الأساسية أو أي شيء تم وسمه كقابل للإنشاء.</make>
-    <launch label="إطلاق">ركل الهدف إذا كان قريبا بما يكفي. يمكن أن تختلف القوة.</launch>
-    <push label="دفع">ادفع الهدف باتجاه معين اذا كان قريبا بما فيه الكفاية. القوة متنوعة</push>
-    <pull label="سحب">اسحب الهدف باتجاه معين اذا كان قربيا بما فيه الكفاية. القوة متنوعة</pull>
+    <launch label="إطلاق">أطلق كائنا في الهواء. يمكن إطلاق الكائنات الأساسية أو أي شيء موسوم بأنه قابل للإنشاء. يمكن أن تختلف القوة.</launch>
+    <push label="دفع">ادفع الهدف باتجاه معين إذا كان قريبا بما فيه الكفاية. القوة متنوعة.</push>
+    <pull label="سحب">اسحب الهدف باتجاه معين إذا كان قريبا بما فيه الكفاية. القوة متنوعة.</pull>
     <camouflage label="تمويه">تمويه الهدف, تصعيب رؤيته</camouflage>
-    <uncamouflage label="توضيح">توضيح الهدف, جعله قابلا للرؤية</uncamouflage>
+    <uncamouflage label="إظهار">إزالة تمويه الهدف ليصبح مرئيا.</uncamouflage>
     <express label="تعبير">التعبير عن عاطفة أو إظهار تأثير خاص. بعض العواطف تغير وجه الشخصية، وبعضها تظهر فوق الشخصية.</express>
     <color label="لون">غير اللون الخاص بك أو لون الكائن المستهدف.</color>
     <glow label="توهج">أصدر شعاعا متوهجا. يمكن أن يتغير اللون.</glow>
@@ -887,36 +908,47 @@
     <waterraise label="رفع الماء">رفع كمية الماء تحت هذا الكائن</waterraise>
     <waterlower label="خفض الماء">خفض الماء تحت هذا الكائن</waterlower>
     <setwater label="وضع الماء">وضع الماء تحت هذا الكائن</setwater>
-    <rescale label="وزن">تغيير وزن الكائن</rescale>
-    <rescaleinstant label="وزن (فوري)">تحديد وزن الكائن (بشكل فوري)</rescaleinstant>
+    <rescale label="الحجم">يغيّر حجم الكائن تدريجيا.</rescale>
+    <rescaleinstant label="الحجم (فوري)">يحدد حجم الكائن فورا.</rescaleinstant>
 
-    <holddistance label="hold distance">Changes the distance for "held" objects smoothly.</holddistance>
-    <holddistanceinstant label="hold distance (instant)">Changes the distance for "held" objects instantly.</holddistanceinstant>
+    <holddistance label="مسافة الحمل">يغيّر مسافة الأشياء «المحمولة» تدريجيا.</holddistance>
+    <holddistanceinstant label="مسافة الحمل (فوري)">يغيّر مسافة الأشياء «المحمولة» فورا.</holddistanceinstant>
+    <maxhitpoints label="أقصى عافية">يغيّر أقصى عافية للشخصية.</maxhitpoints>
 
-    <movementspeedmodify label="سرعة">تحديد سرعة الكائن</movementspeedmodify>
-    <turningspeedmodify label="مغير السرعة">تحديد تغيير سرعة الكائن</turningspeedmodify>
+    <movementspeedmodify label="سرعة الحركة">يحدد مضاعف سرعة التقدم لهذه الشخصية.</movementspeedmodify>
+    <turningspeedmodify label="سرعة الدوران">يحدد مضاعف سرعة الدوران لهذه الشخصية.</turningspeedmodify>
     <worldlightingchange label="اضاءة">تحديد اضاءة العالم بشكل سلس</worldlightingchange>
     <worldlightingchangeinstant label="اضاءة (فوري)">تحديد اضاءة العالم بشكل فوري</worldlightingchangeinstant>
     <worldskychange label="سماء">يحدد سماء العالم بشكل سلس</worldskychange>
     <worldskychangeinstant label="سماء (فوري)">يحدد سماء العالم بشكل فوري</worldskychangeinstant>
+    <blipdamage label="ضرر الرصاص">حدد الضرر الذي يسببه الرصاص.</blipdamage>
+    <missiledamage label="ضرر القذائف">حدد الضرر الذي تسببه القذائف.</missiledamage>
+    <blipreloadtime label="تعبئة الرصاص">حدد الزمن بين الرصاصات عند الإطلاق.</blipreloadtime>
+    <bliprange label="مدى الرصاص">حدد مدى الرصاص.</bliprange>
+    <missilereloadtime label="تعبئة القذائف">حدد الزمن بين القذائف عند الإطلاق.</missilereloadtime>
+    <missilerange label="مدى القذائف">حدد مدى القذائف.</missilerange>
+    <closebyrange label="قريب">حدد مسافة «قريب».</closebyrange>
+    <farawayrange label="بعيد">حدد مسافة «بعيد».</farawayrange>
+    <hearingrange label="السمع">حدد مدى سمع الكائن.</hearingrange>
     <shoot label="تصويب" />
     <shoot2 label="تصويب">تصويب رصاصة أو قذيفة.</shoot2>
-    <beam label="اشعاع رسائل ضوئية">تصويب رسائل ضوئية على صخور مريخية للتعرف على مزايا الصخرة</beam>
-    <inspect label="تعيين">قدح الصخور المريخية, جمع عينات اضافية لدراسة متقدمة اكثر</inspect>
-    <scan label="مسح ضوئي">كشف نوع الصخور غير المعروفة المتواجدة حول المركبة.</scan>
-    <picture label="صورة">تصوير من وجهة نظر اللاعب</picture>
-    <damage label="تضرر">إنقاص مقدار العافية سواء من نفسي أو من الشخصية الهدف.</damage>
-    <heal label="تعافي">أضف مقدارا من العافية سواء لنفسي أو للشخصية الهدف.
-        إجراء التعافي يتسبب في الشفاء من الضرر سواء للشخصية أو للكائن الهدف. بشكل افتراضي سيتم معافاة الكائن المستهدف؛ أما الشخصية فيمكن أن تتعافى بتضمين  معدل "me". ويمكن استخدام المعدلات كذلك في تحديد هدف ومقدار نقاط التعافي.</heal>
+    <beam label="إطلاق شعاع">يطلق شعاع ليزر على صخرة من المريخ لمعرفة خصائصها الأساسية.</beam>
+    <inspect label="فحص">يثقب صخرة من المريخ ويجمع عينات منها لدراستها.</inspect>
+    <scan label="مسح ضوئي">يكشف نوع الصخور المجهولة في المنطقة حول المركبة.</scan>
+    <picture label="صورة">يلتقط صورة من منظور الشخص الأول.</picture>
+    <damage label="إضرار">إنقاص مقدار العافية سواء من نفسي أو من الشخصية الهدف.</damage>
+    <heal label="علاج">أضف مقدارا من العافية سواء لنفسي أو للشخصية الهدف.
+        إجراء التعافي يتسبب في الشفاء من الضرر سواء للشخصية أو للكائن الهدف. بشكل افتراضي سيتم معافاة الكائن المستهدف؛ أما الشخصية فيمكن أن تتعافى بتضمين  المعدِّل «أنا». ويمكن استخدام المعدلات كذلك في تحديد هدف ومقدار نقاط التعافي.</heal>
     <zap label="صعق">اصعقني أنا أو الشخصية الهدف لثواني معدودة..</zap>
     <pop label="القاضية">يتسبب بالتعطيل التام لي شخصيا أو للروبوت إلى أن يتم إعادة تهيئة العافية من قبل شيء آخر.</pop>
+    <squash label="سحق">يتسبب في سحق روبوت أو سحقي أنا.</squash>
     <boom label="انفجار">قم بإخفائي أنا أو الهدف مع إحداث إنفجار.</boom>
     <vanish label="اختفاء">قم بإخفائي أنا أو الهدف بهدوء.</vanish>
-    <grab label="إلتقاط">التقط الهدف إذا كان قريبا بما فيه الكفاية. يمكنك حمل شيء واحد في الوقت الواحد..</grab>
+    <grab label="التقاط">التقط الهدف إذا كان قريبا بما فيه الكفاية. يمكنك حمل شيء واحد في الوقت الواحد..</grab>
     <drop label="إلقاء">أسقط أي شيء تحمله.</drop>
     <give label="إعطاء">قم بإعطاء أي شيء تحمله للشخصية المستهدفة. إذا لم يستطع المستهدف حملها فسيتم إسقاطها.</give>
-    <reset label="تصفير">إعادة تمهيد مظهر اللعبة أو شخصية.</reset>
-    <restart label="إعادة تشغيل">إعادة تمهيد مظهر اللعبة أو شخصية.</restart>
+    <reset label="تصفير">إعادة ضبط جانب من اللعبة أو من الشخصية.</reset>
+    <restart label="إعادة تشغيل">إعادة ضبط جانب من اللعبة أو من الشخصية.</restart>
     <gameover label="نهاية">إنهاء اللعبة.</gameover>
     <victory label="فوز">إنهاء اللعبة وعرض رسالة الفوز. إذا حددت لونا سيتم عرضه.</victory>
     <score label="نقاط">أضف نقاط إلى الرصيد.</score>
@@ -932,13 +964,13 @@
   <root />
   <group>
     <colors label="ألوان" />
-    <pathcolors label="الوان المسار" />
+    <pathcolors label="ألوان المسار" />
     <game label="لعبة" />
     <more label="المزيد" />
-    <players label="لاعبين" />
-    <playermods label="لاعبين" />
+    <players label="اللاعبون" />
+    <playermods label="اللاعبون" />
     <actions label="إجراءات" />
-    <settings label="اعدادات" />
+    <settings label="إعدادات" />
     <combat label="حرب" />
     <rover label="مركبة" />
     <holding label="حمل" />
@@ -947,7 +979,7 @@
       <explode label="انفجار" />
       <silly label="سخيف" />
       <musical label="موسيقي">
-        <glock label="glock" />
+        <glock label="غلوك" />
         <saw label="منشار" />
         <sine label="سينوس" />
         <gong label="جرس" />
@@ -972,7 +1004,7 @@
     <directions label="اتجاه" />
     <filters>
       <directions label="اتجاه" />
-      <touchGuiButtons label="ازرار" />
+      <touchGuiButtons label="أزرار" />
       <gestures label="إشارات" />
     </filters>
     <expressions label="تعبير" />
@@ -985,8 +1017,8 @@
     <time label="وقت" />
     <speed label="سرعة" />
     <strength label="قوة" />
-    <angle label="عليِّة" />
-    <tracking label="ت" />
+    <angle label="زاوية الرمي" />
+    <tracking label="تتبع" />
     <bots label="روبوتات I" />
     <bots2 label="روبوتات II" />
     <objects label="كائنات" />
@@ -995,6 +1027,7 @@
     <waters label="أنواع" />
     <setwater label="نوع مائي" />
     <creatables label="قابل للإنشاء" />
+    <named label="بالاسم" />
     <keyboard>
       <letters label="حروف" />
       <numbers label="أرقام" />
@@ -1002,10 +1035,12 @@
       <misc label="منوعات" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="أرصدة العالم" />
+    <scorebucketmodifiers.local label="أرصدة خاصة" />
+    <scorebucketfilters label="أرصدة العالم" />
+    <scorebucketfilters.local label="أرصدة خاصة" />
+    <settingsfilters label="إعدادات" />
+    <settingsmodifiers label="إعدادات" />
 
   </group>
 </Tiles>

@@ -5,44 +5,54 @@
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Press &lt;start&gt; to go to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to go to the Home Menu.</mouseText>
+      <gamepadText>اضغط &lt;start&gt; للذهاب إلى القائمة الرئيسية.</gamepadText>
+      <mouseText>اضغط [esc] للذهاب إلى القائمة الرئيسية.</mouseText>
+      <touchText>انقر أسفل الشاشة للذهاب إلى القائمة الرئيسية.</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>
+      <gamepadText>اضغط &lt;back&gt; للانتقال إلى وضع التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للانتقال إلى وضع التحرير.</mouseText>
+      <touchText>انقر أسفل الشاشة للانتقال إلى وضع التحرير.</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>اضغط &lt;back&gt; للانتقال إلى وضع التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للانتقال إلى وضع التحرير.</mouseText>
+      <touchText>انقر أسفل الشاشة للانتقال إلى وضع التحرير.</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>    
+      <gamepadText>اضغط &lt;back&gt; للانتقال إلى وضع التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للانتقال إلى وضع التحرير.</mouseText>
+      <touchText>انقر أسفل الشاشة للانتقال إلى وضع التحرير.</touchText>    
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>Select RESUME and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on RESUME.</mouseText>
+      <gamepadText>اختر «استئناف» واضغط &lt;a&gt;.</gamepadText>
+      <mouseText>انقر على «استئناف».</mouseText>
+      <touchText>انقر على «استئناف».</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>Select LOAD WORLD and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on LOAD WORLD.</mouseText>
+      <gamepadText>اختر «افتح عالما» واضغط &lt;a&gt;.</gamepadText>
+      <mouseText>انقر على «افتح عالما».</mouseText>
+      <touchText>انقر على «افتح عالما».</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Select OPTIONS and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on OPTIONS.</mouseText>
+      <gamepadText>اختر «إعدادات» واضغط &lt;a&gt;.</gamepadText>
+      <mouseText>انقر على «إعدادات».</mouseText>
+      <touchText>انقر على «إعدادات».</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Select HELP and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on HELP.</mouseText>
+      <gamepadText>اختر «مساعدة» واضغط &lt;a&gt;.</gamepadText>
+      <mouseText>انقر على «مساعدة».</mouseText>
+      <touchText>انقر على «مساعدة».</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
@@ -51,192 +61,197 @@
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu items to return to the Main Menu.</mouseText>
+      <gamepadText>اضغط &lt;b&gt; للرجوع إلى القائمة الرئيسية.</gamepadText>
+      <mouseText>اضغط [esc] أو انقر خارج عناصر القائمة للرجوع إلى القائمة الرئيسية.</mouseText>
+      <touchText>اضغط [esc] أو انقر خارج عناصر القائمة للرجوع إلى القائمة الرئيسية.</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>اضغط &lt;b&gt; للرجوع إلى القائمة الرئيسية.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى القائمة الرئيسية.</mouseText>
+      <tapText>انقر في الركن السفلي الأيسر للرجوع إلى القائمة الرئيسية.</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
+      <gamepadText>اضغط &lt;b&gt; للرجوع إلى القائمة الرئيسية.</gamepadText>
       <mouseText>
-        Click on green arrows to scroll, click on game tile to choose game.
-        Use [leftarrow][rightarrow] to scroll, press [enter] to choose game.
+        انقر على الأسهم الخضراء للتمرير، وانقر على بطاقة اللعبة لاختيارها.
+        استخدم [leftarrow][rightarrow] للتمرير، واضغط [enter] لاختيار اللعبة.
       </mouseText>
+      <touchText>انقر على الأسهم الخضراء أو اسحب للتمرير، وانقر على بطاقة اللعبة لاختيارها.</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>اضغط &lt;b&gt; للرجوع إلى القائمة الرئيسية.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى القائمة الرئيسية.</mouseText>
+      <touchText>اضغط [esc] للرجوع إلى القائمة الرئيسية.</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Home Menu.</mouseText>
+      <gamepadText>اضغط &lt;b&gt; للرجوع إلى القائمة الرئيسية.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى القائمة الرئيسية.</mouseText>
+      <touchText>اضغط [esc] للرجوع إلى القائمة الرئيسية.</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Use the triggers to choose Play &lt;play&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار «تشغيل» &lt;play&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة الكائنات &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Press &lt;a&gt; to program objects.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لبرمجة الكائنات.</gamepadText>
       <mouseText></mouseText>
-      <touchText>Tap &lt;Kodu&gt; to program objects.</touchText>
+      <touchText>انقر على &lt;Kodu&gt; لبرمجة الكائنات.</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة الكائنات &lt;ObjectEdit&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Use the triggers to choose the Terrain Smooth/Level tool &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة تنعيم/تسوية الأرضية &lt;terrainsmoothlevel&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Use the triggers to choose the Terrain Paint tool &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة صبغ الأرضية &lt;terrainpaint&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Use the triggers to choose the Terrain Spikey/Hilly tool &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة تخشين الأرضية &lt;terrainspikeyhilly&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Use the triggers to choose the Terrain Raise/Lower tool &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة رفع/خفض الأرضية &lt;terrainUpDown&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Use the triggers to choose the Water tool &lt;water&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة الماء &lt;water&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Use the triggers to choose Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار أداة حذف الكائنات &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Use the triggers to choose World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>استخدم الزنادين لاختيار إعدادات العالم &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Press &lt;back&gt; to go to the Tool Menu.</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للذهاب إلى قائمة الأدوات.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Press &lt;back&gt; to exit.</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للخروج.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Press &lt;a&gt; to run your game.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لتشغيل لعبتك.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لإضافة الكائنات أو برمجتها أو تحريرها.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لتغيير أرضيتك.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Press &lt;a&gt; to add or paint your terrain.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لإضافة الأرضية أو صبغها.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لتغيير أرضيتك.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لإضافة الكائنات أو برمجتها أو تحريرها.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Press &lt;a&gt; to raise and lower your terrain.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لرفع أرضيتك وخفضها.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Press &lt;a&gt; to add or change water.</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لإضافة الماء أو تغييره.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Press &lt;a&gt; to use the Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لاستخدام أداة حذف الكائنات &lt;deleteobjects&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Press &lt;a&gt; to change World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>اضغط &lt;a&gt; لتغيير إعدادات العالم &lt;worldsettings&gt;</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>اضغط &lt;back&gt; للرجوع إلى قائمة الأدوات</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -244,210 +259,349 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</mouseText>
+      <touchText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</mouseText>
+      <touchText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>انقر على القائمة الرئيسية &lt;homemenu&gt;</mouseText>
+      <touchText>انقر على القائمة الرئيسية &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>انقر على القائمة الرئيسية &lt;homemenu&gt;</mouseText>
+      <touchText>انقر على القائمة الرئيسية &lt;homemenu&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Click on Camera Move &lt;cameramove&gt;</mouseText>
-      <touchText>Tap on Camera Move &lt;cameramove&gt;</touchText>
+      <mouseText>انقر على تحريك الكاميرا &lt;cameramove&gt;</mouseText>
+      <touchText>انقر على تحريك الكاميرا &lt;cameramove&gt;</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</mouseText>
-      <touchText>Tap on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</touchText>
+      <mouseText>انقر على أداة الكائنات &lt;ObjectEdit&gt; في القائمة أدناه لإضافة الكائنات أو برمجتها.</mouseText>
+      <touchText>انقر على أداة الكائنات &lt;ObjectEdit&gt; في القائمة أدناه لإضافة الكائنات أو برمجتها.</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>انقر خارج القائمة أو اضغط [Esc] للرجوع إلى أداة الكائنات &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>انقر خارج القائمة للرجوع إلى أداة الكائنات &lt;ObjectEdit&gt;.</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</mouseText>
-      <touchText>Tap on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</touchText>
+      <mouseText>انقر على أداة المسارات &lt;paths&gt; في القائمة أدناه لإضافة المسارات أو تحريرها.</mouseText>
+      <touchText>انقر على أداة المسارات &lt;paths&gt; في القائمة أدناه لإضافة المسارات أو تحريرها.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</mouseText>
-      <touchText>Tap on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</touchText>
+      <mouseText>انقر على أداة الأرضية &lt;terrainpaint&gt; في القائمة أدناه لإضافة الأرضية أو صبغها.</mouseText>
+      <touchText>انقر على أداة الأرضية &lt;terrainpaint&gt; في القائمة أدناه لإضافة الأرضية أو صبغها.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>انقر على أداة رفع/خفض الأرضية &lt;terrainUpDown&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة رفع/خفض الأرضية &lt;terrainUpDown&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>انقر على أداة تنعيم/تسوية الأرضية &lt;terrainsmoothlevel&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة تنعيم/تسوية الأرضية &lt;terrainsmoothlevel&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>انقر على أداة تخشين الأرضية &lt;terrainspikeyhilly&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة تخشين الأرضية &lt;terrainspikeyhilly&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Water Tool &lt;water&gt; in the menu below to add or change water.</mouseText>
-      <touchText>Tap on the Water Tool &lt;water&gt; in the menu below to add or change water.</touchText>
+      <mouseText>انقر على أداة الماء &lt;water&gt; في القائمة أدناه لإضافة الماء أو تغييره.</mouseText>
+      <touchText>انقر على أداة الماء &lt;water&gt; في القائمة أدناه لإضافة الماء أو تغييره.</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</mouseText>
-      <touchText>Tap on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</touchText>
+      <mouseText>انقر على أداة حذف الكائنات &lt;deleteobjects&gt; في القائمة أدناه لإزالة الكائنات من عالمك بسرعة.</mouseText>
+      <touchText>انقر على أداة حذف الكائنات &lt;deleteobjects&gt; في القائمة أدناه لإزالة الكائنات من عالمك بسرعة.</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Click on World Settings &lt;worldsettings&gt; in the menu below.</mouseText>
-      <touchText>Tap on World Settings &lt;worldsettings&gt; in the menu below.</touchText>
+      <mouseText>انقر على إعدادات العالم &lt;worldsettings&gt; في القائمة أدناه.</mouseText>
+      <touchText>انقر على إعدادات العالم &lt;worldsettings&gt; في القائمة أدناه.</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</mouseText>
+      <touchText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</mouseText>
+      <touchText>انقر على «تشغيل» &lt;play&gt; لتشغيل لعبتك.</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على القائمة الرئيسية &lt;homemenu&gt;</mouseText>
+      <touchText>انقر على القائمة الرئيسية &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على القائمة الرئيسية &lt;homemenu&gt;</mouseText>
+      <touchText>انقر على القائمة الرئيسية &lt;homemenu&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على تحريك الكاميرا &lt;cameramove&gt;</mouseText>
+      <touchText>انقر على تحريك الكاميرا &lt;cameramove&gt;</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة الكائنات &lt;ObjectEdit&gt; في القائمة أدناه لإضافة الكائنات أو برمجتها.</mouseText>
+      <touchText>انقر على أداة الكائنات &lt;ObjectEdit&gt; في القائمة أدناه لإضافة الكائنات أو برمجتها.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>انقر خارج القائمة أو اضغط [Esc] للرجوع إلى أداة الكائنات &lt;ObjectEdit&gt;.</mouseText>
+      <touchText>انقر خارج القائمة للرجوع إلى أداة الكائنات &lt;ObjectEdit&gt;.</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة المسارات &lt;paths&gt; في القائمة أدناه لإضافة المسارات أو تحريرها.</mouseText>
+      <touchText>انقر على أداة المسارات &lt;paths&gt; في القائمة أدناه لإضافة المسارات أو تحريرها.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة الأرضية &lt;terrainpaint&gt; في القائمة أدناه لإضافة الأرضية أو صبغها.</mouseText>
+      <touchText>انقر على أداة الأرضية &lt;terrainpaint&gt; في القائمة أدناه لإضافة الأرضية أو صبغها.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة رفع/خفض الأرضية &lt;terrainUpDown&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة رفع/خفض الأرضية &lt;terrainUpDown&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة تنعيم/تسوية الأرضية &lt;terrainsmoothlevel&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة تنعيم/تسوية الأرضية &lt;terrainsmoothlevel&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة تخشين الأرضية &lt;terrainspikeyhilly&gt; في القائمة أدناه لتعديل أرضيتك.</mouseText>
+      <touchText>انقر على أداة تخشين الأرضية &lt;terrainspikeyhilly&gt; في القائمة أدناه لتعديل أرضيتك.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة الماء &lt;water&gt; في القائمة أدناه لإضافة الماء أو تغييره.</mouseText>
+      <touchText>انقر على أداة الماء &lt;water&gt; في القائمة أدناه لإضافة الماء أو تغييره.</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على أداة حذف الكائنات &lt;deleteobjects&gt; في القائمة أدناه لإزالة الكائنات من عالمك بسرعة.</mouseText>
+      <touchText>انقر على أداة حذف الكائنات &lt;deleteobjects&gt; في القائمة أدناه لإزالة الكائنات من عالمك بسرعة.</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>انقر على إعدادات العالم &lt;worldsettings&gt; في القائمة أدناه.</mouseText>
+      <touchText>انقر على إعدادات العالم &lt;worldsettings&gt; في القائمة أدناه.</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new material.</gamepadText>
-      <mouseText>Click on the material picker icon &lt;materialtype&gt; above the tool icon to select a new material.</mouseText>
+      <gamepadText>اضغط &lt;y&gt; لاختيار مادة جديدة.</gamepadText>
+      <mouseText>انقر على رمز منتقي المواد &lt;materialtype&gt; فوق رمز الأداة لاختيار مادة جديدة.</mouseText>
+      <touchText>انقر على رمز منتقي المواد &lt;materialtype&gt; فوق رمز الأداة لاختيار مادة جديدة.</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Press &lt;x&gt; to select a new brush.</gamepadText>
-      <mouseText>Click on the brush picker icon &lt;brushtype&gt; above the tool icon to select a new brush.</mouseText>
+      <gamepadText>اضغط &lt;x&gt; لاختيار فرشاة جديدة.</gamepadText>
+      <mouseText>انقر على رمز منتقي الفرشاة &lt;brushtype&gt; فوق رمز الأداة لاختيار فرشاة جديدة.</mouseText>
+      <touchText>انقر على رمز منتقي الفرشاة &lt;brushtype&gt; فوق رمز الأداة لاختيار فرشاة جديدة.</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new water color.</gamepadText>
-      <mouseText>Click on the water picker icon &lt;watertype&gt; above the tool icon to select a new water color.</mouseText>
+      <gamepadText>اضغط &lt;y&gt; لاختيار لون ماء جديد.</gamepadText>
+      <mouseText>انقر على رمز منتقي الماء &lt;watertype&gt; فوق رمز الأداة لاختيار لون ماء جديد.</mouseText>
+      <touchText>انقر على رمز منتقي الماء &lt;watertype&gt; فوق رمز الأداة لاختيار لون ماء جديد.</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار المادة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار المادة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار المادة، وانقر للتأكيد.</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار الماء واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الماء، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الماء، وانقر للتأكيد.</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار الفرشاة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الفرشاة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الفرشاة، وانقر للتأكيد.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>استخدم الزنادين لاختيار المادة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار المادة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار المادة، وانقر للتأكيد.</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>استخدم الزنادين لاختيار الماء واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الماء، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الماء، وانقر للتأكيد.</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>استخدم الزنادين لاختيار الفرشاة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الفرشاة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الفرشاة، وانقر للتأكيد.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار المادة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار المادة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار المادة، وانقر للتأكيد.</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار الماء واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الماء، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الماء، وانقر للتأكيد.</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>استخدم الزنادين لاختيار الفرشاة واضغط &lt;a&gt; للتأكيد.</gamepadText>
+      <mouseText>استخدم [leftarrow][rightarrow] لاختيار الفرشاة، ثم اضغط [enter] أو انقر للتأكيد.</mouseText>
+      <touchText>اسحب لاختيار الفرشاة، وانقر للتأكيد.</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Press &lt;b&gt; to exit.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu.</mouseText>
+      <gamepadText>اضغط &lt;b&gt; للخروج.</gamepadText>
+      <mouseText>اضغط [esc] أو انقر خارج القائمة.</mouseText>
+      <touchText>اضغط [esc] أو انقر خارج القائمة.</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Select Main Menu.</gamepadText>
-      <mouseText>Click on Main Menu.</mouseText>
+      <gamepadText>اختر القائمة الرئيسية.</gamepadText>
+      <mouseText>انقر على القائمة الرئيسية.</mouseText>
+      <touchText>انقر على القائمة الرئيسية.</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Select Restart World.</gamepadText>
-      <mouseText>Click on Restart World.</mouseText>
+      <gamepadText>اختر «تحميل العالم من جديد».</gamepadText>
+      <mouseText>انقر على «تحميل العالم من جديد».</mouseText>
+      <touchText>انقر على «تحميل العالم من جديد».</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>اختر «عدّل العالم».</gamepadText>
+      <mouseText>انقر على «عدّل العالم».</mouseText>
+      <touchText>انقر على «عدّل العالم».</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>اختر «عدّل العالم».</gamepadText>
+      <mouseText>انقر على «عدّل العالم».</mouseText>
+      <touchText>انقر على «عدّل العالم».</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>اختر «عدّل العالم».</gamepadText>
+      <mouseText>انقر على «عدّل العالم».</mouseText>
+      <touchText>انقر على «عدّل العالم».</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Select Load World.</gamepadText>
-      <mouseText>Click on Load World.</mouseText>
+      <gamepadText>اختر «افتح العالم».</gamepadText>
+      <mouseText>انقر على «افتح العالم».</mouseText>
+      <touchText>انقر على «افتح العالم».</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Move the cursor to where you want to add a new object and press &lt;a&gt;.</gamepadText>
-      <mouseText>Left click &lt;leftmouse&gt; anywhere on the ground to add a new object.</mouseText>
+      <gamepadText>حرك المؤشر إلى المكان الذي تريد إضافة كائن جديد فيه واضغط &lt;a&gt;.</gamepadText>
+      <mouseText>انقر بالزر الأيسر &lt;leftmouse&gt; في أي مكان على الأرض لإضافة كائن جديد.</mouseText>
+      <touchText>انقر مرتين في أي مكان على الأرض لإضافة كائن جديد.</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Press [esc] to return to the tool menu.</mouseText>
+      <mouseText>اضغط [esc] للرجوع إلى قائمة الأدوات.</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>اضغط [esc] أو انقر خارج القائمة للرجوع إلى قائمة الأدوات.</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
-      <gamepadText>Press &lt;B&gt; to go back.</gamepadText>
-      <mouseText>Press [esc] to go back.</mouseText>
+      <gamepadText>اضغط &lt;B&gt; للرجوع.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع.</mouseText>
+      <touchText>انقر على الخلفية أو اضغط [esc] للرجوع.</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>Move the cursor to the character.</gamepadText>
+      <gamepadText>حرك المؤشر إلى الشخصية.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Move the cursor to an empty space.</gamepadText>
+      <gamepadText>حرك المؤشر إلى مكان فارغ.</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Press &lt;Y&gt; to enter Programming.</gamepadText>
-      <mouseText>Right click on the character and select Program.</mouseText>
-      <touchText>Double tap the object and select Program.</touchText>
+      <gamepadText>اضغط &lt;Y&gt; للدخول إلى البرمجة.</gamepadText>
+      <mouseText>انقر بالزر الأيمن على الشخصية واختر «برمجة».</mouseText>
+      <touchText>انقر مرتين على الكائن واختر «برمجة».</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>اضغط &lt;Y&gt; للدخول إلى البرمجة.</gamepadText>
+      <mouseText>انقر بالزر الأيمن على الشخصية واختر «برمجة».</mouseText>
+      <touchText>انقر مرتين على الكائن واختر «برمجة».</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>انقر على «برمجة».</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>اضغط &lt;B&gt; للإغلاق والرجوع إلى قائمة التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى قائمة التحرير.</mouseText>
+      <touchText>اضغط [esc] للرجوع إلى قائمة التحرير.</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>اضغط &lt;B&gt; للإغلاق والرجوع إلى قائمة التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى قائمة التحرير.</mouseText>
+      <touchText>انقر على الخلفية أو اضغط [esc] للرجوع إلى قائمة التحرير.</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>اضغط &lt;B&gt; للإغلاق والرجوع إلى قائمة التحرير.</gamepadText>
+      <mouseText>اضغط [esc] للرجوع إلى قائمة التحرير.</mouseText>
+      <touchText>اضغط [esc] للرجوع إلى قائمة التحرير.</touchText>
     </Crumb>
 
 

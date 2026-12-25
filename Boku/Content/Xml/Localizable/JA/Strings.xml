@@ -7,13 +7,13 @@
     <balloon>バルーン</balloon>
     <bigYucca1>ツリー</bigYucca1>
     <boku>Kodu</boku>
-    <bullet>ロケット</bullet>
+    <bullet>だんやく</bullet>
     <cloud>クラウド</cloud>
     <castle>キャッスル</castle>
     <coin>コイン</coin>
     <cycle>サイクル</cycle>
     <soccerBall>ボール</soccerBall>
-    <daisy>Daisy</daisy>
+    <daisy>ヒナギク</daisy>
     <drum>ドラム</drum>
     <factory>ファクトリ</factory>
     <floatBot>シップ</floatBot>
@@ -59,11 +59,11 @@
     <rover>ローバー</rover>
     <clam>貝</clam>
     <lilypad>スイレン</lilypad>
-    <seagrass>わかめ</seagrass>
+    <seagrass>海草</seagrass>
     <octopus>タコ</octopus>
     <starfish>ヒトデ</starfish>
     <fan>ファン</fan>
-    <inkjet>黒い雲</inkjet>
+    <inkjet>インククラウド</inkjet>
   </actorNames>
 
   <colorNames>
@@ -85,11 +85,43 @@
     <back>もどる</back>
     <exitTutorial>チュートリアルを終わる</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>サインイン</signInTitle>
+    <signOutTitle>サインアウト</signOutTitle>
+    <newUserTitle>新しい作者を足す</newUserTitle>
+    
+    <creator>作者</creator>
+    <currentlySignedInAs>サインイン中 :</currentlySignedInAs>
+    <pin>PIN</pin>
+    <pinError>PINがちがうよ</pinError>
+    <pinTooShort>短すぎるよ。4けたの数字にしてね。</pinTooShort>
+    <pinTooSimple>かんたんすぎるよ。</pinTooSimple>
+
+    <keepSignedIn>Koduを終わってもサインインしたままにする</keepSignedIn>
+
+    <ok>OK</ok>
+    <cancel>キャンセル</cancel>
+    <signOut>サインアウト</signOut>
+
+    <helpText>Koduのサインインページへようこそ。ここでは、新しいアカウントを作ったり、今あるアカウントでサインインしたりできるよ。
+
+新しいアカウントを作るには、作者の名前とPINの番号を決めてね。作者の名前は、君が作ったワールドに出るよ。KoduやKoduのコミュニティサイトで、自分のワールドを見つけられるようになるんだ。インターネットでの安全のために、作者の名前は下の名前だけか、もっといいのはニックネームにしてね。名字、メールアドレス、君がだれかわかるようなじょうほうは使わないでね。ワールドをKoduのコミュニティサイトにアップロードすると、この名前はみんなに見えるよ。
+
+PINは4けたの数字だよ。これは君だけのパスワードになる。1111や1234のようなかんたんな番号は使えないよ。
+
+アカウントを作ったら、同じ作者の名前とPINでサインインできるよ。
+
+アカウントを作らなくてもいいよ。そのときは「OK」をクリックすると、ゲストアカウントでサインインするよ。
+
+いつでも、新しい作者の名前とPINを決めれば、新しいアカウントを作れるよ。</helpText>
+
+    <helpTextShort>インターネットでの安全のために、作者の名前は下の名前だけか、ニックネームにしてね。名字、メールアドレス、君がだれかわかるようなじょうほうは使わないでね。</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>前回の続きをする</resume>
-    <new>新しいワールド作る</new>
+    <new>新しいワールドを作る</new>
     <play>ワールドの読みこみ</play>
     <import>ファイルから読みこみ</import>
     <options>オプション</options>
@@ -103,23 +135,23 @@
     <back>戻る</back>
     <save>保存</save>
     <fullScreen>画面を最大化</fullScreen>
-    <thoughtBalloonSequential>Thought Balloon, pick line sequentially</thoughtBalloonSequential>
-    <thoughtBalloonRandom>Thought Balloon, pick line randomly</thoughtBalloonRandom>
+    <thoughtBalloonSequential>ふきだし: 行をじゅんばんにえらぶ</thoughtBalloonSequential>
+    <thoughtBalloonRandom>ふきだし: 行をランダムにえらぶ</thoughtBalloonRandom>
 
-    <triggerAtBeginning>Match as soon as I hear.</triggerAtBeginning>
-    <triggerAtEnd>Match after I've heard.</triggerAtEnd>
+    <triggerAtBeginning>聞こえたらすぐにはんのうする。</triggerAtBeginning>
+    <triggerAtEnd>聞き終わってからはんのうする。</triggerAtEnd>
 
     <when>どんなとき？</when>
     <do>なにをする？</do>
 
     <help>ヘルプ</help>
-    <cutTile>消す</cutTile>
+    <cutTile>カット</cutTile>
     <copyTile>コピー</copyTile>
     <pasteTile>貼り付ける</pasteTile>
-    <cutRow>行を消す</cutRow>
+    <cutRow>行をカット</cutRow>
     <copyRow>この行をコピー</copyRow>
     <pasteRow>この行を貼り付ける</pasteRow>
-    <cutPage>このページを消す</cutPage>
+    <cutPage>このページをカット</cutPage>
     <copyPage>このページをコピー</copyPage>
     <pastePage>このページを貼り付け</pastePage>
   </programming>
@@ -156,17 +188,18 @@
     <worldTweak>ワールドのせってい</worldTweak>
     <paste>貼り付け</paste>
     <empty>コピーなし</empty>
+    <rename>名前をかえる</rename>
 
     <program>プログラム</program>
     <objectTweak>せってい</objectTweak>
-    <cut>消す</cut>
+    <cut>カット</cut>
     <copy>コピー</copy>
     <size>サイズ変える</size>
     <rotate>回す</rotate>
     <height>高さ変える</height>
 
     <sizeValue>サイズ</sizeValue>
-    <rotationValue>回す</rotationValue>
+    <rotationValue>回転</rotationValue>
     <heightValue>高さ</heightValue>
 
     <addNodePlain>道すじを足す</addNodePlain>
@@ -201,17 +234,17 @@
     <editTags>タグ変える</editTags>
     <delete>削除</delete>
     <sortBy>並び:</sortBy>
-    <authoredBy>by</authoredBy>
+    <authoredBy>作者:</authoredBy>
     <playLevel>プレイする</playLevel>
     <editLevel>かいぞう</editLevel>
     <export>エクスポート</export>
     <exportDialogTitle>どこにファイルをエクスポートしますか？</exportDialogTitle>
     <exportMultiDialogTitle>どこにファイルをエクスポートしますか（関連付けられたワールドを含む）？</exportMultiDialogTitle>
-    <videoOut>Video Out</videoOut>
+    <videoOut>ビデオ出力</videoOut>
     <attach>つなげる</attach>
     <back>戻る</back>
     <showMyWorlds>自分のワールド</showMyWorlds>
-    <showDownloads>ワールド</showDownloads>
+    <showDownloads>ダウンロード</showDownloads>
     <showLessons>練習用</showLessons>
     <showSamples>サンプル</showSamples>
     <showStarterWorlds>初心者</showStarterWorlds>
@@ -220,34 +253,37 @@
     <sortDate>日付</sortDate>
     <sortCreator>作者</sortCreator>
     <sortTitle>タイトル</sortTitle>
+    <sortRank>ランク</sortRank>
 
-    <loadingLevelMessage>Loading World, Please Wait...</loadingLevelMessage>
-    <deletingLevelMessage>Deleting World, Please Wait...</deletingLevelMessage>
+    <loadingLevelMessage>ワールドを読みこんでいます。まっててね...</loadingLevelMessage>
+    <deletingLevelMessage>ワールドを消しています。まっててね...</deletingLevelMessage>
 
-    <levelNotFirstMessage>このワールドは、ほかのワールドとリンクしているよ。つながってるワールドの一番はじめのワールドを読み込むよ。</levelNotFirstMessage>
-    <levelLinksBrokenMessage>This level is part of a chain that contains some broken links - some levels may not link properly.</levelLinksBrokenMessage>
-    <levelChainHasCycleMessage>じゅんかんするリンクはつくれないよ。いまのワールドのつながりにないワールドをリンクしてね。.</levelChainHasCycleMessage>
-    <targetAlreadyLinkedMessage>This level is already linked to.  If you proceed, that previous link will be removed.</targetAlreadyLinkedMessage>
-    <preserveLinksMessage>ワールドに新しい名前かバージョンがつくよ。いまつながってるワールドがあるからそのつながりはそのままにしたいかな？いいえ、を選ぶとすべてのリンクをなくすことができるよ。</preserveLinksMessage>
-    <brokenLevelExportMessage>This level contains broken links.  Please edit the level and update or remove the links before exporting.</brokenLevelExportMessage>
-    <brokenLevelShareMessage>This level contains broken links.  Please edit the level and update or remove the links before sharing.</brokenLevelShareMessage>
-    <confirmLinkedDownloadMessage>This level had linked levels attached.  All attached levels have been downloaded.</confirmLinkedDownloadMessage>
+    <levelNotFirstMessage>このワールドには、ほかのワールドからリンクがあるよ。つながりの一番はじめのワールドを読みこむ？</levelNotFirstMessage>
+    <levelLinksBrokenMessage>このワールドのつながりには、こわれたリンクがあるよ。正しくつながらないワールドがあるかもしれない。</levelLinksBrokenMessage>
+    <levelChainHasCycleMessage>じゅんかんするリンクは作れないよ。このつながりにないワールドをリンクしてね。</levelChainHasCycleMessage>
+    <targetAlreadyLinkedMessage>このワールドには、もうリンクがあるよ。つづけると、前のリンクはなくなるよ。</targetAlreadyLinkedMessage>
+    <preserveLinksMessage>新しい名前かバージョンになったよ。
+      ほかのワールドとのリンクをのこす？
+      「いいえ」をえらぶと、このワールドのリンクは全部なくなるよ。</preserveLinksMessage>
+    <brokenLevelExportMessage>このワールドにはこわれたリンクがあるよ。エクスポートする前に、かいぞうしてリンクを直すか消してね。</brokenLevelExportMessage>
+    <brokenLevelShareMessage>このワールドにはこわれたリンクがあるよ。共有する前に、かいぞうしてリンクを直すか消してね。</brokenLevelShareMessage>
+    <confirmLinkedDownloadMessage>このワールドにはリンクされたワールドがあったよ。全部ダウンロードしたよ。</confirmLinkedDownloadMessage>
   </loadLevelMenu>
 
   <inGame>
-    <saveRequiredBeforeLink>This level contains un-saved changes.  Save now and continue?</saveRequiredBeforeLink>
-    <nextLevelNotFound>A "Next Level" tile was executed, but the next level property for this world is either missing or invalid.  Please update the link or try re-downloading the level.</nextLevelNotFound>
-    <previousLevelNotFound>A "Previous Level" tile was executed, but this level is not linked to from another level (or that link is invalid).  Please update the link or try re-downloading the level.</previousLevelNotFound>  
+    <saveRequiredBeforeLink>このワールドには、まだほぞんしていないへんこうがあるよ。いまほぞんしてつづける？</saveRequiredBeforeLink>
+    <nextLevelNotFound>「次のワールドへ」のタイルが使われたけど、次のワールドがないか、正しくないよ。リンクを直すか、もう一度ダウンロードしてみてね。</nextLevelNotFound>
+    <previousLevelNotFound>「前のワールド」のタイルが使われたけど、このワールドへのリンクがないか、正しくないよ。リンクを直すか、もう一度ダウンロードしてみてね。</previousLevelNotFound>  
   </inGame>\
 
   <tools>
-    <heightMapTool>Raise/Lower</heightMapTool>
-    <noiseTool>Rough/Smooth</noiseTool>
-    <levelTool>Level</levelTool>
-    <addTool>Material</addTool>
-    <waterAdd>Water</waterAdd>
-    <delObjTool>Delete Things</delObjTool>
-    <tooManyLights>Sorry, you can't add another light.  You can only have 8 lights per world.</tooManyLights>
+    <heightMapTool>上げ下げ</heightMapTool>
+    <noiseTool>ギザギザ/なめらか</noiseTool>
+    <levelTool>平らにする</levelTool>
+    <addTool>マテリアル</addTool>
+    <waterAdd>水</waterAdd>
+    <delObjTool>物を消す</delObjTool>
+    <tooManyLights>ごめんね、もうライトは足せないよ。1つのワールドにライトは8つまでだよ。</tooManyLights>
     <balloonText>
 &lt;y&gt; プログラム
 &lt;a&gt; えらぶ</balloonText>
@@ -273,11 +309,11 @@
     <startingCameraCheckbox>はじめのカメラのいち</startingCameraCheckbox>
     <setCamera>カメラをセット</setCamera>
     <cameraSpringStrength>カメラのばねの強さ</cameraSpringStrength>
-    <showCompassCheckbox>ほういじしゃく</showCompassCheckbox>
+    <showCompassCheckbox>コンパスを出す</showCompassCheckbox>
     <showResourceMeterCheckbox>リソースメーター出す</showResourceMeterCheckbox>
     <enableResourceLimitingCheckbox>リソースせいげん</enableResourceLimitingCheckbox>
     <waveHeight>波の高さ</waveHeight>
-    <waterStrength>波の強さ</waterStrength>
+    <waterStrength>水のゆがみ</waterStrength>
     <skyPictureList>空の色</skyPictureList>
     <lightRigPictureList>光の色</lightRigPictureList>
     <windMin>一番弱い風の強さ</windMin>
@@ -293,15 +329,16 @@
     <debugPathFollow>道すじの動きをデバッグ</debugPathFollow>
     <debugDisplayCollisions>ぶつかりデータをデバッグ</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>見えるものと聞こえるものをデバッグ</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>今のプログラムページをデバッグ</debugDisplayCurrentPage>
     <foleyVolume>こうかおんの大きさ</foleyVolume>
     <musicVolume>音楽の大きさ</musicVolume>
 
     <scoreVisibility>点数の見え方: </scoreVisibility>
     <scorePersistence>点数をひきつぐ: </scorePersistence>
-    <loudLabel>ラベルと音</loudLabel>
-    <loud>音だけ</loud>
-    <quietLabel>音なしでラベルあり</quietLabel>
-    <quiet>とうめい</quiet>
+    <loudLabel>ハデ（ラベルあり）</loudLabel>
+    <loud>ハデ</loud>
+    <quietLabel>ひかえめ（ラベルあり）</quietLabel>
+    <quiet>ひかえめ</quiet>
     <on>オン</on>
     <off>オフ</off>
 
@@ -354,21 +391,23 @@
   <editObjectParams>
     <help>ヘルプ</help>
     <back>もどる</back>
-    <pushRange>Push Range</pushRange>
-    <pushStrength>Push Strength</pushStrength>
-    <lightrange>Light Range</lightrange>
+    <pushRange>おすはんい</pushRange>
+    <pushStrength>おす強さ</pushStrength>
+    <renameTitle>このキャラクターの名前をかえる</renameTitle>
+    <rename>名前をかえる</rename>
+    <lightrange>光のとどくはんい</lightrange>
     <immobile>いどうできない</immobile>
     <invulnerable>むてき</invulnerable>
     <creatable>クリエイタブル</creatable>
-    <maxCreated>Max Created</maxCreated>
+    <maxCreated>作れる数のさいだい</maxCreated>
     <mute>音を消す</mute>
     <stayAboveWater>水に浮かぶ</stayAboveWater>
     <hearing>音が聞ける遠さ</hearing>
     <nearByDistance>”近い”フィルタのきょり</nearByDistance>
     <farAwayDistance>”遠い”フィルタのきょり</farAwayDistance>
-    <showSensors>Show Sensors</showSensors>
-    <showHitPoints>ヒットポイント見せる</showHitPoints>
-    <maxHitPoints>ヒットポイントのさいだいち</maxHitPoints>
+    <showSensors>センサーを見せる</showSensors>
+    <showHitPoints>体力を見せる</showHitPoints>
+    <maxHitPoints>体力のさいだいち</maxHitPoints>
     <camouflaged>カモフラージュ</camouflaged>
     <kickStrength>キックする強さ</kickStrength>
     <kickRate>キックするひんど</kickRate>
@@ -379,6 +418,7 @@
     <linearAccelerationMultiplier>前に進むかそくの強さ</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>向きをかえるかそくの強さ</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>上に上がる速さ</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>上下のかそくの強さ</verticalAccelerationMultiplier>
     <bounciness>はねかえりの強さ</bounciness>
     <friction>まさつの強さ</friction>
 
@@ -399,11 +439,12 @@
     <invisible>とうめいにする</invisible>
     <ignored>ゆうれい</ignored>
 
-    <glowAmt>他への光の強さ</glowAmt>
-    <glowLights>光自体の強さ</glowLights>
+    <glowAmt>かがやきの強さ</glowAmt>
+    <glowLights>他への光の強さ</glowLights>
     <glowEmission>自分への光の強さ</glowEmission>
     <displayLOS>しょうがいぶつをデバッグ</displayLOS>
     <displayLOP>見えるものと聞こえるものをデバッグ</displayLOP>
+    <displayCurrentPage>今のプログラムページを見せる</displayCurrentPage>
 
   </editObjectParams>
 
@@ -413,6 +454,10 @@
     <restoreDisabledHints>出ないようにしたヒントを戻す</restoreDisabledHints>
     <showFramerate>フレームレートを出す</showFramerate>
     <modalToolMenu>ゲームパッドのツールメニューをモーダルにする</modalToolMenu>
+    <buttonIcons>ボタンの絵</buttonIcons>
+    <buttonIconsAuto>コントローラーに合わせる</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>オーバーレイヘルプ</helpLevel>
     <lowHelp>出さない</lowHelp>
     <midHelp>いくつかだけ出す</midHelp>
@@ -448,7 +493,7 @@
     <edit>ワールドをかいぞう</edit>
     <browse>ホームメニュー</browse>
     <restart>もう1回遊ぶ</restart>
-    <team>Team</team>
+    <team>チーム</team>
   </gameOver>
 
   <textDialog>
@@ -456,17 +501,17 @@
     <deletePrompt>このワールドを消しますか?</deletePrompt>
     <deleteLinkedPrompt>このワールドは、ほかのワールドとリンクしています。このワールドを消すとそのリンクがなくなるけどいいかな？</deleteLinkedPrompt>
     <linkedLevelExport>このワールドは、ほかのワールドにリンクしています。リンクしているすべてのワールドをエクスポートします。</linkedLevelExport>
-    <levelExported>エクスポートされた : </levelExported>
+    <levelExported>エクスポート先 : </levelExported>
     <logonPrompt>ユーザー名を入れてね。これはワールドを作った人の作者の名前になるよ。</logonPrompt>
     <save>ほぞん</save>
     <back>もどる</back>
     <ok>OK</ok>
     <continue>つづける</continue>
-    <accept>Accept</accept>
+    <accept>同意する</accept>
     <cancel>キャンセル</cancel>
     <discard>すてる</discard>
     <delete>消す</delete>
-    <signOut>Sign Out</signOut>
+    <signOut>サインアウト</signOut>
     <yes>はい</yes>
     <no>いいえ</no>
   </textDialog>
@@ -594,10 +639,13 @@
     <apple>
       <alias>apple</alias>
       <alias>fruit</alias>
+      <alias>アップル</alias>
+      <alias>りんご</alias>
     </apple>
     <ball>
       <alias>ball</alias>
       <alias>soccer ball</alias>
+      <alias>ボール</alias>
     </ball>
     <balloon>
       <alias>balloon</alias>
@@ -613,6 +661,7 @@
     </boat>
     <boku>
       <alias>kodu</alias>
+      <alias>コドゥ</alias>
     </boku>
     <bullet>
       <alias>bullet</alias>
@@ -628,6 +677,7 @@
     </cloud>
     <coin>
       <alias>coin</alias>
+      <alias>コイン</alias>
     </coin>
     <cursor>
       <alias>cursor</alias>
@@ -650,6 +700,7 @@
     </flyfish>
     <heart>
       <alias>heart</alias>
+      <alias>ハート</alias>
     </heart>
     <hut>
       <alias>hut</alias>
@@ -693,6 +744,7 @@
     </puck>
     <rock>
       <alias>rock</alias>
+      <alias>岩</alias>
     </rock>
     <rockLowValue>
       <alias>rockLowValue</alias>
@@ -721,6 +773,8 @@
     </seagrass>
     <star>
       <alias>star</alias>
+      <alias>スター</alias>
+      <alias>星</alias>
     </star>
     <starfish>
       <alias>starfish</alias>
@@ -743,6 +797,8 @@
     </terracannon>
     <tree>
       <alias>tree</alias>
+      <alias>ツリー</alias>
+      <alias>木</alias>
     </tree>
     <turtle>
       <alias>turtle</alias>
@@ -753,6 +809,10 @@
     <wisp>
       <alias>wisp</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -935,13 +995,13 @@
   </buttonAliasStrings>
 
   <helpCard>
-    <back>Back</back>
-    <examples>Examples</examples>
-    <insert>Insert Example</insert>
-    <noDescription><![CDATA[<a>を押してブロック足してね]]></noDescription>
+    <back>もどる</back>
+    <examples>サンプル</examples>
+    <insert>サンプルを入れる</insert>
+    <noDescription>&lt;a&gt;をおしてタイルを足してね。</noDescription>
     <noLabel>からっぽ</noLabel>
-    <create>Create an Example Character</create>
-    <choose>Choose</choose>
+    <create>サンプルのキャラクターを作る</create>
+    <choose>えらぶ</choose>
   </helpCard>
 
   <toolTips>
@@ -949,10 +1009,10 @@
     <change>かえる</change>
     <add>足す</add>
     <group>グループ</group>
-    <groupDesc><![CDATA[Press <a> for more...]]></groupDesc>
+    <groupDesc>&lt;a&gt;をおすともっと見られるよ...</groupDesc>
 
     <pageHandleLabel>ページそうさ</pageHandleLabel>
-    <pageHandleDesc><![CDATA[プログラムは、さいだい12ページ持てるよ。スイッチブロックでページを、きりかえてね。]]></pageHandleDesc>
+    <pageHandleDesc>プログラムは、さいだい12ページ持てるよ。「ページ変わる」タイルでページをきりかえてね。</pageHandleDesc>
     <rowHandleLabel>行そうさ</rowHandleLabel>
     <rowHandleDesc><![CDATA[<lt>で行をカットして<rt>でペーストしてね。行の数字は、ルールのゆうせんじゅんをあらわすよ。]]></rowHandleDesc>
   </toolTips>
@@ -970,18 +1030,19 @@
     <overwriteWarning>注意: すでに同じ名前のファイルがあって、上書きしようとしてるよ。</overwriteWarning>
     <overwrite>ほぞん</overwrite>
     <back>もどる</back>
-    <incrementVersion>バージョン上げる</incrementVersion>
+    <incrementVersion>バージョンを上げてほぞん</incrementVersion>
+    <safetyWarning>インターネットでの安全のために、ワールドの名前やせつめいに、自分の名前、メールアドレス、ウェブアドレスを書かないでね。</safetyWarning>
 
   </saveLevelDialog>
 
   <gamePadInputDialog>
-    <unPluggedMoron>A controller has come unplugged. Press A button when ready to continue.</unPluggedMoron>
-    <unPluggedAction> Continue</unPluggedAction>
+    <unPluggedMoron>コントローラーがはずれたよ。じゅんびができたらAボタンをおしてつづけてね。</unPluggedMoron>
+    <unPluggedAction> つづける</unPluggedAction>
   </gamePadInputDialog>
 
   <newerVersionDialog>
-    <text>One or more of the levels you have imported were created with a newer version of Kodu.  You will not be able to see them until you upgrade.</text>
-    <action> Continue</action>
+    <text>読みこんだワールドの中に、新しいバージョンのKoduで作られたものがあるよ。アップグレードするまで見られないよ。</text>
+    <action> つづける</action>
   </newerVersionDialog>
 
   <undoStack>
@@ -1027,7 +1088,7 @@
 			これを押すと、完成したゲームを読み込んで遊ぶことができるからね。
     </quietMainMenuModal>
 
-    <waterTerrainToast>水を入れよう</waterTerrainToast>
+    <waterTerrainToast>水は流れるよ。</waterTerrainToast>
     <waterTerrainModal> 水をワールドに入れると、流れ出して地面の上を広くうめるよ。
 もし水を池みたいにためたいんだったら、その場所の周りを地形ツールを
 使って高くしてね。
@@ -1044,9 +1105,9 @@
     <waterNoTerrainModal>水は、地面の上にしか置くことができないよ。水を足す前に、新しく地面を作るか、カーソルを地面の上にもってきてね。
 		</waterNoTerrainModal>
 
-    <noTerrainToRaiseToast>First add terrain with the Ground Brush &lt;terrainpaint&gt;.</noTerrainToRaiseToast>
+    <noTerrainToRaiseToast>まず地面ブラシ&lt;terrainpaint&gt;で地面を足してね。</noTerrainToRaiseToast>
     <noTerrainToRaiseModal>
-      Before you can raise hills you need to add terrain with the Ground Brush &lt;terrainpaint&gt;.
+      山を作る前に、地面ブラシ&lt;terrainpaint&gt;で地面を足してね。
     </noTerrainToRaiseModal>
     
     <gamepadNoFilterToast>ゲームパッドを使うようにプログラミングしたけどボタンが決まってないよ</gamepadNoFilterToast>
@@ -1065,10 +1126,10 @@
   </toast>
 
   <warning>
-    <noncomplianttouch_title>Windows 8 Compliance</noncomplianttouch_title>
-    <noncomplianttouch>The detected touch device is not Windows 8 compliant and may not be able to accurately recognize all Kodu touch gestures.
+    <noncomplianttouch_title>Windows 8 のたいおう</noncomplianttouch_title>
+    <noncomplianttouch>見つかったタッチ機器はWindows 8にたいおうしていないので、Koduのタッチそうさを正しく読みとれないかもしれないよ。
 
-Please use a compliant device or revert to other input methods if your device is not responding to touch gestures correctly.</noncomplianttouch>
+タッチがうまく動かないときは、たいおうした機器か、ほかの入力方法を使ってね。</noncomplianttouch>
   </warning>
 
   <genres>
@@ -1089,7 +1150,7 @@ Please use a compliant device or revert to other input methods if your device is
 
     <lessons>練習</lessons>
     <sampleWorlds>サンプルワールド</sampleWorlds>
-    <starterWorlds>開始用</starterWorlds>
+    <starterWorlds>はじめてのワールド</starterWorlds>
     <finishedWorlds>完成済み</finishedWorlds>
 
     <builtInWorlds>バンドルされたワールド</builtInWorlds>

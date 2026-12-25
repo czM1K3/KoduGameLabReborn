@@ -10,6 +10,9 @@
   <helpText id="PushStrength">
     <desc>Stjórnar með hvaða afli hlutur getur ýtt öðrum hlut frá sér. Styrkleikaflögur hafa líka áhrif á þetta.</desc>
   </helpText>
+  <helpText id="Rename">
+    <desc>Endurnefna þennan hlut.</desc>
+  </helpText>
 
   <helpText id="LightRange">
     <desc>Stilla hve langt þetta ljós varpar birtu (aðeins tiltækt fyrir ljós).</desc>
@@ -41,15 +44,18 @@ Gildið 1.0 samsvarar sjálfgefnu hröðuninni.
   <helpText id="Creatable">
     <desc>
 Þegar bóti er merktur sem "smíðanlegur" verður hann sérstakur á tvennan hátt.
-Í fyrsta lagi, ef bótinn er klónaður þá hafa allir klónarnir sameiginlegan heila - breytingar á einum þeirra koma fram í þeim öllum.  Þegar unnið er í heiminum er sambandið milli smíðanlegs bóta og klóna hans sýn sem punktalína á milli þeirra.
+Í fyrsta lagi, ef bótinn er klónaður þá hafa allir klónarnir sameiginlegan heila - breytingar á einum þeirra koma fram í þeim öllum.  Þegar unnið er í heiminum er sambandið milli smíðanlegs bóta og klóna hans sýnt með punktalínu á milli þeirra.
 Í öðru lagi er nú hægt að forrita aðra bóta til að búa til þennan bóta ásamt allri forritun hans.  Þetta er mjög sniðugt fyrir t.d. skotleiki þar sem stöðugt er verið að búa til nýja óvini sem allir haga sér eins.
 Taktu eftir að þetta getur leitt til þess að nýting heimsins á tölvunni fari yfir hámarkið, en þá er ekki lengur hægt að búa til neitt nýtt.
     </desc>
   </helpText>
   <helpText id="MaxCreated">
     <desc>
-Fyrir smíðanlega bóta setur þessi tala hámark á fjöldann sem hægt er að búa til leik. Klónar sem þú dreifir á landið þegar leikurinn er búinn til telja ekki með, heldur aðeins þeir klónar sem aðrir bótar búa til í sjálfum leiknum.
+Fyrir smíðanlega bóta setur þessi tala hámark á fjöldann sem hægt er að búa til í leik. Klónar sem þú dreifir á landið þegar leikurinn er búinn til telja ekki með, heldur aðeins þeir klónar sem aðrir bótar búa til í sjálfum leiknum.
     </desc>
+  </helpText>
+  <helpText id="HoldDistance">
+    <desc>Stjórnar því hve langt frá hlut er haldið á því sem hann heldur á.</desc>
   </helpText>
   <helpText id="Bounciness">
     <desc>Stjórnar hve fjaðurmagnaðar hreyfingar bótans eru þegar hann rekst á land, veggi eða aðra bóta.</desc>
@@ -118,7 +124,7 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Felulitir minnka líkurnar á að aðrir hlutir sjái bótann.</desc>
+    <desc>Aðrir bótar geta hvorki séð né heyrt í þessum bóta, en hann getur samt rekist á hluti.</desc>
   </helpText>
 
   <helpText id="Mute">
@@ -134,7 +140,7 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
   </helpText>
 
   <helpText id="Camouflaged">
-    <desc>Bóti er felulitaður ef hann er eins og vofa en getur samt rekist á umhverfið.</desc>
+    
   </helpText>
 
   <helpText id="KickStrength">
@@ -162,6 +168,9 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
   <helpText id="Debug:DrawLinesShowingWhatISeeAndHear">
     <desc>Ef þessi bóti notar sjón eða heyrn, sýnir þessi stilling hvaða aðra bóta hann getur séð eða heyrt.</desc>
   </helpText>
+  <helpText id="Debug:DrawCurrentPage">
+    <desc>Sýnir virka forritunarblaðið fyrir ofan bótann.</desc>
+  </helpText>
   <helpText id="ShowSensors">
     <desc>Ekki útfært sem stendur.</desc>
   </helpText>
@@ -171,7 +180,7 @@ Stjórnar því hvað þessi bóti getur haft mörg flugskeyti í loftinu í ein
   <helpText id="GlassWalls">
     <desc>Býr til ósýnilegan vegg við allar brúnir heimsins. Þetta kemur í veg fyrir að bótar detti út úr heiminum.
     
-Lofbelgurinn, skýið, þotan, ljósið, diskurinn, vindbelgurinn, hnoðrinn og flugskeytið geta öll farið í gegnum glervegginn.</desc>
+Loftbelgurinn, skýið, þotan, ljósið, diskurinn, vindbelgurinn, hnoðrinn og flugskeytið geta öll farið í gegnum glervegginn.</desc>
   </helpText>
   <helpText id="ChangeHistory">
     <desc>Sýnir feril yfir alla þá sem hafa breytt þessum heimi.</desc>
@@ -181,7 +190,7 @@ Lofbelgurinn, skýið, þotan, ljósið, diskurinn, vindbelgurinn, hnoðrinn og 
     
 Valkosturinn Fastur staður kemur í veg fyrir að myndavélin hreyfist í leiknum. T.d. gagnlegt fyrir leiki þar sem alltaf er horft niður á sjónarsviðið. Taktu eftir að sjónarhornið verður annað á breiðtjaldsskjám.
 
-Valkosturinn Föst fjarlægð heldur myndavélinn í vissri fjarlægð og stefnu frá þeim hlut sem hún er að elta hverju sinni. Þetta getur verið músarbendillinn eða bóti. T.d. gagnlegt í leikjum með mikla hliðarhreyfingu.
+Valkosturinn Föst fjarlægð heldur myndavélinni í vissri fjarlægð og stefnu frá þeim hlut sem hún er að elta hverju sinni. Þetta getur verið músarbendillinn eða bóti. T.d. gagnlegt í leikjum með mikla hliðarhreyfingu.
 
 Valkosturinn Frjáls er það sem er valið sjálfkrafa og leyfir myndavélinni að flakka frjálst nema að forritun bóta segi henni að horfa út úr augum sínum eða elta sig.  Ef fastur staður eða fjarlægð er valin, er &lt;X&gt; hnappurinn notaður til að staðsetja myndavélina.
     </desc>
@@ -191,7 +200,7 @@ Valkosturinn Frjáls er það sem er valið sjálfkrafa og leyfir myndavélinni 
 Ef þú vilt seinna breyta staðnum getur þú ýtt á &lt;x&gt; sem setur þig í snið þar sem þú getur stillt myndavélinni upp eins og þú vilt.</desc>
   </helpText>
   <helpText id="CameraSpringStrength">
-    <desc>Stjórnar því hve sterklega myndavélin sveiflast til svo hún geti fylgt eftir hlut sem stjórnað af notanda. </desc>
+    <desc>Stjórnar því hve sterklega myndavélin sveiflast til svo hún geti fylgt eftir hlut sem notandi stjórnar. </desc>
   </helpText>
   <helpText id="ShowCompass">
     <desc>Felur áttavitann sem er venjulega neðst í hægra horni skjásins.  Áttavitinn sést alltaf þegar unnið er í heiminum og er aðeins falinn þegar leikurinn er spilaður.</desc>
@@ -230,7 +239,8 @@ Veldu saman himinn og lýsingu til að skapa andrúmsloft fyrir leikinn.</desc>
 Enginn þýðir að leikurinn hefst formálalaust án inngangs.
 Heiti heimsins sýnir heiti heimsins í 3 sekúndur áður en leikurinn sjálfur byrjar.
 Lýsing heimsins sýnir heiti og lýsingu heimsins og segir notandanum að ýta á &lt;a&gt; til að byrja að spila.  Þetta notar lýsinguna sem var gefin þegar leikurinn var vistaður.
-Niðurtalning telur niður 3-2-1 áður en leikurinn sjálfur byrjar.  Þetta hentar vel fyrir kappleiki.</desc>
+Niðurtalning telur niður 3-2-1 áður en leikurinn sjálfur byrjar.  Þetta hentar vel fyrir kappleiki.
+Lýsing ásamt niðurtalningu sýnir lýsingu heimsins og telur síðan niður.</desc>
   </helpText>
   <helpText id="Debug:PathFollowing">
     <desc>Þegar hlutir fylgja slóðum, sýnir þessi stilling að hvaða vegpunkti hluturinn er að hreyfast. Leið hlutarins er sýnd með grönnum línum í sama lit og hluturinn.</desc>
@@ -240,6 +250,9 @@ Niðurtalning telur niður 3-2-1 áður en leikurinn sjálfur byrjar.  Þetta he
   </helpText>
   <helpText id="Debug:ShowLinesOfPerception">
     <desc>Ef einhver bóti notar sjón eða heyrn, sýnir þessi stilling með strikum hvaða aðra bóta hann getur séð og heyrt.</desc>
+  </helpText>
+  <helpText id="Debug:ShowCurrentPage">
+    <desc>Sýnir virka forritunarblaðið hjá forrituðum bótum.</desc>
   </helpText>
   <helpText id="TerrainSpeed">
     <desc>Hraðastuðull fyrir breytingar á landi. Smærra er hægvirkara, stærra er hraðvirkara.</desc>
@@ -258,7 +271,6 @@ Niðurtalning telur niður 3-2-1 áður en leikurinn sjálfur byrjar.  Þetta he
 Af: skorið er alls ekki sýnt.
 Hógvært: skorið er sýnt í horninu, en stigagjöf er ekki sýnd með neinum sérstökum hrifum.
 Áberandi: stigagjöf er sýnd með því að skorið er látið hreyfast frá stað í leiknum og upp í stigatöfluna.
-Textað: Þú getur skrifað texta við skorið.
     </desc>
   </helpText>
 
@@ -278,7 +290,7 @@ Af: skorið verður núllstillt þegar nýja borðinu er hlaðið inn
       Stjórnar því hvernig skjáhnappar eru sýndir.
       Af: hnappurinn sést alls ekki.
       Án texta: Hnappurinn sést en án texta.
-      Með texta: Hnappurinn sést með texta sem auðkennir hann.
+      Textaður: Hnappurinn sést með texta sem auðkennir hann.
     </desc>
   </helpText>
 
@@ -319,32 +331,43 @@ Af: skorið verður núllstillt þegar nýja borðinu er hlaðið inn
   </helpText>
 
   <helpText id="ModalToolMenu">
-    <desc>Þegar tækjastika leikjastýrisins er virk, er bakgrunnurinn venjulega hafður í móðu og það er ekki hægt að færa myndavélina. Ef slökkt er á þessum valkosti verður myndavélin enn virk, en þú verður samt að velja tæki til að geta átt samskipti við heiminn.
+    <desc>Þegar tækjavalmynd leikjastýrisins er virk, er bakgrunnurinn venjulega hafður í móðu og það er ekki hægt að færa myndavélina. Ef slökkt er á þessum valkosti verður myndavélin enn virk, en þú verður samt að velja tæki til að geta átt samskipti við heiminn.
 Að slökkva á þessu þýðir líka að vinstri pinninn verður þá notaður til að stjórna myndavélinni svo þú verður að nota DPad hnappinn eða gikkina til að velja tæki.</desc>
+  </helpText>
+  <helpText id="ButtonIcons">
+    <desc>Velur hnappamyndirnar sem sjást í hjálpinni og vísbendingum á skjánum.
+Eftir stýri sýnir hnappana á stýrinu sem þú notaðir síðast, svo þær breytast þegar þú tekur upp annað stýri.  Xbox sýnir alltaf A, B, X og Y.  PlayStation sýnir alltaf kross, hring, ferning og þríhyrning.
+Hnapparnir virka eins hvort sem er: Kross er A, hringur er B, ferningur er X og þríhyrningur er Y.</desc>
   </helpText>
 
   <helpText id="RestoreDisabledHints">
     <desc>Með þessu verða virkar allar vísbendingar sem þú hefur áður gert óvirkar svo þær munu birtast aftur.</desc>
   </helpText>
+  <helpText id="ShowFramerate">
+    <desc>Þegar kveikt er á þessu sést rammatíðnin (FPS) neðst í vinstra horni skjásins.</desc>
+  </helpText>
 
   <helpText id="HelpOverlayAmount">
     <desc>Stjórnar hve mikill hjálpartexti er sýndur efst til vinstri á skjánum.</desc>
   </helpText>
+  <helpText id="Language">
+    <desc>Stjórnar því hvaða tungumál er notað.  Þýðingar Kodu eru unnar af samfélaginu okkar.  Ef þú vilt hjálpa til við að þýða Kodu á þitt tungumál, sendu þá tölvupóst á KoduSupport@microsoft.com til að fá nánari upplýsingar.</desc>
+  </helpText>
   
   <helpText id="InvertYAxis">
-    <desc>Snýr við virkni pinnans svo bótinn færist niður í stað upp niður ef ýtt er á pinnann.</desc>
+    <desc>Þegar pinnanum er ýtt upp fer bótinn niður.</desc>
   </helpText>
 
   <helpText id="InvertXAxis">
-    <desc>Snýr við virkni pinnans svo bótinn snýr til hægri í stað vinstri ef ýtt er á pinnann.</desc>
+    <desc>Þegar pinnanum er ýtt til vinstri snýr bótinn til hægri.</desc>
   </helpText>
 
   <helpText id="InvertCamY">
-    <desc>Snýr við virkni pinnans svo myndavélin beinist upp í stað niður á við ef ýtt er á pinnann.</desc>
+    <desc>Þegar pinnanum er ýtt fram beinist myndavélin upp.</desc>
   </helpText>
 
   <helpText id="InvertCamX">
-    <desc>Snýr við virkni pinnans svo myndavélin beinist til hægri í stað vinstri ef ýtt er á pinnann.</desc>
+    <desc>Þegar pinnanum er ýtt til vinstri snýst myndavélin til hægri.</desc>
   </helpText>
 
   <helpText id="NearByDistance">

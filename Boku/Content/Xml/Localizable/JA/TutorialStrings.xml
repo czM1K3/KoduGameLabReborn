@@ -5,44 +5,54 @@
 
     <!--  To HomeMenu, yes you can get here from anywhere -->
     <Crumb id="HomeMenu0">
-      <gamepadText>Press &lt;start&gt; to go to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to go to the Home Menu.</mouseText>
+      <gamepadText>&lt;start&gt;をおしてホームメニューへ行こう。</gamepadText>
+      <mouseText>[esc]をおしてホームメニューへ行こう。</mouseText>
+      <touchText>画面の下をタップしてホームメニューへ行こう。</touchText>
     </Crumb>
 
 
 
     <!--  From InGame  -->
     <Crumb id="MouseCameraMove0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>
+      <gamepadText>&lt;back&gt;をおしてかいぞうモードへ。</gamepadText>
+      <mouseText>[esc]をおしてかいぞうモードへ。</mouseText>
+      <touchText>画面の下をタップしてかいぞうモードへ。</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove0">
+      <gamepadText>&lt;back&gt;をおしてかいぞうモードへ。</gamepadText>
+      <mouseText>[esc]をおしてかいぞうモードへ。</mouseText>
+      <touchText>画面の下をタップしてかいぞうモードへ。</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject0">
-      <gamepadText>Press &lt;back&gt; to go to Edit mode.</gamepadText>
-      <mouseText>Press [esc] to go to Edit mode.</mouseText>
-      <touchText>Tap [here] to go to Edit mode.</touchText>    
+      <gamepadText>&lt;back&gt;をおしてかいぞうモードへ。</gamepadText>
+      <mouseText>[esc]をおしてかいぞうモードへ。</mouseText>
+      <touchText>画面の下をタップしてかいぞうモードへ。</touchText>    
     </Crumb>
 
     <!--  From MainMenu  -->
     <Crumb id="InGame0">
-      <gamepadText>Select RESUME and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on RESUME.</mouseText>
+      <gamepadText>「前回の続きをする」をえらんで&lt;a&gt;をおしてね。</gamepadText>
+      <mouseText>「前回の続きをする」をクリックしてね。</mouseText>
+      <touchText>「前回の続きをする」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu0">
-      <gamepadText>Select LOAD WORLD and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on LOAD WORLD.</mouseText>
+      <gamepadText>「ワールドの読みこみ」をえらんで&lt;a&gt;をおしてね。</gamepadText>
+      <mouseText>「ワールドの読みこみ」をクリックしてね。</mouseText>
+      <touchText>「ワールドの読みこみ」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="OptionsMenu0">
-      <gamepadText>Select OPTIONS and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on OPTIONS.</mouseText>
+      <gamepadText>「オプション」をえらんで&lt;a&gt;をおしてね。</gamepadText>
+      <mouseText>「オプション」をクリックしてね。</mouseText>
+      <touchText>「オプション」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="HelpScreens0">
-      <gamepadText>Select HELP and press &lt;a&gt;.</gamepadText>
-      <mouseText>Click on HELP.</mouseText>
+      <gamepadText>「ヘルプ」をえらんで&lt;a&gt;をおしてね。</gamepadText>
+      <mouseText>「ヘルプ」をクリックしてね。</mouseText>
+      <touchText>「ヘルプ」をタップしてね。</touchText>
     </Crumb>
 
     <!--  From SharingHub -->
@@ -51,192 +61,197 @@
 
     <!--  From OptionsMenu  -->
     <Crumb id="MainMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu items to return to the Main Menu.</mouseText>
+      <gamepadText>&lt;b&gt;をおしてメインメニューにもどろう。</gamepadText>
+      <mouseText>[esc]をおすか、メニューの外をクリックしてメインメニューにもどろう。</mouseText>
+      <touchText>[esc]をおすか、メニューの外をタップしてメインメニューにもどろう。</touchText>
     </Crumb>
 
     <!--  From HelpScreens  -->
     <Crumb id="MainMenu2">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>&lt;b&gt;をおしてメインメニューにもどろう。</gamepadText>
+      <mouseText>[esc]をおしてメインメニューにもどろう。</mouseText>
+      <tapText>左下をタップしてメインメニューにもどろう。</tapText>
     </Crumb>
 
     <!--  From LoadLevelMenu  -->
     <Crumb id="Unknown0">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
+      <gamepadText>&lt;b&gt;をおしてメインメニューにもどろう。</gamepadText>
       <mouseText>
-        Click on green arrows to scroll, click on game tile to choose game.
-        Use [leftarrow][rightarrow] to scroll, press [enter] to choose game.
+        緑の矢印をクリックしてスクロール、ゲームのタイルをクリックしてえらぼう。
+        [leftarrow][rightarrow]でスクロール、[enter]でゲームをえらぶ。
       </mouseText>
+      <touchText>緑の矢印をタップかドラッグでスクロール、ゲームのタイルをタップしてえらぼう。</touchText>
     </Crumb>
 
     <Crumb id="MainMenu3">
-      <gamepadText>Press &lt;b&gt; to return to the Main Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Main Menu.</mouseText>
+      <gamepadText>&lt;b&gt;をおしてメインメニューにもどろう。</gamepadText>
+      <mouseText>[esc]をおしてメインメニューにもどろう。</mouseText>
+      <touchText>[esc]をおしてメインメニューにもどろう。</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu1">
-      <gamepadText>Press &lt;b&gt; to return to the Home Menu.</gamepadText>
-      <mouseText>Press [esc] to return to the Home Menu.</mouseText>
+      <gamepadText>&lt;b&gt;をおしてホームメニューにもどろう。</gamepadText>
+      <mouseText>[esc]をおしてホームメニューにもどろう。</mouseText>
+      <touchText>[esc]をおしてホームメニューにもどろう。</touchText>
     </Crumb>
 
     <!--  ToolMenu from any tool to every other. Gamepad only.  -->
 
     <Crumb id="InGame1">
-      <gamepadText>Use the triggers to choose Play &lt;play&gt;</gamepadText>
+      <gamepadText>トリガーでプレイ&lt;play&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject1">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>トリガーでオブジェクトツール&lt;ObjectEdit&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!-- Lead user through EditObjectFocus to get to Programming -->
     <Crumb id="GamepadEditObjectFocus0">
-      <gamepadText>Press &lt;a&gt; to program objects.</gamepadText>
+      <gamepadText>&lt;a&gt;をおしてオブジェクトをプログラムしよう。</gamepadText>
       <mouseText></mouseText>
-      <touchText>Tap &lt;Kodu&gt; to program objects.</touchText>
+      <touchText>&lt;Kodu&gt;をタップしてオブジェクトをプログラムしよう。</touchText>
     </Crumb>
 
     <!-- Lead user through EditObject to get to Programming -->
     <Crumb id="Programming0">
-      <gamepadText>Use the triggers to choose Object Edit &lt;ObjectEdit&gt;</gamepadText>
+      <gamepadText>トリガーでオブジェクトツール&lt;ObjectEdit&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSmoothLevel0">
-      <gamepadText>Use the triggers to choose the Terrain Smooth/Level tool &lt;terrainsmoothlevel&gt;</gamepadText>
+      <gamepadText>トリガーで平面ツール&lt;terrainsmoothlevel&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainPaint0">
-      <gamepadText>Use the triggers to choose the Terrain Paint tool &lt;terrainpaint&gt;</gamepadText>
+      <gamepadText>トリガーで地面ブラシ&lt;terrainpaint&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainSpikeyHilly0">
-      <gamepadText>Use the triggers to choose the Terrain Spikey/Hilly tool &lt;terrainspikeyhilly&gt;</gamepadText>
+      <gamepadText>トリガーでギザギザツール&lt;terrainspikeyhilly&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuTerrainUpDown0">
-      <gamepadText>Use the triggers to choose the Terrain Raise/Lower tool &lt;terrainUpDown&gt;</gamepadText>
+      <gamepadText>トリガーで上下ツール&lt;terrainUpDown&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWater0">
-      <gamepadText>Use the triggers to choose the Water tool &lt;water&gt;</gamepadText>
+      <gamepadText>トリガーで水ツール&lt;water&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuDeleteObjects0">
-      <gamepadText>Use the triggers to choose Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>トリガーで消しゴムツール&lt;deleteobjects&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuWorldSettings0">
-      <gamepadText>Use the triggers to choose World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>トリガーでワールドのせってい&lt;worldsettings&gt;をえらんでね</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  GamePad Tools, from any tool back to the ToolBar -->
 
     <Crumb id="ToolMenuEditObject2">
-      <gamepadText>Press &lt;back&gt; to go to the Tool Menu.</gamepadText>
+      <gamepadText>&lt;back&gt;をおしてツールメニューへ行こう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject3">
-      <gamepadText>Press &lt;back&gt; to exit.</gamepadText>
+      <gamepadText>&lt;back&gt;をおして終わろう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <!--  Gamepad tools, from toolbar to actual tool  -->
 
     <Crumb id="InGame2">
-      <gamepadText>Press &lt;a&gt; to run your game.</gamepadText>
+      <gamepadText>&lt;a&gt;をおしてゲームを始めよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject0">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>&lt;a&gt;でオブジェクトを足す、プログラムする、かえる。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSmoothLevel0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>&lt;a&gt;で地形をかえよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint0">
-      <gamepadText>Press &lt;a&gt; to add or paint your terrain.</gamepadText>
+      <gamepadText>&lt;a&gt;で地面を足したりぬったりしよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainSpikeyHilly0">
-      <gamepadText>Press &lt;a&gt; to change your terrain.</gamepadText>
+      <gamepadText>&lt;a&gt;で地形をかえよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadEditObject1">
-      <gamepadText>Press &lt;a&gt; to add, program or edit objects.</gamepadText>
+      <gamepadText>&lt;a&gt;でオブジェクトを足す、プログラムする、かえる。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadTerrainUpDown0">
-      <gamepadText>Press &lt;a&gt; to raise and lower your terrain.</gamepadText>
+      <gamepadText>&lt;a&gt;で地形を上げたり下げたりしよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWater0">
-      <gamepadText>Press &lt;a&gt; to add or change water.</gamepadText>
+      <gamepadText>&lt;a&gt;で水を足したりかえたりしよう。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadDeleteObjects0">
-      <gamepadText>Press &lt;a&gt; to use the Delete Objects tool &lt;deleteobjects&gt;</gamepadText>
+      <gamepadText>&lt;a&gt;で消しゴムツール&lt;deleteobjects&gt;を使おう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="GamepadWorldSettings0">
-      <gamepadText>Press &lt;a&gt; to change World Settings &lt;worldsettings&gt;</gamepadText>
+      <gamepadText>&lt;a&gt;でワールドのせってい&lt;worldsettings&gt;をかえよう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     
     <!-- From gamepad tools back to tool menu -->
     <Crumb id="ToolMenuEditObject4">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainPaint1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainUpDown1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSmoothLevel1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuTerrainSpikeyHilly1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuWater1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="ToolMenuDeleteObjects1">
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="InGame3">
       <!-- Shortcut mode to fool the system into thinking that this is the fast way to get into run mode. -->
-      <gamepadText>Press &lt;back&gt; to return to the Tool Menu</gamepadText>
+      <gamepadText>&lt;back&gt;でツールメニューにもどろう</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
@@ -244,210 +259,349 @@
 
     <Crumb id="MousePlay0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>プレイ&lt;play&gt;をクリックしてゲームを始めよう。</mouseText>
+      <touchText>プレイ&lt;play&gt;をタップしてゲームを始めよう。</touchText>
     </Crumb>
     <Crumb id="InGame4">
       <gamepadText></gamepadText>
-      <mouseText>Click on Play &lt;play&gt; to run your game.</mouseText>
-      <touchText>Tap on Play &lt;play&gt; to run your game.</touchText>
+      <mouseText>プレイ&lt;play&gt;をクリックしてゲームを始めよう。</mouseText>
+      <touchText>プレイ&lt;play&gt;をタップしてゲームを始めよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseHome0">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>ホームメニュー&lt;homemenu&gt;をクリックしてね</mouseText>
+      <touchText>ホームメニュー&lt;homemenu&gt;をタップしてね</touchText>
     </Crumb>
 
     <Crumb id="HomeMenu3">
       <gamepadText></gamepadText>
-      <mouseText>Click on Home Menu &lt;homemenu&gt;</mouseText>
-      <touchText>Tap on Home Menu &lt;homemenu&gt;</touchText>
+      <mouseText>ホームメニュー&lt;homemenu&gt;をクリックしてね</mouseText>
+      <touchText>ホームメニュー&lt;homemenu&gt;をタップしてね</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove1">
       <gamepadText></gamepadText>
-      <mouseText>Click on Camera Move &lt;cameramove&gt;</mouseText>
-      <touchText>Tap on Camera Move &lt;cameramove&gt;</touchText>
+      <mouseText>カメラ移動&lt;cameramove&gt;をクリックしてね</mouseText>
+      <touchText>カメラ移動&lt;cameramove&gt;をタップしてね</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</mouseText>
-      <touchText>Tap on the Object Tool &lt;ObjectEdit&gt; in the menu below to add or program objects.</touchText>
+      <mouseText>下のメニューのオブジェクトツール&lt;ObjectEdit&gt;をクリックして、オブジェクトを足したりプログラムしよう。</mouseText>
+      <touchText>下のメニューのオブジェクトツール&lt;ObjectEdit&gt;をタップして、オブジェクトを足したりプログラムしよう。</touchText>
+    </Crumb>
+    <Crumb id="MouseEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>メニューの外をクリックするか[Esc]で、オブジェクトツール&lt;ObjectEdit&gt;にもどろう。</mouseText>
+      <touchText>メニューの外をタップして、オブジェクトツール&lt;ObjectEdit&gt;にもどろう。</touchText>
     </Crumb>
 
     <Crumb id="MousePaths0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</mouseText>
-      <touchText>Tap on the Paths Tool &lt;paths&gt; in the menu below to add or edit paths.</touchText>
+      <mouseText>下のメニューの道すじツール&lt;paths&gt;をクリックして、道すじを足したりかえたりしよう。</mouseText>
+      <touchText>下のメニューの道すじツール&lt;paths&gt;をタップして、道すじを足したりかえたりしよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</mouseText>
-      <touchText>Tap on the Terrain Tool &lt;terrainpaint&gt; in the menu below to add or paint terrain.</touchText>
+      <mouseText>下のメニューの地面ブラシ&lt;terrainpaint&gt;をクリックして、地面を足したりぬったりしよう。</mouseText>
+      <touchText>下のメニューの地面ブラシ&lt;terrainpaint&gt;をタップして、地面を足したりぬったりしよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainUpDown0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain UpDown Tool &lt;terrainUpDown&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>下のメニューの上下ツール&lt;terrainUpDown&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューの上下ツール&lt;terrainUpDown&gt;をタップして、地形をかえよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSmoothLevel0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Smooth/Level Tool &lt;terrainsmoothlevel&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>下のメニューの平面ツール&lt;terrainsmoothlevel&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューの平面ツール&lt;terrainsmoothlevel&gt;をタップして、地形をかえよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainSpikeyHilly0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</mouseText>
-      <touchText>Tap on the Terrain Spikey/Hilly Tool &lt;terrainspikeyhilly&gt; in the menu below to modify your terrain.</touchText>
+      <mouseText>下のメニューのギザギザツール&lt;terrainspikeyhilly&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューのギザギザツール&lt;terrainspikeyhilly&gt;をタップして、地形をかえよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseWater0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Water Tool &lt;water&gt; in the menu below to add or change water.</mouseText>
-      <touchText>Tap on the Water Tool &lt;water&gt; in the menu below to add or change water.</touchText>
+      <mouseText>下のメニューの水ツール&lt;water&gt;をクリックして、水を足したりかえたりしよう。</mouseText>
+      <touchText>下のメニューの水ツール&lt;water&gt;をタップして、水を足したりかえたりしよう。</touchText>
     </Crumb>
 
     <Crumb id="MouseDeleteObjects0">
       <gamepadText></gamepadText>
-      <mouseText>Click on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</mouseText>
-      <touchText>Tap on the Delete Objects Tool &lt;deleteobjects&gt; in the menu below to quickly remove objects from your world.</touchText>
+      <mouseText>下のメニューの消しゴムツール&lt;deleteobjects&gt;をクリックして、ワールドのオブジェクトをすばやく消そう。</mouseText>
+      <touchText>下のメニューの消しゴムツール&lt;deleteobjects&gt;をタップして、ワールドのオブジェクトをすばやく消そう。</touchText>
     </Crumb>
 
     <Crumb id="MouseWorldSettings0">
       <gamepadText></gamepadText>
-      <mouseText>Click on World Settings &lt;worldsettings&gt; in the menu below.</mouseText>
-      <touchText>Tap on World Settings &lt;worldsettings&gt; in the menu below.</touchText>
+      <mouseText>下のメニューのワールドのせってい&lt;worldsettings&gt;をクリックしてね。</mouseText>
+      <touchText>下のメニューのワールドのせってい&lt;worldsettings&gt;をタップしてね。</touchText>
+    </Crumb>
+    <Crumb id="TouchPlay0">
+      <gamepadText></gamepadText>
+      <mouseText>プレイ&lt;play&gt;をクリックしてゲームを始めよう。</mouseText>
+      <touchText>プレイ&lt;play&gt;をタップしてゲームを始めよう。</touchText>
+    </Crumb>
+    <Crumb id="InGame5">
+      <gamepadText></gamepadText>
+      <mouseText>プレイ&lt;play&gt;をクリックしてゲームを始めよう。</mouseText>
+      <touchText>プレイ&lt;play&gt;をタップしてゲームを始めよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchHome0">
+      <gamepadText></gamepadText>
+      <mouseText>ホームメニュー&lt;homemenu&gt;をクリックしてね</mouseText>
+      <touchText>ホームメニュー&lt;homemenu&gt;をタップしてね</touchText>
+    </Crumb>
+    <Crumb id="HomeMenu4">
+      <gamepadText></gamepadText>
+      <mouseText>ホームメニュー&lt;homemenu&gt;をクリックしてね</mouseText>
+      <touchText>ホームメニュー&lt;homemenu&gt;をタップしてね</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove1">
+      <gamepadText></gamepadText>
+      <mouseText>カメラ移動&lt;cameramove&gt;をクリックしてね</mouseText>
+      <touchText>カメラ移動&lt;cameramove&gt;をタップしてね</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューのオブジェクトツール&lt;ObjectEdit&gt;をクリックして、オブジェクトを足したりプログラムしよう。</mouseText>
+      <touchText>下のメニューのオブジェクトツール&lt;ObjectEdit&gt;をタップして、オブジェクトを足したりプログラムしよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject1">
+      <gamepadText></gamepadText>
+      <mouseText>メニューの外をクリックするか[Esc]で、オブジェクトツール&lt;ObjectEdit&gt;にもどろう。</mouseText>
+      <touchText>メニューの外をタップして、オブジェクトツール&lt;ObjectEdit&gt;にもどろう。</touchText>
+    </Crumb>
+    <Crumb id="TouchPaths0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの道すじツール&lt;paths&gt;をクリックして、道すじを足したりかえたりしよう。</mouseText>
+      <touchText>下のメニューの道すじツール&lt;paths&gt;をタップして、道すじを足したりかえたりしよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの地面ブラシ&lt;terrainpaint&gt;をクリックして、地面を足したりぬったりしよう。</mouseText>
+      <touchText>下のメニューの地面ブラシ&lt;terrainpaint&gt;をタップして、地面を足したりぬったりしよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainUpDown0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの上下ツール&lt;terrainUpDown&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューの上下ツール&lt;terrainUpDown&gt;をタップして、地形をかえよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSmoothLevel0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの平面ツール&lt;terrainsmoothlevel&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューの平面ツール&lt;terrainsmoothlevel&gt;をタップして、地形をかえよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainSpikeyHilly0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューのギザギザツール&lt;terrainspikeyhilly&gt;をクリックして、地形をかえよう。</mouseText>
+      <touchText>下のメニューのギザギザツール&lt;terrainspikeyhilly&gt;をタップして、地形をかえよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchWater0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの水ツール&lt;water&gt;をクリックして、水を足したりかえたりしよう。</mouseText>
+      <touchText>下のメニューの水ツール&lt;water&gt;をタップして、水を足したりかえたりしよう。</touchText>
+    </Crumb>
+    <Crumb id="TouchDeleteObjects0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューの消しゴムツール&lt;deleteobjects&gt;をクリックして、ワールドのオブジェクトをすばやく消そう。</mouseText>
+      <touchText>下のメニューの消しゴムツール&lt;deleteobjects&gt;をタップして、ワールドのオブジェクトをすばやく消そう。</touchText>
+    </Crumb>
+    <Crumb id="TouchWorldSettings0">
+      <gamepadText></gamepadText>
+      <mouseText>下のメニューのワールドのせってい&lt;worldsettings&gt;をクリックしてね。</mouseText>
+      <touchText>下のメニューのワールドのせってい&lt;worldsettings&gt;をタップしてね。</touchText>
     </Crumb>
 
     <!--  Into pickers  -->
 
     <Crumb id="MaterialPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new material.</gamepadText>
-      <mouseText>Click on the material picker icon &lt;materialtype&gt; above the tool icon to select a new material.</mouseText>
+      <gamepadText>&lt;y&gt;で新しいマテリアルをえらぼう。</gamepadText>
+      <mouseText>ツールの上のマテリアルえらびアイコン&lt;materialtype&gt;をクリックして、新しいマテリアルをえらぼう。</mouseText>
+      <touchText>ツールの上のマテリアルえらびアイコン&lt;materialtype&gt;をタップして、新しいマテリアルをえらぼう。</touchText>
     </Crumb>
 
     <Crumb id="BrushPicker0">
-      <gamepadText>Press &lt;x&gt; to select a new brush.</gamepadText>
-      <mouseText>Click on the brush picker icon &lt;brushtype&gt; above the tool icon to select a new brush.</mouseText>
+      <gamepadText>&lt;x&gt;で新しいブラシをえらぼう。</gamepadText>
+      <mouseText>ツールの上のブラシえらびアイコン&lt;brushtype&gt;をクリックして、新しいブラシをえらぼう。</mouseText>
+      <touchText>ツールの上のブラシえらびアイコン&lt;brushtype&gt;をタップして、新しいブラシをえらぼう。</touchText>
     </Crumb>
 
     <Crumb id="WaterPicker0">
-      <gamepadText>Press &lt;y&gt; to select a new water color.</gamepadText>
-      <mouseText>Click on the water picker icon &lt;watertype&gt; above the tool icon to select a new water color.</mouseText>
+      <gamepadText>&lt;y&gt;で新しい水の色をえらぼう。</gamepadText>
+      <mouseText>ツールの上の水えらびアイコン&lt;watertype&gt;をクリックして、新しい水の色をえらぼう。</mouseText>
+      <touchText>ツールの上の水えらびアイコン&lt;watertype&gt;をタップして、新しい水の色をえらぼう。</touchText>
     </Crumb>
 
     <!--  Out of pickers  -->
 
     <Crumb id="MouseTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーでマテリアルをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でマテリアルをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでマテリアルをえらんで、タップでけってい。</touchText>
     </Crumb>
 
     <Crumb id="MouseWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーで水をえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]で水をえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグで水をえらんで、タップでけってい。</touchText>
     </Crumb>
 
     <Crumb id="MouseTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーでブラシをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でブラシをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでブラシをえらんで、タップでけってい。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint1">
+      <gamepadText>トリガーでマテリアルをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でマテリアルをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでマテリアルをえらんで、タップでけってい。</touchText>
+    </Crumb>
+    <Crumb id="TouchWater1">
+      <gamepadText>トリガーで水をえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]で水をえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグで水をえらんで、タップでけってい。</touchText>
+    </Crumb>
+    <Crumb id="TouchTerrainPaint2">
+      <gamepadText>トリガーでブラシをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でブラシをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでブラシをえらんで、タップでけってい。</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint1">
-      <gamepadText>Use triggers to choose material and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose material, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーでマテリアルをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でマテリアルをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでマテリアルをえらんで、タップでけってい。</touchText>
     </Crumb>
 
     <Crumb id="GamepadWater1">
-      <gamepadText>Use triggers to choose water and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose water, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーで水をえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]で水をえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグで水をえらんで、タップでけってい。</touchText>
     </Crumb>
 
     <Crumb id="GamepadTerrainPaint2">
-      <gamepadText>Use triggers to choose brush and press &lt;a&gt; to select.</gamepadText>
-      <mouseText>Use [leftarrow][rightarrow] to choose brush, press [enter] or click to select.</mouseText>
+      <gamepadText>トリガーでブラシをえらんで&lt;a&gt;でけってい。</gamepadText>
+      <mouseText>[leftarrow][rightarrow]でブラシをえらんで、[enter]かクリックでけってい。</mouseText>
+      <touchText>ドラッグでブラシをえらんで、タップでけってい。</touchText>
     </Crumb>
 
 
 
     <Crumb id="ToolMenuEditObject5">
-      <gamepadText>Press &lt;b&gt; to exit.</gamepadText>
-      <mouseText>Press [esc] or click off of the menu.</mouseText>
+      <gamepadText>&lt;b&gt;をおして終わろう。</gamepadText>
+      <mouseText>[esc]をおすか、メニューの外をクリックしてね。</mouseText>
+      <touchText>[esc]をおすか、メニューの外をタップしてね。</touchText>
     </Crumb>
 
     <!-- From HomeMenu -->
 
     <Crumb id="MainMenu5">
-      <gamepadText>Select Main Menu.</gamepadText>
-      <mouseText>Click on Main Menu.</mouseText>
+      <gamepadText>「メインメニュー」をえらんでね。</gamepadText>
+      <mouseText>「メインメニュー」をクリックしてね。</mouseText>
+      <touchText>「メインメニュー」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="InGame6">
-      <gamepadText>Select Restart World.</gamepadText>
-      <mouseText>Click on Restart World.</mouseText>
+      <gamepadText>「もう1回遊ぶ」をえらんでね。</gamepadText>
+      <mouseText>「もう1回遊ぶ」をクリックしてね。</mouseText>
+      <touchText>「もう1回遊ぶ」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="ToolMenuEditObject6">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>「ワールドをかいぞう」をえらんでね。</gamepadText>
+      <mouseText>「ワールドをかいぞう」をクリックしてね。</mouseText>
+      <touchText>「ワールドをかいぞう」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="MouseCameraMove2">
-      <gamepadText>Select Edit World.</gamepadText>
-      <mouseText>Click on Edit World.</mouseText>
+      <gamepadText>「ワールドをかいぞう」をえらんでね。</gamepadText>
+      <mouseText>「ワールドをかいぞう」をクリックしてね。</mouseText>
+      <touchText>「ワールドをかいぞう」をタップしてね。</touchText>
+    </Crumb>
+    <Crumb id="TouchCameraMove2">
+      <gamepadText>「ワールドをかいぞう」をえらんでね。</gamepadText>
+      <mouseText>「ワールドをかいぞう」をクリックしてね。</mouseText>
+      <touchText>「ワールドをかいぞう」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="LoadLevelMenu1">
-      <gamepadText>Select Load World.</gamepadText>
-      <mouseText>Click on Load World.</mouseText>
+      <gamepadText>「ワールドを読みこむ」をえらんでね。</gamepadText>
+      <mouseText>「ワールドを読みこむ」をクリックしてね。</mouseText>
+      <touchText>「ワールドを読みこむ」をタップしてね。</touchText>
     </Crumb>
 
     <!-- Into Add Item -->
     <Crumb id="AddItem0">
-      <gamepadText>Move the cursor to where you want to add a new object and press &lt;a&gt;.</gamepadText>
-      <mouseText>Left click &lt;leftmouse&gt; anywhere on the ground to add a new object.</mouseText>
+      <gamepadText>オブジェクトを足したい場所にカーソルを動かして&lt;a&gt;をおしてね。</gamepadText>
+      <mouseText>地面を左クリック&lt;leftmouse&gt;して、新しいオブジェクトを足そう。</mouseText>
+      <touchText>地面をダブルタップして、新しいオブジェクトを足そう。</touchText>
     </Crumb>
 
     <!-- From mouse world settings -->
     <Crumb id="MouseCameraMove3">
       <gamepadText></gamepadText>
-      <mouseText>Press [esc] to return to the tool menu.</mouseText>
+      <mouseText>[esc]でツールメニューにもどろう。</mouseText>
+    </Crumb>
+    <Crumb id="TouchCameraMove3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>[esc]をおすか、メニューの外をタップしてツールメニューにもどろう。</touchText>
     </Crumb>
 
     <!-- To and From Programming -->
     <Crumb id="Programming1">
-      <gamepadText>Press &lt;B&gt; to go back.</gamepadText>
-      <mouseText>Press [esc] to go back.</mouseText>
+      <gamepadText>&lt;B&gt;でもどる。</gamepadText>
+      <mouseText>[esc]でもどる。</mouseText>
+      <touchText>背景をタップするか[esc]でもどる。</touchText>
     </Crumb>
 
     <Crumb id="GamepadEditObjectFocus1">
-      <gamepadText>Move the cursor to the character.</gamepadText>
+      <gamepadText>カーソルをキャラクターに合わせてね。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
     <Crumb id="GamepadEditObject2">
-      <gamepadText>Move the cursor to an empty space.</gamepadText>
+      <gamepadText>カーソルを何もない場所に動かしてね。</gamepadText>
       <mouseText></mouseText>
     </Crumb>
 
     <Crumb id="Programming2">
-      <gamepadText>Press &lt;Y&gt; to enter Programming.</gamepadText>
-      <mouseText>Right click on the character and select Program.</mouseText>
-      <touchText>Double tap the object and select Program.</touchText>
+      <gamepadText>&lt;Y&gt;でプログラムを始めよう。</gamepadText>
+      <mouseText>キャラクターを右クリックして「プログラム」をえらんでね。</mouseText>
+      <touchText>オブジェクトをダブルタップして「プログラム」をえらんでね。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditMenu0">
+      <gamepadText>&lt;Y&gt;でプログラムを始めよう。</gamepadText>
+      <mouseText>キャラクターを右クリックして「プログラム」をえらんでね。</mouseText>
+      <touchText>オブジェクトをダブルタップして「プログラム」をえらんでね。</touchText>
+    </Crumb>
+    <Crumb id="Programming3">
+      <gamepadText></gamepadText>
+      <mouseText></mouseText>
+      <touchText>「プログラム」をタップしてね。</touchText>
     </Crumb>
 
     <Crumb id="MouseEditObject2">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>&lt;B&gt;でとじて、編集メニューにもどる。</gamepadText>
+      <mouseText>[esc]で編集メニューにもどる。</mouseText>
+      <touchText>[esc]で編集メニューにもどる。</touchText>
+    </Crumb>
+    <Crumb id="TouchEditObject2">
+      <gamepadText>&lt;B&gt;でとじて、編集メニューにもどる。</gamepadText>
+      <mouseText>[esc]で編集メニューにもどる。</mouseText>
+      <touchText>背景をタップするか[esc]で編集メニューにもどる。</touchText>
     </Crumb>
     <Crumb id="GamepadEditObject3">
-      <gamepadText>Press &lt;B&gt; to go close and go back to the Edit Menu.</gamepadText>
-      <mouseText>Press [esc] to go back to the Edit Menu.</mouseText>
+      <gamepadText>&lt;B&gt;でとじて、編集メニューにもどる。</gamepadText>
+      <mouseText>[esc]で編集メニューにもどる。</mouseText>
+      <touchText>[esc]で編集メニューにもどる。</touchText>
     </Crumb>
 
 

@@ -4,7 +4,7 @@
     <keyboard label="lyklaborð">Bregðast við tilteknum lykli eða lyklum lyklaborðs.</keyboard>
     <mouse label="mús">Bregðast við inntaki frá mús.</mouse>
     <touch label="snerta">Bregðast við snertingu.</touch>
-    <eyes label="sjá">Bregðast við því að sjá hlut, skilgreint ef vill út frá gerð og lit hlutar. Hæðir og veggir geta hindrað sjón ef sjónlínusían (SLSÍA) er notuð.</eyes>
+    <eyes label="sjá">Bregðast við því að sjá hlut, skilgreint ef vill út frá gerð og lit hlutar. Hæðir og veggir geta hindrað sjón ef sjónlínusían er notuð.</eyes>
     <ears label="heyra">Bregðast við því að heyra í hlut, skilgreint ef vill út frá gerð og tegund hljóðs. Heyrn virkar í gegnum veggi.</ears>
     <bumpers label="rekst á">Bregðast við því að rekast á hlut, skilgreint ef vill út frá gerð hlutar, lit, o.fl.</bumpers>
     <timer label="tími">Bregðast við fjölda sekúndna sem líða. Notaðu fleiri tölur til að fá tiltekinn tíma.</timer>
@@ -15,20 +15,25 @@
     <held label="haldið af">Bregðast við því að vera tekinn upp af öðrum hlut.</held>
     <terrain label="á landi">Bregðast við mismunandi gerðum lands.</terrain>
     <water label="á vatni">Bregðast við mismunandi gerðum vatns.</water>
+    <path label="á slóð">Bregðast við þegar verið er á vegi eða girðingu.</path>
     <beamed label="geisli">Bregðast við því að leysigeisla var beint að Mars steintegund.</beamed>
     <inspected label="skoðun">Bregðast við því að Mars steintegund hefur verið skoðuð.</inspected>
     <scanned label="skönnun">Bregðast við því að óþekkt steintegund hefur verið skönnuð til að greina hana.</scanned>
-    <endofpath label="endi slóðar">Bregðast við því að hafa náð enda slóðar</endofpath>
+    <endofpath label="endi slóðar">Bregðast við því að hafa náð enda slóðar.</endofpath>
+    <endofpathnonmover label="endi slóðar">Bregðast við þegar annar hlutur nær enda slóðar.</endofpathnonmover>
     <always label="alltaf">Endurtaka valda aðgerð aftur og aftur.</always>
   </sensor>
   <filter>
     <nothing />
+    <named label="">Bregðast við hvaða hlut sem ber nafnið</named>
     <boku label="kodu">Kodu er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun.</boku>
     <bokubot label="kodu">Kodu er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun.</bokubot>
     <anything label="eitthvað" />
-    <me label="mig" />
+    <dead label="rotaður">Bregðast við rotuðum hlutum.</dead>
+    <squashed label="kraminn">Bregðast við krömdum hlutum.</squashed>
+    <me label="mig">Athuga aðeins bótann sem keyrir þetta forrit.</me>
     <said label="sagði">Hlusta eftir að annar hlutur segi eitthvað. Skrifaðu það sem á að hlusta eftir.</said>
-    <countnone label="ekkert">Bregðast við ef ekkert sést sem passar við lýsinguna.Til dæmis, Sjá - Blátt - Ekkert mun bregðast við ef ekkert blátt er sýnilegt.</countnone>
+    <countnone label="ekkert">Bregðast við ef ekkert sést sem passar við lýsinguna. Til dæmis, Sjá - Blátt - Ekkert mun bregðast við ef ekkert blátt er sýnilegt.</countnone>
     <starfish label="krossfiskur">Bregðast við krossfiski.</starfish>
     <clam label="skel">Bregðast við skel.</clam>
     <seagrass label="sægras">Bregðast við sægrasi.</seagrass>
@@ -37,7 +42,7 @@
     <lilypadsingle label="vatnalilja">Bregðast við vatnalilju.</lilypadsingle>
     <flyfish label="flugfiskur">Flugfiskur er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun.</flyfish>
     <jet label="þota">Þota er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun.</jet>
-    <light label="ljós">Ljós er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun. Það lýsir líka upp aðra hluti. En þú getur aðeins haft fjögur.</light>
+    <light label="ljós">Ljós er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun. Það lýsir líka upp aðra hluti. En þú getur aðeins haft átta.</light>
     <fan label="vifta">Bregðast við viftu.</fan>
     <octopus label="kolkrabbi">Bregðast við kolkrabba.</octopus>
     <fastbot label="hjól">Hjól er hlutur sem þú getur bætt í leiki og er með forritanlega hegðun.</fastbot>
@@ -57,6 +62,7 @@
     <stickboy label="pinni">Bregðast við pinna.</stickboy>
     <drum label="tromma">Bregðast við trommu.</drum>
     <mine label="sprengja">Bregðast við sprengju.</mine>
+    <missile label="flugskeyti">Bregðast við flugskeyti.</missile>
     <cloud label="ský">Bregðast við skýi.</cloud>
     <swimfish label="fiskur">Bregðast við fiski.</swimfish>
     <floatbot label="skip">Bregðast við skipi.</floatbot>
@@ -91,7 +97,7 @@
     <Grey label="grátt">Bregðast við einhverju gráu.</Grey>
     <white label="hvítt">Bregðast við einhverju hvítu.</white>
     <red label="rautt">Bregðast við einhverju rauðu.</red>
-    <orange label="appelsín">Bregðast við einhverju appelsínugulu.</orange>
+    <orange label="appelsínugult">Bregðast við einhverju appelsínugulu.</orange>
     <yellow label="gult">Bregðast við einhverju gulu.</yellow>
     <green label="grænt">Bregðast við einhverju grænu.</green>
     <blue label="blátt">Bregðast við einhverju bláu.</blue>
@@ -132,14 +138,14 @@
     <closeby label="nálægt">Bregðast aðeins við nálægum hlutum.  Hunsa fjarlæga hluti.</closeby>
     <faraway label="fjarlægt">Bregðast aðeins við hlutum sem eru fjarlægir.</faraway>
 
-    <infront label="framan við">Bregðast aðeins við hlutum sem er framan við.</infront>
-    <behind label="aftan við">Bregðast aðeins við hlutum sem eru aftan við.</behind>
+    <infront label="framan við">Bregðast aðeins við hlutum sem eru fyrir framan bótann.</infront>
+    <behind label="aftan við">Bregðast aðeins við hlutum sem eru fyrir aftan bótann.</behind>
     <toleft label="til vinstri">Bregðast aðeins við hlutum til vinstri.</toleft>
     <toright label="til hægri">Bregðast aðeins við hlutum til hægri.</toright>
     <over label="ofar">Bregðast aðeins við hlutum sem eru ofar.</over>
     <under label="neðar">Bregðast aðeins við hlutum sem eru neðar.</under>
 
-    <lineofsight label="SLSÍA">Nemi fyrir að yfirborð og veggir skyggi á.</lineofsight>
+    <lineofsight label="sjónlína">Land og veggir skyggja á nemann.</lineofsight>
 
     <countfew label="fáir">Bregðast við þegar fáir hlutir sjást.</countfew>
     <countmany label="margir">Bregðast aðeins við þegar margir hlutir sjást.</countmany>
@@ -155,6 +161,8 @@
     <righttrigger label="h gikkur">Bregðast við hægri gikki á stýri.</righttrigger>
     <lefttrigger_analog label="v gikkur">Bregðast við vinstri gikki á stýri.</lefttrigger_analog>
     <righttrigger_analog label="h gikkur">Bregðast við hægri gikki á stýri.</righttrigger_analog>
+    <strongly label="sterkt">Nema sterkt merki eða hátt gildi.</strongly>
+    <weakly label="veikt">Nema veikt merki eða lágt gildi.</weakly>
     <mouse>
       <button>
         <left label="vinstri">Bregðast við vinstri músarhnappi.</left>
@@ -165,11 +173,11 @@
     </mouse>
     <touch>
       <gesture>
-        <touching label="snerting">Bregðast við virkri snertibendingu (gesture).</touching>
-        <tap label="slá">Bregðast við snertibendingunni slá (tap).</tap>
-        <rotate label="snúa">Bregðast við snertibendingunni snúa (rotate).</rotate>
-        <swipe label="sópa">Bregðast við snertibendingunni sópa (swipe).</swipe>
-        <slide label="strjúka">Bregðast við snertibendingunni strjúka (slide).</slide>
+        <touching label="snerting">Bregðast við virkri snertingu (snertiskjár).</touching>
+        <tap label="slá">Bregðast við snertibendingunni slá (snertiskjár).</tap>
+        <rotate label="snúa">Bregðast við snertibendingunni snúa (snertiskjár).</rotate>
+        <swipe label="sópa">Bregðast við snertibendingunni sópa (snertiskjár).</swipe>
+        <slide label="strjúka">Bregðast við snertibendingunni strjúka (snertiskjár).</slide>
       </gesture>
 
       <guiButton>
@@ -285,6 +293,7 @@
     <player4 label="spilari 4">Bregðast aðeins við stýri Spilara 4. Sjálfgefið er brugðist við öllum.</player4>
     <terrain label="gerð">Bregðast við tiltekinni gerð lands.</terrain>
     <water label="gerð">Bregðast við tiltekinni gerð vatns.</water>
+    <eighthsecond label="sekúnda">1/8 úr sekúndu. Notaðu fleiri saman til að fá tiltekinn tíma.</eighthsecond>
     <quartersecond label="sekúnda">1/4 úr sekúndu. Notaðu fleiri saman til að fá tiltekinn tíma.</quartersecond>
     <_01second label="sekúnda">1 sekúnda. Notaðu fleiri en eina flögu til að fá tiltekinn tíma samanlagt.</_01second>
     <_02seconds label="sekúndur">2 sekúndur. Notaðu fleiri en eina flögu til að fá tiltekinn tíma samanlagt.</_02seconds>
@@ -305,7 +314,8 @@
     <_020points label="stig">20 stig. Notaðu fleiri en eina flögu til að fá hærri tölu samanlagt.</_020points>
     <_050points label="stig">50 stig. Notaðu fleiri en eina flögu til að fá hærri tölu samanlagt.</_050points>
     <_100points label="stig">100 stig. Notaðu fleiri en eina flögu til að fá hærri tölu samanlagt.</_100points>
-    <random label="slembi">Búa til slembitölu með talnaflögum. T.d. býr Random - 5 til slembitölu á milli 0 og 5.</random>
+    <random label="slembi">Búa til slembitölu með talnaflögum. T.d. býr Slembi - 5 til slembitölu á milli 0 og 5.</random>
+    <percent label="prósent">Taka hundraðshluta af annarri tölu.  Til dæmis gefur 50 % Rautt þér helminginn af rauða skorinu.</percent>
     <scorebucket>
       <color>
         <white label="hvítt">Athugar hvít skor, sem eru sjálfgefið sýnd á stigatöflunni. (Farðu í stillingar heims til að breyta.)</white>
@@ -321,60 +331,60 @@
         <brown label="brúnt">Athugar brún skor, sem eru sjálfgefið sýnd á stigatöflunni. (Farðu í stillingar heims til að breyta.)</brown>
       </color>
       <letter>
-        <a label="skor A">Athugar 'A' skorið, sem aldrei er sýnt á stigatöflunni.</a>
-        <b label="skor B">Athugar 'B' skorið, sem aldrei er sýnt á stigatöflunni.</b>
-        <c label="skor C">Athugar 'C' skorið, sem aldrei er sýnt á stigatöflunni.</c>
-        <d label="skor D">Athugar 'D' skorið, sem aldrei er sýnt á stigatöflunni.</d>
-        <e label="skor E">Athugar 'E' skorið, sem aldrei er sýnt á stigatöflunni.</e>
-        <f label="skor F">Athugar 'F' skorið, sem aldrei er sýnt á stigatöflunni.</f>
-        <g label="skor G">Athugar 'G' skorið, sem aldrei er sýnt á stigatöflunni.</g>
-        <h label="skor H">Athugar 'H' skorið, sem aldrei er sýnt á stigatöflunni.</h>
-        <i label="skor I">Athugar 'I' skorið, sem aldrei er sýnt á stigatöflunni.</i>
-        <j label="skor J">Athugar 'J' skorið, sem aldrei er sýnt á stigatöflunni.</j>
-        <k label="skor K">Athugar 'K' skorið, sem aldrei er sýnt á stigatöflunni.</k>
-        <l label="skor L">Athugar 'L' skorið, sem aldrei er sýnt á stigatöflunni.</l>
-        <m label="skor M">Athugar 'M' skorið, sem aldrei er sýnt á stigatöflunni.</m>
-        <n label="skor N">Athugar 'N' skorið, sem aldrei er sýnt á stigatöflunni.</n>
-        <o label="skor O">Athugar 'O' skorið, sem aldrei er sýnt á stigatöflunni.</o>
-        <p label="skor P">Athugar 'P' skorið, sem aldrei er sýnt á stigatöflunni.</p>
-        <q label="skor Q">Athugar 'Q' skorið, sem aldrei er sýnt á stigatöflunni.</q>
-        <r label="skor R">Athugar 'R' skorið, sem aldrei er sýnt á stigatöflunni.</r>
-        <s label="skor S">Athugar 'S' skorið, sem aldrei er sýnt á stigatöflunni.</s>
-        <t label="skor T">Athugar 'T' skorið, sem aldrei er sýnt á stigatöflunni.</t>
-        <u label="skor U">Athugar 'U' skorið, sem aldrei er sýnt á stigatöflunni.</u>
-        <v label="skor V">Athugar 'V' skorið, sem aldrei er sýnt á stigatöflunni.</v>
-        <w label="skor W">Athugar 'W' skorið, sem aldrei er sýnt á stigatöflunni.</w>
-        <x label="skor X">Athugar 'X' skorið, sem aldrei er sýnt á stigatöflunni.</x>
-        <y label="skor Y">Athugar 'Y' skorið, sem aldrei er sýnt á stigatöflunni.</y>
-        <z label="skor Z">Athugar 'Z' skorið, sem aldrei er sýnt á stigatöflunni.</z>
+        <a label="skor A">'A' skorið, sem allir hlutir í heiminum deila.</a>
+        <b label="skor B">'B' skorið, sem allir hlutir í heiminum deila.</b>
+        <c label="skor C">'C' skorið, sem allir hlutir í heiminum deila.</c>
+        <d label="skor D">'D' skorið, sem allir hlutir í heiminum deila.</d>
+        <e label="skor E">'E' skorið, sem allir hlutir í heiminum deila.</e>
+        <f label="skor F">'F' skorið, sem allir hlutir í heiminum deila.</f>
+        <g label="skor G">'G' skorið, sem allir hlutir í heiminum deila.</g>
+        <h label="skor H">'H' skorið, sem allir hlutir í heiminum deila.</h>
+        <i label="skor I">'I' skorið, sem allir hlutir í heiminum deila.</i>
+        <j label="skor J">'J' skorið, sem allir hlutir í heiminum deila.</j>
+        <k label="skor K">'K' skorið, sem allir hlutir í heiminum deila.</k>
+        <l label="skor L">'L' skorið, sem allir hlutir í heiminum deila.</l>
+        <m label="skor M">'M' skorið, sem allir hlutir í heiminum deila.</m>
+        <n label="skor N">'N' skorið, sem allir hlutir í heiminum deila.</n>
+        <o label="skor O">'O' skorið, sem allir hlutir í heiminum deila.</o>
+        <p label="skor P">'P' skorið, sem allir hlutir í heiminum deila.</p>
+        <q label="skor Q">'Q' skorið, sem allir hlutir í heiminum deila.</q>
+        <r label="skor R">'R' skorið, sem allir hlutir í heiminum deila.</r>
+        <s label="skor S">'S' skorið, sem allir hlutir í heiminum deila.</s>
+        <t label="skor T">'T' skorið, sem allir hlutir í heiminum deila.</t>
+        <u label="skor U">'U' skorið, sem allir hlutir í heiminum deila.</u>
+        <v label="skor V">'V' skorið, sem allir hlutir í heiminum deila.</v>
+        <w label="skor W">'W' skorið, sem allir hlutir í heiminum deila.</w>
+        <x label="skor X">'X' skorið, sem allir hlutir í heiminum deila.</x>
+        <y label="skor Y">'Y' skorið, sem allir hlutir í heiminum deila.</y>
+        <z label="skor Z">'Z' skorið, sem allir hlutir í heiminum deila.</z>
       </letter>
       <local>
-        <a label="skor a">The 'a' score, which is private to this character.</a>
-        <b label="skor b">The 'b' score, which is private to this character.</b>
-        <c label="skor c">The 'c' score, which is private to this character.</c>
-        <d label="skor d">The 'd' score, which is private to this character.</d>
-        <e label="skor e">The 'e' score, which is private to this character.</e>
-        <f label="skor f">The 'f' score, which is private to this character.</f>
-        <g label="skor g">The 'g' score, which is private to this character.</g>
-        <h label="skor h">The 'h' score, which is private to this character.</h>
-        <i label="skor i">The 'i' score, which is private to this character.</i>
-        <j label="skor j">The 'j' score, which is private to this character.</j>
-        <k label="skor k">The 'k' score, which is private to this character.</k>
-        <l label="skor l">The 'l' score, which is private to this character.</l>
-        <m label="skor m">The 'm' score, which is private to this character.</m>
-        <n label="skor n">The 'n' score, which is private to this character.</n>
-        <o label="skor o">The 'o' score, which is private to this character.</o>
-        <p label="skor p">The 'p' score, which is private to this character.</p>
-        <q label="skor q">The 'q' score, which is private to this character.</q>
-        <r label="skor r">The 'r' score, which is private to this character.</r>
-        <s label="skor s">The 's' score, which is private to this character.</s>
-        <t label="skor t">The 't' score, which is private to this character.</t>
-        <u label="skor u">The 'u' score, which is private to this character.</u>
-        <v label="skor v">The 'v' score, which is private to this character.</v>
-        <w label="skor w">The 'w' score, which is private to this character.</w>
-        <x label="skor x">The 'x' score, which is private to this character.</x>
-        <y label="skor y">The 'y' score, which is private to this character.</y>
-        <z label="skor z">The 'z' score, which is private to this character.</z>
+        <a label="skor a">'a' skorið, sem þessi hlutur á einn.</a>
+        <b label="skor b">'b' skorið, sem þessi hlutur á einn.</b>
+        <c label="skor c">'c' skorið, sem þessi hlutur á einn.</c>
+        <d label="skor d">'d' skorið, sem þessi hlutur á einn.</d>
+        <e label="skor e">'e' skorið, sem þessi hlutur á einn.</e>
+        <f label="skor f">'f' skorið, sem þessi hlutur á einn.</f>
+        <g label="skor g">'g' skorið, sem þessi hlutur á einn.</g>
+        <h label="skor h">'h' skorið, sem þessi hlutur á einn.</h>
+        <i label="skor i">'i' skorið, sem þessi hlutur á einn.</i>
+        <j label="skor j">'j' skorið, sem þessi hlutur á einn.</j>
+        <k label="skor k">'k' skorið, sem þessi hlutur á einn.</k>
+        <l label="skor l">'l' skorið, sem þessi hlutur á einn.</l>
+        <m label="skor m">'m' skorið, sem þessi hlutur á einn.</m>
+        <n label="skor n">'n' skorið, sem þessi hlutur á einn.</n>
+        <o label="skor o">'o' skorið, sem þessi hlutur á einn.</o>
+        <p label="skor p">'p' skorið, sem þessi hlutur á einn.</p>
+        <q label="skor q">'q' skorið, sem þessi hlutur á einn.</q>
+        <r label="skor r">'r' skorið, sem þessi hlutur á einn.</r>
+        <s label="skor s">'s' skorið, sem þessi hlutur á einn.</s>
+        <t label="skor t">'t' skorið, sem þessi hlutur á einn.</t>
+        <u label="skor u">'u' skorið, sem þessi hlutur á einn.</u>
+        <v label="skor v">'v' skorið, sem þessi hlutur á einn.</v>
+        <w label="skor w">'w' skorið, sem þessi hlutur á einn.</w>
+        <x label="skor x">'x' skorið, sem þessi hlutur á einn.</x>
+        <y label="skor y">'y' skorið, sem þessi hlutur á einn.</y>
+        <z label="skor z">'z' skorið, sem þessi hlutur á einn.</z>
       </local>
     </scorebucket>
     <scoretrigger label="kveikja" />
@@ -384,11 +394,18 @@
     <scorenotequals label="ójafnt">Bregðast við þegar skor er ekki jafnt tiltekinni tölu.</scorenotequals>
     <scoreabove label="yfir">Bregðast við þegar stigin fara upp fyrir vissa tölu.</scoreabove>
     <scorebelow label="undir">Bregðast við þegar stigin fara niður fyrir vissa tölu.</scorebelow>
-    <scoregteq label="&gt;=">Bregðast við þegar skor er jafnt og eða hærra en tiltekin tala.</scoregteq>
-    <scorelteq label="&lt;=">Bregðast við þegar skor er jafnt og eða lægra en tiltekin tala.</scorelteq>
+    <scoregteq label="&gt;=">Bregðast við þegar skor er jafnt eða hærra en tiltekin tala.</scoregteq>
+    <scorelteq label="&lt;=">Bregðast við þegar skor er jafnt eða lægra en tiltekin tala.</scorelteq>
+    <health label="heilsa">Fjöldi heilsustiga sem hluturinn hefur.</health>
     <healthis label="er" />
     <healthabove label="yfir">Bregðast við þegar heilsan fer upp fyrir vissa tölu.</healthabove>
     <healthbelow label="undir">Bregðast við þegar heilsan fer niður fyrir vissa tölu.</healthbelow>
+    <maxhealth label="mesta heilsa">Mesti fjöldi heilsustiga sem hluturinn getur haft.</maxhealth>
+    <settings>
+      <maxhealth label="mesta heilsa">Mesti fjöldi heilsustiga sem hluturinn getur haft.</maxhealth>
+      <blipdamage label="skaði kúlna">Skaðinn sem kúluskot valda.</blipdamage>
+      <missiledamage label="skaði flugskeyta">Skaðinn sem flugskeyti valda.</missiledamage>
+    </settings>
     <direction>
       <up label="upp">Bregðast við þegar leikjapinna er ýtt upp.</up>
       <right label="hægri">Bregðast við þegar leikjapinna er ýtt til hægri.</right>
@@ -397,7 +414,7 @@
       <clockwise label="hægri">Bregðast við snertibendingu sem snýr réttsælis.</clockwise>
       <counterclockwise label="vinstri">Bregðast við snertibendingu sem snýr rangsælis.</counterclockwise>
     </direction>
-    <not label="ekki">Bregðast við þegar WHEN skilyrðið er ekki uppfyllt.</not>
+    <not label="ekki">Bregðast við þegar Þegar-skilyrðið er ekki uppfyllt.</not>
   </filter>
   <selector>
     <closest label="nálægast" />
@@ -472,24 +489,38 @@
     <objectstar label="stjarna">Búa til stjörnu.</objectstar>
     <objectcoin label="peningur">Búa til pening.</objectcoin>
     <objectheart label="hjarta">Búa til hjarta.</objectheart>
+    <percent label="prósent">Taka hundraðshluta af annarri tölu.  Til dæmis gefur 50 % Rautt þér helminginn af rauða skorinu.</percent>
+    <health label="heilsa">Fjöldi heilsustiga sem hluturinn hefur.</health>
+    <maxhealth label="mesta heilsa">Mesti fjöldi heilsustiga sem hluturinn getur haft.</maxhealth>
+    <payloadsquash label="kremja">Kremja markhlutinn.</payloadsquash>
+    <settings>
+      <maxhealth label="mesta heilsa">Mesti fjöldi heilsustiga sem hluturinn getur haft.</maxhealth>
+      <blipdamage label="skaði kúlna">Skaðinn sem kúluskot valda.</blipdamage>
+      <missiledamage label="skaði flugskeyta">Skaðinn sem flugskeyti valda.</missiledamage>
+    </settings>
+    <on label="á">Stilla stöðuna á „á“.</on>
+    <off label="af">Stilla stöðuna á „af“.</off>
+    <frequencyunits>
+      <khz label="kHz">Gildið er tíðni í kílóhertzum.</khz>
+    </frequencyunits>
   </modifier>
   <modifer>
     <objectsoccerball label="bolti">Búa til bolta.</objectsoccerball>
     <objectbullet label="skeyti">Búa til skeyti.</objectbullet>
   </modifer>
   <modifier>
-    <taska label="blað 1">Fara á blað 1.</taska>
-    <taskb label="blað 2">Fara á blað 2.</taskb>
-    <taskc label="blað 3">Fara á blað 3.</taskc>
-    <taskd label="blað 4">Fara á blað 4.</taskd>
-    <taske label="blað 5">Fara á blað 5.</taske>
-    <taskf label="blað 6">Fara á blað 6.</taskf>
-    <taskg label="blað 7">Fara á blað 7.</taskg>
-    <taskh label="blað 8">Fara á blað 8.</taskh>
-    <taski label="blað 9">Fara á blað 9.</taski>
-    <taskj label="blað 10">Fara á blað 10.</taskj>
-    <taskk label="blað 11">Fara á blað 11.</taskk>
-    <taskl label="blað 12">Fara á blað 12.</taskl>
+    <taska label="blað 1">Fara á eða skjóta inn blaði 1.</taska>
+    <taskb label="blað 2">Fara á eða skjóta inn blaði 2.</taskb>
+    <taskc label="blað 3">Fara á eða skjóta inn blaði 3.</taskc>
+    <taskd label="blað 4">Fara á eða skjóta inn blaði 4.</taskd>
+    <taske label="blað 5">Fara á eða skjóta inn blaði 5.</taske>
+    <taskf label="blað 6">Fara á eða skjóta inn blaði 6.</taskf>
+    <taskg label="blað 7">Fara á eða skjóta inn blaði 7.</taskg>
+    <taskh label="blað 8">Fara á eða skjóta inn blaði 8.</taskh>
+    <taski label="blað 9">Fara á eða skjóta inn blaði 9.</taski>
+    <taskj label="blað 10">Fara á eða skjóta inn blaði 10.</taskj>
+    <taskk label="blað 11">Fara á eða skjóta inn blaði 11.</taskk>
+    <taskl label="blað 12">Fara á eða skjóta inn blaði 12.</taskl>
     <expresshappy label="gleði">Sýna gleði.</expresshappy>
     <expresssad label="depurð">Sýna depurð.</expresssad>
     <expressangry label="REIÐI">Sýna reiði.</expressangry>
@@ -509,7 +540,7 @@
     <_020points label="stig">20 stig.  Notaðu fleiri flögur til að fá summu þeirra. Þú getur líka tiltekið lit.</_020points>
     <_050points label="stig">50 stig.  Notaðu fleiri flögur til að fá summu þeirra. Þú getur líka tiltekið lit.</_050points>
     <_100points label="stig">100 stig.  Notaðu fleiri flögur til að fá summu þeirra. Þú getur líka tiltekið lit.</_100points>
-    <random label="slembi">Búa til slembitölu með talnaflögum. T.d. gefur Random - 5 slembitölu á milli 0 og 5.</random>
+    <random label="slembi">Búa til slembitölu með talnaflögum. T.d. gefur Slembi - 5 slembitölu á milli 0 og 5.</random>
     <teama label="lið A" />
     <teamb label="lið B" />
     <payloadzap label="vanka">Vankar markhlutinn í nokkrar sekúndur.</payloadzap>
@@ -520,7 +551,7 @@
     <grey label="grátt" />
     <white label="hvítt" />
     <red label="rautt" />
-    <orange label="appelsín" />
+    <orange label="appelsínugult" />
     <yellow label="gult" />
     <green label="grænt" />
     <blue label="blátt" />
@@ -530,17 +561,17 @@
     <glowoff label="af">Slökkva á allri glóð.</glowoff>
     <colorrandom label="slembi">Velja lit af handahófi.</colorrandom>
     <path>
-      <black label="svart" />
-      <grey label="grátt" />
-      <white label="hvítt" />
-      <red label="rautt" />
-      <orange label="appelsín" />
-      <yellow label="gult" />
-      <green label="grænt" />
-      <blue label="blátt" />
-      <purple label="fjólublátt" />
-      <pink label="bleikt" />
-      <brown label="brúnt" />
+      <black label="svört slóð" />
+      <grey label="grá slóð" />
+      <white label="hvít slóð" />
+      <red label="rauð slóð" />
+      <orange label="appelsínugul slóð" />
+      <yellow label="gul slóð" />
+      <green label="græn slóð" />
+      <blue label="blá slóð" />
+      <purple label="fjólublá slóð" />
+      <pink label="bleik slóð" />
+      <brown label="brún slóð" />
     </path>
     <scorebucket>
       <color>
@@ -550,72 +581,72 @@
         <red label="rautt">Breytir rauðu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</red>
         <green label="grænt">Breytir grænu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</green>
         <blue label="blátt">Breytir bláu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</blue>
-        <orange label="appelsín">Breytir appelsínugulu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</orange>
+        <orange label="appelsínugult">Breytir appelsínugulu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</orange>
         <yellow label="gult">Breytir gulu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</yellow>
         <purple label="fjólublátt">Breytir fjólubláu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</purple>
         <pink label="bleikt">Breytir bleiku stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</pink>
         <brown label="brúnt">Breytir brúnu stigunum, sem eru sjálfgefið sýnd á stigatöflunni. (Breytt í stillingum heims.)</brown>
       </color>
       <letter>
-        <a label="skor A">Breytir 'A' skorið, sem aldrei er sýnt á stigatöflunni.</a>
-        <b label="skor B">Breytir 'B' skorið, sem aldrei er sýnt á stigatöflunni.</b>
-        <c label="skor C">Breytir 'C' skorið, sem aldrei er sýnt á stigatöflunni.</c>
-        <d label="skor D">Breytir 'D' skorið, sem aldrei er sýnt á stigatöflunni.</d>
-        <e label="skor E">Breytir 'E' skorið, sem aldrei er sýnt á stigatöflunni.</e>
-        <f label="skor F">Breytir 'F' skorið, sem aldrei er sýnt á stigatöflunni.</f>
-        <g label="skor G">Breytir 'G' skorið, sem aldrei er sýnt á stigatöflunni.</g>
-        <h label="skor H">Breytir 'H' skorið, sem aldrei er sýnt á stigatöflunni.</h>
-        <i label="skor I">Breytir 'I' skorið, sem aldrei er sýnt á stigatöflunni.</i>
-        <j label="skor J">Breytir 'J' skorið, sem aldrei er sýnt á stigatöflunni.</j>
-        <k label="skor K">Breytir 'K' skorið, sem aldrei er sýnt á stigatöflunni.</k>
-        <l label="skor L">Breytir 'L' skorið, sem aldrei er sýnt á stigatöflunni.</l>
-        <m label="skor M">Breytir 'M' skorið, sem aldrei er sýnt á stigatöflunni.</m>
-        <n label="skor N">Breytir 'N' skorið, sem aldrei er sýnt á stigatöflunni.</n>
-        <o label="skor O">Breytir 'O' skorið, sem aldrei er sýnt á stigatöflunni.</o>
-        <p label="skor P">Breytir 'P' skorið, sem aldrei er sýnt á stigatöflunni.</p>
-        <q label="skor Q">Breytir 'Q' skorið, sem aldrei er sýnt á stigatöflunni.</q>
-        <r label="skor R">Breytir 'R' skorið, sem aldrei er sýnt á stigatöflunni.</r>
-        <s label="skor S">Breytir 'S' skorið, sem aldrei er sýnt á stigatöflunni.</s>
-        <t label="skor T">Breytir 'T' skorið, sem aldrei er sýnt á stigatöflunni.</t>
-        <u label="skor U">Breytir 'U' skorið, sem aldrei er sýnt á stigatöflunni.</u>
-        <v label="skor V">Breytir 'V' skorið, sem aldrei er sýnt á stigatöflunni.</v>
-        <w label="skor W">Breytir 'W' skorið, sem aldrei er sýnt á stigatöflunni.</w>
-        <x label="skor X">Breytir 'X' skorið, sem aldrei er sýnt á stigatöflunni.</x>
-        <y label="skor Y">Breytir 'Y' skorið, sem aldrei er sýnt á stigatöflunni.</y>
-        <z label="skor Z">Breytir 'Z' skorið, sem aldrei er sýnt á stigatöflunni.</z>
+        <a label="skor A">Breytir 'A' skorinu, sem allir hlutir í heiminum deila.</a>
+        <b label="skor B">Breytir 'B' skorinu, sem allir hlutir í heiminum deila.</b>
+        <c label="skor C">Breytir 'C' skorinu, sem allir hlutir í heiminum deila.</c>
+        <d label="skor D">Breytir 'D' skorinu, sem allir hlutir í heiminum deila.</d>
+        <e label="skor E">Breytir 'E' skorinu, sem allir hlutir í heiminum deila.</e>
+        <f label="skor F">Breytir 'F' skorinu, sem allir hlutir í heiminum deila.</f>
+        <g label="skor G">Breytir 'G' skorinu, sem allir hlutir í heiminum deila.</g>
+        <h label="skor H">Breytir 'H' skorinu, sem allir hlutir í heiminum deila.</h>
+        <i label="skor I">Breytir 'I' skorinu, sem allir hlutir í heiminum deila.</i>
+        <j label="skor J">Breytir 'J' skorinu, sem allir hlutir í heiminum deila.</j>
+        <k label="skor K">Breytir 'K' skorinu, sem allir hlutir í heiminum deila.</k>
+        <l label="skor L">Breytir 'L' skorinu, sem allir hlutir í heiminum deila.</l>
+        <m label="skor M">Breytir 'M' skorinu, sem allir hlutir í heiminum deila.</m>
+        <n label="skor N">Breytir 'N' skorinu, sem allir hlutir í heiminum deila.</n>
+        <o label="skor O">Breytir 'O' skorinu, sem allir hlutir í heiminum deila.</o>
+        <p label="skor P">Breytir 'P' skorinu, sem allir hlutir í heiminum deila.</p>
+        <q label="skor Q">Breytir 'Q' skorinu, sem allir hlutir í heiminum deila.</q>
+        <r label="skor R">Breytir 'R' skorinu, sem allir hlutir í heiminum deila.</r>
+        <s label="skor S">Breytir 'S' skorinu, sem allir hlutir í heiminum deila.</s>
+        <t label="skor T">Breytir 'T' skorinu, sem allir hlutir í heiminum deila.</t>
+        <u label="skor U">Breytir 'U' skorinu, sem allir hlutir í heiminum deila.</u>
+        <v label="skor V">Breytir 'V' skorinu, sem allir hlutir í heiminum deila.</v>
+        <w label="skor W">Breytir 'W' skorinu, sem allir hlutir í heiminum deila.</w>
+        <x label="skor X">Breytir 'X' skorinu, sem allir hlutir í heiminum deila.</x>
+        <y label="skor Y">Breytir 'Y' skorinu, sem allir hlutir í heiminum deila.</y>
+        <z label="skor Z">Breytir 'Z' skorinu, sem allir hlutir í heiminum deila.</z>
       </letter>
       <local>
-        <a label="skor a">The 'a' score, which is private to this character.</a>
-        <b label="skor b">The 'b' score, which is private to this character.</b>
-        <c label="skor c">The 'c' score, which is private to this character.</c>
-        <d label="skor d">The 'd' score, which is private to this character.</d>
-        <e label="skor e">The 'e' score, which is private to this character.</e>
-        <f label="skor f">The 'f' score, which is private to this character.</f>
-        <g label="skor g">The 'g' score, which is private to this character.</g>
-        <h label="skor h">The 'h' score, which is private to this character.</h>
-        <i label="skor i">The 'i' score, which is private to this character.</i>
-        <j label="skor j">The 'j' score, which is private to this character.</j>
-        <k label="skor k">The 'k' score, which is private to this character.</k>
-        <l label="skor l">The 'l' score, which is private to this character.</l>
-        <m label="skor m">The 'm' score, which is private to this character.</m>
-        <n label="skor n">The 'n' score, which is private to this character.</n>
-        <o label="skor o">The 'o' score, which is private to this character.</o>
-        <p label="skor p">The 'p' score, which is private to this character.</p>
-        <q label="skor q">The 'q' score, which is private to this character.</q>
-        <r label="skor r">The 'r' score, which is private to this character.</r>
-        <s label="skor s">The 's' score, which is private to this character.</s>
-        <t label="skor t">The 't' score, which is private to this character.</t>
-        <u label="skor u">The 'u' score, which is private to this character.</u>
-        <v label="skor v">The 'v' score, which is private to this character.</v>
-        <w label="skor w">The 'w' score, which is private to this character.</w>
-        <x label="skor x">The 'x' score, which is private to this character.</x>
-        <y label="skor y">The 'y' score, which is private to this character.</y>
-        <z label="skor z">The 'z' score, which is private to this character.</z>
+        <a label="skor a">Breytir 'a' skorinu, sem þessi hlutur á einn.</a>
+        <b label="skor b">Breytir 'b' skorinu, sem þessi hlutur á einn.</b>
+        <c label="skor c">Breytir 'c' skorinu, sem þessi hlutur á einn.</c>
+        <d label="skor d">Breytir 'd' skorinu, sem þessi hlutur á einn.</d>
+        <e label="skor e">Breytir 'e' skorinu, sem þessi hlutur á einn.</e>
+        <f label="skor f">Breytir 'f' skorinu, sem þessi hlutur á einn.</f>
+        <g label="skor g">Breytir 'g' skorinu, sem þessi hlutur á einn.</g>
+        <h label="skor h">Breytir 'h' skorinu, sem þessi hlutur á einn.</h>
+        <i label="skor i">Breytir 'i' skorinu, sem þessi hlutur á einn.</i>
+        <j label="skor j">Breytir 'j' skorinu, sem þessi hlutur á einn.</j>
+        <k label="skor k">Breytir 'k' skorinu, sem þessi hlutur á einn.</k>
+        <l label="skor l">Breytir 'l' skorinu, sem þessi hlutur á einn.</l>
+        <m label="skor m">Breytir 'm' skorinu, sem þessi hlutur á einn.</m>
+        <n label="skor n">Breytir 'n' skorinu, sem þessi hlutur á einn.</n>
+        <o label="skor o">Breytir 'o' skorinu, sem þessi hlutur á einn.</o>
+        <p label="skor p">Breytir 'p' skorinu, sem þessi hlutur á einn.</p>
+        <q label="skor q">Breytir 'q' skorinu, sem þessi hlutur á einn.</q>
+        <r label="skor r">Breytir 'r' skorinu, sem þessi hlutur á einn.</r>
+        <s label="skor s">Breytir 's' skorinu, sem þessi hlutur á einn.</s>
+        <t label="skor t">Breytir 't' skorinu, sem þessi hlutur á einn.</t>
+        <u label="skor u">Breytir 'u' skorinu, sem þessi hlutur á einn.</u>
+        <v label="skor v">Breytir 'v' skorinu, sem þessi hlutur á einn.</v>
+        <w label="skor w">Breytir 'w' skorinu, sem þessi hlutur á einn.</w>
+        <x label="skor x">Breytir 'x' skorinu, sem þessi hlutur á einn.</x>
+        <y label="skor y">Breytir 'y' skorinu, sem þessi hlutur á einn.</y>
+        <z label="skor z">Breytir 'z' skorinu, sem þessi hlutur á einn.</z>
       </local>
     </scorebucket>
     <me label="mig">Beita aðgerðinni á bótann sem er að keyra forritið.</me>
     <it label="það">Beita aðgerðinni á annan hlut sem er þá markhluturinn.</it>
-    <any label="eitthvað">Einhver hljóð.</any>
+    <any label="eitthvað">Hvaða hljóð sem er.</any>
     <event>
       <any label="atburði">Einhver hljóð tengd atburðum.</any>
       <silly>
@@ -726,7 +757,7 @@
         <robotoff label="róbót af">Hljóð þegar róbót er gerður óvirkur.</robotoff>
         <coinsound label="pening">Hljóð í peningum.</coinsound>
         <gethealth label="heilsu+">Hljóð þegar heilsa batnar.</gethealth>
-        <losehealth label="heilsu-">Hljóð þegar heilsa vernsar.</losehealth>
+        <losehealth label="heilsu-">Hljóð þegar heilsa versnar.</losehealth>
         <shoot label="skot">Skothljóð.</shoot>
         <timer label="tíma">Hljóð þegar tími er talinn.</timer>
         <win label="sigur">Sigurhljóð.</win>
@@ -738,8 +769,8 @@
         <any label="ýmsa">Einhver hljóð tengd atburðum.</any>
         <countdown_beep label="niðurtalning">Píphljóð fyrir niðurtalningu.</countdown_beep>
         <countdown_alarm label="aðvarandi niðurtalning">Ákaft píphljóð fyrir niðurtalningu.</countdown_alarm>
-        <epic_stinger_a label="epic stinger a">Hljóð Epic stinger flaugar.</epic_stinger_a>
-        <epic_stinger_b label="epic stinger b">Hljóð Epic stinger flaugar.</epic_stinger_b>
+        <epic_stinger_a label="stórstef a">Stórfenglegt stef.</epic_stinger_a>
+        <epic_stinger_b label="stórstef b">Stórfenglegt stef.</epic_stinger_b>
         <firepoof label="blossa">Hljóð eldblossa.</firepoof>
         <forcefieldup label="svið á">Hljóð þegar kraftsvið er sett á.</forcefieldup>
         <forcefielddown label="svið af">Hljóð þegar kraftsvið er tekið af.</forcefielddown>
@@ -762,7 +793,7 @@
       <tower>
         <air_raid_siren label="loftvarnarsírena">Hljóð loftvarnarsírenu.</air_raid_siren>
         <bomb_fall label="fallandi sprengja">Hljóð fallandi sprengju.</bomb_fall>
-        <stun_fire label="gúmmískot">Hljóð skots sem vankar eða rotar.</stun_fire>
+        <stun_fire label="vankaskot">Hljóð skots sem vankar eða rotar.</stun_fire>
         <zapper_fire label="stuðskot">Hljóð skots með stuði.</zapper_fire>
         <missile_fire label="flaugarskot">Hljóð þegar flaug er skotið.</missile_fire>
         <shrinker_fire label="smækkunarskot">Hljóð skots sem smækkar markið.</shrinker_fire>
@@ -828,8 +859,8 @@
         <g label="vang G">Mikill mannfjöldi á leikvangi.</g>
       </arena>
     </environ>
-    <trackingnone label="lárétt">Eldflaugin mun fljúga beint og mun ekki hreyfast upp eða niður.</trackingnone>
-    <trackinghoming label="yfirborð">Eldflaugin mun fylgja yfirborðinu og reyna að fljúga yfir hæðir og veggi.</trackinghoming>
+    <trackingnone label="lárétt">Flugskeytið flýgur beint og fer hvorki upp né niður.</trackingnone>
+    <trackinghoming label="yfirborð">Flugskeytið fylgir yfirborðinu og reynir að fljúga yfir hæðir og veggi.</trackinghoming>
     <constraint>
       <leftright label="vinstri/hægri">Hreyfast aðeins til vinstri og hægri.</leftright>
       <fwdback label="fram/aftur">Hreyfast aðeins áfram og afturábak.</fwdback>
@@ -838,7 +869,7 @@
       <eastwest label="A/V">Hreyfast aðeins austur og vestur.</eastwest>
       <immobile label="kyrr">Ekki leyfa hreyfingu, jafnvel þó rekist sé á.</immobile>
     </constraint>
-    <once label="1 sinni">Kóðinn eftir DO verður aðeins keyrður einu sinni í hvert sinn sem WHEN skilyrðið er virkt.</once>
+    <once label="1 sinni">Kóðinn eftir Þá er aðeins keyrður einu sinni í hvert sinn sem Þegar-skilyrðið verður virkt.</once>
     <watertype label="gerð vatns">Velja gerð vatns.</watertype>
   </modifier>
   <actuator>
@@ -850,8 +881,8 @@
     <open label="opna">Virkar mismunandi fyrir mismunandi hluti. Gerðu tilraunir!</open>
     <close label="loka">Virkar mismunandi fyrir mismunandi hluti. Gerðu tilraunir!</close>
     <kick label="sparka">Sparka í markhlutinn ef hann er nógu nálægur. Afl sparks er stillanlegt.</kick>
-    <make label="búa til">Búa til annan hlut. Getur búið til hluti sem eru merktir smíðanlegir.</make>
-    <launch label="varpa">Varpa markhlutnum á loft ef hann er nógu nálægur. Afl varps er stillanlegt.</launch>
+    <make label="búa til">Búa til annan hlut. Getur búið til einfalda hluti eða allt sem er merkt smíðanlegt.</make>
+    <launch label="varpa">Varpa hlut á loft. Getur varpað einföldum hlutum eða öllu sem er merkt smíðanlegt. Aflið er stillanlegt.</launch>
     <push label="ýta">Ýta markhlut í tiltekna átt ef hann er nógu nálægur. Aflið er stillanlegt.</push>
     <pull label="toga">Toga markhlut í tiltekna átt ef hann er nógu nálægur. Aflið er stillanlegt.</pull>
     <camouflage label="felulitur á">Setja felulit á markhlut svo erfitt sé að sjá hann.</camouflage>
@@ -862,35 +893,48 @@
     <sound label="spila">Gefa frá sér hljóð! Úr mörgu að velja.</sound>
     <stopsound label="þagna">Hætta að spila hljóð.</stopsound>
     <jump label="stökkva">Mismunandi hlutir geta stokkið mismunandi hátt.</jump>
-    <watersurface label="koma úr kafi">Úr kafi aðgerðin lætur hluti sem eru í kafi koma upp á yfirborð vatnsins.</watersurface>
+    <watersurface label="koma úr kafi">Koma úr kafi aðgerðin lætur hluti sem eru í kafi koma upp á yfirborð vatnsins.</watersurface>
     <waterdive label="kafa">Kafa aðgerðin lætur hluti sem geta kafað kafa niður á botn vatnsins.</waterdive>
-    <airrise label="hækka">Rísa aðgerðin lætur hluti sem geta flogið rísa upp í loftið.</airrise>
-    <airdrop label="lækka">Hníga aðgerðin lætur hluti sem geta flogið lækka flugið í átt til jarðar.</airdrop>
+    <airrise label="hækka">Hækka aðgerðin lætur hluti sem geta flogið rísa upp í loftið.</airrise>
+    <airdrop label="lækka">Lækka aðgerðin lætur hluti sem geta flogið lækka flugið í átt til jarðar.</airdrop>
     <switchtask label="fara á">Fara á annað blað. Aðeins reglur á völdu blaði eru notaðar. Blöð eru mjög gagnleg þegar breyta þarf hegðun.</switchtask>
-    <inlinetask label="innskot">Við keyrslu forrits verður allur kóði af annarri síðu settur inn hér. Þetta er handhægt fyrir kóða sem nýtist á fleiri en einni síðu þar sem þú getur skrifað hann einu sinni og skotið honum svo inn þar sem þú vilt nota hann.</inlinetask>
+    <inlinetask label="innskot">Við keyrslu er öllum kóða af öðru blaði skotið inn hér. Þetta er handhægt fyrir kóða sem þú vilt nota á fleiri en einu blaði, því þú skrifar hann bara einu sinni og skýtur honum svo inn þar sem þú þarft hann.</inlinetask>
     <nextlevel label="næsta borð">Hlaða næsta borði. Gagnlegt fyrir leiki með borð!</nextlevel>
     <waterraise label="hækka vatn">Hækka yfirborð vatns undir þessum hlut.</waterraise>
     <waterlower label="lækka vatn">Lækka yfirborð vatns undir þessum hlut.</waterlower>
     <setwater label="gerð vatns">Stillir gerð vatns undir þessum hlut.</setwater>
-    <rescale label="stærð">Breytir stærð hlutar hægt.</rescale>
+    <rescale label="stærð">Breytir stærð hlutar mjúklega.</rescale>
     <rescaleinstant label="stærð (samstundis)">Breytir stærð hlutar samstundis.</rescaleinstant>
+    <holddistance label="haldfjarlægð">Breytir fjarlægð hluta sem haldið er á mjúklega.</holddistance>
+    <holddistanceinstant label="haldfjarlægð (samstundis)">Breytir fjarlægð hluta sem haldið er á samstundis.</holddistanceinstant>
+    <maxhitpoints label="mesta heilsa">Breytir mestu heilsu hlutarins.</maxhitpoints>
     <movementspeedmodify label="hraði hreyfingar">Setur hraðastuðul á hreyfingu hlutar fram á við.</movementspeedmodify>
     <turningspeedmodify label="hraði snúnings">Setur hraðastuðul á snúning hlutar.</turningspeedmodify>
-    <worldlightingchange label="lýsing">Breytir lýsingu heims hægt.</worldlightingchange>
+    <worldlightingchange label="lýsing">Breytir lýsingu heims mjúklega.</worldlightingchange>
     <worldlightingchangeinstant label="lýsing (samstundis)">Breytir lýsingu heims samstundis.</worldlightingchangeinstant>
-    <worldskychange label="himinn">Breytir himni heims hægt.</worldskychange>
+    <worldskychange label="himinn">Breytir himni heims mjúklega.</worldskychange>
     <worldskychangeinstant label="himinn (samstundis)">Breytir himni heims samstundis.</worldskychangeinstant>
+    <blipdamage label="skaði kúlna">Stilla skaðann sem kúluskot valda.</blipdamage>
+    <missiledamage label="skaði flugskeyta">Stilla skaðann sem flugskeyti valda.</missiledamage>
+    <blipreloadtime label="hleðslutími kúlna">Stilla tímann á milli kúluskota þegar skotið er</blipreloadtime>
+    <bliprange label="drægni kúlna">Stilla hve langt kúluskot drífa.</bliprange>
+    <missilereloadtime label="hleðslutími flugskeyta">Stilla tímann á milli flugskeyta þegar skotið er</missilereloadtime>
+    <missilerange label="drægni flugskeyta">Stilla hve langt flugskeyti drífa.</missilerange>
+    <closebyrange label="nálægt">Stilla vegalengdina sem telst nálægt.</closebyrange>
+    <farawayrange label="fjarlægt">Stilla vegalengdina sem telst fjarlægt.</farawayrange>
+    <hearingrange label="heyrn">Stilla hve langt hluturinn heyrir.</hearingrange>
     <shoot label="skjóta" />
     <shoot2 label="skjóta">Skjóta kúluskotum eða flugskeytum.</shoot2>
     <beam label="geisli">Beinir leysigeisla að Mars steini til að greina eiginleika steinsins.</beam>
     <inspect label="skoða">Borar í Mars stein til að taka sýni fyrir frekari rannsókna.</inspect>
     <scan label="skanna">Greinir tegund óþekktra steina á svæði í kringum jeppann.</scan>
-    <picture label="mynd">Tekur mynd eins og séð úr augum.</picture>
+    <picture label="mynd">Tekur mynd eins og hún sést með augum hlutarins.</picture>
     <damage label="skaða">Lækka heilsu - annaðhvort eigin heilsu eða heilsu markhlutarins.</damage>
     <heal label="lækna">Bæta stigum við eigin heilsu eða heilsu markhlutar.
         Læknar markhlut af skemmdum. Ef viðbótin "mig" er notuð batnar hlutnum sjálfum. Til eru viðbætur sem stjórna gerð og fjölda stiga sem læknað er um.</heal>
     <zap label="vanka">Vanka annaðhvort hlutinn sjálfan eða markhlutinn í nokkrar sekúndur.</zap>
     <pop label="rota">Gerir annaðhvort hlutinn sjálfan eða markhlutinn alveg óvirkan þar til einhver annar læknar þá.</pop>
+    <squash label="kremja">Kremur annaðhvort hlutinn sjálfan eða markhlutinn.</squash>
     <boom label="sprengja">Láta hlutinn sjálfan eða markhlutinn hverfa með sprengingu.</boom>
     <vanish label="eyða">Láta hlutinn sjálfan eða markhlutinn hverfa hljóðlega.</vanish>
     <grab label="grípa">Taka upp markhlutinn ef hann er nógu nálægur. Það er aðeins hægt að halda á einum í einu.</grab>
@@ -919,7 +963,7 @@
     <playermods label="spilarar" />
     <actions label="aðgerðir" />
     <settings label="stillingar" />
-    <combat label="herja" />
+    <combat label="bardagi" />
     <rover label="jeppi" />
     <holding label="halda" />
     <sounds label="hljóð" />
@@ -966,15 +1010,16 @@
     <speed label="hraði" />
     <strength label="afl" />
     <angle label="á loft" />
-    <tracking label="fylgt" />
+    <tracking label="elting" />
     <bots label="bótar I" />
     <bots2 label="bótar II" />
     <objects label="hlutir" />
-    <tasks label="verk" />
+    <tasks label="blöð" />
     <terrains label="gerðir" />
     <waters label="gerðir" />
     <setwater label="gerð vatns" />
     <creatables label="smíðanlegt" />
+    <named label="nefnt af notanda" />
     <keyboard>
       <letters label="stafir" />
       <numbers label="tölur" />
@@ -982,10 +1027,12 @@
       <misc label="ýmsir" />
     </keyboard>
 
-    <scorebucketmodifiers label="world scores" />
-    <scorebucketmodifiers.local label="private scores" />
-    <scorebucketfilters label="world scores" />
-    <scorebucketfilters.local label="private scores" />
+    <scorebucketmodifiers label="heimsskor" />
+    <scorebucketmodifiers.local label="einkaskor" />
+    <scorebucketfilters label="heimsskor" />
+    <scorebucketfilters.local label="einkaskor" />
+    <settingsfilters label="stillingar" />
+    <settingsmodifiers label="stillingar" />
 
   </group>
 </Tiles>

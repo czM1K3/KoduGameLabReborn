@@ -3,16 +3,16 @@
 
   <overlay>
     <id>MiniHub</id>
-    <a>Select</a>
-    <back>Resume</back>
-    <bottom>Press &lt;start&gt; at any time to return here.</bottom>
+    <a>えらぶ</a>
+    <back>つづける</back>
+    <bottom>&lt;start&gt;をおすと、いつでもここに戻れるよ。</bottom>
 
     <keyMouse>
-      [Enter] Select
+      [Enter] えらぶ
     </keyMouse>
-    <keyMouseBottom> [home]を、おすといつでもこここれるよ。</keyMouseBottom>
+    <keyMouseBottom> [home]をおすと、いつでもここに戻れるよ。</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Tap [home] at any time to return here.</touchBottom>
+    <touchBottom>[home]をタップすると、いつでもここに戻れるよ。</touchBottom>
   </overlay>
 
   <overlay>
@@ -33,10 +33,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">&lt;back&gt;をおすと前のメニューにもどるよ。</bottom>
 
-    <keyMouseBottom>[Esc]を、おすと前のメニューにもどるよ。</keyMouseBottom>
-    <touchBottom>Tap here to return to previous menu.</touchBottom>
+    <keyMouseBottom>[Esc]をおすと前のメニューにもどるよ。</keyMouseBottom>
+    <touchBottom>ここをタップすると前のメニューにもどるよ。</touchBottom>
   </overlay>
 
   <overlay>
@@ -57,52 +57,53 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<back>]]> to return to previous menu.</bottom>
+    <bottom mid="false">&lt;back&gt;をおすと前のメニューにもどるよ。</bottom>
 
-    <keyMouseBottom>[Esc]を、おすと前のメニューにもどるよ。</keyMouseBottom>
-    <touchBottom>Tap here to return to previous menu.</touchBottom>
+    <keyMouseBottom>[Esc]をおすと前のメニューにもどるよ。</keyMouseBottom>
+    <touchBottom>ここをタップすると前のメニューにもどるよ。</touchBottom>
   </overlay>  
 
   <overlay>
     <id>MouseEditBase</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Mouse Edit Base</keyMouseBottom>
+    <keyMouseBottom>マウス編集</keyMouseBottom>
   </overlay>
   <overlay>
     <id>MouseEditHome</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Home Menu</keyMouseBottom>
+    <keyMouseBottom>ホームメニュー</keyMouseBottom>
     <touch></touch>
-    <touchBottom>Home Menu</touchBottom>
+    <touchBottom>ホームメニュー</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
 
     <keyMouse></keyMouse>
-    <keyMouseBottom>Play Game</keyMouseBottom>
+    <keyMouseBottom>ゲームで遊ぶ</keyMouseBottom>
 
     <touch></touch>
-    <touchBottom>Play Game</touchBottom>
+    <touchBottom>ゲームで遊ぶ</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 地形をドラッグする
-      &lt;rightmouse&gt; カメラを回転する
-      &lt;middlemouse&gt; ホイールを回すとズームする
-      [Tab] 次のキャラクターを見つける
+      &lt;leftmouse&gt; 地形をドラッグ
+      &lt;rightmouse&gt; カメラを回転
+      &lt;middlemouse&gt; ホイールでズーム
+      [Tab] 次のキャラクターを探す
+      [F4] カメラを中央に
 
     </keyMouse>
     <keyMouseBottom>カメラを動かす</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; 地形をドラッグする
-      &lt;drag&gt; Pitch Camera
-      &lt;rotate&gt; カメラを回転する
-      &lt;pinch&gt; Zoom
+      &lt;doubleDrag&gt; 地形をドラッグ
+      &lt;drag&gt; カメラの上下の向き
+      &lt;rotate&gt; カメラを回転
+      &lt;pinch&gt; ズーム
     </touch>
     <touchBottom>カメラを動かす</touchBottom>
   </overlay>
@@ -147,12 +148,13 @@
     <id>MouseEditEditObject</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; オブジェクトをえらぶ
+      &lt;leftmouse&gt; オブジェクトを足す/えらぶ
       &lt;rightmouse&gt; オプション
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
-      [Tab] 次のキャラクターを見つける
+      [Tab] 次のキャラクターを探す
+      [F3] マス目に合わせる 入/切
+      [F4] カメラを中央に
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -160,10 +162,10 @@
     <keyMouseBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Add Object      
-      &lt;tap&gt; Select Object
-      &lt;drag&gt; Drag Object
-      &lt;touchHold&gt; Options
+      &lt;doubleTap&gt; オブジェクトを足す
+      &lt;tap&gt; オブジェクトをえらぶ
+      &lt;drag&gt; オブジェクトをドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
     <touchBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</touchBottom>
   </overlay>
@@ -171,13 +173,15 @@
     <id>MouseEditEditObjectFocus</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; オブジェクトをドラッグする
+      &lt;leftmouse&gt; オブジェクトをドラッグ
       &lt;rightmouse&gt; オプション
       [leftarrow][rightarrow] 色をかえる
+      [uparrow][downarrow] 東西南北にそろえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
-      [Tab] 次のキャラクターを見つける
+      [Tab] 次のキャラクターを探す
+      [F3] マス目に合わせる 入/切
+      [F4] カメラを中央に
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -185,12 +189,12 @@
     <keyMouseBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Add Object
-      &lt;tap&gt; Select Object
-      &lt;drag&gt; Drag Object
-      &lt;touchHold&gt; Options
-      &lt;rotate&gt; 回転する Object
-      &lt;pinch&gt; Scale Object
+      &lt;doubleTap&gt; オブジェクトを足す
+      &lt;tap&gt; オブジェクトをえらぶ
+      &lt;drag&gt; オブジェクトをドラッグ
+      &lt;touchHold&gt; オプション
+      &lt;rotate&gt; オブジェクトを回す
+      &lt;pinch&gt; サイズをかえる
     </touch>
     <touchBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</touchBottom>    
   </overlay>
@@ -198,13 +202,13 @@
     <id>MouseEditEditObjectFocusTree</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; オブジェクトをドラッグする
+      &lt;leftmouse&gt; オブジェクトをドラッグ
       &lt;rightmouse&gt; オプション
       [leftarrow][rightarrow] 色をかえる
       [uparrow][downarrow] ツリーのタイプをかえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -212,12 +216,12 @@
     <keyMouseBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;doubleTap&gt; Add Object
-      &lt;tap&gt; Select Object
-      &lt;drag&gt; Drag Object
-      &lt;touchHold&gt; Options
-      &lt;rotate&gt; 回転する Object
-      &lt;pinch&gt; Scale Object
+      &lt;doubleTap&gt; オブジェクトを足す
+      &lt;tap&gt; オブジェクトをえらぶ
+      &lt;drag&gt; オブジェクトをドラッグ
+      &lt;touchHold&gt; オプション
+      &lt;rotate&gt; オブジェクトを回す
+      &lt;pinch&gt; サイズをかえる
     </touch>
     <touchBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</touchBottom>
   </overlay>
@@ -225,9 +229,9 @@
     <id>MouseEditPaths</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 道すじか道すじポイントをドラッグする
+      &lt;leftmouse&gt; 道すじポイントか線をドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
 
       HelpLevelMid
       [Space] カメラを動かす
@@ -237,9 +241,9 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Node or Edge
-      &lt;drag&gt; Drag Node or Edge
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; ポイントか線をえらぶ
+      &lt;drag&gt; 道すじポイントか線をドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
     <touchBottom>道すじツール: 道すじを足す、かえる</touchBottom>
   </overlay>
@@ -248,9 +252,9 @@
     <id>MouseEditPathsAllPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; すじか道すじポイントをドラッグする
+      &lt;leftmouse&gt; 道すじポイントか線をドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
 
       HelpLevelMid
       [Space] カメラを動かす
@@ -260,19 +264,19 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Path
-      &lt;drag&gt; Drag Path
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; 道すじをえらぶ
+      &lt;drag&gt; 道すじをドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
-    <touchBottom>道すじツール: 道すじを足す、かえる (Act on Path)</touchBottom>
+    <touchBottom>道すじツール: 道すじを足す、かえる（全体）</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsAddPath</id>
     <keyMouse>
-      &lt;leftmouse&gt; 道すじか、道すじポイントをドラッグする
+      &lt;leftmouse&gt; 道すじポイントか線をドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
 
       HelpLevelMid
       [Space] カメラを動かす
@@ -282,37 +286,37 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Add Node or Connect to Node
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; ポイントを足す/つなげる
+      &lt;touchHold&gt; オプション
     </touch>
-    <touchBottom>Path Tool: Add Paths</touchBottom>
+    <touchBottom>道すじツール: 道すじを足す</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeletePath</id>
     <touch>
-      &lt;tap&gt; 全ての道すじを消す
+      &lt;tap&gt; 道すじ全体を消す
       &lt;touchHold&gt; オプション
     </touch>
-    <touchBottom>Path Tool: Delete Paths</touchBottom>
+    <touchBottom>道すじツール: 道すじを消す</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
     <touch>
-      &lt;tap&gt; Delete Node
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; ポイントを消す
+      &lt;touchHold&gt; オプション
     </touch>
-    <touchBottom>Path Tool: Delete Nodes</touchBottom>
+    <touchBottom>道すじツール: ポイントを消す</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditPathsFocusNode</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 道すじポイントをドラッグする
+      &lt;leftmouse&gt; ポイントをドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
       [leftarrow][rightarrow] 色をかえる
       [uparrow][downarrow] 道すじのタイプをかえる
 
@@ -324,9 +328,9 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Node
-      &lt;drag&gt; Drag Node
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; ポイントをえらぶ
+      &lt;drag&gt; ポイントをドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
     <touchBottom>道すじツール: 道すじを足す、かえる</touchBottom>
   </overlay>
@@ -334,9 +338,9 @@
     <id>MouseEditPathsFocusEdge</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 道すじをドラッグする
+      &lt;leftmouse&gt; 線をドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
       [leftarrow][rightarrow] 色をかえる
 
       HelpLevelMid
@@ -347,9 +351,9 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Edge
-      &lt;drag&gt; Drag Edge
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; 線をえらぶ
+      &lt;drag&gt; 線をドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
     <touchBottom>道すじツール: 道すじを足す、かえる</touchBottom>    
   </overlay>
@@ -357,9 +361,9 @@
     <id>MouseEditPathsFocusPath</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 道すじをドラッグする
+      &lt;leftmouse&gt; 道すじをドラッグ
       &lt;rightmouse&gt; オプション
-      [Shift] つながった道すじ全てをえらぶ
+      [Shift] 道すじ全体をそうさ
       [leftarrow][rightarrow] 色をかえる
 
       HelpLevelMid
@@ -370,9 +374,9 @@
     <keyMouseBottom>道すじツール: 道すじを足す、かえる</keyMouseBottom>
 
     <touch>
-      &lt;tap&gt; Select Path
-      &lt;drag&gt; Drag Path
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; 道すじをえらぶ
+      &lt;drag&gt; 道すじをドラッグ
+      &lt;touchHold&gt; オプション
     </touch>
     <touchBottom>道すじツール: 道すじを足す、かえる</touchBottom>    
   </overlay>
@@ -390,8 +394,8 @@
       [leftarrow][rightarrow] ブラシのサイズをかえる
 
       HelpLevelMid
-      [Alt] いまある地面からマテリアルをえらぶ
-      [F3] ザヒョウをヒョウジする
+      [Alt] 地面からマテリアルをえらぶ
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -399,9 +403,9 @@
     <keyMouseBottom>地面ブラシ: 地面をぬる、足す、消す</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; ブラシを動かす
     </touch>
     <touchBottom>地面ブラシ: 地面をぬる、足す、消す</touchBottom>
   </overlay>
@@ -410,33 +414,33 @@
     <id>MouseEditTerrainPaintSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; Add and マテリアルをぬる (Smooth)
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; マテリアルを足してぬる（なめらか）
     </touch>
-    <touchBottom>Ground Brush: Add and Paint Ground (Smooth)</touchBottom>
+    <touchBottom>地面ブラシ: 地面を足してぬる（なめらか）</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; Add and マテリアルをぬる (Cubic)
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; マテリアルを足してぬる（カクカク）
     </touch>
-    <touchBottom>Ground Brush: Add and Paint Ground (Cubic)</touchBottom>
+    <touchBottom>地面ブラシ: 地面を足してぬる（カクカク）</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainDelete</id>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; Remove Ground
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; 地面を消す
     </touch>
-    <touchBottom>Ground Brush: Remove Ground</touchBottom>
+    <touchBottom>地面ブラシ: 地面を消す</touchBottom>
   </overlay>
 
   <overlay>
@@ -453,8 +457,8 @@
       [downarrow] スタイル:スムーズ
 
       HelpLevelMid
-      [Alt] いまある地面からマテリアルをえらぶ
-      [F3] ザヒョウをヒョウジする
+      [Alt] 地面からマテリアルをえらぶ
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -462,9 +466,9 @@
     <keyMouseBottom>地面ブラシ: 地面をぬる、足す、消す</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
       &lt;drag&gt; マテリアルをぬる、足す
     </touch>
     <touchBottom>地面ブラシ: 地面をぬる、足す、消す</touchBottom>    
@@ -475,150 +479,150 @@
 
     <keyMouse>
       &lt;leftmouse&gt; 地形を上げる
-      &lt;middlemouse&gt; 地形をスムーズにならす
+      &lt;middlemouse&gt; 地形をならす
       &lt;rightmouse&gt; 地形を下げる
 
       [leftarrow][rightarrow] ブラシのサイズをかえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
     </keyMouse>
-    <keyMouseBottom>上下ツール:山や谷を作る</keyMouseBottom>
+    <keyMouseBottom>上下ツール: 山や谷を作る</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
     </touch>
-    <touchBottom>上下ツール:山や谷を作る</touchBottom>    
+    <touchBottom>上下ツール: 山や谷を作る</touchBottom>    
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
       &lt;drag&gt; 地形を上げる
     </touch>
-    <touchBottom>上下ツール:山や谷を作る</touchBottom>
+    <touchBottom>上下ツール: 山や谷を作る</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
       &lt;drag&gt; 地形を下げる
     </touch>
-    <touchBottom>上下ツール:山や谷を作る</touchBottom>
+    <touchBottom>上下ツール: 山や谷を作る</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; スムーズな地面を作る
-      &lt;middlemouse&gt; 地形をスムーズにならす
-      &lt;rightmouse&gt; 同じ高さの地形を作る
+      &lt;leftmouse&gt; なめらかにする
+      &lt;middlemouse&gt; 地形をならす
+      &lt;rightmouse&gt; 平らにする
 
       [leftarrow][rightarrow] ブラシのサイズをかえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
     </keyMouse>
-    <keyMouseBottom>平面ツール: 地面をスムーズする、平らにする</keyMouseBottom>
+    <keyMouseBottom>平面ツール: 地面をなめらか・平らにする</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom>
+    <touchBottom>平面ツール: 地面をなめらか・平らにする</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
     
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; Flatten Terrain
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; 地形を平らにする
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom>
+    <touchBottom>平面ツール: 地面をなめらか・平らにする</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;drag&gt; 地形をスムーズにならす
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;drag&gt; 地形をならす
     </touch>
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom>
+    <touchBottom>平面ツール: 地面をなめらか・平らにする</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 地形をギザギザにする
-      &lt;middlemouse&gt; 地形をスムーズにならす
-      &lt;rightmouse&gt; 地形を山にする
+      &lt;leftmouse&gt; ギザギザにする
+      &lt;middlemouse&gt; 地形をならす
+      &lt;rightmouse&gt; でこぼこにする
 
       [leftarrow][rightarrow] ブラシのサイズをかえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
     </keyMouse>
-    <keyMouseBottom>ギザギザツール: ギザギザの地形、山の地形を作る</keyMouseBottom>
+    <keyMouseBottom>ギザギザツール: ギザギザやでこぼこを作る</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
     </touch>
-    <touchBottom>ギザギザツール: ギザギザの地形、山の地形を作る</touchBottom>
+    <touchBottom>ギザギザツール: ギザギザやでこぼこを作る</touchBottom>
   </overlay>
 
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; 地形をスムーズにならす
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; 地形をならす
     </touch>
-    <touchBottom>ギザギザツール: ギザギザの地形、山の地形を作る</touchBottom>
+    <touchBottom>ギザギザツール: ギザギザやでこぼこを作る</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Make Hilly
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; でこぼこにする
     </touch>
-    <touchBottom>ギザギザツール: ギザギザの地形、山の地形を作る</touchBottom>
+    <touchBottom>ギザギザツール: ギザギザやでこぼこを作る</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Make Spikey
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ギザギザにする
     </touch>
-    <touchBottom>ギザギザツール: ギザギザの地形、山の地形を作る</touchBottom>
+    <touchBottom>ギザギザツール: ギザギザやでこぼこを作る</touchBottom>
   </overlay>
   
 
@@ -626,44 +630,44 @@
     <id>MouseEditWaterRaiseLower</id>
 
     <keyMouse>
-      &lt;leftmouse&gt; 水の高さを上げる
+      &lt;leftmouse&gt; 水を上げる
       &lt;middlemouse&gt; 水の色をかえる
-      &lt;rightmouse&gt; 水の高さを下げる
+      &lt;rightmouse&gt; 水を下げる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
     </keyMouse>
-    <keyMouseBottom>水ツール: 水を高く、低く、色をかえる</keyMouseBottom>
+    <keyMouseBottom>水ツール: 水を足す、消す、色をかえる</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
     </touch>
-    <touchBottom>水ツール: 水を高く、低く、色をかえる</touchBottom>
+    <touchBottom>水ツール: 水を足す、消す、色をかえる</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Raise Water
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; 水を上げる
     </touch>
-    <touchBottom>水ツール: 水を高く、低く、色をかえる</touchBottom>
+    <touchBottom>水ツール: 水を足す、消す、色をかえる</touchBottom>
   </overlay>
   
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Lower Water
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; 水を下げる
     </touch>
-    <touchBottom>水ツール: 水を高く、低く、色をかえる</touchBottom>
+    <touchBottom>水ツール: 水を足す、消す、色をかえる</touchBottom>
   </overlay>
 
   <overlay>
@@ -671,12 +675,12 @@
 
     <keyMouse>
       &lt;leftmouse&gt; 消す
-      &lt;rightmouse&gt; 何もしない
+      &lt;rightmouse&gt; 何もしないよ
 
       [leftarrow][rightarrow] ブラシのサイズをかえる
 
       HelpLevelMid
-      [F3] ザヒョウをヒョウジする
+      [F3] マス目に合わせる 入/切
       [Space] カメラを動かす
       [Home] ホームメニュー
       [Esc] プログラム実行
@@ -684,9 +688,9 @@
     <keyMouseBottom>消しゴムツール: ブラシでオブジェクトを消す</keyMouseBottom>
 
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Move Brush
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; ブラシを動かす
     </touch>
     <touchBottom>消しゴムツール: ブラシでオブジェクトを消す</touchBottom>
   </overlay>
@@ -694,9 +698,9 @@
   <overlay>
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>
-      &lt;brushBigger&gt; Increase Brush Size
-      &lt;brushSmaller&gt; Decrease Brush Size
-      &lt;tap&gt; Delete Objects
+      &lt;brushBigger&gt; ブラシを大きく
+      &lt;brushSmaller&gt; ブラシを小さく
+      &lt;tap&gt; オブジェクトを消す
     </touch>
     <touchBottom>消しゴムツール: ブラシでオブジェクトを消す</touchBottom>
   </overlay>
@@ -706,113 +710,113 @@
     <id>MouseEditWorldTweak</id>
 
     <keyMouse>
-      Change World Settings
+      ワールドのせってい
 
       HelpLevelMid
       [Home] ホームメニュー
       [Esc] プログラム実行
     </keyMouse>
-    <keyMouseBottom>ワールドのセッテイをかえる</keyMouseBottom>
-    <touchBottom>ワールドのセッテイかえる</touchBottom>
+    <keyMouseBottom>ワールドのせってい</keyMouseBottom>
+    <touchBottom>ワールドのせってい</touchBottom>
   </overlay>
 
   <overlay>
     <id>MouseEditSlider</id>
 
     <keyMouse>
-      [leftarrow][rightarrow] 数字をかえる
-      [Esc] これにする
+      [leftarrow][rightarrow] 数をかえる
+      [Esc] けってい
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>ToolMenu</id>
     <!-- Placeholder, should not be seen. -->
-    <back>Run Game</back>
+    <back>ゲームを実行</back>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <a>ツールをえらぶ</a>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
 
   <overlay>
     <id>ToolMenuRunSim</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Play Game</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
+    <a>ゲームで遊ぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
 
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>Play Game</bottom>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>ゲームで遊ぶ</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       HelpLevelMid
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
     <keyMouseBottom>ゲームで遊ぶ</keyMouseBottom>
-    <touchBottom>Play Game</touchBottom>
+    <touchBottom>ゲームで遊ぶ</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuHomeMenu</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Home Menu</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
+    <a>ホームメニュー</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
 
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>Home Menu</bottom>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>ホームメニュー</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       HelpLevelMid
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>Play Game</keyMouseBottom>
-    <touchBottom>Play Game</touchBottom>
+    <keyMouseBottom>ゲームで遊ぶ</keyMouseBottom>
+    <touchBottom>ゲームで遊ぶ</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuObjectEdit</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
     <bottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
     <keyMouseBottom>オブジェクトツール: キャラクターやオブジェクトを足す、かえる</keyMouseBottom>
 
@@ -820,24 +824,24 @@
   </overlay>
   <overlay>
     <id>ToolMenuDeleteObjects</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
     <bottom>消しゴムツール: ブラシでオブジェクトを消す</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
     <keyMouseBottom>消しゴムツール: ブラシでオブジェクトを消す</keyMouseBottom>
 
@@ -845,50 +849,50 @@
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSmoothLevel</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>Flatten: Make Ground Smooth or Level</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>平面ツール: 地面をなめらか・平らにする</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>Flatten: Make Ground Smooth or Level</keyMouseBottom>
+    <keyMouseBottom>平面ツール: 地面をなめらか・平らにする</keyMouseBottom>
 
-    <touchBottom>Flatten: Make Ground Smooth or Level</touchBottom>
+    <touchBottom>平面ツール: 地面をなめらか・平らにする</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>Ground Brush: add and remove ground</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>地面ブラシ: 地面を足す、消す</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
     <keyMouseBottom>地面ブラシ: 地面をぬる、足す、消す</keyMouseBottom>
 
@@ -897,338 +901,338 @@
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>ギザギザツール: ギザギザの地形、山の地形を作る</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>ギザギザツール: ギザギザやでこぼこを作る</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>ギザギザツール: ギザギザの地形、山の地形を作る</keyMouseBottom>
+    <keyMouseBottom>ギザギザツール: ギザギザやでこぼこを作る</keyMouseBottom>
 
-    <touchBottom>ギザギザツール: ギザギザの地形、山の地形を作る</touchBottom>
+    <touchBottom>ギザギザツール: ギザギザやでこぼこを作る</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>上下ツール:山や谷を作る</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>上下ツール: 山や谷を作る</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>上下ツール:山や谷を作る</keyMouseBottom>
+    <keyMouseBottom>上下ツール: 山や谷を作る</keyMouseBottom>
 
-    <touchBottom>上下ツール:山や谷を作る</touchBottom>
+    <touchBottom>上下ツール: 山や谷を作る</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>水ツール: 水を高く、低く、色をかえる</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>水ツール: 水を足す、消す、色をかえる</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>水ツール: 水を高く、低く、色をかえる</keyMouseBottom>
+    <keyMouseBottom>水ツール: 水を足す、消す、色をかえる</keyMouseBottom>
 
-    <touchBottom>水ツール: 水を高く、低く、色をかえる</touchBottom>
+    <touchBottom>水ツール: 水を足す、消す、色をかえる</touchBottom>
 
   </overlay>
   <overlay>
     <id>ToolMenuWorldSettings</id>
-    <back>Run Game</back>
-    <start>Home Menu</start>
+    <back>ゲームを実行</back>
+    <start>ホームメニュー</start>
     <y></y>
     <x></x>
     <b></b>
-    <a>Select Tool</a>
-    <leftStick mid="false">Move Cursor</leftStick>
-    <rightStick mid="false">カメラを回転する</rightStick>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
-    <leftShoulder mid="false">Zoom Out</leftShoulder>
-    <rightShoulder mid="false">Zoom In</rightShoulder>
-    <bottom>ワールドのセッテイかえる</bottom>
+    <a>ツールをえらぶ</a>
+    <leftStick mid="false">カーソル移動</leftStick>
+    <rightStick mid="false">カメラを回転</rightStick>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
+    <leftShoulder mid="false">ズームアウト</leftShoulder>
+    <rightShoulder mid="false">ズームイン</rightShoulder>
+    <bottom>ワールドのせってい</bottom>
 
     <keyMouse>
       [Esc] プログラム実行
       [Home] ホームメニュー
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
+      &lt;rightmouse&gt; カメラを回転
     </keyMouse>
-    <keyMouseBottom>ワールドのセッテイかえる</keyMouseBottom>
+    <keyMouseBottom>ワールドのせってい</keyMouseBottom>
 
-    <touchBottom>ワールドのセッテイかえる</touchBottom>
+    <touchBottom>ワールドのせってい</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>BrushPickerSquare</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Square brush</bottom>
+    <bottom>四角ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
     <keyMouseBottom>四角ブラシ</keyMouseBottom>
 
-    <touchBottom>Square brush</touchBottom>
+    <touchBottom>四角ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSquareLinear</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Linear square brush</bottom>
+    <bottom>四角線ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Linear square brush</keyMouseBottom>
+    <keyMouseBottom>四角線ブラシ</keyMouseBottom>
 
-    <touchBottom>Linear square brush</touchBottom>
+    <touchBottom>四角線ブラシ</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerHardRound</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>丸ブラシ</bottom>
+    <bottom>かたい丸ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>丸ブラシ</keyMouseBottom>
+    <keyMouseBottom>かたい丸ブラシ</keyMouseBottom>
 
-    <touchBottom>丸ブラシ</touchBottom>
+    <touchBottom>かたい丸ブラシ</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMediumRound</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Medium round brush</bottom>
+    <bottom>ふつうの丸ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Medium round brush</keyMouseBottom>
+    <keyMouseBottom>ふつうの丸ブラシ</keyMouseBottom>
 
-    <touchBottom>Medium round brush</touchBottom>
+    <touchBottom>ふつうの丸ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRound</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Soft round brush</bottom>
+    <bottom>やわらかい丸ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Soft round brush</keyMouseBottom>
+    <keyMouseBottom>やわらかい丸ブラシ</keyMouseBottom>
 
-    <touchBottom>Soft round brush</touchBottom>
+    <touchBottom>やわらかい丸ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerHardRoundLinear</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>丸線ブラシ</bottom>
+    <bottom>かたい丸線ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>丸線ブラシ</keyMouseBottom>
+    <keyMouseBottom>かたい丸線ブラシ</keyMouseBottom>
 
-    <touchBottom>丸線ブラシ</touchBottom>
+    <touchBottom>かたい丸線ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMediumRoundLinear</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Linear medium round brush</bottom>
+    <bottom>ふつうの丸線ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Linear medium round brush</keyMouseBottom>
+    <keyMouseBottom>ふつうの丸線ブラシ</keyMouseBottom>
 
-    <touchBottom>Linear medium round brush</touchBottom>
+    <touchBottom>ふつうの丸線ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerSoftRoundLinear</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Linear soft round brush</bottom>
+    <bottom>やわらかい丸線ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Linear soft round brush</keyMouseBottom>
+    <keyMouseBottom>やわらかい丸線ブラシ</keyMouseBottom>
 
-    <touchBottom>Linear soft round brush</touchBottom>
+    <touchBottom>やわらかい丸線ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottled</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Mottled brush</bottom>
+    <bottom>まだらブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Mottled brush</keyMouseBottom>
+    <keyMouseBottom>まだらブラシ</keyMouseBottom>
 
-    <touchBottom>Mottled brush</touchBottom>
+    <touchBottom>まだらブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMottledLinear</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Linear mottled brush</bottom>
+    <bottom>まだら線ブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
-    <keyMouseBottom>Linear mottled brush</keyMouseBottom>
+    <keyMouseBottom>まだら線ブラシ</keyMouseBottom>
 
-    <touchBottom>Linear mottled brush</touchBottom>
+    <touchBottom>まだら線ブラシ</touchBottom>
 
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
-    <b>Cancel</b>
+    <y>けっていしてマテリアルえらびへ</y>
+    <b>やめる</b>
     <a>このブラシにする</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Magic brush</bottom>
+    <bottom>マジックブラシ</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
     <keyMouseBottom>マジックブラシ</keyMouseBottom>
 
-    <touchBottom>Magic brush</touchBottom>
+    <touchBottom>マジックブラシ</touchBottom>
 
   </overlay>
 
   <overlay>
     <id>CameraSetMode</id>
-    <a>Accept</a>
-    <bottom>Move the camera to the position you want, then press &lt;A&gt;</bottom>
+    <a>けってい</a>
+    <bottom>カメラを好きな場所に動かして、&lt;A&gt;をおしてね</bottom>
 
     <keyMouse>
-      [Enter] これにする
+      [Enter] けってい
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
     </keyMouse>
-    <keyMouseBottom>カメラの場所を動かして、決まったら [Enter]をおす。</keyMouseBottom>
+    <keyMouseBottom>カメラを好きな場所に動かして、[Enter]をおしてね</keyMouseBottom>
 
     <touch>
-      &lt;doubleDrag&gt; 地形をドラッグする
-      &lt;drag&gt; Pitch Camera
-      &lt;rotate&gt; カメラを回転する
-      &lt;pinch&gt; Zoom
+      &lt;doubleDrag&gt; 地形をドラッグ
+      &lt;drag&gt; カメラの上下の向き
+      &lt;rotate&gt; カメラを回転
+      &lt;pinch&gt; ズーム
     </touch>
 
-    <touchBottom>Move the camera to the position you want, then tap here.</touchBottom>
+    <touchBottom>カメラを好きな場所に動かして、ここをタップしてね。</touchBottom>
 
   </overlay>
 
@@ -1239,15 +1243,15 @@
     <y></y>
     <x></x>
     <b>ツールメニュー</b>
-    <a>Add</a>
+    <a>足す</a>
 
-    <leftTrigger ghosted="true">カットする</leftTrigger>
-    <rightTrigger ghosted="false">Paste</rightTrigger>
+    <leftTrigger ghosted="true">カット</leftTrigger>
+    <rightTrigger ghosted="false">ペースト</rightTrigger>
 
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
@@ -1255,8 +1259,8 @@
       [Space]+&lt;leftmouse&gt; 足す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1270,21 +1274,21 @@
     <b>ツールメニュー</b>
     <a>足す</a>
 
-    <leftTrigger ghosted="true">カットする</leftTrigger>
+    <leftTrigger ghosted="true">カット</leftTrigger>
     <rightTrigger ghosted="true">ペースト</rightTrigger>
 
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
       [Space]+&lt;leftmouse&gt; 足す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1293,34 +1297,34 @@
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
     <id>ObjectEditSelectedProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
-    <a>Put Here</a>
-    <leftTrigger>カットする</leftTrigger>
-    <rightTrigger>クローンする</rightTrigger>
+    <y>プログラム</y>
+    <x>せってい</x>
+    <a>ここにおく</a>
+    <leftTrigger>カット</leftTrigger>
+    <rightTrigger>クローン</rightTrigger>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <dpadVertical>Move Up/Down</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadVertical>上下に動かす</dpadVertical>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
+    <y>プログラム</y>
+    <x>せってい</x>
     <b>ツールメニュー</b>
-    <a>Pick Up</a>
-    <leftTrigger>カットする</leftTrigger>
-    <rightTrigger>クローンする</rightTrigger>
+    <a>もちあげる</a>
+    <leftTrigger>カット</leftTrigger>
+    <rightTrigger>クローン</rightTrigger>
     <dpadHorizontal>色をかえる</dpadHorizontal>
     <dpadVertical>サイズをかえる</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
 
@@ -1328,18 +1332,18 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>Program</y>
-    <x>Settings</x>
+    <y>プログラム</y>
+    <x>せってい</x>
     <b>ツールメニュー</b>
-    <a>Pick Up</a>
-    <leftTrigger>カットする</leftTrigger>
-    <rightTrigger>クローンする</rightTrigger>
+    <a>もちあげる</a>
+    <leftTrigger>カット</leftTrigger>
+    <rightTrigger>クローン</rightTrigger>
     <dpadHorizontal>色をかえる</dpadHorizontal>
     <dpadVertical>タイプをかえる</dpadVertical>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1351,16 +1355,16 @@
       [leftarrow][rightarrow] 色をかえる
       [uparrow][downarrow] サイズをかえる
 
-      &lt;leftmouse&gt; ドラッグする
+      &lt;leftmouse&gt; ドラッグ
       [Shift]+&lt;leftmouse&gt; 上げる/下げる
-      [Shift]+&lt;rightmouse&gt; 回転する
+      [Shift]+&lt;rightmouse&gt; 回す
 
       [Space]+&lt;leftmouse&gt; 足す
-      [Alt]+&lt;leftmouse&gt; クローンする
-      [Ctrl]+&lt;leftmouse&gt; カットする
+      [Alt]+&lt;leftmouse&gt; クローン
+      [Ctrl]+&lt;leftmouse&gt; カット
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1375,16 +1379,16 @@
       [uparrow][downarrow] サイズをかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; ドラッグする
+      &lt;leftmouse&gt; ドラッグ
       [Shift]+&lt;leftmouse&gt; 上げる/下げる
-      [Shift]+&lt;rightmouse&gt; 回転する
+      [Shift]+&lt;rightmouse&gt; 回す
 
       [Space]+&lt;leftmouse&gt; 足す
-      [Alt]+&lt;leftmouse&gt; クローンする
-      [Ctrl]+&lt;leftmouse&gt; カットする
+      [Alt]+&lt;leftmouse&gt; クローン
+      [Ctrl]+&lt;leftmouse&gt; カット
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1397,10 +1401,10 @@
     <x></x>
     <b>ツールメニュー</b>
     <a></a>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -1408,62 +1412,62 @@
     <y></y>
     <x></x>
     <b>ツールメニュー</b>
-    <a>Tweak Settings</a>
+    <a>せっていをかえる</a>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>Program</y>
+    <y>プログラム</y>
     <x></x>
     <b>ツールメニュー</b>
-    <a>Tweak Settings</a>
+    <a>せっていをかえる</a>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
 
   <overlay>
     <id>TextDisplay</id>
-    <a>Continue</a>
+    <a>つづける</a>
   </overlay>
 
   <overlay>
     <id>ScrollableTextDisplay</id>
-    <a>Continue</a>
-    <leftStick>Scroll Text</leftStick>
+    <a>つづける</a>
+    <leftStick>文をスクロール</leftStick>
   </overlay>
 
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
-    <b>Cancel</b>
-    <leftStick>Select Tile</leftStick>
+    <b>やめる</b>
+    <leftStick>タイルをえらぶ</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
-    <a>Add Tile</a>
-    <b>Cancel</b>
-    <y>Help</y>
-    <leftStick>Select Item</leftStick>
+    <a>タイルを足す</a>
+    <b>やめる</b>
+    <y>ヘルプ</y>
+    <leftStick>こうもくをえらぶ</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItemNoSelection</id>
-    <b>Cancel</b>
-    <leftStick>Select Item</leftStick>
+    <b>やめる</b>
+    <leftStick>こうもくをえらぶ</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorAddItem</id>
-    <a>Add Selection</a>
-    <b>Cancel</b>
-    <y>Help</y>
-    <leftStick>Select Item</leftStick>
+    <a>えらんだものを足す</a>
+    <b>やめる</b>
+    <y>ヘルプ</y>
+    <leftStick>こうもくをえらぶ</leftStick>
   </overlay>
   <overlay>
     <id>HelpCardProgramming</id>
@@ -1496,14 +1500,14 @@
     <y></y>
     <x></x>
 
-    <b>Cancel</b>
-    <a>Accept</a>
+    <b>やめる</b>
+    <a>けってい</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Choose a Brush</bottom>
+    <bottom>ブラシをえらんでね</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
@@ -1511,102 +1515,102 @@
   <overlay>
     <id>BrushPickerMaterial</id>
     <!-- Placeholder, should not be seen. -->
-    <y>このブラシをえらんで次にマテリアルをえらぶ</y>
+    <y>けっていしてマテリアルえらびへ</y>
     <x></x>
 
-    <b>Cancel</b>
-    <a>Accept</a>
+    <b>やめる</b>
+    <a>けってい</a>
     <leftTrigger>前のブラシ</leftTrigger>
     <rightTrigger>次のブラシ</rightTrigger>
-    <bottom>Choose a Brush</bottom>
+    <bottom>ブラシをえらんでね</bottom>
 
     <keyMouse>
-      [Y] このブラシをえらんで次にマテリアルをえらぶ
+      [Y] けっていしてマテリアルえらびへ
       [leftarrow][rightarrow] ブラシをかえる
       [Enter] このブラシにする
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialPicker</id>
-    <y>マテリアルをカーソルの下のにする</y>
-    <x>Accept and Switch to Brush Picker</x>
-    <b>Cancel</b>
-    <a>Accept</a>
-    <dpadUp>Style: Cubic</dpadUp>
-    <dpadDown>Style: Smooth</dpadDown>
-    <leftTrigger>Previous Material</leftTrigger>
-    <rightTrigger>Next Material</rightTrigger>
-    <bottom>Choose a Material</bottom>
+    <y>カーソルの下のマテリアルをえらぶ</y>
+    <x>けっていしてブラシえらびへ</x>
+    <b>やめる</b>
+    <a>けってい</a>
+    <dpadUp>スタイル:カクカク</dpadUp>
+    <dpadDown>スタイル:スムーズ</dpadDown>
+    <leftTrigger>前のマテリアル</leftTrigger>
+    <rightTrigger>次のマテリアル</rightTrigger>
+    <bottom>マテリアルをえらんでね</bottom>
 
     <keyMouse>
-      [X] これにして、次にブラシを選ぶ
+      [X] けっていしてブラシえらびへ
       [leftarrow][rightarrow] マテリアルをかえる
       [uparrow] スタイル:カクカク
       [downarrow] スタイル:スムーズ
-      [Enter] マテリアルをこれにする
-      &lt;leftmouse&gt; マテリアルをカーソルのものにする
-      [Alt] + &lt;leftmouse&gt;  ワールドのマテリアルからえらぶ
+      [Enter] マテリアルをえらぶ
+      &lt;leftmouse&gt; カーソルの下のマテリアルをえらぶ
+      [Alt] + &lt;leftmouse&gt;  ワールドからマテリアルをえらぶ
     </keyMouse>
   </overlay>
   <overlay>
     <id>MaterialFilterPicker</id>
-    <y>Select Material Under Bot</y>
+    <y>ロボットの下のマテリアルをえらぶ</y>
     <x></x>
-    <b>Cancel</b>
-    <a>Accept</a>
-    <leftTrigger>Previous Material</leftTrigger>
-    <rightTrigger>Next Material</rightTrigger>
-    <bottom>Choose a Material</bottom>
+    <b>やめる</b>
+    <a>けってい</a>
+    <leftTrigger>前のマテリアル</leftTrigger>
+    <rightTrigger>次のマテリアル</rightTrigger>
+    <bottom>マテリアルをえらんでね</bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] マテリアルをかえる
-      [Enter] このマテリアルをえらぶ
+      [Enter] マテリアルをえらぶ
     </keyMouse>
   </overlay>
   <overlay>
     <id>WaterPicker</id>
-    <y>Select Water At Cursor</y>
+    <y>カーソルの場所の水をえらぶ</y>
     <x></x>
-    <leftTrigger>Previous Water</leftTrigger>
-    <rightTrigger>Next Water</rightTrigger>
+    <leftTrigger>前の水</leftTrigger>
+    <rightTrigger>次の水</rightTrigger>
 
-    <b>Cancel</b>
-    <a>Accept</a>
-    <bottom>Choose a Water Type</bottom>
+    <b>やめる</b>
+    <a>けってい</a>
+    <bottom>水のタイプをえらんでね</bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] 水のタイプをかえる
-      [Enter] この水のタイプにする
+      [Enter] 水のタイプをえらぶ
     </keyMouse>
   </overlay>
 
   <overlay>
     <id>HeightMapTool</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower</leftTrigger>
-    <rightTrigger>Raise</rightTrigger>
+    <a>なめらか</a>
+    <leftTrigger>下げる</leftTrigger>
+    <rightTrigger>上げる</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; 下げる
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; 上げる
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1614,63 +1618,63 @@
   <overlay>
     <id>HeightMapToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower Ground</leftTrigger>
-    <rightTrigger>Raise Ground</rightTrigger>
+    <x>ブラシえらび</x>
+    <b>とばす</b>
+    <a>なめらか</a>
+    <leftTrigger>地面を下げる</leftTrigger>
+    <rightTrigger>地面を上げる</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; 下げる
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; 上げる
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Skip Line
+      [Esc] 線をとばす
     </keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Smooth</a>
-    <leftTrigger>Lower Ground</leftTrigger>
-    <rightTrigger>Raise Ground</rightTrigger>
+    <a>なめらか</a>
+    <leftTrigger>地面を下げる</leftTrigger>
+    <rightTrigger>地面を上げる</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Lower
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Raise
+      [Ctrl]+&lt;leftmouse&gt; 下げる
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; 上げる
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1678,68 +1682,68 @@
 
   <overlay>
     <id>AddTool</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
+    <y>マテリアルえらび</y>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Change Ground Color</a>
-    <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger>Add Ground</rightTrigger>
+    <a>地面の色をかえる</a>
+    <leftTrigger>地面を消す</leftTrigger>
+    <rightTrigger>地面を足す</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] マテリアルえらび
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; 地面を消す
+      [Alt]+&lt;leftmouse&gt; 地面の色をかえる
+      [Space]+&lt;leftmouse&gt; 地面を足す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
+    <y>マテリアルえらび</y>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Change Ground Color</a>
-    <leftTrigger>Erase Ground</leftTrigger>
-    <rightTrigger ghosted="true">Add Ground</rightTrigger>
+    <a>地面の色をかえる</a>
+    <leftTrigger>地面を消す</leftTrigger>
+    <rightTrigger ghosted="true">地面を足す</rightTrigger>
 
-    <dpadHorizontal>Brush Size</dpadHorizontal>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
     <dpadUp>スタイル:カクカク</dpadUp>
-    <dpadDown>Style: Smooth</dpadDown>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadDown>スタイル:スムーズ</dpadDown>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] マテリアルえらび
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
       [uparrow] スタイル:カクカク
       [downarrow] スタイル:スムーズ
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
+      [Ctrl]+&lt;leftmouse&gt; 地面を消す
+      [Alt]+&lt;leftmouse&gt; 地面の色をかえる
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1747,65 +1751,65 @@
   </overlay>
   <overlay>
     <id>AddToolStart</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
+    <y>マテリアルえらび</y>
+    <x>ブラシえらび</x>
+    <b>とばす</b>
     <a>マテリアルをかえる</a>
-    <leftTrigger>Erase</leftTrigger>
-    <rightTrigger>Add</rightTrigger>
+    <leftTrigger>消す</leftTrigger>
+    <rightTrigger>足す</rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] マテリアルえらび
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; 地面を消す
+      [Alt]+&lt;leftmouse&gt; 地面の色をかえる
+      [Space]+&lt;leftmouse&gt; 地面を足す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Skip Line
+      [Esc] 線をとばす
     </keyMouse>
   </overlay>
   <overlay>
     <id>AddToolGoing</id>
-    <y>Material Picker</y>
-    <x>Brush Picker</x>
+    <y>マテリアルえらび</y>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
     <a>マテリアルをかえる</a>
-    <leftTrigger>Erase</leftTrigger>
-    <rightTrigger>Add</rightTrigger>
+    <leftTrigger>消す</leftTrigger>
+    <rightTrigger>足す</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Material Picker
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [Y] マテリアルえらび
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Erase Ground
-      [Alt]+&lt;leftmouse&gt; Change Ground Color
-      [Space]+&lt;leftmouse&gt; Add Ground
+      [Ctrl]+&lt;leftmouse&gt; 地面を消す
+      [Alt]+&lt;leftmouse&gt; 地面の色をかえる
+      [Space]+&lt;leftmouse&gt; 地面を足す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1814,30 +1818,30 @@
   <overlay>
     <id>NoiseTool</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <a>なめらか</a>
+    <leftTrigger>ギザギザ</leftTrigger>
+    <rightTrigger>でこぼこ</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; ギザギザ
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; でこぼこ
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1845,61 +1849,61 @@
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Skip</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <x>ブラシえらび</x>
+    <b>とばす</b>
+    <a>なめらか</a>
+    <leftTrigger>ギザギザ</leftTrigger>
+    <rightTrigger>でこぼこ</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; ギザギザ
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; でこぼこ
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Skip Line
+      [Esc] 線をとばす
     </keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Smooth</a>
-    <leftTrigger>Spiky</leftTrigger>
-    <rightTrigger>Hilly</rightTrigger>
+    <a>なめらか</a>
+    <leftTrigger>ギザギザ</leftTrigger>
+    <rightTrigger>でこぼこ</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Hilly
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Spiky
+      [Ctrl]+&lt;leftmouse&gt; ギザギザ
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; でこぼこ
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1908,28 +1912,28 @@
   <overlay>
     <id>LevelTool</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
     <a></a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Level</rightTrigger>
+    <leftTrigger>なめらか</leftTrigger>
+    <rightTrigger>平ら</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Alt]+&lt;leftmouse&gt; Smooth
-      [Space]+&lt;leftmouse&gt; Level
+      [Alt]+&lt;leftmouse&gt; なめらか
+      [Space]+&lt;leftmouse&gt; 平ら
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -1938,61 +1942,61 @@
   <overlay>
     <id>LevelToolStart</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <a>Pave Instantly</a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Pave Slowly</rightTrigger>
+    <a>すぐに平らにする</a>
+    <leftTrigger>なめらか</leftTrigger>
+    <rightTrigger>ゆっくり平らにする</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Smooth
-      [Alt]+&lt;leftmouse&gt; Pave Instantly
-      [Space]+&lt;leftmouse&gt; Pave Slowly
+      [Ctrl]+&lt;leftmouse&gt; なめらか
+      [Alt]+&lt;leftmouse&gt; すぐに平らにする
+      [Space]+&lt;leftmouse&gt; ゆっくり平らにする
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Skip Line
+      [Esc] 線をとばす
     </keyMouse>
   </overlay>
   <overlay>
     <id>LevelToolGoing</id>
     <y></y>
-    <x>Brush Picker</x>
-    <b>Done</b>
-    <a>Pave Instantly</a>
-    <leftTrigger>Smooth</leftTrigger>
-    <rightTrigger>Pave Slowly</rightTrigger>
+    <x>ブラシえらび</x>
+    <b>おわる</b>
+    <a>すぐに平らにする</a>
+    <leftTrigger>なめらか</leftTrigger>
+    <rightTrigger>ゆっくり平らにする</rightTrigger>
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Smooth
-      [Alt]+&lt;leftmouse&gt; Pave Instantly
-      [Space]+&lt;leftmouse&gt; Pave Slowly
+      [Ctrl]+&lt;leftmouse&gt; なめらか
+      [Alt]+&lt;leftmouse&gt; すぐに平らにする
+      [Space]+&lt;leftmouse&gt; ゆっくり平らにする
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2000,32 +2004,31 @@
 
   <overlay>
     <id>WaterAdd</id>
-    <y>Pick Water Type</y>
+    <y>水のタイプをえらぶ</y>
     <x></x>
     <b>ツールメニュー</b>
-    <a>Set Water Type</a>
-    <leftTrigger>Lower Water</leftTrigger>
-    <rightTrigger>Raise Water</rightTrigger>
+    <a>水のタイプをセット</a>
+    <leftTrigger>水を下げる</leftTrigger>
+    <rightTrigger>水を上げる</rightTrigger>
 
     <dpadVertical></dpadVertical>
     <dpadHorizontal></dpadHorizontal>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [Y] Pick Water Type
+      [Y] 水のタイプをえらぶ
 
-      [Ctrl]+&lt;leftmouse&gt; Lower Water
-      [Alt]+&lt;leftmouse&gt; Set Water Type
-      [Space]+&lt;leftmouse&gt; Raise Water
+      [Ctrl]+&lt;leftmouse&gt; 水を下げる
+      [Alt]+&lt;leftmouse&gt; 水のタイプをセット
+      [Space]+&lt;leftmouse&gt; 水を上げる
 
-      &lt;leftmouse&gt; Move Cursor
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2034,30 +2037,30 @@
   <overlay>
     <id>DelObjTool</id>
     <y></y>
-    <x>Brush Picker</x>
+    <x>ブラシえらび</x>
     <b>ツールメニュー</b>
-    <leftTrigger>Delete Objects</leftTrigger>
-    <rightTrigger>Delete Objects</rightTrigger>
+    <leftTrigger>オブジェクトを消す</leftTrigger>
+    <rightTrigger>オブジェクトを消す</rightTrigger>
     <rightTrigger></rightTrigger>
 
     <dpadVertical></dpadVertical>
-    <dpadHorizontal>Brush Size</dpadHorizontal>
-    <leftStick>Move Brush</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <dpadHorizontal>ブラシのサイズ</dpadHorizontal>
+    <leftStick>ブラシを動かす</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
 
     <keyMouse>
-      [X] Brush Picker
-      [leftarrow][rightarrow] Brush Size
+      [X] ブラシえらび
+      [leftarrow][rightarrow] ブラシのサイズ
 
-      [Ctrl]+&lt;leftmouse&gt; Delete
-      [Space]+&lt;leftmouse&gt; Delete
+      [Ctrl]+&lt;leftmouse&gt; 消す
+      [Space]+&lt;leftmouse&gt; 消す
 
       &lt;leftmouse&gt; カメラを動かす
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2065,130 +2068,130 @@
 
   <overlay>
     <id>EditWayPointNode</id>
-    <y>Add More Nodes</y>
-    <x>Select Whole Path</x>
-    <b>Done</b>
-    <a>Pick Up</a>
+    <y>ポイントを足す</y>
+    <x>道すじ全体をえらぶ</x>
+    <b>おわる</b>
+    <a>もちあげる</a>
     <dpadVertical>タイプをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Node</leftTrigger>
+    <leftTrigger>ポイントを消す</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEdge</id>
-    <y>Change Direction</y>
-    <x>Select Whole Path</x>
-    <b>Done</b>
-    <a>Pick Up</a>
+    <y>向きをかえる</y>
+    <x>道すじ全体をえらぶ</x>
+    <b>おわる</b>
+    <a>もちあげる</a>
     <dpadVertical>タイプをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Edge</leftTrigger>
-    <rightTrigger>Split Edge</rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftTrigger>線を消す</leftTrigger>
+    <rightTrigger>線を分ける</rightTrigger>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointPath</id>
-    <y>Change Direction</y>
-    <x>Select Node/Edge</x>
-    <b>Done</b>
-    <a>Pick Up</a>
+    <y>向きをかえる</y>
+    <x>ポイント/線をえらぶ</x>
+    <b>おわる</b>
+    <a>もちあげる</a>
     <dpadVertical>タイプをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Path</leftTrigger>
+    <leftTrigger>道すじを消す</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveNode</id>
     <y></y>
-    <x>Pick Up Whole Path</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
+    <x>道すじ全体をもつ</x>
+    <b>おわる</b>
+    <a>おろす</a>
+    <dpadVertical>高さをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Node</leftTrigger>
+    <leftTrigger>ポイントを消す</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMoveEdge</id>
-    <y>Change Direction</y>
-    <x>Pick Up Whole Path</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
+    <y>向きをかえる</y>
+    <x>道すじ全体をもつ</x>
+    <b>おわる</b>
+    <a>おろす</a>
+    <dpadVertical>高さをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Edge</leftTrigger>
+    <leftTrigger>線を消す</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointMovePath</id>
-    <y>Change Direction</y>
-    <x>Select Node/Edge</x>
-    <b>Done</b>
-    <a>Put Down</a>
-    <dpadVertical>Change Height</dpadVertical>
+    <y>向きをかえる</y>
+    <x>ポイント/線をえらぶ</x>
+    <b>おわる</b>
+    <a>おろす</a>
+    <dpadVertical>高さをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
-    <leftTrigger>Delete Path</leftTrigger>
+    <leftTrigger>道すじを消す</leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>Put Node and Done</y>
+    <y>ポイントをおいて終了</y>
     <x></x>
-    <b>Done</b>
-    <a>Put Node</a>
+    <b>おわる</b>
+    <a>ポイントをおく</a>
     <dpadVertical>タイプをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>Move Cursor</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>カーソル移動</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>EditWayPointEndAddNode</id>
     <y></y>
     <x></x>
-    <b>Done</b>
+    <b>おわる</b>
     <a></a>
     <dpadVertical>タイプをかえる</dpadVertical>
     <dpadHorizontal>色をかえる</dpadHorizontal>
     <leftTrigger></leftTrigger>
     <rightTrigger></rightTrigger>
-    <leftStick>New Position</leftStick>
-    <rightStick>カメラを回転する</rightStick>
-    <leftShoulder>Zoom Out</leftShoulder>
-    <rightShoulder>Zoom In</rightShoulder>
+    <leftStick>新しい場所</leftStick>
+    <rightStick>カメラを回転</rightStick>
+    <leftShoulder>ズームアウト</leftShoulder>
+    <rightShoulder>ズームイン</rightShoulder>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2198,15 +2201,15 @@
       [leftarrow][rightarrow] 色をかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; Drag Node
-      [Shift]+&lt;leftmouse&gt; 上げる/下げる Node
-      [X] Whole Path Mode
+      &lt;leftmouse&gt; ポイントをドラッグ
+      [Shift]+&lt;leftmouse&gt; ポイントを上げ下げ
+      [X] 道すじ全体モード
 
-      [Space]+&lt;leftmouse&gt; Add More Nodes
-      [Ctrl]+&lt;leftmouse&gt; Delete Node
+      [Space]+&lt;leftmouse&gt; ポイントを足す
+      [Ctrl]+&lt;leftmouse&gt; ポイントを消す
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2218,15 +2221,15 @@
       [leftarrow][rightarrow] 色をかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; Drag Edge
-      [Shift]+&lt;leftmouse&gt; 上げる/下げる Edge
-      [X] Whole Path Mode
+      &lt;leftmouse&gt; 線をドラッグ
+      [Shift]+&lt;leftmouse&gt; 線を上げ下げ
+      [X] 道すじ全体モード
 
-      [Space]+&lt;leftmouse&gt; Split Edge
-      [Ctrl]+&lt;leftmouse&gt; Delete Edge
+      [Space]+&lt;leftmouse&gt; 線を分ける
+      [Ctrl]+&lt;leftmouse&gt; 線を消す
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2238,15 +2241,15 @@
       [leftarrow][rightarrow] 色をかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; Drag Path
-      [Shift]+&lt;leftmouse&gt; 上げる/下げる Path
-      [X] Node/Edge Mode
+      &lt;leftmouse&gt; 道すじをドラッグ
+      [Shift]+&lt;leftmouse&gt; 道すじを上げ下げ
+      [X] ポイント/線モード
 
-      [Space]+&lt;leftmouse&gt; Add More Nodes
-      [Ctrl]+&lt;leftmouse&gt; Delete Path
+      [Space]+&lt;leftmouse&gt; ポイントを足す
+      [Ctrl]+&lt;leftmouse&gt; 道すじを消す
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
       [Esc] ツールメニュー
     </keyMouse>
@@ -2259,13 +2262,13 @@
       [leftarrow][rightarrow] 色をかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; Add Node and Continue
-      [Alt]+&lt;leftmouse&gt; Add Node and Done
+      &lt;leftmouse&gt; ポイントを足してつづける
+      [Alt]+&lt;leftmouse&gt; ポイントを足して終了
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Done Adding
+      [Esc] 足すのを終わる
     </keyMouse>
   </overlay>
   <overlay>
@@ -2275,12 +2278,12 @@
       [leftarrow][rightarrow] 色をかえる
       [Tab] タイプをかえる
 
-      &lt;leftmouse&gt; Done Adding
+      &lt;leftmouse&gt; 足すのを終わる
 
-      &lt;rightmouse&gt; カメラを回転する
-      [PgUp][PgDn] ズームイン、ズームアウト
+      &lt;rightmouse&gt; カメラを回転
+      [PgUp][PgDn] ズームイン/アウト
 
-      [Esc] Done Adding
+      [Esc] 足すのを終わる
     </keyMouse>
   </overlay>
 
@@ -2290,10 +2293,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<back>]]> to edit.</bottom>
+    <bottom mid="false">&lt;back&gt;でかいぞうできる。</bottom>
 
-    <keyMouseBottom>[Esc]でカイゾウできる。</keyMouseBottom>
-    <touchBottom>Tap here to edit.</touchBottom>
+    <keyMouseBottom>[Esc]でかいぞうできる。</keyMouseBottom>
+    <touchBottom>ここをタップしてかいぞう。</touchBottom>
   </overlay>
 
   <overlay>
@@ -2302,10 +2305,10 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">Press <![CDATA[<a>]]> to continue.</bottom>
+    <bottom mid="false">&lt;a&gt;をおしてつづける。</bottom>
 
-    <keyMouseBottom>つづけるには[Enter]をおす。</keyMouseBottom>
-    <touchBottom>Tap here to continue.</touchBottom>
+    <keyMouseBottom>[Enter]をおしてつづける。</keyMouseBottom>
+    <touchBottom>ここをタップしてつづける。</touchBottom>
   </overlay>
 
   <overlay>
@@ -2313,15 +2316,15 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Resume</a>
-    <bottom>Game paused, press <![CDATA[<a>]]> to resume.</bottom>
+    <a>つづける</a>
+    <bottom>一時ていし中。&lt;a&gt;でつづける。</bottom>
 
     <keyMouse>
-      [Pause] ゲームを始める
+      [Pause] つづける
     </keyMouse>
 
-    <keyMouseBottom>ゲームが一時テイシした。[Pause]で始める。</keyMouseBottom>
-    <touchBottom>Game paused, tap here to resume.</touchBottom>
+    <keyMouseBottom>一時ていし中。[Pause]でつづける。</keyMouseBottom>
+    <touchBottom>一時ていし中。ここをタップしてつづける。</touchBottom>
   </overlay>
 
   <overlay>
@@ -2335,20 +2338,20 @@
 
   <overlay>
     <id>PageHandleFullPasteBuffer</id>
-    <y>コードをプリントする</y>
-    <x>Copy Page</x>
-    <b>Close</b>
+    <y>プログラムをプリント</y>
+    <x>ページをコピー</x>
+    <b>とじる</b>
     <a></a>
-    <leftTrigger>ページをカットする</leftTrigger>
-    <rightTrigger>ページをペーストする</rightTrigger>
+    <leftTrigger>ページをカット</leftTrigger>
+    <rightTrigger>ページをペースト</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] ページをかえる
-      [Delete] ページをカットする
-      [Insert] ページをペーストする
+      [Delete] ページをカット
+      [Insert] ページをペースト
       [Esc] もどる
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
     
     <touch>
@@ -2358,19 +2361,19 @@
   </overlay>
   <overlay>
     <id>PageHandleEmptyPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Page</x>
-    <b>Close</b>
+    <y>プログラムをプリント</y>
+    <x>ページをコピー</x>
+    <b>とじる</b>
     <a></a>
-    <leftTrigger>ページをカットする</leftTrigger>
-    <rightTrigger ghosted="true">ページをペーストする</rightTrigger>
+    <leftTrigger>ページをカット</leftTrigger>
+    <rightTrigger ghosted="true">ページをペースト</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
       [leftarrow][rightarrow] ページをかえる
-      [Delete] ページをカットする
+      [Delete] ページをカット
       [Esc] もどる
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
     
     <touch>
@@ -2382,109 +2385,109 @@
 
   <overlay>
     <id>RowHandleFullPasteBuffer</id>
-    <y>コードをプリントする</y>
-    <x>Copy Row</x>
-    <b>Close</b>
-    <a>Move Row</a>
-    <leftTrigger>行をカットする</leftTrigger>
-    <rightTrigger>行をペーストする</rightTrigger>
+    <y>プログラムをプリント</y>
+    <x>行をコピー</x>
+    <b>とじる</b>
+    <a>行を動かす</a>
+    <leftTrigger>行をカット</leftTrigger>
+    <rightTrigger>行をペースト</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; 行をえらぶ
-      &lt;rightmouse&gt; 行をカットする
-      [Enter] 行をえらぶ
-      [Tab] 次のページへ行く
-      [Shift][Tab] 前のページへ行く
-      [Delete] 行をカットする
-      [Insert] 行をペーストする
+      &lt;leftmouse&gt; 行をもちあげる
+      &lt;rightmouse&gt; 行をカット
+      [Enter] 行をもちあげる
+      [Tab] 次のページ
+      [Shift][Tab] 前のページ
+      [Delete] 行をカット
+      [Insert] 行をペースト
       [Esc] もどる
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; 行をえらぶ
+      &lt;drag&gt; 行を動かす
+      &lt;touchHold&gt; オプション
     </touch>
 
   </overlay>
   <overlay>
     <id>RowHandleEmptyPasteBuffer</id>
-    <y>Print Kode</y>
-    <x>Copy Row</x>
-    <b>Close</b>
-    <a>Move Row</a>
-    <leftTrigger>行をカットする</leftTrigger>
-    <rightTrigger ghosted="true">行をペーストする</rightTrigger>
+    <y>プログラムをプリント</y>
+    <x>行をコピー</x>
+    <b>とじる</b>
+    <a>行を動かす</a>
+    <leftTrigger>行をカット</leftTrigger>
+    <rightTrigger ghosted="true">行をペースト</rightTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; 行をえらぶ
-      &lt;rightmouse&gt; 行をカットする
-      [Enter] 行をえらぶ
-      [Tab] 次のページへ行く
-      [Shift][Tab] 前のページへ行く
-      [Delete] 行をカットする
+      &lt;leftmouse&gt; 行をもちあげる
+      &lt;rightmouse&gt; 行をカット
+      [Enter] 行をもちあげる
+      [Tab] 次のページ
+      [Shift][Tab] 前のページ
+      [Delete] 行をカット
       [Esc] もどる
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options      
+      &lt;tap&gt; 行をえらぶ
+      &lt;drag&gt; 行を動かす
+      &lt;touchHold&gt; オプション      
     </touch>
     
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>Print Kode</y>
+    <y>プログラムをプリント</y>
     <x></x>
-    <b>Close</b>
-    <leftStick>Change Row Priority</leftStick>
-    <a>Put Row Here</a>
+    <b>とじる</b>
+    <leftStick>行のじゅんばんをかえる</leftStick>
+    <a>行をここにおく</a>
     <bottom></bottom>
 
     <keyMouse>
-      [uparrow] 上にイドウ
-      [downarrow] 下にイドウ
-      [rightarrow] インデントを１つ入れる
-      [leftarrow] インデントを１つはずす
+      [uparrow] 上へ移動
+      [downarrow] 下へ移動
+      [rightarrow] 字下げする
+      [leftarrow] 字下げをもどす
       [Enter] ここにおく
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Select Row
-      &lt;drag&gt; Move Row
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; 行をえらぶ
+      &lt;drag&gt; 行を動かす
+      &lt;touchHold&gt; オプション
 
     </touch>
   </overlay>
   <overlay>
     <id>Tile</id>
-    <y>Help</y>
-    <x>Delete Tile</x>
-    <b>Close</b>
-    <a>Change Tile</a>
-    <leftTrigger>Delete Tile</leftTrigger>
+    <y>ヘルプ</y>
+    <x>タイルを消す</x>
+    <b>とじる</b>
+    <a>タイルをかえる</a>
+    <leftTrigger>タイルを消す</leftTrigger>
     <bottom></bottom>
 
     <keyMouse>
-      &lt;leftmouse&gt; タイルを足す、かえる
+      &lt;leftmouse&gt; タイルを足す/かえる
       &lt;rightmouse&gt; タイルを消す
-      [Enter] タイルを足す、かえる
-      [Tab] 次のページへ行く
-      [Shift][Tab] 前のページへ行く
+      [Enter] タイルを足す/かえる
+      [Tab] 次のページ
+      [Shift][Tab] 前のページ
       [Delete] タイルを消す
       [Esc] もどる
-      [Ctrl-P] コードをプリントする
+      [Ctrl-P] プログラムをプリント
     </keyMouse>
 
     <touch>
-      &lt;tap&gt; Add/Change Tile
-      &lt;touchHold&gt; Options
+      &lt;tap&gt; タイルを足す/かえる
+      &lt;touchHold&gt; オプション
     </touch>
   </overlay>
   <overlay>
@@ -2492,8 +2495,8 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Select</a>
-    <bottom>World Settings</bottom>
+    <a>えらぶ</a>
+    <bottom>ワールドのせってい</bottom>
   </overlay>
   <overlay>
     <id>EditObjectParameters</id>
@@ -2501,34 +2504,34 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom>Character Settings</bottom>
+    <bottom>キャラクターのせってい</bottom>
   </overlay>
   <overlay>
     <id>UIGridCheckbox</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
-    <a>Change</a>
-    <dpadVertical>Switch Property</dpadVertical>
+    <b>おわる</b>
+    <a>かえる</a>
+    <dpadVertical>こうもくをかえる</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>UIGridPictureList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
+    <b>おわる</b>
     <a></a>
-    <dpadHorizontal>Left/Right to Change</dpadHorizontal>
-    <dpadVertical>Switch Property</dpadVertical>
+    <dpadHorizontal>左右でかえる</dpadHorizontal>
+    <dpadVertical>こうもくをかえる</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>UIGridTextList</id>
     <y></y>
     <x></x>
-    <b>Exit</b>
-    <a>Select Next Option</a>
-    <dpadVertical>Switch Property</dpadVertical>
+    <b>おわる</b>
+    <a>次をえらぶ</a>
+    <dpadVertical>こうもくをかえる</dpadVertical>
     <bottom></bottom>
   </overlay>
   <overlay>
@@ -2546,45 +2549,45 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>Start Game</a>
+    <a>ゲームを始める</a>
     <dpadHorizontal></dpadHorizontal>
     <dpadVertical></dpadVertical>
-    <bottom>Press &lt;a&gt; to Start Game</bottom>
+    <bottom>&lt;a&gt;をおしてゲームを始める</bottom>
 
     <keyMouse>
       [Enter] ゲームを始める
     </keyMouse>
     <keyMouseBottom>[Enter]をおしてゲームを始める</keyMouseBottom>
-    <touchBottom>Tap here to Start Game</touchBottom>
+    <touchBottom>ここをタップしてゲームを始める</touchBottom>
   </overlay>
 
   <overlay>
     <id>ModularMenu</id>
-    <a>Select</a>
-    <leftStick>Change Selection</leftStick>
+    <a>えらぶ</a>
+    <leftStick>えらびかえる</leftStick>
   </overlay>
   <overlay>
     <id>ModularPictureList</id>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
 
     <keyMouse>
-      [leftarrow][rightarrow] セッテイをかえる
+      [leftarrow][rightarrow] せっていをかえる
       [Esc] もどる
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCameraMode</id>
-    <dpadHorizontal>Change Selection</dpadHorizontal>
+    <dpadHorizontal>えらびかえる</dpadHorizontal>
 
     <keyMouse>
       [leftarrow][rightarrow] カメラをかえる
-      [X] カメラをセットする
+      [X] カメラをセット
       [Esc] もどる
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckbox</id>
-    <a>Change</a>
+    <a>かえる</a>
     <keyMouse>
       [Enter] かえる
       [Esc] もどる
@@ -2592,7 +2595,7 @@
   </overlay>
   <overlay>
     <id>ModularNextLevel</id>
-    <a>Change</a>
+    <a>かえる</a>
     <keyMouse>
       [Enter] かえる
       [Esc] もどる
@@ -2608,29 +2611,29 @@
   </overlay>
   <overlay>
     <id>ModularRadioBox</id>
-    <a>Change</a>
+    <a>かえる</a>
     <keyMouse>
-      [Enter] えらんだものをかえる
+      [Enter] えらびかえる
       [Esc] もどる
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularCheckboxList</id>
-    <a>Change</a>
-    <b>Done</b>
+    <a>かえる</a>
+    <b>おわる</b>
     <keyMouse>
       [uparrow][downarrow] タグをえらぶ
-      [Enter] タグをかえる
+      [Enter] タグの入/切
       [Esc] もどる
     </keyMouse>
   </overlay>
   <overlay>
     <id>ModularButtonElement</id>
-    <a>へんこうりれきをみる</a>
-    <x>へんこうりれきを全てけす</x>
+    <a>へんこうりれきを見る</a>
+    <x>へんこうりれきを全部消す</x>
     <keyMouse>
-      [A] へんこうりれきをみる
-      [X] へんこうりれきを全てけす
+      [A] へんこうりれきを見る
+      [X] へんこうりれきを全部消す
       [Esc] もどる
     </keyMouse>
   </overlay>

@@ -26,9 +26,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">اضغط [back] للرجوع للقائمة السابقة</bottom>
+    <bottom mid="false">اضغط &lt;back&gt; للرجوع للقائمة السابقة.</bottom>
     <keyMouseBottom>اضغط [Esc] للرجوع للقائمة السابقة</keyMouseBottom>
-    <touchBottom>انقر هنا للرجوع للقائمة الرئيسية.</touchBottom>
+    <touchBottom>انقر هنا للرجوع للقائمة السابقة.</touchBottom>
   </overlay>
   <overlay>
     <id>LoadLevelPopup</id>
@@ -46,9 +46,9 @@
     <x></x>
     <b></b>
     <a></a>
-    <bottom mid="false">اضغط [back] للرجوع للقائمة السابقة</bottom>
+    <bottom mid="false">اضغط &lt;back&gt; للرجوع للقائمة السابقة.</bottom>
     <keyMouseBottom>اضغط [Esc] للرجوع للقائمة السابقة</keyMouseBottom>
-    <touchBottom>انقر هنا للرجوع للقائمة الرئيسية.</touchBottom>
+    <touchBottom>انقر هنا للرجوع للقائمة السابقة.</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditBase</id>
@@ -60,25 +60,26 @@
     <keyMouse></keyMouse>
     <keyMouseBottom>القائمة الرئيسية</keyMouseBottom>
     <touch></touch>
-    <touchBottom>لقائمة الرئيسية</touchBottom>
+    <touchBottom>القائمة الرئيسية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPlay</id>
     <keyMouse></keyMouse>
-    <keyMouseBottom>افتح لعبة</keyMouseBottom>
+    <keyMouseBottom>تشغيل اللعبة</keyMouseBottom>
     <touch></touch>
-    <touchBottom>افتح لعبة</touchBottom>
+    <touchBottom>تشغيل اللعبة</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditCameraMove</id>
     <keyMouse>&lt;leftmouse&gt; سحب الأرضية
       &lt;rightmouse&gt; تدوير الكاميرا
-      &lt;middlemouse&gt; تكبير
-      [Tab] ابحث عن الشخصية التالية</keyMouse>
+      &lt;middlemouse&gt; تكبير بعجلة الفأرة
+      [Tab] ابحث عن الشخصية التالية
+      [F4] توسيط الكاميرا</keyMouse>
     <keyMouseBottom>حرك الكاميرا</keyMouseBottom>
-    <touch>&lt;doubleDrag&gt; اسحب الارضية
-      &lt;drag&gt; انصب الكاميرا
-      &lt;rotate&gt;أدِر الكاميرا
+    <touch>&lt;doubleDrag&gt; سحب الأرضية
+      &lt;drag&gt; أمِل الكاميرا
+      &lt;rotate&gt; تدوير الكاميرا
       &lt;pinch&gt; تكبير</touch>
     <touchBottom>حرك الكاميرا</touchBottom>
   </overlay>
@@ -114,46 +115,49 @@
   </overlay>
   <overlay>
     <id>MouseEditEditObject</id>
-    <keyMouse>&lt;leftmouse&gt; اضف/اختر كائن
+    <keyMouse>&lt;leftmouse&gt; أضف/اختر كائنا
       &lt;rightmouse&gt; خيارات
 
       HelpLevelMid
-      [F3] انطباق على الشبكة
       [Tab] ابحث عن الشخصية التالية
-      [Space] حرك الكاميرا
+      [F3] انطباق على الشبكة
+      [F4] توسيط الكاميرا
+      [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</keyMouseBottom>
-    <touch>&lt;doubleTap&gt; أضف الكائن      
-      &lt;tap&gt; اختر الكائن
+    <touch>&lt;doubleTap&gt; أضف كائنا      
+      &lt;tap&gt; اختر كائنا
       &lt;drag&gt; اسحب الكائن
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocus</id>
-    <keyMouse>&lt;leftmouse&gt; سحب كائن
+    <keyMouse>&lt;leftmouse&gt; اسحب الكائن
       &lt;rightmouse&gt; خيارات
       [leftarrow][rightarrow] تغيير اللون
+      [uparrow][downarrow] محاذاة مع الجهات الأربع
 
       HelpLevelMid
-      [F3] انطباق على الشبكة
       [Tab] ابحث عن الشخصية التالية
-      [Space] حرك الكاميرا
+      [F3] انطباق على الشبكة
+      [F4] توسيط الكاميرا
+      [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</keyMouseBottom>
-    <touch>&lt;doubleTap&gt; أضف كائن
-      &lt;tap&gt; اختر كائن
-      &lt;drag&gt; اسحب كائن
+    <touch>&lt;doubleTap&gt; أضف كائنا
+      &lt;tap&gt; اختر كائنا
+      &lt;drag&gt; اسحب الكائن
       &lt;touchHold&gt; خيارات
       &lt;rotate&gt; أدِر الكائن
-      &lt;Pinch&gt; زِن الكائن</touch>
+      &lt;pinch&gt; غيّر حجم الكائن</touch>
     <touchBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditEditObjectFocusTree</id>
-    <keyMouse>&lt;leftmouse&gt; سحب الكائن
+    <keyMouse>&lt;leftmouse&gt; اسحب الكائن
       &lt;rightmouse&gt; خيارات
       [leftarrow][rightarrow] تغيير اللون
       [uparrow][downarrow] تغيير نوع الشجرة
@@ -164,78 +168,78 @@
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</keyMouseBottom>
-    <touch>&lt;doubleTap&gt; اضف كائن
-       &lt;tap&gt; اختر الكائن
+    <touch>&lt;doubleTap&gt; أضف كائنا
+      &lt;tap&gt; اختر كائنا
       &lt;drag&gt; اسحب الكائن
       &lt;touchHold&gt; خيارات
-      &lt;rotate&gt;أدِر الكائن
-      &lt;pinch&gt; زِن الكائن</touch>
+      &lt;rotate&gt; أدِر الكائن
+      &lt;pinch&gt; غيّر حجم الكائن</touch>
     <touchBottom>أداة الكائنات: إضافة أو تحرير الشخصيات والكائنات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPaths</id>
-    <keyMouse>&lt;leftmouse&gt; سحب عقدة أو حافة
+    <keyMouse>&lt;leftmouse&gt; اسحب العقدة أو الحافة
       &lt;rightmouse&gt; خيارات
-      [Shift] العمل على مسار كامل
+      [Shift] العمل على المسار كله
 
       HelpLevelMid
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة المسار: إضافة أو تحرير المسارات</keyMouseBottom>
-    <touch>&lt;tap&gt; اختر العقدة او الحافة
-      &lt;drag&gt; اسحب العقدة او الحافة
+    <touch>&lt;tap&gt; اختر عقدة أو حافة
+      &lt;drag&gt; اسحب العقدة أو الحافة
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إضافة أو تحرير المسارات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsAllPath</id>
-    <keyMouse>&lt;leftmouse&gt; اسحب العقدة او الحافة
+    <keyMouse>&lt;leftmouse&gt; اسحب العقدة أو الحافة
       &lt;rightmouse&gt; خيارات
-      [Shift] القيام بالمهمة في المسار الكامل
+      [Shift] العمل على المسار كله
 
-     HelpLevelMid
-      [Space] حرك الكاميرا
-      [Home]القائمة الرئيسية
+      HelpLevelMid
+      [Space] تحريك الكاميرا
+      [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة المسار: إضافة أو تحرير المسارات</keyMouseBottom>
     <touch>&lt;tap&gt; اختر المسار
-      &lt;drag&gt; اسحب المسار 
-      &lt;touchHold&gt; خيارات&lt;tap&gt; اختر المسار</touch>
+      &lt;drag&gt; اسحب المسار
+      &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إضافة أو تحرير المسارات(العمل في المسار)</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsAddPath</id>
-    <keyMouse>&lt;leftmouse&gt; اسحب العقدة او الحافة
+    <keyMouse>&lt;leftmouse&gt; اسحب العقدة أو الحافة
       &lt;rightmouse&gt; خيارات
-      [Shift] القيام بالعملية على المسار الكامل
+      [Shift] العمل على المسار كله
 
-     HelpLevelMid
-      [Space] حرك الكاميرا
+      HelpLevelMid
+      [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة المسار: إضافة أو تحرير المسارات</keyMouseBottom>
-    <touch>&lt;tap&gt; اضف عقدة او اربط بالعقدة
+    <touch>&lt;tap&gt; أضف عقدة أو اربط بعقدة
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إضافة أو تحرير المسارات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsDeletePath</id>
-    <touch>&lt;tap&gt; امحي المسار الكلي
+    <touch>&lt;tap&gt; حذف المسار كله
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إزالة المسارات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsDeleteNode</id>
-    <touch>&lt;tap&gt;امحي العقدة
+    <touch>&lt;tap&gt; حذف العقدة
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إزالة العقد</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusNode</id>
-    <keyMouse>&lt;leftmouse&gt; سحب عقدة
+    <keyMouse>&lt;leftmouse&gt; اسحب العقدة
       &lt;rightmouse&gt; خيارات
-      [Shift] العمل على مسار كامل
+      [Shift] العمل على المسار كله
       [leftarrow][rightarrow] تغيير اللون
       [uparrow][downarrow] تغيير نمط المسار
 
@@ -244,16 +248,16 @@
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة المسار: إضافة أو تحرير المسارات</keyMouseBottom>
-    <touch>&lt;tap&gt; اختر العقدة
+    <touch>&lt;tap&gt; اختر عقدة
       &lt;drag&gt; اسحب العقدة
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إضافة أو تحرير المسارات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusEdge</id>
-    <keyMouse>&lt;leftmouse&gt; سحب عقدة
+    <keyMouse>&lt;leftmouse&gt; اسحب الحافة
       &lt;rightmouse&gt; خيارات
-      [Shift] العمل على مسار كامل
+      [Shift] العمل على المسار كله
       [leftarrow][rightarrow] تغيير اللون
 
       HelpLevelMid
@@ -262,15 +266,15 @@
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>أداة المسار: إضافة أو تحرير المسارات</keyMouseBottom>
     <touch>&lt;tap&gt; اختر حافة
-      &lt;drag&gt;اسحب الحافة
+      &lt;drag&gt; اسحب الحافة
       &lt;touchHold&gt; خيارات</touch>
     <touchBottom>أداة المسار: إضافة أو تحرير المسارات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditPathsFocusPath</id>
-    <keyMouse>&lt;leftmouse&gt; سحب المسار
+    <keyMouse>&lt;leftmouse&gt; اسحب المسار
       &lt;rightmouse&gt; خيارات
-      [Shift] العمل على مسار كامل
+      [Shift] العمل على المسار كله
       [leftarrow][rightarrow] تغيير اللون
 
       HelpLevelMid
@@ -293,51 +297,51 @@
       [leftarrow][rightarrow] تغيير حجم الفرشاة
 
       HelpLevelMid
-      [Alt] اختر مادة الأرضية
+      [Alt] اختر المادة من الأرضية
       [F3] انطباق على الشبكة
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
     <keyMouseBottom>فرشاة الأرضية: صبغ وإضافة وحذف الأرضيات</keyMouseBottom>
-    <touch>&lt;brushBigger&gt; تصغير الفراشة
-      &lt;brushSmaller&gt; تصغير الفراشة
-      &lt;drag&gt; تحريك الفراشة</touch>
+    <touch>&lt;brushBigger&gt; تكبير الفرشاة
+      &lt;brushSmaller&gt; تصغير الفرشاة
+      &lt;drag&gt; تحريك الفرشاة</touch>
     <touchBottom>فرشاة الأرضية: صبغ وإضافة وحذف الأرضيات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaintSmooth</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
-      &lt;brushSmaller&gt;تصغير الفرشاة
-      &lt;drag&gt; اضف وارسم (ناعم)</touch>
+      &lt;brushSmaller&gt; تصغير الفرشاة
+      &lt;drag&gt; إضافة وصبغ المادة (ناعم)</touch>
     <touchBottom>فرشاة الأرضية: صبغ وإضافة  الأرضيات (سلس)</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaintCubic</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;drag&gt; اضف وارسم (تكعيبي)</touch>
+      &lt;drag&gt; إضافة وصبغ المادة (مكعب)</touch>
     <touchBottom>فرشاة الأرضية: صبغ وإضافة  الأرضيات (تكعيبي)</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainDelete</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;drag&gt; ازالة الارض</touch>
-    <touchBottom>فرشاة الأرضية: ازالة الارضيات</touchBottom>
+      &lt;drag&gt; إزالة الأرضية</touch>
+    <touchBottom>فرشاة الأرضية: إزالة الأرضيات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainPaintMagicBrush</id>
-    <keyMouse>&lt;leftmouse&gt; صبغ وإضافة الأرضية
+    <keyMouse>&lt;leftmouse&gt; صبغ وإضافة أرضية
       [Shift] +&lt;leftmouse&gt; صبغ الأرضية
       [Ctrl] +&lt;leftmouse&gt; إضافة أرضية
       &lt;rightmouse&gt; حذف
 
       [leftarrow][rightarrow] تغيير حجم الفرشاة
       [uparrow] النمط: مكعب
-      [downarrow] النمط: مسطح
+      [downarrow] النمط: ناعم
 
       HelpLevelMid
-      [Alt] اختر مادة الأرضية
+      [Alt] اختر المادة من الأرضية
       [F3] انطباق على الشبكة
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
@@ -346,14 +350,14 @@
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
       &lt;tap&gt; تحريك الفرشاة
-      &lt;drag&gt;الطلاء وإضافة المواد</touch>
+      &lt;drag&gt; صبغ وإضافة أرضية</touch>
     <touchBottom>فرشاة الأرضية: صبغ وإضافة وحذف الأرضيات</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaiseLower</id>
     <keyMouse>&lt;leftmouse&gt; رفع الأرضية
-      &lt;middlemouse&gt; تهذيب الأرضية
-      &lt;rightmouse&gt; اخفض الأرضية
+      &lt;middlemouse&gt; تنعيم الأرضية
+      &lt;rightmouse&gt; خفض الأرضية
 
       [leftarrow][rightarrow] تغيير حجم الفرشاة
 
@@ -362,31 +366,31 @@
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
-    <keyMouseBottom>رفع/خفض: إنشاء هضاب و أودية</keyMouseBottom>
-    <touch>&lt;brushBigger&gt;تكبير الفرشاة
+    <keyMouseBottom>رفع/خفض: إنشاء هضاب وأودية</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
       &lt;tap&gt; تحريك الفرشاة</touch>
-    <touchBottom>رفع/خفض: إنشاء هضاب و أودية</touchBottom>
+    <touchBottom>رفع/خفض: إنشاء هضاب وأودية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainRaising</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;drag&gt; رفع السطح</touch>
-    <touchBottom>رفع/خفض: إنشاء هضاب و أودية</touchBottom>
+      &lt;drag&gt; رفع الأرضية</touch>
+    <touchBottom>رفع/خفض: إنشاء هضاب وأودية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainLowering</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;drag&gt; رفع السطح</touch>
-    <touchBottom>رفع/خفض: إنشاء هضاب و أودية</touchBottom>
+      &lt;drag&gt; خفض الأرضية</touch>
+    <touchBottom>رفع/خفض: إنشاء هضاب وأودية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel</id>
     <keyMouse>&lt;leftmouse&gt; تنعيم
-      &lt;middlemouse&gt; تهذيب الأرضيات
-      &lt;rightmouse&gt; أكثر حدة
+      &lt;middlemouse&gt; تنعيم الأرضية
+      &lt;rightmouse&gt; تسوية
 
       [leftarrow][rightarrow] تغيير حجم الفرشاة
 
@@ -395,31 +399,31 @@
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
-    <keyMouseBottom>تسطيح: جعل الأرضية سهلة أو وعرة</keyMouseBottom>
+    <keyMouseBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</keyMouseBottom>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;tap&gt;تحريك الفرشاة</touch>
-    <touchBottom>تسطيح: جعل الأرضية سهلة أو وعرة</touchBottom>
+      &lt;tap&gt; تحريك الفرشاة</touch>
+    <touchBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleFlatten</id>
-    <touch>&lt;brushBigger&gt;تكبير الفرشاة
+    <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;drag&gt; تمليس السطح</touch>
-    <touchBottom>تسطيح: جعل الأرضية سهلة أو وعرة</touchBottom>
+      &lt;drag&gt; تسوية الأرضية</touch>
+    <touchBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSmoothLevel_ToggleSmooth</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
-      &lt;brushSmaller&gt;تصغير الفرشاة
-      &lt;drag&gt; تمليس السطح</touch>
-    <touchBottom>تسطيح: جعل الأرضية سهلة أو وعرة</touchBottom>
+      &lt;brushSmaller&gt; تصغير الفرشاة
+      &lt;drag&gt; تنعيم الأرضية</touch>
+    <touchBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly</id>
-    <keyMouse>&lt;leftmouse&gt; اضف شاهق
-      &lt;middlemouse&gt; تهذيب الأرضيات
-      &lt;rightmouse&gt; أضف تلال
+    <keyMouse>&lt;leftmouse&gt; تدبيب الأرضية
+      &lt;middlemouse&gt; تنعيم الأرضية
+      &lt;rightmouse&gt; صنع تلال
 
       [leftarrow][rightarrow] تغيير حجم الفرشاة
 
@@ -428,32 +432,32 @@
       [Space] تحريك الكاميرا
       [Home] القائمة الرئيسية
       [Esc] تشغيل</keyMouse>
-    <keyMouseBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</keyMouseBottom>
-    <touch>&lt;brushBigger&gt;تكبير الفرشاة
-      &lt;brushSmaller&gt;تصغير الفرشاة
+    <keyMouseBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</keyMouseBottom>
+    <touch>&lt;brushBigger&gt; تكبير الفرشاة
+      &lt;brushSmaller&gt; تصغير الفرشاة
       &lt;tap&gt; تحريك الفرشاة</touch>
-    <touchBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</touchBottom>
+    <touchBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSmooth</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
-      &lt;brushSmaller&gt;تصغير الفرشاة
-      &lt;tap&gt; تمليس السطح</touch>
-    <touchBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</touchBottom>
+      &lt;brushSmaller&gt; تصغير الفرشاة
+      &lt;tap&gt; تنعيم الأرضية</touch>
+    <touchBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleHilly</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
-      &lt;brushSmaller&gt;تصغير الفرشاة
-      &lt;tap&gt; تحديب الفرشاة</touch>
-    <touchBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</touchBottom>
+      &lt;brushSmaller&gt; تصغير الفرشاة
+      &lt;tap&gt; صنع تلال</touch>
+    <touchBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditTerrainSpikeyHilly_ToggleSpikey</id>
-    <touch>&lt;brushBigger&gt;  تكبير الفرشاة
+    <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;tap&gt; حدد الفرشاة</touch>
-    <touchBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</touchBottom>
+      &lt;tap&gt; تدبيب الأرضية</touch>
+    <touchBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWaterRaiseLower</id>
@@ -476,14 +480,14 @@
     <id>MouseEditWaterRaiseLower_ToggleRaise</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;tap&gt; رفع الماء</touch>
+      &lt;tap&gt; رفع منسوب الماء</touch>
     <touchBottom>أداة الماء: إضافة وإزالة وصبغ الماء</touchBottom>
   </overlay>
   <overlay>
     <id>MouseEditWaterRaiseLower_ToggleLower</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;tap&gt; تخفيض الماء</touch>
+      &lt;tap&gt; خفض منسوب الماء</touch>
     <touchBottom>أداة الماء: إضافة وإزالة وصبغ الماء</touchBottom>
   </overlay>
   <overlay>
@@ -508,7 +512,7 @@
     <id>MouseEditDeleteObjects_Deleting</id>
     <touch>&lt;brushBigger&gt; تكبير الفرشاة
       &lt;brushSmaller&gt; تصغير الفرشاة
-      &lt;tap&gt; امحي الكائنات</touch>
+      &lt;tap&gt; حذف الكائنات</touch>
     <touchBottom>أداة الحذف: استخدم فرشاة لإزالة الكائنات</touchBottom>
   </overlay>
   <overlay>
@@ -533,7 +537,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick>تحريك المؤشر</leftStick>
     <rightStick>تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -592,7 +596,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -613,7 +617,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -634,19 +638,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
     <leftShoulder mid="false">تصغير</leftShoulder>
     <rightShoulder mid="false">تكبير</rightShoulder>
-    <bottom>تسطيح: جعل الأرضية سهلة أو وعرة</bottom>
+    <bottom>تسطيح: جعل الأرضية ناعمة أو مستوية</bottom>
     <keyMouse>[Esc] تشغيل
       [Home] القائمة الرئيسية
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا</keyMouse>
-    <keyMouseBottom>تسطيح: جعل الأرضية سهلة أو وعرة</keyMouseBottom>
-    <touchBottom>تسطيح: جعل الأرضية سهلة أو وعرة</touchBottom>
+    <keyMouseBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</keyMouseBottom>
+    <touchBottom>تسطيح: جعل الأرضية ناعمة أو مستوية</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainMaterial</id>
@@ -655,7 +659,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -666,8 +670,8 @@
       [Home] القائمة الرئيسية
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا</keyMouse>
-    <keyMouseBottom>فرشاة الأرضية: إرسم أوضافة أوحذف الأرضية</keyMouseBottom>
-    <touchBottom>فرشاة الأرضية: إرسم أوضافة أوحذف الأرضية</touchBottom>
+    <keyMouseBottom>فرشاة الأرضية: صبغ وإضافة وحذف الأرضيات</keyMouseBottom>
+    <touchBottom>فرشاة الأرضية: صبغ وإضافة وحذف الأرضيات</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainSpikeyHilly</id>
@@ -676,19 +680,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
     <leftShoulder mid="false">تصغير</leftShoulder>
     <rightShoulder mid="false">تكبير</rightShoulder>
-    <bottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</bottom>
+    <bottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</bottom>
     <keyMouse>[Esc] تشغيل
       [Home] القائمة الرئيسية
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا</keyMouse>
-    <keyMouseBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</keyMouseBottom>
-    <touchBottom>تخشين: إنشاء أرضية بتلال شاهقة أو عريضة</touchBottom>
+    <keyMouseBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</keyMouseBottom>
+    <touchBottom>تخشين: إنشاء أرضية مدببة أو ذات تلال</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainUpDown</id>
@@ -697,19 +701,19 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
     <leftShoulder mid="false">تصغير</leftShoulder>
     <rightShoulder mid="false">تكبير</rightShoulder>
-    <bottom>رفع/خفض: نشاء تلال هضاب و أودية</bottom>
+    <bottom>رفع/خفض: إنشاء هضاب وأودية</bottom>
     <keyMouse>[Esc] تشغيل
       [Home] القائمة الرئيسية
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا</keyMouse>
-    <keyMouseBottom>رفع/خفض: نشاء تلال هضاب و أودية</keyMouseBottom>
-    <touchBottom>رفع/خفض: نشاء تلال هضاب و أودية</touchBottom>
+    <keyMouseBottom>رفع/خفض: إنشاء هضاب وأودية</keyMouseBottom>
+    <touchBottom>رفع/خفض: إنشاء هضاب وأودية</touchBottom>
   </overlay>
   <overlay>
     <id>ToolMenuTerrainWater</id>
@@ -718,7 +722,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -739,7 +743,7 @@
     <y></y>
     <x></x>
     <b></b>
-    <a>أداة التحديد</a>
+    <a>اختر الأداة</a>
     <leftStick mid="false">تحريك المؤشر</leftStick>
     <rightStick mid="false">تدوير الكاميرا</rightStick>
     <dpadHorizontal>تغيير التحديد</dpadHorizontal>
@@ -886,12 +890,12 @@
     <a>اختر فرشاة</a>
     <leftTrigger>الفرشاة السابقة</leftTrigger>
     <rightTrigger>الفرشاة التالية</rightTrigger>
-    <bottom>Linear الفرشاة المرقشة</bottom>
+    <bottom>فرشاة مرقشة خطية</bottom>
     <keyMouse>[Y] وافق ثم انتقل إلى منتقي المواد
       [leftarrow][rightarrow] تغيير الفرشاة
       [Enter] اختر فرشاة</keyMouse>
-    <keyMouseBottom>Linear الفرشاة المرقشة</keyMouseBottom>
-    <touchBottom>Linear الفرشاة المرقشة</touchBottom>
+    <keyMouseBottom>فرشاة مرقشة خطية</keyMouseBottom>
+    <touchBottom>فرشاة مرقشة خطية</touchBottom>
   </overlay>
   <overlay>
     <id>BrushPickerMagic</id>
@@ -916,9 +920,9 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير</keyMouse>
     <keyMouseBottom>انقل الكاميرا إلى الموضع الذي ترغب، ثم اضغط على [Enter]</keyMouseBottom>
-    <touch>&lt;doubleDrag&gt; اسحب الارض
-      &lt;drag&gt; انصب الكاميرا
-      &lt;rotate&gt; أدِر الكاميرا 
+    <touch>&lt;doubleDrag&gt; سحب الأرضية
+      &lt;drag&gt; أمِل الكاميرا
+      &lt;rotate&gt; تدوير الكاميرا
       &lt;pinch&gt; تكبير</touch>
     <touchBottom>انقل الكاميرا إلى الموضع الذي ترغب، ثم انقر هنا</touchBottom>
   </overlay>
@@ -928,7 +932,7 @@
     <id>ObjectEdit</id>
     <y></y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>إضافة</a>
     <leftTrigger ghosted="true">قص</leftTrigger>
     <rightTrigger ghosted="false">لصق</rightTrigger>
@@ -944,14 +948,14 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <!-- Nothing selected, nothing moused, nothing in the clipboard-->
     <id>ObjectEditEmptyClipboard</id>
     <y></y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>إضافة</a>
     <leftTrigger ghosted="true">قص</leftTrigger>
     <rightTrigger ghosted="true">لصق</rightTrigger>
@@ -966,7 +970,7 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <!-- Something selected (picked up, red), nothing moused. Selected thing is a gameactor.-->
@@ -987,9 +991,9 @@
   <overlay>
     <!-- GameActor cursored (not picked up, blue), nothing moused.-->
     <id>ObjectEditFocusProgrammable</id>
-    <y>برنامج</y>
+    <y>برمجة</y>
     <x>إعدادات</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>التقاط</a>
     <leftTrigger>قص</leftTrigger>
     <rightTrigger>استنساخ</rightTrigger>
@@ -1005,9 +1009,9 @@
   <overlay>
     <!--A Tree is cursored (not picked up), nothing highlighted.-->
     <id>TreeEditFocusProgrammable</id>
-    <y>برنامج</y>
+    <y>برمجة</y>
     <x>إعدادات</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>التقاط</a>
     <leftTrigger>قص</leftTrigger>
     <rightTrigger>استنساخ</rightTrigger>
@@ -1021,7 +1025,7 @@
   </overlay>
   <overlay>
     <id>ObjectEditMouseOver</id>
-    <keyMouse>[Y] برنامج
+    <keyMouse>[Y] برمجة
       [X] إعدادات
       [leftarrow][rightarrow] تغيير اللون
       [uparrow][downarrow] تغيير الحجم
@@ -1037,11 +1041,11 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>TreeEditMouseOver</id>
-    <keyMouse>[Y] برنامج
+    <keyMouse>[Y] برمجة
       [X] إعدادات
       [leftarrow][rightarrow] تغيير اللون
       [uparrow][downarrow] تغيير الحجم
@@ -1058,14 +1062,14 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <!--End of the object edit permutations-->
   <overlay>
     <id>ObjectTweak</id>
     <y></y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a></a>
     <leftStick>تحريك المؤشر</leftStick>
     <rightStick>تدوير الكاميرا</rightStick>
@@ -1077,7 +1081,7 @@
     <id>ObjectTweakFocus</id>
     <y></y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>تعديل الإعدادات</a>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
     <leftStick>تحريك المؤشر</leftStick>
@@ -1088,9 +1092,9 @@
   </overlay>
   <overlay>
     <id>ObjectTweakFocusProgrammable</id>
-    <y>برنامج</y>
+    <y>برمجة</y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>تعديل الإعدادات</a>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
     <leftStick>تحريك المؤشر</leftStick>
@@ -1111,7 +1115,7 @@
   <overlay>
     <id>PieSelectorProgrammingNoSelection</id>
     <b>إلغاء</b>
-    <leftStick>اختبر اللبنة</leftStick>
+    <leftStick>اختر لبنة</leftStick>
   </overlay>
   <overlay>
     <id>PieSelectorProgramming</id>
@@ -1195,7 +1199,7 @@
     <rightTrigger>المادة التالية</rightTrigger>
     <bottom>اختر مادة</bottom>
     <keyMouse>[X] وافق ثم انتقل إلى منتقي الفرشاة
-      [leftarrow][rightarrow] غير المادة
+      [leftarrow][rightarrow] تغيير المادة
       [uparrow] النمط: مكعب
       [downarrow] النمط: ناعم
       [Enter] اختر المادة
@@ -1211,7 +1215,7 @@
     <leftTrigger>المادة السابقة</leftTrigger>
     <rightTrigger>المادة التالية</rightTrigger>
     <bottom>اختر مادة</bottom>
-    <keyMouse>[leftarrow][rightarrow] غير المادة
+    <keyMouse>[leftarrow][rightarrow] تغيير المادة
       [Enter] اختر المادة</keyMouse>
   </overlay>
   <overlay>
@@ -1230,7 +1234,7 @@
     <id>HeightMapTool</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>تنعيم</a>
     <leftTrigger>تخفيض</leftTrigger>
     <rightTrigger>رفع</rightTrigger>
@@ -1244,7 +1248,7 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; تخفيض
+      [Ctrl]+&lt;leftmouse&gt; خفض
       [Alt]+&lt;leftmouse&gt; تنعيم
       [Space]+&lt;leftmouse&gt; رفع
 
@@ -1252,7 +1256,7 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>HeightMapToolStart</id>
@@ -1272,7 +1276,7 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; تخفيض
+      [Ctrl]+&lt;leftmouse&gt; خفض
       [Alt]+&lt;leftmouse&gt; تنعيم
       [Space]+&lt;leftmouse&gt; رفع
 
@@ -1286,8 +1290,8 @@
     <id>HeightMapToolGoing</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
-    <a>ناعم</a>
+    <b>قائمة الأدوات</b>
+    <a>تنعيم</a>
     <leftTrigger>اخفض الأرضية</leftTrigger>
     <rightTrigger>ارفع الأرضية</rightTrigger>
     <dpadVertical></dpadVertical>
@@ -1300,21 +1304,21 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; تخفيض
-      [Alt]+&lt;leftmouse&gt; ناعم
+      [Ctrl]+&lt;leftmouse&gt; خفض
+      [Alt]+&lt;leftmouse&gt; تنعيم
       [Space]+&lt;leftmouse&gt; رفع
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>AddTool</id>
     <y>منتقي المواد</y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>غير لون الأرضية</a>
     <leftTrigger>امسح الأرضية</leftTrigger>
     <rightTrigger>أضف أرضية</rightTrigger>
@@ -1330,20 +1334,20 @@
       [leftarrow][rightarrow] حجم الفرشاة
 
       [Ctrl]+&lt;leftmouse&gt; امسح الأرضية
-      [Alt]+&lt;leftmouse&gt; غير لون الأرضية
+      [Alt]+&lt;leftmouse&gt; غيّر لون الأرضية
       [Space]+&lt;leftmouse&gt; أضف أرضية
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>AddToolMagicBrush</id>
     <y>منتقي المواد</y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>غير لون الأرضية</a>
     <leftTrigger>امسح الأرضية</leftTrigger>
     <rightTrigger ghosted="true">أضف أرضية</rightTrigger>
@@ -1362,13 +1366,13 @@
       [downarrow] النمط: ناعم
 
       [Ctrl]+&lt;leftmouse&gt; امسح الأرضية
-      [Alt]+&lt;leftmouse&gt; غير لون الأرضية
+      [Alt]+&lt;leftmouse&gt; غيّر لون الأرضية
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>AddToolStart</id>
@@ -1390,7 +1394,7 @@
       [leftarrow][rightarrow] حجم الفرشاة
 
       [Ctrl]+&lt;leftmouse&gt; امسح الأرضية
-      [Alt]+&lt;leftmouse&gt; غير لون الأرضية
+      [Alt]+&lt;leftmouse&gt; غيّر لون الأرضية
       [Space]+&lt;leftmouse&gt; أضف أرضية
 
       &lt;leftmouse&gt; تحريك الكاميرا
@@ -1403,7 +1407,7 @@
     <id>AddToolGoing</id>
     <y>منتقي المواد</y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>غير المادة</a>
     <leftTrigger>مسح</leftTrigger>
     <rightTrigger>إضافة</rightTrigger>
@@ -1419,23 +1423,23 @@
       [leftarrow][rightarrow] حجم الفرشاة
 
       [Ctrl]+&lt;leftmouse&gt; امسح الأرضية
-      [Alt]+&lt;leftmouse&gt; غير لون الأرضية
+      [Alt]+&lt;leftmouse&gt; غيّر لون الأرضية
       [Space]+&lt;leftmouse&gt; أضف أرضية
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>NoiseTool</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
-    <a>ناعم</a>
-    <leftTrigger>متموج</leftTrigger>
-    <rightTrigger>حاد</rightTrigger>
+    <b>قائمة الأدوات</b>
+    <a>تنعيم</a>
+    <leftTrigger>تدبيب</leftTrigger>
+    <rightTrigger>تلال</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
     <leftStick>نقل الفرشاة</leftStick>
@@ -1446,24 +1450,24 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; حاد
-      [Alt]+&lt;leftmouse&gt; ناعم
-      [Space]+&lt;leftmouse&gt; متموج
+      [Ctrl]+&lt;leftmouse&gt; تدبيب
+      [Alt]+&lt;leftmouse&gt; تنعيم
+      [Space]+&lt;leftmouse&gt; تلال
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>NoiseToolStart</id>
     <y></y>
     <x>منتقي الفرشاة</x>
     <b>تخطي</b>
-    <a>ناعم</a>
-    <leftTrigger>متموج</leftTrigger>
-    <rightTrigger>حاد</rightTrigger>
+    <a>تنعيم</a>
+    <leftTrigger>تدبيب</leftTrigger>
+    <rightTrigger>تلال</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
     <leftStick>نقل الفرشاة</leftStick>
@@ -1474,9 +1478,9 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; حاد
-      [Alt]+&lt;leftmouse&gt; ناعم
-      [Space]+&lt;leftmouse&gt; متموج
+      [Ctrl]+&lt;leftmouse&gt; تدبيب
+      [Alt]+&lt;leftmouse&gt; تنعيم
+      [Space]+&lt;leftmouse&gt; تلال
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
@@ -1488,10 +1492,10 @@
     <id>NoiseToolGoing</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
-    <a>ناعم</a>
-    <leftTrigger>متموج</leftTrigger>
-    <rightTrigger>حاد</rightTrigger>
+    <b>قائمة الأدوات</b>
+    <a>تنعيم</a>
+    <leftTrigger>تدبيب</leftTrigger>
+    <rightTrigger>تلال</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
     <leftStick>نقل الفرشاة</leftStick>
@@ -1502,24 +1506,24 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; حاد
-      [Alt]+&lt;leftmouse&gt; ناعم
-      [Space]+&lt;leftmouse&gt; متموج
+      [Ctrl]+&lt;leftmouse&gt; تدبيب
+      [Alt]+&lt;leftmouse&gt; تنعيم
+      [Space]+&lt;leftmouse&gt; تلال
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>LevelTool</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a></a>
-    <leftTrigger>ناعم</leftTrigger>
-    <rightTrigger>مستوي</rightTrigger>
+    <leftTrigger>تنعيم</leftTrigger>
+    <rightTrigger>تسوية</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
     <leftStick>نقل الفرشاة</leftStick>
@@ -1529,23 +1533,23 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Alt]+&lt;leftmouse&gt; ناعم
-      [Space]+&lt;leftmouse&gt; مستوي
+      [Alt]+&lt;leftmouse&gt; تنعيم
+      [Space]+&lt;leftmouse&gt; تسوية
 
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
     <bottom></bottom>
   </overlay>
   <overlay>
     <id>LevelToolStart</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>تمهيد فوري</a>
-    <leftTrigger>ناعم</leftTrigger>
+    <leftTrigger>تنعيم</leftTrigger>
     <rightTrigger>تمهيد بطيء</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
@@ -1557,7 +1561,7 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; ناعم
+      [Ctrl]+&lt;leftmouse&gt; تنعيم
       [Alt]+&lt;leftmouse&gt; تمهيد فوري
       [Space]+&lt;leftmouse&gt; تمهيد بطيء
 
@@ -1571,9 +1575,9 @@
     <id>LevelToolGoing</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a>تمهيد فوري</a>
-    <leftTrigger>ناعم</leftTrigger>
+    <leftTrigger>تنعيم</leftTrigger>
     <rightTrigger>تمهيد بطيء</rightTrigger>
     <dpadVertical></dpadVertical>
     <dpadHorizontal>حجم الفرشاة</dpadHorizontal>
@@ -1585,7 +1589,7 @@
     <keyMouse>[X] منتقي الفرشاة
       [leftarrow][rightarrow] حجم الفرشاة
 
-      [Ctrl]+&lt;leftmouse&gt; ناعم
+      [Ctrl]+&lt;leftmouse&gt; تنعيم
       [Alt]+&lt;leftmouse&gt; تمهيد فوري
       [Space]+&lt;leftmouse&gt; تمهيد بطيء
 
@@ -1593,13 +1597,13 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>WaterAdd</id>
     <y>اختر نوع الماء</y>
     <x></x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <a>حدد نوع الماء</a>
     <leftTrigger>خفض منسوب الماء</leftTrigger>
     <rightTrigger>رفع منسوب الماء</rightTrigger>
@@ -1616,18 +1620,17 @@
       [Alt]+&lt;leftmouse&gt; حدد نوع الماء
       [Space]+&lt;leftmouse&gt; رفع منسوب الماء
 
-      &lt;leftmouse&gt; تحريك المؤشر
       &lt;leftmouse&gt; تحريك الكاميرا
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>DelObjTool</id>
     <y></y>
     <x>منتقي الفرشاة</x>
-    <b>قائمة الإعدادات</b>
+    <b>قائمة الأدوات</b>
     <leftTrigger>حذف الكائنات</leftTrigger>
     <rightTrigger>حذف الكائنات</rightTrigger>
     <rightTrigger></rightTrigger>
@@ -1648,13 +1651,13 @@
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] قائمة الإعدادات</keyMouse>
+      [Esc] قائمة الأدوات</keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointNode</id>
-    <y>أضغ المزيد من العقد</y>
+    <y>أضف المزيد من العقد</y>
     <x>تحديد المسار بأكمله</x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a>التقاط</a>
     <dpadVertical>تغيير النوع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
@@ -1670,7 +1673,7 @@
     <id>EditWayPointEdge</id>
     <y>تغيير الاتجاهات</y>
     <x>تحديد المسار بأكمله</x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a>التقاط</a>
     <dpadVertical>تغيير النوع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
@@ -1686,7 +1689,7 @@
     <id>EditWayPointPath</id>
     <y>تغيير الاتجاهات</y>
     <x>اختيار عقدة/حافة</x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a>التقاط</a>
     <dpadVertical>تغيير النوع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
@@ -1702,8 +1705,8 @@
     <id>EditWayPointMoveNode</id>
     <y></y>
     <x>انتق المسار بأكمله</x>
-    <b>اكتمل</b>
-    <a>إلقاء</a>
+    <b>تم</b>
+    <a>ضع</a>
     <dpadVertical>تغيير الارتفاع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
     <leftTrigger>حذف العقدة</leftTrigger>
@@ -1718,8 +1721,8 @@
     <id>EditWayPointMoveEdge</id>
     <y>تغيير الاتجاهات</y>
     <x>انتق المسار بأكمله</x>
-    <b>اكتمل</b>
-    <a>إلقاء</a>
+    <b>تم</b>
+    <a>ضع</a>
     <dpadVertical>تغيير الارتفاع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
     <leftTrigger>حذف الحافة</leftTrigger>
@@ -1734,8 +1737,8 @@
     <id>EditWayPointMovePath</id>
     <y>تغيير الاتجاهات</y>
     <x>اختيار عقدة/حافة</x>
-    <b>اكتمل</b>
-    <a>إلقاء</a>
+    <b>تم</b>
+    <a>ضع</a>
     <dpadVertical>تغيير الارتفاع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
     <leftTrigger>حذف المسار</leftTrigger>
@@ -1748,9 +1751,9 @@
   </overlay>
   <overlay>
     <id>EditWayPointAddNode</id>
-    <y>ضع عقدة ثم انتهي</y>
+    <y>ضع العقدة وأنهِ</y>
     <x></x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a>ضع عقدة</a>
     <dpadVertical>تغيير النوع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
@@ -1766,7 +1769,7 @@
     <id>EditWayPointEndAddNode</id>
     <y></y>
     <x></x>
-    <b>اكتمل</b>
+    <b>تم</b>
     <a></a>
     <dpadVertical>تغيير النوع</dpadVertical>
     <dpadHorizontal>تغيير اللون</dpadHorizontal>
@@ -1785,9 +1788,9 @@
 
       &lt;leftmouse&gt; اسحب العقدة
       [Shift]+&lt;leftmouse&gt; ارفع أو اخفض العقدة
-      [X] وضع المسار التام
+      [X] وضع المسار كله
 
-      [Space]+&lt;leftmouse&gt; أضغ المزيد من العقد
+      [Space]+&lt;leftmouse&gt; أضف المزيد من العقد
       [Ctrl]+&lt;leftmouse&gt; حذف العقدة
 
       &lt;rightmouse&gt; تدوير الكاميرا
@@ -1802,10 +1805,10 @@
 
       &lt;leftmouse&gt; اسحب الحافة
       [Shift]+&lt;leftmouse&gt; ارفع أو اخفض الحافة
-      [X] وضع المسار التام
+      [X] وضع المسار كله
 
       [Space]+&lt;leftmouse&gt; تقسيم الحافة
-      [Ctrl]+&lt;leftmouse&gt; حذف  الحافة
+      [Ctrl]+&lt;leftmouse&gt; حذف الحافة
 
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
@@ -1835,24 +1838,24 @@
       [Tab] تغيير النوع
 
       &lt;leftmouse&gt; أضف عقدة واستمر
-      [Alt]+&lt;leftmouse&gt; أضف عقدة واخرج
+      [Alt]+&lt;leftmouse&gt; أضف عقدة وأنهِ
 
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] اكتملت الإضافة</keyMouse>
+      [Esc] انتهت الإضافة</keyMouse>
   </overlay>
   <overlay>
     <id>EditWayPointEndFree</id>
     <keyMouse>[leftarrow][rightarrow] تغيير اللون
       [Tab] تغيير النوع
 
-      &lt;leftmouse&gt; اكتملت الإضافة
+      &lt;leftmouse&gt; انتهت الإضافة
 
       &lt;rightmouse&gt; تدوير الكاميرا
       [PgUp][PgDn] تكبير/تصغير
 
-      [Esc] اكتملت الإضافة</keyMouse>
+      [Esc] انتهت الإضافة</keyMouse>
   </overlay>
   <overlay>
     <id>RunSimulation</id>
@@ -1881,9 +1884,9 @@
     <b></b>
     <a>استمرار</a>
     <bottom>تم إيقاف اللعبة مؤقتا, اضغط على &lt;a&gt; للاستئناف.</bottom>
-    <keyMouse>[pause] استمرار</keyMouse>
-    <keyMouseBottom>تم إيقاف اللعبة مؤقتا، اضغط على [pause] للاستئناف.</keyMouseBottom>
-    <touchBottom>م إيقاف اللعبة مؤقتا، انقر هنا للاستئناف</touchBottom>
+    <keyMouse>[Pause] استمرار</keyMouse>
+    <keyMouseBottom>تم إيقاف اللعبة مؤقتا، اضغط على [Pause] للاستئناف.</keyMouseBottom>
+    <touchBottom>تم إيقاف اللعبة مؤقتا، انقر هنا للاستئناف.</touchBottom>
   </overlay>
   <overlay>
     <id>Programming</id>
@@ -1907,7 +1910,7 @@
       [Insert] لصق الصفحة
       [Esc] رجوع
       [Ctrl-P] طباعة الكود</keyMouse>
-    <touch>&lt;tap&gt; اقلب الصفحة
+    <touch>&lt;tap&gt; تبديل الصفحة
       &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
@@ -1923,7 +1926,7 @@
       [Delete] قص الصفحة
       [Esc] رجوع
       [Ctrl-P] طباعة الكود</keyMouse>
-    <touch>&lt;tap&gt; اقلب الصفحة
+    <touch>&lt;tap&gt; تبديل الصفحة
       &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
@@ -1935,17 +1938,17 @@
     <leftTrigger>قص الصف</leftTrigger>
     <rightTrigger>لصق الصف</rightTrigger>
     <bottom></bottom>
-    <keyMouse>&lt;leftmouse&gt; انتق الصف
+    <keyMouse>&lt;leftmouse&gt; التقط الصف
       &lt;rightmouse&gt; قص الصف
-      [Enter] اختر الصف
+      [Enter] التقط الصف
       [Tab] الصفحة التالية
       [Shift][Tab] الصفحة السابقة
       [Delete] قص الصف
       [Insert] لصق الصف
       [Esc] رجوع
-      [Ctrl-P] اطبع الكود</keyMouse>
-    <touch>&lt;tap&gt; اختر سطر
-      &lt;drag&gt; حرك سطر
+      [Ctrl-P] طباعة الكود</keyMouse>
+    <touch>&lt;tap&gt; اختر صفا
+      &lt;drag&gt; حرك الصف
       &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
@@ -1957,21 +1960,21 @@
     <leftTrigger>قص الصف</leftTrigger>
     <rightTrigger ghosted="true">لصق الصف</rightTrigger>
     <bottom></bottom>
-    <keyMouse>&lt;leftmouse&gt; انتق الصف
+    <keyMouse>&lt;leftmouse&gt; التقط الصف
       &lt;rightmouse&gt; قص الصف
-      [Enter] اختر الصف
+      [Enter] التقط الصف
       [Tab] الصفحة التالية
       [Shift][Tab] الصفحة السابقة
       [Delete] قص الصف
       [Esc] رجوع
-      [Ctrl-P] اطبع الكود</keyMouse>
-    <touch>&lt;tap&gt; اختر سطر
-      &lt;drag&gt; حرك سطر
+      [Ctrl-P] طباعة الكود</keyMouse>
+    <touch>&lt;tap&gt; اختر صفا
+      &lt;drag&gt; حرك الصف
       &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
     <id>RowMove</id>
-    <y>تعليمات</y>
+    <y>طباعة الكود</y>
     <x></x>
     <b>إغلاق</b>
     <leftStick>غير أولوية الصف</leftStick>
@@ -1980,31 +1983,31 @@
     <keyMouse>[uparrow] حرك لأعلى
       [downarrow] حرك لأسفل
       [rightarrow] مسافة بادئة
-      [leftarrow] ألغ المسافة البادئة
+      [leftarrow] ألغِ المسافة البادئة
       [Enter] ضع هنا
-      [Ctrl-P] اطبع الكود</keyMouse>
-    <touch>&lt;tap&gt; اختر سطر
-      &lt;drag&gt; حرك سطر
+      [Ctrl-P] طباعة الكود</keyMouse>
+    <touch>&lt;tap&gt; اختر صفا
+      &lt;drag&gt; حرك الصف
       &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
     <id>Tile</id>
     <y>مساعدة</y>
-    <x>امسح العنوان</x>
+    <x>حذف اللبنة</x>
     <b>اغلاق</b>
-    <a>تغيير العنوان</a>
-    <leftTrigger>امسح العنوان</leftTrigger>
+    <a>تغيير اللبنة</a>
+    <leftTrigger>حذف اللبنة</leftTrigger>
     <bottom></bottom>
-    <keyMouse>&lt;leftmouse&gt;اضف\غير القرميدة
-      &lt;rightmouse&gt; امحي القرميدة
-      [Enter] اضف\غير القرميدة
-      [Tab] الصفحة القادمة
+    <keyMouse>&lt;leftmouse&gt; إضافة/تغيير اللبنة
+      &lt;rightmouse&gt; حذف اللبنة
+      [Enter] إضافة/تغيير اللبنة
+      [Tab] الصفحة التالية
       [Shift][Tab] الصفحة السابقة
-      [Delete] امحي القرميد
+      [Delete] حذف اللبنة
       [Esc] رجوع
-      [Ctrl-P] اطبع الكود</keyMouse>
-    <touch>&lt;انقر&gt; اضافة\تغيير العنوان/
-      &lt;شاشة اللمس&gt; اختيارات</touch>
+      [Ctrl-P] طباعة الكود</keyMouse>
+    <touch>&lt;tap&gt; إضافة/تغيير اللبنة
+      &lt;touchHold&gt; خيارات</touch>
   </overlay>
   <overlay>
     <id>EditWorldParameters</id>
@@ -2080,8 +2083,8 @@
   </overlay>
   <overlay>
     <id>ModularPictureList</id>
-    <dpadHorizontal>ضبط الإعدادات</dpadHorizontal>
-    <keyMouse>[leftarrow][rightarrow] ضبط الإعدادات
+    <dpadHorizontal>تغيير التحديد</dpadHorizontal>
+    <keyMouse>[leftarrow][rightarrow] تغيير الإعداد
       [Esc] رجوع</keyMouse>
   </overlay>
   <overlay>
@@ -2120,7 +2123,7 @@
     <a>تغيير</a>
     <b>تم</b>
     <keyMouse>[uparrow][downarrow] اختر الوسم
-      [Enter] تثبيت الوسم
+      [Enter] تبديل الوسم
       [Esc] رجوع</keyMouse>
   </overlay>
   <overlay>
@@ -2128,7 +2131,7 @@
     <a>اعرض تاريخ التغييرات</a>
     <x>احذف تاريخ التغييرات</x>
     <keyMouse>[A] اعرض تاريخ التغييرات
-      [X]  تاريخ التغييرات
+      [X] احذف تاريخ التغييرات
       [Esc] رجوع</keyMouse>
   </overlay>
 </XmlOverlayData>

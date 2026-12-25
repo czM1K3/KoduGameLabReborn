@@ -85,22 +85,56 @@
     <back>Til baka</back>
     <exitTutorial>Hætta leiðsögn</exitTutorial>
   </tutorial>
+  <auth>
+    <signInTitle>Skrá inn</signInTitle>
+    <signOutTitle>Skrá út</signOutTitle>
+    <newUserTitle>Bæta við nýjum höfundi</newUserTitle>
+    
+    <creator>Höfundur</creator>
+    <currentlySignedInAs>Nú skráð inn sem :</currentlySignedInAs>
+    <pin>PIN-númer</pin>
+    <pinError>Rangt PIN-númer</pinError>
+    <pinTooShort>Of stutt, þarf 4 tölustafi.</pinTooShort>
+    <pinTooSimple>Of einfalt.</pinTooSimple>
+
+    <keepSignedIn>Halda mér innskráðum þegar Kodu lokar.</keepSignedIn>
+
+    <ok>Í lagi</ok>
+    <cancel>Hætta við</cancel>
+    <signOut>Skrá út</signOut>
+
+    <helpText>Velkomin á innskráningarsíðu Kodu.  Hér getur þú búið til nýjan aðgang eða skráð þig inn á aðgang sem er til.
+
+Til að búa til nýjan aðgang velur þú höfundarnafn og PIN-númer.  Höfundarnafnið birtist á heimunum sem þú býrð til.  Þannig finnur þú heimana þína bæði í Kodu og á vefsvæði Kodu-samfélagsins.  Til öryggis á netinu skaltu velja höfundarnafn sem er bara fornafnið þitt eða, enn betra, gælunafn.  Ekki nota eftirnafnið þitt, netfangið þitt eða aðrar upplýsingar sem gætu sýnt hver þú ert á netinu, því nafnið sést ef þú setur heima á vefsvæði Kodu-samfélagsins.
+
+PIN-númerið á að vera 4 tölustafir.  Það er leyniorðið þitt.  Einföld mynstur eins og 1111 eða 1234 eru ekki leyfð.
+
+Þegar þú hefur búið til aðgang getur þú notað sama höfundarnafn og PIN-númer til að skrá þig inn.
+
+Þú þarft ekki að búa til aðgang.  Þá smellir þú bara á 'Í lagi' og ert skráður inn á gestaaðganginn.
+
+Þú getur hvenær sem er búið til nýjan aðgang með því að velja nýtt höfundarnafn og PIN-númer.</helpText>
+
+    <helpTextShort>Til öryggis á netinu skaltu velja höfundarnafn sem er bara fornafnið þitt eða, enn betra, gælunafn.  Ekki nota eftirnafnið þitt, netfangið þitt eða aðrar upplýsingar sem gætu sýnt hver þú ert á netinu.</helpTextShort>
+  </auth>
 
   <mainMenu>
     <mainMenu></mainMenu>
     <resume>TAKA UPP ÞRÁÐINN</resume>
     <new>NÝR HEIMUR</new>
     <play>HLAÐA HEIMI</play>
+    <import>FLYTJA INN AF SKJÁBORÐI</import>
     <options>VALKOSTIR</options>
     <help>HJÁLP</help>
     <exit>HÆTTA Í KODU</exit>
+    <paused>Kodu er í bið.  Stækkaðu gluggann í fulla breidd til að halda áfram.</paused>
   </mainMenu>
 
   <programming>
     <page>Blað</page>
     <back>Til baka</back>
     <save>Vista</save>
-    <fullScreen>Sýna textann eins og hann birtist hér</fullScreen>
+    <fullScreen>Allur skjárinn</fullScreen>
     <thoughtBalloonSequential>Sýna í talblöðru, birta línur í röð</thoughtBalloonSequential>
     <thoughtBalloonRandom>Sýna í talblöðru, velja línur af handahófi</thoughtBalloonRandom>
 
@@ -154,6 +188,7 @@
     <worldTweak>Breyta stillingum heims</worldTweak>
     <paste>Líma</paste>
     <empty>tómt</empty>
+    <rename>Endurnefna</rename>
 
     <program>Forrita</program>
     <objectTweak>Breyta stillingum</objectTweak>
@@ -218,9 +253,10 @@
     <sortDate>Dagsetning</sortDate>
     <sortCreator>Höfundur</sortCreator>
     <sortTitle>Titill</sortTitle>
+    <sortRank>Einkunn</sortRank>
 
-    <loadingLevelMessage>Hleð heimi, vinsamlegast bíða...</loadingLevelMessage>
-    <deletingLevelMessage>Eyði heimi, vinsamlegast bíða...</deletingLevelMessage>
+    <loadingLevelMessage>Hleð heimi, vinsamlegast bíddu...</loadingLevelMessage>
+    <deletingLevelMessage>Eyði heimi, vinsamlegast bíddu...</deletingLevelMessage>
 
     <levelNotFirstMessage>Þetta borð hefur önnur borð sem tengjast því. Viltu hlaða inn fyrsta borðinu í keðjunni?</levelNotFirstMessage>
     <levelLinksBrokenMessage>Þetta borð er hluti af keðju með slitnar tengingar - sum borðin munu ekki tengjast rétt.</levelLinksBrokenMessage>
@@ -293,6 +329,7 @@
     <debugPathFollow>Villuleit: notkun slóða</debugPathFollow>
     <debugDisplayCollisions>Villuleit: sýna upplýsingar um árekstra</debugDisplayCollisions>
     <debugDisplayLinesOfPerception>Villuleit: sýna línur fyrir sjón og heyrn</debugDisplayLinesOfPerception>
+    <debugDisplayCurrentPage>Villuleit: sýna virkt forritunarblað</debugDisplayCurrentPage>
     <foleyVolume>Styrkur hljóða</foleyVolume>
     <musicVolume>Styrkur tónlistar</musicVolume>
 
@@ -356,6 +393,8 @@
     <back>Til baka</back>
     <pushRange>Áhrifasvið þegar ýtt er</pushRange>
     <pushStrength>Afl þegar ýtt er</pushStrength>
+    <renameTitle>Endurnefna þennan hlut</renameTitle>
+    <rename>Endurnefna</rename>
     <lightrange>Áhrifasvið ljóss</lightrange>
     <immobile>Kyrrstæður</immobile>
     <invulnerable>Óvinnandi</invulnerable>
@@ -368,16 +407,18 @@
     <farAwayDistance>Fjarlægð</farAwayDistance>
     <showSensors>Sýna nema</showSensors>
     <showHitPoints>Sýna heilsu</showHitPoints>
-    <maxHitPoints>Heilsa í byrjun</maxHitPoints>
+    <maxHitPoints>Mesta heilsa</maxHitPoints>
     <camouflaged>Felulitaður</camouflaged>
     <kickStrength>Afl sparks</kickStrength>
     <kickRate>Tími milli sparka</kickRate>
     <reScale>Stærðarhlutfall</reScale>
+    <holdDistance>Haldfjarlægð</holdDistance>
     <movementSpeedMultiplier>Stuðull fyrir hraða áfram</movementSpeedMultiplier>
     <turningSpeedMultiplier>Stuðull fyrir snúningshraða</turningSpeedMultiplier>
     <linearAccelerationMultiplier>Stuðull fyrir hröðun áfram</linearAccelerationMultiplier>
     <turningAccelerationMultiplier>Stuðull fyrir hröðun snúnings</turningAccelerationMultiplier>
     <verticalSpeedMultiplier>Stuðull fyrir lóðréttan hraða</verticalSpeedMultiplier>
+    <verticalAccelerationMultiplier>Stuðull fyrir lóðrétta hröðun</verticalAccelerationMultiplier>
     <bounciness>Fjaðurmagn</bounciness>
     <friction>Viðnám</friction>
 
@@ -400,9 +441,10 @@
 
     <glowAmt>Styrkleiki glóðar</glowAmt>
     <glowLights>Ljósstyrkleiki glóðar</glowLights>
-    <glowEmission>Glóð lýsir sjálfan</glowEmission>
+    <glowEmission>Sjálfslýsing glóðar</glowEmission>
     <displayLOS>Villuleit: Línur að hindrunum</displayLOS>
     <displayLOP>Villuleit: Línur fyrir sjón og heyrn</displayLOP>
+    <displayCurrentPage>Sýna virkt forritunarblað.</displayCurrentPage>
 
   </editObjectParams>
 
@@ -410,32 +452,41 @@
     <showToolTips>Sýna tækjalýsingar</showToolTips>
     <showHints>Sýna vísbendingar</showHints>
     <restoreDisabledHints>Endurheimta óvirkar vísbendingar</restoreDisabledHints>
+    <showFramerate>Sýna rammatíðni</showFramerate>
     <modalToolMenu>Opinni tækjavalmynd stýris verður að loka</modalToolMenu>
+    <buttonIcons>Hnappamyndir stýris</buttonIcons>
+    <buttonIconsAuto>Eftir stýri</buttonIconsAuto>
+    <buttonIconsXbox>Xbox</buttonIconsXbox>
+    <buttonIconsPlayStation>PlayStation</buttonIconsPlayStation>
     <helpLevel>Magn hjálpar í mynd</helpLevel>
     <lowHelp>Engin</lowHelp>
     <midHelp>Einhver</midHelp>
     <highHelp>Öll</highHelp>
+    <language>Tungumál</language>
     <invertYAxis>
-      Pinni f. bóta upp/niður:
+      Víxla pinna, bóti upp/niður:
     </invertYAxis>
     <invertXAxis>
-      Pinni f. snúning bóta:
+      Víxla pinna, snúningur bóta:
     </invertXAxis>
     <invertCamY>
-      Pinni f. horn myndavélar:
+      Víxla pinna, halli myndavélar:
     </invertCamY>
     <invertCamX>
-      Pinni f. snún. myndavélar:
+      Víxla pinna, snún. myndavélar:
     </invertCamX>
     <terrainSpeed>Hraði breytinga á landi</terrainSpeed>
-    <uiVolume>Hljóðstyrkur almennt</uiVolume>
+    <uiVolume>Hljóðstyrkur viðmóts</uiVolume>
     <foleyVolume>Styrkur hrifhljóða</foleyVolume>
     <musicVolume>Styrkur tónlistar</musicVolume>
     <viewCodeOfConduct>Hegðunarreglur</viewCodeOfConduct>
-    <viewPrivacyStatement>Persónuvernd</viewPrivacyStatement>
+    <viewPrivacyStatement>Persónuvernd og vafrakökur</viewPrivacyStatement>
     <viewEULA>Leyfissamningur notanda</viewEULA>
     <viewButtonLabel>Lesa</viewButtonLabel>
     <showTutorialDebug>Sýna upplýsingar um villur í kennslu.</showTutorialDebug>
+    <changeLanguageMessage>Til að skipta um tungumál þarf að loka Kodu og ræsa aftur.  Viltu loka Kodu?</changeLanguageMessage>
+    <noContinue>Nei, halda áfram</noContinue>
+    <yesQuitKodu>Já, loka Kodu</yesQuitKodu>
   </optionsParams>
 
   <gameOver>
@@ -700,6 +751,11 @@
       <alias>castle</alias>
       <alias>kastali</alias>
     </castle>
+    <clam>
+      
+      <alias>clam</alias>
+      <alias>skel</alias>
+    </clam>
     <cloud>
       <alias>cloud</alias>
       <alias>ský</alias>
@@ -721,6 +777,11 @@
       <alias>smiðja</alias>
       <alias>verksmiðja</alias>
     </factory>
+    <fan>
+      
+      <alias>fan</alias>
+      <alias>vifta</alias>
+    </fan>
     <fastbot>
       <alias>fastbot</alias>
       <alias>cycle</alias>
@@ -744,6 +805,14 @@
       <alias>ísjaki</alias>
       <alias>jaki</alias>
     </iceBerg>
+    <inkjet>
+      
+      
+      <alias>ink</alias>
+      <alias>inkjet</alias>
+      <alias>blek</alias>
+      <alias>blekský</alias>
+    </inkjet>
     <jet>
       <alias>jet</alias>
       <alias>þota</alias>
@@ -752,8 +821,13 @@
       <alias>light</alias>
       <alias>ljós</alias>
     </light>
+    <lilypad>
+      
+      <alias>lilypad</alias>
+      <alias>vatnalilja</alias>
+    </lilypad>
     <mine>
-      <alias>light</alias>
+      <alias>mine</alias>
       <alias>sprengja</alias>
     </mine>
     <missile>
@@ -766,6 +840,11 @@
       <alias>pushpad</alias>
       <alias>hnappur</alias>
     </pad>
+    <pipe>
+      
+      <alias>pipe</alias>
+      <alias>rör</alias>
+    </pipe>
     <puck>
       <alias>puck</alias>
       <alias>pukkur</alias>
@@ -803,10 +882,20 @@
       <alias>saucer</alias>
       <alias>diskur</alias>
     </saucer>
+    <seagrass>
+      
+      <alias>seagrass</alias>
+      <alias>sægras</alias>
+    </seagrass>
     <star>
       <alias>star</alias>
       <alias>stjarna</alias>
     </star>
+    <starfish>
+      
+      <alias>starfish</alias>
+      <alias>krossfiskur</alias>
+    </starfish>
     <stick>
       <alias>stick</alias>
       <alias>stickboy</alias>
@@ -838,6 +927,7 @@
       <alias>skjaldbaka</alias>
     </turtle>
     <octopus>
+      <alias>octo</alias>
       <alias>octopus</alias>
       <alias>kolkrabbi</alias>
     </octopus>
@@ -849,6 +939,10 @@
       <alias>wisp</alias>
       <alias>hnoðri</alias>
     </wisp>
+    <vlogster>
+      
+      <alias>vlogster</alias>
+    </vlogster>
 
     <!-- Tools -->
     <play>
@@ -1112,7 +1206,7 @@
     <pageHandleLabel>Blaðahaldari</pageHandleLabel>
     <pageHandleDesc><![CDATA[Forritið þitt getur haft allt að tólf blöð.  Notaðu aðgerðina Fara á til að fara á annað blað.]]></pageHandleDesc>
     <rowHandleLabel>Handfang raðar</rowHandleLabel>
-    <rowHandleDesc><![CDATA[Notaðu <vg> til að klippa og <hg> til að líma raðir.  Tölurnar gefa til kynna í hvaða röð reglurnar eru túlkaðar.]]></rowHandleDesc>
+    <rowHandleDesc>Notaðu &lt;lt&gt; til að klippa og &lt;rt&gt; til að líma raðir.  Tölurnar gefa til kynna í hvaða röð reglurnar eru túlkaðar.</rowHandleDesc>
   </toolTips>
 
   <saveLevelDialog>
@@ -1129,6 +1223,7 @@
     <overwrite>Vista</overwrite>
     <back>Til baka</back>
     <incrementVersion>Vista nýja útgáfu</incrementVersion>
+    <safetyWarning>Til öryggis á netinu skaltu ekki setja nafnið þitt, netfang eða veffang í heiti eða lýsingu heimsins.</safetyWarning>
 
   </saveLevelDialog>
 
@@ -1160,13 +1255,13 @@
 
     <resourceMeterToast>Of mikið efni!</resourceMeterToast>
     <resourceMeterModal>
-      Nýtingarmælirinn hægra megin á skjánum sýnir að þú ert að nota næstum alla vinnslugetu tækisins. Þetta getur leitt til hægvirkni og slitrótta hreyfinga.
+      Nýtingarmælirinn hægra megin á skjánum sýnir að þú ert að nota næstum alla vinnslugetu tækisins. Þetta getur leitt til hægvirkni og slitróttra hreyfinga.
       Bæði landslag og hlutir auka nýtingu þannig að fækkun annars hvors getur bætt hraða leiksins.
     </resourceMeterModal>
 
     <fullResourceToast>Hámarksnýtingu náð.</fullResourceToast>
     <fullResourceModal>
-      Hljóðið sem heyrist og nýtingarmælirinn hægra megin á skjánum gefa bæði til kynna að þú ert að nýta alla þá vinnslugetu tækisins sem heimurinn hefur aðgang að.
+      Hljóðið sem heyrist og nýtingarmælirinn hægra megin á skjánum gefa bæði til kynna að þú sért að nýta alla þá vinnslugetu tækisins sem heimurinn hefur aðgang að.
       Þegar svo er getur þú ekki bætt meira landslagi eða hlutum við leikinn.
       Bæði landslag og hlutir auka nýtingu þannig að fækkun annars hvors getur bætt hraða leiksins.
     </fullResourceModal>
@@ -1205,8 +1300,8 @@
     <gamepadNoFilterModal>
       Þegar hlutur er forritaður fyrir stýri verður líka að taka fram hvaða hnappa eða pinna á að nota.
       Til dæmis:
-      Þegar <![CDATA[<stýri><vinstripinni>]]> Þá Hreyfast
-      Þegar <![CDATA[<stýri><ahnappur>]]> Þá Skjóta
+      Þegar &lt;gamepad&gt;&lt;leftstick&gt; Þá Hreyfast
+      Þegar &lt;gamepad&gt;&lt;abutton&gt; Þá Skjóta
     </gamepadNoFilterModal>
 
     <switchNoTargetToast>Þú forritaðir að fara á blað en gleymdir að taka fram hvaða blað.</switchNoTargetToast>
@@ -1230,8 +1325,8 @@ Vinsamlegast notaðu samhæft tæki eða notaðu aðrar inntaksaðferðir ef tæ
     <action>Hasar</action>
     <adventure>Ævintýri</adventure>
     <puzzle>Þraut</puzzle>
-    <racing>Kapp</racing>
-    <rpg>Hlutverk</rpg>
+    <racing>Kappakstur</racing>
+    <rpg>Hlutverkaleikur</rpg>
     <shooter>Skotleikur</shooter>
     <sports>Íþróttir</sports>
     <strategy>Kænska</strategy>
