@@ -24,6 +24,11 @@ namespace Boku.SimWorld.Collision
 
         #region Accessors
         /// <summary>
+        /// PORT: position in CollSys's mover list, as of the last build of its grid.
+        /// </summary>
+        internal int Index { get; set; }
+
+        /// <summary>
         /// World space center
         /// </summary>
         public Vector3 Center
@@ -85,10 +90,9 @@ namespace Boku.SimWorld.Collision
         /// Update cached transforms based on the owning game thing and
         /// any controlling bones.
         /// </summary>
-        public override void UpdateTransforms()
+        public override bool UpdateTransforms()
         {
-            base.UpdateTransforms();
-
+            // PORT: no base call. A mover collides with its Center/Radius only, not the matrices.
             if (Owner != null)
             {
                 Delta = Vector3.Zero;
@@ -102,6 +106,7 @@ namespace Boku.SimWorld.Collision
                 collCenter -= Delta;
                 Center = collCenter;
             }
+            return true;
         }
 
         /// <summary>

@@ -313,12 +313,16 @@ namespace Boku.SimWorld.Collision
         /// Update cached transforms based on the owning game thing and
         /// any controlling bones.
         /// </summary>
-        public override void UpdateTransforms()
+        public override bool UpdateTransforms()
         {
-            base.UpdateTransforms();
+            if (!base.UpdateTransforms())
+            {
+                return false;
+            }
 
             worldToPlane = WorldToLocal * localToPlane;
             planeToWorld = planeToLocal * LocalToWorld;
+            return true;
         }
 
         /// <summary>

@@ -185,7 +185,7 @@ namespace Boku.Base
                 if (_squashScale != value)
                 {
                     _squashScale = value;
-                    TwitchManager.Set<Vector3> set = delegate(Vector3 val, Object param) { squashScale = val; };
+                    TwitchManager.Set<Vector3> set = delegate(Vector3 val, Object param) { squashScale = val; CollSys.SquashChanged(); }; // PORT: collision grid
                     TwitchManager.CreateTwitch<Vector3>(squashScale, _squashScale, set, 0.4f, TwitchCurve.Shape.OvershootOut);
                 }
             }
@@ -197,7 +197,7 @@ namespace Boku.Base
         public Vector3 _SquashScale
         {
             get { return _squashScale; }
-            set { _squashScale = value; squashScale = value; }
+            set { _squashScale = value; squashScale = value; CollSys.SquashChanged(); } // PORT: collision grid
         }
 
         [XmlIgnore]
