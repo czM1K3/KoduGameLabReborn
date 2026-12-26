@@ -80,7 +80,7 @@ With [Inno Setup](https://jrsoftware.org/isinfo.php) 6.3 or newer installed:
 powershell -File installer/Build-Installer.ps1
 ```
 
-This publishes the standalone release and packs it into `installer/output/KoduGameLabReborn-<version>-win-x64-setup.exe`. It installs for the current user (no administrator rights needed) or for all users, adds Start menu shortcuts for the game and Kodu Settings, and can open `.Kodu2` files. Uninstalling keeps your saved worlds. The installer is not code-signed, so Windows SmartScreen warns about it.
+This publishes the standalone release and packs it into `installer/output/KoduGameLabReborn-<version>-win-x64-setup.exe`. It installs for the current user (no administrator rights needed) or for all users, adds Start menu shortcuts for the game and for its settings ("Configure Kodu Game Lab Reborn", which opens Kodu Settings), and can open `.Kodu2` files. Uninstalling keeps your saved worlds. The installer is not code-signed, so Windows SmartScreen warns about it.
 
 The **CI** GitHub Actions workflow runs the unit tests on every push (and on pull requests from forks) and, if they pass, builds the installer and uploads it as the `windows-installer` artifact of the run. Pushing a tag such as `v1.7.0` also creates a draft release with the installer attached.
 

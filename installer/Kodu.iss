@@ -58,9 +58,13 @@ Name: "kodu2"; Description: "Open .Kodu2 world files with {#AppName}"; GroupDesc
 Source: "{#SourceDir}\*"; DestDir: "{app}"; Excludes: "*.pdb"; Flags: recursesubdirs createallsubdirs ignoreversion
 Source: "..\LICENSE.TXT"; DestDir: "{app}"; Flags: ignoreversion
 
+[InstallDelete]
+; The settings shortcut's old name, left behind when upgrading an earlier install.
+Type: files; Name: "{group}\Kodu Settings.lnk"
+
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"
-Name: "{group}\Kodu Settings"; Filename: "{app}\{#SettingsExe}"; WorkingDir: "{app}"
+Name: "{group}\Configure {#AppName}"; Filename: "{app}\{#SettingsExe}"; WorkingDir: "{app}"
 Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app}"; Tasks: desktopicon
 
 [Registry]
