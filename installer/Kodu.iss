@@ -65,7 +65,9 @@ Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app
 
 [Registry]
 ; HKA is HKCU or HKLM, following the install mode.
-Root: HKA; Subkey: "Software\Classes\.Kodu2\OpenWithProgids"; ValueType: string; ValueName: "{#LevelProgId}"; ValueData: ""; Flags: uninsdeletevalue; Tasks: kodu2
+; Uninstall runs these backwards: the first line removes .Kodu2 itself once nothing else is left in it.
+Root: HKA; Subkey: "Software\Classes\.Kodu2"; Flags: uninsdeletekeyifempty; Tasks: kodu2
+Root: HKA; Subkey: "Software\Classes\.Kodu2\OpenWithProgids"; ValueType: string; ValueName: "{#LevelProgId}"; ValueData: ""; Flags: uninsdeletevalue uninsdeletekeyifempty; Tasks: kodu2
 Root: HKA; Subkey: "Software\Classes\.Kodu2"; ValueType: string; ValueName: ""; ValueData: "{#LevelProgId}"; Flags: uninsdeletevalue uninsdeletekeyifempty; Tasks: kodu2; Check: Kodu2IsFree
 Root: HKA; Subkey: "Software\Classes\{#LevelProgId}"; ValueType: string; ValueName: ""; ValueData: "Kodu world"; Flags: uninsdeletekey; Tasks: kodu2
 Root: HKA; Subkey: "Software\Classes\{#LevelProgId}\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\{#AppExe},0"; Tasks: kodu2
