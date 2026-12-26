@@ -472,10 +472,10 @@ Release build, "a lot" world in Play mode (1001 movers, no static props), `CollS
 What is left in a dense pile is the narrow phase between real neighbours, then the bump responses.
 
 ## 10. Windows installer (2026-12-26, branch `feature/windows-installer`)
-`installer/Kodu.iss` (Inno Setup) packs the self-contained `win-x64` publish output; `installer/Build-Installer.ps1` publishes and compiles it, `installer/Test-Installer.ps1` installs and uninstalls it silently. CI: `.github/workflows/windows-installer.yml` (pull requests, `v*` tags, manual run; a tag also makes a draft release; Inno Setup 7.1.1 pinned by SHA-256, LFS objects cached because downloads count against the repository's quota).
+`installer/Kodu.iss` (Inno Setup) packs the self-contained `win-x64` publish output; `installer/Build-Installer.ps1` publishes and compiles it, `installer/Test-Installer.ps1` installs and uninstalls it silently. CI: `.github/workflows/ci.yml` (every push, pull requests from forks, `v*` tags, manual run: unit tests, then the installer as the `windows-installer` artifact; a tag also makes a draft release; Inno Setup 7.1.1 pinned by SHA-256, LFS objects cached because downloads count against the repository's quota).
 - Per-user install by default, all users on request. The game writes only to the user folder, so Program Files is fine.
 - `.Kodu2` opens with `Boku.exe /Import "%1"`. If another program already owns the extension (the original Kodu), it keeps it and the port is only registered for "Open with".
 - Version: the tag or the workflow input, else `AssemblyVersion` (1.6.26.0). The exe's own version does not change.
 - Not code-signed (SmartScreen warns). English wizard only.
 - Checked here (Windows 11, from a clean clone): build (182 MB setup), silent install and uninstall, shortcuts, registry entries and their removal, the installed game starts from another working folder to the sign-in stage with audio. Not tried: the interactive wizard, an all-users install, opening a `.Kodu2` through the association.
-- **The workflow has not run on GitHub yet.** Open risk: the SpriteFont build needs Arial, Calibri, Consolas and Segoe UI on the runner (the "Check fonts" step warns if one is missing).
+- First run on GitHub (PR #10, as `windows-installer.yml`, 2026-12-26): passed in 5m44s (73 tests passed, 3 skipped, installer built and tested); `windows-latest` has the fonts the SpriteFont build needs (the "Check fonts" step warns if one goes missing). The `release` job (tags) has not run yet.

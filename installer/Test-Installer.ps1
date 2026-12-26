@@ -17,7 +17,7 @@ foreach ($hive in 'HKCU:', 'HKLM:') {
 }
 
 $p = Start-Process $Setup -Wait -PassThru -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART',
-    '/CURRENTUSER', '/NOICONS', '/TASKS=""', "/DIR=`"$dir`"", "/LOG=`"$log`""
+    '/CURRENTUSER', '/TASKS=""', "/DIR=`"$dir`"", "/LOG=`"$log`""
 if ($p.ExitCode -ne 0) {
     Get-Content $log -Tail 50
     throw "Setup exited with $($p.ExitCode)"
@@ -28,11 +28,17 @@ $missing = 'Boku.exe', 'BokuSettings.exe', 'coreclr.dll', 'SDL2.dll', 'Content\A
     Where-Object { -not (Test-Path (Join-Path $dir $_)) }
 if ($missing) { throw "Installed files missing: $($missing -join ', ')" }
 
+$group = Join-Path ([Environment]::GetFolderPath('Programs')) 'Kodu Game Lab Reborn'
+$shortcuts = 'Kodu Game Lab Reborn.lnk', 'Configure Kodu Game Lab Reborn.lnk' | ForEach-Object { Join-Path $group $_ }
+$missing = $shortcuts | Where-Object { -not (Test-Path $_) }
+if ($missing) { throw "Start menu shortcuts missing: $($missing -join ', ')" }
+
 $p = Start-Process (Join-Path $dir 'unins000.exe') -Wait -PassThru -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART'
 if ($p.ExitCode -ne 0) { throw "Uninstall exited with $($p.ExitCode)" }
 # The uninstaller finishes in a copy of itself, so give the folder a moment to disappear.
 for ($i = 0; $i -lt 60 -and (Test-Path (Join-Path $dir 'Boku.exe')); $i++) { Start-Sleep -Seconds 1 }
 if (Test-Path (Join-Path $dir 'Boku.exe')) { throw 'Uninstall left the game behind' }
+if ($shortcuts | Where-Object { Test-Path $_ }) { throw 'Uninstall left Start menu shortcuts behind' }
 
 Remove-Item $log -ErrorAction SilentlyContinue
 Write-Host 'Installer test passed.'
