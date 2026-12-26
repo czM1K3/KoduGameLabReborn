@@ -470,3 +470,12 @@ Same machine, Release build, `KODU_PERF_LOG=1`. Scenes: empty new world in the e
 ### Collision grid (2026-12-25, branch `perf/collision-grid`)
 Release build, "a lot" world in Play mode (1001 movers, no static props), `CollSys.Update` timed with a temporary `Stopwatch` probe: **37.7 → 4.3 ms per frame**, about 20 → 38 fps. "example" world (3 movers, 10 static props): 0.035 → 0.024 ms. Verified with a temporary check (not committed) that ran every query a second time against all objects and compared the hits: no differences in either world (about 400,000 queries in "a lot", 17,000 in "example"; hits with `NaN` contacts, from two actors at the same point, occur as before). Not measured: a world with many static props (none here); not run with the check: editor picking/ghosts and missiles.
 What is left in a dense pile is the narrow phase between real neighbours, then the bump responses.
+
+## 10. Windows installer (2026-12-26, branch `feature/windows-installer`)
+`installer/Kodu.iss` (Inno Setup) packs the self-contained `win-x64` publish output; `installer/Build-Installer.ps1` publishes and compiles it, `installer/Test-Installer.ps1` installs and uninstalls it silently. CI: `.github/workflows/windows-installer.yml` (pull requests, `v*` tags, manual run; a tag also makes a draft release; Inno Setup 7.1.1 pinned by SHA-256, LFS objects cached because downloads count against the repository's quota).
+- Per-user install by default, all users on request. The game writes only to the user folder, so Program Files is fine.
+- `.Kodu2` opens with `Boku.exe /Import "%1"`. If another program already owns the extension (the original Kodu), it keeps it and the port is only registered for "Open with".
+- Version: the tag or the workflow input, else `AssemblyVersion` (1.6.26.0). The exe's own version does not change.
+- Not code-signed (SmartScreen warns). English wizard only.
+- Checked here (Windows 11, from a clean clone): build (182 MB setup), silent install and uninstall, shortcuts, registry entries and their removal, the installed game starts from another working folder to the sign-in stage with audio. Not tried: the interactive wizard, an all-users install, opening a `.Kodu2` through the association.
+- **The workflow has not run on GitHub yet.** Open risk: the SpriteFont build needs Arial, Calibri, Consolas and Segoe UI on the runner (the "Check fonts" step warns if one is missing).

@@ -66,10 +66,20 @@ Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; WorkingDir: "{app
 [Registry]
 ; HKA is HKCU or HKLM, following the install mode.
 Root: HKA; Subkey: "Software\Classes\.Kodu2\OpenWithProgids"; ValueType: string; ValueName: "{#LevelProgId}"; ValueData: ""; Flags: uninsdeletevalue; Tasks: kodu2
-Root: HKA; Subkey: "Software\Classes\.Kodu2"; ValueType: string; ValueName: ""; ValueData: "{#LevelProgId}"; Flags: uninsdeletevalue uninsdeletekeyifempty; Tasks: kodu2
+Root: HKA; Subkey: "Software\Classes\.Kodu2"; ValueType: string; ValueName: ""; ValueData: "{#LevelProgId}"; Flags: uninsdeletevalue uninsdeletekeyifempty; Tasks: kodu2; Check: Kodu2IsFree
 Root: HKA; Subkey: "Software\Classes\{#LevelProgId}"; ValueType: string; ValueName: ""; ValueData: "Kodu world"; Flags: uninsdeletekey; Tasks: kodu2
 Root: HKA; Subkey: "Software\Classes\{#LevelProgId}\DefaultIcon"; ValueType: string; ValueName: ""; ValueData: "{app}\{#AppExe},0"; Tasks: kodu2
 Root: HKA; Subkey: "Software\Classes\{#LevelProgId}\shell\open\command"; ValueType: string; ValueName: ""; ValueData: """{app}\{#AppExe}"" /Import ""%1"""; Tasks: kodu2
+
+[Code]
+// Don't take .Kodu2 away from another program (the original Kodu): uninstalling would then leave it unassigned.
+// This one is listed under "Open with" either way.
+function Kodu2IsFree: Boolean;
+var
+  Current: String;
+begin
+  Result := not RegQueryStringValue(HKCR, '.Kodu2', '', Current) or (Current = '') or (Current = '{#LevelProgId}');
+end;
 
 [Run]
 Filename: "{app}\{#AppExe}"; Description: "{cm:LaunchProgram,{#AppName}}"; WorkingDir: "{app}"; Flags: nowait postinstall skipifsilent
