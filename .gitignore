@@ -25,3 +25,6 @@ Content/obj/
 
 Boku.ContentPipeline/bin/
 .build-logs/
+
+# Windows installer output (installer/Build-Installer.ps1)
+installer/output/

@@ -1,0 +1,110 @@
+name: Windows installer
+
+# Builds the Windows installer (installer/) and uploads it as a workflow artifact.
+# A tag "vX.Y.Z" also creates a draft GitHub release with the installer attached.
+# "Run workflow" (workflow_dispatch) shows up once this file is on the default branch.
+on:
+  push:
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Installer version (x.y.z); empty = the game version'
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-installer-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      INNO_VERSION: '7.1.1'
+      INNO_SHA256: '8a5a6711c3766a6e5fb74f280ba0e3551e719ce94538d901fdbd1f8f9920b3f0'
+      DOTNET_NOLOGO: 'true'
+    steps:
+      - uses: actions/checkout@v7
+
+      # The assets are about 500 MB in Git LFS, and LFS downloads count against the repository's quota: cache them.
+      - name: List LFS objects
+        shell: bash
+        run: git lfs ls-files --long | cut -d' ' -f1 | sort > .lfs-ids
+
+      - uses: actions/cache@v6
+        with:
+          path: .git/lfs
+          key: lfs-${{ hashFiles('.lfs-ids') }}
+          restore-keys: lfs-
+
+      - name: Fetch LFS objects
+        run: git lfs pull
+
+      # 8.0 runs the MonoGame content builder (dotnet-mgcb), 9.0 is the game.
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            8.0.x
+            9.0.x
+
+      # The SpriteFonts are built from the machine's fonts; say so clearly if the runner image lacks one.
+      - name: Check fonts
+        shell: pwsh
+        run: |
+          $missing = 'arial.ttf', 'arialbd.ttf', 'calibri.ttf', 'calibrib.ttf', 'consola.ttf', 'consolab.ttf', 'segoeui.ttf', 'segoeuib.ttf' |
+            Where-Object { -not (Test-Path "$env:windir\Fonts\$_") }
+          if ($missing) { Write-Host "::warning::Fonts not on this runner: $($missing -join ', ')" }
+
+      - name: Unit tests
+        run: dotnet test tests/Kodu.Tests/Kodu.Tests.csproj -c Release
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          $tag = "is-$($env:INNO_VERSION -replace '\.', '_')"
+          $exe = "$env:RUNNER_TEMP\innosetup.exe"
+          Invoke-WebRequest "https://github.com/jrsoftware/issrc/releases/download/$tag/innosetup-$env:INNO_VERSION-x64.exe" -OutFile $exe
+          if ((Get-FileHash $exe -Algorithm SHA256).Hash -ne $env:INNO_SHA256) { throw 'Inno Setup download does not match the expected hash' }
+          $p = Start-Process $exe -Wait -PassThru -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/CURRENTUSER', '/PORTABLE=1', "/DIR=$env:RUNNER_TEMP\inno"
+          if ($p.ExitCode -ne 0) { throw "Inno Setup install exited with $($p.ExitCode)" }
+
+      # Version: the tag, else the input, else the game's AssemblyVersion.
+      - name: Build installer
+        shell: pwsh
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          $version = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME -replace '^v', '' } else { $env:INPUT_VERSION }
+          ./installer/Build-Installer.ps1 -Version $version -Iscc "$env:RUNNER_TEMP\inno\ISCC.exe"
+
+      - name: Test installer
+        shell: pwsh
+        run: ./installer/Test-Installer.ps1 -Setup (Get-Item installer/output/*-setup.exe).FullName
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: windows-installer
+          path: installer/output/*-setup.exe
+          if-no-files-found: error
+          compression-level: 0
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: windows-installer
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" *-setup.exe --repo "$GITHUB_REPOSITORY" --draft --generate-notes --verify-tag

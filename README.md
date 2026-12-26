@@ -72,6 +72,18 @@ dotnet publish Boku/Boku.csproj -c Release -r win-x64 --self-contained
 
 Use `linux-x64` or `osx-arm64` for other platforms (macOS is untested). The result is in `Boku/bin/Release/net9.0/<platform>/publish/`.
 
+### Windows installer
+
+With [Inno Setup](https://jrsoftware.org/isinfo.php) 6.3 or newer installed:
+
+```sh
+powershell -File installer/Build-Installer.ps1
+```
+
+This publishes the standalone release and packs it into `installer/output/KoduGameLabReborn-<version>-win-x64-setup.exe`. It installs for the current user (no administrator rights needed) or for all users, adds Start menu shortcuts for the game and Kodu Settings, and can open `.Kodu2` files. Uninstalling keeps your saved worlds. The installer is not code-signed, so Windows SmartScreen warns about it.
+
+The **Windows installer** GitHub Actions workflow builds it on pull requests and on demand, and uploads it as an artifact. Pushing a tag such as `v1.7.0` also creates a draft release with the installer attached.
+
 ## Where your files are
 
 | Platform | Saved worlds and settings |
