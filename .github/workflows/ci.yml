@@ -1,10 +1,12 @@
-name: Windows installer
+name: CI
 
-# Builds the Windows installer (installer/) and uploads it as a workflow artifact.
+# Every pushed commit: unit tests, and only if they pass, the Windows installer (installer/), uploaded as a
+# workflow artifact. A push of several commits at once is tested at its newest one.
 # A tag "vX.Y.Z" also creates a draft GitHub release with the installer attached.
 # "Run workflow" (workflow_dispatch) shows up once this file is on the default branch.
 on:
   push:
+    branches: ['**']
     tags: ['v*']
   pull_request:
   workflow_dispatch:
@@ -16,12 +18,11 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: windows-installer-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   build:
+    name: Test and build installer
+    # A pull request from a branch of this repository is already covered by the push of its commits.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
     runs-on: windows-latest
     timeout-minutes: 45
     env:
@@ -61,7 +62,7 @@ jobs:
           if ($missing) { Write-Host "::warning::Fonts not on this runner: $($missing -join ', ')" }
 
       - name: Unit tests
-        run: dotnet test tests/Kodu.Tests/Kodu.Tests.csproj -c Release
+        run: dotnet test tests/Kodu.Tests/Kodu.Tests.csproj
 
       - name: Install Inno Setup
         shell: pwsh
