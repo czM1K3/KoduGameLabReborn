@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Configure Kodu Game Lab Reborn
+Comment=Graphics, sound and save folder settings of Kodu Game Lab Reborn
+Exec=kodu-settings
+Icon=io.github.czm1k3.KoduGameLabReborn.Settings
+Terminal=false
+Categories=Game;Settings;
+StartupWMClass=BokuSettings

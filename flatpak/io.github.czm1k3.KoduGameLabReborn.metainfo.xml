@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Build-Flatpak.sh fills in @VERSION@ and @DATE@. -->
+<component type="desktop-application">
+  <id>io.github.czm1k3.KoduGameLabReborn</id>
+  <name>Kodu Game Lab Reborn</name>
+  <summary>Make 3D games with a visual programming language</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.czm1k3">
+    <name>Kodu Game Lab Reborn</name>
+  </developer>
+  <description>
+    <p>Kodu Game Lab is a 3D game creation tool that teaches kids the basics of programming. Shape a world, fill it with characters and props, and program them in a visual language.</p>
+    <p>This is an unofficial port of Microsoft's Kodu Game Lab to MonoGame and .NET. It is not affiliated with or endorsed by Microsoft.</p>
+  </description>
+  <launchable type="desktop-id">io.github.czm1k3.KoduGameLabReborn.desktop</launchable>
+  <url type="homepage">https://github.com/czM1K3/KoduGameLabReborn</url>
+  <url type="bugtracker">https://github.com/czM1K3/KoduGameLabReborn/issues</url>
+  <provides>
+    <mediatype>application/x-kodu2</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>

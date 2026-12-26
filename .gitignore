@@ -28,3 +28,7 @@ Boku.ContentPipeline/bin/
 
 # Windows installer output (installer/Build-Installer.ps1)
 installer/output/
+
+# Flatpak output (flatpak/Build-Flatpak.sh)
+flatpak/build/
+flatpak/output/
