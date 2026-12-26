@@ -123,4 +123,35 @@ namespace Kodu.Tests
             Assert.Equal(expected, UnixFileDialogs.Extension(pattern));
         }
     }
+
+    public class XdgPortalTests
+    {
+        [Theory]
+        [InlineData("file:///home/a/My%20World%2C%20by%20%C4%8C%23%25.Kodu2", "/home/a/My World, by \u010c#%.Kodu2")]
+        [InlineData("file://host/tmp/a.Kodu2", "/tmp/a.Kodu2")]
+        [InlineData("https://example.com/a", null)]
+        [InlineData(null, null)]
+        public void ReadsPathFromUri(string uri, string expected)
+        {
+            Assert.Equal(expected, XdgPortal.PathFromUri(uri));
+        }
+
+        [Theory]
+        [InlineData("/run/user/1000/doc/1a2b3c/World.Kodu2", "1a2b3c")]
+        [InlineData("/run/flatpak/doc/1a2b3c/World.Kodu2", "1a2b3c")]
+        [InlineData("/run/user/1000/doc/1a2b3c/folder/World.Kodu2", null)]
+        [InlineData("/run/user/1000/World.Kodu2", null)]
+        [InlineData("/home/a/doc/b/World.Kodu2", null)]
+        [InlineData(null, null)]
+        public void FindsDocumentId(string path, string expected)
+        {
+            Assert.Equal(expected, XdgPortal.DocumentId(path));
+        }
+
+        [Fact]
+        public void BuildsRequestPath()
+        {
+            Assert.Equal("/org/freedesktop/portal/desktop/request/1_42/tok", XdgPortal.RequestPath(":1.42", "tok"));
+        }
+    }
 }

@@ -80,8 +80,21 @@ namespace Boku.Platform
         /// PORT: opens a web link in the default browser. The original called Process.Start(url), which on .NET 5+
         /// no longer goes through the shell (UseShellExecute defaults to false) and throws on every OS.
         /// With UseShellExecute .NET uses the Windows shell, xdg-open on Linux and open on macOS.
+        /// Linux asks the desktop portal first, in the background: it may let the player choose a browser.
         /// </summary>
         public static void OpenUrl(string url)
+        {
+            if (OperatingSystem.IsLinux())
+            {
+                System.Threading.Tasks.Task.Run(() => { if (!XdgPortal.TryOpenUri(url)) { ShellOpen(url); } });
+            }
+            else
+            {
+                ShellOpen(url);
+            }
+        }
+
+        static void ShellOpen(string url)
         {
             try
             {
@@ -185,7 +198,7 @@ namespace Boku.Platform
 
     /// <summary>
     /// PORT (§7 item 7): non-Windows message boxes through SDL_ShowSimpleMessageBox (logged too).
-    /// File pickers through zenity/kdialog (Linux) or osascript (macOS), see UnixFileDialogs (§7 item 8).
+    /// File pickers through the desktop portal or zenity/kdialog (Linux) or osascript (macOS), see UnixFileDialogs (§7 item 8).
     /// </summary>
     class PortablePlatformDialogs : IPlatformDialogs
     {

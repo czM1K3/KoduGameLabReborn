@@ -11,17 +11,23 @@ using System.Text;
 namespace Boku.Platform
 {
     /// <summary>
-    /// PORT (§7 item 8): file open/save pickers off Windows, through the desktop's own dialog programs so no native
-    /// library is needed. Linux: <c>zenity</c> (GNOME/GTK, also on most other desktops) or <c>kdialog</c> (KDE),
-    /// whichever is installed, KDE's first on a KDE session. macOS: <c>osascript</c> (choose file / choose file name).
+    /// PORT (§7 item 8): file open/save pickers off Windows, without a native library.
+    /// Linux: the desktop portal (<see cref="XdgPortal"/>); without one, <c>zenity</c> (GNOME/GTK, also on most other
+    /// desktops) or <c>kdialog</c> (KDE), whichever is installed, KDE's first on a KDE session. macOS: <c>osascript</c> (choose file / choose file name).
     /// The call blocks the game loop while the dialog is open, like comdlg32 on Windows.
     /// Filters use the WinForms form ("Desc|*.a;*.b|Desc2|*.c") the game passes.
     /// </summary>
     static class UnixFileDialogs
     {
-        /// <summary>Multi-select open. Null if cancelled or no dialog program is available.</summary>
+        /// <summary>Multi-select open. Null if cancelled or no dialog is available.</summary>
         public static string[] Open(string title, string filter, string initialDirectory)
         {
+            string[] picked;
+            if (XdgPortal.TryOpenFiles(title, ParseFilter(filter), ExistingDirectory(initialDirectory), out picked))
+            {
+                return picked;
+            }
+
             string dir = StartDirectory(initialDirectory);
             List<Filter> filters = ParseFilter(filter);
             try
@@ -49,9 +55,15 @@ namespace Boku.Platform
             }
         }
 
-        /// <summary>Save picker. Null if cancelled or no dialog program is available.</summary>
+        /// <summary>Save picker. Null if cancelled or no dialog is available.</summary>
         public static string Save(string title, string filter, string initialDirectory, string defaultFileName)
         {
+            string picked;
+            if (XdgPortal.TrySaveFile(title, ParseFilter(filter), ExistingDirectory(initialDirectory), defaultFileName, out picked))
+            {
+                return picked;
+            }
+
             string dir = StartDirectory(initialDirectory);
             List<Filter> filters = ParseFilter(filter);
             try
@@ -189,6 +201,15 @@ namespace Boku.Platform
         /// <summary>"kdialog", "zenity" or null (then the player is told what to install).</summary>
         internal static string LinuxTool()
         {
+            if (XdgPortal.InFlatpak)
+            {
+                // The runtime has zenity, but it would only show the sandbox's own files.
+                PlatformServices.Dialogs.ShowMessage(
+                    "Kodu could not open a file dialog. Please check that xdg-desktop-portal and a backend for your desktop are installed.",
+                    "Kodu Game Lab", MessageIcon.Warning);
+                return null;
+            }
+
             if (!linuxToolChecked)
             {
                 linuxToolChecked = true;
@@ -217,7 +238,7 @@ namespace Boku.Platform
             if (linuxTool == null)
             {
                 PlatformServices.Dialogs.ShowMessage(
-                    "Kodu needs the \"zenity\" or \"kdialog\" program to show file dialogs. Please install one of them with your package manager.",
+                    "Kodu needs xdg-desktop-portal, or the \"zenity\" or \"kdialog\" program, to show file dialogs. Please install one of them with your package manager.",
                     "Kodu Game Lab", MessageIcon.Warning);
             }
             return linuxTool;
@@ -317,12 +338,14 @@ namespace Boku.Platform
 
         static string StartDirectory(string initialDirectory)
         {
-            if (!string.IsNullOrEmpty(initialDirectory) && Directory.Exists(initialDirectory))
-            {
-                return initialDirectory;
-            }
             // The game passes Windows paths ("c:/My Documents/Kodu"); start in the home folder instead.
-            return Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+            return ExistingDirectory(initialDirectory) ?? Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+        }
+
+        /// <summary>The directory, or null if it doesn't exist (the portal then opens the last used folder).</summary>
+        static string ExistingDirectory(string directory)
+        {
+            return !string.IsNullOrEmpty(directory) && Directory.Exists(directory) ? directory : null;
         }
 
         /// <summary>Runs the program and returns its standard output, or null if it failed, was cancelled or is missing.</summary>
