@@ -1,8 +1,8 @@
 name: CI
 
-# Every pushed commit: unit tests, and only if they pass, the Windows installer (installer/), uploaded as a
-# workflow artifact. A push of several commits at once is tested at its newest one.
-# A tag "vX.Y.Z" also creates a draft GitHub release with the installer attached.
+# Every pushed commit: unit tests, and only if they pass, the Windows installer (installer/) and the Linux Flatpak
+# (flatpak/), uploaded as workflow artifacts. A push of several commits at once is tested at its newest one.
+# A tag "vX.Y.Z" also creates a draft GitHub release with both attached.
 # "Run workflow" (workflow_dispatch) shows up once this file is on the default branch.
 on:
   push:
@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Installer version (x.y.z); empty = the game version'
+        description: 'Package version (x.y.z); empty = the game version'
         required: false
 
 permissions:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   build:
-    name: Test and build installer
+    name: Test and build Windows installer
     # A pull request from a branch of this repository is already covered by the push of its commits.
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
     runs-on: windows-latest
@@ -94,9 +94,70 @@ jobs:
           if-no-files-found: error
           compression-level: 0
 
+      # The Linux build is made here too: the shaders need Direct3D's compiler (Wine on Linux) and the SpriteFonts the
+      # Windows fonts, and the content built above is reused.
+      - name: Publish for Linux
+        run: dotnet publish Boku/Boku.csproj -c Release -r linux-x64 --self-contained
+
+      # One tar file: uploads and downloads much faster than thousands of files.
+      - name: Pack Linux build
+        shell: pwsh
+        run: |
+          tar -czf linux-publish.tar.gz -C Boku/bin/Release/net9.0/linux-x64/publish .
+          if ($LASTEXITCODE -ne 0) { throw 'tar failed' }
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux-publish
+          path: linux-publish.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+  flatpak:
+    name: Build Flatpak
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      # Without the LFS assets: the content is already built.
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-publish
+
+      - name: Install Flatpak
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder
+          # Ubuntu blocks the unprivileged user namespaces that Flatpak's sandbox needs.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+
+      # Version: the tag, else the input, else the game's AssemblyVersion.
+      - name: Build Flatpak
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then version="${GITHUB_REF_NAME#v}"; else version="$INPUT_VERSION"; fi
+          mkdir linux-publish
+          tar -xzf linux-publish.tar.gz -C linux-publish
+          rm linux-publish.tar.gz
+          dbus-run-session -- flatpak/Build-Flatpak.sh --version "$version" --publish-dir linux-publish
+
+      - name: Test Flatpak
+        run: dbus-run-session -- flatpak/Test-Flatpak.sh flatpak/output/*.flatpak
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux-flatpak
+          path: flatpak/output/*.flatpak
+          if-no-files-found: error
+          compression-level: 0
+
   release:
     if: github.ref_type == 'tag'
-    needs: build
+    needs: [build, flatpak]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -105,7 +166,11 @@ jobs:
         with:
           name: windows-installer
 
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux-flatpak
+
       - name: Create draft release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" *-setup.exe --repo "$GITHUB_REPOSITORY" --draft --generate-notes --verify-tag
+        run: gh release create "$GITHUB_REF_NAME" *-setup.exe *.flatpak --repo "$GITHUB_REPOSITORY" --draft --generate-notes --verify-tag

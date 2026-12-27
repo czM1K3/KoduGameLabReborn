@@ -22,6 +22,7 @@ powershell -File tools/Drive-Game.ps1 -Steps "start;wait:22;click:648,495;wait:6
 ```
 Linux: the same `dotnet build` works (effects need MonoGame's Wine `mgfxc` setup, `MGFXC_WINE_PATH`; SpriteFonts get substitutes from `tools/Stage-BuildFonts.sh`, needs `fc-match` and e.g. Liberation + Carlito fonts). Run with `dotnet Boku/bin/Debug/net9.0/Boku.dll`. Release with the runtime included: `dotnet publish Boku/Boku.csproj -c Release -r linux-x64 --self-contained` → `Boku/bin/Release/net9.0/linux-x64/publish/Boku` (same with `win-x64`, `osx-arm64`). `Drive-Game.ps1` is Windows-only. See PORTING_NOTES §8.
 Windows installer: `powershell -File installer/Build-Installer.ps1` (Inno Setup; CI: `.github/workflows/ci.yml`, PORTING_NOTES §10).
+Linux Flatpak: `flatpak/Build-Flatpak.sh` (needs `flatpak-builder` or `org.flatpak.Builder`), then `flatpak/Test-Flatpak.sh <bundle>` (PORTING_NOTES §11).
 After changing `Boku.ContentPipeline`: build it with `dotnet build Boku.ContentPipeline --no-incremental` (the incremental build has skipped it), then delete `Boku/Content/obj/**/Shaders` and `Boku/ContentHiDef/obj/**/Shaders`, because mgcb does not rebuild content when only the processor changed. `KODU_FX_DUMP=<folder>` during a content build writes each effect's unpatched layout and GLSL.
 The game log is `Documents\SavedGames\Boku\Player1\Log.txt` (`PortLog`; Linux `~/.local/share/Kodu/Log.txt`, macOS `~/Library/Application Support/Kodu/Log.txt`).
 Paths built with `\` and mixed-case file names are fine as long as file access goes through `Storage4`, `BokuGame.Load<T>` or `Platform/Common/PlatformPath` (new direct `File.*`/`Directory.*` calls must use `PlatformPath.Resolve`).
@@ -36,6 +37,7 @@ Git Bash `sed` and heredocs can also drop backslashes: use the Edit tool on file
 - `BokuShared/` — shared lib (from the original)
 - `BokuSettings/` — the "Kodu Settings" app (Avalonia, replaces BokuPreBoot). Builds/publishes into Boku's output folder together with the game; links `Boku/BokuSettings.cs`, `PlatformPath.cs`, `UserFolders.cs` (keep those three free of MonoGame/game dependencies)
 - `Boku.ContentPipeline/` — mgcb extension (ported custom processors, and `Effects/` = `KoduEffectProcessor`/`MgfxPatcher`, which make MonoGame GL effects behave like XNA's; PORTING_NOTES R10)
+- `flatpak/` — Linux Flatpak: manifest, desktop/MIME/AppStream files, build and test scripts (PORTING_NOTES §11)
 - `tools/` — `Generate-Mgcb.ps1` (content generator), `ContentCheck/` (content smoke test, model checker, `--fx` effect dump), `Drive-Game.ps1` (scripted clicks/keys/touch taps/screenshots of the running game), `AudioCheck/` (loads the XACT banks and plays every cue), `XsbPatch/` (makes `Boku/Content/Audio/Sound Bank.xsb` loadable by MonoGame)
 
 ## Conventions

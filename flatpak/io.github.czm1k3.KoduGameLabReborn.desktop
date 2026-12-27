@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Kodu Game Lab Reborn
+Comment=Make 3D games with a visual programming language
+Exec=kodu %f
+Icon=io.github.czm1k3.KoduGameLabReborn
+Terminal=false
+Categories=Game;Education;
+Keywords=kodu;boku;programming;kids;
+MimeType=application/x-kodu2;
+StartupWMClass=io.github.czm1k3.KoduGameLabReborn

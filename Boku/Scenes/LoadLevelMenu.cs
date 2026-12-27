@@ -533,7 +533,7 @@ namespace Boku
             string ShowExportDialog(LevelMetadata level)
             {
                 // PORT: was a WinForms SaveFileDialog. Now goes through IPlatformDialogs.
-                // (Windows: comdlg32; Linux: zenity/kdialog; macOS: osascript.)
+                // (Windows: comdlg32; Linux: desktop portal or zenity/kdialog; macOS: osascript.)
                 string title = (level.PreviousLink() != null || level.NextLink() != null)
                     ? Strings.Localize("loadLevelMenu.exportMultiDialogTitle")
                     : Strings.Localize("loadLevelMenu.exportDialogTitle");
@@ -547,12 +547,13 @@ namespace Boku
                 string result = null;
                 if (!string.IsNullOrEmpty(chosen))
                 {
-                    if (!chosen.EndsWith(".Kodu2", StringComparison.OrdinalIgnoreCase))
+                    // PORT: a file lent by the Flatpak document portal must keep the exact name the player chose.
+                    if (!chosen.EndsWith(".Kodu2", StringComparison.OrdinalIgnoreCase) && Boku.Platform.XdgPortal.DocumentId(chosen) == null)
                     {
                         chosen += ".Kodu2";
                     }
                     ExportLevel(level, chosen);
-                    result = chosen;
+                    result = Boku.Platform.XdgPortal.DisplayPath(chosen);   // PORT: the real path of a document portal file
                 }
 
                 return result;            }   // end of ShowExportDialog()
